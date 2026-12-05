@@ -1,0 +1,470 @@
+{
+  "schema": 1,
+  "workshopId": "3695971322",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "DoubleTroubleJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Double Trouble",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "双倍麻烦",
+        "zh-Hant": "雙倍麻煩",
+        "es": "Problema doble",
+        "fr": "Double menace",
+        "de": "Doppelter Ärger",
+        "uk": "Подвійна загроза",
+        "ru": "Двойная угроза",
+        "hu": "Dupla baj",
+        "vi": "Rắc rối gấp đôi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "DoubleTroubleJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "In Act 3, in addition to your main boss, simultaneously fight another randomly chosen boss. Their damage is halved until one of them is defeated.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "第三幕中，与主要首领交战时，还会同时迎战另一名随机首领。两名首领造成的伤害减半，直到其中一名被击败。",
+        "zh-Hant": "第三幕中，與主要首領交戰時，還會同時迎戰另一名隨機首領。兩名首領造成的傷害減半，直到其中一名被擊敗。",
+        "es": "En el acto 3, lucha a la vez contra tu jefe principal y otro jefe elegido al azar. Los dos infligen la mitad de daño hasta que derrotes a uno de ellos.",
+        "fr": "À l’acte 3, affrontez en même temps le boss principal et un autre boss choisi au hasard. Les deux infligent moitié moins de dégâts jusqu’à ce que l’un d’eux soit vaincu.",
+        "de": "Kämpfe in Akt 3 gleichzeitig gegen den Hauptboss und einen weiteren zufällig gewählten Boss. Beide verursachen nur halben Schaden, bis einer von ihnen besiegt ist.",
+        "uk": "У третьому акті одночасно бийтеся з основним босом і ще одним випадковим босом. Обидва завдають удвічі менше шкоди, доки одного з них не переможено.",
+        "ru": "В третьем акте одновременно с основным боссом сражайтесь с ещё одним случайным боссом. Оба наносят вдвое меньше урона, пока один из них не будет побеждён.",
+        "hu": "A 3. felvonásban a főellenség mellett egy másik, véletlenszerűen kiválasztott főellenséggel is egyszerre harcolsz. Mindkettő sebzése feleződik, amíg az egyik el nem esik.",
+        "vi": "Ở Chương 3, bạn sẽ đánh trùm chính và một trùm khác được chọn ngẫu nhiên cùng lúc. Cả hai chỉ gây một nửa sát thương cho đến khi một trong hai bị đánh bại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "HighlanderJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Highlander",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "高地人",
+        "zh-Hant": "高地人",
+        "es": "Los Inmortales",
+        "fr": "Highlander",
+        "de": "Highlander",
+        "uk": "Горець",
+        "ru": "Горец",
+        "hu": "Hegylakó",
+        "vi": "Người vùng cao"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "HighlanderJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards present in the library cannot appear in card rewards, event rewards and shops.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "牌库中已有的牌不会出现在卡牌奖励、事件奖励或商店中。",
+        "zh-Hant": "牌庫中已有的牌不會出現在卡牌獎勵、事件獎勵或商店中。",
+        "es": "Las cartas que ya están en la biblioteca no aparecen como recompensas de cartas ni de eventos, ni en las tiendas.",
+        "fr": "Les cartes déjà présentes dans la bibliothèque ne peuvent apparaître ni parmi les cartes de récompense, ni dans les récompenses d’événement, ni en boutique.",
+        "de": "Karten, die bereits in der Bibliothek sind, erscheinen weder in Kartenbelohnungen und Ereignisbelohnungen noch in Läden.",
+        "uk": "Карти, які вже є в бібліотеці, не з’являються серед нагород картами, нагород за події та в крамницях.",
+        "ru": "Карты, которые уже есть в колоде, не появляются среди карточных наград, наград за события и в магазинах.",
+        "hu": "A könyvtárban lévő kártyák nem jelenhetnek meg kártyajutalmakban, eseményjutalmakban vagy a boltokban.",
+        "vi": "Bài đã có trong thư viện không thể xuất hiện trong thưởng bài, thưởng sự kiện hoặc cửa hàng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "MillennialRevelationJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Millennial Revelation",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "千年启示",
+        "zh-Hant": "千年啟示",
+        "es": "Revelación milenaria",
+        "fr": "Révélation millénaire",
+        "de": "Tausendjährige Offenbarung",
+        "uk": "Тисячолітнє одкровення",
+        "ru": "Тысячелетнее откровение",
+        "hu": "Ezredéves kinyilatkoztatás",
+        "vi": "Khải thị thiên niên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "MillennialRevelationJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw cards until the hand is full during the draw step.\n{PlayerName} cannot draw cards outside of the draw step.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "抽牌阶段，抽牌直到手牌上限。\n{PlayerName}无法在抽牌阶段之外抽牌。",
+        "zh-Hant": "抽牌階段，抽牌直到手牌上限。\n{PlayerName}無法在抽牌階段之外抽牌。",
+        "es": "Durante la fase de robo, roba hasta llenar la mano.\n{PlayerName} no puede robar cartas fuera de la fase de robo.",
+        "fr": "Pendant l’étape de pioche, piochez jusqu’à ce que votre main soit pleine.\n{PlayerName} ne peut pas piocher en dehors de l’étape de pioche.",
+        "de": "Ziehe in der Ziehphase Karten, bis deine Hand voll ist.\nAußerhalb der Ziehphase kann {PlayerName} keine Karten ziehen.",
+        "uk": "На стадії добору добирайте карти, доки рука не заповниться.\n{PlayerName} не може добирати карти поза стадією добору.",
+        "ru": "В фазу добора берите карты, пока рука не заполнится.\n{PlayerName} не может брать карты вне фазы добора.",
+        "hu": "A húzó lépésben húzz kártyákat, amíg meg nem telik a kezed.\n{PlayerName} a húzó lépésen kívül nem húzhat kártyát.",
+        "vi": "Trong bước bốc bài, bốc đến khi đầy tay.\n{PlayerName} không thể bốc bài ngoài bước bốc bài đầu lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "NightOfNightmaresJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Night of Nightmares",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "噩梦长夜",
+        "zh-Hant": "惡夢長夜",
+        "es": "Noche de pesadillas",
+        "fr": "Nuit de cauchemars",
+        "de": "Nacht der Albträume",
+        "uk": "Ніч жахіть",
+        "ru": "Ночь кошмаров",
+        "hu": "Rémálmok éjszakája",
+        "vi": "Đêm ác mộng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "NightOfNightmaresJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Card costs are increased by Act number while Long Night is in the hand (max 3).\nLong Night now |Exiles| after a single card is played.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "漫漫长夜在手牌中时，卡牌费用增加当前幕数（最多增加3）。\n打出任意一张牌后，漫漫长夜即被|放逐|。",
+        "zh-Hant": "月黑風高在手牌中時，卡牌費用增加當前幕數（最多增加3）。\n打出任意一張牌後，月黑風高即被|放逐|。",
+        "es": "Mientras tengas Noche larga en la mano, el coste de las cartas aumenta en el número del acto (máximo 3).\nAhora Noche larga se |Exilia| al jugar una sola carta.",
+        "fr": "Tant que Longue Nuit est en main, le coût des cartes augmente du numéro de l’acte (3 au maximum).\nLongue Nuit est désormais |Exilée| dès qu’une seule carte est jouée.",
+        "de": "Solange Lange Nacht auf deiner Hand ist, erhöhen sich die Kartenkosten um die Nummer des aktuellen Akts (höchstens 3).\nLange Nacht geht nun ins |Exil|, sobald eine Karte gespielt wird.",
+        "uk": "Доки Довга Ніч у руці, вартість карт зростає на номер поточного акту (щонайбільше на 3).\nТепер Довга Ніч |Знищується| одразу після розіграшу однієї карти.",
+        "ru": "Пока Длинная ночь в руке, стоимость карт повышается на номер текущего акта (не более чем на 3).\nТеперь Длинная ночь |Изгоняется| после розыгрыша одной карты.",
+        "hu": "Amíg a Hosszú Éjszaka kézben van, a lapok költsége az aktuális felvonás számával nő (legfeljebb 3-mal).\nA Hosszú Éjszaka már egyetlen lap kijátszása után |Száműzetik|.",
+        "vi": "Khi Đêm Dài Dằng Dặc ở trên tay, chi phí thẻ tăng bằng số chương hiện tại (tối đa 3).\nĐêm Dài Dằng Dặc giờ sẽ bị |Trục Xuất| ngay sau khi chơi một lá bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RainbowCardsJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ace in the Hole",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "袖中王牌",
+        "zh-Hant": "袖中王牌",
+        "es": "As en la manga",
+        "fr": "As dans la manche",
+        "de": "Ass im Ärmel",
+        "uk": "Туз у рукаві",
+        "ru": "Туз в рукаве",
+        "hu": "Ász a tarsolyban",
+        "vi": "Át chủ bài"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RainbowCardsJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Convert the fifth mana in the mana base to {Mana}. Card rewards have {Value1} more option{Value1:plural one='' others='s'}.\nCards of all colours are added to the card pool.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "将第五点基础法力转化为{Mana}。卡牌奖励增加{Value1}个选项。\n所有颜色的卡牌都加入奖励卡牌池。",
+        "zh-Hant": "將第五點基礎法力轉化為{Mana}。卡牌獎勵增加{Value1}個選項。\n所有顏色的卡牌都加入獎勵卡牌池。",
+        "es": "Convierte el quinto maná de la base de maná en {Mana}. Las recompensas de cartas tienen {Value1:plural one=\"% opción adicional\" other=\"% opciones adicionales\"}.\nSe añaden cartas de todos los colores al grupo de cartas.",
+        "fr": "Transformez le cinquième mana de la base de mana en {Mana}. Les cartes de récompense proposent {Value1:plural one=\"% choix supplémentaire\" other=\"% choix supplémentaires\"}.\nDes cartes de toutes les couleurs sont ajoutées aux cartes disponibles.",
+        "de": "Wandle das fünfte Mana der Manabasis in {Mana} um. Kartenbelohnungen bieten {Value1:plural one=\"% zusätzliche Option\" other=\"% zusätzliche Optionen\"}.\nKarten aller Farben werden dem Kartenpool hinzugefügt.",
+        "uk": "Перетворіть п’яту одиницю базової мани на {Mana}. У нагородах картами з’являється ще {Value1:plural one=\"% варіант\" few=\"% варіанти\" many=\"% варіантів\" other=\"% варіантів\"}.\nДо пулу карт додаються карти всіх кольорів.",
+        "ru": "Замените пятую единицу базовой маны на {Mana}. Среди карточных наград появляется ещё {Value1:plural one=\"% вариант\" few=\"% варианта\" many=\"% вариантов\" other=\"% вариантов\"}.\nВ пул добавляются карты всех цветов.",
+        "hu": "Alakítsd át a manabázis ötödik manáját erre: {Mana}. A kártyajutalmaknál {Value1} lehetőséggel több jelenik meg.\nMinden szín kártyái bekerülnek a pakliba.",
+        "vi": "Chuyển mana thứ năm trong kho mana thành {Mana}. Thưởng bài có thêm {Value1} lựa chọn.\nBài của mọi màu được thêm vào nguồn thẻ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RustyBatteryJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rusty Battery",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "生锈的电池",
+        "zh-Hant": "生鏽的電池",
+        "es": "Pila oxidada",
+        "fr": "Pile rouillée",
+        "de": "Rostige Batterie",
+        "uk": "Іржава батарейка",
+        "ru": "Ржавая батарейка",
+        "hu": "Rozsdás elem",
+        "vi": "Pin gỉ sét"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RustyBatteryJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce the Max Charges of your Spell Card by 1.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "符卡最大充能次数减少1。",
+        "zh-Hant": "符卡最大充能次數減少1。",
+        "es": "Reduce en 1 el máximo de cargas de tu carta mágica.",
+        "fr": "Réduit de 1 le nombre maximum de charges de votre carte de sort.",
+        "de": "Verringert die maximalen Ladungen deiner Zauberkarte um 1.",
+        "uk": "На 1 зменшує максимальну кількість зарядів карти вміння.",
+        "ru": "Уменьшает максимальное число зарядов спелл-карты на 1.",
+        "hu": "A varázskártyád maximális töltésszáma 1-gyel csökken.",
+        "vi": "Giảm số lần tích năng lượng tối đa của Bài Phép đi 1."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "ThunderlordJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Thunderlord's Decree",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "雷神敕令",
+        "zh-Hant": "雷神敕令",
+        "es": "Decreto del dios del trueno",
+        "fr": "Décret du seigneur du tonnerre",
+        "de": "Erlass des Donnergottes",
+        "uk": "Указ володаря грому",
+        "ru": "Указ владыки грома",
+        "hu": "A mennydörgés urának rendelete",
+        "vi": "Sắc lệnh thần sấm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "ThunderlordJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} PERMANENTLY gains {Value1} |Static Charge| per Act.\nAll enemies PERMANENTLY gain {Value2} |Static Charge| per Act.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "每幕，{PlayerName}永久获得{Value1}点|带电|。\n每幕，所有敌人永久获得{Value2}点|带电|。",
+        "zh-Hant": "每幕，{PlayerName}永久獲得{Value1}點|帶電|。\n每幕，所有敵人永久獲得{Value2}點|帶電|。",
+        "es": "Por cada acto, {PlayerName} gana permanentemente {Value1} de |Carga estática|.\nPor cada acto, todos los enemigos ganan permanentemente {Value2} de |Carga estática|.",
+        "fr": "À chaque acte, {PlayerName} gagne définitivement {Value1:plural one='% cumul' other='% cumuls'} de |Charge Statique|.\nÀ chaque acte, tous les ennemis gagnent définitivement {Value2:plural one='% cumul' other='% cumuls'} de |Charge Statique|.",
+        "de": "Pro Akt erhält {PlayerName} dauerhaft {Value1} Stapel |Statische Aufladung|.\nPro Akt erhalten alle Gegner dauerhaft {Value2} Stapel |Statische Aufladung|.",
+        "uk": "За кожен акт {PlayerName} назавжди отримує {Value1} |Статичного Струму|.\nЗа кожен акт усі вороги назавжди отримують {Value2} |Статичного Струму|.",
+        "ru": "За каждый акт {PlayerName} навсегда получает {Value1} |Статического разряда|.\nЗа каждый акт все враги навсегда получают {Value2} |Статического разряда|.",
+        "hu": "Felvonásonként {PlayerName} tartósan további {Value1} |Statikus Töltést| kap.\nFelvonásonként az összes ellenfél tartósan további {Value2} |Statikus Töltést| kap.",
+        "vi": "Với mỗi chương, {PlayerName} nhận vĩnh viễn {Value1} điểm |Tích Điện|.\nVới mỗi chương, mọi kẻ địch nhận vĩnh viễn {Value2} điểm |Tích Điện|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsPl.yaml"
+      ],
+      "path": [
+        "StrengthSuppressionSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Strength Suppression",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "力量压制",
+        "zh-Hant": "力量壓制",
+        "es": "Supresión de fuerza",
+        "fr": "Force réprimée",
+        "de": "Unterdrückte Kraft",
+        "uk": "Пригнічення сили",
+        "ru": "Подавление силы",
+        "hu": "Erőelnyomás",
+        "vi": "Áp chế sức mạnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsPl.yaml"
+      ],
+      "path": [
+        "StrengthSuppressionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s attacks deal half damage. Removed when {OwnerName} remains the only enemy in the encounter.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的攻击伤害减半。当场上只剩{OwnerName}这一名敌人时，移除此状态。",
+        "zh-Hant": "{OwnerName}的攻擊傷害減半。當場上只剩{OwnerName}這一名敵人時，移除此狀態。",
+        "es": "Los ataques de {OwnerName} infligen la mitad de daño. Se elimina cuando {OwnerName} es el único enemigo que queda en el combate.",
+        "fr": "Les attaques de {OwnerName} infligent moitié moins de dégâts. L’effet disparaît lorsque {OwnerName} est le seul ennemi encore en lice.",
+        "de": "Angriffe von {OwnerName} verursachen nur halben Schaden. Der Effekt endet, sobald nur noch {OwnerName} als Gegner im Kampf ist.",
+        "uk": "Атаки {OwnerName} завдають удвічі менше шкоди. Ефект зникає, коли {OwnerName} залишається єдиним ворогом у бою.",
+        "ru": "Атаки, которые проводит {OwnerName}, наносят вдвое меньше урона. Эффект исчезает, когда {OwnerName} остаётся единственным врагом в бою.",
+        "hu": "{OwnerName} támadásai feleakkora sebzést okoznak. A hatás megszűnik, ha már csak {OwnerName} marad ellenfélként.",
+        "vi": "Đòn tấn công của {OwnerName} chỉ gây một nửa sát thương. Hiệu ứng biến mất khi {OwnerName} là kẻ địch duy nhất còn lại trong trận."
+      }
+    }
+  ]
+}

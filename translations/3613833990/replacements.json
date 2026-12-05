@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "workshopId": "3613833990",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "sakuyablv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {PlayerName} discard a card, gain {Value1} |Graze|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每当{PlayerName}弃牌时，获得 {Value1} 层|闪避|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}主动丢弃一张手牌后，获得 {Value1} 层|闪避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "koishialv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nFor each {Value1} mana in gained out of base mana, Put {Value2} random attack card{Value2:plural one='' other='s'} from the draw pile to the hand, {PlayerName}'s next {Value2} attack card will deal |accurate| damage.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每在基础法力之外获得 {Value1} 点法力，将抽牌堆中的 {Value2} 张随机攻击牌移入手牌，并使{PlayerName}的下 {Value2} 张攻击牌造成|精准|伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每在获得法力阶段外获得 {Value1} 点法力，将抽牌堆中的随机 {Value2} 张攻击牌移入手中，{PlayerName}的下 {Value2} 张攻击牌将造成|精准|的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "cirnoblv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose up to {Value1} |Teammate| card{Value1:plural one='' other='s'} in the library. At the start of combat, place {Value1:plural one='it' other='them'} on top of the draw pile, summon {Value1:plural one='it' other='them'} and max out {Value1:plural one='its' other='their'} |Unity|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获得时，选择牌库中至多 {Value1} 张|同伴|牌。战斗开始时，将其置于抽牌堆顶，召唤并将其|支援度|提升至最大。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择牌库中的至多 {Value1} 张同伴牌，她在战斗开始时置于牌堆顶，处于已召唤的状态并具有最高支援度。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "cirnoalv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf there is any unspent {Mana} at the end of {PlayerName}'s turn, review the card on the bottom of the draw pile. If your hand has space, you can move it into hand and then play it.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}的回合结束时，如果有剩余的{Mana}，展示抽牌堆底的牌。如果手牌未满，你可以将其移入手牌并打出。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}的回合结束时，如果有剩余的{Mana}，展示牌堆底的牌；你可以打出它。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "sakuyaalv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nFor each {Value1} card{Value1:plural one=' is' other='s are'} |Exiled|, apply {Value2} |Lock on| and |Temporary FirePower Down|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每有 {Value1} 张牌被|放逐|，施加 {Value2} 层|锁定|和|暂失火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每有 {Value1} 张牌被|放逐|，对所有敌人施加 {Value2} 层|锁定|和|暂失火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "reimublv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose up to {Value1} card{Value1:plural one='' other='s'} in the library. Replace them with that many random Rainbow Jade Yin-Yang Orb{Value1:plural one='' other='s'}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获得时，选择牌库中至多 {Value1} 张牌，将其替换为等量的随机虹龙阴阳玉。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择牌库中的至多 {Value1} 张牌，变化为随机的虹龙阴阳玉。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NextAttackAccurateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Accurate Attack Card",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "精准攻击牌"
+      },
+      "authorText": {
+        "zh-Hans": "攻击牌具有精准"
+      }
+    }
+  ]
+}

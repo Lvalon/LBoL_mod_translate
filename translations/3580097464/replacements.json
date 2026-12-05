@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "workshopId": "3580097464",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAfter {PlayerName} gains any amount of |Block| and |Barrier| during her turn, she gains {Value1} |Danmaku Shield| until the start of her next turn.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が自分のターン中に|ブロック|と|バリア|を両方得た後、次のターン開始時まで|弾幕防壁|{Value1}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}가 자신의 턴 동안 |방어|와 |보호막|을 모두 얻은 후, 다음 자신의 턴 시작 시까지 |탄막 방패|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n各ターンに{PlayerName}が任意の数の|ブロック|と|バリア|を両方得たならば、次のターン開始時まで|弾幕防壁|{Value1}を得る。",
+        "ko": "{BaseMana}를 마나 베이스에 추가합니다.\n{PlayerName}가 자신의 턴 중 |방어|와 |보호막|을 둘 다 얻었을 경우, 다음 자신의 턴 시작까지 |탄막 방패|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "GainedBlock"
+      ],
+      "sourceLocale": "en",
+      "source": "\n{PlayerName} has gained |Block| this turn.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "\n{PlayerName}はこのターンに|ブロック|を得た。",
+        "ko": "\n{PlayerName}가 이번 턴에 |방어|를 얻었습니다."
+      },
+      "authorText": {
+        "ja": "\n{PlayerName}はこのターン中既に|ブロック|を得た。",
+        "ko": "\n이번 턴에 {PlayerName}가 |방어|를 얻었습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KeikiTools",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, convert {Value1} of the most abundant mana color to {Mana}.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン開始時、最も多い色のマナを{Value1}個{Mana}に変換する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 턴 시작 시, 가장 많은 색의 마나 {Value1}개를 {Mana}로 변환합니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン開始時、一番多く持っているマナを{Value1}つ{Mana}に変換する。",
+        "ko": "{BaseMana}를 마나 베이스에 추가합니다.\n{PlayerName}의 턴 시작 시, 가장 많은 색상의 마나 {Value1}개를 {Mana}로 변환합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "AliceShieldProtection",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes {Level} less attack damage until the start of her next turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時まで、{OwnerName}が受ける攻撃ダメージが{Level}減少する。",
+        "ko": "{OwnerName}가 다음 턴 시작 시까지 받는 공격 피해가 {Level} 줄어듭니다."
+      },
+      "authorText": {
+        "ja": "次のターン開始時まで{OwnerName}が受ける攻撃ダメージを{Level}減らす。",
+        "ko": "{OwnerName}가 다음 자신의 턴 시작까지 받는 공격 피해가 {Level} 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KeikiTools",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sculpting Tools",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ko": "조각 도구"
+      },
+      "authorText": {
+        "ko": "조각도구"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "SeigaHairpin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf {PlayerName} has |Weak| or |Vulnerable|, treat all enemies as if they had the respective debuff.\nThis effect ignores enemy immunities.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が|脱力|または|弱体|を持っている場合、全ての敵もそれぞれ同じデバフを持っているものとして扱う。\nこの効果は敵の無効化を無視する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}가 |허약| 또는 |취약| 상태라면, 모든 적이 해당 부정적 효과를 가진 것으로 취급합니다.\n이 효과는 적의 면역을 무시합니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が|脱力|または|弱体|を持っているならば、全ての敵も同じデバフを持つ。\nこの効果は敵が持つ無効化に影響されない。",
+        "ko": "{BaseMana}를 마나 베이스에 추가합니다.\n{PlayerName}가 |허약| 또는 |취약| 상태일 경우, 모든 적에게도 해당 디버프를 가진 것처럼 취급합니다.\n이 효과는 적의 면역을 무시합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KanakoOnbashira",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf {Value1} or more different orbs of mana are spent to play an |Ability| card, refund {Value2} of them at random.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n|能力|カードを使用する際に{Value1}種類以上の異なるマナを支払った場合、そのうちランダムな{Value2}個を払い戻す。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n|능력| 카드를 사용할 때 서로 다른 마나를 {Value1}종류 이상 소비했다면, 그중 무작위 {Value2}개를 돌려받습니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{Value1}つ以上のマナを支払って|能力|カードを使用した場合、 それらのうちランダムな{Value2}個のマナを払戻す。",
+        "ko": "{BaseMana}를 마나 베이스에 추가합니다.\n|능력| 카드를 사용할 때 서로 다른 종류의 마나를 {Value1}개 이상 소비했다면, 그중 무작위로 {Value2}개를 환급받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "AliceShieldProtection",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes less attack damage equal to amount of stacks until the start of her next turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時まで、{OwnerName}が受ける攻撃ダメージがスタック数分減少する。",
+        "ko": "{OwnerName}가 다음 턴 시작 시까지 받는 공격 피해가 중첩 수만큼 줄어듭니다."
+      },
+      "authorText": {
+        "ja": "次のターン開始時まで{OwnerName}が受ける攻撃ダメージを減らす。",
+        "ko": "{OwnerName}가 다음 자신의 턴 시작까지 중첩 수만큼 공격 피해를 덜 받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "BrickManual",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Bricks and You\"",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「レンガとあなた」"
+      },
+      "authorText": {
+        "ja": "\"Bricks and You\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "BrickManual",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDraw {Value1:plural one='an additional card' other='% additional cards'} during the draw step.\nAt the start of {PlayerName}'s turn, choose {Value1:plural one='a card' other='% cards'} from the hand to shuffle into the draw pile.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。\nドローフェイズで追加でカードを{Value1}枚引く。\n{PlayerName}のターン開始時、手札からカードを{Value1}枚選んで山札に混ぜる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n드로우 단계에 카드를 {Value1}장 더 뽑습니다.\n{PlayerName}의 턴 시작 시, 손에서 카드 {Value1}장을 선택해 뽑을 카드 더미에 섞어 넣습니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。\nドローフェイズで追加でカードを1枚引く。\n{PlayerName}のターン開始時、手札を1枚選んで山札に混ぜる。",
+        "ko": "{BaseMana}를 마나 베이스에 추가합니다.\n드로우 단계에 카드를 {Value1}장 더 뽑습니다.\n{PlayerName}의 턴 시작 시, 손에서 카드 {Value1}장을 선택하여 뽑을 카드 더미에 섞습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSwordFocus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes additional attack damage equal to amount of stacks.\nLasts until the end of {PlayerName}'s turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が受ける攻撃ダメージがスタック数分増加する。\n{PlayerName}のターン終了時まで持続。",
+        "ko": "{OwnerName}가 받는 공격 피해가 중첩 수만큼 늘어납니다.\n{PlayerName}의 턴 종료 시까지 지속됩니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}は追加でXの攻撃ダメージを受ける。\n{PlayerName}が他の敵を攻撃するまたはターンを終了するとリセットされる。",
+        "ko": "{OwnerName}가 {PlayerName}의 턴 종료까지 중첩 수만큼 공격 피해를 더 받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSwordFocus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes {Level} additional attack damage.\nLasts until the end of {PlayerName}'s turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が受ける攻撃ダメージが{Level}増加する。\n{PlayerName}のターン終了時まで持続。",
+        "ko": "{OwnerName}가 받는 공격 피해가 {Level} 늘어납니다.\n{PlayerName}의 턴 종료 시까지 지속됩니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}は追加で{Level}の攻撃ダメージを受ける。\n{PlayerName}のターン終了時、または{PlayerName}が他の敵を攻撃した時にリセットされる。",
+        "ko": "{OwnerName}가 {PlayerName}의 턴 종료까지 받는 공격 피해가 {Level} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAfter {PlayerName} deals attack damage to a single enemy, if there are no other enemies with |Wolf Tengu's Focus|, apply {Value1} |Wolf Tengu's Focus| per hit to the target.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が単体の敵に攻撃ダメージを与えた後、他に|白狼天狗の注視|を持つ敵がいなければ、命中1回ごとに対象に|白狼天狗の注視|{Value1}を与える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}가 단일 적에게 공격 피해를 준 후, |백랑 텐구의 집중|을 가진 다른 적이 없다면 적중할 때마다 대상에게 |백랑 텐구의 집중|을 {Value1} 부여합니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が単体の敵に攻撃ダメージを与えた後、他に|狼天狗の集中| を持つ敵がいない場合、対象に攻撃が当たるたびに|白狼天狗の集中|{Value1}を与える。",
+        "ko": "{BaseMana}를 마나 베이스에 추가합니다.\n{PlayerName}가 단일 적에게 공격 피해를 줄 때, 다른 적에게 |백랑 텐구의 집중|이 없다면, 적중시 마다 대상에게 |백랑 텐구의 집중|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "GainedShield"
+      ],
+      "sourceLocale": "en",
+      "source": "\n{PlayerName} has gained |Barrier| this turn.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {},
+      "replace": {
+        "ja": "\n{PlayerName}はこのターンに|バリア|を得た。",
+        "ko": "\n{PlayerName}가 이번 턴에 |보호막|을 얻었습니다."
+      },
+      "authorText": {
+        "ja": "\n{PlayerName}はこのターン中既に|バリア|を得た。",
+        "ko": "\n이번 턴에 {PlayerName}가 |보호막|을 얻었습니다."
+      }
+    }
+  ]
+}

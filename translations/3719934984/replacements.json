@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "workshopId": "3719934984",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "GraspSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play a card, lose {Any1} of the most abundant mana color.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}打出一张牌，失去{Any1}，优先扣除数量最多的法力颜色。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}打出一张牌，就失去{Any1}，最多的法力优先。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Doormaker",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Wither",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Take {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|回合结束时|：受到 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "|回合结束时|: 受到 {Damage} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Doormaker",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Wither",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Take {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|回合结束时|：受到 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "|回合结束时|: 受到 {Damage} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "WitheringPresenceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Every {Value6} cards {PlayerName} play, add {Value1} |Wither| to {PlayerName}'s |Hand|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每打出 {Value6} 张牌，将 {Value1} 张|凋萎|加入{PlayerName}的|手牌|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}每打出{Value6}张牌，将{Value1}张|凋萎|加入{PlayerName}的|手牌|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "HungerSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play an Attack, Defense or Skill，it is |Exiled|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{PlayerName}打出攻击牌、防御牌或技能牌时，将其|放逐|。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}打出攻击牌，防御牌或技能牌时，将其|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ScrutinySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} cannot draw additional cards during {PlayerName}'s turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在{PlayerName}的回合内，{PlayerName}无法额外抽牌。"
+      },
+      "authorText": {
+        "zh-Hans": "在{PlayerName}的回合内你无法额外抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ScrutinySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} cannot draw additional cards during {PlayerName}'s turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在{PlayerName}的回合内，{PlayerName}无法额外抽牌。"
+      },
+      "authorText": {
+        "zh-Hans": "在{PlayerName}的回合内你无法额外抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "HungerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play an Attack, Defense or Skill，it is |Exiled|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{PlayerName}打出攻击牌、防御牌或技能牌时，将其|放逐|。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}打出攻击牌，防御牌或技能牌时，将其|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "WitheringPresenceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Every {Value6} cards {PlayerName} play, add {Value1} |Wither| to {PlayerName}'s |Hand|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每打出 {Value6} 张牌，将 {Value1} 张|凋萎|加入{PlayerName}的|手牌|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}每打出{Value6}张牌，将{Value1}张|凋萎|加入{PlayerName}的|手牌|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "GraspSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play a card, lose {Any1} of the most abundant mana color.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}打出一张牌，失去{Any1}，优先扣除数量最多的法力颜色。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}打出一张牌，就失去{Any1}，最多的法力优先。"
+      }
+    }
+  ]
+}

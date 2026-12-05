@@ -1,0 +1,3921 @@
+{
+  "schema": 1,
+  "workshopId": "3691750344",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/JadeBoxesEn.yaml"
+      ],
+      "path": [
+        "FairIsFairJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies With Exhibits",
+      "sourceResource": "Localization/en/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hans": "敌人也有展品",
+        "zh-Hant": "敵人也有展品",
+        "ja": "展示品を持つ敵",
+        "ko": "전시품을 가진 적들",
+        "es": "Enemigos con exhibiciones",
+        "fr": "Ennemis équipés de merveilles",
+        "de": "Gegner mit Ausstellungsstücken",
+        "uk": "Вороги з експонатами",
+        "ru": "Враги с экспонатами",
+        "hu": "Ellenfelek kiállítási tárgyakkal",
+        "pl": "Wrogowie z eksponatami",
+        "vi": "Kẻ địch có chứng vật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/JadeBoxesEn.yaml"
+      ],
+      "path": [
+        "FairIsFairJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All Normal/Elite/Boss enemies start the battle with {Value1}/{Value2}/{Value3} exhibits.",
+      "sourceResource": "Localization/en/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，普通／精英／首领敌人分别拥有{Value1}／{Value2}／{Value3}件展品。",
+        "zh-Hant": "戰鬥開始時，普通／精英／首領敵人分別擁有{Value1}／{Value2}／{Value3}件展品。",
+        "ja": "戦闘開始時、通常／エリート／ボスの敵はそれぞれ展示品を{Value1}／{Value2}／{Value3}個持つ。",
+        "ko": "전투 시작 시 일반／정예／보스 적은 각각 전시품을 {Value1}／{Value2}／{Value3}개 보유합니다.",
+        "es": "Todos los enemigos normales, de élite y jefes empiezan el combate con {Value1}, {Value2} y {Value3} exhibiciones, respectivamente.",
+        "fr": "Les ennemis ordinaires, élites et boss commencent le combat avec respectivement {Value1}, {Value2} et {Value3} merveilles.",
+        "de": "Normale Gegner, Elitegegner und Bosse beginnen den Kampf mit jeweils {Value1}, {Value2} bzw. {Value3} Ausstellungsstücken.",
+        "uk": "Звичайні вороги, елітні вороги та боси починають бій із {Value1}, {Value2} й {Value3} експонатами відповідно.",
+        "ru": "Обычные и элитные враги, а также боссы начинают бой с {Value1}, {Value2} и {Value3} экспонатами соответственно.",
+        "hu": "A közönséges ellenfelek, elitek és főellenségek rendre {Value1}, {Value2} és {Value3} kiállítási tárggyal kezdik a harcot.",
+        "pl": "Zwykli wrogowie, elity i bossowie zaczynają walkę z odpowiednio {Value1}, {Value2} i {Value3} eksponatami.",
+        "vi": "Kẻ địch thường, tinh anh và trùm bắt đầu trận với lần lượt {Value1}, {Value2} và {Value3} chứng vật."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/JadeBoxesEn.yaml"
+      ],
+      "path": [
+        "FairIsFairJadeBox",
+        "ActScalingDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All Normal/Elite/Boss enemies start the battle with {Value1}/{Value2}/{Value3} exhibits.\nAdditionally, all enemies start the battle with {Value4} extra exhibit{Value4:plural one='' other='s'} per act.",
+      "sourceResource": "Localization/en/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，普通／精英／首领敌人分别拥有{Value1}／{Value2}／{Value3}件展品。\n此外，战斗开始时，所有敌人每幕额外获得{Value4}件展品。",
+        "zh-Hant": "戰鬥開始時，普通／精英／首領敵人分別擁有{Value1}／{Value2}／{Value3}件展品。\n此外，戰鬥開始時，所有敵人每幕額外獲得{Value4}件展品。",
+        "ja": "戦闘開始時、通常／エリート／ボスの敵はそれぞれ展示品を{Value1}／{Value2}／{Value3}個持つ。\nさらに、戦闘開始時、すべての敵は章ごとに展示品を追加で{Value4}個持つ。",
+        "ko": "전투 시작 시 일반／정예／보스 적은 각각 전시품을 {Value1}／{Value2}／{Value3}개 보유합니다.\n또한 전투 시작 시 모든 적은 장마다 전시품을 {Value4}개 추가로 받습니다.",
+        "es": "Todos los enemigos normales, de élite y jefes empiezan el combate con {Value1}, {Value2} y {Value3} exhibiciones, respectivamente.\nAdemás, todos los enemigos inician el combate con {Value4:plural one='% exhibición adicional' other='% exhibiciones adicionales'} por acto.",
+        "fr": "Les ennemis ordinaires, élites et boss commencent le combat avec respectivement {Value1}, {Value2} et {Value3} merveilles.\nDe plus, tous les ennemis commencent le combat avec {Value4:plural one='% merveille supplémentaire' other='% merveilles supplémentaires'} par acte.",
+        "de": "Normale Gegner, Elitegegner und Bosse beginnen den Kampf mit jeweils {Value1}, {Value2} bzw. {Value3} Ausstellungsstücken.\nZusätzlich beginnen alle Gegner den Kampf mit {Value4:plural one='% weiteren Ausstellungsstück' other='% weiteren Ausstellungsstücken'} pro Akt.",
+        "uk": "Звичайні вороги, елітні вороги та боси починають бій із {Value1}, {Value2} й {Value3} експонатами відповідно.\nКрім того, усі вороги починають бій із додатковими експонатами в кількості {Value4} за акт.",
+        "ru": "Обычные и элитные враги, а также боссы начинают бой с {Value1}, {Value2} и {Value3} экспонатами соответственно.\nКроме того, все враги начинают бой с дополнительными экспонатами в количестве {Value4} за акт.",
+        "hu": "A közönséges ellenfelek, elitek és főellenségek rendre {Value1}, {Value2} és {Value3} kiállítási tárggyal kezdik a harcot.\nEzenfelül minden ellenfél felvonásonként további {Value4} kiállítási tárggyal kezdi a harcot.",
+        "pl": "Zwykli wrogowie, elity i bossowie zaczynają walkę z odpowiednio {Value1}, {Value2} i {Value3} eksponatami.\nDodatkowo wszyscy wrogowie zaczynają walkę z dodatkowymi eksponatami w liczbie {Value4} za akt.",
+        "vi": "Kẻ địch thường, tinh anh và trùm bắt đầu trận với lần lượt {Value1}, {Value2} và {Value3} chứng vật.\nNgoài ra, tất cả kẻ địch bắt đầu trận với thêm {Value4} chứng vật cho mỗi chương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/JadeBoxesEn.yaml"
+      ],
+      "path": [
+        "FairIsFairJadeBox",
+        "SectionScalingDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All Normal/Elite/Boss enemies start the battle with {Value1}/{Value2}/{Value3} exhibits.\nAdditionally, all enemies start the battle with {Value5} extra exhibit{Value5:plural one='' other='s'} per act section.",
+      "sourceResource": "Localization/en/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，普通／精英／首领敌人分别拥有{Value1}／{Value2}／{Value3}件展品。\n此外，战斗开始时，所有敌人每节额外获得{Value5}件展品。",
+        "zh-Hant": "戰鬥開始時，普通／精英／首領敵人分別擁有{Value1}／{Value2}／{Value3}件展品。\n此外，戰鬥開始時，所有敵人每節額外獲得{Value5}件展品。",
+        "ja": "戦闘開始時、通常／エリート／ボスの敵はそれぞれ展示品を{Value1}／{Value2}／{Value3}個持つ。\nさらに、戦闘開始時、すべての敵は章の区間ごとに展示品を追加で{Value5}個持つ。",
+        "ko": "전투 시작 시 일반／정예／보스 적은 각각 전시품을 {Value1}／{Value2}／{Value3}개 보유합니다.\n또한 전투 시작 시 모든 적은 장 구간마다 전시품을 {Value5}개 추가로 받습니다.",
+        "es": "Todos los enemigos normales, de élite y jefes empiezan el combate con {Value1}, {Value2} y {Value3} exhibiciones, respectivamente.\nAdemás, todos los enemigos inician el combate con {Value5:plural one='% exhibición adicional' other='% exhibiciones adicionales'} por sección de acto.",
+        "fr": "Les ennemis ordinaires, élites et boss commencent le combat avec respectivement {Value1}, {Value2} et {Value3} merveilles.\nDe plus, tous les ennemis commencent le combat avec {Value5:plural one='% merveille supplémentaire' other='% merveilles supplémentaires'} par section d’acte.",
+        "de": "Normale Gegner, Elitegegner und Bosse beginnen den Kampf mit jeweils {Value1}, {Value2} bzw. {Value3} Ausstellungsstücken.\nZusätzlich beginnen alle Gegner den Kampf mit {Value5:plural one='% weiteren Ausstellungsstück' other='% weiteren Ausstellungsstücken'} pro Aktabschnitt.",
+        "uk": "Звичайні вороги, елітні вороги та боси починають бій із {Value1}, {Value2} й {Value3} експонатами відповідно.\nКрім того, усі вороги починають бій із додатковими експонатами в кількості {Value5} за розділ акту.",
+        "ru": "Обычные и элитные враги, а также боссы начинают бой с {Value1}, {Value2} и {Value3} экспонатами соответственно.\nКроме того, все враги начинают бой с дополнительными экспонатами в количестве {Value5} за отрезок акта.",
+        "hu": "A közönséges ellenfelek, elitek és főellenségek rendre {Value1}, {Value2} és {Value3} kiállítási tárggyal kezdik a harcot.\nEzenfelül minden ellenfél felvonásszakaszonként további {Value5} kiállítási tárggyal kezdi a harcot.",
+        "pl": "Zwykli wrogowie, elity i bossowie zaczynają walkę z odpowiednio {Value1}, {Value2} i {Value3} eksponatami.\nDodatkowo wszyscy wrogowie zaczynają walkę z dodatkowymi eksponatami w liczbie {Value5} za odcinek aktu.",
+        "vi": "Kẻ địch thường, tinh anh và trùm bắt đầu trận với lần lượt {Value1}, {Value2} và {Value3} chứng vật.\nNgoài ra, tất cả kẻ địch bắt đầu trận với thêm {Value5} chứng vật cho mỗi phần của chương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/JadeBoxesEn.yaml"
+      ],
+      "path": [
+        "FairIsFairJadeBox",
+        "DualScalingDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All Normal/Elite/Boss enemies start the battle with {Value1}/{Value2}/{Value3} exhibits.\nAdditionally, all enemies start the battle with {Value4} extra exhibit{Value4:plural one='' other='s'} per act and {Value5} extra exhibit{Value5:plural one='' other='s'} per act section.",
+      "sourceResource": "Localization/en/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，普通／精英／首领敌人分别拥有{Value1}／{Value2}／{Value3}件展品。\n此外，战斗开始时，所有敌人每幕额外获得{Value4}件展品，每节再获得{Value5}件。",
+        "zh-Hant": "戰鬥開始時，普通／精英／首領敵人分別擁有{Value1}／{Value2}／{Value3}件展品。\n此外，戰鬥開始時，所有敵人每幕額外獲得{Value4}件展品，每節再獲得{Value5}件。",
+        "ja": "戦闘開始時、通常／エリート／ボスの敵はそれぞれ展示品を{Value1}／{Value2}／{Value3}個持つ。\nさらに、戦闘開始時、すべての敵は章ごとに展示品を{Value4}個、章の区間ごとに{Value5}個追加で持つ。",
+        "ko": "전투 시작 시 일반／정예／보스 적은 각각 전시품을 {Value1}／{Value2}／{Value3}개 보유합니다.\n또한 전투 시작 시 모든 적은 장마다 전시품 {Value4}개, 장 구간마다 {Value5}개를 추가로 받습니다.",
+        "es": "Todos los enemigos normales, de élite y jefes empiezan el combate con {Value1}, {Value2} y {Value3} exhibiciones, respectivamente.\nAdemás, todos los enemigos inician el combate con exhibiciones adicionales: {Value4} por acto y {Value5} por sección de acto.",
+        "fr": "Les ennemis ordinaires, élites et boss commencent le combat avec respectivement {Value1}, {Value2} et {Value3} merveilles.\nDe plus, tous les ennemis commencent le combat avec des merveilles supplémentaires, à raison de {Value4} par acte et de {Value5} par section d’acte.",
+        "de": "Normale Gegner, Elitegegner und Bosse beginnen den Kampf mit jeweils {Value1}, {Value2} bzw. {Value3} Ausstellungsstücken.\nZusätzlich beginnen alle Gegner den Kampf mit weiteren Ausstellungsstücken, {Value4} pro Akt und {Value5} pro Aktabschnitt.",
+        "uk": "Звичайні вороги, елітні вороги та боси починають бій із {Value1}, {Value2} й {Value3} експонатами відповідно.\nКрім того, усі вороги починають бій із додатковими експонатами в кількості {Value4} за акт і {Value5} за розділ акту.",
+        "ru": "Обычные и элитные враги, а также боссы начинают бой с {Value1}, {Value2} и {Value3} экспонатами соответственно.\nКроме того, все враги начинают бой с дополнительными экспонатами в количестве {Value4} за акт и {Value5} за отрезок акта.",
+        "hu": "A közönséges ellenfelek, elitek és főellenségek rendre {Value1}, {Value2} és {Value3} kiállítási tárggyal kezdik a harcot.\nEzenfelül minden ellenfél felvonásonként {Value4}, felvonásszakaszonként pedig {Value5} további kiállítási tárggyal kezdi a harcot.",
+        "pl": "Zwykli wrogowie, elity i bossowie zaczynają walkę z odpowiednio {Value1}, {Value2} i {Value3} eksponatami.\nDodatkowo wszyscy wrogowie zaczynają walkę z dodatkowymi eksponatami w liczbie {Value4} za akt i {Value5} za odcinek aktu.",
+        "vi": "Kẻ địch thường, tinh anh và trùm bắt đầu trận với lần lượt {Value1}, {Value2} và {Value3} chứng vật.\nNgoài ra, tất cả kẻ địch bắt đầu trận với thêm {Value4} chứng vật cho mỗi chương và {Value5} cho mỗi phần của chương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusPompomsSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tengu's Pompoms",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "天狗的绒球",
+        "zh-Hant": "天狗的絨球",
+        "ja": "天狗の結袈裟",
+        "ko": "텐구의 털방울",
+        "es": "Pompones de tengu",
+        "fr": "Pompons de Tengu",
+        "de": "Tengu-Pompons",
+        "uk": "Помпон Тенґу",
+        "ru": "Помпоны тэнгу",
+        "hu": "Tengu Pompomja",
+        "pl": "Pompony Tengu",
+        "vi": "Cầu nhung của Thiên Cẩu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusPompomsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Spirit|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|灵力|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|靈力|。",
+        "ja": "戦闘開始時、{OwnerName}は|霊力|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |영력| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Espíritu|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Esprit|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Geist|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Духу|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Духовности|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Lelket| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Uduchowienia|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusClogSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tengu's Clog",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "天狗的木屐",
+        "zh-Hant": "天狗的木屐",
+        "ja": "天狗の下駄",
+        "ko": "텐구의 게다",
+        "es": "Getas de tengu",
+        "fr": "Sabots de Tengu",
+        "de": "Tengu-Holzschuhe",
+        "uk": "Ґета Тенґу",
+        "ru": "Гета тэнгу",
+        "hu": "Tengu Papucsa",
+        "pl": "Chodaki Tengu",
+        "vi": "Đôi Guốc của Thiên Cẩu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusClogSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|火力|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|火力|。",
+        "ja": "戦闘開始時、{OwnerName}は|火力|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |화력| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Poder|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Puissance|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Feuerkraft|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Сили|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Огневой мощи|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Tűzerőt| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Mocy|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusFanSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tengu's Fan",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "天狗的扇子",
+        "zh-Hant": "天狗的扇子",
+        "ja": "天狗の羽団扇",
+        "ko": "텐구의 부채",
+        "es": "Abanico tengu",
+        "fr": "Éventail de Tengu",
+        "de": "Tengu-Fächer",
+        "uk": "Віяло Тенґу",
+        "ru": "Веер тэнгу",
+        "hu": "Tengu Legyezője",
+        "pl": "Wachlarz Tengu",
+        "vi": "Quạt lông của Thiên Cẩu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusFanSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Graze|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}层|闪避|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得 {Value1} 層|閃避|。",
+        "ja": "戦闘開始時、{OwnerName}は|グレイズ|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |그레이즈| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Evasión|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Esquive|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Ausweichen|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Маневру|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Уворота|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Kitérést| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Uniku|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusCameraSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tengu's Camera",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "天狗的相机",
+        "zh-Hant": "天狗的相機",
+        "ja": "天狗のカメラ",
+        "ko": "텐구의 카메라",
+        "es": "Cámara tengu",
+        "fr": "Appareil Photo de Tengu",
+        "de": "Tengu-Kamera",
+        "uk": "Камера Тенґу",
+        "ru": "Камера тэнгу",
+        "hu": "Tengu Kamerája",
+        "pl": "Aparat Tengu",
+        "vi": "Máy ảnh của Thiên Cẩu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TengusCameraSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} applies {Value1} |Lock On|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}施加{Value1}层|锁定|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}施加{Value1}層|鎖定|。",
+        "ja": "戦闘開始時、{OwnerName}は|ロックオン|を{Value1}与える。",
+        "ko": "전투 시작 시 {OwnerName}가 |록온|을 {Value1} 부여합니다.",
+        "es": "Al inicio del combate, {OwnerName} aplica {Value1} de |Marcado|.",
+        "fr": "Au début du combat, {OwnerName} applique {Value1} de |Verrouillé|.",
+        "de": "Zu Kampfbeginn fügt {OwnerName} {Value1} |Anvisieren| zu.",
+        "uk": "На початку бою {OwnerName} накладає {Value1} |Цілі|.",
+        "ru": "В начале боя {OwnerName} накладывает {Value1} |Захвата|.",
+        "hu": "A harc elején {OwnerName} {Value1} |Rögzítést| alkalmaz.",
+        "pl": "Na początku walki postać {OwnerName} nakłada {Value1} |Namiaru|.",
+        "vi": "Khi bắt đầu trận, {OwnerName} gây {Value1} |Bị Nhắm Tới|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "GrapeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Grape",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "葡萄",
+        "zh-Hant": "葡萄",
+        "ja": "ぶどう",
+        "ko": "포도",
+        "es": "Uva",
+        "fr": "Raisins",
+        "de": "Trauben",
+        "uk": "Виноград",
+        "ru": "Виноград",
+        "hu": "Szőlő",
+        "pl": "Winogrona",
+        "vi": "Quả nho"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "GrapeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, {OwnerName} gains {Value1} maximum life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "获得时，{OwnerName}的最大生命值提高{Value1}点。",
+        "zh-Hant": "獲得時，{OwnerName}的最大生命值提高{Value1}點。",
+        "ja": "入手時、{OwnerName}の最大ライフが{Value1}増加する。",
+        "ko": "획득 시 {OwnerName}의 최대 체력이 {Value1} 증가합니다.",
+        "es": "Al obtenerlo, la vida máxima de {OwnerName} aumenta en {Value1}.",
+        "fr": "À l’obtention, le maximum de vie de {OwnerName} augmente de {Value1}.",
+        "de": "Beim Erhalt steigen die maximalen Lebenspunkte von {OwnerName} um {Value1}.",
+        "uk": "Під час отримання максимальне здоров’я персонажа {OwnerName} збільшується на {Value1}.",
+        "ru": "При получении максимальное здоровье персонажа {OwnerName} увеличивается на {Value1}.",
+        "hu": "Megszerzésekor {OwnerName} maximális életereje {Value1} ponttal nő.",
+        "pl": "Po zdobyciu maksymalne życie postaci {OwnerName} wzrasta o {Value1}.",
+        "vi": "Khi nhận, sinh lực tối đa của {OwnerName} tăng {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "KarakasaSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Karakasa",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "唐伞",
+        "zh-Hant": "唐傘",
+        "ja": "唐傘",
+        "ko": "카라카사",
+        "es": "Karakasa",
+        "fr": "Karakasa",
+        "de": "Karakasa",
+        "uk": "Каракаса",
+        "ru": "Каракаса",
+        "hu": "Karakasa",
+        "pl": "Karakasa",
+        "vi": "Đường tán"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "KarakasaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Block|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|格挡|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|格擋|。",
+        "ja": "戦闘開始時、{OwnerName}は|ブロック|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |방어| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Bloqueo|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Bouclier|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Block|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Блоку|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Защиты|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Blokkolást| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Bloku|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "CrowTengusWingSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crow Tengu's Wing",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "鸦天狗的羽翼",
+        "zh-Hant": "鴉天狗的羽翼",
+        "ja": "鴉天狗の羽根",
+        "ko": "가라스텐구의 깃털",
+        "es": "Alas de cuervo tengu",
+        "fr": "Plume de Tengu",
+        "de": "Schwingen des Krähen-Tengu",
+        "uk": "Перо Ворони Тенґу",
+        "ru": "Перья с крыла тэнгу",
+        "hu": "Varjú Tengu Szárnya",
+        "pl": "Skrzydła Wroniej Tengu",
+        "vi": "Đôi cánh của Thiên Cẩu Quạ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "CrowTengusWingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Graze|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}层|闪避|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得 {Value1} 層|閃避|。",
+        "ja": "戦闘開始時、{OwnerName}は|グレイズ|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |그레이즈| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Evasión|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Esquive|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Ausweichen|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Маневру|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Уворота|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Kitérést| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Uniku|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SecretCloakSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Secret Cloak",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "神秘的披风",
+        "zh-Hant": "神秘的披風",
+        "ja": "ひみつのマント",
+        "ko": "신비로운 망토",
+        "es": "Capa misteriosa",
+        "fr": "Cape Mystérieuse",
+        "de": "Geheimer Umhang",
+        "uk": "Таємничий Плащ",
+        "ru": "Таинственный плащ",
+        "hu": "Titkos Lepel",
+        "pl": "Płachta Sekretów",
+        "vi": "Áo choàng bí ẩn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SecretCloakSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, {OwnerName} gains {Value1} block for each card in {PlayerName}'s hand.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{PlayerName}的回合开始时，其每有一张手牌，{OwnerName}获得{Value1}点格挡。",
+        "zh-Hant": "{PlayerName}的回合開始時，其每有一張手牌，{OwnerName}獲得{Value1}點格擋。",
+        "ja": "{PlayerName}のターン開始時、{OwnerName}はその手札1枚につきブロックを{Value1}得る。",
+        "ko": "{PlayerName}의 턴 시작 시, {PlayerName}의 손에 있는 카드 한 장마다 {OwnerName}가 방어를 {Value1} 얻습니다.",
+        "es": "Al inicio del turno de {PlayerName}, {OwnerName} gana {Value1} de Bloqueo por cada carta que tenga {PlayerName} en la mano.",
+        "fr": "Au début du tour de {PlayerName}, {OwnerName} gagne {Value1} en Bouclier pour chaque carte dans la main de {PlayerName}.",
+        "de": "Zu Beginn des Zugs von {PlayerName} erhält {OwnerName} {Value1} Block für jede Karte auf der Hand von {PlayerName}.",
+        "uk": "На початку ходу персонажа {PlayerName} персонаж {OwnerName} отримує {Value1} Блоку за кожну карту в руці персонажа {PlayerName}.",
+        "ru": "В начале хода персонажа {PlayerName} персонаж {OwnerName} получает {Value1} Защиты за каждую карту в руке персонажа {PlayerName}.",
+        "hu": "{PlayerName} fordulójának kezdetén {OwnerName} {Value1} Blokkolást kap minden lap után {PlayerName} kezében.",
+        "pl": "Na początku tury postaci {PlayerName} postać {OwnerName} zyskuje {Value1} Bloku za każdą kartę w ręce postaci {PlayerName}.",
+        "vi": "Khi lượt của {PlayerName} bắt đầu, {OwnerName} nhận {Value1} Khiên cho mỗi lá trên tay {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TNTSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "TNT",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "TNT炸药",
+        "zh-Hant": "TNT炸藥",
+        "ja": "TNT爆弾",
+        "ko": "TNT",
+        "es": "TNT",
+        "fr": "TNT",
+        "de": "TNT",
+        "uk": "Тротил",
+        "ru": "Динамит",
+        "hu": "TNT",
+        "pl": "TNT",
+        "vi": "Thuốc nổ TNT"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TNTSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} deals {Value2} damage.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "在{OwnerName}的第{Value1}个回合结束时，造成{Value2}点伤害。",
+        "zh-Hant": "在{OwnerName}的第{Value1}個回合結束時，造成{Value2}點傷害。",
+        "ja": "{OwnerName}の{Value1}ターン目の終了時、{Value2}ダメージを与える。",
+        "ko": "{OwnerName}의 {Value1}번째 턴이 끝날 때 피해를 {Value2} 줍니다.",
+        "es": "Al final de su {Value1}.º turno, {OwnerName} inflige {Value2} de daño.",
+        "fr": "À la fin du {Value1:ordinal one='%ᵉʳ' other='%ᵉ'} tour de {OwnerName}, ce personnage inflige {Value2} dégâts.",
+        "de": "Am Ende des {Value1}. Zugs von {OwnerName} verursacht die Einheit {Value2} Schaden.",
+        "uk": "Наприкінці {Value1}-го ходу персонажа {OwnerName} цей персонаж завдає {Value2} шкоди.",
+        "ru": "В конце {Value1}-го хода персонажа {OwnerName} этот персонаж наносит {Value2} урона.",
+        "hu": "{OwnerName} {Value1}. fordulójának végén {Value2} sebzést okoz.",
+        "pl": "Na koniec {Value1}. tury postaci {OwnerName} ta postać zadaje {Value2:plural one='% obrażenie' few='% obrażenia' many='% obrażeń' other='% obrażeń'}.",
+        "vi": "Khi lượt thứ {Value1} của {OwnerName} kết thúc, nhân vật đó gây {Value2} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "NimbleFabricSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Nimble Fabric",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "闪避布",
+        "zh-Hant": "閃避布",
+        "ja": "ひらり布",
+        "ko": "펄럭이는 천",
+        "es": "Tela sagaz",
+        "fr": "Tissu Agile",
+        "de": "Beweglicher Stoff",
+        "uk": "Спритне Полотно",
+        "ru": "Лёгкая ткань",
+        "hu": "Kecses Szövet",
+        "pl": "Płótno Zwinności",
+        "vi": "Tấm vải khéo léo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "NimbleFabricSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} gains {Value2} |Graze|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "在{OwnerName}的第{Value1}个回合结束时，获得{Value2}层|闪避|。",
+        "zh-Hant": "在{OwnerName}的第{Value1}個回合結束時，獲得{Value2}層|閃避|。",
+        "ja": "{OwnerName}の{Value1}ターン目の終了時、|グレイズ|を{Value2}得る。",
+        "ko": "{OwnerName}의 {Value1}번째 턴이 끝날 때 |그레이즈|를 {Value2} 얻습니다.",
+        "es": "Al final de su {Value1}.º turno, {OwnerName} gana {Value2} de |Evasión|.",
+        "fr": "À la fin du {Value1:ordinal one='%ᵉʳ' other='%ᵉ'} tour de {OwnerName}, ce personnage gagne {Value2} en |Esquive|.",
+        "de": "Am Ende des {Value1}. Zugs von {OwnerName} erhält die Einheit {Value2} |Ausweichen|.",
+        "uk": "Наприкінці {Value1}-го ходу персонажа {OwnerName} цей персонаж отримує {Value2} |Маневру|.",
+        "ru": "В конце {Value1}-го хода персонажа {OwnerName} этот персонаж получает {Value2} |Уворота|.",
+        "hu": "{OwnerName} {Value1}. fordulójának végén {Value2} |Kitérést| kap.",
+        "pl": "Na koniec {Value1}. tury postaci {OwnerName} ta postać zyskuje {Value2} |Uniku|.",
+        "vi": "Khi lượt thứ {Value1} của {OwnerName} kết thúc, nhân vật đó nhận {Value2} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ParasolSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Parasol",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "遮阳伞",
+        "zh-Hant": "遮陽傘",
+        "ja": "日傘",
+        "ko": "파라솔",
+        "es": "Parasol",
+        "fr": "Parasol",
+        "de": "Regenschirm",
+        "uk": "Зонтик",
+        "ru": "Зонт",
+        "hu": "Napernyő",
+        "pl": "Parasol",
+        "vi": "Dù che nắng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ParasolSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} gains {Value2} |Block| and {Value3} |Temporary Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "在{OwnerName}的第{Value1}个回合结束时，获得{Value2}点|格挡|和{Value3}点|暂得火力|。",
+        "zh-Hant": "在{OwnerName}的第{Value1}個回合結束時，獲得{Value2}點|格擋|和{Value3}點|暫得火力|。",
+        "ja": "{OwnerName}の{Value1}ターン目の終了時、|ブロック|を{Value2}、|臨時火力|を{Value3}得る。",
+        "ko": "{OwnerName}의 {Value1}번째 턴이 끝날 때 |방어|를 {Value2}, |일시 화력|을 {Value3} 얻습니다.",
+        "es": "Al final de su {Value1}.º turno, {OwnerName} gana {Value2} de |Bloqueo| y {Value3} de |Poder temporal|.",
+        "fr": "À la fin du {Value1:ordinal one='%ᵉʳ' other='%ᵉ'} tour de {OwnerName}, ce personnage gagne {Value2} en |Bouclier| et {Value3} en |Puissance Temporaire|.",
+        "de": "Am Ende des {Value1}. Zugs von {OwnerName} erhält die Einheit {Value2} |Block| und {Value3} |Temporäre Feuerkraft|.",
+        "uk": "Наприкінці {Value1}-го ходу персонажа {OwnerName} цей персонаж отримує {Value2} |Блоку| й {Value3} |Тимчасової Сили|.",
+        "ru": "В конце {Value1}-го хода персонажа {OwnerName} этот персонаж получает {Value2} |Защиты| и {Value3} |Временной Огневой мощи|.",
+        "hu": "{OwnerName} {Value1}. fordulójának végén {Value2} |Blokkolást| és {Value3} |Ideiglenes Tűzerőt| kap.",
+        "pl": "Na koniec {Value1}. tury postaci {OwnerName} ta postać zyskuje {Value2} |Bloku| i {Value3} |Tymczasowej Mocy|.",
+        "vi": "Khi lượt thứ {Value1} của {OwnerName} kết thúc, nhân vật đó nhận {Value2} |Khiên| và {Value3} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "AppleSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Apple",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "苹果",
+        "zh-Hant": "蘋果",
+        "ja": "りんご",
+        "ko": "사과",
+        "es": "Manzana",
+        "fr": "Pomme",
+        "de": "Apfel",
+        "uk": "Ябко",
+        "ru": "Яблоко",
+        "hu": "Alma",
+        "pl": "Jabłko",
+        "vi": "Quả táo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "AppleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, {OwnerName} gains {Value1} maximum life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "获得时，{OwnerName}的最大生命值提高{Value1}点。",
+        "zh-Hant": "獲得時，{OwnerName}的最大生命值提高{Value1}點。",
+        "ja": "入手時、{OwnerName}の最大ライフが{Value1}増加する。",
+        "ko": "획득 시 {OwnerName}의 최대 체력이 {Value1} 증가합니다.",
+        "es": "Al obtenerlo, la vida máxima de {OwnerName} aumenta en {Value1}.",
+        "fr": "À l’obtention, le maximum de vie de {OwnerName} augmente de {Value1}.",
+        "de": "Beim Erhalt steigen die maximalen Lebenspunkte von {OwnerName} um {Value1}.",
+        "uk": "Під час отримання максимальне здоров’я персонажа {OwnerName} збільшується на {Value1}.",
+        "ru": "При получении максимальное здоровье персонажа {OwnerName} увеличивается на {Value1}.",
+        "hu": "Megszerzésekor {OwnerName} maximális életereje {Value1} ponttal nő.",
+        "pl": "Po zdobyciu maksymalne życie postaci {OwnerName} wzrasta o {Value1}.",
+        "vi": "Khi nhận, sinh lực tối đa của {OwnerName} tăng {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "MaskOfHopeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mask of Hope",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "希望面具",
+        "zh-Hant": "希望面具",
+        "ja": "希望の面",
+        "ko": "희망의 가면",
+        "es": "Máscara de la esperanza",
+        "fr": "Masque d'Espoir",
+        "de": "Maske der Hoffnung",
+        "uk": "Маска Надії",
+        "ru": "Маска Надежды",
+        "hu": "Remény Maszkja",
+        "pl": "Maska Nadziei",
+        "vi": "Mặt nạ của Hi Vọng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "MaskOfHopeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays {Value1} attack card{Value1:plural one='' other='s'} in a turn, {PlayerName} loses {Value2} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}在一个回合中打出{Value1}张攻击牌，{PlayerName}失去{Value2}<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "每當{PlayerName}在一個回合中打出{Value1}張攻擊牌，{PlayerName}失去{Value2}<sprite=\"Point\" name=\"Power\">。",
+        "ja": "{PlayerName}が同じターンに攻撃カードを{Value1}枚使用するたび、{PlayerName}は{Value2}<sprite=\"Point\" name=\"Power\">を失う。",
+        "ko": "{PlayerName}가 한 턴에 공격 카드를 {Value1}장 사용할 때마다 {PlayerName}가 {Value2} <sprite=\"Point\" name=\"Power\">를 잃습니다.",
+        "es": "Cada vez que {PlayerName} juegue {Value1:plural one='% carta' other='% cartas'} de ataque en un turno, {PlayerName} pierde {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "fr": "Chaque fois que {PlayerName} joue {Value1:plural one='% carte' other='% cartes'} d’attaque au cours d’un tour, {PlayerName} perd {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "de": "Immer wenn {PlayerName} in einem Zug {Value1:plural one='% Angriffskarte' other='% Angriffskarten'} spielt, verliert {PlayerName} {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "uk": "Щоразу, коли {PlayerName} за хід розігрує {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} атаки, {PlayerName} втрачає {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает за ход {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} атаки, {PlayerName} теряет {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "hu": "Valahányszor {PlayerName} egy forduló alatt kijátszik {Value1} támadókártyát, {PlayerName} veszít {Value2} <sprite=\"Point\" name=\"Power\"> értéket.",
+        "pl": "Gdy postać {PlayerName} zagra w jednej turze {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} ataku, postać {PlayerName} traci {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "vi": "Mỗi khi {PlayerName} chơi đủ {Value1} lá Tấn Công trong một lượt, {PlayerName} mất {Value2} <sprite=\"Point\" name=\"Power\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HyottokoMaskSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hyottoko Mask",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "火男面具",
+        "zh-Hant": "火男面具",
+        "ja": "ひょっとこ",
+        "ko": "횻토코 가면",
+        "es": "Máscara de hyottoko",
+        "fr": "Masque Hyottoko",
+        "de": "Hyottoko-Maske",
+        "uk": "Маска Хьоттоко",
+        "ru": "Маска Хёттоко",
+        "hu": "Hyottoko Maszk",
+        "pl": "Maska Hyottoko",
+        "vi": "Mặt nạ Hỏa Nam"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HyottokoMaskSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays {Value1} attack card{Value1:plural one='' other='s'} in a turn, {OwnerName} gains {Value2} |Block|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}在一个回合中打出{Value1}张攻击牌，{OwnerName}获得{Value2}点|格挡|。",
+        "zh-Hant": "每當{PlayerName}在一個回合中打出{Value1}張攻擊牌，{OwnerName}獲得{Value2}點|格擋|。",
+        "ja": "{PlayerName}が同じターンに攻撃カードを{Value1}枚使用するたび、{OwnerName}は|ブロック|を{Value2}得る。",
+        "ko": "{PlayerName}가 한 턴에 공격 카드를 {Value1}장 사용할 때마다 {OwnerName}에게 |방어| 효과가 {Value2} 부여됩니다.",
+        "es": "Cada vez que {PlayerName} juegue {Value1:plural one='% carta' other='% cartas'} de ataque en un turno, {OwnerName} gana {Value2} de |Bloqueo|.",
+        "fr": "Chaque fois que {PlayerName} joue {Value1:plural one='% carte' other='% cartes'} d’attaque au cours d’un tour, {OwnerName} gagne {Value2} en |Bouclier|.",
+        "de": "Immer wenn {PlayerName} in einem Zug {Value1:plural one='% Angriffskarte' other='% Angriffskarten'} spielt, erhält {OwnerName} {Value2} |Block|.",
+        "uk": "Щоразу, коли {PlayerName} за хід розігрує {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} атаки, {OwnerName} отримує {Value2} |Блоку|.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает за ход {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} атаки, {OwnerName} получает {Value2} |Защиты|.",
+        "hu": "Valahányszor {PlayerName} egy forduló alatt kijátszik {Value1} támadókártyát, {OwnerName} {Value2} |Blokkolást| kap.",
+        "pl": "Gdy postać {PlayerName} zagra w jednej turze {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} ataku, postać {OwnerName} zyskuje {Value2} |Bloku|.",
+        "vi": "Mỗi khi {PlayerName} chơi đủ {Value1} lá Tấn Công trong một lượt, {OwnerName} nhận {Value2} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "FoxMaskSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fox Mask",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "狐狸面具",
+        "zh-Hant": "狐狸面具",
+        "ja": "狐のお面",
+        "ko": "요호 가면",
+        "es": "Máscara de zorro",
+        "fr": "Masque de Renard",
+        "de": "Fuchsmaske",
+        "uk": "Лисяча Маска",
+        "ru": "Маска Лисы",
+        "hu": "Róka Maszk",
+        "pl": "Maska Lisa",
+        "vi": "Mặt nạ Hồ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "FoxMaskSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays {Value1} attack card{Value1:plural one='' other='s'} in a turn, {OwnerName} gains {Value2} |Spirit|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}在一个回合中打出{Value1}张攻击牌，{OwnerName}获得{Value2}点|灵力|。",
+        "zh-Hant": "每當{PlayerName}在一個回合中打出{Value1}張攻擊牌，{OwnerName}獲得{Value2}點|靈力|。",
+        "ja": "{PlayerName}が同じターンに攻撃カードを{Value1}枚使用するたび、{OwnerName}は|霊力|を{Value2}得る。",
+        "ko": "{PlayerName}가 한 턴에 공격 카드를 {Value1}장 사용할 때마다 {OwnerName}에게 |영력| 효과가 {Value2} 부여됩니다.",
+        "es": "Cada vez que {PlayerName} juegue {Value1:plural one='% carta' other='% cartas'} de ataque en un turno, {OwnerName} gana {Value2} de |Espíritu|.",
+        "fr": "Chaque fois que {PlayerName} joue {Value1:plural one='% carte' other='% cartes'} d’attaque au cours d’un tour, {OwnerName} gagne {Value2} en |Esprit|.",
+        "de": "Immer wenn {PlayerName} in einem Zug {Value1:plural one='% Angriffskarte' other='% Angriffskarten'} spielt, erhält {OwnerName} {Value2} |Geist|.",
+        "uk": "Щоразу, коли {PlayerName} за хід розігрує {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} атаки, {OwnerName} отримує {Value2} |Духу|.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает за ход {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} атаки, {OwnerName} получает {Value2} |Духовности|.",
+        "hu": "Valahányszor {PlayerName} egy forduló alatt kijátszik {Value1} támadókártyát, {OwnerName} {Value2} |Lelket| kap.",
+        "pl": "Gdy postać {PlayerName} zagra w jednej turze {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} ataku, postać {OwnerName} zyskuje {Value2} |Uduchowienia|.",
+        "vi": "Mỗi khi {PlayerName} chơi đủ {Value1} lá Tấn Công trong một lượt, {OwnerName} nhận {Value2} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HannyaMaskSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hannya Mask",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "般若面具",
+        "zh-Hant": "般若面具",
+        "ja": "般若のお面",
+        "ko": "한냐 가면",
+        "es": "Máscara de hannya",
+        "fr": "Masque Hannya",
+        "de": "Hannya-Maske",
+        "uk": "Маска Хання",
+        "ru": "Маска Хання",
+        "hu": "Hannya Maszk",
+        "pl": "Maska Hannyi",
+        "vi": "Mặt nạ Bàn Nhược"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HannyaMaskSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays {Value1} attack card{Value1:plural one='' other='s'} in a turn, {OwnerName} gains {Value2} |Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}在一个回合中打出{Value1}张攻击牌，{OwnerName}获得{Value2}点|火力|。",
+        "zh-Hant": "每當{PlayerName}在一個回合中打出{Value1}張攻擊牌，{OwnerName}獲得{Value2}點|火力|。",
+        "ja": "{PlayerName}が同じターンに攻撃カードを{Value1}枚使用するたび、{OwnerName}は|火力|を{Value2}得る。",
+        "ko": "{PlayerName}가 한 턴에 공격 카드를 {Value1}장 사용할 때마다 {OwnerName}에게 |화력| 효과가 {Value2} 부여됩니다.",
+        "es": "Cada vez que {PlayerName} juegue {Value1:plural one='% carta' other='% cartas'} de ataque en un turno, {OwnerName} gana {Value2} de |Poder|.",
+        "fr": "Chaque fois que {PlayerName} joue {Value1:plural one='% carte' other='% cartes'} d’attaque au cours d’un tour, {OwnerName} gagne {Value2} en |Puissance|.",
+        "de": "Immer wenn {PlayerName} in einem Zug {Value1:plural one='% Angriffskarte' other='% Angriffskarten'} spielt, erhält {OwnerName} {Value2} |Feuerkraft|.",
+        "uk": "Щоразу, коли {PlayerName} за хід розігрує {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} атаки, {OwnerName} отримує {Value2} |Сили|.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает за ход {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} атаки, {OwnerName} получает {Value2} |Огневой мощи|.",
+        "hu": "Valahányszor {PlayerName} egy forduló alatt kijátszik {Value1} támadókártyát, {OwnerName} {Value2} |Tűzerőt| kap.",
+        "pl": "Gdy postać {PlayerName} zagra w jednej turze {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} ataku, postać {OwnerName} zyskuje {Value2} |Mocy|.",
+        "vi": "Mỗi khi {PlayerName} chơi đủ {Value1} lá Tấn Công trong một lượt, {OwnerName} nhận {Value2} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HeavyBassDrumSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Heavy Bass Drum",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "低音的雷鼓",
+        "zh-Hant": "低音的雷鼓",
+        "ja": "重低音バスドラム",
+        "ko": "저음역 드럼",
+        "es": "Tambor de bajo pesado",
+        "fr": "Grosse Caisse Lourde",
+        "de": "Große Trommel",
+        "uk": "Важкі Басові Барабани",
+        "ru": "Барабан тайко",
+        "hu": "Nagy Lábdob",
+        "pl": "Ciężki Bęben Basowy",
+        "vi": "Trống Bass Nặng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HeavyBassDrumSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays a card that has the same color as the last card played this turn, {OwnerName} gains {Value1} |Temporary Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "当{PlayerName}打出的牌与本回合上一张打出的牌颜色相同时，{OwnerName}获得{Value1}点|暂得火力|。",
+        "zh-Hant": "當{PlayerName}打出的牌與本回合上一張打出的牌顏色相同時，{OwnerName}獲得{Value1}點|暫得火力|。",
+        "ja": "{PlayerName}がこのターンに直前に使用されたカードと同じ色のカードを使用するたび、{OwnerName}は|臨時火力|を{Value1}得る。",
+        "ko": "{PlayerName}가 이번 턴에 마지막으로 사용된 카드와 같은 색의 카드를 사용할 때마다 {OwnerName}에게 |일시 화력| 효과가 {Value1} 부여됩니다.",
+        "es": "Cada vez que {PlayerName} juegue una carta del mismo color que la última carta jugada este turno, {OwnerName} gana {Value1} de |Poder temporal|.",
+        "fr": "Chaque fois que {PlayerName} joue une carte de la même couleur que la dernière carte jouée ce tour-ci, {OwnerName} gagne {Value1} en |Puissance Temporaire|.",
+        "de": "Immer wenn {PlayerName} eine Karte derselben Farbe wie die zuletzt in diesem Zug gespielte Karte spielt, erhält {OwnerName} {Value1} |Temporäre Feuerkraft|.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту того ж кольору, що й остання карта цього ходу, {OwnerName} отримує {Value1} |Тимчасової Сили|.",
+        "ru": "Когда {PlayerName} разыгрывает карту того же цвета, что и последняя карта, разыгранная в этом ходу, {OwnerName} получает {Value1} |Временной Огневой мощи|.",
+        "hu": "Valahányszor {PlayerName} az ebben a fordulóban legutóbb kijátszott lappal egyező színű lapot játszik ki, {OwnerName} {Value1} |Ideiglenes Tűzerőt| kap.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagra kartę w tym samym kolorze co ostatnia karta zagrana w tej turze, postać {OwnerName} zyskuje {Value1} |Tymczasowej Mocy|.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá bài cùng màu với lá vừa chơi trong lượt này, {OwnerName} nhận {Value1} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SwallowsCowrieShellSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Swallow's Cowrie Shell",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "燕的子安贝",
+        "zh-Hant": "燕的子安貝",
+        "ja": "燕の子安貝",
+        "ko": "제비의 자안패",
+        "es": "Concha cauri de la golondrina",
+        "fr": "Cauri d'Hirondelle",
+        "de": "Schale des Schwalbenkauri",
+        "uk": "Ластівчина Мушля",
+        "ru": "Раковина каури ласточки",
+        "hu": "Sirály Porceláncsiga-Háza",
+        "pl": "Muszelka Kauri Jaskółki",
+        "vi": "Ốc Xà Cừ của Chim Yến"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SwallowsCowrieShellSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, {OwnerName} gains {Value1} life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合结束时，{OwnerName}回复{Value1}点生命。",
+        "zh-Hant": "{OwnerName}的回合結束時，{OwnerName}回復{Value1}點生命。",
+        "ja": "自身のターン終了時、{OwnerName}はライフを{Value1}回復する。",
+        "ko": "자신의 턴 종료 시 {OwnerName}의 체력이 {Value1} 회복됩니다.",
+        "es": "Al final de su turno, {OwnerName} recupera {Value1} de vida.",
+        "fr": "À la fin de son tour, {OwnerName} récupère {Value1} points de vie.",
+        "de": "Am Ende des eigenen Zugs heilt {OwnerName} {Value1} Lebenspunkte.",
+        "uk": "Наприкінці свого ходу {OwnerName} відновлює {Value1} здоров’я.",
+        "ru": "В конце своего хода {OwnerName} восстанавливает {Value1} здоровья.",
+        "hu": "A saját fordulója végén {OwnerName} {Value1} életerőt gyógyul.",
+        "pl": "Na koniec swojej tury postać {OwnerName} odzyskuje {Value1} życia.",
+        "vi": "Khi kết thúc lượt của mình, {OwnerName} hồi {Value1} sinh lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "RobeOfFireRatSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Robe of Fire Rat",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "火鼠的皮衣",
+        "zh-Hant": "火鼠的皮衣",
+        "ja": "火鼠の皮衣",
+        "ko": "불쥐의 가죽옷",
+        "es": "Túnica de la rata de fuego",
+        "fr": "Robe du Rat de Feu",
+        "de": "Robe der Feuerratte",
+        "uk": "Мантія Вогняного Щура",
+        "ru": "Платье из шерсти огненной мыши",
+        "hu": "Tűzpatkány Leple",
+        "pl": "Szata z Ognistego Szczura",
+        "vi": "Áo Choàng Lông của Chuột Lửa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "RobeOfFireRatSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Barrier| and {Value2} |Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|护盾|和{Value2}点|火力|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|護盾|和{Value2}點|火力|。",
+        "ja": "戦闘開始時、{OwnerName}は|バリア|を{Value1}、|火力|を{Value2}得る。",
+        "ko": "전투 시작 시 {OwnerName}가 |보호막|을 {Value1}, |화력|을 {Value2} 얻습니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Barrera| y {Value2} de |Poder|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Barrière| et {Value2} en |Puissance|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} |Barriere| und {Value2} |Feuerkraft|.",
+        "uk": "На початку бою {OwnerName} отримує {Value1} |Бар’єру| та {Value2} |Сили|.",
+        "ru": "В начале боя {OwnerName} получает {Value1} |Барьера| и {Value2} |Огневой мощи|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Gátat| és {Value2} |Tűzerőt| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Bariery| i {Value2} |Mocy|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Hộ Giáp| và {Value2} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BuddhasStoneBowlSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Buddha's Stone Bowl",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "佛御石之钵",
+        "zh-Hant": "佛御石之缽",
+        "ja": "仏の御石の鉢",
+        "ko": "부처의 석발",
+        "es": "Cuenco de piedra de Buda",
+        "fr": "Bol en Pierre de Bouddha",
+        "de": "Buddhas Steinschüssel",
+        "uk": "Кам'яна Чаша Будди",
+        "ru": "Каменная чаша Будды",
+        "hu": "Buddha Kőtálja",
+        "pl": "Kamienna Miska Buddy",
+        "vi": "Bát Đá Khất Thực của Phật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BuddhasStoneBowlSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Defensive actions are cast twice.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "防御行动会执行两次。",
+        "zh-Hant": "防禦行動會執行兩次。",
+        "ja": "防御行動が2回行われる。",
+        "ko": "방어 행동이 두 번 실행됩니다.",
+        "es": "Las acciones defensivas se ejecutan dos veces.",
+        "fr": "Les actions défensives sont effectuées deux fois.",
+        "de": "Defensivaktionen werden zweimal ausgeführt.",
+        "uk": "Захисні дії виконуються двічі.",
+        "ru": "Защитные действия выполняются дважды.",
+        "hu": "A védekező akciók kétszer hajtódnak végre.",
+        "pl": "Akcje obronne są wykonywane dwukrotnie.",
+        "vi": "Hành động phòng thủ được thực hiện hai lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BloodthirstyYinYangOrbSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bloodthirsty Yin-Yang Orb",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "渴望鲜血的阴阳玉",
+        "zh-Hant": "渴望鮮血的陰陽玉",
+        "ja": "血に飢えた陰陽玉",
+        "ko": "피에 굶주린 음양옥",
+        "es": "Orbe yin-yang sanguinario",
+        "fr": "Orbe Yin-Yang Sanguinaire",
+        "de": "Blutrünstige Yin-Yang-Kugel",
+        "uk": "Кривава Сфера Їнь-Ян",
+        "ru": "Кровожадная сфера Инь-Ян",
+        "hu": "Vérszomjas Jin-Jang Gömb",
+        "pl": "Krwiożercza Kula Yin-Yang",
+        "vi": "Khối cầu Âm Dương khát máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BloodthirstyYinYangOrbSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time unblocked damage is dealt by {OwnerName} each turn, {OwnerName} gains {Value1} |Firepower| and {Value2} life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每回合{OwnerName}首次造成未被格挡的伤害时，获得{Value1}点|火力|并回复{Value2}点生命。",
+        "zh-Hant": "每回合{OwnerName}首次造成未被格擋的傷害時，獲得{Value1}點|火力|並回復{Value2}點生命。",
+        "ja": "各ターン、{OwnerName}が初めてブロックされなかったダメージを与えた時、|火力|を{Value1}得てライフを{Value2}回復する。",
+        "ko": "매 턴 {OwnerName}가 처음으로 막히지 않은 피해를 주면 |화력|을 {Value1} 얻고 체력을 {Value2} 회복합니다.",
+        "es": "La primera vez en cada turno que {OwnerName} inflige daño sin bloquear, gana {Value1} de |Poder| y recupera {Value2} de vida.",
+        "fr": "La première fois de chaque tour que {OwnerName} inflige des dégâts non bloqués, ce personnage gagne {Value1} en |Puissance| et récupère {Value2} points de vie.",
+        "de": "Wenn {OwnerName} in einem Zug erstmals ungeblockten Schaden verursacht, erhält die Einheit {Value1} |Feuerkraft| und heilt {Value2} Lebenspunkte.",
+        "uk": "Коли {OwnerName} уперше за хід завдає незаблокованої шкоди, цей персонаж отримує {Value1} |Сили| та відновлює {Value2} здоров’я.",
+        "ru": "Когда {OwnerName} впервые за ход наносит незаблокированный урон, этот персонаж получает {Value1} |Огневой мощи| и восстанавливает {Value2} здоровья.",
+        "hu": "Amikor {OwnerName} egy fordulóban először okoz blokkolatlan sebzést, {Value1} |Tűzerőt| kap, és {Value2} életerőt gyógyul.",
+        "pl": "Gdy postać {OwnerName} po raz pierwszy w danej turze zada niezablokowane obrażenia, zyskuje {Value1} |Mocy| i odzyskuje {Value2} życia.",
+        "vi": "Lần đầu mỗi lượt {OwnerName} gây sát thương không bị chặn, nhận {Value1} |Hỏa Lực| và hồi {Value2} sinh lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HakureiPurificationRodSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hakurei Purification Rod",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "博丽御币",
+        "zh-Hant": "博麗御幣",
+        "ja": "お祓い棒",
+        "ko": "하쿠레이 고헤이",
+        "es": "Vara de purificación Hakurei",
+        "fr": "Bâton de Purification Hakurei",
+        "de": "Hakurei-Gohei",
+        "uk": "Патериця Очищення Хакурей",
+        "ru": "Жезл очищения Хакурэй",
+        "hu": "Hakurei Tisztítópálca",
+        "pl": "Gohei Hakurei",
+        "vi": "Gậy trừ tà Bác Lệ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HakureiPurificationRodSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If there's any unspent mana at the end of the Player's turn, {OwnerName} gains {Value1} |Barrier|.\nAt the start of combat, {OwnerName} gains {Value2} |Barrier|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "玩家回合结束时，若有未消耗的法力，{OwnerName}获得{Value1}点|护盾|。\n战斗开始时，{OwnerName}获得{Value2}点|护盾|。",
+        "zh-Hant": "玩家回合結束時，若有未消耗的法力，{OwnerName}獲得{Value1}點|護盾|。\n戰鬥開始時，{OwnerName}獲得{Value2}點|護盾|。",
+        "ja": "プレイヤーのターン終了時にマナが余っていれば、{OwnerName}は|バリア|を{Value1}得る。\n戦闘開始時、{OwnerName}は|バリア|を{Value2}得る。",
+        "ko": "플레이어의 턴 종료 시 쓰지 않은 마나가 남아 있다면 {OwnerName}에게 |보호막| 효과가 {Value1} 부여됩니다.\n전투 시작 시 {OwnerName}에게 |보호막| 효과가 {Value2} 부여됩니다.",
+        "es": "Si queda maná sin gastar al final del turno del jugador, {OwnerName} gana {Value1} de |Barrera|.\nAl inicio del combate, {OwnerName} gana {Value2} de |Barrera|.",
+        "fr": "S’il reste du mana à la fin du tour du joueur, {OwnerName} gagne {Value1} en |Barrière|.\nAu début du combat, {OwnerName} gagne {Value2} en |Barrière|.",
+        "de": "Wenn am Ende des Spielerzugs noch Mana übrig ist, erhält {OwnerName} {Value1} |Barriere|.\nZu Kampfbeginn erhält {OwnerName} {Value2} |Barriere|.",
+        "uk": "Якщо наприкінці ходу гравця залишиться невитрачена мана, {OwnerName} отримує {Value1} |Бар’єру|.\nНа початку бою {OwnerName} отримує {Value2} |Бар’єру|.",
+        "ru": "Если в конце хода игрока осталась неизрасходованная мана, {OwnerName} получает {Value1} |Барьера|.\nВ начале боя {OwnerName} получает {Value2} |Барьера|.",
+        "hu": "Ha a játékos fordulójának végén marad el nem költött mana, {OwnerName} {Value1} |Gátat| kap.\nA harc kezdetén {OwnerName} {Value2} |Gátat| kap.",
+        "pl": "Jeśli na koniec tury gracza pozostanie niewydana mana, postać {OwnerName} zyskuje {Value1} |Bariery|.\nNa początku walki postać {OwnerName} zyskuje {Value2} |Bariery|.",
+        "vi": "Nếu còn mana chưa dùng khi lượt của người chơi kết thúc, {OwnerName} nhận {Value1} |Hộ Giáp|.\nKhi bắt đầu trận đấu, {OwnerName} nhận {Value2} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "MiniHakkeroSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mini-Hakkero",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "迷你八卦炉",
+        "zh-Hant": "迷你八卦爐",
+        "ja": "ミニ八卦炉",
+        "ko": "미니 팔괘로",
+        "es": "Mini-Hakkero",
+        "fr": "Mini-Hakkero",
+        "de": "Mini-Hakkero",
+        "uk": "Міні-Хаккеро",
+        "ru": "Мини-хаккэро",
+        "hu": "Mini-Hakkero",
+        "pl": "Mini-Hakkero",
+        "vi": "Lò Bát Quái cầm tay"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "MiniHakkeroSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {Mana} is spent to play an attack, {OwnerName} gains {Value1} |Charge|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当消耗{Mana}打出攻击牌时，{OwnerName}获得{Value1}层|充能|。",
+        "zh-Hant": "每當消耗{Mana}打出攻擊牌時，{OwnerName}獲得{Value1}層|充能|。",
+        "ja": "攻撃カードの使用に{Mana}を消費するたび、{OwnerName}は|チャージ|を{Value1}得る。",
+        "ko": "공격 카드를 사용하는 데 {Mana}를 소비할 때마다 {OwnerName}에게 |충전| 효과가 {Value1} 부여됩니다.",
+        "es": "Cada vez que se gaste {Mana} para jugar una carta de ataque, {OwnerName} gana {Value1} de |Carga|.",
+        "fr": "Chaque fois que du {Mana} est dépensé pour jouer une carte d’attaque, {OwnerName} gagne {Value1} en |Charge|.",
+        "de": "Immer wenn {Mana} für eine Angriffskarte ausgegeben wird, erhält {OwnerName} {Value1} |Aufladung|.",
+        "uk": "Щоразу, коли для розіграшу карти атаки витрачають {Mana}, {OwnerName} отримує {Value1} |Заряду|.",
+        "ru": "Каждый раз, когда на розыгрыш карты атаки тратится {Mana}, {OwnerName} получает {Value1} |Заряда|.",
+        "hu": "Valahányszor {Mana} fogy egy támadókártya kijátszásához, {OwnerName} {Value1} |Töltést| kap.",
+        "pl": "Za każdym razem, gdy na zagranie karty ataku wydane zostanie {Mana}, postać {OwnerName} zyskuje {Value1} |Ładunku|.",
+        "vi": "Mỗi khi tiêu {Mana} để chơi một lá Tấn Công, {OwnerName} nhận {Value1} |Trữ Năng|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ChargingEnemySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Charge",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "充能",
+        "zh-Hant": "充能",
+        "ja": "チャージ",
+        "ko": "충전",
+        "es": "Carga",
+        "fr": "Charge",
+        "de": "Aufladung",
+        "uk": "Заряд",
+        "ru": "Заряд",
+        "hu": "Töltés",
+        "pl": "Ładunek",
+        "vi": "Trữ Năng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ChargingEnemySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} has {TriggerLevel} or more |Charge|, {OwnerName} enters |Burst|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "当{OwnerName}有至少{TriggerLevel}层|充能|时，进入|爆发|。",
+        "zh-Hant": "當{OwnerName}有至少{TriggerLevel}層|充能|時，進入|爆發|。",
+        "ja": "{OwnerName}の|チャージ|が{TriggerLevel}以上になると、|バースト|に入る。",
+        "ko": "{OwnerName}의 |충전|이 {TriggerLevel} 이상이면 |버스트| 상태에 들어갑니다.",
+        "es": "Si {OwnerName} tiene {TriggerLevel} o más de |Carga|, entra en |Burst|.",
+        "fr": "Lorsque {OwnerName} atteint au moins {TriggerLevel} de |Charge|, ce personnage entre en |Saturation|.",
+        "de": "Sobald {OwnerName} mindestens {TriggerLevel} |Aufladung| hat, erhält die Einheit |Durchbruch|.",
+        "uk": "Коли {OwnerName} має щонайменше {TriggerLevel} |Заряду|, цей персонаж входить у |Детонацію|.",
+        "ru": "Когда у персонажа {OwnerName} не менее {TriggerLevel} |Заряда|, он входит в |Раж|.",
+        "hu": "Ha {OwnerName} legalább {TriggerLevel} |Töltéssel| rendelkezik, |Kitörésbe| lép.",
+        "pl": "Gdy postać {OwnerName} ma co najmniej {TriggerLevel} |Ładunku|, przechodzi w |Zryw|.",
+        "vi": "Khi {OwnerName} có ít nhất {TriggerLevel} |Trữ Năng|, nhân vật đó tiến vào trạng thái |Bùng Nổ|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ChargingEnemySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} has {TriggerLevel} or more |Charge|, {OwnerName} enters |Burst|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "当{OwnerName}有至少{TriggerLevel}层|充能|时，进入|爆发|。",
+        "zh-Hant": "當{OwnerName}有至少{TriggerLevel}層|充能|時，進入|爆發|。",
+        "ja": "{OwnerName}の|チャージ|が{TriggerLevel}以上になると、|バースト|に入る。",
+        "ko": "{OwnerName}의 |충전|이 {TriggerLevel} 이상이면 |버스트| 상태에 들어갑니다.",
+        "es": "Si {OwnerName} tiene {TriggerLevel} o más de |Carga|, entra en |Burst|.",
+        "fr": "Lorsque {OwnerName} atteint au moins {TriggerLevel} de |Charge|, ce personnage entre en |Saturation|.",
+        "de": "Sobald {OwnerName} mindestens {TriggerLevel} |Aufladung| hat, erhält die Einheit |Durchbruch|.",
+        "uk": "Коли {OwnerName} має щонайменше {TriggerLevel} |Заряду|, цей персонаж входить у |Детонацію|.",
+        "ru": "Когда у персонажа {OwnerName} не менее {TriggerLevel} |Заряда|, он входит в |Раж|.",
+        "hu": "Ha {OwnerName} legalább {TriggerLevel} |Töltéssel| rendelkezik, |Kitörésbe| lép.",
+        "pl": "Gdy postać {OwnerName} ma co najmniej {TriggerLevel} |Ładunku|, przechodzi w |Zryw|.",
+        "vi": "Khi {OwnerName} có ít nhất {TriggerLevel} |Trữ Năng|, nhân vật đó tiến vào trạng thái |Bùng Nổ|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BurstEnemySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Burst",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "爆发",
+        "zh-Hant": "爆發",
+        "ja": "バースト",
+        "ko": "버스트",
+        "es": "Burst",
+        "fr": "Saturation",
+        "de": "Durchbruch",
+        "uk": "Детонація",
+        "ru": "Раж",
+        "hu": "Kitörés",
+        "pl": "Zryw",
+        "vi": "Bùng Nổ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BurstEnemySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All attacks deal {Value1} times as much damage.\nAt the end of {OwnerName}'s turn, {OwnerName} loses |Burst|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "所有攻击造成{Value1}倍伤害。\n{OwnerName}的回合结束时，失去|爆发|。",
+        "zh-Hant": "所有攻擊造成{Value1}倍傷害。\n{OwnerName}的回合結束時，失去|爆發|。",
+        "ja": "すべての攻撃のダメージが{Value1}倍になる。\n{OwnerName}のターン終了時、|バースト|を失う。",
+        "ko": "모든 공격의 피해량이 {Value1}배가 됩니다.\n{OwnerName}의 턴 종료 시 |버스트|를 잃습니다.",
+        "es": "Todos los ataques infligen {Value1} veces su daño normal.\nAl final de su turno, {OwnerName} pierde |Burst|.",
+        "fr": "Toutes les attaques infligent {Value1} fois leurs dégâts habituels.\nÀ la fin de son tour, {OwnerName} perd |Saturation|.",
+        "de": "Alle Angriffe verursachen das {Value1}-Fache des üblichen Schadens.\nAm Ende des eigenen Zugs verliert {OwnerName} |Durchbruch|.",
+        "uk": "Шкода всіх атак множиться на {Value1}.\nНаприкінці свого ходу {OwnerName} втрачає |Детонацію|.",
+        "ru": "Урон всех атак умножается на {Value1}.\nВ конце своего хода {OwnerName} теряет |Раж|.",
+        "hu": "Minden támadás a szokásos sebzés {Value1}-szeresét okozza.\nA saját fordulója végén {OwnerName} elveszíti a |Kitörést|.",
+        "pl": "Obrażenia wszystkich ataków zostają pomnożone przez {Value1}.\nNa koniec swojej tury postać {OwnerName} traci |Zryw|.",
+        "vi": "Mọi đòn tấn công gây sát thương gấp {Value1} lần bình thường.\nKhi kết thúc lượt của mình, {OwnerName} mất |Bùng Nổ|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BurstEnemySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "All attacks deal {Value1} times as much damage.\nAt the end of {OwnerName}'s turn, {OwnerName} loses |Burst|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "所有攻击造成{Value1}倍伤害。\n{OwnerName}的回合结束时，失去|爆发|。",
+        "zh-Hant": "所有攻擊造成{Value1}倍傷害。\n{OwnerName}的回合結束時，失去|爆發|。",
+        "ja": "すべての攻撃のダメージが{Value1}倍になる。\n{OwnerName}のターン終了時、|バースト|を失う。",
+        "ko": "모든 공격의 피해량이 {Value1}배가 됩니다.\n{OwnerName}의 턴 종료 시 |버스트|를 잃습니다.",
+        "es": "Todos los ataques infligen {Value1} veces su daño normal.\nAl final de su turno, {OwnerName} pierde |Burst|.",
+        "fr": "Toutes les attaques infligent {Value1} fois leurs dégâts habituels.\nÀ la fin de son tour, {OwnerName} perd |Saturation|.",
+        "de": "Alle Angriffe verursachen das {Value1}-Fache des üblichen Schadens.\nAm Ende des eigenen Zugs verliert {OwnerName} |Durchbruch|.",
+        "uk": "Шкода всіх атак множиться на {Value1}.\nНаприкінці свого ходу {OwnerName} втрачає |Детонацію|.",
+        "ru": "Урон всех атак умножается на {Value1}.\nВ конце своего хода {OwnerName} теряет |Раж|.",
+        "hu": "Minden támadás a szokásos sebzés {Value1}-szeresét okozza.\nA saját fordulója végén {OwnerName} elveszíti a |Kitörést|.",
+        "pl": "Obrażenia wszystkich ataków zostają pomnożone przez {Value1}.\nNa koniec swojej tury postać {OwnerName} traci |Zryw|.",
+        "vi": "Mọi đòn tấn công gây sát thương gấp {Value1} lần bình thường.\nKhi kết thúc lượt của mình, {OwnerName} mất |Bùng Nổ|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LaevateinnSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lævateinn",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "莱瓦汀",
+        "zh-Hant": "萊瓦汀",
+        "ja": "レーヴァテイン",
+        "ko": "레바테인",
+        "es": "Lævateinn",
+        "fr": "Lævateinn",
+        "de": "Lævateinn",
+        "uk": "Леватейн",
+        "ru": "Лаватейн",
+        "hu": "Levatin",
+        "pl": "Lævateinn",
+        "vi": "Lævateinn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LaevateinnSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Vulnerable|'s effect is increased by {Value1}% when applied to {PlayerName}.\n|Vulnerable|'s effect is increased by {Value2}% when applied to enemies.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{PlayerName}受到的|易伤|效果提高 {Value1} 个百分点。\n敌人受到的|易伤|效果提高 {Value2} 个百分点。",
+        "zh-Hant": "{PlayerName}受到的|易傷|效果提高 {Value1} 個百分點。\n敵人受到的|易傷|效果提高 {Value2} 個百分點。",
+        "ja": "{PlayerName}が受ける|弱体|の効果が{Value1}%増加する。\n敵が受ける|弱体|の効果が{Value2}%増加する。",
+        "ko": "{PlayerName}에게 적용되는 |취약|의 효과가 {Value1}% 증가합니다.\n적에게 적용되는 |취약|의 효과가 {Value2}% 증가합니다.",
+        "es": "El efecto de |Vulnerable| aumenta en un {Value1}% cuando se aplica a {PlayerName}.\nEl efecto de |Vulnerable| aumenta en un {Value2}% cuando se aplica a los enemigos.",
+        "fr": "L’effet de |Vulnérable| augmente de {Value1} % quand cet effet est appliqué à {PlayerName}.\nL’effet de |Vulnérable| augmente de {Value2} % quand cet effet est appliqué aux ennemis.",
+        "de": "Die Wirkung von |Verwundbar| auf {PlayerName} steigt um {Value1}%.\nDie Wirkung von |Verwundbar| auf Gegner steigt um {Value2}%.",
+        "uk": "Ефект |Вразливості| посилюється на {Value1}%, коли її накладено на персонажа {PlayerName}.\nЕфект |Вразливості| посилюється на {Value2}%, коли її накладено на ворогів.",
+        "ru": "Эффект |Уязвимости| усиливается на {Value1}%, если её наложить на персонажа {PlayerName}.\nЭффект |Уязвимости| усиливается на {Value2}%, если её наложить на врагов.",
+        "hu": "A |Sebezhetőség| hatása {Value1}%-kal erősebb, amikor {PlayerName} kapja meg.\nA |Sebezhetőség| hatása {Value2}%-kal erősebb, amikor az ellenfelek kapják meg.",
+        "pl": "Siła efektu |Wrażliwy| wzrasta o {Value1}%, gdy nałożono go na postać {PlayerName}.\nSiła efektu |Wrażliwy| wzrasta o {Value2}%, gdy nałożono go na wrogów.",
+        "vi": "Hiệu lực của |Dễ Tổn Hại| tăng thêm {Value1}% khi áp dụng lên {PlayerName}.\nHiệu lực của |Dễ Tổn Hại| tăng thêm {Value2}% khi áp dụng lên kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "GungnirSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Gungnir",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "冈格尼尔",
+        "zh-Hant": "岡格尼爾",
+        "ja": "グングニル",
+        "ko": "궁니르",
+        "es": "Gungnir",
+        "fr": "Gungnir",
+        "de": "Gungnir",
+        "uk": "Ґунґнір",
+        "ru": "Гунгнир",
+        "hu": "Güngnir",
+        "pl": "Gungnir",
+        "vi": "Gungnir"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "GungnirSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All attacks are |Accurate|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "所有攻击都具有|精准|。",
+        "zh-Hant": "所有攻擊都具有|精準|。",
+        "ja": "すべての攻撃が|精密|になる。",
+        "ko": "모든 공격에 |명중|이 적용됩니다.",
+        "es": "Todos los ataques son |Certeros|.",
+        "fr": "Toutes les attaques sont |Précises|.",
+        "de": "Alle Angriffe sind |Präzise|.",
+        "uk": "Усі атаки |Точні|.",
+        "ru": "Все атаки обладают |Точностью|.",
+        "hu": "Minden támadás |Pontos|.",
+        "pl": "Wszystkie ataki są |Celne|.",
+        "vi": "Mọi đòn tấn công đều |Chuẩn Xác|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "OniSakeDishSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Oni Sake Dish",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "鬼族酒杯",
+        "zh-Hant": "鬼族酒杯",
+        "ja": "鬼の杯",
+        "ko": "오니의 술잔",
+        "es": "Plato de sake oni",
+        "fr": "Plat à Saké Oni",
+        "de": "Sakegeschirr des Oni",
+        "uk": "Блюдце Саке Оні",
+        "ru": "Чаша сакэ они",
+        "hu": "Oni Sake Tál",
+        "pl": "Misa Sake Oni",
+        "vi": "Bát rượu của Quỷ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "OniSakeDishSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, {OwnerName} gains |Temporary Firepower| equal to the number of attack cards played last turn.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合结束时，获得|暂得火力|，数值等于上一回合打出的攻击牌数量。",
+        "zh-Hant": "{OwnerName}的回合結束時，獲得|暫得火力|，數值等於上一回合打出的攻擊牌數量。",
+        "ja": "{OwnerName}のターン終了時、前のターンに使用された攻撃カードの枚数に等しい|臨時火力|を得る。",
+        "ko": "{OwnerName}의 턴 종료 시, 지난 턴에 사용된 공격 카드 수만큼 |일시 화력|을 얻습니다.",
+        "es": "Al final de su turno, {OwnerName} gana tanto |Poder temporal| como cartas de ataque se jugaron en el turno anterior.",
+        "fr": "À la fin de son tour, {OwnerName} gagne autant de |Puissance Temporaire| que le nombre de cartes d’attaque jouées au tour précédent.",
+        "de": "Am Ende des eigenen Zugs erhält {OwnerName} |Temporäre Feuerkraft| in Höhe der im letzten Zug gespielten Angriffskarten.",
+        "uk": "Наприкінці свого ходу {OwnerName} отримує |Тимчасову Силу| в розмірі кількості карт атаки, розіграних минулого ходу.",
+        "ru": "В конце своего хода {OwnerName} получает столько |Временной Огневой мощи|, сколько карт атаки было разыграно за прошлый ход.",
+        "hu": "A saját fordulója végén {OwnerName} annyi |Ideiglenes Tűzerőt| kap, ahány támadókártyát az előző fordulóban kijátszottak.",
+        "pl": "Na koniec swojej tury postać {OwnerName} zyskuje tyle |Tymczasowej Mocy|, ile kart ataku zagrano w poprzedniej turze.",
+        "vi": "Khi kết thúc lượt của mình, {OwnerName} nhận |Hỏa Lực Tạm Thời| bằng số lá Tấn Công đã chơi trong lượt trước."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "StoneOfAjaSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Stone of Aja",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "艾哲红石",
+        "zh-Hant": "艾哲紅石",
+        "ja": "エイジャの赤石",
+        "ko": "에이자의 적석",
+        "es": "Piedra roja de aja",
+        "fr": "Pierre d'Aja",
+        "de": "Ajas Stein",
+        "uk": "Камінь Ейджи",
+        "ru": "Камень Эйша",
+        "hu": "Aja Köve",
+        "pl": "Kamień Aji",
+        "vi": "Viên Hồng Ngọc của Aja"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "StoneOfAjaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Firepower|.\nAt the end of {OwnerName}'s {Value2:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} and {Value3:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} takes {Value4} damage.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|火力|。\n其第{Value2}和第{Value3}个回合结束时，各受到{Value4}点伤害。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|火力|。\n其第{Value2}和第{Value3}個回合結束時，各受到{Value4}點傷害。",
+        "ja": "戦闘開始時、{OwnerName}は|火力|を{Value1}得る。\n自身の{Value2}ターン目と{Value3}ターン目の終了時、それぞれ{Value4}ダメージを受ける。",
+        "ko": "전투 시작 시 {OwnerName}에게 |화력| 효과가 {Value1} 부여됩니다.\n자신의 {Value2}번째와 {Value3}번째 턴이 끝날 때 각각 피해를 {Value4} 받습니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Poder|.\nAl final de sus turnos {Value2}.º y {Value3}.º, recibe {Value4} de daño cada vez.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Puissance|.\nÀ la fin de chacun de ses tours n° {Value2} et n° {Value3}, ce personnage subit {Value4} dégâts.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} |Feuerkraft|.\nAm Ende des eigenen {Value2}. und {Value3}. Zugs erleidet die Einheit jeweils {Value4} Schaden.",
+        "uk": "На початку бою {OwnerName} отримує {Value1} |Сили|.\nНаприкінці своїх ходів № {Value2} та № {Value3} цей персонаж отримує по {Value4} шкоди.",
+        "ru": "В начале боя {OwnerName} получает {Value1} |Огневой мощи|.\nВ конце своих ходов № {Value2} и № {Value3} этот персонаж получает по {Value4} урона.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Tűzerőt| kap.\nA saját {Value2}. és {Value3}. fordulója végén egyaránt {Value4} sebzést szenved.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Mocy|.\nNa koniec swojej {Value2}. oraz {Value3}. tury otrzymuje po {Value4:plural one='% obrażeniu' few='% obrażenia' many='% obrażeń' other='% obrażeń'}.",
+        "vi": "Khi bắt đầu trận, {OwnerName} nhận {Value1} |Hỏa Lực|.\nKhi lượt thứ {Value2} và {Value3} của mình kết thúc, nhân vật đó chịu {Value4} sát thương mỗi lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "Kasens100MedicinesSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Kasen's 100 Medicines",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "华扇的百药枡",
+        "zh-Hant": "華扇的百藥枡",
+        "ja": "茨木の百薬枡",
+        "ko": "카센의 백약승",
+        "es": "Recipiente de las cien medicinas de Kasen",
+        "fr": "Les 100 Médicaments de Kasen",
+        "de": "Kasens 100 Medikamente",
+        "uk": "100 Медикаментів Касен",
+        "ru": "100 аптечек Касэн",
+        "hu": "Kasen 100 Gyógyírje",
+        "pl": "100 Lekarstw Kasen",
+        "vi": "Hộp Gỗ Tì chứa Trăm loài Thuốc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "Kasens100MedicinesSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} gains {Value2} life.\nAt the end of {OwnerName}'s {Value3:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} gains {Value4} |Temporary Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的第{Value1}个回合结束时，回复{Value2}点生命。\n其第{Value3}个回合结束时，获得{Value4}点|暂得火力|。",
+        "zh-Hant": "{OwnerName}的第{Value1}個回合結束時，回復{Value2}點生命。\n其第{Value3}個回合結束時，獲得{Value4}點|暫得火力|。",
+        "ja": "{OwnerName}の{Value1}ターン目の終了時、ライフを{Value2}回復する。\n自身の{Value3}ターン目の終了時、|臨時火力|を{Value4}得る。",
+        "ko": "{OwnerName}의 {Value1}번째 턴이 끝날 때 체력을 {Value2} 회복합니다.\n자신의 {Value3}번째 턴이 끝날 때 |일시 화력|을 {Value4} 얻습니다.",
+        "es": "Al final de su {Value1}.º turno, {OwnerName} recupera {Value2} de vida.\nAl final de su {Value3}.º turno, gana {Value4} de |Poder temporal|.",
+        "fr": "À la fin de son {Value1:ordinal one='%ᵉʳ' other='%ᵉ'} tour, {OwnerName} récupère {Value2} points de vie.\nÀ la fin de son {Value3:ordinal one='%ᵉʳ' other='%ᵉ'} tour, ce personnage gagne {Value4} en |Puissance Temporaire|.",
+        "de": "Am Ende des eigenen {Value1}. Zugs heilt {OwnerName} {Value2} Lebenspunkte.\nAm Ende des eigenen {Value3}. Zugs erhält die Einheit {Value4} |Temporäre Feuerkraft|.",
+        "uk": "Наприкінці свого {Value1}-го ходу {OwnerName} відновлює {Value2} здоров’я.\nНаприкінці свого {Value3}-го ходу цей персонаж отримує {Value4} |Тимчасової Сили|.",
+        "ru": "В конце своего {Value1}-го хода {OwnerName} восстанавливает {Value2} здоровья.\nВ конце своего {Value3}-го хода этот персонаж получает {Value4} |Временной Огневой мощи|.",
+        "hu": "A saját {Value1}. fordulója végén {OwnerName} {Value2} életerőt gyógyul.\nA saját {Value3}. fordulója végén {Value4} |Ideiglenes Tűzerőt| kap.",
+        "pl": "Na koniec swojej {Value1}. tury postać {OwnerName} odzyskuje {Value2} życia.\nNa koniec swojej {Value3}. tury zyskuje {Value4} |Tymczasowej Mocy|.",
+        "vi": "Khi lượt thứ {Value1} của mình kết thúc, {OwnerName} hồi {Value2} sinh lực.\nKhi lượt thứ {Value3} của mình kết thúc, nhân vật đó nhận {Value4} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HarvestFruitBasketSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Harvest Fruit Basket",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "丰收果篮",
+        "zh-Hant": "豐收果籃",
+        "ja": "果物盛り合わせ",
+        "ko": "과일 바구니",
+        "es": "Cesta de frutas de la cosecha",
+        "fr": "Corbeille de Fruits de la Récolte",
+        "de": "Fruchtkorb der Ernte",
+        "uk": "Кошик Врожаю Фруктів",
+        "ru": "Корзина с фруктами",
+        "hu": "Szüreti Gyümölcskosár",
+        "pl": "Koszyk Zebranych Owoców",
+        "vi": "Giỏ thu hoạch đầy ắp Trái cây."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HarvestFruitBasketSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, {OwnerName} gains {Value3} maximum life.\nThis number increases by {Value2} for each card in the library.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "获得时，{OwnerName}的最大生命值增加{Value3}点。\n牌库每有一张牌，增加量再提高{Value2}点。",
+        "zh-Hant": "獲得時，{OwnerName}的最大生命值增加{Value3}點。\n牌庫每有一張牌，增加量再提高{Value2}點。",
+        "ja": "入手時、{OwnerName}の最大ライフが{Value3}増加する。\nデッキのカード1枚ごとに、その増加量が{Value2}増える。",
+        "ko": "획득 시 {OwnerName}의 최대 체력이 {Value3} 증가합니다.\n덱에 있는 카드 한 장마다 증가량이 {Value2} 늘어납니다.",
+        "es": "Al obtenerlo, la vida máxima de {OwnerName} aumenta en {Value3}.\nEste aumento sube en {Value2} por cada carta de la biblioteca.",
+        "fr": "À l’obtention, le maximum de vie de {OwnerName} augmente de {Value3}.\nCette hausse augmente de {Value2} par carte dans la bibliothèque.",
+        "de": "Beim Erhalt steigen die maximalen Lebenspunkte von {OwnerName} um {Value3}.\nDieser Wert steigt für jede Karte in der Bibliothek um {Value2}.",
+        "uk": "Під час отримання максимальне здоров’я персонажа {OwnerName} збільшується на {Value3}.\nЦей приріст збільшується на {Value2} за кожну карту в бібліотеці.",
+        "ru": "При получении максимальное здоровье персонажа {OwnerName} увеличивается на {Value3}.\nЭтот прирост увеличивается на {Value2} за каждую карту в колоде.",
+        "hu": "Megszerzésekor {OwnerName} maximális életereje {Value3} ponttal nő.\nA növekedés értéke a könyvtárban lévő minden lap után további {Value2} ponttal nő.",
+        "pl": "Po zdobyciu maksymalne życie postaci {OwnerName} wzrasta o {Value3}.\nWzrost jest większy o {Value2} za każdą kartę w bibliotece.",
+        "vi": "Khi nhận, sinh lực tối đa của {OwnerName} tăng {Value3}.\nMức tăng này cao thêm {Value2} cho mỗi lá bài trong thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunarSoilSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lunar Soil",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "月壤",
+        "zh-Hant": "月壤",
+        "ja": "月の土",
+        "ko": "달의 흙",
+        "es": "Tierra lunar",
+        "fr": "Sol Lunaire",
+        "de": "Mondstaub",
+        "uk": "Місячний Ґрунт",
+        "ru": "Образец лунного грунта",
+        "hu": "Holdtalaj",
+        "pl": "Księżycowa Gleba",
+        "vi": "Đất từ Mặt Trăng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunarSoilSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, |Purify| {Value2}.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "在{PlayerName}的第{Value1}个回合开始时，|纯化|{Value2}。",
+        "zh-Hant": "在{PlayerName}的第{Value1}個回合開始時，|純化|{Value2}。",
+        "ja": "{PlayerName}の{Value1}ターン目の開始時、|純化|{Value2}。",
+        "ko": "{PlayerName}의 {Value1}번째 턴 시작 시 |순화| {Value2}.",
+        "es": "Al inicio del {Value1}.º turno de {PlayerName}, |Purifica| {Value2}.",
+        "fr": "Au début du {Value1:ordinal one='%ᵉʳ' other='%ᵉ'} tour de {PlayerName}, |Purifiez| {Value2}.",
+        "de": "Zu Beginn des {Value1}. Zugs von {PlayerName} |läutere| {Value2}.",
+        "uk": "На початку {Value1}-го ходу персонажа {PlayerName} виконайте |Очищення| {Value2}.",
+        "ru": "В начале {Value1}-го хода персонажа {PlayerName} выполните |Очищение| {Value2}.",
+        "hu": "{PlayerName} {Value1}. fordulójának kezdetén |Tisztogass| {Value2} manát.",
+        "pl": "Na początku {Value1}. tury postaci {PlayerName} |oczyść| {Value2}.",
+        "vi": "Khi lượt thứ {Value1} của {PlayerName} bắt đầu, |Thanh Tẩy| {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BlankCardSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blank Card",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "空白卡牌",
+        "zh-Hant": "空白卡牌",
+        "ja": "空白のカード",
+        "ko": "공백의 카드",
+        "es": "Carta blanca",
+        "fr": "Carte Vierge",
+        "de": "Blanke Karte",
+        "uk": "Пуста Карта",
+        "ru": "Пустая карта",
+        "hu": "Üres Kártya",
+        "pl": "Pusta Karta",
+        "vi": "Thẻ bài Trắng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BlankCardSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Status cards generated by {OwnerName} will be randomized.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}生成的状态牌将被随机替换。",
+        "zh-Hant": "{OwnerName}生成的狀態牌會被隨機替換。",
+        "ja": "{OwnerName}が生成する状態異常カードの種類はランダムになる。",
+        "ko": "{OwnerName}가 생성하는 상태 카드는 무작위로 정해집니다.",
+        "es": "Las cartas de Estado que genere {OwnerName} serán aleatorias.",
+        "fr": "Les cartes de Statut créées par {OwnerName} sont choisies au hasard.",
+        "de": "Von {OwnerName} erzeugte Statuskarten werden zufällig ausgewählt.",
+        "uk": "Карти Статусу, які створює {OwnerName}, вибираються випадково.",
+        "ru": "Карты Статуса, которые создаёт {OwnerName}, выбираются случайным образом.",
+        "hu": "A {OwnerName} által létrehozott Státuszkártyák véletlenszerűek.",
+        "pl": "Karty Statusu tworzone przez postać {OwnerName} są losowe.",
+        "vi": "Các lá Trạng Thái do {OwnerName} tạo ra được chọn ngẫu nhiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "KaguyasTreasureBoxSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Kaguya's Treasure Box",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "辉夜的宝箱",
+        "zh-Hant": "輝夜的寶箱",
+        "ja": "輝夜の財宝箱",
+        "ko": "카구야의 보물상자",
+        "es": "Cofre del tesoro de kaguya",
+        "fr": "Coffre au Trésor de Kaguya",
+        "de": "Kaguyas Schatzkiste",
+        "uk": "Скриня Скарбів Каґуї",
+        "ru": "Сундук с сокровищами Кагуи",
+        "hu": "Kaguya Kincsesdoboza",
+        "pl": "Pudełko Skarbów Kaguyi",
+        "vi": "Hộp Bảo Vật của Kaguya"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "KaguyasTreasureBoxSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} gains {Value1} |Exhibits|.\n{OwnerName} is stunned for {Value2} turn{Value2:plural one='' other='s'}.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}获得{Value1}件|展品|。\n{OwnerName}陷入眩晕，持续{Value2}个回合。",
+        "zh-Hant": "{OwnerName}獲得{Value1}件|展品|。\n{OwnerName}陷入暈眩，持續{Value2}個回合。",
+        "ja": "{OwnerName}は|展示品|を{Value1}個得る。\n{OwnerName}は{Value2}ターンの間スタンする。",
+        "ko": "{OwnerName}가 |전시품|을 {Value1}개 얻습니다.\n{OwnerName}는 {Value2}턴 동안 기절합니다.",
+        "es": "{OwnerName} obtiene {Value1} |Exhibici{Value1:plural one='ón' other='ones'}|.\n{OwnerName} queda aturdido durante {Value2:plural one='% turno' other='% turnos'}.",
+        "fr": "{OwnerName} obtient {Value1} |Merveille{Value1:plural one='' other='s'}|.\n{OwnerName} est étourdi pendant {Value2:plural one='% tour' other='% tours'}.",
+        "de": "{OwnerName} erhält {Value1} |Ausstellungsstück{Value1:plural one='' other='e'}|.\n{OwnerName} ist für {Value2:plural one='% Zug' other='% Züge'} betäubt.",
+        "uk": "{OwnerName} отримує {Value1} од. |Експонатів|.\n{OwnerName} приголомшено на {Value2:plural one='% хід' few='% ходи' many='% ходів' other='% ходів'}.",
+        "ru": "{OwnerName} получает {Value1} ед. |Экспонатов|.\n{OwnerName} оглушён на {Value2:plural one='% ход' few='% хода' many='% ходов' other='% ходов'}.",
+        "hu": "{OwnerName} {Value1} |Kiállítási tárgyat| kap.\n{OwnerName} {Value2} fordulóig kábult.",
+        "pl": "Postać {OwnerName} otrzymuje {Value1} szt. |Eksponatów|.\nPostać {OwnerName} zostaje ogłuszona na {Value2:plural one='% turę' few='% tury' many='% tur' other='% tur'}.",
+        "vi": "{OwnerName} nhận {Value1} |Chứng Vật|.\n{OwnerName} bị choáng trong {Value2} lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "JeweledPagodaSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Jeweled Pagoda of Bishamonten",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "毘沙门天的宝塔",
+        "zh-Hant": "毘沙門天的寶塔",
+        "ja": "毘沙門天の宝塔",
+        "ko": "비사문천의 보탑",
+        "es": "Pagoda enjoyada del Bishamonten",
+        "fr": "Pagode Ornée de Bijoux de Bishamonten",
+        "de": "Bishamontens Juwelenpagode",
+        "uk": "Дорогоцінна Пагода Бішамонтен",
+        "ru": "Драгоценная пагода Бисямонтэна",
+        "hu": "Bishamonten Ékköves Pagodája",
+        "pl": "Pagoda Bishamontena",
+        "vi": "Bì Sa Môn Thiên Bảo Tháp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "JeweledPagodaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Firepower|.\nThis value is increased by {Value2}/{Value3}/{Value4} for Normal/Elite/Boss enemies.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|火力|。\n普通／精英／首领敌人的获得量分别增加{Value2}／{Value3}／{Value4}点。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|火力|。\n普通／精英／首領敵人的獲得量分別增加{Value2}／{Value3}／{Value4}點。",
+        "ja": "戦闘開始時、{OwnerName}は|火力|を{Value1}得る。\n通常／エリート／ボスの敵では、この値がそれぞれ{Value2}／{Value3}／{Value4}増える。",
+        "ko": "전투 시작 시 {OwnerName}에게 |화력| 효과가 {Value1} 부여됩니다.\n일반／정예／보스 적의 경우 이 수치가 각각 {Value2}／{Value3}／{Value4} 증가합니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Poder|.\nEste valor aumenta en {Value2}, {Value3} y {Value4} para enemigos normales, de élite y jefes, respectivamente.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Puissance|.\nCette quantité augmente de {Value2}, {Value3} ou {Value4} pour les ennemis ordinaires, les élites ou les boss, respectivement.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} |Feuerkraft|.\nDer Wert erhöht sich für normale Gegner, Elitegegner und Bosse um {Value2}, {Value3} bzw. {Value4}.",
+        "uk": "На початку бою {OwnerName} отримує {Value1} |Сили|.\nЦе значення збільшується на {Value2}, {Value3} або {Value4} для звичайних ворогів, елітних ворогів і босів відповідно.",
+        "ru": "В начале боя {OwnerName} получает {Value1} |Огневой мощи|.\nЭто значение увеличивается на {Value2}, {Value3} или {Value4} соответственно для обычных врагов, элитных врагов и боссов.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Tűzerőt| kap.\nEz az érték {Value2}, {Value3}, illetve {Value4} ponttal nő közönséges ellenfeleknél, eliteknél és főellenségeknél.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Mocy|.\nWartość ta wzrasta o {Value2}, {Value3} i {Value4} odpowiednio dla zwykłych wrogów, elit i bossów.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Hỏa Lực|.\nGiá trị này tăng lần lượt {Value2}, {Value3} và {Value4} đối với kẻ địch thường, tinh anh và trùm."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ParasolOfGapsSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Parasol of Gaps",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "隙间的大洋伞",
+        "zh-Hant": "隙間的大洋傘",
+        "ja": "隙間妖怪の傘",
+        "ko": "스키마의 접이식 우산",
+        "es": "Sombrilla de las brechas",
+        "fr": "Parasol des Failles",
+        "de": "Schirm der Spalten",
+        "uk": "Парасолька Лакуни",
+        "ru": "Зонт Разрывов",
+        "hu": "Rések Napellenzője",
+        "pl": "Parasol Wyrw",
+        "vi": "Chiếc Ô của Khe Nứt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "ParasolOfGapsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} turn, {OwnerName} gains {Value2} |Block|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "在{OwnerName}的第{Value1}个回合结束时，获得{Value2}点|格挡|。",
+        "zh-Hant": "在{OwnerName}的第{Value1}個回合結束時，獲得{Value2}點|格擋|。",
+        "ja": "{OwnerName}の{Value1}ターン目の終了時、|ブロック|を{Value2}得る。",
+        "ko": "{OwnerName}의 {Value1}번째 턴이 끝날 때 |방어|를 {Value2} 얻습니다.",
+        "es": "Al final de su {Value1}.º turno, {OwnerName} gana {Value2} de |Bloqueo|.",
+        "fr": "À la fin du {Value1:ordinal one='%ᵉʳ' other='%ᵉ'} tour de {OwnerName}, ce personnage gagne {Value2} en |Bouclier|.",
+        "de": "Am Ende des {Value1}. Zugs von {OwnerName} erhält die Einheit {Value2} |Block|.",
+        "uk": "Наприкінці {Value1}-го ходу персонажа {OwnerName} цей персонаж отримує {Value2} |Блоку|.",
+        "ru": "В конце {Value1}-го хода персонажа {OwnerName} этот персонаж получает {Value2} |Защиты|.",
+        "hu": "{OwnerName} {Value1}. fordulójának végén {Value2} |Blokkolást| kap.",
+        "pl": "Na koniec {Value1}. tury postaci {OwnerName} ta postać zyskuje {Value2} |Bloku|.",
+        "vi": "Khi lượt thứ {Value1} của {OwnerName} kết thúc, nhân vật đó nhận {Value2} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PeachSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Peach",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "桃子",
+        "zh-Hant": "桃子",
+        "ja": "桃",
+        "ko": "복숭아",
+        "es": "Durazno",
+        "fr": "Pêche",
+        "de": "Pfirsich",
+        "uk": "Персик",
+        "ru": "Персик",
+        "hu": "Barack",
+        "pl": "Brzoskwinia",
+        "vi": "Quả Đào"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PeachSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, {OwnerName} gains {Value1} maximum life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "获得时，{OwnerName}的最大生命值提高{Value1}点。",
+        "zh-Hant": "獲得時，{OwnerName}的最大生命值提高{Value1}點。",
+        "ja": "入手時、{OwnerName}の最大ライフが{Value1}増加する。",
+        "ko": "획득 시 {OwnerName}의 최대 체력이 {Value1} 증가합니다.",
+        "es": "Al obtenerlo, la vida máxima de {OwnerName} aumenta en {Value1}.",
+        "fr": "À l’obtention, le maximum de vie de {OwnerName} augmente de {Value1}.",
+        "de": "Beim Erhalt steigen die maximalen Lebenspunkte von {OwnerName} um {Value1}.",
+        "uk": "Під час отримання максимальне здоров’я персонажа {OwnerName} збільшується на {Value1}.",
+        "ru": "При получении максимальное здоровье персонажа {OwnerName} увеличивается на {Value1}.",
+        "hu": "Megszerzésekor {OwnerName} maximális életereje {Value1} ponttal nő.",
+        "pl": "Po zdobyciu maksymalne życie postaci {OwnerName} wzrasta o {Value1}.",
+        "vi": "Khi nhận, sinh lực tối đa của {OwnerName} tăng {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SpacesuitSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spacesuit",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "宇航服",
+        "zh-Hant": "宇航服",
+        "ja": "宇宙服",
+        "ko": "우주복",
+        "es": "Traje espacial",
+        "fr": "Combinaison Spatiale",
+        "de": "Raumanzug",
+        "uk": "Скафандр",
+        "ru": "Скафандр",
+        "hu": "Szkafander",
+        "pl": "Kombinezon Kosmiczny",
+        "vi": "Bộ đồ vũ trụ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SpacesuitSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} would lose an amount of life, {OwnerName} loses that much life minus {Value1} instead.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{OwnerName}将要失去生命时，本次失去的生命减少{Value1}点。",
+        "zh-Hant": "每當{OwnerName}將要失去生命時，本次失去的生命減少{Value1}點。",
+        "ja": "{OwnerName}がライフを失うたび、その減少量を{Value1}減らす。",
+        "ko": "{OwnerName}가 체력을 잃을 때마다 잃는 체력이 {Value1} 감소합니다.",
+        "es": "Cada vez que {OwnerName} vaya a perder vida, pierde {Value1} menos.",
+        "fr": "Chaque fois que {OwnerName} devrait perdre de la vie, cette perte est réduite de {Value1}.",
+        "de": "Immer wenn {OwnerName} Lebenspunkte verlieren würde, verringert sich der Verlust um {Value1}.",
+        "uk": "Щоразу, коли {OwnerName} має втратити здоров’я, втрата зменшується на {Value1}.",
+        "ru": "Каждый раз, когда {OwnerName} должен потерять здоровье, эта потеря уменьшается на {Value1}.",
+        "hu": "Valahányszor {OwnerName} életerőt veszítene, a veszteség {Value1} ponttal csökken.",
+        "pl": "Za każdym razem, gdy postać {OwnerName} miałaby stracić życie, traci go o {Value1} mniej.",
+        "vi": "Mỗi khi {OwnerName} sắp mất sinh lực, lượng sinh lực bị mất giảm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "UltramarineOrbElixirSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ultramarine Orb Elixir",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "绀珠之药",
+        "zh-Hant": "紺珠之藥",
+        "ja": "紺珠の薬",
+        "ko": "감주의 약",
+        "es": "Elixir de orbe ultramarino",
+        "fr": "Élixir d'Orbe Outremer",
+        "de": "Ultramarinblaues Orb-Elixier",
+        "uk": "Ультрамариновий Еліксир",
+        "ru": "Эликсир ультрамариновой сферы",
+        "hu": "Ultramarin Gömb Elixír",
+        "pl": "Eliksir Ultramaryny",
+        "vi": "Thuốc Ngọc Xanh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "UltramarineOrbElixirSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next time {OwnerName} would be defeated, {OwnerName} heals to maximum life instead.\n\nAfter this has taken effect, {OwnerName}'s max life is reduced by {Value2}|n:%| and {OwnerName} gains {Value1} |Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "下次{OwnerName}即将被击败时，改为回复至最大生命值。\n\n此效果触发后，其最大生命值降低{Value2}|n:%|，并获得{Value1}点|火力|。",
+        "zh-Hant": "下次{OwnerName}即將被擊敗時，改為回復至最大生命值。\n\n此效果觸發後，其最大生命值降低{Value2}|n:%|，並獲得{Value1}點|火力|。",
+        "ja": "次に{OwnerName}が倒される時、代わりに最大ライフまで回復する。\n\nこの効果の発動後、最大ライフが{Value2}|n:%|減り、|火力|を{Value1}得る。",
+        "ko": "다음에 {OwnerName}가 쓰러질 때, 대신 체력을 최대로 회복합니다.\n\n이 효과가 발동한 후, 최대 체력이 {Value2}|n:%| 감소하고 |화력|을 {Value1} 얻습니다.",
+        "es": "La próxima vez que {OwnerName} vaya a ser derrotado, recupera toda su vida en su lugar.\n\nTras activarse el efecto, su vida máxima se reduce un {Value2}|n:%| y gana {Value1} de |Poder|.",
+        "fr": "La prochaine fois que {OwnerName} devrait être vaincu, ce personnage récupère toute sa vie à la place.\n\nAprès le déclenchement, son maximum de vie diminue de {Value2}|n:%| et il gagne {Value1} en |Puissance|.",
+        "de": "Wenn {OwnerName} das nächste Mal besiegt würde, heile die Einheit stattdessen auf ihre maximalen Lebenspunkte.\n\nNach Auslösen dieses Effekts sinken ihre maximalen Lebenspunkte um {Value2}|n:%|, und sie erhält {Value1} |Feuerkraft|.",
+        "uk": "Коли персонаж {OwnerName} наступного разу має зазнати поразки, натомість відновлює здоров’я до максимуму.\n\nПісля спрацювання максимальне здоров’я персонажа зменшується на {Value2}|n:%|, а персонаж отримує {Value1} |Сили|.",
+        "ru": "Когда персонаж {OwnerName} в следующий раз должен быть побеждён, он вместо этого восстанавливает здоровье до максимума.\n\nПосле срабатывания максимальное здоровье персонажа уменьшается на {Value2}|n:%|, и он получает {Value1} |Огневой мощи|.",
+        "hu": "Amikor {OwnerName} legközelebb vereséget szenvedne, az életereje ehelyett a maximumra gyógyul.\n\nA hatás érvényesülése után a maximális életereje {Value2}|n:%|-kal csökken, és kap {Value1} |Tűzerőt|.",
+        "pl": "Gdy postać {OwnerName} następnym razem miałaby zostać pokonana, zamiast tego odzyskuje pełnię życia.\n\nPo zadziałaniu efektu jej maksymalne życie spada o {Value2}|n:%|, a postać zyskuje {Value1} |Mocy|.",
+        "vi": "Lần tới khi {OwnerName} sắp bị đánh bại, nhân vật đó hồi đầy sinh lực thay cho việc bị hạ.\n\nSau khi hiệu ứng kích hoạt, sinh lực tối đa giảm {Value2}|n:%| và nhân vật đó nhận {Value1} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SoulTorchSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Soul Torch",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "亡灵的送行提灯",
+        "zh-Hant": "亡靈的送行提燈",
+        "ja": "亡霊の送り提灯",
+        "ko": "망령의 오쿠리초친",
+        "es": "Antorcha del alma",
+        "fr": "Torche de l'Âme",
+        "de": "Seelenfackel",
+        "uk": "Ліхтар Душ",
+        "ru": "Призрачный фонарь",
+        "hu": "Lélekfáklya",
+        "pl": "Lampion Duszy",
+        "vi": "Đèn lồng đưa tiễn Linh Hồn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SoulTorchSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Prevents the {Value1:ordinal one='%|n:st|' two='%|n:nd|' few='%|n:rd|' other='%|n:th|'} time {OwnerName} would lose life this combat.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "本场战斗中，免除{OwnerName}第{Value1}次将要失去的生命。",
+        "zh-Hant": "本場戰鬥中，免除{OwnerName}第{Value1}次將要失去的生命。",
+        "ja": "この戦闘中、{OwnerName}がライフを失う{Value1}回目を無効化する。",
+        "ko": "이번 전투에서 {OwnerName}가 {Value1}번째로 체력을 잃을 때 그 체력 손실을 막습니다.",
+        "es": "Evita la pérdida de vida de {OwnerName} la {Value1}.ª vez que vaya a perderla durante este combate.",
+        "fr": "Empêche la perte de vie de {OwnerName} la {Value1:ordinal one='%ʳᵉ' other='%ᵉ'} fois que ce personnage devrait en perdre durant ce combat.",
+        "de": "Verhindert den {Value1}. Lebenspunktverlust von {OwnerName} in diesem Kampf.",
+        "uk": "Запобігає втраті здоров’я персонажа {OwnerName}, коли він мав би втратити його {Value1}-й раз за цей бій.",
+        "ru": "Предотвращает потерю здоровья персонажа {OwnerName}, когда он должен потерять его в {Value1}-й раз за этот бой.",
+        "hu": "Megakadályozza {OwnerName} {Value1}. életerővesztését ebben a harcban.",
+        "pl": "Zapobiega {Value1}. utracie życia postaci {OwnerName} w tej walce.",
+        "vi": "Ngăn lần mất sinh lực thứ {Value1} của {OwnerName} trong trận này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BrokenAmuletSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Broken Amulet",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "损坏的护符",
+        "zh-Hant": "損壞的護符",
+        "ja": "壊されたお守り",
+        "ko": "부서진 부적",
+        "es": "Amuleto roto",
+        "fr": "Amulette Brisée",
+        "de": "Kaputtes Amulett",
+        "uk": "Зіпсутий Талісман",
+        "ru": "Сломанный талисман",
+        "hu": "Törött Amulet",
+        "pl": "Zepsuty Amulet",
+        "vi": "Lá Bùa đã hỏng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BrokenAmuletSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} gains {Value1} |Firepower| and {Value2} |Spirit| for each |Misfortune| in the library.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "牌库中每有一张|厄运|牌，{OwnerName}便获得{Value1}点|火力|和{Value2}点|灵力|。",
+        "zh-Hant": "牌庫中每有一張|厄運|牌，{OwnerName}便獲得{Value1}點|火力|和{Value2}點|靈力|。",
+        "ja": "デッキの|厄災|カード1枚につき、{OwnerName}は|火力|を{Value1}、|霊力|を{Value2}得る。",
+        "ko": "덱의 |액운| 카드 한 장마다 {OwnerName}가 |화력|을 {Value1}, |영력|을 {Value2} 얻습니다.",
+        "es": "Por cada |Desgracia| en la biblioteca, {OwnerName} gana {Value1} de |Poder| y {Value2} de |Espíritu|.",
+        "fr": "Pour chaque |Malheur| dans la bibliothèque, {OwnerName} gagne {Value1} en |Puissance| et {Value2} en |Esprit|.",
+        "de": "Für jedes |Unglück| in der Bibliothek erhält {OwnerName} {Value1} |Feuerkraft| und {Value2} |Geist|.",
+        "uk": "За кожне |Лихо| в бібліотеці {OwnerName} отримує {Value1} |Сили| та {Value2} |Духу|.",
+        "ru": "За каждое |Несчастье| в колоде {OwnerName} получает {Value1} |Огневой мощи| и {Value2} |Духовности|.",
+        "hu": "Minden, a könyvtárban lévő |Szerencsétlenség| után {OwnerName} {Value1} |Tűzerőt| és {Value2} |Lelket| kap.",
+        "pl": "Za każde |Nieszczęście| w bibliotece postać {OwnerName} zyskuje {Value1} |Mocy| i {Value2} |Uduchowienia|.",
+        "vi": "Với mỗi lá |Vận Rủi| trong thư viện, {OwnerName} nhận {Value1} |Hỏa Lực| và {Value2} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "GensokyoChronicleSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Gensokyo Chronicle",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "幻想乡缘起",
+        "zh-Hant": "幻想鄉緣起",
+        "ja": "幻想郷縁起",
+        "ko": "환상향연기",
+        "es": "Crónica de Gensokyo",
+        "fr": "Chronique de Gensokyo",
+        "de": "Die Chronik Gensokyos",
+        "uk": "Літопис Ґенсокьо",
+        "ru": "Хроники Гэнсокё",
+        "hu": "Gensokyo Krónikája",
+        "pl": "Kronika Gensokyo",
+        "vi": "Nguồn gốc Ảo Tưởng Hương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "GensokyoChronicleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays an Ability, {OwnerName} gains {Value1} life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}打出一张能力牌，{OwnerName}回复{Value1}点生命。",
+        "zh-Hant": "每當{PlayerName}打出一張能力牌，{OwnerName}回復{Value1}點生命。",
+        "ja": "{PlayerName}が能力カードを使用するたび、{OwnerName}はライフを{Value1}回復する。",
+        "ko": "{PlayerName}가 능력 카드를 사용할 때마다 {OwnerName}의 체력이 {Value1} 회복됩니다.",
+        "es": "Cada vez que {PlayerName} juega una carta de Habilidad, {OwnerName} recupera {Value1} de vida.",
+        "fr": "Chaque fois que {PlayerName} joue une carte de Pouvoir, {OwnerName} récupère {Value1} points de vie.",
+        "de": "Immer wenn {PlayerName} eine Talentkarte spielt, heilt {OwnerName} {Value1} Lebenspunkte.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту Таланту, {OwnerName} відновлює {Value1} здоров’я.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает карту Навыка, {OwnerName} восстанавливает {Value1} здоровья.",
+        "hu": "Valahányszor {PlayerName} Képesség kártyát játszik ki, {OwnerName} {Value1} életerőt gyógyul.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagrywa kartę Zdolności, postać {OwnerName} odzyskuje {Value1} życia.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá Năng Lực, {OwnerName} hồi {Value1} sinh lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TacticalConductorSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tactical Conductor",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战术导力器",
+        "zh-Hant": "戰術導體",
+        "ja": "戦術オーブメント",
+        "ko": "전술 컨덕터",
+        "es": "Conductor táctico",
+        "fr": "Guide Tactique",
+        "de": "Taktisches Orbment",
+        "uk": "Тактичний Провідник",
+        "ru": "Тактический проводник",
+        "hu": "Taktikai Vezénylő",
+        "pl": "Taktyczny Przewodnik",
+        "vi": "Đạo Lực Khí chiến thuật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TacticalConductorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Skill cards cost {Mana} more.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "技能牌的费用增加{Mana}。",
+        "zh-Hant": "技能牌的費用增加{Mana}。",
+        "ja": "スキルカードのコストが{Mana}増える。",
+        "ko": "스킬 카드의 비용이 {Mana} 증가합니다.",
+        "es": "Las cartas de técnica cuestan {Mana} más.",
+        "fr": "Les cartes de talent coûtent {Mana} de plus.",
+        "de": "Fähigkeitskarten kosten {Mana} mehr.",
+        "uk": "Карти вмінь коштують на {Mana} більше.",
+        "ru": "Карты умений стоят на {Mana} больше.",
+        "hu": "A készségkártyák {Mana} értékkel többe kerülnek.",
+        "pl": "Karty biegłości kosztują o {Mana} więcej.",
+        "vi": "Bài Kỹ Năng tốn thêm {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunarFanSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lunar Fan",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "月扇",
+        "zh-Hant": "月扇",
+        "ja": "月扇",
+        "ko": "달의 부채",
+        "es": "Abanico lunar",
+        "fr": "Éventail Lunaire",
+        "de": "Mondfächer",
+        "uk": "Місячне Віяло",
+        "ru": "Лунный веер",
+        "hu": "Holdi Ventillátor",
+        "pl": "Księżycowy Wachlarz",
+        "vi": "Nguyệt Phiến"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunarFanSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, lose only half of {OwnerName}'s |Block|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合开始时，只失去现有|格挡|的一半。",
+        "zh-Hant": "{OwnerName}的回合開始時，只失去現有|格擋|的一半。",
+        "ja": "{OwnerName}のターン開始時、自分の|ブロック|を半分だけ失う。",
+        "ko": "{OwnerName}의 턴 시작 시, 자신이 보유한 |방어|의 절반만 잃습니다.",
+        "es": "Al inicio de su turno, {OwnerName} pierde solo la mitad de su |Bloqueo|.",
+        "fr": "Au début de son tour, {OwnerName} ne perd que la moitié de son |Bouclier|.",
+        "de": "Zu Beginn des eigenen Zugs verliert {OwnerName} nur die Hälfte des eigenen |Blocks|.",
+        "uk": "На початку свого ходу {OwnerName} втрачає лише половину свого |Блоку|.",
+        "ru": "В начале своего хода {OwnerName} теряет лишь половину своей |Защиты|.",
+        "hu": "A saját fordulója kezdetén {OwnerName} csak a |Blokkolása| felét veszíti el.",
+        "pl": "Na początku swojej tury postać {OwnerName} traci tylko połowę |Bloku|.",
+        "vi": "Khi bắt đầu lượt của mình, {OwnerName} chỉ mất một nửa |Khiên| hiện có."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunarVeilSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lunar Veil",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "月之羽衣",
+        "zh-Hant": "月之羽衣",
+        "ja": "月の羽衣",
+        "ko": "달의 깃옷",
+        "es": "Velo lunar",
+        "fr": "Voile Lunaire",
+        "de": "Mondschleier",
+        "uk": "Місячна Вуаль",
+        "ru": "Лунная вуаль",
+        "hu": "Holdlepel",
+        "pl": "Księżycowy Welon",
+        "vi": "Vũ y Mặt Trăng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunarVeilSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Flawless|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}回合|天衣无缝|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}回合|天衣無縫|。",
+        "ja": "戦闘開始時、{OwnerName}は|天衣無縫|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |천의무봉| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Perfección|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Perfection|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Makellos|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Бездоганності|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Безупречности|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Hibátlant| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Nieskazitelnego Jedwabiu|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Không Tì Vết|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SwordOfHisouSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sword of Hisou",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "绯想剑",
+        "zh-Hant": "緋想劍",
+        "ja": "緋想の剣",
+        "ko": "비상의 검",
+        "es": "Espada de Hisou",
+        "fr": "Épée d'Hisou",
+        "de": "Hisou-Schwert",
+        "uk": "Вогняний Меч",
+        "ru": "Меч Хисо",
+        "hu": "Hisou Kardja",
+        "pl": "Miecz Hisou",
+        "vi": "Phi Tưởng Kiếm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "SwordOfHisouSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, {OwnerName} deals {Value1} damage.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合结束时，造成{Value1}点伤害。",
+        "zh-Hant": "{OwnerName}的回合結束時，造成{Value1}點傷害。",
+        "ja": "{OwnerName}のターン終了時、{Value1}ダメージを与える。",
+        "ko": "{OwnerName}의 턴이 끝날 때 피해를 {Value1} 줍니다.",
+        "es": "Al final de su turno, {OwnerName} inflige {Value1} de daño.",
+        "fr": "À la fin de son tour, {OwnerName} inflige {Value1} dégâts.",
+        "de": "Am Ende des eigenen Zugs verursacht {OwnerName} {Value1} Schaden.",
+        "uk": "Наприкінці свого ходу {OwnerName} завдає {Value1} шкоди.",
+        "ru": "В конце своего хода {OwnerName} наносит {Value1} урона.",
+        "hu": "A saját fordulója végén {OwnerName} {Value1} sebzést okoz.",
+        "pl": "Na koniec swojej tury postać {OwnerName} zadaje {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń' other='% obrażeń'}.",
+        "vi": "Khi kết thúc lượt của mình, {OwnerName} gây {Value1} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunaticGunSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lunatic Gun",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "月狂枪",
+        "zh-Hant": "月狂槍",
+        "ja": "ルナティックガン",
+        "ko": "루나틱 건",
+        "es": "Pistola lunar",
+        "fr": "Pistolet Lunaire",
+        "de": "Mondpistole",
+        "uk": "Зброя Сновид",
+        "ru": "Пистолет лунян",
+        "hu": "Holdkóros Fegyver",
+        "pl": "Pistolet Księżycowy",
+        "vi": "Súng Nguyệt Cuồng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LunaticGunSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is discarded, {OwnerName} deals {Value1} damage.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当弃掉一张牌，{OwnerName}造成{Value1}点伤害。",
+        "zh-Hant": "每當棄掉一張牌，{OwnerName}造成{Value1}點傷害。",
+        "ja": "カードが捨てられるたび、{OwnerName}は{Value1}ダメージを与える。",
+        "ko": "카드가 버려질 때마다 {OwnerName}가 피해를 {Value1} 줍니다.",
+        "es": "Cada vez que se descarta una carta, {OwnerName} inflige {Value1} de daño.",
+        "fr": "Chaque fois qu’une carte est défaussée, {OwnerName} inflige {Value1} dégâts.",
+        "de": "Immer wenn eine Karte abgeworfen wird, verursacht {OwnerName} {Value1} Schaden.",
+        "uk": "Щоразу, коли скидають карту, {OwnerName} завдає {Value1} шкоди.",
+        "ru": "Каждый раз, когда сбрасывается карта, {OwnerName} наносит {Value1} урона.",
+        "hu": "Valahányszor eldobnak egy lapot, {OwnerName} {Value1} sebzést okoz.",
+        "pl": "Za każdym razem, gdy karta zostanie odrzucona, postać {OwnerName} zadaje {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń' other='% obrażeń'}.",
+        "vi": "Mỗi khi một lá bài bị bỏ, {OwnerName} gây {Value1} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PeonySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Peony",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "芍药",
+        "zh-Hant": "芍藥",
+        "ja": "芍薬",
+        "ko": "모란",
+        "es": "Peonía",
+        "fr": "Pivoine",
+        "de": "Pfingstrose",
+        "uk": "Півонія",
+        "ru": "Пион",
+        "hu": "Bazsarózsa",
+        "pl": "Piwonia",
+        "vi": "Hoa mẫu đơn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PeonySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenver {Value1} {Mana} is spent, {OwnerName} gains {Value2} life.\nWorks only up to {Value3} times.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当消耗{Value1}点{Mana}，{OwnerName}回复{Value2}点生命。\n此效果最多触发{Value3}次。",
+        "zh-Hant": "每當消耗{Value1}點{Mana}，{OwnerName}回復{Value2}點生命。\n此效果最多觸發{Value3}次。",
+        "ja": "{Mana}を{Value1}消費するたび、{OwnerName}はライフを{Value2}回復する。\nこの効果は最大{Value3}回まで発動する。",
+        "ko": "{Mana}를 {Value1} 소비할 때마다 {OwnerName}의 체력이 {Value2} 회복됩니다.\n이 효과는 최대 {Value3}번 발동합니다.",
+        "es": "Cada vez que se gastan {Value1} de {Mana}, {OwnerName} recupera {Value2} de vida.\nSolo se activa hasta {Value3} veces.",
+        "fr": "Chaque fois que {Value1} unités de {Mana} sont dépensées, {OwnerName} récupère {Value2} points de vie.\nL’effet se déclenche au maximum {Value3} fois.",
+        "de": "Immer wenn {Value1} {Mana} ausgegeben werden, heilt {OwnerName} {Value2} Lebenspunkte.\nDer Effekt wird höchstens {Value3}-mal ausgelöst.",
+        "uk": "Щоразу, коли витрачається {Value1} од. {Mana}, {OwnerName} відновлює {Value2} здоров’я.\nЕфект спрацьовує щонайбільше {Value3} разів.",
+        "ru": "Каждый раз, когда тратится {Value1} ед. {Mana}, {OwnerName} восстанавливает {Value2} здоровья.\nЭффект срабатывает не более {Value3} раз.",
+        "hu": "Valahányszor {Value1} {Mana} fogy el, {OwnerName} {Value2} életerőt gyógyul.\nA hatás legfeljebb {Value3} alkalommal aktiválódik.",
+        "pl": "Za każdym razem, gdy wydane zostanie {Value1} {Mana}, postać {OwnerName} odzyskuje {Value2} życia.\nEfekt aktywuje się najwyżej {Value3} razy.",
+        "vi": "Mỗi khi tiêu {Value1} {Mana}, {OwnerName} hồi {Value2} sinh lực.\nHiệu ứng chỉ kích hoạt tối đa {Value3} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "IceCubeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Cube",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "冰块",
+        "zh-Hant": "冰塊",
+        "ja": "ブロックアイス",
+        "ko": "각얼음",
+        "es": "Cubo de hielo",
+        "fr": "Glaçon",
+        "de": "Eiswürfel",
+        "uk": "Кубик Льоду",
+        "ru": "Кубик льда",
+        "hu": "Jégkocka",
+        "pl": "Kostka Lodu",
+        "vi": "Cục băng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "IceCubeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenver {Value1} {Mana} is spent, {OwnerName} gains {Value2} |Barrier|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当消耗{Value1}点{Mana}，{OwnerName}获得{Value2}点|护盾|。",
+        "zh-Hant": "每當消耗{Value1}點{Mana}，{OwnerName}獲得{Value2}點|護盾|。",
+        "ja": "{Mana}を{Value1}消費するたび、{OwnerName}は|バリア|を{Value2}得る。",
+        "ko": "{Mana}를 {Value1} 소비할 때마다 {OwnerName}에게 |보호막| 효과가 {Value2} 부여됩니다.",
+        "es": "Cada vez que se gastan {Value1} de {Mana}, {OwnerName} gana {Value2} de |Barrera|.",
+        "fr": "Chaque fois que {Value1} unités de {Mana} sont dépensées, {OwnerName} gagne {Value2} en |Barrière|.",
+        "de": "Immer wenn {Value1} {Mana} ausgegeben werden, erhält {OwnerName} {Value2} |Barriere|.",
+        "uk": "Щоразу, коли витрачається {Value1} од. {Mana}, {OwnerName} отримує {Value2} |Бар’єру|.",
+        "ru": "Каждый раз, когда тратится {Value1} ед. {Mana}, {OwnerName} получает {Value2} |Барьера|.",
+        "hu": "Valahányszor {Value1} {Mana} fogy el, {OwnerName} {Value2} |Gátat| kap.",
+        "pl": "Za każdym razem, gdy wydane zostanie {Value1} {Mana}, postać {OwnerName} zyskuje {Value2} |Bariery|.",
+        "vi": "Mỗi khi tiêu {Value1} {Mana}, {OwnerName} nhận {Value2} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PeonyStoneSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Peony Stone",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "京丸牡丹",
+        "zh-Hant": "京丸牡丹",
+        "ja": "京丸牡丹",
+        "ko": "경환모단",
+        "es": "Peonía de piedra",
+        "fr": "Pivoine en Pierre",
+        "de": "Pfingstrosenstein",
+        "uk": "Камінь Півонії",
+        "ru": "Каменный пион",
+        "hu": "Bazsarózsa-Kő",
+        "pl": "Kamień Piwonii",
+        "vi": "Kinh hoàn Mẫu đơn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PeonyStoneSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenver {Value1} {Mana} is spent, {OwnerName} deals {Value2} damage.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当消耗{Value1}点{Mana}，{OwnerName}造成{Value2}点伤害。",
+        "zh-Hant": "每當消耗{Value1}點{Mana}，{OwnerName}造成{Value2}點傷害。",
+        "ja": "{Mana}を{Value1}消費するたび、{OwnerName}は{Value2}ダメージを与える。",
+        "ko": "{Mana}를 {Value1} 소비할 때마다 {OwnerName}가 피해를 {Value2} 줍니다.",
+        "es": "Cada vez que se gastan {Value1} de {Mana}, {OwnerName} inflige {Value2} de daño.",
+        "fr": "Chaque fois que {Value1} unités de {Mana} sont dépensées, {OwnerName} inflige {Value2} dégâts.",
+        "de": "Immer wenn {Value1} {Mana} ausgegeben werden, verursacht {OwnerName} {Value2} Schaden.",
+        "uk": "Щоразу, коли витрачається {Value1} од. {Mana}, {OwnerName} завдає {Value2} шкоди.",
+        "ru": "Каждый раз, когда тратится {Value1} ед. {Mana}, {OwnerName} наносит {Value2} урона.",
+        "hu": "Valahányszor {Value1} {Mana} fogy el, {OwnerName} {Value2} sebzést okoz.",
+        "pl": "Za każdym razem, gdy wydane zostanie {Value1} {Mana}, postać {OwnerName} zadaje {Value2:plural one='% obrażenie' few='% obrażenia' many='% obrażeń' other='% obrażeń'}.",
+        "vi": "Mỗi khi tiêu {Value1} {Mana}, {OwnerName} gây {Value2} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LeafSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Leaf",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "树叶",
+        "zh-Hant": "樹葉",
+        "ja": "葉っぱ",
+        "ko": "나뭇잎",
+        "es": "Hoja",
+        "fr": "Feuille",
+        "de": "Blatt",
+        "uk": "Листок",
+        "ru": "Лист",
+        "hu": "Levél",
+        "pl": "Liść",
+        "vi": "Lá"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LeafSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenver {Value1} {Mana} is spent, {OwnerName} gains {Value2} |Graze|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当消耗{Value1}点{Mana}，{OwnerName}获得{Value2}层|闪避|。",
+        "zh-Hant": "每當消耗{Value1}點{Mana}，{OwnerName}獲得{Value2}層|閃避|。",
+        "ja": "{Mana}を{Value1}消費するたび、{OwnerName}は|グレイズ|を{Value2}得る。",
+        "ko": "{Mana}를 {Value1} 소비할 때마다 {OwnerName}에게 |그레이즈| 효과가 {Value2} 부여됩니다.",
+        "es": "Cada vez que se gastan {Value1} de {Mana}, {OwnerName} gana {Value2} de |Evasión|.",
+        "fr": "Chaque fois que {Value1} unités de {Mana} sont dépensées, {OwnerName} gagne {Value2} en |Esquive|.",
+        "de": "Immer wenn {Value1} {Mana} ausgegeben werden, erhält {OwnerName} {Value2} |Ausweichen|.",
+        "uk": "Щоразу, коли витрачається {Value1} од. {Mana}, {OwnerName} отримує {Value2} |Маневру|.",
+        "ru": "Каждый раз, когда тратится {Value1} ед. {Mana}, {OwnerName} получает {Value2} |Уворота|.",
+        "hu": "Valahányszor {Value1} {Mana} fogy el, {OwnerName} {Value2} |Kitérést| kap.",
+        "pl": "Za każdym razem, gdy wydane zostanie {Value1} {Mana}, postać {OwnerName} zyskuje {Value2} |Uniku|.",
+        "vi": "Mỗi khi tiêu {Value1} {Mana}, {OwnerName} nhận {Value2} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HakureiAmuletSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hakurei Amuket",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "博丽护符",
+        "zh-Hant": "博麗護符",
+        "ja": "博麗アミュレット",
+        "ko": "하쿠레이 애뮬릿",
+        "es": "Amuleto Hakurei",
+        "fr": "Amulette Hakurei",
+        "de": "Hakurei-Amulett",
+        "uk": "Амулет Хакурей",
+        "ru": "Талисман Хакурэй",
+        "hu": "Hakurei Amulett",
+        "pl": "Amulet Hakurei",
+        "vi": "Bùa chú Bác Lệ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "HakureiAmuletSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Amulet|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}层|护身符|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}層|護身符|。",
+        "ja": "戦闘開始時、{OwnerName}は|加護|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |부적| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Amuleto|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Amulette|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Amulett|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Амулету|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Талисмана|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Amulettet| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Amuletu|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Bùa Hộ Mệnh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "DeliciousCookieSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Delicious Cookie",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "好吃的曲奇",
+        "zh-Hant": "好食的曲奇餅",
+        "ja": "おいしいクッキー",
+        "ko": "맛있는 쿠키",
+        "es": "Galleta deliciosa",
+        "fr": "Cookie Délicieux",
+        "de": "Leckerer Keks",
+        "uk": "Смачненьке Печивко",
+        "ru": "Вкусная печенька",
+        "hu": "Ínycsiklandó Keksz",
+        "pl": "Pyszne Ciasteczko",
+        "vi": "Bánh quy thơm ngon"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "DeliciousCookieSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, {OwnerName} gains {Value1} maximum life.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "获得时，{OwnerName}的最大生命值提高{Value1}点。",
+        "zh-Hant": "獲得時，{OwnerName}的最大生命值提高{Value1}點。",
+        "ja": "入手時、{OwnerName}の最大ライフが{Value1}増加する。",
+        "ko": "획득 시 {OwnerName}의 최대 체력이 {Value1} 증가합니다.",
+        "es": "Al obtenerlo, la vida máxima de {OwnerName} aumenta en {Value1}.",
+        "fr": "À l’obtention, le maximum de vie de {OwnerName} augmente de {Value1}.",
+        "de": "Beim Erhalt steigen die maximalen Lebenspunkte von {OwnerName} um {Value1}.",
+        "uk": "Під час отримання максимальне здоров’я персонажа {OwnerName} збільшується на {Value1}.",
+        "ru": "При получении максимальное здоровье персонажа {OwnerName} увеличивается на {Value1}.",
+        "hu": "Megszerzésekor {OwnerName} maximális életereje {Value1} ponttal nő.",
+        "pl": "Po zdobyciu maksymalne życie postaci {OwnerName} wzrasta o {Value1}.",
+        "vi": "Khi nhận, sinh lực tối đa của {OwnerName} tăng {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TranquilizerWatchSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Anesthesia Gun Watch",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "手表麻醉枪",
+        "zh-Hant": "手錶麻醉槍",
+        "ja": "腕時計型麻酔銃",
+        "ko": "손목 시계형 마취총",
+        "es": "Reloj con pistola anestésica",
+        "fr": "Montre à Pistolet Anesthésiant",
+        "de": "Narkosechronometer",
+        "uk": "Годинник з Анестезійною Зброєю",
+        "ru": "Часы-транквилизатор",
+        "hu": "Altatópisztolyos Karóra",
+        "pl": "Zegarek z Bronią Znieczulającą",
+        "vi": "Đồng hồ gây mê"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TranquilizerWatchSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} applies {Value1} |Weak| or |Vulnerable|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}施加{Value1}层|虚弱|或|易伤|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}施加{Value1}層|虛弱|或|易傷|。",
+        "ja": "戦闘開始時、{OwnerName}は|脱力|か|弱体|を{Value1}与える。",
+        "ko": "전투 시작 시 {OwnerName}가 |허약|이나 |취약|을 {Value1} 부여합니다.",
+        "es": "Al inicio del combate, {OwnerName} aplica {Value1} de |Débil| o |Vulnerable|.",
+        "fr": "Au début du combat, {OwnerName} applique {Value1} cumuls de |Faible| ou de |Vulnérable|.",
+        "de": "Zu Kampfbeginn fügt {OwnerName} {Value1} Stapel |Schwach| oder |Verwundbar| zu.",
+        "uk": "На початку бою {OwnerName} накладає {Value1} рів. |Слабкості| або |Вразливості|.",
+        "ru": "В начале боя {OwnerName} накладывает {Value1} ур. |Слабости| или |Уязвимости|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} réteg |Gyenge| vagy |Sebezhetőség| hatást alkalmaz.",
+        "pl": "Na początku walki postać {OwnerName} nakłada {Value1} poziomu |Bezsilności| lub efektu |Wrażliwy|.",
+        "vi": "Khi bắt đầu trận, {OwnerName} gây {Value1} tầng |Suy Nhược| hoặc |Dễ Tổn Hại|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TakeCopterSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Take-Copter",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "竹蜻蜓",
+        "zh-Hant": "竹蜻蜓",
+        "ja": "竹取コプター",
+        "ko": "대나무 헬리콥터",
+        "es": "Take-coptero",
+        "fr": "Také-Copter",
+        "de": "Takecopter",
+        "uk": "Тай-Таке-Коптер",
+        "ru": "Вертушка",
+        "hu": "Heli-kötő",
+        "pl": "Take-Kopter",
+        "vi": "Chong chóng tre"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TakeCopterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Every {Value2} turns, {OwnerName} gains {Value1} |Graze|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每经过{Value2}个回合，{OwnerName}获得{Value1}层|闪避|。",
+        "zh-Hant": "每經過{Value2}個回合，{OwnerName}獲得{Value1}層|閃避|。",
+        "ja": "{Value2}ターンごとに、{OwnerName}は|グレイズ|を{Value1}得る。",
+        "ko": "{Value2}턴마다 {OwnerName}에게 |그레이즈| 효과가 {Value1} 부여됩니다.",
+        "es": "Cada {Value2:plural one='turno' other='% turnos'}, {OwnerName} gana {Value1} de |Evasión|.",
+        "fr": "Une fois tous les {Value2} tours, {OwnerName} gagne {Value1} en |Esquive|.",
+        "de": "In jedem {Value2}. Zug erhält {OwnerName} {Value1} |Ausweichen|.",
+        "uk": "Кожного {Value2}-го ходу {OwnerName} отримує {Value1} |Маневру|.",
+        "ru": "Каждый {Value2}-й ход {OwnerName} получает {Value1} |Уворота|.",
+        "hu": "Minden {Value2}. fordulóban {OwnerName} {Value1} |Kitérést| kap.",
+        "pl": "Co {Value2}. turę postać {OwnerName} zyskuje {Value1} |Uniku|.",
+        "vi": "Cứ mỗi {Value2} lượt, {OwnerName} nhận {Value1} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BeerSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Beer",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "啤酒",
+        "zh-Hant": "啤酒",
+        "ja": "ビール",
+        "ko": "맥주",
+        "es": "Cerveza",
+        "fr": "Bière",
+        "de": "Bier",
+        "uk": "Пиво",
+        "ru": "Пиво",
+        "hu": "Sör",
+        "pl": "Piwo",
+        "vi": "Bia"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BeerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, {OwnerName} gains {Value1} |Temporary Firepower|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "战斗开始时，{OwnerName}获得{Value1}点|暂得火力|。",
+        "zh-Hant": "戰鬥開始時，{OwnerName}獲得{Value1}點|暫得火力|。",
+        "ja": "戦闘開始時、{OwnerName}は|臨時火力|を{Value1}得る。",
+        "ko": "전투 시작 시 {OwnerName}에게 |일시 화력| 효과가 {Value1} 부여됩니다.",
+        "es": "Al inicio del combate, {OwnerName} gana {Value1} de |Poder temporal|.",
+        "fr": "Au début du combat, {OwnerName} gagne {Value1} en |Puissance Temporaire|.",
+        "de": "Zu Kampfbeginn erhält {OwnerName} {Value1} Stapel |Temporäre Feuerkraft|.",
+        "uk": "На початку бою персонаж {OwnerName} отримує {Value1} |Тимчасової Сили|.",
+        "ru": "В начале боя персонаж {OwnerName} получает {Value1} |Временной Огневой мощи|.",
+        "hu": "A harc kezdetén {OwnerName} {Value1} |Ideiglenes Tűzerőt| kap.",
+        "pl": "Na początku walki postać {OwnerName} zyskuje {Value1} |Tymczasowej Mocy|.",
+        "vi": "Khi bắt đầu trận đấu, {OwnerName} nhận {Value1} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LightsaberSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lightsaber",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "光剑",
+        "zh-Hant": "光劍",
+        "ja": "ライトセイバー",
+        "ko": "광선검",
+        "es": "Sable de luz",
+        "fr": "Sabre Laser",
+        "de": "Lichtschwert",
+        "uk": "Світловий Меч",
+        "ru": "Световой меч",
+        "hu": "Fénykard",
+        "pl": "Miecz Świetlny",
+        "vi": "Gươm ánh sáng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LightsaberSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} deals damage for the first time this combat, {OwnerName} applies {Value1} |Lock On|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每场战斗中，{OwnerName}首次造成伤害时，{OwnerName}施加{Value1}层|锁定|。",
+        "zh-Hant": "每場戰鬥中，{OwnerName}首次造成傷害時，{OwnerName}施加{Value1}層|鎖定|。",
+        "ja": "この戦闘で{OwnerName}が初めてダメージを与えた時、{OwnerName}は|ロックオン|を{Value1}与える。",
+        "ko": "이 전투에서 {OwnerName}가 처음 피해를 줄 때 {OwnerName}가 |록온| 상태를 {Value1} 부여합니다.",
+        "es": "La primera vez que {OwnerName} inflige daño en este combate, {OwnerName} aplica {Value1} de |Marcado|.",
+        "fr": "La première fois que {OwnerName} inflige des dégâts pendant ce combat, {OwnerName} applique {Value1} de |Verrouillé|.",
+        "de": "Wenn {OwnerName} in diesem Kampf erstmals Schaden verursacht, fügt {OwnerName} {Value1} |Anvisieren| zu.",
+        "uk": "Коли {OwnerName} вперше за цей бій завдає шкоди, {OwnerName} накладає {Value1} |Цілі|.",
+        "ru": "Когда {OwnerName} впервые за этот бой наносит урон, {OwnerName} накладывает {Value1} |Захвата|.",
+        "hu": "Amikor {OwnerName} először okoz sebzést ebben a harcban, {OwnerName} {Value1} |Rögzítést| alkalmaz.",
+        "pl": "Gdy postać {OwnerName} zada obrażenia po raz pierwszy w tej walce, postać {OwnerName} nakłada {Value1} |Namiaru|.",
+        "vi": "Lần đầu {OwnerName} gây sát thương trong trận này, {OwnerName} gây {Value1} |Bị Nhắm Tới|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "RoukankenSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Roukanken",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "楼观剑",
+        "zh-Hant": "樓觀劍",
+        "ja": "楼観剣",
+        "ko": "누관검",
+        "es": "Roukanken",
+        "fr": "Roukanken",
+        "de": "Roukanken",
+        "uk": "Роуканкен",
+        "ru": "Роканкэн",
+        "hu": "Roukanken",
+        "pl": "Roukanken",
+        "vi": "Lâu Quan Kiếm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "RoukankenSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals damage, {OwnerName} applies {Value1} |Lock On|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{OwnerName}造成伤害时，{OwnerName}施加{Value1}层|锁定|。",
+        "zh-Hant": "每當{OwnerName}造成傷害時，{OwnerName}施加{Value1}層|鎖定|。",
+        "ja": "{OwnerName}がダメージを与えるたび、{OwnerName}は|ロックオン|を{Value1}与える。",
+        "ko": "{OwnerName}가 피해를 줄 때마다 {OwnerName}가 |록온| 상태를 {Value1} 부여합니다.",
+        "es": "Cada vez que {OwnerName} inflige daño, {OwnerName} aplica {Value1} de |Marcado|.",
+        "fr": "Chaque fois que {OwnerName} inflige des dégâts, {OwnerName} applique {Value1} de |Verrouillé|.",
+        "de": "Immer wenn {OwnerName} Schaden verursacht, fügt {OwnerName} {Value1} |Anvisieren| zu.",
+        "uk": "Щоразу, коли {OwnerName} завдає шкоди, {OwnerName} накладає {Value1} |Цілі|.",
+        "ru": "Когда {OwnerName} наносит урон, {OwnerName} накладывает {Value1} |Захвата|.",
+        "hu": "Valahányszor {OwnerName} sebzést okoz, {OwnerName} {Value1} |Rögzítést| alkalmaz.",
+        "pl": "Za każdym razem, gdy postać {OwnerName} zadaje obrażenia, postać {OwnerName} nakłada {Value1} |Namiaru|.",
+        "vi": "Mỗi khi {OwnerName} gây sát thương, {OwnerName} gây {Value1} |Bị Nhắm Tới|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LighterSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lighter",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "打火机",
+        "zh-Hant": "打火機",
+        "ja": "ライター",
+        "ko": "라이터",
+        "es": "Mechero",
+        "fr": "Briquet",
+        "de": "Feuerzeug",
+        "uk": "Запальничка",
+        "ru": "Зажигалка",
+        "hu": "Gyújtó",
+        "pl": "Zapalniczka",
+        "vi": "Bật lửa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "LighterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} deals damage for the first time this combat, {OwnerName} applies {Value1} |Vulnerable|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每场战斗中，{OwnerName}首次造成伤害时，{OwnerName}施加{Value1}层|易伤|。",
+        "zh-Hant": "每場戰鬥中，{OwnerName}首次造成傷害時，{OwnerName}施加{Value1}層|易傷|。",
+        "ja": "この戦闘で{OwnerName}が初めてダメージを与えた時、{OwnerName}は|弱体|を{Value1}与える。",
+        "ko": "이 전투에서 {OwnerName}가 처음 피해를 줄 때 {OwnerName}가 |취약| 상태를 {Value1} 부여합니다.",
+        "es": "La primera vez que {OwnerName} inflige daño en este combate, {OwnerName} aplica {Value1} de |Vulnerable|.",
+        "fr": "La première fois que {OwnerName} inflige des dégâts pendant ce combat, {OwnerName} applique {Value1} de |Vulnérable|.",
+        "de": "Wenn {OwnerName} in diesem Kampf erstmals Schaden verursacht, fügt {OwnerName} {Value1} |Verwundbar| zu.",
+        "uk": "Коли {OwnerName} вперше за цей бій завдає шкоди, {OwnerName} накладає {Value1} |Вразливості|.",
+        "ru": "Когда {OwnerName} впервые за этот бой наносит урон, {OwnerName} накладывает {Value1} |Уязвимости|.",
+        "hu": "Amikor {OwnerName} először okoz sebzést ebben a harcban, {OwnerName} {Value1} |Sebezhetőséget| alkalmaz.",
+        "pl": "Gdy postać {OwnerName} zada obrażenia po raz pierwszy w tej walce, postać {OwnerName} nakłada {Value1} |Wrażliwości|.",
+        "vi": "Lần đầu {OwnerName} gây sát thương trong trận này, {OwnerName} gây {Value1} |Dễ Tổn Hại|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TelevisionSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Television",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "电视机",
+        "zh-Hant": "電視機",
+        "ja": "テレビ",
+        "ko": "TV",
+        "es": "Televisión",
+        "fr": "Télévision",
+        "de": "Fernseher",
+        "uk": "Телевізор",
+        "ru": "Телевизор",
+        "hu": "Televízió",
+        "pl": "Telewizor",
+        "vi": "Ti vi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "TelevisionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} is immune to |Weak|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}免疫|虚弱|。",
+        "zh-Hant": "{OwnerName}免疫|虛弱|。",
+        "ja": "{OwnerName}は|脱力|を受けない。",
+        "ko": "{OwnerName}에게는 |허약| 효과가 적용되지 않습니다.",
+        "es": "{OwnerName} es inmune a |Débil|.",
+        "fr": "{OwnerName} est immunisé contre |Faible|.",
+        "de": "{OwnerName} ist immun gegen |Schwach|.",
+        "uk": "Персонаж {OwnerName} має імунітет до |Слабкості|.",
+        "ru": "Персонаж {OwnerName} невосприимчив к |Слабости|.",
+        "hu": "{OwnerName} immunis a következőre: |Gyenge|.",
+        "pl": "Postać {OwnerName} jest odporna na efekt |Bezsilność|.",
+        "vi": "{OwnerName} miễn nhiễm với |Suy Nhược|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "WashingMachineSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Washing Machine",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "洗衣机",
+        "zh-Hant": "洗衣機",
+        "ja": "洗濯機",
+        "ko": "세탁기",
+        "es": "Lavadora",
+        "fr": "Machine à Laver",
+        "de": "Waschmaschine",
+        "uk": "Пральна Машина",
+        "ru": "Стиральная машина",
+        "hu": "Mosógép",
+        "pl": "Pralka",
+        "vi": "Máy giặt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "WashingMachineSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} is immune to |Vulnerable|.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}免疫|易伤|。",
+        "zh-Hant": "{OwnerName}免疫|易傷|。",
+        "ja": "{OwnerName}は|弱体|を受けない。",
+        "ko": "{OwnerName}에게는 |취약| 효과가 적용되지 않습니다.",
+        "es": "{OwnerName} es inmune a |Vulnerable|.",
+        "fr": "{OwnerName} est immunisé contre |Vulnérable|.",
+        "de": "{OwnerName} ist immun gegen |Verwundbar|.",
+        "uk": "Персонаж {OwnerName} має імунітет до |Вразливості|.",
+        "ru": "Персонаж {OwnerName} невосприимчив к |Уязвимости|.",
+        "hu": "{OwnerName} immunis a következőre: |Sebezhetőség|.",
+        "pl": "Postać {OwnerName} jest odporna na efekt |Wrażliwy|.",
+        "vi": "{OwnerName} miễn nhiễm với |Dễ Tổn Hại|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BorderSensorSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Border Sensor",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "境界感知仪",
+        "zh-Hant": "境界感知儀",
+        "ja": "境界感知器",
+        "ko": "경계 감지기",
+        "es": "Radar de fronteras",
+        "fr": "Radar de Frontière",
+        "de": "Grenzsensor",
+        "uk": "Детектор Рубікону",
+        "ru": "Прибор восприятия реальности",
+        "hu": "Határérzékelő",
+        "pl": "Wykrywacz Granic",
+        "vi": "Cảm biến Ranh Giới"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BorderSensorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} ignores incoming damage modifiers by seeing the true nature of reality.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}无视作用于所受伤害的修正（by seeing the true nature of reality）。",
+        "zh-Hant": "{OwnerName}無視作用於所受傷害的修正（by seeing the true nature of reality）。",
+        "ja": "{OwnerName}は受けるダメージへの補正を無視する（by seeing the true nature of reality）。",
+        "ko": "{OwnerName}는 받는 피해에 적용되는 보정치를 무시합니다 (by seeing the true nature of reality).",
+        "es": "{OwnerName} ignora los modificadores del daño que recibe (by seeing the true nature of reality).",
+        "fr": "{OwnerName} ignore les modificateurs de dégâts subis (by seeing the true nature of reality).",
+        "de": "{OwnerName} ignoriert Modifikatoren für erlittenen Schaden (by seeing the true nature of reality).",
+        "uk": "{OwnerName} ігнорує модифікатори отримуваної шкоди (by seeing the true nature of reality).",
+        "ru": "{OwnerName} игнорирует модификаторы получаемого урона (by seeing the true nature of reality).",
+        "hu": "{OwnerName} figyelmen kívül hagyja a kapott sebzés módosítóit (by seeing the true nature of reality).",
+        "pl": "Postać {OwnerName} ignoruje modyfikatory otrzymywanych obrażeń (by seeing the true nature of reality).",
+        "vi": "{OwnerName} bỏ qua các hệ số điều chỉnh sát thương nhận vào (by seeing the true nature of reality)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "OldLunarSakeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Old Lunar Sake",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "月之古酒",
+        "zh-Hant": "月之古酒",
+        "ja": "月の古代酒",
+        "ko": "달의 옛 술",
+        "es": "Sake lunar antiguo",
+        "fr": "Vieux Saké Lunaire",
+        "de": "Alter Mondsake",
+        "uk": "Старе Місячне Саке",
+        "ru": "Старое лунное сакэ",
+        "hu": "Ó Holdi Sake",
+        "pl": "Stara Księżycowa Sake",
+        "vi": "Rượu Cổ của Mặt Trăng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "OldLunarSakeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays a card with |Exile|, |Purify| {Value1}.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}打出具有|放逐|的牌时，|纯化|{Value1}。",
+        "zh-Hant": "每當{PlayerName}打出具有|放逐|的牌時，|純化|{Value1}。",
+        "ja": "{PlayerName}が|廃棄|を持つカードを使用するたび、|純化|{Value1}。",
+        "ko": "{PlayerName}가 |소멸|이 있는 카드를 사용할 때마다 |순화| {Value1}.",
+        "es": "Cada vez que {PlayerName} juegue una carta con |Exilio|, |Purifica| {Value1}.",
+        "fr": "Chaque fois que {PlayerName} joue une carte avec |Exil|, |purifiez| {Value1}.",
+        "de": "Immer wenn {PlayerName} eine Karte mit |Exil| spielt, |läutere| {Value1}.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту із властивістю |Знищується|, виконайте |Очищення| {Value1}.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает карту с |Изгнанием|, выполните |Очищение| {Value1}.",
+        "hu": "Valahányszor {PlayerName} egy |Száműz| tulajdonságú lapot játszik ki, |tisztogass| {Value1} manát.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagrywa kartę z |Wygnaniem|, |oczyść| {Value1}.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá có |Trục Xuất|, |Thanh Tẩy| {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PhilosophersStoneSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Philosopher's Stone",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "贤者之石",
+        "zh-Hant": "賢者之石",
+        "ja": "賢者の石",
+        "ko": "현자의 돌",
+        "es": "Piedra filosofal",
+        "fr": "Pierre Philosophale",
+        "de": "Stein der Philosophen",
+        "uk": "Філософський Камінь",
+        "ru": "Философский камень",
+        "hu": "Bölcsek Köve",
+        "pl": "Kamień Filozoficzny",
+        "vi": "Hòn đá Triết Gia"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemiesWithExhibits",
+      "resources": [
+        "Localization/en/StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "PhilosophersStoneSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains {Mana}, {PlayerName} gains that much minus {Value1} instead.",
+      "sourceResource": "Localization/en/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}获得{Mana}时，获得量减少{Value1}点。",
+        "zh-Hant": "每當{PlayerName}獲得{Mana}時，獲得量減少{Value1}點。",
+        "ja": "{PlayerName}が{Mana}を得るたび、その獲得量が{Value1}減る。",
+        "ko": "{PlayerName}가 {Mana}를 얻을 때마다 획득량이 {Value1} 감소합니다.",
+        "es": "Cada vez que {PlayerName} obtenga {Mana}, obtiene {Value1} menos.",
+        "fr": "Chaque fois que {PlayerName} gagne du {Mana}, ce gain est réduit de {Value1}.",
+        "de": "Immer wenn {PlayerName} {Mana} erhält, verringert sich der Gewinn um {Value1}.",
+        "uk": "Щоразу, коли {PlayerName} отримує {Mana}, отримана кількість зменшується на {Value1}.",
+        "ru": "Когда {PlayerName} получает {Mana}, получаемое количество уменьшается на {Value1}.",
+        "hu": "Valahányszor {PlayerName} {Mana} manát kap, {Value1} egységgel kevesebbet kap.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} otrzymuje {Mana}, otrzymuje o {Value1} mniej.",
+        "vi": "Mỗi khi {PlayerName} nhận {Mana}, lượng nhận được giảm {Value1}."
+      }
+    }
+  ]
+}

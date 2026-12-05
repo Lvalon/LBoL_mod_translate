@@ -1,0 +1,586 @@
+{
+  "schema": 1,
+  "workshopId": "3580097464",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reinforced Doll Barricade",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "加固人偶路障",
+        "zh-Hant": "加固人偶路障",
+        "es": "Barricada de muñecas reforzada",
+        "fr": "Barricade de poupées renforcée",
+        "de": "Verstärkte Puppenbarrikade",
+        "uk": "Укріплена барикада з ляльок",
+        "ru": "Укреплённая баррикада из кукол",
+        "hu": "Megerősített bábuakadály",
+        "pl": "Wzmocniona barykada z lalek",
+        "vi": "Rào chắn búp bê gia cố"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAfter {PlayerName} gains any amount of |Block| and |Barrier| during her turn, she gains {Value1} |Danmaku Shield| until the start of her next turn.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n在{PlayerName}的回合中，当其获得过|格挡|和|护盾|后，获得{Value1}层|弹幕防壁|，持续到其下个回合开始。",
+        "zh-Hant": "提供基礎法力{BaseMana}。\n在{PlayerName}的回合中，當其獲得過|格擋|和|護盾|後，獲得{Value1}層|彈幕防壁|，持續到其下個回合開始。",
+        "es": "Agrega {BaseMana} al maná base.\nCuando {PlayerName} haya ganado tanto |Bloqueo| como |Barrera| durante su turno, gana {Value1} de |Escudo de danmaku| hasta el inicio de su siguiente turno.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nLorsque {PlayerName} a gagné à la fois du |Bouclier| et de la |Barrière| pendant son tour, elle gagne {Value1} de |Rempart de danmaku| jusqu’au début de son prochain tour.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nSobald {PlayerName} im eigenen Zug sowohl |Block| als auch |Barriere| erhalten hat, erhält sie bis zum Beginn ihres nächsten Zugs {Value1} Stapel |Danmaku-Schild|.",
+        "uk": "Додає {BaseMana} до загальної мани.\nКоли протягом свого ходу {PlayerName} отримує і |Блок|, і |Бар'єр|, вона отримує {Value1} рів. ефекту |Щит данмаку| до початку свого наступного ходу.",
+        "ru": "Добавляет {BaseMana} к вашей базовой мане.\nКогда в свой ход {PlayerName} получает и |Защиту|, и |Барьер|, она получает {Value1} ур. эффекта |Щит данмаку| до начала своего следующего хода.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nHa {PlayerName} a saját fordulójában |Blokkolást| és |Gátat| is kapott, {Value1} |Danmaku Pajzsot| kap a következő fordulója kezdetéig.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nGdy {PlayerName} zyska w swojej turze zarówno |Blok|, jak i |Barierę|, zyskuje {Value1} poziomu efektu |Tarcza danmaku| do początku swojej następnej tury.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nSau khi {PlayerName} nhận cả |Khiên| lẫn |Hộ Giáp| trong lượt của mình, nhận {Value1} tầng |Khiên đạn mạc| cho đến đầu lượt tiếp theo của cô ấy."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "GainedBlock"
+      ],
+      "sourceLocale": "en",
+      "source": "\n{PlayerName} has gained |Block| this turn.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "\n{PlayerName}本回合已获得|格挡|。",
+        "zh-Hant": "\n{PlayerName}本回合已獲得|格擋|。",
+        "es": "\n{PlayerName} ha ganado |Bloqueo| este turno.",
+        "fr": "\n{PlayerName} a gagné du |Bouclier| ce tour-ci.",
+        "de": "\n{PlayerName} hat in diesem Zug |Block| erhalten.",
+        "uk": "\nЦього ходу {PlayerName} вже отримала |Блок|.",
+        "ru": "\nВ этом ходу {PlayerName} получила |Защиту|.",
+        "hu": "\n{PlayerName} ebben a fordulóban kapott |Blokkolást|.",
+        "pl": "\n{PlayerName} zyskała w tej turze |Blok|.",
+        "vi": "\n{PlayerName} đã nhận |Khiên| trong lượt này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "AliceShield",
+        "GainedShield"
+      ],
+      "sourceLocale": "en",
+      "source": "\n{PlayerName} has gained |Barrier| this turn.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "\n{PlayerName}本回合已获得|护盾|。",
+        "zh-Hant": "\n{PlayerName}本回合已獲得|護盾|。",
+        "es": "\n{PlayerName} ha ganado |Barrera| este turno.",
+        "fr": "\n{PlayerName} a gagné de la |Barrière| ce tour-ci.",
+        "de": "\n{PlayerName} hat in diesem Zug |Barriere| erhalten.",
+        "uk": "\nЦього ходу {PlayerName} вже отримала |Бар'єр|.",
+        "ru": "\nВ этом ходу {PlayerName} получила |Барьер|.",
+        "hu": "\n{PlayerName} ebben a fordulóban kapott |Gátat|.",
+        "pl": "\n{PlayerName} zyskała w tej turze |Barierę|.",
+        "vi": "\n{PlayerName} đã nhận |Hộ Giáp| trong lượt này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "BrickManual",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Bricks and You\"",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "《砖块与你》",
+        "zh-Hant": "《磚塊與你》",
+        "es": "«Los ladrillos y tú»",
+        "fr": "« Les briques et vous »",
+        "de": "„Du und deine Ziegelsteine“",
+        "uk": "«Цеглини й ви»",
+        "ru": "«Кирпичи и вы»",
+        "hu": "„Te és a téglák”",
+        "pl": "„Cegły i ty”",
+        "vi": "«Gạch và bạn»"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "BrickManual",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDraw {Value1:plural one='an additional card' other='% additional cards'} during the draw step.\nAt the start of {PlayerName}'s turn, choose {Value1:plural one='a card' other='% cards'} from the hand to shuffle into the draw pile.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n抽牌阶段多抽 {Value1} 张牌。\n{PlayerName}的回合开始时，从手牌中选{Value1}张洗入抽牌堆。",
+        "zh-Hant": "提供基礎法力{BaseMana}。\n抽牌階段多抽 {Value1} 張牌。\n{PlayerName}的回合開始時，從手牌中選{Value1}張洗入抽牌堆。",
+        "es": "Agrega {BaseMana} al maná base.\nRoba {Value1} carta{Value1:plural one='' other='s'} más durante la fase de robo.\nAl inicio del turno de {PlayerName}, elige {Value1:plural one='una carta' other='% cartas'} de la mano y barájala{Value1:plural one='' other='s'} en la pila de robo.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nPiochez {Value1} {Value1:plural one='carte' other='cartes'} de plus pendant l'étape de pioche.\nAu début du tour de {PlayerName}, choisissez {Value1:plural one='une carte' other='% cartes'} de votre main et mélangez {Value1:plural one='cette carte' other='ces cartes'} à la pioche.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nZiehe in der Ziehphase {Value1} zusätzliche Karte{Value1:plural one='' other='n'}.\nWähle zu Beginn des Zugs von {PlayerName} {Value1:plural one='eine Karte' other='% Karten'} aus deiner Hand und mische sie in den Ziehstapel.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПід час стадії добору добирайте на {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} більше.\nНа початку ходу персонажа {PlayerName} виберіть {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} із руки й замішайте в стос добору.",
+        "ru": "Добавляет {BaseMana} к вашей базовой мане.\nВо время фазы добора берите на {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} больше.\nВ начале хода персонажа {PlayerName} выберите {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} из руки и замешайте в стопку добора.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA húzó lépés során {Value1} kártyával többet húz.\n{PlayerName} fordulója elején válassz {Value1} lapot a kezedből, és keverd vissza a húzópakliba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nDobierz o {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} więcej podczas fazy doboru.\nNa początku tury postaci {PlayerName} wybierz {Value1:plural one='jedną kartę' few='% karty' many='% kart' other='% kart'} z ręki i wtasuj do stosu doboru.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nBốc thêm {Value1} lá khi bốc bài đầu lượt.\nKhi bắt đầu lượt của {PlayerName}, chọn {Value1} lá trên tay để trộn vào chồng bài bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KanakoOnbashira",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Battle Onbashira",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "战斗御柱",
+        "zh-Hant": "戰鬥御柱",
+        "es": "Onbashira de combate",
+        "fr": "Onbashira de combat",
+        "de": "Kampf-Onbashira",
+        "uk": "Бойова онбашіра",
+        "ru": "Боевая онбасира",
+        "hu": "Harci Onbashira",
+        "pl": "Bojowy Onbashira",
+        "vi": "Ngự Trụ chiến đấu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KanakoOnbashira",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf {Value1} or more different orbs of mana are spent to play an |Ability| card, refund {Value2} of them at random.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n若打出一张|能力|牌时消耗了至少{Value1}种不同的法力，则随机返还其中{Value2}点法力。",
+        "zh-Hant": "提供基礎法力{BaseMana}。\n若打出一張|能力|牌時消耗了至少{Value1}種不同的法力，則隨機返還其中{Value2}點法力。",
+        "es": "Agrega {BaseMana} al maná base.\nSi gastas maná de al menos {Value1} colores distintos al jugar una carta de |Habilidad|, recupera {Value2} unidades del maná gastado, elegidas al azar.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nSi vous dépensez au moins {Value1} types de mana différents pour jouer une carte de |Pouvoir|, récupérez au hasard {Value2} des manas dépensés.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn du beim Ausspielen einer |Talent|-Karte Mana in mindestens {Value1} verschiedenen Farben ausgibst, erhältst du zufällig {Value2} Einheiten des ausgegebenen Manas zurück.",
+        "uk": "Додає {BaseMana} до загальної мани.\nЯкщо на розіграш карти |Таланту| витрачено ману щонайменше {Value1} різних кольорів, поверніть навмання {Value2} од. витраченої мани.",
+        "ru": "Добавляет {BaseMana} к вашей базовой мане.\nЕсли на розыгрыш карты |Навыка| потрачено не менее {Value1} разных видов маны, верните {Value2} случайных единиц потраченной маны.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nHa egy |Képesség| kártya kijátszására legalább {Value1} különböző típusú manát költesz, a felhasznált manából {Value2} véletlenszerű egységet visszakapsz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nJeśli na zagranie karty |Zdolności| wydasz manę w co najmniej {Value1} różnych kolorach, odzyskaj losowo {Value2} jedn. wydanej many.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNếu tiêu mana thuộc ít nhất {Value1} loại khác nhau để chơi một lá |Năng Lực|, hoàn lại ngẫu nhiên {Value2} mana đã tiêu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KeikiTools",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sculpting Tools",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "塑像工具",
+        "zh-Hant": "塑像工具",
+        "es": "Herramientas de escultura",
+        "fr": "Outils de sculpture",
+        "de": "Bildhauerwerkzeug",
+        "uk": "Інструменти скульптора",
+        "ru": "Инструменты скульптора",
+        "hu": "Szobrászszerszámok",
+        "pl": "Narzędzia rzeźbiarskie",
+        "vi": "Dụng cụ điêu khắc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "KeikiTools",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, convert {Value1} of the most abundant mana color to {Mana}.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n在{PlayerName}的回合开始时，将其数量最多的那种颜色的法力中的{Value1}点转化为{Mana}。",
+        "zh-Hant": "提供基礎法力{BaseMana}。\n在{PlayerName}的回合開始時，將其數量最多的那種顏色的法力中的{Value1}點轉化為{Mana}。",
+        "es": "Agrega {BaseMana} al maná base.\nAl inicio del turno de {PlayerName}, convierte {Value1} unidades del color de maná más abundante en {Mana}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du tour de {PlayerName}, convertissez {Value1} unités du mana de la couleur la plus abondante en {Mana}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWandle zu Beginn des Zugs von {PlayerName} {Value1} Mana der häufigsten Manafarbe in {Mana} um.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку ходу персонажа {PlayerName} перетворіть {Value1} од. мани найпоширенішого кольору на {Mana}.",
+        "ru": "Добавляет {BaseMana} к вашей базовой мане.\nВ начале хода персонажа {PlayerName} превратите {Value1} ед. маны самого распространённого цвета в {Mana}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{PlayerName} fordulója elején alakíts át {Value1} egységet a leggyakoribb manaszínből {Mana} manává.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku tury postaci {PlayerName} zamień {Value1} many w najliczniejszym kolorze na {Mana}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi bắt đầu lượt của {PlayerName}, chuyển {Value1} mana thuộc màu có nhiều nhất thành {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSword",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wolf Tengu's Blade",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "白狼天狗之刃",
+        "zh-Hant": "白狼天狗之刃",
+        "es": "Hoja de la tengu loba",
+        "fr": "Lame de la Tengu Louve",
+        "de": "Klinge der Wolfstengu",
+        "uk": "Клинок вовчиці-тенґу",
+        "ru": "Клинок волка-тэнгу",
+        "hu": "A farkas tengu pengéje",
+        "pl": "Ostrze wilczej tengu",
+        "vi": "Lưỡi kiếm Thiên Cẩu Sói"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAfter {PlayerName} deals attack damage to a single enemy, if there are no other enemies with |Wolf Tengu's Focus|, apply {Value1} |Wolf Tengu's Focus| per hit to the target.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n当{PlayerName}对单个敌人造成攻击伤害后，若没有其他敌人拥有|白狼天狗的专注|，则每次命中都对目标施加{Value1}层|白狼天狗的专注|。",
+        "zh-Hant": "提供基礎法力{BaseMana}。\n當{PlayerName}對單個敵人造成攻擊傷害後，若沒有其他敵人擁有|白狼天狗的專注|，則每次命中都對目標施加{Value1}層|白狼天狗的專注|。",
+        "es": "Agrega {BaseMana} al maná base.\nCuando {PlayerName} inflige daño de ataque a un solo enemigo, si ningún otro enemigo tiene |Concentración de la tengu loba|, aplica {Value1} de |Concentración de la tengu loba| al objetivo por cada impacto.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nLorsque {PlayerName} inflige des dégâts d’attaque à un seul ennemi, si aucun autre ennemi n’a |Concentration de la Tengu Louve|, appliquez {Value1} de |Concentration de la Tengu Louve| à la cible par coup.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn {PlayerName} einem einzelnen Gegner Angriffsschaden zufügt und kein anderer Gegner |Fokus der Wolfstengu| hat, belege das Ziel pro Treffer mit {Value1} Stapel |Fokus der Wolfstengu|.",
+        "uk": "Додає {BaseMana} до загальної мани.\nЯкщо {PlayerName} завдає шкоди атакою одному ворогові й інші вороги не мають ефекту |Зосередженість вовчиці-тенґу|, за кожне влучання накладіть на ціль {Value1} рів. ефекту |Зосередженість вовчиці-тенґу|.",
+        "ru": "Добавляет {BaseMana} к вашей базовой мане.\nКогда {PlayerName} наносит урон атакой одному врагу, если ни у одного другого врага нет эффекта |Сосредоточенность волка-тэнгу|, каждое попадание накладывает на цель {Value1} ур. эффекта |Сосредоточенность волка-тэнгу|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nHa {PlayerName} támadással egyetlen ellenfélnek okoz sebzést, és másik ellenfélen nincs |A farkas tengu összpontosítása|, találatonként {Value1} réteg |A farkas tengu összpontosítása| kerül a célpontra.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nGdy {PlayerName} zada jednemu wrogowi obrażenia od ataku, jeśli żaden inny wróg nie ma efektu |Skupienie wilczej tengu|, nałóż na cel {Value1} jednostek efektu |Skupienie wilczej tengu| za każde trafienie.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi {PlayerName} gây sát thương tấn công lên một kẻ địch duy nhất, nếu không kẻ địch nào khác có |Tập Trung của Thiên Cẩu Sói|, mỗi lần đánh trúng sẽ áp dụng {Value1} tầng |Tập Trung của Thiên Cẩu Sói| lên mục tiêu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "SeigaHairpin",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wicked Hermit's Hairpin",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "邪仙的发簪",
+        "zh-Hant": "邪仙的髮簪",
+        "es": "Horquilla de la ermitaña malvada",
+        "fr": "Épingle de l’ermite maléfique",
+        "de": "Haarnadel der bösen Einsiedlerin",
+        "uk": "Шпилька лихої відлюдниці",
+        "ru": "Шпилька злой отшельницы",
+        "hu": "A gonosz remete hajtűje",
+        "pl": "Spinka niegodziwej pustelniczki",
+        "vi": "Trâm cài của tà tiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "Exhibits_En.yaml",
+        "Exhibits_Ja.yaml",
+        "Exhibits_Ko.yaml"
+      ],
+      "path": [
+        "SeigaHairpin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf {PlayerName} has |Weak| or |Vulnerable|, treat all enemies as if they had the respective debuff.\nThis effect ignores enemy immunities.",
+      "sourceResource": "Exhibits_En.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n若{PlayerName}拥有|虚弱|或|易伤|，则视同所有敌人也拥有相应的负面状态。\n此效果无视敌人的免疫。",
+        "zh-Hant": "提供基礎法力{BaseMana}。\n若{PlayerName}擁有|虛弱|或|易傷|，則視同所有敵人也擁有相應的負面狀態。\n此效果無視敵人的免疫。",
+        "es": "Agrega {BaseMana} al maná base.\nSi {PlayerName} está |Débil| o |Vulnerable|, trata a todos los enemigos como si tuvieran el estado negativo correspondiente.\nEste efecto ignora las inmunidades de los enemigos.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nSi {PlayerName} est |Faible| ou |Vulnérable|, traitez tous les ennemis comme s’ils avaient le malus correspondant.\nCet effet ignore les immunités des ennemis.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn {PlayerName} |Schwach| oder |Verwundbar| ist, werden alle Gegner so behandelt, als hätten sie den jeweiligen negativen Effekt.\nDieser Effekt ignoriert gegnerische Immunitäten.",
+        "uk": "Додає {BaseMana} до загальної мани.\nЯкщо {PlayerName} має |Слабкість| або |Вразливість|, вважайте, що всі вороги мають відповідний негативний ефект.\nЦей ефект ігнорує імунітет ворогів.",
+        "ru": "Добавляет {BaseMana} к вашей базовой мане.\nЕсли у {PlayerName} есть |Слабость| или |Уязвимость|, считайте, что у всех врагов есть соответствующий отрицательный эффект.\nЭтот эффект игнорирует иммунитет врагов.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nHa {PlayerName} |Gyenge| vagy |Sebezhetőség| hatás alatt áll, minden ellenfél úgy számít, mintha ő is az adott negatív hatás alatt állna.\nEz a hatás figyelmen kívül hagyja az ellenfelek immunitását.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nJeśli na postać {PlayerName} działa |Bezsilność| lub efekt |Wrażliwy|, traktuj wszystkich wrogów tak, jakby mieli odpowiedni efekt negatywny.\nTen efekt ignoruje odporność wrogów.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNếu {PlayerName} có |Suy Nhược| hoặc |Dễ Tổn Hại|, mọi kẻ địch được tính như đang có hiệu ứng bất lợi tương ứng.\nHiệu ứng này bỏ qua miễn nhiễm của kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "AliceShieldProtection",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Danmaku Shield",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {
+        "zh-Hans": "弹幕防壁",
+        "zh-Hant": "彈幕防壁",
+        "es": "Escudo de danmaku",
+        "fr": "Rempart de danmaku",
+        "de": "Danmaku-Schild",
+        "uk": "Щит данмаку",
+        "ru": "Щит данмаку",
+        "hu": "Danmaku Pajzs",
+        "pl": "Tarcza danmaku",
+        "vi": "Khiên đạn mạc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "AliceShieldProtection",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes {Level} less attack damage until the start of her next turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {
+        "zh-Hans": "直到{OwnerName}的下个回合开始，其受到的攻击伤害减少{Level}点。",
+        "zh-Hant": "直到{OwnerName}的下個回合開始，其受到的攻擊傷害減少{Level}點。",
+        "es": "{OwnerName} recibe {Level} menos de daño de ataque hasta el inicio de su siguiente turno.",
+        "fr": "{OwnerName} subit {Level} dégât{Level:plural one='' other='s'} d’attaque de moins jusqu’au début de son prochain tour.",
+        "de": "{OwnerName} erleidet bis zum Beginn ihres nächsten Zugs {Level} weniger Angriffsschaden.",
+        "uk": "{OwnerName} отримує на {Level} менше шкоди від атак до початку свого наступного ходу.",
+        "ru": "{OwnerName} получает на {Level} меньше урона от атак до начала своего следующего хода.",
+        "hu": "{OwnerName} a következő fordulója kezdetéig {Level} ponttal kevesebb sebzést kap támadásokból.",
+        "pl": "{OwnerName} otrzymuje o {Level} mniej obrażeń od ataków do początku swojej następnej tury.",
+        "vi": "{OwnerName} nhận ít hơn {Level} sát thương từ đòn tấn công cho đến đầu lượt tiếp theo của mình."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "AliceShieldProtection",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes less attack damage equal to amount of stacks until the start of her next turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {
+        "zh-Hans": "直到{OwnerName}的下个回合开始，其受到的攻击伤害减少，减少值等于本状态的层数。",
+        "zh-Hant": "直到{OwnerName}的下個回合開始，其受到的攻擊傷害減少，減少值等於本狀態的層數。",
+        "es": "Hasta el inicio de su siguiente turno, {OwnerName} reduce el daño de ataque recibido en la cantidad de acumulaciones.",
+        "fr": "Jusqu’au début de son prochain tour, {OwnerName} réduit les dégâts d’attaque subis du nombre de cumuls de cet effet.",
+        "de": "Bis zum Beginn ihres nächsten Zugs erleidet {OwnerName} pro Stapel dieses Effekts einen Punkt weniger Angriffsschaden.",
+        "uk": "До початку свого наступного ходу {OwnerName} отримує менше шкоди від атак на кількість рівнів цього ефекту.",
+        "ru": "До начала своего следующего хода {OwnerName} получает меньше урона от атак на величину уровня эффекта.",
+        "hu": "{OwnerName} a következő fordulója kezdetéig annyival kevesebb sebzést kap támadásokból, ahány réteg van ebből a hatásból.",
+        "pl": "Do początku swojej następnej tury {OwnerName} otrzymuje mniej obrażeń od ataków. Redukcja jest równa poziomowi tego efektu.",
+        "vi": "Cho đến đầu lượt tiếp theo của mình, {OwnerName} nhận ít sát thương từ đòn tấn công hơn, với mức giảm bằng số tầng hiệu ứng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSwordFocus",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wolf Tengu's Focus",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {
+        "zh-Hans": "白狼天狗的专注",
+        "zh-Hant": "白狼天狗的專注",
+        "es": "Concentración de la tengu loba",
+        "fr": "Concentration de la Tengu Louve",
+        "de": "Fokus der Wolfstengu",
+        "uk": "Зосередженість вовчиці-тенґу",
+        "ru": "Сосредоточенность волка-тэнгу",
+        "hu": "A farkas tengu összpontosítása",
+        "pl": "Skupienie wilczej tengu",
+        "vi": "Tập Trung của Thiên Cẩu Sói"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSwordFocus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes {Level} additional attack damage.\nLasts until the end of {PlayerName}'s turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}受到的攻击伤害增加{Level}点。\n持续到{PlayerName}的回合结束。",
+        "zh-Hant": "{OwnerName}受到的攻擊傷害增加{Level}點。\n持續到{PlayerName}的回合結束。",
+        "es": "{OwnerName} recibe {Level} más de daño de ataque.\nDura hasta el final del turno de {PlayerName}.",
+        "fr": "{OwnerName} subit {Level:plural one='% dégât d’attaque supplémentaire' other='% dégâts d’attaque supplémentaires'}.\nDure jusqu’à la fin du tour de {PlayerName}.",
+        "de": "{OwnerName} erleidet {Level} zusätzlichen Angriffsschaden.\nHält bis zum Ende des Zugs von {PlayerName} an.",
+        "uk": "{OwnerName} отримує на {Level} більше шкоди від атак.\nДіє до кінця ходу персонажа {PlayerName}.",
+        "ru": "{OwnerName} получает на {Level} больше урона от атак.\nДействует до конца хода персонажа {PlayerName}.",
+        "hu": "{OwnerName} támadásokból {Level} ponttal több sebzést kap.\n{PlayerName} fordulójának végéig tart.",
+        "pl": "{OwnerName} otrzymuje o {Level} więcej obrażeń od ataków.\nTrwa do końca tury postaci {PlayerName}.",
+        "vi": "{OwnerName} nhận thêm {Level} sát thương từ đòn tấn công.\nKéo dài đến hết lượt của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShiningExhibitsPlus",
+      "resources": [
+        "StatusEffects_En.yaml",
+        "StatusEffects_Ja.yaml",
+        "StatusEffects_Ko.yaml"
+      ],
+      "path": [
+        "MomijiSwordFocus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes additional attack damage equal to amount of stacks.\nLasts until the end of {PlayerName}'s turn.",
+      "sourceResource": "StatusEffects_En.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}受到的攻击伤害增加，增加值等于本状态的层数。\n持续到{PlayerName}的回合结束。",
+        "zh-Hant": "{OwnerName}受到的攻擊傷害增加，增加值等於本狀態的層數。\n持續到{PlayerName}的回合結束。",
+        "es": "{OwnerName} recibe un punto más de daño de ataque por cada acumulación de este efecto.\nDura hasta el final del turno de {PlayerName}.",
+        "fr": "{OwnerName} subit un dégât d’attaque de plus par cumul de cet effet.\nDure jusqu’à la fin du tour de {PlayerName}.",
+        "de": "{OwnerName} erleidet pro Stapel dieses Effekts einen Punkt zusätzlichen Angriffsschaden.\nHält bis zum Ende des Zugs von {PlayerName} an.",
+        "uk": "{OwnerName} отримує більше шкоди від атак на кількість рівнів цього ефекту.\nДіє до кінця ходу персонажа {PlayerName}.",
+        "ru": "{OwnerName} получает больше урона от атак на величину уровня эффекта.\nДействует до конца хода персонажа {PlayerName}.",
+        "hu": "{OwnerName} támadásokból annyival több sebzést kap, ahány réteg van ebből a hatásból.\n{PlayerName} fordulójának végéig tart.",
+        "pl": "{OwnerName} otrzymuje więcej obrażeń od ataków. Dodatkowe obrażenia są równe poziomowi tego efektu.\nTrwa do końca tury postaci {PlayerName}.",
+        "vi": "{OwnerName} nhận thêm sát thương từ đòn tấn công bằng số tầng hiệu ứng.\nKéo dài đến hết lượt của {PlayerName}."
+      }
+    }
+  ]
+}

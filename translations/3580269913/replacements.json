@@ -1,0 +1,3559 @@
+{
+  "schema": 1,
+  "workshopId": "3580269913",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTransmigrationSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value2} times.\n|When Played or Exiled|: Apply {Value1} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを{Value2}回与える。\n|プレイ又は廃棄された時|：敵全体に|ロックオン|{Value1}を与える。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value2}번 줍니다.\n|사용하거나 소멸할 시|: 모든 적에게 |록온|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを{Value2}回与える。\n|プレイ又は廃棄された時|: 敵全体に|ロックオン|{Value1}を与える。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value2}번 줍니다.\n|사용하거나 소멸할 시|: 모든 적에게 |록 온|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuCounterSignalling",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Block} |Riposte|.\n|While in hand|: Whenever an enemy gains a debuff, increase {SelfName} |Block| and |Riposte| by {Value1} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|反撃|{Block}を得る。\n|手札にある間|：敵がデバフを受けるたび、この戦闘中{SelfName}の|ブロック|と|反撃|を{Value1}増加させる。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|반격|을 {Block} 얻습니다.\n|손에 있을 경우|: 적이 부정적 효과를 받을 때마다 이번 전투에서 {SelfName}의 |방어|와 |반격|이 {Value1} 증가합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Block} 点|还击|。\n|手牌中|：每当敌人受到负面状态时，本场战斗中{SelfName}的|格挡|和|还击|提高 {Value1} 点。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|反撃|{Block}を得る。\n|手札にある時|: 敵がデバフを得る度に、戦闘終了まで|ブロック|と|反撃|を{Value1}増やす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|반격|을 {Block} 얻습니다.\n|손에 있을시|: 적이 부정적 효과를 얻으면, {SelfName}의 |방어|와 |반격|이 이번 전투동안 {Value1} 증가합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Block} 点|还击|。\n|手牌中|：每当敌人受到负面状态时，|格挡|和|还击|提高 {Value1} 点。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBizarenessSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains |Lock On|, also apply {Level} |Poison|.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|ロックオン|を得る度、さらに|毒|{Level}を与える。",
+        "ko": "적이 |록온|을 얻을 때마다 |중독|을 {Level} 추가로 줍니다."
+      },
+      "authorText": {
+        "ja": "対象に|ロックオン|を与える度、|毒|{Level}を与える。",
+        "ko": "적이 |록 온|을 받을 때 마다, 추가로 |중독|을 {Level} 받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBlockG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuHakugyokurou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}.\nWhenever {Value1} attacks are played, deal {Value2} damage to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, {Mana}를 얻습니다.\n공격 카드를 {Value1}장 사용할 때마다 모든 적에게 피해를 {Value2} 줍니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}。\n每打出 {Value1} 张攻击牌，对所有敌人造成 {Value2} 点伤害。"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시, {Mana}를 얻습니다.\n공격 카드를 {Value1}장 사용시, 모든 적에게 피해를 {Value2} 줍니다.",
+        "zh-Hans": "|回合开始时|：获得 {Mana}。\n|手牌中|： 每打出 {Value1} 张攻击牌，对所有敌人造成 {Value2} 点伤害。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuScatteredFlowers",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nApply {Value1} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n모든 적에게 |록온|을 {Value1} 줍니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n对所有敌人施加 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n모든 적에게 |록 온|을 {Value1} 줍니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n对所有敌人施加 {Value1} 层|锁定|。  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSlashOfPresent",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|록온|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|록 온|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSwordAuraSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, |Upgrade| the leftmost {Level} upgradable card{Level:plural one='' other='s'} in the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 손에서 가장 왼쪽에 있는 강화 가능한 카드 {Level}장을 |강화|합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，|升级|最左侧的 {Level} 张可升级的手牌。"
+      },
+      "authorText": {
+        "ko": "At the start of {PlayerName}'s turn, |Upgrade| the leftmost {Level} card{Level:plural one='' other='s'} in the hand.",
+        "zh-Hans": "{PlayerName}的回合开始时，|升级|最左侧的 {Level} 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWatchtowerSwordSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals attack damage, also apply {Level} |Lock On|.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 공격 피해를 줄 때마다 |록온|을 {Level} 추가로 줍니다.",
+        "zh-Hans": "每当{PlayerName}造成攻击伤害时，还会施加 {Level} 层|锁定|。"
+      },
+      "authorText": {
+        "ko": "피해를 가할 때 마다, |록 온|을 {Level} 줍니다.",
+        "zh-Hans": "每当{PlayerName}造成攻击伤害时，还会施加 {Level} {Value1} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAppearingAndDisappearing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} card{Value1:plural one='' other='s'} from the hand, draw pile, and discard pile.\nThen, add to the discard pile any {PlayerColor}Youmu{EndPlayerColor} |Ethereal| card |Exiled| by this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札、山札、捨て札から{Value1}枚までのカードを|廃棄|する。\nその後、この効果で|廃棄|された{PlayerColor}妖夢{EndPlayerColor}の|虚無|カードを捨て札に加える。",
+        "ko": "손, 뽑을 카드 더미, 버린 카드 더미에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n그 후, 이 효과로 |소멸|된 {PlayerColor}요우무{EndPlayerColor}의 |휘발성| 카드를 버린 카드 더미에 넣습니다.",
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中选择至多 {Value1} 张牌|放逐|。\n然后，将因此被|放逐|的{PlayerColor}妖梦{EndPlayerColor}|虚无|牌加入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "手札、山札、捨て札から{Value1}枚までのカードを|廃棄|する。この効果によって|廃棄|された{PlayerColor}妖夢{EndPlayerColor}の|虚無|カードを捨て札に加える。",
+        "ko": "손, 뽑을 카드 더미, 버린 카드 더미의 카드를 {Value1}장 |소멸|시킵니다.\n버린 카드 더미에 이 효과로 소멸된 무작위 {PlayerColor}요우무{EndPlayerColor} 의 |휘발성|카드를 추가합니다",
+        "zh-Hans": "选择手牌，弃牌堆和抽牌堆中至多 {Value1} 张牌|放逐|。\n然后将因此|放逐|的妖梦|虚无|牌洗入弃牌堆。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuNetherMeditation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value2} attack card in the hand. Add {Value1} |Copy| of it to the hand.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札の攻撃カードを{Value2}枚まで選ぶ。その|複製|を{Value1}枚手札に加える。\n|抜刀|",
+        "ko": "손의 공격 카드를 최대 {Value2}장 고릅니다. 그 카드의 |복사본|을 {Value1}장 손에 넣습니다.\n|발도|합니다.",
+        "zh-Hans": "选择至多 {Value2} 张手牌中的攻击牌，将其 {Value1} 张|复制品|加入手中。\n|拔刀|。"
+      },
+      "authorText": {
+        "ja": "手札から {Value2}枚まで攻撃カードを選ぶ。その|コピー|{Value1}枚手札に加える。\n|抜刀|",
+        "ko": "손의 공격 카드를 {Value2}장까지 선택합니다.\n|복사본|을 {Value1}장 가져옵니다.\n|발도|합니다.",
+        "zh-Hans": "选择手牌中的 {Value2} 张攻击牌。\n将它的 {Value1} 张|复制|加入手中。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBloodOfAsuraSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays an attack card, gain {Level} |Firepower|.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 공격 카드를 사용할 때마다 |화력|을 {Level} 얻습니다.",
+        "zh-Hans": "每当{PlayerName}打出一张攻击牌时，获得 {Level} 点|火力|。"
+      },
+      "authorText": {
+        "ko": "|참|카드 사용시, |화력|을 {Level} 얻습니다.",
+        "zh-Hans": "每当一张名为|斩|的牌被打出时，获得 {Level} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSwordAura",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nAt the start of {PlayerName}'s turn, |Upgrade| the leftmost upgradable card in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|화력|을 {Value1} 얻습니다.\n{PlayerName}의 턴 시작 시, 손에서 강화 가능한 가장 왼쪽의 카드를 |강화|합니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n{PlayerName}的回合开始时，|升级|最左侧的一张可升级的手牌。"
+      },
+      "authorText": {
+        "ko": "|화력|을 {Value1} 얻습니다.\n{PlayerName}의 턴 시작시, 가장 왼쪽의 카드를 |강화|합니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n{PlayerName}的回合开始时，|升级|最左侧的 {Level} 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuExhibitG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Youmu| are added to the card pool.\nAt the start of combat, apply {Value1} |Lock On| to each enemy.\nWhen applied to enemies, |Lock On| doesn't decrease below {Value2} and debuff removal halves the amount of |Lock On| instead.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|妖夢|専用のカードが出現するようになる。\n戦闘開始時、敵全体に|ロックオン|{Value1}を与える。\n敵に付与された|ロックオン|は{Value2}未満に減少せず、デバフ解除時は|ロックオン|が除去される代わりに半減する。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |요우무|의 전용 카드가 카드 풀에 추가됩니다.\n전투 시작 시 모든 적에게 |록온|을 {Value1} 줍니다.\n적에게 부여된 |록온|은 {Value2} 미만으로 감소하지 않으며, 부정적 효과가 제거될 때 |록온|이 제거되는 대신 절반으로 줄어듭니다.",
+        "zh-Hans": "提供基础法力{Mana}，|妖梦|的专属卡牌会加入牌池。\n战斗开始时，对所有敌人施加 {Value1} 层|锁定|。\n敌人身上的|锁定|不会低于 {Value2} 层，且负面状态被移除时，|锁定|改为减半。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に {Mana}を加える。|妖夢| 固有のカードが出現するようになる.\n戦闘開始時、 敵全体に|ロックオン|{Value1}を与える。敵に適用された|ロックオン|は{Value2}未満には減少せず、デバフ解除時は|ロックオン| の値が半減する代わりに除去される。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |요우무|의 전용 카드가 카드 풀에 추가됩니다.\n첫 턴 시작 시, 모든 적에게 |록 온|을 {Value1} 줍니다.\n적에게 적용될 시, |록 온|은 {Value2} 이하로 감소하지 않으며, 부정적 효과 제거는 대신 |록 온|을 절반으로 줄입니다.",
+        "zh-Hans": "提供基础法力{Mana}，|妖梦|的专属卡牌会加入牌池。\n战斗开始时，对所有敌人施加 {Value1} 层|锁定|。\n敌人的|锁定|不会低于 {Value2} ，且敌人清除时仅移除一半的|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSatelliteSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nWhenever {PlayerName} |Unsheathes|, return {SelfName} from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}이(가) |발도|할 때마다 버린 카드 더미의 {SelfName}을 손으로 가져옵니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n当{PlayerName}|拔刀|时，{SelfName}从弃牌堆回到手中。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|발도|할때마다, 버린 카드 더미에서 {SelfName}를 가져옵니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n当{PlayerName}|拔刀|时，{SelfName}从弃牌堆回到手中。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAgelessObsession",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On| to each enemy.\nWhenever an enemy gains |Lock On|, double the amount gained.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|ロックオン|{Value1}を与える。\n敵が|ロックオン|を受けるたび、その量が2倍になる。",
+        "ko": "모든 적에게 |록온|을 {Value1} 줍니다.\n적이 |록온|을 얻을 때마다 획득량이 2배가 됩니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|锁定|。\n每当敌人受到|锁定|时，受到的层数翻倍。"
+      },
+      "authorText": {
+        "ja": "すべての敵に|ロックオン|{Value1}を与える。\n対象が受けるロックオンを受けるとき、その量は倍になる。",
+        "ko": "모든 적에게 |록 온|을 {Value1} 줍니다.\n적이 |록 온|을 얻을 때 마다, 획득량이 2배가 됩니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|锁定|。\n敌人受到的|锁定|翻倍。     "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDrawNextTurnSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw Next Turn",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターンにドロー"
+      },
+      "authorText": {
+        "ja": "Draw Next Turn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInclemency",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nAll cards in the hand |temporarily cost| {Mana}.\nNo more cards can be drawn this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n손의 모든 카드의 코스트가 |일시적으로| {Mana}로 변경됩니다.\n이번 턴에 추가로 카드를 뽑을 수 없습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n所有手牌|暂塑|为{Mana}。\n本回合内无法再抽牌。"
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n손의 모든 카드가 |일시비용|{Mana}이 됩니다.\n이번 턴에 더이상 카드를 뽑을 수 없습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n所有手牌 |暂塑|为 {Mana}。\n本回合内无法再抽牌。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSilentNirvana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains a debuff, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵がデバフを受けるたび、{Value1}|ブロック|を得る。",
+        "ko": "적이 부정적 효과를 받을 때마다 |방어|를 {Value1} 얻습니다.",
+        "zh-Hans": "每当敌人受到负面状态时，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "敵にデバフを与えるたびに、{Value1}|ブロック|を得る。",
+        "ko": "적이 상태이상을 받을 때 마다, |방어|를 {Value1} 얻습니다.",
+        "zh-Hans": "每当敌人受到负面状态时，获得 {Value1} 点|格挡|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSlashOfKarmicWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|Lock On| increases {SelfName} damage {Value2} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|ロックオン|による{SelfName}のダメージ増加は{Value2}倍になる。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|록온|으로 인한 {SelfName}의 피해 증가량이 {Value2}배가 됩니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|锁定|对{SelfName}效果提升为 {Value2} 倍。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこのカードは|ロックオン|の恩恵が{Value2}倍になる。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n{SelfName}은 |록 온|의 효과를 {Value2}배로 받습니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|锁定|对{SelfName}效果提升为 {Value2} 倍。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuReflectionSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nGain {Block} |Riposte|. Gain {Value1} more |Riposte| for each |Exiled| card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|反撃|{Block}を得る。|廃棄|されたカード1枚につき、さらに|反撃|{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|반격|을 {Block} 얻습니다. |소멸|된 카드 1장마다 |반격|을 {Value1} 추가로 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Block} 点|还击|。|放逐|区内每有一张牌，额外获得 {Value1} 点|还击|。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|反撃|{Block}を得る。このカードは|廃棄された|カード1枚につき、|反撃|{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|반격|을 {Block} 얻습니다.\n소멸한 카드 마다 추가로 |반격|을 {Value1} 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Block} 点|还击|。|放逐|区内每有一张牌，|还击|提高 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuPreachingAvici",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|When Played or Exiled|: |Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|プレイ又は廃棄された時|：|抜刀|",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|打出或放逐|：|拔刀|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|プレイ又は廃棄された時|: |抜刀|",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|打出或放逐|：|拔刀|。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTenKingsRetribution",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Riposte|.\nConvert {PlayerName}'s |Block| into |Riposte|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|반격|을 {Block} 얻습니다.\n{PlayerName}의 |방어|를 전부 |반격|으로 전환합니다.",
+        "zh-Hans": "获得 {Block} 点|还击|。\n将{PlayerName}的所有|格挡|转换为等量的|还击|。"
+      },
+      "authorText": {
+        "ko": "|반격|을 {Block} 얻습니다.\n플레이어의 |방어|를 |반격|으로 바꿉니다.",
+        "zh-Hans": "获得 {Block} 点|还击|。\n将所有|格挡|转换为等量的|还击|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuThreeKons",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\n|When Played or Exiled|: Gain {Value1} |Riposte| and |Temporary Static Charge|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|プレイ又は廃棄された時|：|反撃|{Value1}と|帯電|{Value1}を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|사용하거나 소멸할 시|: |반격|과 |정전기|를 {Value1} 얻습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n|打出或放逐|：获得 {Value1} 点|还击|和 {Value1} 层|带电|。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|プレイ又は廃棄された時|: |反撃|{Value1}と|帯電|{Value1}を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|사용하거나 소멸될 시| : |반격|을 {Value1} 얻고 |정전기|를 {Value1} 얻습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n|打出或放逐|：获得 {Value1} 层|还击|和|暂得带电|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWickedSoul",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Value1} attack cards deal double damage. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "下 {Value1} 张攻击牌造成双倍伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "下 {Value1} 次攻击造成双倍伤害。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuRiposteSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Attack damage reduces |Riposte| instead of life. Deal damage to the attacker equal to the amount of |Riposte| lost.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "攻击伤害会减少|还击|而非生命。对攻击者造成等同于失去的|还击|数值的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "阻挡攻击伤害，并且对攻击者造成等于失去的|还击|数量的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWatchtowerSwordSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Roukanken",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "누관검",
+        "zh-Hans": "楼观剑"
+      },
+      "authorText": {
+        "ko": "관루검",
+        "zh-Hans": "观楼剑"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInsightfulSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|拔刀|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuHakugyokurouSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}.\nWhenever {Threshold} attacks are played, deal {TotalDamage} damage to each enemy.  ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n攻撃カードを{Threshold}枚プレイする度、敵全体に{TotalDamage}ダメージを与える。",
+        "ko": "{PlayerName}의 턴 시작 시 {Mana}를 얻습니다.\n공격 카드를 {Threshold}장 사용할 때마다 모든 적에게 피해를 {TotalDamage} 줍니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。{Threshold}回攻撃する度に、敵全体に{TotalDamage}を与える。",
+        "ko": "{PlayerName}의 턴 시작시, {Mana}를 얻습니다.\n공격 카드를 {Threshold}장 사용시, 모든 적에게 피해를 {TotalDamage} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTurningAngelCut",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each spent| {Mana}: Add {Value1} |Slash of Present+| to the hand, it |temporarily costs| {ManaEmpty}.\n|For each spent| {ManaGreen}: Gain {Block} Block.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|支払った{Mana}につき|：|現世斬+|を{Value1}枚手札に加え、その|臨時コスト|を{ManaEmpty}にする。\n|支払った{ManaGreen}につき|：{Block}ブロックを得る。",
+        "ko": "|지불한 {Mana}마다|: |현세참+|을 {Value1}장 손에 넣습니다. 그 카드는 |일시적으로| 코스트가 {ManaEmpty}로 변경됩니다.\n|지불한 {ManaGreen}마다|: 방어를 {Block} 얻습니다.",
+        "zh-Hans": "|每支付|{Mana}：将 {Value1} 张|现世斩+|加入手中，它|暂塑|为{ManaEmpty}。\n|每支付|{ManaGreen}：获得 {Block} 点格挡。"
+      },
+      "authorText": {
+        "ja": "|{Mana}につき|: 手札に|現世斬+|を{Value1}枚加え、その|臨時コスト|は{ManaEmpty}。\n|{ManaGreen}につき|: {Block} |ブロック|を得る。",
+        "ko": "|{Mana}소모시| : |일시 비용| {ManaEmpty}의 |현세참+|을 {Value1}장 손에 넣는다.\n|{ManaGreen}소모시| : 방어를 {Block} 얻는다.",
+        "zh-Hans": "|每支付|{Mana}：将 {Value1} 张|现世斩+|加入手中，它|暂塑|为{ManaEmpty}。\n|每支付|{ManaGreen}：获得 {Block} 点|格挡|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuKarmicPunishment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\nDraw {Value1} card{Value1:plural one='' other='s'}.\nGain {Value2} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻습니다.\n카드를 {Value1}장 뽑습니다.\n|록온|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Mana}。\n抽 {Value1} 张牌。\n获得 {Value2} 层|锁定|。"
+      },
+      "authorText": {
+        "ko": "{Mana}를 얻습니다.\n카드를 {Value1}장 뽑습니다.\n|록 온|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Mana}。\n抽 {Value1} 张牌。\n获得 {Value2} 层|锁定|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuYuyukoFriend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Apply {Value1} |Law of Mortality| to each enemy.\n{FriendP}Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendS}对所有敌人施加 {Value1} 层|生者必灭|。\n{FriendP}获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendS}对所有敌人施加 {Value1} 层|生者必灭之理|。\n{FriendP}获得{Mana}。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuCircularVicissitude",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|발도|합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|拔刀|。"
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻고 |발도|합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|拔刀|。   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDualWielderWhiteSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Whenever 5 {White} is spent|: Apply {Level} |Lock On| to each enemy.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{White}5使用の度に|: 敵全体に|ロックオン|{Level}を与える。",
+        "ko": "|{White}을 5 소모할 때마다|: 모든 적에게 |록온|을 {Level} 줍니다.",
+        "zh-Hans": "|每花费 5 {White}|：对所有敌人施加 {Level} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "|{White}5使用の度に|: 敵全体に|ロックオン|{Level}。",
+        "ko": "{PlayerName}가 |{White} 5 사용시|, 모든 적에게 |록 온|을 {Level} 줍니다.",
+        "zh-Hans": "|每花费 5 {White}|：对所有敌人施加 {Level} 层|锁定|.   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTurningAngelCut",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each spent| {Mana}: Add {Value1} |Slash of Present| to the hand, it |temporarily costs| {ManaEmpty}.\n|For each spent| {ManaGreen}: Gain {Block} Block.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|支払った{Mana}につき|：|現世斬|を{Value1}枚手札に加え、その|臨時コスト|を{ManaEmpty}にする。\n|支払った{ManaGreen}につき|：{Block}ブロックを得る。",
+        "ko": "|지불한 {Mana}마다|: |현세참|을 {Value1}장 손에 넣습니다. 그 카드는 |일시적으로| 코스트가 {ManaEmpty}로 변경됩니다.\n|지불한 {ManaGreen}마다|: 방어를 {Block} 얻습니다.",
+        "zh-Hans": "|每支付|{Mana}：将 {Value1} 张|现世斩|加入手中，它|暂塑|为{ManaEmpty}。\n|每支付|{ManaGreen}：获得 {Block} 点格挡。"
+      },
+      "authorText": {
+        "ja": "|{Mana}につき|: 手札に|現世斬|を{Value1}枚加え、その|臨時コスト|は{ManaEmpty}。\n|{ManaGreen}につき|: {Block} |ブロック|を得る。",
+        "ko": "|{Mana}소모시| : |일시 비용| {ManaEmpty}의 |현세참|을 {Value1}장 손에 넣는다.\n|{ManaGreen}소모시| : 방어를 {Block} 얻는다.",
+        "zh-Hans": "|每支付|{Mana}：将 {Value1} 张|现世斩|加入手中，它|暂塑|为{ManaEmpty}。\n|每支付|{ManaGreen}：获得 {Block} 点|格挡|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDualWielder",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Whenever {Value1} {White} is spent|: Apply {Value2} |Lock On| to each enemy.\n|Whenever {Value1} {Green} is spent|: |Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{White}{Value1}使用の度に|：敵全体に|ロックオン|{Value2}を与える。\n|{Green}{Value1}使用の度に|：|抜刀|",
+        "ko": "|{White} {Value1} 사용할 때 마다|: 모든 적에게 |록온|을 {Value2} 줍니다.\n|{Green} {Value1} 사용할 때 마다|: |발도|합니다.",
+        "zh-Hans": "|每花费 {Value1}{White}|：对所有敌人施加 {Value2} 层|锁定|。\n|每花费 {Value1}{Green}|：|拔刀|。"
+      },
+      "authorText": {
+        "ja": "|{White}{Value1}使用の度に|: 敵全体|ロックオン|{Value2}を与える。\n|{Green}{Value1}使用の度に|: |抜刀|。",
+        "ko": "|{White} {Value1} 사용할 때 마다|: 모든 적에게 |록 온|을 {Value2} 줍니다.\n|{Green} {Value1} 사용할 때 마다|: |발도|합니다.",
+        "zh-Hans": "|每花费 {Value1}{White}|:：对所有敌人施加 {Value2} 层|锁定|.   \n|每花费 {Value1}{Green}|：|拔刀|。  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBloodOfAsura",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blood of Asura",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "수라의 피"
+      },
+      "authorText": {
+        "ko": "수라검"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBulletCuttingSpirit",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} life.\n|Upgrade| all cards in the hand until the end of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value2}回復する。\n戦闘終了まで手札のカードをすべて|アップグレード|する。",
+        "ko": "체력을 {Value2} 회복합니다.\n이번 전투 동안 손의 모든 카드를 |강화|합니다.",
+        "zh-Hans": "恢复 {Value2} 点生命。\n|升级|所有手牌，直到本场战斗结束。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value2}を得る。\n戦闘終了まで手札のカードをすべて|アップグレード|する。",
+        "ko": "체력을 {Value2} 얻습니다.\n이번 전투 동안 손의 모든 카드를 |강화|합니다.",
+        "zh-Hans": "恢复 {Value2} 点生命。\n|升级|所有手牌，直到本场战斗结束。  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSwordAuraSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sword Aura",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "검기"
+      },
+      "authorText": {
+        "ko": "Sword Aura"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWickedSoul",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next attack card deals double damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "下一张攻击牌造成双倍伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "下 {Value1} 次攻击造成双倍伤害。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuUltW",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Human Knowledge Sword",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "人智剑"
+      },
+      "authorText": {
+        "zh-Hans": "人界剑"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWatchtowerSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals attack damage, also apply {Value1} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が攻撃ダメージを与えるたび、対象に|ロックオン|{Value1}も与える。",
+        "ko": "{PlayerName}이(가) 공격 피해를 줄 때마다 |록온|도 {Value1} 줍니다.",
+        "zh-Hans": "当{PlayerName}造成攻击伤害时，还会施加 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が攻撃ダメージを与えるたびに、対象に|ロックオン|{Value1}を与える",
+        "ko": "피해를 가할 때 마다, |록 온|을 {Value1} 줍니다.",
+        "zh-Hans": "当{PlayerName}造成攻击伤害时，还会施加 {Value1} 层|锁定|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInfiniteKalpas",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add {Value1} random {PlayerColor}Youmu{EndPlayerColor} |Ethereal| card to the hand. These cards have |Exile|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、ランダムな{PlayerColor}妖夢{EndPlayerColor}の|虚無|カードを{Value1}枚手札に加える。それらは|廃棄|を持つ。",
+        "ko": "{PlayerName}의 턴 시작 시, 무작위 {PlayerColor}요우무{EndPlayerColor} |휘발성| 카드를 {Value1}장 손으로 가져옵니다. 이 카드들은 |소멸|을 갖습니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，将 {Value1} 张随机的{PlayerColor}妖梦{EndPlayerColor}|虚无|牌加入手中。这些牌具有|放逐|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Value1}枚のランダムな{PlayerColor}妖夢{EndPlayerColor}のカードを手札に加える。それらのカードは|虚無|",
+        "ko": "턴 시작시, 무작위 {PlayerColor}요우무{EndPlayerColor} |휘발성|카드를 {Value1}장 손으로 가져옵니다. 이 카드들은 |소멸|을 가집니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，将 {Value1} 张随机的妖梦|虚无|牌加入手中。这些卡牌具有|放逐|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuFlashOfTheNetherworldUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Flash of the Netherworld",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "명부광망"
+      },
+      "authorText": {
+        "ko": "저승의 섬광"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuUltG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nApply {Value1} |Lock On|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|록온|을 {Value1} 줍니다.\n|명중|"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}만큼 {Value1}회 줍니다.\n|록 온|을 {Value1} 줍니다.\n|명중|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBuddhahoodOfFlora",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n|拔刀|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBloodOfAsuraSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blood Of Asura",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "수라의 피"
+      },
+      "authorText": {
+        "ko": "수라검"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSevenHakus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Reflection|.\n|When Played or Exiled|: Gain {Block} |Riposte|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|反射|{Value1}を得る。\n|プレイ又は廃棄された時|：|反撃|{Block}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|반사|를 {Value1} 얻습니다.\n|사용하거나 소멸할 시|: |반격|을 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|反射|{Value1}を得る。\n|プレイ又は廃棄された時|: |反撃|{Block}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|반사|를 {Block} 얻습니다.\n|사용하거나 소멸할 시|: |반격|을 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuExhibitG",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Honed Roukanken",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "연마된 누관검"
+      },
+      "authorText": {
+        "ko": "누관검"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInfiniteKalpasSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add {Level} random Youmu |Ethereal| card to the hand. These cards have |Exile|.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、ランダムな妖夢の|虚無|カードを{Level}枚手札に加える。それらのカードは|廃棄|を持つ。",
+        "ko": "{PlayerName}의 턴 시작 시 무작위 요우무 |휘발성| 카드를 {Level}장 손으로 가져옵니다. 이 카드들은 |소멸|을 가집니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Level}枚のランダムな妖夢のカードを手札に加える。それらのカードは|虚無|",
+        "ko": "턴 시작시, 무작위 요우무 |휘발성|카드를 {Level}장 손으로 가져옵니다. 이 카드들은 |소멸|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuPhosphoricSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Lock On| and |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|ロックオン|{Value1}と|臨時火力ダウン|{Value1}を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n|록온|과 |일시 화력 저하|를 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 层|锁定|和|暂失火力|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを追加で与える。\n|ロックオン|{Value1}を与える。\n|臨時火力ダウン|{Value1}を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n|록 온|을 {Value1} 줍니다.\n|일시 화력 저하|를 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 层|锁定|。\n施加 {Value1} 层|暂失火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSlashOfMeditation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuEmbercleave",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Attacks deal double damage this turn.\n|While in hand|: Whenever an attack card is played, {SelfName} costs {Mana} less this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン、攻撃は2倍のダメージを与える。\n|手札にある間|：攻撃カードがプレイされるたび、この戦闘中{SelfName}のコストが{Mana}減少する。",
+        "ko": "이번 턴에 공격이 2배의 피해를 줍니다.\n|손에 있을 경우|: 공격 카드를 사용할 때마다 이번 전투에서 {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "本回合内，攻击造成双倍伤害。\n|手牌中|：每当打出一张攻击牌时，本场战斗中{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "このターン攻撃は２倍のダメージを与える。\n|手札にある時|: 攻撃カードをプレイする度に、この戦闘中{SelfName}のコストが{Mana}減る。",
+        "ko": "이번 턴동안 공격 피해를 2배로 준다.\n|손에 있을시|: |공격|카드를 사용할 때마다, 이번 전투 동안 {SelfName}의 비용이 {Mana} 감소한다.",
+        "zh-Hans": "本回合中，攻击牌造成的伤害翻倍。 \n|手牌中|：当一张|攻击|牌被打出时，本场战斗中，{SelfName}的费用降低{Mana} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAscensionToBuddhahood",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first card played each turn gains |Echo|.\n|Overflow|: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン最初にプレイしたカードは|反復|を得る。\n|充填|：{Mana}を得る。",
+        "zh-Hans": "每回合打出的第一张牌获得|回响|。\n|充盈|：获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "毎ターン最初にプレイしたカードに|反復|を与える。\n|充填|:{Mana}を得る。",
+        "zh-Hans": "每回合打出的第一张牌具有|回响|。    \n|充盈|：获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAsuraSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nApply {Value1} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|록온|을 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n施加 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|록 온|을 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n施加 {Value1} 层|锁定|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuYuyukoFriendSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Border of life",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "생사의 경계"
+      },
+      "authorText": {
+        "ko": "Border of life"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAttackG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSpiritMediumBindSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, deal {Level} damage to each enemy.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |소멸|될 때마다 모든 적에게 피해를 {Level} 줍니다."
+      },
+      "authorText": {
+        "ko": "카드가 |소멸|하면, 모든 적에게 피해를 {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuPretaSword",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Lock On|.\nApply {Value1} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|록온|을 {Value1} 줍니다.\n|허약|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|록 온|을 {Value1} 줍니다.\n|허약|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuPhantomFormation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nApply {Value1} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n敵全体に|臨時火力ダウン|{Value1}を与える。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n对所有敌人施加 {Value1} 层|暂失火力|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n敵全体に臨時火力ダウン{Value1}を与える。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n对所有敌人施加 {Value1} 层|暂失火力|。   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWickedSoulSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level} attack{Level:plural one='' other='s'} deal{Level:plural one='s' other=''} double damage.  ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "다음 {Level}번의 공격이 두 배의 피해를 줍니다."
+      },
+      "authorText": {
+        "ko": "다음 {Level}장의 공격 카드가 두배의 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuCircularVicissitude",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Riposte} |Riposte|.\n|Unsheathe|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|반격|을 {Riposte} 얻습니다.\n|발도|합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Riposte} 点|还击|。\n|拔刀|。"
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻고 |반격|을 {Riposte} 얻고 |발도|합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 点|还击|。\n|拔刀|。   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuCrescentMoonSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Lock On|.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|록온|을 {Value1} 줍니다.\n|발도|합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 层|锁定|。\n|拔刀|。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|록 온|을 {Value1} 줍니다.\n|발도|합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 层|锁定|。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuHeavenlyHalo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd {Value1} |Slash of Present{Value1:plural one='' other='s'}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n将 {Value1} 张|现世斩|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|.\n将 {Value1} 张|现世斩|加入手中。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuUnendingWinter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card that deals attack damage is activated, also apply {Value1} |Cold| to the targets.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃ダメージを与えるカードが発動するたび、対象に|冷気|{Value1}も与える。",
+        "ko": "공격 피해를 주는 카드가 발동할 때마다 대상에게 |빙결|을 {Value1} 추가로 줍니다.",
+        "zh-Hans": "每当造成攻击伤害的牌生效时，还会对目标施加 {Value1} 层|寒冷|。"
+      },
+      "authorText": {
+        "ja": "カードがアタックダメージを与える度に、|冷気|{Value1}を与える。",
+        "ko": "플레이어가 공격 피해를 입힐 때마다, |빙결|을 {Value1} 부여합니다.",
+        "zh-Hans": "每当{PlayerName}造成攻击伤害时，还会施加 {Value1} 层|寒冷|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSilentNirvanaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains a debuff, gain {Level} |Block|.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵がデバフを受ける度、{Level}|ブロック|を得る。",
+        "ko": "적이 부정적 효과를 받을 때마다 |방어|를 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "敵にデバフを与えるたびに、{Level}ブロックを得る。",
+        "ko": "적이 상태이상을 받을 때 마다, |방어|를 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuFlashOfTheNetherworld",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of every extra turn, deal {Value1} damage to each enemy for every card played that turn.\nEnd {PlayerName}'s turn. Then, take an extra turn.\n|Time Limit| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "追加ターンの終了時、そのターンにプレイしたカード1枚につき、敵全体に{Value1}ダメージを与える。\n{PlayerName}はターンを終了し、追加ターンを得る。\n|時間制限|{Mana}。",
+        "ko": "추가 턴 종료 시, 그 턴에 사용한 카드 1장마다 모든 적에게 피해를 {Value1} 줍니다.\n{PlayerName}의 턴을 종료하고, 턴을 한 차례 더 진행합니다.\n|시간 제한| {Mana}.",
+        "zh-Hans": "每个额外回合结束时，该回合每打出一张牌，对所有敌人造成 {Value1} 点伤害。\n结束{PlayerName}的回合，进行一个额外的回合。\n|时间有限|{Mana}。"
+      },
+      "authorText": {
+        "ja": "追加ターンの終わりに、すべての敵に{Value1}ダメージをそのターンプレイしたカードの枚数と同じ回数分与える。\n{PlayerName}のターンを終了し、追加ターンを得る。\n|時間制限| {Mana}",
+        "ko": "추가턴 종료시, 그 턴에 사용한 카드 만큼 모든 적에게 피해를 {Value1} 줍니다.\n플레이어의 턴을 종료합니다.\n추가 턴을 진행합니다.\n|시간 제한| {Mana}",
+        "zh-Hans": "在每个额外回合结束时，此回合中每有一张牌被打出，对所有敌人造成 {Value1} 点伤害。\n结束{PlayerName}的回合。\n进行一个额外的回合。\n|时间有限|{Mana}    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuNetherMeditation",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "You can't choose |Copies| for this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この効果で|複製|を選ぶことはできない。",
+        "zh-Hans": "不能以|复制品|为目标。"
+      },
+      "authorText": {
+        "ja": "この効果による|コピー|は選べない",
+        "zh-Hans": "不能以|复制品|为目标。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuConventionalTruth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return up to {Value1} card from |Exile| to the hand.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|소멸|된 카드를 최대 {Value1}장 손으로 가져옵니다.\n|발도|합니다.",
+        "zh-Hans": "从|放逐|区选择至多 {Value1} 张牌移回手中。\n|拔刀|。"
+      },
+      "authorText": {
+        "ko": "|소멸|된 카드를 {Value1}장 손으로 가져옵니다.\n|발도|.",
+        "zh-Hans": "从|放逐|区选择至多 {Value1} 张牌移回手中。\n|拔刀|。  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuGreatEnlightenment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, |Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 |발도|합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，|拔刀|。"
+      },
+      "authorText": {
+        "ko": "턴 시작시 |발도|합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，|拔刀|。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuLivingAndDead",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value2} of {Value1} {PlayerColor}Youmu{EndPlayerColor} |Ethereal| card{Value1:plural one='' other='s'} to add to the hand, it |temporarily costs| {Mana} and has |Exile|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerColor}妖夢{EndPlayerColor}の|虚無|カード{Value1}枚から{Value2}枚を選び、手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|を持つ。",
+        "ko": "{PlayerColor}요우무{EndPlayerColor}의 |휘발성| 카드 {Value1}장 중 {Value2}장을 골라 손으로 가져옵니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |소멸|을 갖습니다.",
+        "zh-Hans": "从 {Value1} 张{PlayerColor}妖梦{EndPlayerColor}|虚无|牌中选择 {Value2} 张加入手中，它|暂塑|为{Mana}，具有|放逐|。"
+      },
+      "authorText": {
+        "ja": "{PlayerColor}妖夢{EndPlayerColor}の|虚無|を持つカード{Value1}枚の中から{Value2}枚を選び、手札に加える。\nそれは|臨時コスト|{Mana}で|廃棄|を持つ。",
+        "ko": "{PlayerColor}요우무{EndPlayerColor}의 |휘발성|카드를 {Value1}장중 {Value2}장 고릅니다.\n그 카드를 손에 넣고, 이번 턴 비용이 {Mana}이 되며 |소멸|을 얻습니다.",
+        "zh-Hans": "从 {Value1} 张妖梦|虚无|牌中选择 {Value2} 张加入手中，这张牌|暂塑|为{Mana}，具有|放逐|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuClosedEyeSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain |Riposte| equal to the amount of unblocked damage dealt this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこれによりブロックされなかったダメージに等しい|反撃|を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得等同于此次未被格挡伤害量的|还击|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこのダメージが敵のHPを減らした時、それと同じ値の|反撃|を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n造成未被格挡的伤害时，获得等量的|还击|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDualWielder",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Whenever {Value1} {White} is spent|: Apply {Value2} |Lock On| to each enemy.\n|Whenever {Value1} {Green} is spent|: |Unsheathe|.\nTrigger {SelfName} once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{White}{Value1}使用の度に|：敵全体に|ロックオン|{Value2}を与える。\n|{Green}{Value1}使用の度に|：|抜刀|\n{SelfName}を一度発動する。",
+        "ko": "|{White} {Value1} 사용할 때 마다|: 모든 적에게 |록온|을 {Value2} 줍니다.\n|{Green} {Value1} 사용할 때 마다|: |발도|합니다.\n{SelfName}의 효과를 즉시 한 번 발동합니다.",
+        "zh-Hans": "|每花费 {Value1}{White}|：对所有敌人施加 {Value2} 层|锁定|。\n|每花费 {Value1}{Green}|：|拔刀|。\n立即触发一次{SelfName}。"
+      },
+      "authorText": {
+        "ja": "|{White}{Value1}使用の度に|: 敵全体|ロックオン|{Value2}を与える。\n|{Green}{Value1}使用の度に|: |抜刀|。\n{SelfName}を一度発動する。",
+        "ko": "|{White} {Value1} 사용할 때 마다|: 모든 적에게 |록 온|을 {Value2} 줍니다.\n|{Green} {Value1} 사용할 때 마다|: |발도|합니다. {SelfName}를 한번 발동합니다.",
+        "zh-Hans": "|每花费 {Value1}{White}|:：对所有敌人施加 {Value2} 层|锁定|.   \n|每花费 {Value1}{Green}|：|拔刀|。  \n立刻触发一次。  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWheelOfPainSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, apply {Level} |Lock On| to each enemy.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 모든 적에게 |록온|을 {Level} 줍니다."
+      },
+      "authorText": {
+        "ko": "턴 시작시, 모든 적에게 |록 온|을 {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuUnendingWinterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card that deals attack damage is activated, apply |Cold| to the targets {Level} time{Level:plural one='' other='s'}.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃ダメージを与えるカードが発動する度、対象に|冷気|を{Level}回与える。",
+        "ko": "공격 피해를 주는 카드가 발동할 때마다 대상에게 |빙결|을 {Level}번 부여합니다.",
+        "zh-Hans": "每当一张造成攻击伤害的牌生效时，对目标施加 {Level} 次|寒冷|。"
+      },
+      "authorText": {
+        "ja": "カードがアタックダメージを与える度に、|冷気|{Level}を与える。",
+        "ko": "플레이어가 공격 피해를 입힐 때마다, |빙결|을 {Level} 부여합니다.",
+        "zh-Hans": "每当{PlayerName}造成攻击伤害时，还会施加 {Level} 层|寒冷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuHesitationCuttingSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Slash of Presents| to the hand.\n|Unsheathe| twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|현세참|을 {Value1}장 얻습니다.\n|발도|를 두 번 합니다.",
+        "zh-Hans": "将 {Value1} 张|现世斩|加入手中。\n|拔刀|两次。"
+      },
+      "authorText": {
+        "ko": "|현세참|을 {Value1}장 가져옵니다.\n두번 |발도|합니다.",
+        "zh-Hans": "将 {Value1} 张|现世斩|加入手中。\n|拔刀|两次。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuHesitationCuttingSword",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Slash of Presents| to the hand.\nUpgrade all |Slash of Presents| in the hand.\n|Unsheathe| twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札に|現世斬|を{Value1}枚加える。\n手札の全ての|現世斬|をアップグレードする。\n|抜刀|2回",
+        "ko": "|현세참|을 {Value1}장 얻습니다.\n손의 모든 |현세참|을 강화합니다.\n|발도|를 두 번 합니다.",
+        "zh-Hans": "将 {Value1} 张|现世斩|加入手中。\n升级手牌中所有|现世斩|。\n|拔刀|两次。"
+      },
+      "authorText": {
+        "ja": "手札に|現世斬+|を{Value1}枚加える。手札の全ての|現世斬|をアップグレードする。\n|抜刀|2回",
+        "ko": "|현세참|을 {Value1}장 가져옵니다.\n손의 모든 |현세참|을 |강화|합니다.\n두번 |발도|합니다.",
+        "zh-Hans": "将 {Value1} 张|现世斩|加入手中。\n升级手牌中所有|现世斩|。\n|拔刀|两次。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAscensionToBuddhahood",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copies| do not trigger this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|複製|ではこの効果は発動しない。",
+        "zh-Hans": "|复制品|不会触发此效果。"
+      },
+      "authorText": {
+        "ja": "|コピー|はトリガーできない。",
+        "zh-Hans": "不会对|复制品|生效。     "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuQuickDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n|拔刀|。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuHalfBodyDistillation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nChoose up to {Value1} |Exiled| |Slash| or {PlayerColor}Youmu{EndPlayerColor} |Ethereal| card{Value1:plural one='' other='s'}, return {Value1:plural one='it' other='them'} to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|廃棄場|にある|斬撃|カードまたは{PlayerColor}妖夢{EndPlayerColor}の|虚無|カードを{Value1}枚まで選び、手札に戻す。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|소멸|된 |참| 카드 또는 {PlayerColor}요우무{EndPlayerColor}의 |휘발성| 카드를 최대 {Value1}장 골라 손으로 가져옵니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n从|放逐|区选择至多 {Value1} 张|斩|牌或{PlayerColor}妖梦{EndPlayerColor}|虚无|牌移回手中。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|廃棄場|の|斬撃| または{PlayerColor}妖夢{EndPlayerColor}の|虚無|のカードを{Value1}枚まで選び、手札に戻す。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|소멸|구역에 있는 {PlayerColor}요우무{EndPlayerColor}의 |휘발성| 또는 |참| 카드를 {Value1}장 고르고, 손으로 가져옵니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n从|放逐|区选择 {Value1} 张妖梦的|斩|牌或|虚无|牌移回手中。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDyingDeva",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Deal {Value1} damage to the enemy with the most life.\n|While in hand|: Whenever an enemy gains a debuff, increase {SelfName} damage by {Value2} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ターン終了時|：最もライフが多い敵に{Value1}ダメージを与える。\n|手札にある間|：敵がデバフを受けるたび、この戦闘中{SelfName}のダメージを{Value2}増加させる。",
+        "ko": "|턴 종료 시|: 체력이 가장 많은 적에게 피해를 {Value1} 줍니다.\n|손에 있을 경우|: 적이 부정적 효과를 받을 때마다 이번 전투에서 {SelfName}의 피해량이 {Value2} 증가합니다.",
+        "zh-Hans": "|回合结束时|：对生命值最高的敌人造成 {Value1} 点伤害。\n|手牌中|：每当敌人受到负面状态时，本场战斗中{SelfName}的伤害提高 {Value2} 点。"
+      },
+      "authorText": {
+        "ja": "|ターン終了時|: 最もライフが多い敵に{Value1}ダメージを与える。\n|手札にある時|:敵にデバフを与えるたびに、{SelfName}のダメージが{Value2}増える(この戦闘中のみ)",
+        "ko": "|턴 종료 시|: 체력이 가장 많은 적에게 피해를 {Value1} 줍니다.\n|손에 있을 경우|: 적이 상태이상을 받을 때마다 {SelfName}의 피해 {Value2} 증가.",
+        "zh-Hans": "|回合结束时|：对生命值最高的的敌人造成 {Value1} 点伤害。\n|手牌中|：每当敌人受到负面状态时，伤害提高 {Value2} 点。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuReinforcementOfTheArmy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} Attack card from the draw pile and put it into the hand, it |temporarily costs| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札から攻撃カードを{Value1}枚まで選び、手札に加える。それは|臨時コスト|{Mana}となる。",
+        "ko": "뽑을 카드 더미에서 공격 카드를 최대 {Value1}장 골라 손으로 가져옵니다. 그 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다."
+      },
+      "authorText": {
+        "ja": "山札から{Value1}枚までの攻撃カードを選び、手札に加える。その|臨時コスト|は{Mana}",
+        "ko": "뽑을 카드 더미에서 공격 카드를 {Value1}장 손으로 가져옵니다, 그 카드들은 |임시 비용| {Mana}이 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuExhibitW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Youmu| are added to the card pool.\nAt the start of {PlayerName}'s first turn each combat, add {Value1} |Slash of Present| to the hand.\nWhenever {Value2} attack cards are played, |Unsheathe|. Resets at the end of combat.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|妖夢|専用のカードが出現するようになる。\n各戦闘の{PlayerName}の最初のターン開始時、|現世斬|を{Value1}枚手札に加える。\n攻撃カードを{Value2}枚プレイする度、|抜刀|する。戦闘終了時にカウントはリセットされる。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |요우무|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투 {PlayerName}의 첫 턴 시작 시 |현세참|을 {Value1}장 손으로 가져옵니다.\n공격 카드를 {Value2}장 사용할 때마다 |발도|합니다. 전투 종료 시 초기화됩니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に {Mana}を加える。|妖夢| 固有のカードが出現するようになる。\n{PlayerName}の戦闘開始時、 手札に|現世斬| を{Value1}枚加える。{Value2}枚の攻撃カードをプレイする度に、|抜刀|。戦闘終了時にこのカウントはリセットされる。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |요우무|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 첫 턴 시작 시, 손에 |현세참|을 {Value1}장 가져옵니다.\n공격 카드를 {Value2}장 사용할 때 마다, |발도|합니다. 전투 종료시 초기화됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSwordAura",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nAt the start of {PlayerName}'s turn, |Upgrade| the leftmost upgradable card in the hand.\nTrigger {SelfName} once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|화력|을 {Value1} 얻습니다.\n{PlayerName}의 턴 시작 시, 손에서 강화 가능한 가장 왼쪽의 카드를 |강화|합니다.\n{SelfName}의 효과를 즉시 한 번 발동합니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n{PlayerName}的回合开始时，|升级|最左侧的一张可升级的手牌。\n立即触发一次{SelfName}。"
+      },
+      "authorText": {
+        "ko": "|화력|을 {Value1} 얻습니다.\n{PlayerName}의 턴 시작시, 가장 왼쪽의 카드를 |강화|합니다.\n{SelfName}의 효과가 즉시 한번 발동합니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n{PlayerName}的回合开始时，|升级|最左侧的 {Level} 张手牌。\n立刻生效一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuLotusPostureSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDraw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n抽 {Value1} 张牌。   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuYuyukoDeathSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Law of Mortality",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "生者必灭"
+      },
+      "authorText": {
+        "zh-Hans": "生者必灭之理"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSpringWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value2} card{Value2:plural one='' other='s'}.\nApply {Value1} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value2}장 뽑습니다.\n모든 적에게 |록온|을 {Value1} 줍니다.",
+        "zh-Hans": "抽 {Value2} 张牌。\n对所有敌人施加 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ko": "카드를 {Value2}장 뽑습니다.\n모든 적에게 |록 온|을 {Value1} 줍니다.",
+        "zh-Hans": "抽 {Value2} 张牌。\n对所有敌人施加 {Value1} 层|锁定|。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInnerEyeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, gain {Level} |Riposte|.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードがプレイされる度、|反撃|{Level}を得る。",
+        "ko": "공격 카드를 사용할 때마다 |반격|을 {Level} 얻습니다.",
+        "zh-Hans": "每当打出一张攻击牌时，获得 {Level} 点|还击|。"
+      },
+      "authorText": {
+        "ja": "|攻撃|カードがプレイされる度、|反撃|{Level}を得る。",
+        "ko": "공격 카드를 사용하면, |반격|을 {Level} 얻는다.",
+        "zh-Hans": "每当一张名为|斩|的牌被打出时，获得 {Level} 点|还击|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWatchtowerSword",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Watchtower Sword",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "누관검",
+        "zh-Hans": "楼观剑"
+      },
+      "authorText": {
+        "ko": "관루검",
+        "zh-Hans": "观楼剑"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuNextToNone",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Next To None",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "斩不断之物几乎不存在"
+      },
+      "authorText": {
+        "zh-Hans": "基本不存在！"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInnerEye",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, gain {Value1} |Riposte|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "공격 카드를 사용할 때마다 |반격|을 {Value1} 얻습니다.",
+        "zh-Hans": "每当打出一张攻击牌时，获得 {Value1} 点|还击|。"
+      },
+      "authorText": {
+        "ko": "공격 카드를 사용하면, |반격|을 {Value1} 얻는다.",
+        "zh-Hans": "当一张名为|斩|的牌被打出后，获得 {Value1} 点|还击|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSpiritMediumBind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, deal {Value1} damage to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当一张牌被|放逐|时，对所有敌人造成 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "每当一张牌被|放逐|时，对所有敌人造成 {Value1} 点伤害。     "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuUnsheatheSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Slash| cards in the hand |temporarily cost| {Mana} less.\nThen, if there are no |Slash of Present| card in the hand, add 1 |Slash of Present| to hand.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札の|斬撃|カードの|臨時コスト|を{Mana}減らす。\nその後、手札に|現世斬|がない場合、|現世斬|を1枚手札に加える。",
+        "ko": "손에 있는 |참| 카드의 코스트가 |일시적으로| {Mana} 감소합니다.\n그 후 손에 |현세참|이 없다면 |현세참|을 1장 얻습니다.",
+        "zh-Hans": "手中名为|斩|的牌的费用|暂时降低|{Mana}。\n然后，如果手中没有|现世斩|，将一张|现世斩|加入手中。"
+      },
+      "authorText": {
+        "ja": "手札の|斬撃|カードの|臨時コスト|を<sprite=\"ManaSprite\" name=\"1\"> 減らす。\n手札に|現世斬|がない場合、|現世斬|1枚を手札に加える。\n|斬撃|: |斬|をカード名に含む攻撃カード",
+        "ko": "손의 |참|카드의 비용이 |일시적으로| <sprite=\"ManaSprite\" name=\"1\">감소합니다.\n그 후 손에 |현세참|이 없다면, |현세참|을 1장 얻습니다.",
+        "zh-Hans": "手中名为|斩|的牌的费用|暂时降低| <sprite=\"ManaSprite\" name=\"1\"> 。\n然后，如果手中没有|现世斩|，将一张|现世斩|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuGreatEnlightenmentSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, |Unsheathe| {Level} time{Level:plural one='' other='s'}.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|抜刀|を{Level}回行う。",
+        "ko": "{PlayerName}의 턴 시작 시 {Level}번 |발도|합니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、|抜刀|{Level}回",
+        "ko": "턴 시작시 {Level}번 |발도|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDivineSevering",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} |Unsheathes|, increase the damage of all |Slash| cards by {Value1} for the rest of combat.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|抜刀|するたび、この戦闘中すべての|斬撃|カードのダメージを{Value1}増加させる。\n|抜刀|",
+        "ko": "{PlayerName}이(가) |발도|할 때마다 이번 전투에서 모든 |참| 카드의 피해량이 {Value1} 증가합니다.\n|발도|합니다.",
+        "zh-Hans": "每当{PlayerName}|拔刀|时，本场战斗中所有|斩|牌的伤害提高 {Value1} 点。\n|拔刀|。"
+      },
+      "authorText": {
+        "ja": "戦闘終了まで{PlayerName}が|抜刀|する度、すべての|斬撃|を{Value1}ダメージ強化する。\n|抜刀|",
+        "ko": "|발도|할시, 이번 전투 동안 모든 |참|카드의 피해량이 {Value1} 증가합니다.\n|발도|합니다.",
+        "zh-Hans": "当{PlayerName}|拔刀|时，在本场战斗中，提升名为|斩|的卡牌的伤害 {Value1} 点。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuPreachingAvici",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Riposte|.\n|When Played or Exiled|: |Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反撃|{Block}を得る。\n|プレイ又は廃棄された時|：|抜刀|",
+        "zh-Hans": "获得 {Block} 点|还击|。\n|打出或放逐|：|拔刀|。"
+      },
+      "authorText": {
+        "ja": "|反撃|{Block}を得る。\n|プレイ又は廃棄された時|: |抜刀|",
+        "zh-Hans": "获得 {Block} 点|还击|。\n|打出或放逐|：|拔刀|。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuRiposteSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Attack damage reduces |Riposte| instead of life. Deal damage to the attacker equal to the amount of |Riposte| lost.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "攻击伤害会减少|还击|而非生命。对攻击者造成等同于失去的|还击|数值的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "阻挡攻击伤害，并且对攻击者造成等于失去的|还击|数量的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSingleThought",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\n|When Exiled|: At the start of {PlayerName}'s next turn, Gain {ManaEthereal}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n|廃棄された時|：{PlayerName}の次のターン開始時、{ManaEthereal}を得る。",
+        "ko": "{Mana}를 얻습니다.\n|소멸할 시|: {PlayerName}의 다음 턴 시작 시 {ManaEthereal}를 얻습니다.",
+        "zh-Hans": "获得{Mana}。\n|被放逐时|：{PlayerName}的下回合开始时，获得{ManaEthereal}。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|廃棄された時|: {PlayerName}の次のターン開始時、{ManaEthereal}を得る。",
+        "ko": "{Mana}를 얻습니다.\n|소멸할 시|: {PlayerName}의 다음 턴 시작시 {ManaEthereal}를 얻습니다.",
+        "zh-Hans": "获得 {Mana}。\n|被放逐时|：下回合获得{ManaEthereal}。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSlashOfPresent",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuYuyukoFriend",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Apply {Value2} |Weak| and |Vulnerable| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendA}对所有敌人施加 {Value2} 层|虚弱|和|易伤|。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendA}对所有敌人施加 {Value2} 层|虚弱|和|易伤|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuYuyukoFriendSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For the rest of this combat, attack cards are played twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘の間、攻撃カードは二回使用される。",
+        "ko": "이번 전투 동안 공격 카드가 두 번 발동합니다."
+      },
+      "authorText": {
+        "ja": "戦闘終了まですべての攻撃は2回プレイされる。",
+        "ko": "전투 종료시까지, 공격카드가 두번씩 사용됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuInsightfulSword",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd a |Slash of Present| to the hand.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|現世斬|を1枚手札に加える。\n|抜刀|",
+        "zh-Hans": "造成 {Damage} 点伤害。\n将一张|现世斩|加入手中。\n|拔刀|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。|現世斬|を手札に加える。\n|抜刀|",
+        "zh-Hans": "造成 {Damage} 点伤害。\n将一张|现世斩|加入手中。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWheelOfPain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On| to each enemy.\nAt the start of {PlayerName}'s turn, apply {Value1} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|ロックオン|{Value1}を与える。\n{PlayerName}のターン開始時、敵全体に|ロックオン|{Value1}を与える。",
+        "ko": "모든 적에게 |록온|을 {Value1} 줍니다.\n{PlayerName}의 턴 시작 시, 모든 적에게 |록온|을 {Value1} 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|锁定|。\n{PlayerName}的回合开始时，对所有敌人施加 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "すべての敵に|ロックオン|{Value1}を与える。\n{PlayerName}のターン開始時、すべての敵に|ロックオン|{Value1}を与える。",
+        "ko": "모든 적에게 |록 온|을 {Value1} 줍니다.\n{PlayerName}의 턴 시작시, 모든 적에게 |록 온|을 {Value1} 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|锁定|。\n{PlayerName}的回合开始时，对所有敌人施加 {Value1} 层|锁定|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBlockW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSilentNirvana",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains a debuff, gain {Value1} |Block|.\nApply {Value2} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵がデバフを受けるたび、{Value1}|ブロック|を得る。\n敵全体に|ロックオン|{Value2}を与える。",
+        "ko": "적이 부정적 효과를 받을 때마다 |방어|를 {Value1} 얻습니다.\n모든 적에게 |록온|을 {Value2} 줍니다.",
+        "zh-Hans": "每当敌人受到负面状态时，获得 {Value1} 点|格挡|。\n对所有敌人施加 {Value2} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "敵にデバフを与えるたびに、{Value1}|ブロック|を得る。\n敵全体に|ロックオン|{Value2}を与える。",
+        "ko": "적이 상태이상을 받을 때 마다, |방어|를 {Value1} 얻습니다.\n모든 적에게 |록 온|을 {Value2} 줍니다.",
+        "zh-Hans": "每当敌人受到负面状态时，获得 {Value1} 点|格挡|。  \n对所有敌人施加 {Value1} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTenKingsRetribution",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ten King's Retribution",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "십왕의 응보"
+      },
+      "authorText": {
+        "ko": "아귀십왕의 보답"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBloodOfAsura",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "공격 카드를 사용할 때마다 |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "每当打出一张攻击牌时，获得 {Value1} 点|火力|。"
+      },
+      "authorText": {
+        "ko": "|참|카드 사용시, |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "每当一张名为|斩|的牌被打出时，获得 {Value1} 点|火力|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuClearingTheSixSenses",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all debuffs from {PlayerName}.\nIf a debuff was removed, gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のデバフを全て解除する。\nデバフを解除した場合、|火力|{Value1}を得る。",
+        "ko": "{PlayerName}의 모든 부정적 효과를 제거합니다.\n부정적 효과를 제거했다면 |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "移除{PlayerName}身上的所有负面状态。\n如果移除了负面状态，获得 {Value1} 点|火力|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}からすべてのデバフを取り除く。\nなにかデバフが取り除かれた時、|火力|{Value1}を得る。",
+        "ko": "자신의 상태이상을 전부 제거합니다.\n상태이상이 제거되면, |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "移除{PlayerName}身上的所有负面状态。\n如果移除了负面状态，获得 {Value1} 点|火力|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuMatsuyoiReflecting",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Double the current |Riposte|.\nIf {PlayerName} has less than {Block} |Riposte|, gain {Block} |Riposte| instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反撃|を2倍にする。\n{PlayerName}の|反撃|が{Block}未満の場合、代わりに|反撃|{Block}を得る。",
+        "ko": "|반격|을 두 배로 늘립니다.\n{PlayerName}의 |반격|이 {Block} 미만이라면 대신 |반격|을 {Block} 얻습니다.",
+        "zh-Hans": "将{PlayerName}的|还击|翻倍。\n如果{PlayerName}的|还击|小于 {Block} 点，改为获得 {Block} 点|还击|。"
+      },
+      "authorText": {
+        "ja": "|反撃|の値を2倍にする。\nもし{PlayerName}が|反撃|{Block}未満なら、代わりに|反撃|{Block}を得る。 ",
+        "ko": "|반격|이 두배로 증가합니다.\n|반격|이 {Block} 이하라면, 추가로 |반격|을 {Block} 얻습니다.",
+        "zh-Hans": "将{PlayerName}的|还击|翻倍。\n如果{PlayerName}的|还击|小于 {Block} 点，改为获得 {Block} 点|还击|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAgelessObsessionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains |Lock On|, apply |Lock On| {Level} additional times.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|ロックオン|を得る度、追加で|ロックオン|を{Level}回与える。",
+        "ko": "적이 |록온|을 얻을 때마다 |록온|을 {Level}번 더 줍니다.",
+        "zh-Hans": "每当敌人获得|锁定|时，额外施加 {Level} 次|锁定|。"
+      },
+      "authorText": {
+        "ja": "対象にロックオン|ロックオン|が与えられた時、 追加でその{Level}倍の|ロックオン|を与える。",
+        "ko": "적이 |록 온|을 받을 때 마다, 추가로 {Level}번 더 받습니다.",
+        "zh-Hans": "每当敌人受到|锁定|时，额外施加 {Level} 倍的|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuGreatEnlightenment",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, |Unsheathe|.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 |발도|합니다.\n|발도|합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，|拔刀|。\n|拔刀|。"
+      },
+      "authorText": {
+        "ko": "턴 시작시 |발도|합니다.\n|발도|합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，|拔刀|。\n|拔刀|。   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBizareness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains |Lock On|, also apply {Value1} |Poison|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|ロックオン|を受けるたび、|毒|{Value1}も与える。",
+        "ko": "적이 |록온|을 받을 때마다 |중독|을 {Value1} 추가로 줍니다.",
+        "zh-Hans": "每当敌人受到|锁定|时，还会对其施加 {Value1} 层|中毒|。"
+      },
+      "authorText": {
+        "ja": "対象に|ロックオン|を与える度、|毒|{Value1}を与える。",
+        "ko": "적이 |록 온|을 받을때, 추가로 |중독|을 {Value1} 줍니다.",
+        "zh-Hans": "每当敌人受到|锁定|时，还会对其施加 {Value1} 层|中毒|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuMeikyoShisui",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Riposte|.\nDraw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|반격|을 {Block} 얻습니다.\n카드를 {Value1}장 뽑습니다.",
+        "zh-Hans": "获得 {Block} 点|还击|。\n抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "ko": "|반격|을 {Block} 얻습니다.\n카드를 {Value1} 뽑습니다.",
+        "zh-Hans": "获得 {Block} 点|还击|。\n抽 {Value1} 张牌。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuWaterfowlDance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nGain {TotalMana}.\n|While in hand|: Whenever {PlayerName} |Unsheathes|, {SelfName} deals damage an additional time and gains an additional {Philosophy}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n{TotalMana}を得る。\n|手札にある間|：{PlayerName}が|抜刀|するたび、{SelfName}の攻撃回数が1回増え、追加で{Philosophy}を得るようになる。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n{TotalMana}를 얻습니다.\n|손에 있을 경우|: {PlayerName}이(가) |발도|할 때마다 {SelfName}의 공격 횟수가 1회 증가하고, 추가로 {Philosophy}를 얻습니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n获得{TotalMana}。\n|手牌中|：每当{PlayerName}|拔刀|时，{SelfName}额外造成一次伤害，并额外获得{Philosophy}。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n{TotalMana}を得る。\n|手札にある間|: {PlayerName}が|抜刀|する度に、{SelfName}は攻撃回数が一回増え、効果に{Philosophy}を追加する。",
+        "ko": "피해를 {Damage}만큼 {Value1}번 줍니다.\n{TotalMana}를 얻습니다.\n|손에 있을 시|: {PlayerName}가 |발도|할시, {SelfName}이 한번 더 피해를 주고 추가로 {Philosophy}를 얻습니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n获得{TotalMana}。\n|手牌中|：{PlayerName}每次|拔刀|时增加额外的伤害次数和{Philosophy}。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDrawNextTurnSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, draw {Level} card{Level:plural one='' other='s'}.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の次のターン開始時、カードを{Level}枚引く。",
+        "ko": "{PlayerName}의 다음 턴 시작 시 카드를 {Level}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}の次のターン、カードを{Level}枚引く。",
+        "ko": "다음 턴 시작시, 카드를 {Level}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuConventionalTruth",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot return {SelfName} to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}은 {SelfName}을 손으로 가져올 수 없습니다.",
+        "zh-Hans": "{SelfName}不能将{SelfName}移回手中。"
+      },
+      "authorText": {
+        "ko": "{SelfName}은 {SelfName}를 가져올 수 없습니다.",
+        "zh-Hans": "不能以{SelfName}为目标。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDivineSeveringSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} |Unsheathes|, increase the damage of all Slash cards by {Level} for the rest of combat.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|抜刀|する度、この戦闘中、すべての斬撃カードのダメージを{Level}増やす。",
+        "ko": "{PlayerName}가 |발도|할 때마다 이번 전투 동안 모든 참 카드의 피해가 {Level} 증가합니다.",
+        "zh-Hans": "每当{PlayerName}|拔刀|时，本场战斗中所有名为斩的牌的伤害提高 {Level} 点。"
+      },
+      "authorText": {
+        "ja": "戦闘終了まで{PlayerName}が|抜刀|する度、すべての斬撃を{Level}ダメージ強化する。",
+        "ko": "|발도|할시, 이번 전투 동안 모든 |참|카드의 피해량이 {Level} 증가합니다.",
+        "zh-Hans": "每当{PlayerName}|拔刀|时，在本场战斗中，提升名为|斩|的卡牌的伤害 {Level} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAttackW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuNextToNone",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove the enemy's |Block|, |Barrier|, |Graze|, |Optical Camouflage| and |Flawless|.\n|Unsheathe|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대상의 |방어|, |보호막|, |그레이즈|, |광학미채|, |천의무봉|을 제거합니다.\n|발도|합니다.",
+        "zh-Hans": "移除敌人的|格挡|、|护盾|、|闪避|、|光学迷彩|和|天衣无缝|。\n|拔刀|。"
+      },
+      "authorText": {
+        "ko": "대상의 |보호막|, |방어|, |그레이즈|, |광학미채|, |천의무봉|을 제거합니다.\n|발도|합니다.",
+        "zh-Hans": "移除敌人的|护盾|、|格挡|、|闪避|、|光学迷彩|和|天衣无缝|。\n|拔刀|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuSlashDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Deal {Damage} damage to each enemy and |Exile| {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|このカードを引いた時|：敵全体に{Damage}ダメージを与え、{SelfName}を|廃棄|する。",
+        "ko": "|카드를 뽑을 시|: 모든 적에게 피해를 {Damage} 주고 {SelfName}을 |소멸|시킵니다.",
+        "zh-Hans": "|抽取时|：对所有敌人造成 {Damage} 点伤害，然后|放逐|{SelfName}。"
+      },
+      "authorText": {
+        "ja": "|このカードを引いた時|:すべての敵に{Damage}ダメージを与え、{SelfName}を廃棄する。",
+        "ko": "|뽑을시|: 모든 적에게 피해를 {Damage} 주고 {SelfName}이 |소멸|합니다.",
+        "zh-Hans": "|抽取时|：对所有敌人造成 {Damage} 点伤害，然后|放逐|{SelfName}。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuFlashOfTheNetherworldSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of every extra turn, deal {Level} damage to each enemy for every card played that turn.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "追加ターンの終了時、そのターンにプレイしたカード1枚につき、敵全体に{Level}ダメージを与える。",
+        "ko": "추가 턴 종료 시, 그 턴에 사용한 카드 1장마다 모든 적에게 피해를 {Level} 줍니다."
+      },
+      "authorText": {
+        "ja": "追加ターンの終わりに、すべての敵に{Level}ダメージをそのターンプレイしたカードの枚数と同じ回数分与える。",
+        "ko": "추가턴 종료시, 그 턴에 사용한 카드 만큼 모든 적에게 피해를 {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuKarmaGust",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On|.\nApply {Value1} |Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|록온|을 {Value1} 줍니다.\n|화력 소실|을 {Value1} 줍니다.",
+        "zh-Hans": "施加 {Value1} 层|锁定|。\n施加 {Value1} 层|失去火力|。"
+      },
+      "authorText": {
+        "ko": "적에게 |록 온|, |화력 저하|를 {Value1} 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|锁定|和|暂失火力|。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuBulletCuttingSpirit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} life.\n|Upgrade| a card in the hand until the end of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value2}回復する。\n戦闘終了まで手札のカード1枚を|アップグレード|する。",
+        "ko": "체력을 {Value2} 회복합니다.\n이번 전투 동안 손의 카드를 한 장 |강화|합니다.",
+        "zh-Hans": "恢复 {Value2} 点生命。\n选择一张手牌|升级|，直到本场战斗结束。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value2}を得る。\n戦闘終了まで手札のカードを1枚|アップグレード|する。",
+        "ko": "체력을 {Value2} 얻습니다.\n이번 전투 동안 손의 카드를 한장 |강화|합니다.",
+        "zh-Hans": "恢复 {Value2} 点生命。\n选择一张手牌|升级|，直到本场战斗结束。  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuDualWielderGreenSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Whenever 5 {Green} is spent|: |Unsheathe| {Level} time{Level:plural one='' other='s'}.    ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|{Green}을 5 소모할 때마다|: {Level}번 |발도|합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 |{Green} 5 사용시|, {Level}번 |발도|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuAscensionToBuddhahood",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} card in the hand, it gains |Echo|.\nThe first card played each turn gains |Echo|.\n|Overflow|: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value1}枚選び、|反復|を与える。\n毎ターン最初にプレイしたカードは|反復|を得る。\n|充填|：{Mana}を得る。",
+        "ko": "손의 카드를 {Value1}장 골라 |메아리|를 부여합니다.\n매 턴 처음 사용하는 카드가 |메아리|를 얻습니다.\n|충원|: {Mana}를 얻습니다.",
+        "zh-Hans": "选择 {Value1} 张手牌，使其获得|回响|。\n每回合打出的第一张牌获得|回响|。\n|充盈|：获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "手札のカードを{Value1}枚選び|反復|を与える。\n毎ターン最初にプレイしたカードに|反復|を与える。\n|充填|:{Mana}を得る。",
+        "ko": "패에서 카드를 {Value1}장 고릅니다. 그 카드들은 |메아리|를 얻습니다.\n매 턴 처음 사용하는 카드가 |메아리|를 얻습니다.\n|충원|: {Mana}를 얻습니다.",
+        "zh-Hans": "选择手中至多 {Value2} 张牌，赋予它们|回响|。\n每回合打出的第一张牌具有|回响|。    \n|充盈|：获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuGhostSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|When Exiled|: Gain {Block} |Riposte|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|廃棄された時|：|反撃|{Block}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n|소멸할 시|: |반격|을 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|廃棄された時|:|反撃|{Block}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n|소멸할 시|: |반격|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuClearingMind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} card{Value1:plural one='' other='s'} in the hand. Add that many |Slash of Presents| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value1}枚まで|廃棄|する。同じ枚数の|現世斬|を手札に加える。",
+        "ko": "손의 카드를 최대 {Value1}장 |소멸|시킵니다. 그 수만큼 |현세참|을 얻습니다.",
+        "zh-Hans": "选择至多 {Value1} 张手牌|放逐|，将等量的|现世斩|加入手中。"
+      },
+      "authorText": {
+        "ja": "手札から{Value1}枚までカードを廃棄する。\nその枚数に等しい|現世斬|を手札に加える。",
+        "ko": "손의 카드를 {Value1}장 |소멸|시킵니다.\n그 만큼 손에 |현세참|을 얻습니다.",
+        "zh-Hans": "选择至多 {Value1} 张手牌，|放逐|它们，\n将等量的|现世斩|加入手中。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuStrangeBird",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\nApply {Value2} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n敵全体に|ロックオン|{Value2}を与える。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n모든 적에게 |록온|을 {Value2} 줍니다.",
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n对所有敌人施加 {Value2} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "|グレイズ|{Value1}を得る。\n敵全体に|ロックオン|{Value2}を与える",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n모든 적에게 |록 온|을 {Value2} 줍니다.",
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n对所有敌人施加 {Value1} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTwoHundredYojana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Slash of Present| to the hand.\nIt deals {Value1} more damage for each card currently |Exiled|.\n(Deal {BonusDamage} more damage.) ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|現世斬|を1枚手札に加える。\nそのカードは現在|廃棄|されているカード1枚につき、ダメージが{Value1}増加する。\n（ダメージ+{BonusDamage}）",
+        "zh-Hans": "将一张|现世斩|加入手中。\n|放逐|区内每有一张牌，它的伤害提高 {Value1} 点。\n（伤害提高 {BonusDamage} 点。）"
+      },
+      "authorText": {
+        "ja": "|現世斬|を手札に1枚加える。\n現在|廃棄されている|カード1枚につき、{Value1}ダメージを追加で与える。\n（{BonusDamage}の追加ダメージを与える。）",
+        "zh-Hans": "将一张|现世斩|加入手中。\n|放逐|区内每有一张牌，它伤害提高 {Value1} 点。\n(伤害提高 {BonusDamage} 点。) "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuTwoHundredYojana",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Slash of Present| to the hand.\nIt deals {Value1} more damage for each card currently |Exiled|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|現世斬|を1枚手札に加える。\nそのカードは現在|廃棄|されているカード1枚につき、ダメージが{Value1}増加する。",
+        "zh-Hans": "将一张|现世斩|加入手中。\n|放逐|区内每有一张牌，它的伤害提高 {Value1} 点。"
+      },
+      "authorText": {
+        "ja": "|現世斬|を手札に1枚加える。\n現在|廃棄されている|カード1枚につき、{Value1}ダメージを追加で与える。",
+        "zh-Hans": "将一张|现世斩|加入手中。\n|放逐|区内每有一张牌，它伤害提高 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YoumuCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YoumuYuyukoDeathSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the character's turn, they lose 1 life. When applied, the character can no longer gain life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、ライフを1失う。付与されている間、ライフを回復できない。",
+        "ko": "턴 종료 시 체력을 1 잃습니다. 이 효과가 적용되면 더 이상 체력을 회복하지 못합니다.",
+        "zh-Hans": "回合结束时，失去 1 点生命。被施加后，无法再恢复生命。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、ライフ1を失う。生者必滅の影響を受けている時、回復できない。",
+        "ko": "캐릭터의 턴 종료 시 체력을 잃습니다. 캐릭터는 체력을 회복하지 못합니다.",
+        "zh-Hans": "回合结束时，失去 1 点生命。无法被治疗。"
+      }
+    }
+  ]
+}

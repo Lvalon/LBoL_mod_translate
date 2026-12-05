@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "workshopId": "3819751333",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "JadeboxOfDread",
+      "resources": [
+        "cardsEn.yaml"
+      ],
+      "path": [
+        "Dread",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dread",
+      "sourceResource": "cardsEn.yaml",
+      "values": {
+        "zh-Hans": "恐惧",
+        "zh-Hant": "恐懼",
+        "ja": "恐怖",
+        "ko": "공포",
+        "es": "Pavor",
+        "fr": "Effroi",
+        "de": "Schrecken",
+        "uk": "Жах",
+        "ru": "Ужас",
+        "hu": "Rettegés",
+        "pl": "Groza",
+        "vi": "Khiếp Sợ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "JadeboxOfDread",
+      "resources": [
+        "cardsEn.yaml"
+      ],
+      "path": [
+        "Dread",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 |Poison|. Draw {Value2} card.\nWhen there are a total of {Value1} {SelfName}s in the hand, draw pile, and/or discard pile, {PlayerName} loses the game.\nThere {DreadCount:plural one='is' other='are'} currently {DreadCount}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {
+        "zh-Hans": "获得 1 层|中毒|。抽 {Value2} 张牌。\n手牌、抽牌堆和弃牌堆中的{SelfName}合计达到 {Value1} 张时，{PlayerName}输掉游戏。\n现有 {DreadCount} 张。",
+        "zh-Hant": "獲得 1 層|中毒|。抽 {Value2} 張牌。\n手牌、抽牌堆和棄牌堆中的{SelfName}合計達到 {Value1} 張時，{PlayerName}輸掉遊戲。\n現有 {DreadCount} 張。",
+        "ja": "|毒|を1得る。カードを{Value2}枚引く。\n手札、山札、捨て札の{SelfName}が合計{Value1}枚になると、{PlayerName}は敗北する。\n現在：{DreadCount}枚。",
+        "ko": "|중독|을 1 얻습니다. 카드를 {Value2}장 뽑습니다.\n손패, 뽑을 카드 더미, 버린 카드 더미에 있는 {SelfName} 카드가 도합 {Value1}장이 되면 {PlayerName} 플레이어는 패배합니다.\n현재 {DreadCount}장의 {SelfName} 카드가 있습니다.",
+        "es": "Gana 1 de |Veneno|. Roba {Value2:plural one='% carta' other='% cartas'}.\nCuando haya en total {Value1} copias de {SelfName} entre la mano, la pila de robo y la de descarte, {PlayerName} pierde la partida.\nActualmente hay {DreadCount}.",
+        "fr": "Gagnez 1 |Poison|. Piochez {Value2:plural one='% carte' other='% cartes'}.\nLorsqu’il y a un total de {Value1} exemplaires de {SelfName} dans la main, la pioche et la défausse réunies, {PlayerName} perd la partie.\nIl y en a actuellement {DreadCount}.",
+        "de": "Erhalte 1 |Gift|. Ziehe {Value2:plural one='% Karte' other='% Karten'}.\nSobald sich insgesamt {Value1} Exemplare von {SelfName} auf der Hand, im Ziehstapel und im Ablagestapel befinden, verliert {PlayerName} das Spiel.\nAnzahl {SelfName}: {DreadCount}.",
+        "uk": "Отримуєш 1 |Отрути|. Добираєш {Value2:plural one='% карту' few='% карти' many='% карт' other='% карт'}.\nКоли загальна кількість копій карти «{SelfName}» у руці й стосах добору та скиду сягне {Value1}, {PlayerName} програє гру.\nПрисутньо {DreadCount}.",
+        "ru": "Получите 1 |Яда|. Возьмите {Value2:plural one='% карту' few='% карты' other='% карт'}.\nКогда суммарное число копий карты «{SelfName}» в руке, стопке добора и стопке сброса достигнет {Value1}, {PlayerName} проиграет.\nТекущее количество: {DreadCount}.",
+        "hu": "1 |Mérget| kap. Húz {Value2} kártyát.\nHa a kézben, a húzó- és a dobóhalomban összesen {Value1} {SelfName} nevű lap van, {PlayerName} elveszíti a játékot.\nJelenlegi darabszám: {DreadCount}.",
+        "pl": "Zyskaj 1 |Trucizny|. Dobierz {Value2:plural one='% kartę' few='% karty' many='% kart' other='% kart'}.\nGdy łączna liczba kopii karty „{SelfName}” w ręce oraz na stosach doboru i odrzuconych osiągnie {Value1}, {PlayerName} przegrywa grę.\nAktualnie jest: {DreadCount}.",
+        "vi": "Nhận 1 |Nhiễm Độc|. Bốc {Value2} lá.\nKhi có tổng cộng {Value1} lá {SelfName} trên tay, trong Chồng Bài Bốc và Chồng Bài Bỏ, {PlayerName} thua ván chơi.\nHiện đang có {DreadCount} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "JadeboxOfDread",
+      "resources": [
+        "cardsEn.yaml"
+      ],
+      "path": [
+        "Dread",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 |Poison|. Draw {Value2} cards.\nWhen there are a total of {Value1} {SelfName}s in the hand, draw pile, and/or discard pile, {PlayerName} loses the game.\nThere {DreadCount:plural one='is' other='are'} currently {DreadCount}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {
+        "zh-Hans": "获得 1 层|中毒|。抽 {Value2} 张牌。\n手牌、抽牌堆和弃牌堆中的{SelfName}合计达到 {Value1} 张时，{PlayerName}输掉游戏。\n现有 {DreadCount} 张。",
+        "zh-Hant": "獲得 1 層|中毒|。抽 {Value2} 張牌。\n手牌、抽牌堆和棄牌堆中的{SelfName}合計達到 {Value1} 張時，{PlayerName}輸掉遊戲。\n現有 {DreadCount} 張。",
+        "ja": "|毒|を1得る。カードを{Value2}枚引く。\n手札、山札、捨て札の{SelfName}が合計{Value1}枚になると、{PlayerName}は敗北する。\n現在：{DreadCount}枚。",
+        "ko": "|중독|을 1 얻습니다. 카드를 {Value2}장 뽑습니다.\n손패, 뽑을 카드 더미, 버린 카드 더미에 있는 {SelfName} 카드가 도합 {Value1}장이 되면 {PlayerName} 플레이어는 패배합니다.\n현재 {DreadCount}장의 {SelfName} 카드가 있습니다.",
+        "es": "Gana 1 de |Veneno|. Roba {Value2:plural one='% carta' other='% cartas'}.\nCuando haya en total {Value1} copias de {SelfName} entre la mano, la pila de robo y la de descarte, {PlayerName} pierde la partida.\nActualmente hay {DreadCount}.",
+        "fr": "Gagnez 1 |Poison|. Piochez {Value2:plural one='% carte' other='% cartes'}.\nLorsqu’il y a un total de {Value1} exemplaires de {SelfName} dans la main, la pioche et la défausse réunies, {PlayerName} perd la partie.\nIl y en a actuellement {DreadCount}.",
+        "de": "Erhalte 1 |Gift|. Ziehe {Value2:plural one='% Karte' other='% Karten'}.\nSobald sich insgesamt {Value1} Exemplare von {SelfName} auf der Hand, im Ziehstapel und im Ablagestapel befinden, verliert {PlayerName} das Spiel.\nAnzahl {SelfName}: {DreadCount}.",
+        "uk": "Отримуєш 1 |Отрути|. Добираєш {Value2:plural one='% карту' few='% карти' many='% карт' other='% карт'}.\nКоли загальна кількість копій карти «{SelfName}» у руці й стосах добору та скиду сягне {Value1}, {PlayerName} програє гру.\nПрисутньо {DreadCount}.",
+        "ru": "Получите 1 |Яда|. Возьмите {Value2:plural one='% карту' few='% карты' other='% карт'}.\nКогда суммарное число копий карты «{SelfName}» в руке, стопке добора и стопке сброса достигнет {Value1}, {PlayerName} проиграет.\nТекущее количество: {DreadCount}.",
+        "hu": "1 |Mérget| kap. Húz {Value2} kártyát.\nHa a kézben, a húzó- és a dobóhalomban összesen {Value1} {SelfName} nevű lap van, {PlayerName} elveszíti a játékot.\nJelenlegi darabszám: {DreadCount}.",
+        "pl": "Zyskaj 1 |Trucizny|. Dobierz {Value2:plural one='% kartę' few='% karty' many='% kart' other='% kart'}.\nGdy łączna liczba kopii karty „{SelfName}” w ręce oraz na stosach doboru i odrzuconych osiągnie {Value1}, {PlayerName} przegrywa grę.\nAktualnie jest: {DreadCount}.",
+        "vi": "Nhận 1 |Nhiễm Độc|. Bốc {Value2} lá.\nKhi có tổng cộng {Value1} lá {SelfName} trên tay, trong Chồng Bài Bốc và Chồng Bài Bỏ, {PlayerName} thua ván chơi.\nHiện đang có {DreadCount} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "JadeboxOfDread",
+      "resources": [
+        "JadeboxesEn.yaml"
+      ],
+      "path": [
+        "DreadJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Jadebox of Dread",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "恐惧玉匣",
+        "zh-Hant": "恐懼玉匣",
+        "ja": "恐怖の玉匣",
+        "ko": "공포의 보물상자",
+        "es": "Caja de jade del pavor",
+        "fr": "Boîte de Jade de l’Effroi",
+        "de": "Jadebox des Schreckens",
+        "uk": "Нефритова скринька жаху",
+        "ru": "Нефритовая шкатулка ужаса",
+        "hu": "A rettegés jádedoboza",
+        "pl": "Cudowna szkatułka grozy",
+        "vi": "Tráp Ngọc Khiếp Sợ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "JadeboxOfDread",
+      "resources": [
+        "JadeboxesEn.yaml"
+      ],
+      "path": [
+        "DreadJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After 4 Deaths all players lose the game",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "累计有 4 次死亡后，所有玩家输掉游戏。",
+        "zh-Hant": "累計有 4 次死亡後，所有玩家輸掉遊戲。",
+        "ja": "死亡回数が合計4回になると、全プレイヤーが敗北する。",
+        "ko": "누적 사망 횟수가 4회에 이르면 모든 플레이어가 패배합니다.",
+        "es": "Tras 4 muertes en total, todos los jugadores pierden la partida.",
+        "fr": "Après 4 morts au total, tous les joueurs perdent la partie.",
+        "de": "Nach insgesamt 4 Todesfällen verlieren alle Spieler das Spiel.",
+        "uk": "Після 4 смертей загалом усі гравці програють.",
+        "ru": "После 4 смертей все игроки проигрывают.",
+        "hu": "Összesen 4 halál után minden játékos elveszíti a játékot.",
+        "pl": "Po łącznie 4 zgonach wszyscy gracze przegrywają grę.",
+        "vi": "Sau tổng cộng 4 lần tử trận, tất cả người chơi đều thua."
+      }
+    }
+  ]
+}

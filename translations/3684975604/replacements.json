@@ -1,0 +1,2871 @@
+{
+  "schema": 1,
+  "workshopId": "3684975604",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99OS",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, gain |Temporary Firepower| equal to one-fifth of the number of cards in the draw pile and |Temporary Spirit| equal to one-fifth of the number of cards in the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP} ターン開始時、山札の枚数の5分の1に相当する|臨時火力|と、捨て札の枚数の5分の1に相当する|臨時霊力|を得る。",
+        "ko": "{FriendP} 턴 시작 시 뽑을 카드 더미의 카드 수의 5분의 1만큼 |일시 화력|을, 버린 카드 더미의 카드 수의 5분의 1만큼 |일시 영력|을 얻습니다.",
+        "zh-Hans": "{FriendP} 回合开始时，获得等同于抽牌堆牌数五分之一的|暂得火力|，以及等同于弃牌堆牌数五分之一的|暂得灵力|。"
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、ドロー札の数の5分の1に相当する|臨時火力|と、捨て札の数の5分の1に相当する|臨時霊力|を得る。",
+        "ko": "{FriendP} 턴 시작 시, 뽑을 카드 더미의 수의 5분의 1에 해당하는 |일시 화력|과 버린 카드 더미의 수의 5분의 1에 해당하는 |일시 영력|을 얻는다.",
+        "zh-Hans": "{FriendP} 回合开始时，获得相当于抽牌区牌数五分之一的|暂得火力|和相当于弃牌区牌数五分之一的|暂得灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMoney",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of battle:\nIf {PlayerName}'s health is 3 or less, gain 999 <sprite=\"Point\" name=\"Gold\">.\nIf {PlayerName}'s health has been restored to maximum, gain 99 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗结束时：\n如果 {PlayerName} 的生命值不超过3，获得999点<sprite=\"Point\" name=\"Gold\">。\n如果 {PlayerName} 的生命值已经回复至最大生命值，获得99点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗结束时：\n如果 {PlayerName} 的生命值不超过3,获得999点<sprite=\"Point\" name=\"Gold\">。\n如果 {PlayerName} 的生命值已经回复至最大生命值,获得99点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTurnGainSpiritSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards will be played twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 카드가 2회 사용된다."
+      },
+      "authorText": {
+        "ko": "모든 카드가 2회 플레이된다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaXCost",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each {Mana} paid|: Gain one stack of |Evasion| and {Value2} |Evasion|, |Firepower|, |Spirit|, |Temporal Shock|, |Ice Barrier|.\nIf {Mana} paid is 4 or more, enter |Spiritual Trance| and |Burst|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{Mana}を支払うごとに |: 1層の|グレイズ|と{Value2}点の|グレイズ|、|火力|、|霊力|、|タイムパルス|、|フロストアーマー|を得る。\n支払った{Mana}が4以上の場合、|無心|と|バースト|に入る。\n|消耗品【{DeckCounter}】|",
+        "ko": "|{Mana}를 지불할 때마다|: 1층의 |그레이즈|와 {Value2} 점의 |그레이즈|, |화력|, |영력|, |시간 펄스|, |얼음 갑옷|을 얻는다.\n지불한 {Mana}가 4 이상인 경우, |둔주|과 |버스트|에 진입한다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "|每支付 {Mana} |：获得一层|闪避|和 {Value2} 点|闪避|、|火力|、|灵力|、|时域冲击|、|寒冰甲|。\n如果支付的 {Mana} 达到或超过4，进入|神游|和|爆发|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "|{Mana}を支払うごとに |: 1層の|グレイズ|と{Value2} 点の|グレイズ|、|火力|、|霊力|、|タイムパルス|、|フロストアーマー|を得る。\n支払った{Mana}が4以上の場合、|無心|と|バースト|に入る。\n|消耗品【{DeckCounter}】|",
+        "ko": "|{Mana}를 지불할 때마다|: 1층의 |그레이즈|와 {Value2} 점의 |그레이즈|, |화력|, |영력|, |시간 펄스|, |빙결 갑옷|을 얻는다.\n지불한 {Mana}가 4 이상인 경우, |무심|과 |버스트|에 진입한다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "|每支付 {Mana} |: 获得一层|闪避|和 {Value2} 点|闪避|、|火力|、|灵力|、|时域冲击|、|寒冰护体|。\n如果支付的 {Mana} 达到或超过4，进入|神游|和|爆发|。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBlockB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "{Block}の|ブロック|を得る。",
+        "ko": "{Block}의 |방어|를 얻는다.",
+        "zh-Hans": "获得 {Block} |格挡|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBorrowedBlade",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Borrow a Knife to Kill",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "차도살인"
+      },
+      "authorText": {
+        "ko": "칼을 빌려 죽이기"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚のカードを引く。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 장의 카드를 뽑는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "{Value1} 枚のカードを引く。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 장의 카드를 뽑는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaUP",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} can be |Upgrade|d multiple times, removed from battle and deck after being played.\nRandomly permanently upgrade a card in the deck, repeated for the number of upgrade times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}은 여러 번 |강화|할 수 있으며, 사용 후 전투와 덱에서 제거된다.\n덱에 있는 카드 1장을 무작위로 영구적으로 강화한다. 강화 횟수만큼 반복한다.",
+        "zh-Hans": "{SelfName} 可以多次|升级|，打出后移出战斗和牌库。\n随机永久升级牌库里的一张牌，重复相当于升级次数的次数。"
+      },
+      "authorText": {
+        "ko": "{SelfName}은 여러 번 |강화|할 수 있으며, 플레이 후 전투와 덱에서 제거된다.\n덱에 있는 카드 1장을 무작위로 영구적으로 강화한다. 강화 횟수만큼 반복한다.",
+        "zh-Hans": "{SelfName} 可以多次|升级|，打出后移出战斗和牌库。\n随机永久升级牌库里的一张牌,重复相当于升级次数的次数。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaLoseHp2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Temporal Shock| equal to {PlayerName}'s current health, then set {PlayerName}'s current health to 1\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 현재 체력에 해당하는 |시간 펄스|를 얻고, {PlayerName}의 현재 체력을 1로 한다.\n |사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 현재 체력에 해당하는 |시간 펄스|를 얻고, {PlayerName}의 현재 체력을 1로 한다.\n |소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTeammate2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, gain 3 |Health| and {Value1} stacks of |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}ターン開始時、3点の|ライフ|と{Value1}層の|ロックオン|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时，获得3点|生命值|和 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、3点の|ライフ|と{Value1} 層の|ロックオン|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时,获得3点|生命值|和 {Value1} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaWater",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} stacks of |Drowning| to all enemies, this effect cannot be stacked.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Value1}層の|溺水|を与える。この効果は重複しない。\n|消耗品【{DeckCounter}】|",
+        "ko": "모든 적에게 {Value1} 층의 |침수|를 부여한다. 이 효과는 중복되지 않는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Value1} 層の|溺水|を付与する。この効果は重複しない。\n|消耗品【{DeckCounter}】|",
+        "ko": "모든 적에게 {Value1} 층의 |침수|를 부여한다. 이 효과는 중복되지 않는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaSagume",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume Kishin",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "稀神サグメ",
+        "ko": "키신 사구메"
+      },
+      "authorText": {
+        "ja": "稀神探女",
+        "ko": "희신탐녀"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaLoseHp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Set {PlayerName}'s current health to the lost health\nIf {PlayerName}'s health is full, set current health to 1.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 현재 체력을 잃은 체력으로 바꾼다.\n{PlayerName}의 체력이 가득 차 있다면, 현재 체력을 1로 한다.\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "将 {PlayerName} 的当前生命值变为已损失生命值\n如果 {PlayerName} 的生命值已满，则当前生命值变为1。\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 현재 체력을 잃은 체력으로 바꾼다.\n{PlayerName}의 체력이 가득 차 있다면, 현재 체력을 1로 한다.\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "将 {PlayerName} 的当前生命值变为已损失生命值\n如果 {PlayerName} 的生命值已满,则当前生命值变为1。\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaUnplayable",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: Excess mana carries over to the next turn. Whenever {PlayerName}'s turn starts, |Purify| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|손에 있는 동안|: 남는 마나는 다음 턴으로 이월된다. {PlayerName}의 턴이 시작될 때마다, |순화| {Value1}.",
+        "zh-Hans": "|在手牌中时|：多余的法力保留到下一回合。每当 {PlayerName} 的回合开始时，|纯化| {Value1} 。"
+      },
+      "authorText": {
+        "ko": "|손패에 있는 동안|: 남는 마나는 다음 턴으로 이월된다. {PlayerName}의 턴이 시작될 때마다, |순화| {Value1}.",
+        "zh-Hans": "|在手牌中时|: 多余的法力保留到下一回合。每当 {PlayerName} 的回合开始时，|纯化| {Value1} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAoeAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nDeal an additional {AdditionalDamage} damage to all enemies. Each time this card is played, the additional damage permanently doubles (exponential calculation)\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 {Damage} 피해를 준다.\n모든 적에게 추가로 {AdditionalDamage}의 피해를 준다. 이 카드가 1회 사용될 때마다 추가 피해가 영구적으로 2배가 된다(지수 계산).\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n额外对所有敌人造成 {AdditionalDamage} 点伤害。这张牌每被打出一次，额外伤害永久翻倍一次（乘方计算）\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ko": "모든 적에게 {Damage} 피해를 준다.\n모든 적에게 추가로 {AdditionalDamage}의 피해를 준다. 이 카드가 1회 플레이될 때마다 추가 피해가 영구적으로 2배가 된다(지수 계산).\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "对所有敌人造成 {Damage} 伤害。\n额外对所有敌人造成 {AdditionalDamage} 点伤害。这张牌每被打出一次，额外伤害永久翻倍一次(乘方计算)\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBasicAbility2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} turns of |Optical Camouflage|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Value1} 턴의 |광학미채|를 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "{Value1} 턴의 |광학미채|를 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99OS",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, gain |Temporary Firepower| equal to one-fifth of the number of cards in the draw pile and |Temporary Spirit| equal to one-fifth of the number of cards in the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP} ターン開始時、山札の枚数の5分の1に相当する|臨時火力|と、捨て札の枚数の5分の1に相当する|臨時霊力|を得る。",
+        "ko": "{FriendP} 턴 시작 시 뽑을 카드 더미의 카드 수의 5분의 1만큼 |일시 화력|을, 버린 카드 더미의 카드 수의 5분의 1만큼 |일시 영력|을 얻습니다.",
+        "zh-Hans": "{FriendP} 回合开始时，获得等同于抽牌堆牌数五分之一的|暂得火力|，以及等同于弃牌堆牌数五分之一的|暂得灵力|。"
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、ドロー札の数の5分の1に相当する|臨時火力|と、捨て札の数の5分の1に相当する|臨時霊力|を得る。",
+        "ko": "{FriendP} 턴 시작 시, 뽑을 카드 더미의 수의 5분의 1에 해당하는 |일시 화력|과 버린 카드 더미의 수의 5분의 1에 해당하는 |일시 영력|을 얻는다.",
+        "zh-Hans": "{FriendP} 回合开始时，获得相当于抽牌区牌数五分之一的|暂得火力|和相当于弃牌区牌数五分之一的|暂得灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaCardGeneration",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Permanent Winter| to your hand.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|영원한 겨울| 1장을 손에 추가합니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "将 1 张|恒久之冬|加入手牌。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ko": "|영원한 겨울| 1장을 손패에 추가한다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "将一张|恒久之冬| 添加到手牌中。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMaoYu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After taking a full round of damage, gain |Barrier| equal to half of {PlayerName}'s maximum health.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "1라운드의 피해를 받은 후, {PlayerName}의 최대 체력의 절반에 해당하는 |보호막|을 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "1라운드의 피해를 받은 후, {PlayerName}의 최대 체력의 절반에 해당하는 |보호막|을 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all\nDeal an additional damage for each negative status\nPurify all negative statuses from yourself\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全員に{Damage}ダメージを与える\nデバフ1つにつき、追加で1回ダメージを与える\n自身の全てのデバフを純化する\n|精密|",
+        "ko": "모두에게 피해를 {Damage} 줍니다\n부정적 상태 1개당 추가로 1회 피해를 줍니다\n자신의 모든 부정적 상태를 순화합니다\n|명중|",
+        "zh-Hans": "对所有人造成 {Damage} 点伤害\n每有一个负面状态，额外造成一次伤害\n纯化自身的所有负面状态\n|精准|"
+      },
+      "authorText": {
+        "ja": "全員に{Damage}ダメージを与える\nデバフを1つ持つごとに追加で1回ダメージを与える\n自身の全てのデバフを浄化する\n|精密|",
+        "ko": "모두에게 {Damage} 피해를 준다\n부정적 상태를 1개 가질 때마다 추가로 1회 피해를 준다\n자신의 모든 부정적 상태를 정화한다\n|명중|",
+        "zh-Hans": "对所有人造成 {Damage} 伤害\n每拥有一个负面状态额外造成一次伤害\n净化自身的所有负面状态\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMultiAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Damage}의 피해를 {Value1} 회 준다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1} 回与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Damage}의 피해를 {Value1} 회 준다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "造成 {Damage} 伤害 {Value1} 次.\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAccurateAttack2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Value2} damage, if the selected enemy's current health is more than twice {PlayerName}'s current health, deal {Value1} damage (ignoring evasion, vulnerability, firepower reduction effects, and does not trigger attack effects).\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}ダメージを与える。選んだ敵の現在ライフが{PlayerName}の現在ライフの2倍より多い場合、{Value1}ダメージを与える（グレイズ、弱体、火力減少効果を無視し、攻撃時効果を発動しない）。\n |消耗品【{DeckCounter}】|",
+        "ko": "{Value2} 피해를 준다. 선택한 적의 현재 체력이 {PlayerName}의 현재 체력의 2배보다 많은 경우, {Value1} 피해를 준다(그레이즈, 취약, 화력 감소 효과를 무시하고, 공격 특수효과를 발동하지 않는다).\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成 {Value2} 点伤害，如果选定的敌人当前生命值高于 {PlayerName} 当前生命值的两倍，造成 {Value1} 点伤害（无视闪避、易伤、火力减少效果，且不触发攻击特效）。\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value2}ダメージを与える。選んだ敵の現在ライフが{PlayerName}の現在ライフの2倍より多い場合、{Value1}ダメージを与える（グレイズ、弱体、火力減少効果を無視し、攻撃特效を発動しない）。\n |消耗品【{DeckCounter}】|",
+        "ko": "{Value2} 피해를 준다. 선택한 적의 현재 체력이 {PlayerName}의 현재 체력의 2배보다 많은 경우, {Value1} 피해를 준다(그레이즈, 취약, 화력 감소 효과를 무시하고, 공격 특수효과를 발동하지 않는다).\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "造成 {Value2} 伤害，如果选定的敌人当前生命值高于 {PlayerName} 当前生命值的两倍，造成 {Value1} 伤害（无视闪避、易伤、火力减少效果，且不触发攻击特效）。\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaGraze",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Evasion|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value1}の|グレイズ|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1}의 |그레이즈|를 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "获得 {Value1} |闪避|.\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaSagume",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume Kishin",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "稀神サグメ",
+        "ko": "키신 사구메"
+      },
+      "authorText": {
+        "ja": "稀神探女",
+        "ko": "희신탐녀"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain base mana {Mana}, |Kijin Seija|'s cards have been added to the card pool.\nWhenever {PlayerName} plays a card, gain 1 health.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|鬼人正邪|のカードがカードプールに加わる。\n{PlayerName}がカードを1枚プレイするたび、1点のライフを得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |키진 세이쟈|의 카드가 카드 풀에 추가된다.\n{PlayerName}이 카드를 1장 사용할 때마다 1점의 체력을 얻는다.",
+        "zh-Hans": "提供基础法力{Mana}。|鬼人正邪|的卡牌已加入卡池。\n每当 {PlayerName} 打出一张牌，获得1点生命值。"
+      },
+      "authorText": {
+        "ja": "基礎マナ{Mana}を得て、|鬼人正邪|のカードがカードプールに追加される。\n{PlayerName}がカードを1枚プレイするたび、1点のライフを得る。",
+        "ko": "기본 마나 {Mana} 를 얻고, |귀인정사| 의 카드가 카드 풀에 추가된다.\n{PlayerName}이 카드를 1장 플레이할 때마다 1점의 체력을 얻는다.",
+        "zh-Hans": "获得基础法力 {Mana} ， |鬼人正邪| 的卡牌已被加入卡池。\n每当 {PlayerName} 打出一张牌，获得1点生命值。\n|鬼人正邪| 可以在战斗中获得|一次性|的卡牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to 30 times the maximum spell card charge\nNot affected by firepower, cannot trigger attack effects\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカードの最大チャージ数の30倍のダメージを与える\n火力の影響を受けず、攻撃時効果を発動できない\n|精密|",
+        "ko": "스펠 카드의 최대 충전량의 30배만큼 피해를 줍니다\n화력의 영향을 받지 않으며, 공격 효과를 발동하지 않습니다\n|명중|",
+        "zh-Hans": "造成相当于符卡最大充能次数30倍的伤害\n不受火力影响，不会触发攻击特效\n|精准|"
+      },
+      "authorText": {
+        "ja": "スペルカードの最大チャージ数の30倍に相当するダメージを与える\n火力の影響を受けず、攻撃特效を発動できない\n|精密|",
+        "ko": "스펠 카드 최대 충전 수의 30배에 해당하는 피해를 준다\n화력의 영향을 받지 않으며, 공격 특수효과를 발동할 수 없다\n|명중|",
+        "zh-Hans": "造成相当于符卡最大充能数30倍的伤害\n不受火力的影响，不能触发攻击特效\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDynamicCost",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Kappa Repairman",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "캇파 수리공"
+      },
+      "authorText": {
+        "ko": "카파 수리공"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaConditional",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Grace|.\nIf any enemy's intent is to attack, gain an additional {Value2} |Reflect|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点の|神恩|を得る。\n敵の意図が攻撃の場合、追加で{Value2}点の|反射|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 점의 |은총|을 얻는다.\n적의 의도가 공격인 경우, 추가로 {Value2} 점의 |반사|를 얻는다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得 {Value1} 点|神恩|。\n如果有敌人的意图为攻击，额外获得 {Value2} 点|反射|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value1} 点の|神恩|を得る。\n敵の意図が攻撃の場合、追加で{Value2} 点の|反射|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 점의 |신은|을 얻는다.\n적의 의도가 공격인 경우, 추가로 {Value2} 점의 |반사|를 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "获得 {Value1} 点|神恩|.\n如果有敌人的意图为攻击, 额外获得 {Value2} 点|反射|。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaCard5",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} cards from hand, draw pile, and discard pile to exile, then add {Value2} |Gap Scavenging| to your hand.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札、山札、捨て札から最大 {Value1}枚のカードを選んで廃棄し、その後 {Value2}枚の|隙間拾荒|を手札に加える。\n|消耗品【{DeckCounter}】|",
+        "ko": "손, 뽑을 카드 더미, 버린 카드 더미에서 최대 {Value1} 장의 카드를 선택하여 소멸시키고, {Value2} 장의 |틈새 청소부|를 손에 추가한다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "手札、ドロー札、捨て札から最大 {Value1} 枚のカードを選んで廃棄し、その後 {Value2} 枚の|隙間拾荒|を手札に加える。\n|消耗品【{DeckCounter}】|",
+        "ko": "손패, 뽑을 카드 더미, 버린 카드 더미에서 최대 {Value1} 장의 카드를 선택하여 소멸시키고, {Value2} 장의 |틈새 청소부|를 손패에 추가한다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99S",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Select and permanently remove up to 10 cards, and permanently remove all ally cards from the deck.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU} 選んだ最大10枚のカードを永続的に削除し、デッキ内の全てのパートナーカードを永続的に削除する。",
+        "ko": "{FriendU} 선택한 카드를 최대 10장까지 영구히 제거하고, 덱에 있는 모든 동료 카드를 영구히 제거합니다."
+      },
+      "authorText": {
+        "ja": "{FriendU} 選択した最大10枚のカードを永続的に削除し、デッキ内の全ての仲間カードを永続的に削除する。",
+        "ko": "{FriendU} 선택한 최대 10장의 카드를 영구적으로 제거하고, 덱에 있는 모든 동료 카드를 영구적으로 제거한다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaQiannianShenqiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, whenever the enemy has more than one action intent, each additional action intent grants the holder 1 Firepower and 1 Spirit",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、敵の行動予定が2つ以上ある場合、2つ目以降の行動予定1つにつき、所持者は火力1と霊力1を得る。",
+        "ko": "턴 시작 시, 적의 의도가 2개 이상이면, 추가된 의도 1개마다 소지자가 화력 1과 영력 1을 얻습니다.",
+        "zh-Hans": "回合开始时，每当敌人的行动意图超过一个，每个额外的行动意图使持有者获得1点火力和1点灵力。"
+      },
+      "authorText": {
+        "ja": "ターン開始時、敵の行動意図が1つを超えるたび、追加の行動意図ごとに所持者は1火力と1霊力を得る。",
+        "ko": "턴 시작 시, 적의 행동 의도가 1개를 초과할 때마다, 추가 행동 의도마다 소지자에게 1 화력과 1 영력을 제공한다.",
+        "zh-Hans": "回合开始时，每当敌方的行动意图超过一个时，每个额外的行动意图为持有者提供1火力和1灵力"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAttackR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "ko": "{Damage} 피해를 준다.",
+        "zh-Hans": "造成 {Damage} 伤害."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaExtraTurn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} extra turns\n|Time Limit| {Mana}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}個の追加ターンを得る。\n|時間制限| {Mana}",
+        "zh-Hans": "获得 {Value1} 个额外回合\n|时间有限| {Mana}"
+      },
+      "authorText": {
+        "ja": "{Value1} 個の追加ターンを得る。\n|時間制限| {Mana}",
+        "zh-Hans": "获得 {Value1} 个额外回合\n|时间限制| {Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBoomSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, deal 40 damage to all.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "回合开始时，对所有人造成40点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "回合开始时，对所有人造成40伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMultipleKeywords",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Select an enemy as a |Scapegoat|.\nWhen {PlayerName} takes fatal damage, restore health equal to that enemy's current health.\nIf that enemy's current health exceeds {PlayerName}'s maximum health, restore all of {PlayerName}'s health.\nThat enemy dies in your place.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择一个敌人作为|替死鬼|。\n当 {PlayerName} 受到致命伤害时，回复至相当于该敌人当前生命值的生命值。\n如果该敌人当前生命值超过 {PlayerName} 的最大生命值，则回满 {PlayerName} 的所有生命值。\n该敌人代替你死亡。"
+      },
+      "authorText": {
+        "zh-Hans": "选择一个敌人作为|替死鬼|。\n当 {PlayerName} 受到致命伤害时，回复至相当于该敌人当前生命值的生命值。\n如果该敌人当前生命值超过 {PlayerName} 的最大生命值，则回满 {PlayerName} 的所有生命值。\n该敌人替你去世。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99OS",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Randomly permanently upgrade a card 12 times, and permanently remove all ally cards from the deck.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU} カード1枚をランダムに12回永続的にアップグレードし、デッキ内の全てのパートナーカードを永続的に削除する。",
+        "ko": "{FriendU} 카드 1장을 무작위로 12번 영구히 강화하고, 덱에 있는 모든 동료 카드를 영구히 제거합니다.",
+        "zh-Hans": "{FriendU} 随机永久升级一张牌 12 次，并将牌库中所有同伴牌永久移除。"
+      },
+      "authorText": {
+        "ja": "{FriendU} カード1枚をランダムに12回永続アップグレードし、デッキ内の全ての仲間カードを永続的に削除する。",
+        "ko": "{FriendU} 카드 1장을 무작위로 12회 영구적으로 강화하고, 덱에 있는 모든 동료 카드를 영구적으로 제거한다.",
+        "zh-Hans": "{FriendU} 随机永久升级一张卡牌12次,并将牌库内所有的同伴牌永久移除。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBonusOnUpgrade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Expel|: Restore {Value1}|Health| and gain {Value2}|Maximum Health|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Damage} 피해를 준다.\n|퇴치| 시: {Value1}|체력|을 회복하고 {Value2}|최대 체력|을 얻는다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|退治|时：回复 {Value1}|生命值|并获得 {Value2}|最大生命值|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ko": "{Damage} 피해를 준다.\n|퇴치| 시: {Value1}|체력|을 회복하고 {Value2}|최대 체력|을 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "造成 {Damage} 伤害.\n|退治|时：回复 {Value1}|生命值|并获得 {Value2}|最大生命值|.\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaSihunYuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, add a completely random summoned ally card to your hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン開始時、召喚済みのパートナーカードを完全にランダムに1枚手札に加える。",
+        "ko": "매 턴 시작 시, 소환된 동료 카드 중 완전히 무작위로 1장을 손에 추가합니다.",
+        "zh-Hans": "每个回合开始时，将一张完全随机的已召唤同伴牌加入手中。"
+      },
+      "authorText": {
+        "ja": "毎ターン開始時、完全にランダムな召喚済みの仲間カード1枚を手札に加える。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 소환된 동료 카드 1장을 손패에 추가한다.",
+        "zh-Hans": "每个回合开始时，将一名完全随机的已召唤的伙伴牌加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTeammate",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, gain |Grace| equal to one-fifth of {PlayerName}'s maximum health.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}ターン開始時、{PlayerName}の最大ライフの5分の1に相当する|神恩|を得る。",
+        "ko": "{FriendP} 턴 시작 시, {PlayerName}의 최대 체력의 5분의 1에 해당하는 |은총|을 얻는다."
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、{PlayerName}の最大ライフの5分の1に相当する|神恩|を得る。",
+        "ko": "{FriendP} 턴 시작 시, {PlayerName}의 최대 체력의 5분의 1에 해당하는 |신은|을 얻는다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaCard7",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card from the |Exile| zone to add to your hand.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄場|からカードを1枚選び、手札に加える。\n|消耗品【{DeckCounter}】|",
+        "ko": "|소멸된 카드 더미|에서 카드 1장을 골라 손에 추가합니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "从|放逐|区中选择一张牌加入手牌。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "|廃棄|ゾーンからカード1枚を選んで手札に加える。\n|消耗品【{DeckCounter}】|",
+        "ko": "|소멸| 구역에서 카드 1장을 선택하여 손패에 추가한다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "从|放逐|区选择一张牌加入手中。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaShenDengSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the turn, randomly apply one of the following 3 negative statuses to a random enemy:\n3 stacks of Weak, 3 stacks of Frail, 3 stacks of Vulnerable.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "턴 종료 시, 다음 3가지 부정적 상태 중 하나를 무작위로 골라 무작위 적에게 부여합니다:\n허약 3중첩, 연약 3중첩, 취약 3중첩."
+      },
+      "authorText": {
+        "ko": "턴 종료 시, 다음 3개의 디버프 중 무작위로 하나를 무작위 적에게 부여한다:\n3층의 허약, 3층의 연약, 3층의 취약."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaHolyGrailSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Starting from the holder's 7th turn, at the start of each turn, remove all positive statuses from all enemies.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "소지자의 7번째 턴부터, 매 턴 시작 시, 모든 적의 모든 긍정적 상태를 제거합니다."
+      },
+      "authorText": {
+        "ko": "소지자의 7번째 턴부터, 매 턴 시작 시, 모든 적의 모든 긍정적 상태를 제거한다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaPoison",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} stacks of |Poison| to all enemies.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Value1}層の|中毒|を与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "모든 적에게 {Value1} 층의 |중독|을 부여한다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Value1} 層の|中毒|を付与する。\n|消耗品【{DeckCounter}】|",
+        "ko": "모든 적에게 {Value1} 층의 |중독|을 부여한다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAccurateAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。 |消耗品【{DeckCounter}】|",
+        "ko": "피해를 {Damage} 줍니다. |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成 {Damage} 点伤害。 |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Damage} 피해를 준다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "造成 {Damage} 伤害. |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99S",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Select and permanently remove up to 10 cards, and permanently remove all ally cards from the deck.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU} 選んだ最大10枚のカードを永続的に削除し、デッキ内の全てのパートナーカードを永続的に削除する。",
+        "ko": "{FriendU} 선택한 카드를 최대 10장까지 영구히 제거하고, 덱에 있는 모든 동료 카드를 영구히 제거합니다."
+      },
+      "authorText": {
+        "ja": "{FriendU} 選択した最大10枚のカードを永続的に削除し、デッキ内の全ての仲間カードを永続的に削除する。",
+        "ko": "{FriendU} 선택한 최대 10장의 카드를 영구적으로 제거하고, 덱에 있는 모든 동료 카드를 영구적으로 제거한다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDynamicCost",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly permanently upgrade {Value1} cards in your deck.\nFor each card in the exile zone, this card's cost decreases by {Mana}.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ内の{Value1}枚のカードをランダムに永続的にアップグレードする。\n廃棄ゾーンにカード1枚あるごとに、このカードのコストが{Mana}減少する。\n|消耗品【{DeckCounter}】|",
+        "ko": "덱에 있는 {Value1} 장의 카드를 무작위로 영구적으로 강화한다.\n소멸 구역에 카드가 1장 있을 때마다, 이 카드의 코스트가 {Mana} 감소한다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "デッキ内の{Value1} 枚のカードをランダムに永続的にアップグレードする。\n廃棄ゾーンにカード1枚あるごとに、このカードのコストが{Mana} 減少する。\n|消耗品【{DeckCounter}】|",
+        "ko": "덱에 있는 {Value1} 장의 카드를 무작위로 영구적으로 강화한다.\n소멸 구역에 카드가 1장 있을 때마다, 이 카드의 비용이 {Mana} 감소한다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAttackW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "ko": "{Damage} 피해를 준다.",
+        "zh-Hans": "造成 {Damage} 伤害."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBoomSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, deal 40 damage to all.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "턴 시작 시, 모두에게 피해를 40 줍니다.",
+        "zh-Hans": "回合开始时，对所有人造成40点伤害。"
+      },
+      "authorText": {
+        "ko": "턴 시작 시, 모두에게 40 피해를 준다.",
+        "zh-Hans": "回合开始时，对所有人造成40伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAngryHeTong",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Angry Kappa",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "분노한 캇파"
+      },
+      "authorText": {
+        "ko": "분노한 카파"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99S",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, if {PlayerName}'s current health is more than half of maximum health, gain 1 |Firepower|. Otherwise, gain 1 |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}ターン開始時、{PlayerName}の現在ライフが最大ライフの半分を超えていれば1点の|火力|を得る。そうでなければ1点の|霊力|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时，如果 {PlayerName} 的当前生命值超过最大生命值的一半，获得1点|火力|。否则获得1点|灵力|。"
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、{PlayerName}の現在ライフが最大ライフの半分を超えていれば1点の|火力|を得る。そうでなければ1点の|霊力|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时，如果 {PlayerName} 的当前生命值超过最大生命值的一半,获得1点|火力|。否则获得1点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaHybrid",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, gain {Mana}. Gain an additional one at the start of the next turn. |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン開始時、{Mana}を得る。次のターン開始時にもう一度追加で得る。 |消耗品【{DeckCounter}】|",
+        "ko": "매 턴 시작 시 {Mana}를 얻습니다. 다음 턴 시작 시 한 번 더 추가로 얻습니다. |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "每回合开始时，获得 {Mana}。下回合开始时额外再获得一次。 |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "毎ターン開始時、{Mana}を得る。次のターン開始時にもう1回追加で得る。 |消耗品【{DeckCounter}】|",
+        "ko": "매 턴 시작 시, {Mana}를 얻는다. 다음 턴 시작 시 추가로 한 번 더 얻는다. |소모품【{DeckCounter}】|",
+        "zh-Hans": "每个回合开始时，获得 {Mana}。下个回合开始时额外获得一次。 |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBasicAbility2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Imitation Optical Camouflage Suit",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모조 광학미채복"
+      },
+      "authorText": {
+        "ko": "모조 광학미채 복"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaRabbit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When this card is played and at the end of the turn, {PlayerName} restores 2 health.\nAll of {PlayerName}'s attacks become accurate.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이 카드가 사용되었을 때와 턴 종료 시, {PlayerName}은 2점의 체력을 회복한다.\n{PlayerName}의 모든 공격이 명중이 된다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "이 카드가 플레이되었을 때와 턴 종료 시, {PlayerName}은 2점의 체력을 회복한다.\n{PlayerName}의 모든 공격이 명중이 된다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelJa.yaml",
+        "UnitModelKo.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMod",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Kijin Seija",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "키진 세이자"
+      },
+      "authorText": {
+        "ko": "귀인정사"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaShenLingGold",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 stack of |Amulet|.\nWhen all enemies are defeated, drop an additional 30 <sprite=\"Point\" name=\"Gold\">.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|加護|を1得る。\n全ての敵を倒した時、追加で30<sprite=\"Point\" name=\"Gold\">がドロップする。\n|消耗品【{DeckCounter}】|",
+        "ko": "|부적|을 1 얻습니다.\n모든 적이 쓰러졌을 때 추가로 <sprite=\"Point\" name=\"Gold\">가 30 떨어집니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得 1 层|护身符|。\n所有敌人被击败时，额外掉落 30 点<sprite=\"Point\" name=\"Gold\">。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "1層の|加護|を得る。\n全ての敵が倒された時、追加で30点の<sprite=\"Point\" name=\"Gold\">がドロップする。\n|消耗品【{DeckCounter}】|",
+        "ko": "1층의 |부적|을 얻는다.\n모든 적이 격파되었을 때, 추가로 30점의 <sprite=\"Point\" name=\"Gold\">가 드롭된다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "获得1层|护身符|。\n所有敌人被击败时,额外掉落30点<sprite=\"Point\" name=\"Gold\">。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMaoYu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Power of Mao Yu",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "케다마의 힘"
+      },
+      "authorText": {
+        "ko": "모옥의 힘"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "PlayerUnit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "PlayerUnitEn.yaml",
+        "PlayerUnitJa.yaml",
+        "PlayerUnitKo.yaml",
+        "PlayerUnitZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMod",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "The Rebellious Celestial Demon",
+      "sourceResource": "PlayerUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "역습의 아마노자쿠"
+      },
+      "authorText": {
+        "ko": "역습의 천사귀"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaYaTianGou",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Power of Crow Tengu",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "가라스텐구의 힘"
+      },
+      "authorText": {
+        "ko": "까마귀 천구의 힘"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMadokaBowSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove the ban effect of all status and curse cards, replacing it with exile.\nWhen playing a curse card, gain {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 상태와 액운 카드의 금지 효과를 제거하고, 소멸로 변경한다.\n액운 카드를 사용할 때, {Mana}를 얻는다."
+      },
+      "authorText": {
+        "ko": "모든 상태와 액운 카드의 금지 효과를 제거하고, 소멸로 변경한다.\n액운 카드를 플레이할 때, {Mana}를 얻는다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTiaoZhan1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The higher the stacks, the better the reward.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スタック数が多いほど、報酬が良くなる。",
+        "ko": "중첩이 높을수록 보상이 좋아집니다."
+      },
+      "authorText": {
+        "ja": "層数が高いほど、報酬が良くなる。",
+        "ko": "층수가 높을수록, 보상이 좋아진다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTeammate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, gain |Grace| equal to one-fifth of {PlayerName}'s maximum health.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}ターン開始時、{PlayerName}の最大ライフの5分の1に相当する|神恩|を得る。",
+        "ko": "{FriendP} 턴 시작 시, {PlayerName}의 최대 체력의 5분의 1에 해당하는 |은총|을 얻는다."
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、{PlayerName}の最大ライフの5分の1に相当する|神恩|を得る。",
+        "ko": "{FriendP} 턴 시작 시, {PlayerName}의 최대 체력의 5분의 1에 해당하는 |신은|을 얻는다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaCardGeneration",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Filth",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "오예"
+      },
+      "authorText": {
+        "ko": "오구"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaCustomAbility",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until the end of this turn, all cards will be played an additional time",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이번 턴이 끝날 때까지 모든 카드가 한 번 더 플레이됩니다.",
+        "zh-Hans": "直到本回合结束，所有牌都会额外打出一次。"
+      },
+      "authorText": {
+        "ko": "이번 턴이 끝날 때까지, 모든 카드가 추가로 한 번 더 플레이된다.",
+        "zh-Hans": "本回合结束前，所有的卡牌都会被打出额外的一次"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTeammate2",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, gain 3 |Health| and {Value1} stacks of |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}ターン開始時、3点の|ライフ|と{Value1}層の|ロックオン|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时，获得3点|生命值|和 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、3点の|ライフ|と{Value1} 層の|ロックオン|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时,获得3点|生命值|和 {Value1} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99OS",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Randomly permanently upgrade a card 12 times, and permanently remove all ally cards from the deck.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU} カード1枚をランダムに12回永続的にアップグレードし、デッキ内の全てのパートナーカードを永続的に削除する。",
+        "ko": "{FriendU} 카드 1장을 무작위로 12번 영구히 강화하고, 덱에 있는 모든 동료 카드를 영구히 제거합니다.",
+        "zh-Hans": "{FriendU} 随机永久升级一张牌 12 次，并将牌库中所有同伴牌永久移除。"
+      },
+      "authorText": {
+        "ja": "{FriendU} カード1枚をランダムに12回永続アップグレードし、デッキ内の全ての仲間カードを永続的に削除する。",
+        "ko": "{FriendU} 카드 1장을 무작위로 12회 영구적으로 강화하고, 덱에 있는 모든 동료 카드를 영구적으로 제거한다.",
+        "zh-Hans": "{FriendU} 随机永久升级一张卡牌12次,并将牌库内所有的同伴牌永久移除。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaWGCZ",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} cards from the exile zone to play, after playing, permanently remove them from this battle. Lose |Health| equal to the sum of those cards' costs.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "廃棄ゾーンから{Value1}枚のカードを選んでプレイし、プレイ後、それらをこの戦闘から永続的に削除する。それらのカードのコストの合計に相当する|ライフ|を失う。\n |消耗品【{DeckCounter}】|",
+        "ko": "소멸 구역에서 {Value1} 장의 카드를 선택하여 사용하고, 사용 후 이 전투에서 영구적으로 제거한다. 그 카드들의 코스트 합계에 해당하는 |체력|을 잃는다.\n |사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "廃棄ゾーンから{Value1} 枚のカードを選んでプレイし、プレイ後、それらをこの戦闘から永続的に削除する。それらのカードのコストの合計に相当する|ライフ|を失う。\n |消耗品【{DeckCounter}】|",
+        "ko": "소멸 구역에서 {Value1} 장의 카드를 선택하여 플레이하고, 플레이 후 이 전투에서 영구적으로 제거한다. 그 카드들의 비용 합계에 해당하는 |체력|을 잃는다.\n |소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaSunflower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage twice, gain {Block} block.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}点のダメージを2回与え、{Block}のブロックを得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Damage} 점의 피해를 2회 주고, {Block}의 방어를 얻는다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成 {Damage} 点伤害两次，获得 {Block} 点格挡。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Damage} 点のダメージを2回与え、{Block}のブロックを得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Damage} 점의 피해를 2회 주고, {Block}의 방어를 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "造成 {Damage} 点伤害两次，获得 {Block} 格挡。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDiscover",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value2} cards from {Value1} random cards to add to your hand, temporarily cost {Mana} and have |Exile| and |Ethereal|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚のランダムなカードから{Value2}枚を選んで手札に加える。それらは一時的にコストが{Mana}になり、|廃棄|と|虚無|を持つ。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 장의 무작위 카드 중에서 {Value2} 장을 선택하여 손에 추가한다. 일시적으로 코스트가 {Mana}가 되며, |소멸|과 |휘발성|을 가진다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "从 {Value1} 张随机的牌中选择 {Value2} 张加入手中，其费用暂时变为 {Mana}，并且具有|放逐|和|虚无|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value1} 枚のランダムなカードから{Value2} 枚を選んで手札に加える。それらは一時的にコストが{Mana}になり、|廃棄|と|虚無|を持つ。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 장의 무작위 카드 중에서 {Value2} 장을 선택하여 손패에 추가한다. 일시적으로 비용이 {Mana}가 되며, |소멸|과 |휘발성|을 가진다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "从 {Value1} 张随机的牌中选择 {Value2} 张加入手中，其暂塑为 {Mana} 并且具有 |放逐| 和 |虚无|。\n最后一次使用时不会触发|回响|。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaVampire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 stack of |Evasion| and the power of |Vampire|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|1と|吸血鬼|の力を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "|그레이즈|를 1 얻고 |흡혈귀|의 힘을 얻습니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得 1 层|闪避|和|吸血鬼|的力量。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "1層の|グレイズ|と|吸血鬼|の力を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "1층의 |그레이즈|와 |흡혈귀|의 힘을 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "获得1层|闪避|和|吸血鬼|的力量。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeija99S",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} At the start of the turn, if {PlayerName}'s current health is more than half of maximum health, gain 1 |Firepower|. Otherwise, gain 1 |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}ターン開始時、{PlayerName}の現在ライフが最大ライフの半分を超えていれば1点の|火力|を得る。そうでなければ1点の|霊力|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时，如果 {PlayerName} 的当前生命值超过最大生命值的一半，获得1点|火力|。否则获得1点|灵力|。"
+      },
+      "authorText": {
+        "ja": "{FriendP} ターン開始時、{PlayerName}の現在ライフが最大ライフの半分を超えていれば1点の|火力|を得る。そうでなければ1点の|霊力|を得る。",
+        "zh-Hans": "{FriendP} 回合开始时，如果 {PlayerName} 的当前生命值超过最大生命值的一半,获得1点|火力|。否则获得1点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDroneBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} stacks of |Defense Matrix|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}層の|ディフェンスマトリックス|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 층의 |방어 매트릭스|를 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "{Value1} 層の|ディフェンスマトリックス|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1} 층의 |방어 매트릭스|를 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMaoYuSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mao Yu's Block",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "케다마의 방어"
+      },
+      "authorText": {
+        "ko": "모옥의 방어"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBoom",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the next turn, deal 40 damage to all enemies\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "다음 턴 시작 시, 모든 적에게 40 피해를 준다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "下一个回合开始时，对所有敌人造成40点伤害。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ko": "다음 턴 시작 시, 모든 적에게 40 피해를 준다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "下一个回合开始时,对所有敌人造成40伤害。无视闪避、易伤、火力减少效果，且不触发攻击特效\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaJiaYongDianQi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Home Appliance|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|전자제품|을 얻습니다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "|가전제품|을 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaShenLingHP",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 stack of |Amulet|.\nWhen all enemies are defeated, {PlayerName} gains {Value1} maximum health.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "1層の|加護|を得る。\n全ての敵が倒された時、{PlayerName}は{Value1}点の最大ライフを得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "1층의 |부적|을 얻는다.\n모든 적이 격파되었을 때, {PlayerName}은 {Value1} 점의 최대 체력을 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "1層の|加護|を得る。\n全ての敵が倒された時、{PlayerName}は{Value1} 点の最大ライフを得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "1층의 |부적|을 얻는다.\n모든 적이 격파되었을 때, {PlayerName}은 {Value1} 점의 최대 체력을 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaYaTianGou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 2 stacks of |Evasion|.\nWhen the first enemy starts acting, deal {Value1} fixed damage.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "2層の|グレイズ|を得る。\n最初の敵が行動を開始した時、{Value1}点の固定ダメージを与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "2층의 |그레이즈|를 얻는다.\n첫 번째 적이 행동을 시작할 때, {Value1} 점의 고정 피해를 준다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "2層の|グレイズ|を得る。\n最初の敵が行動を開始した時、{Value1} 点の固定ダメージを与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "2층의 |그레이즈|를 얻는다.\n첫 번째 적이 행동을 시작할 때, {Value1} 점의 고정 피해를 준다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "PlayerUnit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "PlayerUnitEn.yaml",
+        "PlayerUnitJa.yaml",
+        "PlayerUnitKo.yaml",
+        "PlayerUnitZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMod",
+        "shop4"
+      ],
+      "sourceLocale": "en",
+      "source": "That's why I'm here to help you. The items in the shop are 20% off for you, and you can use your membership card normally.",
+      "sourceResource": "PlayerUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "だから助けに来たんだ。店の商品は2割引で売ってやるし、会員カードも普通に使えるぞ。",
+        "ko": "그래서 도와주러 왔어. 가게 물건은 20% 할인해 줄게, 회원 카드도 평소처럼 쓸 수 있어.",
+        "zh-Hans": "所以我来帮你了，店里的东西可以给你打八折，会员卡也能正常使用。"
+      },
+      "authorText": {
+        "ja": "だから助けに来たんだ、店の品物は2割引で売るよ、会員カードも普通に使える。",
+        "ko": "그래서 도와주러 온 거야, 가게 물건은 20% 할인해 줄게, 회원 카드도 정상적으로 쓸 수 있어.",
+        "zh-Hans": "所以我来帮你来了，店里的东西可以八折卖你, 会员卡也可以正常使用。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaYaoShi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} takes {Value1} less damage from any source.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が受けるあらゆる原因のダメージが{Value1}点減少する。\n|消耗品【{DeckCounter}】|",
+        "ko": "{PlayerName}이 받는 모든 출처의 피해가 {Value1} 점 감소한다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が受けるあらゆる来源のダメージが{Value1} 点減少する。\n|消耗品【{DeckCounter}】|",
+        "ko": "{PlayerName}이 받는 모든 출처의 피해가 {Value1} 점 감소한다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDraw2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Put any number of cards from your hand on top of the draw pile, then draw {Value1} cards from the bottom of the draw pile, these cards temporarily cost {Mana}.\nIf the draw pile doesn't have enough cards, |Randomly| add cards from the discard pile to your hand until a total of {Value1} cards are added to your hand.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札から任意の枚数のカードを山札の一番上に置き、その後山札の一番下から{Value1}枚引く。これらのカードは一時的にコストが{Mana}になる。\n山札が足りない場合、捨て札から|ランダム|にカードを手札に加え、合計 {Value1}枚になるまで続ける。\n |消耗品【{DeckCounter}】|",
+        "ko": "손에서 임의의 수의 카드를 뽑을 카드 더미의 맨 위에 놓은 뒤, 뽑을 카드 더미의 맨 아래에서 {Value1} 장을 뽑는다. 이 카드들은 일시적으로 코스트가 {Mana}가 된다.\n뽑을 카드 더미에 충분한 카드가 없는 경우, 버린 카드 더미에서 |무작위|로 카드를 손에 추가하여 총 {Value1} 장이 될 때까지 계속한다.\n |사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "手札から任意の枚数のカードをドロー札の一番上に置き、その後ドロー札の一番下から{Value1} 枚引く。これらのカードは一時的にコストが{Mana}になる。\nドロー札が足りない場合、捨て札から|ランダム|にカードを手札に加え、合計 {Value1} 枚になるまで続ける。\n |消耗品【{DeckCounter}】|",
+        "ko": "손패에서 임의의 수의 카드를 뽑을 카드 더미의 맨 위에 놓은 뒤, 뽑을 카드 더미의 맨 아래에서 {Value1} 장을 뽑는다. 이 카드들은 일시적으로 비용이 {Mana}가 된다.\n뽑을 카드 더미에 충분한 카드가 없는 경우, 버린 카드 더미에서 |무작위|로 카드를 손패에 추가하여 총 {Value1} 장이 될 때까지 계속한다.\n |소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBlockAndBarrier",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nWhen {PlayerName}'s health is the highest on the field, gain an additional 3 health;\nWhen {PlayerName}'s health is the lowest on the field, gain an additional {Shield} |Barrier|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Block}의 |방어|를 얻는다.\n{PlayerName}의 체력이 필드에서 가장 높을 때, 추가로 3 체력을 얻는다;\n{PlayerName}의 체력이 필드에서 가장 낮을 때, 추가로 {Shield}의 |보호막|을 얻는다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得 {Block} |格挡|。\n当 {PlayerName} 的生命值全场最高时，额外获得3生命值；\n当 {PlayerName} 的生命值全场最低时，额外获得 {Shield} |护盾|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ko": "{Block}의 |방어|를 얻는다.\n{PlayerName}의 체력이 필드에서 가장 높을 때, 추가로 3 체력을 얻는다;\n{PlayerName}의 체력이 필드에서 가장 낮을 때, 추가로 {Shield}의 |보호막|을 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "获得 {Block} |格挡|。\n当 {PlayerName} 的生命值全场最高时，额外获得3生命值;\n当 {PlayerName} 的生命值全场最低时，额外获得 {Shield} |护盾|.\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaLoveGirl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} takes {Value1}/5 less damage from any source.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が受けるあらゆる原因のダメージが{Value1}/5減少する。\n|消耗品【{DeckCounter}】|",
+        "ko": "{PlayerName}이 받는 모든 출처의 피해가 {Value1}/5 감소한다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が受けるあらゆる来源のダメージが{Value1}/5減少する。\n|消耗品【{DeckCounter}】|",
+        "ko": "{PlayerName}이 받는 모든 출처의 피해가 {Value1}/5 감소한다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDragonBallSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Starting from the 3rd turn, at the start of each odd-numbered turn, add a |Star-printed Glass Ball| to the draw pile.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "第3ターンから、奇数ターンの開始時、|星柄のガラス球|を1枚山札に加える。",
+        "ko": "3번째 턴부터, 홀수 턴이 시작될 때마다 |별이 그려진 유리구슬| 1장을 뽑을 카드 더미에 섞어 넣습니다.",
+        "zh-Hans": "从第3个回合开始，每个奇数回合开始时，将一张|印着星星的玻璃球|洗入抽牌堆。"
+      },
+      "authorText": {
+        "ja": "第3ターンから、奇数ターンのターン開始時、|星柄のガラス球|を1枚ドロー札に加える。",
+        "ko": "3번째 턴부터, 홀수 턴의 턴 시작 시마다, |별이 그려진 유리구슬| 1장을 뽑을 카드 더미에 추가한다.",
+        "zh-Hans": "从第3个回合开始，每个奇数回合的回合开始时，将一张|印着星星的玻璃球|加入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaLosePower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 50 <sprite=\"Point\" name=\"Power\">.\nGain {Mana} and draw {Value1} cards\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "50点の<sprite=\"Point\" name=\"Power\">を失う。\n{Mana}を得て{Value1}枚のカードを引く。\n |消耗品【{DeckCounter}】|",
+        "ko": "50점의 <sprite=\"Point\" name=\"Power\">를 잃는다.\n{Mana}를 얻고 {Value1} 장의 카드를 뽑는다.\n |사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "50点の<sprite=\"Point\" name=\"Power\">を失う。\n{Mana}を得て{Value1} 枚のカードを引く。\n |消耗品【{DeckCounter}】|",
+        "ko": "50점의 <sprite=\"Point\" name=\"Power\">를 잃는다.\n{Mana}를 얻고 {Value1} 장의 카드를 뽑는다.\n |소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaGraze2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Soul Torch",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "망령의 오쿠리초친"
+      },
+      "authorText": {
+        "ko": "망령의 인도 등불"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaFox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Immune to all damage for {Value2} turns, can only play {Value1} card per turn.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}ターンの間全てのダメージを無効化し、1ターンに{Value1}枚しかカードをプレイできない。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value2} 턴 동안 모든 피해에 면역이 되며, 1턴에 {Value1} 장의 카드만 사용할 수 있다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "免疫所有伤害 {Value2} 回合，每个回合只能打出 {Value1} 张牌。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value2}ターンの間全てのダメージを無効化し、1ターンに{Value1} 枚しかカードをプレイできない。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value2} 턴 동안 모든 피해에 면역이 되며, 1턴에 {Value1} 장의 카드만 플레이할 수 있다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "免疫所有伤害 {Value2} 回合,每个回合只能打出 {Value1} 张牌。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaChangeImage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to 1/3 of the enemy's maximum health, ignoring evasion, vulnerability, firepower reduction effects, and does not trigger attack effects.\nGain <sprite=\"Point\" name=\"Gold\"> equal to the unblocked damage dealt by this card.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵の最大ライフの1/3に相当するダメージを与える。グレイズ、弱体、火力減少の効果を無視し、攻撃時効果を発動しない。\nこのカードが与えたブロックされなかったダメージに相当する<sprite=\"Point\" name=\"Gold\">を得る。\n |消耗品【{DeckCounter}】|",
+        "ko": "적의 최대 체력의 1/3에 해당하는 피해를 줍니다. 그레이즈, 취약, 화력 감소 효과를 무시하며, 공격 시 효과를 발동하지 않습니다.\n이 카드가 준 방어되지 않은 피해만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成相当于敌人最大生命值 1/3 的伤害，无视闪避、易伤和火力降低效果，且不会触发攻击特效。\n获得相当于本牌造成的未被格挡伤害值的<sprite=\"Point\" name=\"Gold\">。\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "敵の最大ライフの1/3に相当するダメージを与える。グレイズ、弱体、火力減少効果を無視し、攻撃特效を発動しない。\nこのカードが与えたブロックされなかったダメージに相当する<sprite=\"Point\" name=\"Gold\">を得る。\n |消耗品【{DeckCounter}】|",
+        "ko": "적의 최대 체력의 1/3에 해당하는 피해를 준다. 그레이즈, 취약, 화력 감소 효과를 무시하고, 공격 특수효과를 발동하지 않는다.\n이 카드가 준 막히지 않은 피해에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻는다.\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "造成相当于敌人的最大生命值1/3的伤害,无视闪避、易伤、火力减少效果，且不触发攻击特效。\n获得相当于本卡造成的未被格挡的伤害值的<sprite=\"Point\" name=\"Gold\">。\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaYinyangyu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, gain 1 |Firepower| and 1 |Spirit|.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、|火力|1と|霊力|1を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "턴 시작 시 |화력|을 1, |영력|을 1 얻습니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "回合开始时，获得 1 点|火力|和 1 点|灵力|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "ターン開始時、1|火力|と1|霊力|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "턴 시작 시, 1|화력|과 1|영력|을 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "回合开始时,获得1|火力|和1|灵力|。\n|消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTiaoZhan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enter |Enthusiasm| and gain 99 turns of |Vulnerable|.\nAt the start of each turn, if your health loss from damage taken last turn reached 25, gain 1 stack of |Challenger| (max 7 stacks).\nAt the end of battle, each |Challenger| stack grants {Value1} <sprite=\"Point\" name=\"Gold\"> and maximum health equal to {Value2}% of your maximum health.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱情|に入り、99ターンの|弱体|を得る。\n毎ターン開始時、前のターンに受けたダメージによるライフの減少が25に達していた場合、|チャレンジャー|を1層得る（最大7層）。\n戦闘終了時、|チャレンジャー|1層ごとに{Value1}<sprite=\"Point\" name=\"Gold\">と最大ライフの{Value2}%分の最大ライフを得る。"
+      },
+      "authorText": {
+        "ja": "|熱情|に入り、99ターンの|弱体|を得る。\n毎ターン開始時、前のターンに受けたダメージによるライフの減少が25に達していた場合、|チャレンジャー|を1層得る（最大7層）。\n戦闘終了時、|チャレンジャー|1層ごとに{Value1} 点の<sprite=\"Point\" name=\"Gold\">と最大ライフの{Value2}%分の最大ライフを得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaAngryHeTong",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {AdditionalDamage} damage, damage decreases by {Value2} each use (ignoring evasion, vulnerability, firepower reduction effects, and does not trigger attack effects).\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{AdditionalDamage}ダメージを与える。使用するごとにダメージが{Value2}減少する（グレイズ、弱体、火力減少効果を無視し、攻撃時効果を発動しない）。\n |消耗品【{DeckCounter}】|",
+        "ko": "{AdditionalDamage} 피해를 준다. 사용할 때마다 피해가 {Value2} 감소한다(그레이즈, 취약, 화력 감소 효과를 무시하고, 공격 특수효과를 발동하지 않는다).\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成 {AdditionalDamage} 点伤害，每使用一次伤害减少 {Value2} （无视闪避、易伤、火力减少效果，且不触发攻击特效）。\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{AdditionalDamage}ダメージを与える。使用するごとにダメージが{Value2} 減少する（グレイズ、弱体、火力減少効果を無視し、攻撃特效を発動しない）。\n |消耗品【{DeckCounter}】|",
+        "ko": "{AdditionalDamage} 피해를 준다. 사용할 때마다 피해가 {Value2} 감소한다(그레이즈, 취약, 화력 감소 효과를 무시하고, 공격 특수효과를 발동하지 않는다).\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "造成 {AdditionalDamage} 伤害，每使用一次伤害减少 {Value2} （无视闪避、易伤、火力减少效果，且不触发攻击特效）。\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaSagume",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "「Impure Body Detection Mines」",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「穢身探知型機雷」",
+        "ko": "「예신 탐지형 기뢰」"
+      },
+      "authorText": {
+        "ja": "「穢身探知型水雷」",
+        "ko": "「예신 탐지형 수뢰」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaLoseHp3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} restores all health, but {PlayerName}'s maximum health decreases by 1/{Value1}.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}はライフを全回復するが、{PlayerName}の最大ライフが1/{Value1}減少する。\n |消耗品【{DeckCounter}】|",
+        "ko": "{PlayerName}은 체력을 전부 회복하지만, {PlayerName}의 최대 체력이 1/{Value1} 감소한다.\n |사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "{PlayerName}はライフを全回復するが、{PlayerName}の最大ライフが1/{Value1} 減少する。\n |消耗品【{DeckCounter}】|",
+        "ko": "{PlayerName}은 체력을 전부 회복하지만, {PlayerName}의 최대 체력이 1/{Value1} 감소한다.\n |소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaDebuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Vulnerable|.\nLose 3|Spirit|.\nGain {Value2} <sprite=\"Point\" name=\"Power\">.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}の|弱体|を得る。\n3|霊力|を失う。\n{Value2}<sprite=\"Point\" name=\"Power\">を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1}의 |취약|을 얻는다.\n3|영력|을 잃는다.\n{Value2} 점의 <sprite=\"Point\" name=\"Power\">를 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "{Value1}の|弱体|を得る。\n3|霊力|を失う。\n{Value2} 点の<sprite=\"Point\" name=\"Power\">を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1}의 |취약|을 얻는다.\n3|영력|을 잃는다.\n{Value2} 점의 <sprite=\"Point\" name=\"Power\">를 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaFastAttack",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage to the first enemy that starts acting.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "가장 먼저 행동을 시작한 적에게 피해를 줍니다."
+      },
+      "authorText": {
+        "ko": "첫 번째로 행동을 시작한 적에게 피해를 준다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaTurnGainSpiritSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards will be played twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 카드가 2번 사용됩니다."
+      },
+      "authorText": {
+        "ko": "모든 카드가 2회 플레이된다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelJa.yaml",
+        "UnitModelKo.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaMod",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Seija",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "세이자"
+      },
+      "authorText": {
+        "ko": "정사"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaSakuraWandSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All attack cards will be played an additional time.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 공격 카드가 한 번 더 사용됩니다."
+      },
+      "authorText": {
+        "ko": "모든 공격 카드가 추가로 한 번 더 플레이된다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaGainMana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana} and two turns of |Weak| and |Vulnerable|\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻고 2턴 동안 |허약|과 |취약|을 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "{Mana}를 얻고 2턴 동안 |허약|과 |취약|을 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaYinyangyuSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, gain 1|Firepower| and 1|Spirit|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、|火力|1と|霊力|1を得る。",
+        "ko": "턴 시작 시, |화력|을 1, |영력|을 1 얻습니다.",
+        "zh-Hans": "回合开始时，获得1点|火力|和1点|灵力|。"
+      },
+      "authorText": {
+        "ja": "ターン開始時、1|火力|と1|霊力|を得る。",
+        "ko": "턴 시작 시, 1|화력|과 1|영력|을 얻는다.",
+        "zh-Hans": "回合开始时，获得1|火力|和1|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaChangeImage",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to 1/3 of the enemy's maximum health, ignoring evasion, vulnerability, firepower reduction effects, and does not trigger attack effects.\nGain <sprite=\"Point\" name=\"Gold\"> equal to the unblocked damage dealt by this card.\nGain additional <sprite=\"Point\" name=\"Power\"> equal to the unblocked damage dealt by this card.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵の最大ライフの1/3に相当するダメージを与える。グレイズ、弱体、火力減少の効果を無視し、攻撃時効果を発動しない。\nこのカードが与えたブロックされなかったダメージに相当する<sprite=\"Point\" name=\"Gold\">を得る。\n追加で、このカードが与えたブロックされなかったダメージに相当する<sprite=\"Point\" name=\"Power\">を得る。\n |消耗品【{DeckCounter}】|",
+        "ko": "적의 최대 체력의 1/3에 해당하는 피해를 줍니다. 그레이즈, 취약, 화력 감소 효과를 무시하며, 공격 시 효과를 발동하지 않습니다.\n이 카드가 준 방어되지 않은 피해만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n추가로 이 카드가 준 방어되지 않은 피해만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "造成相当于敌人最大生命值 1/3 的伤害，无视闪避、易伤和火力降低效果，且不会触发攻击特效。\n获得相当于本牌造成的未被格挡伤害值的<sprite=\"Point\" name=\"Gold\">。\n额外获得相当于本牌造成的未被格挡伤害值的<sprite=\"Point\" name=\"Power\">。\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "敵の最大ライフの1/3に相当するダメージを与える。グレイズ、弱体、火力減少効果を無視し、攻撃特效を発動しない。\nこのカードが与えたブロックされなかったダメージに相当する<sprite=\"Point\" name=\"Gold\">を得る。\n追加でこのカードが与えたブロックされなかったダメージに相当する<sprite=\"Point\" name=\"Power\">を得る。\n |消耗品【{DeckCounter}】|",
+        "ko": "적의 최대 체력의 1/3에 해당하는 피해를 준다. 그레이즈, 취약, 화력 감소 효과를 무시하고, 공격 특수효과를 발동하지 않는다.\n이 카드가 준 막히지 않은 피해에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻는다.\n추가로 이 카드가 준 막히지 않은 피해에 해당하는 <sprite=\"Point\" name=\"Power\">를 얻는다.\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "造成相当于敌人的最大生命值1/3的伤害,无视闪避、易伤、火力减少效果，且不触发攻击特效。\n获得相当于本卡造成的未被格挡的伤害值的<sprite=\"Point\" name=\"Gold\">。\n额外获得相当于本卡造成的未被格挡的伤害值的<sprite=\"Point\" name=\"Power\">。\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBlockU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "{Block}の|ブロック|を得る。",
+        "ko": "{Block}의 |방어|를 얻는다.",
+        "zh-Hans": "获得 {Block} |格挡|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaRabbit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Power of Lunar Rabbit",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "달토끼의 힘"
+      },
+      "authorText": {
+        "ko": "월토끼의 힘"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaGainMana2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻는다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ko": "{Mana}를 얻는다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaWeak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} stacks of |Vulnerable| to all enemies.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Value1}層の|弱体|を与える。\n|消耗品【{DeckCounter}】|",
+        "ko": "모든 적에게 {Value1} 층의 |취약|을 부여한다.\n|사용 제한 [{DeckCounter}]|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Value1} 層の|弱体|を付与する。\n|消耗品【{DeckCounter}】|",
+        "ko": "모든 적에게 {Value1} 층의 |취약|을 부여한다.\n|소모품【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaHeal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Before the start of the next turn, when taking fatal damage, restore up to |30| health.\n |Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始前に致命的なダメージを受けた時、ライフを最大|30|回復する。\n |消耗品【{DeckCounter}】|",
+        "ko": "다음 턴이 시작되기 전에 치명적인 피해를 받으면, 체력을 최대 |30| 회복합니다.\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "下回合开始前，受到致命伤害时，最多恢复 |30| 点生命值。\n |消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "次のターン開始まで、致命的なダメージを受けた時、最大|30|ライフを回復する。\n |消耗品【{DeckCounter}】|",
+        "ko": "다음 턴이 시작되기 전, 치명적인 피해를 받았을 때, 최대 |30|의 체력을 회복한다.\n |소모품【{DeckCounter}】|",
+        "zh-Hans": "下一个回合开始之前，受到致命伤害时，回复最多|30|的生命值。\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaBorrowedBlade1",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Borrow a Knife to Kill",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "차도살인"
+      },
+      "authorText": {
+        "ko": "칼을 빌려 죽이기"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KijinSeijaMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KijinSeijaGraze2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Flawless|\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|天衣無縫|{Value1}を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "|천의무봉|을 {Value1} 얻습니다.\n|사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value1}の|天衣無縫|を得る。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value1}의 |천의무봉|을 얻는다.\n|소모품【{DeckCounter}】|",
+        "zh-Hans": "获得 {Value1} |天衣无缝|\n|消耗品【{DeckCounter}】|"
+      }
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "schema": 1,
+  "workshopId": "3613833990",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DontPlayIt",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Don't play",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "不打出",
+        "ja": "使用しない",
+        "ko": "사용 안 함",
+        "es": "No jugar",
+        "fr": "Ne pas jouer",
+        "de": "Nicht ausspielen",
+        "uk": "Не розігрувати",
+        "ru": "Не разыгрывать",
+        "hu": "Ne játszd ki",
+        "pl": "Nie zagrywaj",
+        "vi": "Không chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DontPlayIt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Do not play {TargetName}。",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "不打出{TargetName}。",
+        "ja": "{TargetName}を使用しない。",
+        "ko": "{TargetName} 카드 사용을 건너뜁니다.",
+        "es": "No juegues {TargetName}.",
+        "fr": "Ne jouez pas {TargetName}.",
+        "de": "Spiele {TargetName} nicht aus.",
+        "uk": "Не розігруйте {TargetName}.",
+        "ru": "Не разыгрывайте {TargetName}.",
+        "hu": "Ne játszd ki ezt a lapot: {TargetName}.",
+        "pl": "Nie zagrywaj karty {TargetName}.",
+        "vi": "Không chơi {TargetName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "reimualv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Peace-Thirsty Yin-Yang Orb",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "渴望和平的陰陽玉",
+        "ja": "平和を求める陰陽玉",
+        "ko": "평화를 갈망하는 음양옥",
+        "es": "Orbe yin-yang sediento de paz",
+        "fr": "Orbe Yin-Yang assoiffé de paix",
+        "de": "Friedensdurstige Yin-Yang-Kugel",
+        "uk": "Спрагла миру сфера Їнь-Ян",
+        "ru": "Сфера Инь-Ян, жаждущая мира",
+        "hu": "Békevágyó Jin-Jang Gömb",
+        "pl": "Kula Yin-Yang spragniona pokoju",
+        "vi": "Khối cầu Âm Dương khát hòa bình"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "reimualv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\n{PlayerName}'s |Spirit| will never be lower than |FirePower|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的|靈力|永遠不會低於|火力|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}の|霊力|が|火力|を下回らない。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 |영력|은 절대 |화력|보다 낮아지지 않습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nEl |Espíritu| de {PlayerName} nunca puede ser menor que su |Poder|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nL’|Esprit| de {PlayerName} ne peut jamais être inférieur à sa |Puissance|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nDer |Geist| von {PlayerName} kann nie unter die eigene |Feuerkraft| fallen.",
+        "uk": "Додає {BaseMana} до базової мани.\n|Дух| персонажа {PlayerName} ніколи не падає нижче за |Силу|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\n|Духовность| персонажа {PlayerName} не может стать ниже его |Огневой мощи|.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\n{PlayerName} |Lelke| sosem lehet kevesebb a |Tűzerejénél|.",
+        "pl": "Dodaje {BaseMana} do bazy many.\n|Uduchowienie| postaci {PlayerName} nigdy nie jest niższe niż jej |Moc|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\n|Linh Lực| của {PlayerName} không bao giờ thấp hơn |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "reimublv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Predecessors' Purification Rod",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "先代的御幣",
+        "ja": "先代のお祓い棒",
+        "ko": "선대의 고헤이",
+        "es": "Vara de purificación de las predecesoras",
+        "fr": "Bâton de purification des prédécesseures",
+        "de": "Gohei der Vorgängerinnen",
+        "uk": "Патериця очищення попередниць",
+        "ru": "Жезл очищения предшественниц",
+        "hu": "Az elődök tisztítópálcája",
+        "pl": "Gohei poprzedniczek",
+        "vi": "Gậy trừ tà của các tiền nhiệm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "reimublv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose up to {Value1} card{Value1:plural one='' other='s'} in the library. Replace them with that many random Rainbow Jade Yin-Yang Orb{Value1:plural one='' other='s'}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲得時，從牌庫選擇最多{Value1}張牌，將它們替換成等量的隨機虹龍陰陽玉。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n入手時、デッキからカードを最大{Value1}枚選ぶ。そのカードを同じ枚数のランダムな虹龍陰陽玉に置き換える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시, 덱에서 카드를 최대 {Value1}장 선택합니다. 선택한 카드를 같은 수의 무작위 홍룡음양옥으로 교체합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl obtener este objeto, elige hasta {Value1:plural one='% carta' other='% cartas'} de la biblioteca. Sustituye las cartas elegidas por la misma cantidad de orbes yin-yang arcoíris al azar.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nÀ l’obtention, choisissez jusqu’à {Value1:plural one='% carte' other='% cartes'} dans la bibliothèque. Remplacez les cartes choisies par autant d’orbes Yin-Yang arc-en-ciel aléatoires.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWähle beim Erhalt bis zu {Value1:plural one='% Karte' other='% Karten'} aus deinem Deck. Ersetze die gewählten Karten durch genauso viele zufällige Regenbogen-Yin-Yang-Kugeln.",
+        "uk": "Додає {BaseMana} до базової мани.\nПід час отримання виберіть щонайбільше {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} з бібліотеки. Замініть вибрані карти такою самою кількістю випадкових Різнобарвних Сфер Їнь-Ян.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении выберите до {Value1} карт из колоды. Замените выбранные карты таким же количеством случайных Сфер Инь-Ян из радужного нефрита.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nMegszerzésekor válassz legfeljebb {Value1} lapot a paklidból. Cseréld őket ugyanannyi véletlenszerű szivárvány-jáde Jin-Jang Gömbre.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo zdobyciu wybierz maksymalnie {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} z biblioteki. Zastąp wybrane karty taką samą liczbą losowych Kul Yin-Yang Tęczowego Jadeitu.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận, chọn tối đa {Value1} lá trong thư viện. Thay số lá đã chọn bằng số lượng Hồng Long Âm Dương Ngọc ngẫu nhiên tương ứng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "marisaalv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Unstable Luminous Mushroom",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "不穩定的夜光蘑菇",
+        "ja": "不安定な夜光キノコ",
+        "ko": "불안정한 야광 버섯",
+        "es": "Seta luminosa inestable",
+        "fr": "Champignon luminescent instable",
+        "de": "Instabiler Leuchtpilz",
+        "uk": "Нестабільний сяйний гриб",
+        "ru": "Нестабильный светящийся гриб",
+        "hu": "Instabil világító gomba",
+        "pl": "Niestabilny świecący grzyb",
+        "vi": "Nấm phát sáng bất ổn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "marisaalv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of each battle, Add {Value2} |Unstable Potion{Value2:plural one='' other='s'}| to the draw pile for every {Value1} card{Value1:plural one='' other='s'} in the library.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每場戰鬥開始時，牌庫中每有{Value1}張牌，便將{Value2}張|不穩定魔藥|洗入抽牌堆。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n戦闘開始時、デッキのカード{Value1}枚につき、|ポーション|を{Value2}枚山札に加えて混ぜる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n매 전투 시작 시, 덱에 있는 카드 {Value1}장마다 |불안정한 물약|을 {Value2}장 뽑을 카드 더미에 섞어 넣습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl inicio de cada combate, baraja {Value2:plural one='% copia' other='% copias'} de |Poción inestable| en la pila de robo por cada {Value1:plural one='% carta' other='% cartas'} de la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début de chaque combat, mélangez {Value2:plural one='% exemplaire' other='% exemplaires'} de |Potion Instable| à la pioche pour chaque groupe de {Value1} cartes dans la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nMische zu Beginn jedes Kampfes pro {Value1:plural one='% Karte' other='% Karten'} in deinem Deck {Value2:plural one='% Exemplar' other='% Exemplare'} von |Instabiler Trank| in den Ziehstapel.",
+        "uk": "Додає {BaseMana} до базової мани.\nНа початку кожного бою за кожні {Value1} карт у колоді замішайте {Value2} екз. карти |Нестабільна Мікстура| у стос добору.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале каждого боя за каждые {Value1} карт в колоде замешайте {Value2} экз. карты |Нестабильное зелье| в стопку добора.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nMinden harc kezdetén a paklid minden {Value1} lapja után keverj {Value2} |Instabil Főzetet| a húzó halomba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku każdej walki za każde {Value1} kart w talii wtasuj {Value2} egz. karty |Niestabilna Mikstura| do stosu doboru.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi bắt đầu mỗi trận, cứ mỗi {Value1} lá trong thư viện thì trộn {Value2} lá |Lọ Thuốc Bất Ổn| vào chồng bài bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "marisablv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Witch's Broom",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "魔女掃帚",
+        "ja": "魔女のほうき",
+        "ko": "마녀의 빗자루",
+        "es": "Escoba de bruja",
+        "fr": "Balai de sorcière",
+        "de": "Hexenbesen",
+        "uk": "Відьомська мітла",
+        "ru": "Ведьмина метла",
+        "hu": "Boszorkányseprű",
+        "pl": "Miotła wiedźmy",
+        "vi": "Chổi phù thủy"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "marisablv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {PlayerName} lose |Charge| or |Concentration|, Gain {Mana} and draw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每當{PlayerName}失去|充能|或|專注|的層數時，獲得{Mana}並抽{Value1}張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}の|チャージ|または|集中|の数値が減るたび、{Mana}を得てカードを{Value1}枚引く。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 |충전|이나 |집중| 수치가 감소할 때마다 {Mana}를 얻고 카드를 {Value1}장 뽑습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCada vez que {PlayerName} pierda acumulaciones de |Carga| o de |Concentración|, gana {Mana} y roba {Value1:plural one='% carta' other='% cartas'}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nChaque fois que {PlayerName} perd des cumuls de |Charge| ou de |Concentration|, gagnez {Mana} et piochez {Value1:plural one='% carte' other='% cartes'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nImmer wenn {PlayerName} Stapel von |Aufladung| oder |Konzentration| verliert, erhalte {Mana} und ziehe {Value1:plural one='% Karte' other='% Karten'}.",
+        "uk": "Додає {BaseMana} до базової мани.\nЩоразу, коли {PlayerName} втрачає рівні |Заряду| або |Концентрації|, отримайте {Mana} і доберіть {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКаждый раз, когда {PlayerName} теряет уровни |Заряда| или |Собранности|, получите {Mana} и возьмите {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'}.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nValahányszor {PlayerName} |Töltést| vagy |Koncentrációt| veszít, kapsz {Mana} manát és húzol {Value1} kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZa każdym razem, gdy postać {PlayerName} traci poziomy |Ładunku| lub |Koncentracji|, zyskaj {Mana} i dobierz {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMỗi khi {PlayerName} mất cộng dồn |Trữ Năng| hoặc |Chú Tâm|, nhận {Mana} và bốc {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "sakuyaalv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Apron Hiding Knives",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "藏刀圍裙",
+        "ja": "ナイフを隠したエプロン",
+        "ko": "칼을 숨긴 앞치마",
+        "es": "Delantal con cuchillos ocultos",
+        "fr": "Tablier aux couteaux cachés",
+        "de": "Schürze mit versteckten Messern",
+        "uk": "Фартух із прихованими ножами",
+        "ru": "Фартук со спрятанными ножами",
+        "hu": "Késeket rejtő kötény",
+        "pl": "Fartuch z ukrytymi nożami",
+        "vi": "Tạp dề giấu dao"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "sakuyaalv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nFor each {Value1} card{Value1:plural one=' is' other='s are'} |Exiled|, apply {Value2} |Lock on| and |Temporary FirePower Down|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每有{Value1}張牌被|放逐|，對所有敵人施加{Value2}層|鎖定|和|暫失火力|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nカードが{Value1}枚|廃棄|されるたび、すべての敵に|ロックオン|と|臨時火力ダウン|をそれぞれ{Value2}与える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n카드가 {Value1}장 |소멸|할 때마다, 모든 적에게 |록온|과 |일시 화력 저하|를 각각 {Value2} 부여합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nPor cada {Value1:plural one='% carta' other='% cartas'} que {Value1:plural one='vaya' other='vayan'} al |Exilio|, aplica {Value2} de |Marcado| y de |Reducción temporal de poder| a todos los enemigos.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nPour chaque groupe de {Value1} cartes envoyées en |Exil|, appliquez {Value2} de |Verrouillé| et de |Diminution Temporaire de Puissance| à tous les ennemis.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nBelege für je {Value1:plural one='% Karte' other='% Karten'} im |Exil| alle Gegner mit je {Value2} |Anvisieren| und |Temporär Feuerkraft Senken|.",
+        "uk": "Додає {BaseMana} до базової мани.\nЗа кожну групу з {Value1} карт, які було |знищено|, накладіть на всіх ворогів по {Value2} рівнів |Цілі| й |Тимчасової Втрати Сили|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nЗа каждую группу из {Value1} карт, отправленных в |Изгнание|, наложите на всех врагов по {Value2} |Захвата| и |Временного понижения Огневой мощи|.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nMinden {Value1} |Száműzött| kártya után minden ellenfél {Value2} szintnyi |Rögzítést| és |Ideiglenes Csökkentett Tűzerőt| kap.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZa każdą grupę {Value1} kart objętych efektem |Wygnania| nałóż na wszystkich wrogów po {Value2} |Namiaru| i |Tymczasowej Utraty Mocy|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nCứ mỗi {Value1} lá bị |Trục Xuất|, áp dụng {Value2} tầng |Bị Nhắm Tới| và |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "sakuyablv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Deep Blue Joker",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "深藍色小丑牌",
+        "ja": "ディープブルーのジョーカー",
+        "ko": "짙푸른 조커",
+        "es": "Comodín azul oscuro",
+        "fr": "Joker bleu profond",
+        "de": "Tiefblauer Joker",
+        "uk": "Темно-синій джокер",
+        "ru": "Тёмно-синий джокер",
+        "hu": "Mélykék dzsóker",
+        "pl": "Ciemnoniebieski joker",
+        "vi": "Joker xanh thẫm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "sakuyablv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {PlayerName} discard a card, gain {Value1} |Graze|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每當{PlayerName}棄掉一張牌時，獲得{Value1}層|閃避|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}がカードを1枚捨てるたび、|グレイズ|{Value1}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 카드가 한 장 버려질 때마다 |그레이즈|를 {Value1} 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCada vez que {PlayerName} descarte una carta, gana {Value1} de |Evasión|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nChaque fois que {PlayerName} défausse une carte, gagnez {Value1} d’|Esquive|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nImmer wenn {PlayerName} eine Karte abwirft, erhalte {Value1} |Ausweichen|.",
+        "uk": "Додає {BaseMana} до базової мани.\nЩоразу, коли {PlayerName} скидає карту, отримайте {Value1} |Маневру|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКаждый раз, когда {PlayerName} сбрасывает карту, получите {Value1} |Уворота|.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nValahányszor {PlayerName} eldob egy kártyát, kapsz {Value1} |Kitérést|.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZa każdym razem, gdy postać {PlayerName} odrzuca kartę, zyskaj {Value1} |Uniku|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMỗi khi {PlayerName} bỏ một lá bài, nhận {Value1} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "cirnoalv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Emergency Ice Cube",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "應急冰塊",
+        "ja": "非常用の氷",
+        "ko": "비상용 얼음 조각",
+        "es": "Cubito de hielo de emergencia",
+        "fr": "Glaçon de secours",
+        "de": "Notfall-Eiswürfel",
+        "uk": "Кубик льоду про запас",
+        "ru": "Аварийный кубик льда",
+        "hu": "Vészhelyzeti jégkocka",
+        "pl": "Awaryjna kostka lodu",
+        "vi": "Viên đá lạnh dự phòng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "cirnoalv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf there is any unspent {Mana} at the end of {PlayerName}'s turn, review the card on the bottom of the draw pile. If your hand has space, you can move it into hand and then play it.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n在{PlayerName}的回合結束時，若剩餘{Mana}，展示抽牌堆最底下的牌。你可以打出該牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン終了時に{Mana}が余っていれば、山札の一番下のカードを公開する。そのカードを使用してもよい。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 턴이 끝날 때 {Mana}가 남아 있다면, 뽑을 카드 더미 맨 아래의 카드를 공개합니다. 그 카드를 사용할 수 있습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nSi queda {Mana} sin gastar al final del turno de {PlayerName}, revela la carta del fondo de la pila de robo. Puedes jugarla.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nS’il reste du {Mana} à la fin du tour de {PlayerName}, révélez la carte au bas de la pioche. Vous pouvez la jouer.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn am Ende des Zugs von {PlayerName} noch {Mana} übrig ist, decke die unterste Karte des Ziehstapels auf. Du kannst sie ausspielen.",
+        "uk": "Додає {BaseMana} до базової мани.\nЯкщо наприкінці ходу персонажа {PlayerName} залишилася невитрачена мана {Mana}, відкрийте нижню карту стосу добору. Ви можете її розіграти.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nЕсли в конце хода персонажа {PlayerName} осталась мана {Mana}, откройте нижнюю карту стопки добора. Вы можете разыграть её.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nHa {PlayerName} fordulójának végén marad el nem költött {Mana}, fedd fel a húzó halom alsó kártyáját. Kijátszhatod ezt a kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nJeśli na koniec tury postaci {PlayerName} pozostała niewydana mana {Mana}, odkryj dolną kartę stosu doboru. Możesz ją zagrać.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNếu còn {Mana} chưa dùng vào cuối lượt của {PlayerName}, lật lá dưới cùng của chồng bài bốc. Bạn có thể chơi lá đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "cirnoblv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Uncompleted Plushie",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "未完成的玩偶",
+        "ja": "未完成のぬいぐるみ",
+        "ko": "미완성 인형",
+        "es": "Peluche sin terminar",
+        "fr": "Peluche inachevée",
+        "de": "Unfertiges Plüschtier",
+        "uk": "Незакінчена іграшка",
+        "ru": "Незаконченная мягкая игрушка",
+        "hu": "Befejezetlen plüssfigura",
+        "pl": "Niedokończony pluszak",
+        "vi": "Thú bông chưa hoàn thành"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "cirnoblv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose up to {Value1} |Teammate| card{Value1:plural one='' other='s'} in the library. At the start of combat, place {Value1:plural one='it' other='them'} on top of the draw pile, summon {Value1:plural one='it' other='them'} and max out {Value1:plural one='its' other='their'} |Unity|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲得時，從牌庫選擇最多{Value1}張|同伴|牌。戰鬥開始時，將選擇的牌置於抽牌堆頂，召喚它們並將其|支援度|加至上限。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n入手時、デッキから|パートナー|カードを最大{Value1}枚選ぶ。戦闘開始時に選んだカードを山札の上に置き、召喚し、|支援度|を最大にする。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시, 덱에서 |동료| 카드를 최대 {Value1}장 선택합니다. 전투 시작 시, 선택한 카드를 뽑을 카드 더미 맨 위에 놓고, 소환하고, |지원력|을 최대로 채웁니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl obtenerlo, elige hasta {Value1:plural one='% carta' other='% cartas'} de |Aliada| de la biblioteca. Al inicio del combate, coloca las cartas elegidas encima de la pila de robo, invócalas y eleva su |Influencia| al máximo.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nÀ l’obtention, choisissez jusqu’à {Value1:plural one='% carte' other='% cartes'} |Alliée{Value1:plural one='' other='s'}| dans votre bibliothèque. Au début du combat, placez les cartes choisies au sommet de la pioche, invoquez-les et portez leur |Soutien| au maximum.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWähle beim Erhalt bis zu {Value1:plural one='% Karte' other='% Karten'} vom Typ |Partner| aus deinem Deck. Lege die gewählten Karten zu Kampfbeginn oben auf den Ziehstapel, beschwöre sie und erhöhe ihre |Einigkeit| auf das Maximum.",
+        "uk": "Додає {BaseMana} до базової мани.\nПід час отримання виберіть у бібліотеці щонайбільше {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} типу |Напарник|. На початку бою покладіть вибрані карти на верх стосу добору, прикличте їх і підніміть їхню |Єдність| до максимуму.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении выберите до {Value1} карт типа |Товарищ| в колоде. В начале боя положите выбранные карты наверх стопки добора, призовите их и доведите их |Единство| до максимума.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nMegszerzésekor válassz legfeljebb {Value1} |Csapattárs| kártyát a paklidból. A harc kezdetén helyezd a választott lapokat a húzó halom tetejére, idézd meg őket, és növeld az |Egységüket| a maximumra.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo zdobyciu wybierz maksymalnie {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} typu |Wspólnik| z biblioteki. Na początku walki połóż wybrane karty na wierzchu stosu doboru, przyzwij je i zwiększ ich |Wspólność| do maksimum.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận, chọn tối đa {Value1} lá |Đồng Đội| trong thư viện. Khi bắt đầu trận, đặt các lá đã chọn lên đầu chồng bài bốc, triệu hồi và tăng |Trợ Sức| của chúng lên tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "koishialv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blaming Rose",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "火熱的薔薇",
+        "ja": "責め立てる薔薇",
+        "ko": "꾸짖는 장미",
+        "es": "Rosa acusadora",
+        "fr": "Rose accusatrice",
+        "de": "Tadelnde Rose",
+        "uk": "Троянда докору",
+        "ru": "Укоряющая роза",
+        "hu": "Vádló rózsa",
+        "pl": "Róża wyrzutu",
+        "vi": "Hoa hồng trách cứ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "koishialv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nFor each {Value1} mana in gained out of base mana, Put {Value2} random attack card{Value2:plural one='' other='s'} from the draw pile to the hand, {PlayerName}'s next {Value2} attack card will deal |accurate| damage.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每在獲得法力階段之外獲得{Value1}點法力，將抽牌堆中的隨機{Value2}張攻擊牌移入手牌。{PlayerName}接下來打出的{Value2}張攻擊牌會造成|精準|傷害。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n基礎マナを得る段階以外でマナを{Value1}得るたび、山札のランダムな攻撃カードを{Value2}枚手札に移す。{PlayerName}が次に使用する攻撃カード{Value2}枚は|精密|ダメージを与える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n기본 마나를 받는 단계 외에 마나를 {Value1} 얻을 때마다, 뽑을 카드 더미의 무작위 공격 카드 {Value2}장을 손으로 옮깁니다. {PlayerName}의 다음 공격 카드 {Value2}장은 |명중| 피해를 줍니다.",
+        "es": "Agrega {BaseMana} al maná base.\nPor cada {Value1} de maná que obtengas fuera de la fase de maná base, mueve {Value2:plural one='% carta de ataque aleatoria' other='% cartas de ataque aleatorias'} de la pila de robo a la mano. {Value2:plural one='La siguiente carta' other='Las siguientes % cartas'} de ataque de {PlayerName} {Value2:plural one='inflige' other='infligen'} daño |Certero|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nPour chaque tranche de {Value1} points de mana obtenus en dehors de la phase de gain du mana de base, prenez {Value2:plural one='% carte d’attaque aléatoire' other='% cartes d’attaque aléatoires'} de la pioche en main. {Value2:plural one='La prochaine carte' other='Les % prochaines cartes'} d’attaque de {PlayerName} {Value2:plural one='inflige' other='infligent'} des dégâts |Précis|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nNimm für je {Value1} außerhalb der Basismana-Phase erhaltene Mana {Value2:plural one='% zufällige Angriffskarte' other='% zufällige Angriffskarten'} vom Ziehstapel auf die Hand. {Value2:plural one='Die nächste Angriffskarte' other='Die nächsten % Angriffskarten'} von {PlayerName} {Value2:plural one='verursacht' other='verursachen'} |präzisen| Schaden.",
+        "uk": "Додає {BaseMana} до базової мани.\nЗа кожні {Value1} од. мани, отриманої поза стадією отримання базової мани, перемістіть {Value2:plural one='% випадкову карту атаки' few='% випадкові карти атаки' many='% випадкових карт атаки' other='% випадкових карт атаки'} зі стосу добору в руку. Шкода від {Value2:plural one='наступної карти атаки' few='% наступних карт атаки' many='% наступних карт атаки' other='% наступних карт атаки'} персонажа {PlayerName} буде |точною|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nЗа каждые {Value1} ед. маны, полученной вне этапа получения базовой маны, переместите {Value2:plural one='% случайную карту атаки' few='% случайные карты атаки' many='% случайных карт атаки' other='% случайных карт атаки'} из стопки добора в руку. Урон от {Value2:plural one='% следующей карты атаки' few='% следующих карт атаки' many='% следующих карт атаки' other='% следующих карт атаки'} персонажа {PlayerName} наносится с |Точностью|.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nAz alapmana megszerzésének szakaszán kívül kapott minden {Value1} mana után tegyél a húzó halomból {Value2} véletlen támadókártyát a kezedbe. {PlayerName} következő {Value2} támadókártyája |Pontos| sebzést okoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZa każde {Value1} many uzyskanej poza fazą zyskiwania many bazowej przenieś ze stosu doboru do ręki {Value2:plural one='% losową kartę ataku' few='% losowe karty ataku' many='% losowych kart ataku' other='% losowych kart ataku'}. {Value2:plural one='Następna karta ataku' few='Następne % karty ataku' many='Następnych % kart ataku' other='Następnych % kart ataku'} postaci {PlayerName} {Value2:plural one='zadaje' few='zadają' many='zadaje' other='zadaje'} |celne| obrażenia.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nCứ mỗi {Value1} mana nhận ngoài bước nhận mana cơ bản, chuyển {Value2} lá Tấn Công ngẫu nhiên từ chồng bài bốc lên tay. {Value2} lá Tấn Công tiếp theo của {PlayerName} gây sát thương |Chuẩn Xác|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "koishiblv2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Custom Hat",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "訂製紳士帽",
+        "ja": "特注の帽子",
+        "ko": "특제 모자",
+        "es": "Sombrero a medida",
+        "fr": "Chapeau sur mesure",
+        "de": "Maßgefertigter Hut",
+        "uk": "Капелюх на замовлення",
+        "ru": "Шляпа на заказ",
+        "hu": "Megrendelésre készült kalap",
+        "pl": "Kapelusz na zamówienie",
+        "vi": "Mũ đặt riêng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "koishiblv2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAfter a card is played |followed|, {PlayerName} gains {Value1} |Barrier|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n|追加打出|一張牌後，{PlayerName}獲得 {Value1} 點|護盾|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nカードが|追加で使用|された後、{PlayerName}は|バリア|{Value1}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n카드가 |추가로 사용|되면 {PlayerName}가 |보호막|을 {Value1} 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nDespués de que se |juegue una carta de forma adicional|, {PlayerName} gana {Value1} de |Barrera|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAprès qu’une carte est |jouée en supplément|, {PlayerName} gagne {Value1} |Barrière{Value1:plural one='' other='s'}|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nNachdem eine Karte |zusätzlich gespielt| wurde, erhält {PlayerName} {Value1} |Barriere|.",
+        "uk": "Додає {BaseMana} до базової мани.\nПісля |додаткового розіграшу| карти {PlayerName} отримує {Value1} |Бар'єру|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКогда карта |разыгрывается дополнительно|, {PlayerName} получает {Value1} |Барьера|.",
+        "hu": "{BaseMana} manát ad a manabázishoz.\nMiután |rákövetően kijátszanak| egy kártyát, {PlayerName} {Value1} |Gátat| kap.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo |dodatkowym zagraniu| karty postać {PlayerName} zyskuje {Value1} |Bariery|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nSau khi một lá bài được |chơi thêm|, {PlayerName} nhận {Value1} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NextAttackAccurateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Accurate Attack Card",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "攻擊牌具有精準",
+        "ja": "精密な攻撃カード",
+        "ko": "명중 공격 카드",
+        "es": "Carta de ataque certera",
+        "fr": "Carte d’attaque précise",
+        "de": "Präzise Angriffskarte",
+        "uk": "Точна карта атаки",
+        "ru": "Точная карта атаки",
+        "hu": "Pontos támadókártya",
+        "pl": "Celna karta ataku",
+        "vi": "Lá Tấn Công Chuẩn Xác"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NextAttackAccurateSe",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "{OwnerName}的下 {Level} 张攻击牌造成|精准|的伤害。",
+      "sourceResource": "StatusEffectZhHans.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}接下來打出的{Level}張攻擊牌會造成|精準|傷害。",
+        "ja": "{OwnerName}が次に使用する攻撃カード{Level}枚は|精密|ダメージを与える。",
+        "ko": "{OwnerName}의 다음 공격 카드 {Level}장은 |명중| 피해를 줍니다.",
+        "es": "{Level:plural one='La siguiente carta' other='Las siguientes % cartas'} de ataque de {OwnerName} {Level:plural one='inflige' other='infligen'} daño |Certero|.",
+        "fr": "{Level:plural one='La prochaine carte' other='Les % prochaines cartes'} d’attaque de {OwnerName} {Level:plural one='inflige' other='infligent'} des dégâts |Précis|.",
+        "de": "{Level:plural one='Die nächste Angriffskarte' other='Die nächsten % Angriffskarten'} von {OwnerName} {Level:plural one='verursacht' other='verursachen'} |präzisen| Schaden.",
+        "uk": "Шкода від {Level:plural one='наступної карти атаки' few='% наступних карт атаки' many='% наступних карт атаки' other='% наступних карт атаки'} персонажа {OwnerName} буде |точною|.",
+        "ru": "Урон от {Level:plural one='% следующей карты атаки' few='% следующих карт атаки' many='% следующих карт атаки' other='% следующих карт атаки'} персонажа {OwnerName} наносится с |Точностью|.",
+        "hu": "{OwnerName} következő {Level} támadókártyája |Pontos| sebzést okoz.",
+        "pl": "{Level:plural one='Następna karta ataku' few='Następne % karty ataku' many='Następnych % kart ataku' other='Następnych % kart ataku'} postaci {OwnerName} {Level:plural one='zadaje' few='zadają' many='zadaje' other='zadaje'} |celne| obrażenia.",
+        "vi": "{Level} lá Tấn Công tiếp theo của {OwnerName} gây sát thương |Chuẩn Xác|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Level2Exhibits",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NextAttackAccurateSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s next attack card will deal |accurate| damage.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}的下一張攻擊牌造成的傷害具有|精準|。",
+        "ja": "{OwnerName}の次の攻撃カードは|精密|ダメージを与える。",
+        "ko": "{OwnerName}의 다음 공격 카드는 |명중| 피해를 줍니다.",
+        "es": "La siguiente carta de ataque de {OwnerName} inflige daño |Certero|.",
+        "fr": "La prochaine carte d’attaque de {OwnerName} inflige des dégâts |Précis|.",
+        "de": "Die nächste Angriffskarte von {OwnerName} verursacht |präzisen| Schaden.",
+        "uk": "Наступна карта атаки, яку зіграє {OwnerName}, завдає |точної| шкоди.",
+        "ru": "Следующая карта атаки, которую разыграет {OwnerName}, наносит урон с |Точностью|.",
+        "hu": "{OwnerName} következő támadókártyája |Pontos| sebzést okoz.",
+        "pl": "Następna karta ataku postaci {OwnerName} zada |celne| obrażenia.",
+        "vi": "Lá Tấn Công tiếp theo của {OwnerName} gây sát thương |Chuẩn Xác|."
+      }
+    }
+  ]
+}

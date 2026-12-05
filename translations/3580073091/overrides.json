@@ -1,0 +1,556 @@
+{
+  "schema": 1,
+  "workshopId": "3580073091",
+  "entries": [
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "MessageDialog.ProfileUnlockWarning"
+      ],
+      "sourceLocale": "en",
+      "source": "Unlock everything on this profile?",
+      "values": {
+        "ko": "이 프로필의 모든 항목을 잠금 해제하시겠습니까?",
+        "es": "¿Desbloquear todo en este perfil?",
+        "fr": "Tout débloquer sur ce profil ?",
+        "de": "Alles in diesem Profil freischalten?",
+        "uk": "Відкрити весь вміст у цьому профілі?",
+        "ru": "Открыть всё содержимое в этом профиле?",
+        "hu": "Feloldasz mindent ezen a profilon?",
+        "vi": "Mở khóa mọi nội dung trong hồ sơ này?"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "MessageDialog.ResetGameWarning"
+      ],
+      "sourceLocale": "en",
+      "source": "Reset your current run?",
+      "values": {
+        "ko": "진행 중인 게임을 처음부터 다시 시작하시겠습니까?",
+        "es": "¿Reiniciar la partida actual?",
+        "fr": "Recommencer la partie en cours ?",
+        "de": "Aktuellen Durchlauf zurücksetzen?",
+        "uk": "Почати поточне проходження заново?",
+        "ru": "Начать текущий поход заново?",
+        "hu": "Újrakezded a jelenlegi futamot?",
+        "vi": "Bắt đầu lại lượt chạy hiện tại?"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoAdvance"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-advance path",
+      "values": {
+        "ko": "경로 자동 진행",
+        "es": "Avance automático",
+        "fr": "Avance automatique",
+        "de": "Automatisch weitergehen",
+        "uk": "Автоматичний рух",
+        "ru": "Автоматическое продвижение",
+        "hu": "Automatikus továbbhaladás",
+        "vi": "Tự đi tiếp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoAdvanceDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically advance to next node if there is only one available path.",
+      "values": {
+        "ko": "갈 수 있는 길이 하나뿐이면 다음 지점으로 자동 이동합니다.",
+        "es": "Avanza al siguiente nodo si solo hay un camino disponible.",
+        "fr": "Passe automatiquement au point suivant s’il n’y a qu’un seul chemin.",
+        "de": "Geht automatisch zum nächsten Feld, wenn nur ein Weg zur Auswahl steht.",
+        "uk": "Автоматично переходить до наступного вузла, якщо доступний лише один шлях.",
+        "ru": "Автоматически переходит к следующей точке, если доступен только один путь.",
+        "hu": "Automatikusan a következő pontra lép, ha csak egy út választható.",
+        "vi": "Tự chuyển sang điểm tiếp theo nếu chỉ có một đường đi."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectExhibits"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-collect exhibits",
+      "values": {
+        "ko": "전시품 자동 획득",
+        "es": "Recoger exhibiciones automáticamente",
+        "fr": "Ramasser les merveilles automatiquement",
+        "de": "Ausstellungsstücke automatisch einsammeln",
+        "uk": "Автоматично збирати експонати",
+        "ru": "Автосбор экспонатов",
+        "hu": "Kiállítási tárgyak automatikus begyűjtése",
+        "vi": "Tự thu thập chứng vật"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectExhibitsDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically collect |Exhibits|. Configurable in collection.",
+      "values": {
+        "ko": "|전시품|을 자동으로 획득합니다. 콜렉션에서 설정할 수 있습니다.",
+        "es": "Recoge automáticamente las |exhibiciones|. Se puede configurar en Colección.",
+        "fr": "Ramasse automatiquement les |merveilles|. Ce réglage est disponible dans la Collection.",
+        "de": "Sammelt |Ausstellungsstücke| automatisch ein. Lässt sich in der Sammlung einstellen.",
+        "uk": "Автоматично збирає |експонати|. Налаштовується в колекції.",
+        "ru": "Автоматически собирает |экспонаты|. Настраивается в коллекции.",
+        "hu": "Automatikusan begyűjti a |kiállítási tárgyakat|. A gyűjteményben állítható be.",
+        "vi": "Tự thu thập |chứng vật|. Có thể thiết lập trong Bộ Sưu Tập."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectMoney"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-collect money",
+      "values": {
+        "ko": "돈 자동 획득",
+        "es": "Recoger dinero automáticamente",
+        "fr": "Ramasser l’argent automatiquement",
+        "de": "Geld automatisch einsammeln",
+        "uk": "Автоматично збирати гроші",
+        "ru": "Автосбор монет",
+        "hu": "Arany automatikus begyűjtése",
+        "vi": "Tự nhặt vàng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectMoneyDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically collect reward money.",
+      "values": {
+        "ko": "보상으로 받은 돈을 자동으로 획득합니다.",
+        "es": "Recoge automáticamente el dinero de las recompensas.",
+        "fr": "Ramasse automatiquement l’argent obtenu en récompense.",
+        "de": "Sammelt Geldbelohnungen automatisch ein.",
+        "uk": "Автоматично забирає гроші, отримані як нагороду.",
+        "ru": "Автоматически забирает монеты, полученные в награду.",
+        "hu": "Automatikusan begyűjti a jutalomként kapott aranyat.",
+        "vi": "Tự nhặt vàng từ phần thưởng."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectThisExhibit"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-collect this exhibit",
+      "values": {
+        "ko": "이 전시품 자동 획득",
+        "es": "Recoger esta exhibición automáticamente",
+        "fr": "Ramasser cette merveille automatiquement",
+        "de": "Dieses Ausstellungsstück automatisch einsammeln",
+        "uk": "Автоматично збирати цей експонат",
+        "ru": "Автосбор этого экспоната",
+        "hu": "E kiállítási tárgy automatikus begyűjtése",
+        "vi": "Tự thu thập chứng vật này"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectThisExhibitDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically collect this exhibit, if enabled in Companion.",
+      "values": {
+        "ko": "도우미에서 전시품 자동 획득을 켜면 이 전시품을 자동으로 획득합니다.",
+        "es": "Recoge automáticamente esta exhibición si la recogida automática de exhibiciones está activada en Acompañante.",
+        "fr": "Ramasse automatiquement cette merveille si la collecte automatique des merveilles est activée dans Compagnon.",
+        "de": "Sammelt dieses Ausstellungsstück automatisch ein, wenn das automatische Einsammeln von Ausstellungsstücken im Begleiter aktiviert ist.",
+        "uk": "Автоматично забирає цей експонат, якщо в «Помічнику» ввімкнено автоматичний збір експонатів.",
+        "ru": "Автоматически забирает этот экспонат, если в «Помощнике» включён автосбор экспонатов.",
+        "hu": "Automatikusan begyűjti ezt a kiállítási tárgyat, ha a Segítőben be van kapcsolva a kiállítási tárgyak automatikus begyűjtése.",
+        "vi": "Tự thu thập chứng vật này nếu đã bật tính năng tự thu thập chứng vật trong Trợ Thủ."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectTools"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-collect tools",
+      "values": {
+        "ko": "도구 자동 획득",
+        "es": "Recoger herramientas automáticamente",
+        "fr": "Ramasser les outils automatiquement",
+        "de": "Werkzeuge automatisch einsammeln",
+        "uk": "Автоматично збирати знаряддя",
+        "ru": "Автосбор предметов",
+        "hu": "Eszközök automatikus begyűjtése",
+        "vi": "Tự thu thập công cụ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoCollectToolsDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically collect |Tool| cards (from Ringo or Toolbox).",
+      "values": {
+        "ko": "링고에게서 받거나 공구상자에서 나오는 |도구| 카드를 자동으로 획득합니다.",
+        "es": "Recoge automáticamente las cartas de tipo |Herramienta| que da Ringo o que salen de la Caja de herramientas.",
+        "fr": "Ramasse automatiquement les cartes |Outil| obtenues auprès de Ringo ou dans la Boîte à Outils.",
+        "de": "Sammelt |Werkzeug|-Karten von Ringo oder aus dem Werkzeugkasten automatisch ein.",
+        "uk": "Автоматично забирає карти типу |Знаряддя|, отримані від Рінґо або з Ящика Інструментів.",
+        "ru": "Автоматически забирает карты типа |Предмет|, полученные от Ринго или из Ящика с инструментами.",
+        "hu": "Automatikusan begyűjti a Ringótól vagy az Eszköztárból kapott |Eszköz| típusú kártyákat.",
+        "vi": "Tự thu thập thẻ |Công Cụ| nhận được từ Ringo hoặc Hộp Dụng Cụ."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoOpenMap"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-open map",
+      "values": {
+        "ko": "지도 자동 열기",
+        "es": "Abrir el mapa automáticamente",
+        "fr": "Ouvrir le plan automatiquement",
+        "de": "Landkarte automatisch öffnen",
+        "uk": "Автоматично відкривати мапу",
+        "ru": "Автооткрытие карты",
+        "hu": "Térkép automatikus megnyitása",
+        "vi": "Tự mở bản đồ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoOpenMapDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically open the map when all rewards are collected or an event is finished.",
+      "values": {
+        "ko": "보상을 모두 받았거나 사건이 끝나면 지도를 자동으로 엽니다.",
+        "es": "Abre el mapa al recoger todas las recompensas o al terminar un evento.",
+        "fr": "Ouvre automatiquement le plan lorsque toutes les récompenses ont été récupérées ou qu’un événement est terminé.",
+        "de": "Öffnet die Landkarte, sobald alle Belohnungen eingesammelt sind oder ein Event abgeschlossen ist.",
+        "uk": "Відкриває мапу, коли забрано всі нагороди або завершено подію.",
+        "ru": "Открывает карту, когда собраны все награды или завершено событие.",
+        "hu": "Megnyitja a térképet, ha az összes jutalmat begyűjtötted, vagy az esemény véget ért.",
+        "vi": "Tự mở bản đồ khi đã nhận hết phần thưởng hoặc khi sự kiện kết thúc."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoOpenShop"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto-open shop",
+      "values": {
+        "ko": "상점 자동 열기",
+        "es": "Abrir la tienda automáticamente",
+        "fr": "Ouvrir la boutique automatiquement",
+        "de": "Laden automatisch öffnen",
+        "uk": "Автоматично відкривати крамницю",
+        "ru": "Автооткрытие лавки",
+        "hu": "Bolt automatikus megnyitása",
+        "vi": "Tự mở cửa hàng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.AutoOpenShopDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically open Takane's shop if you can afford any item or service.",
+      "values": {
+        "ko": "상품이나 서비스를 하나라도 구매할 수 있으면 타카네의 상점을 자동으로 엽니다.",
+        "es": "Abre automáticamente la tienda de Takane si puedes pagar al menos un producto o servicio.",
+        "fr": "Ouvre automatiquement la boutique de Takane si vous avez de quoi payer au moins un article ou un service.",
+        "de": "Öffnet Takanes Laden automatisch, wenn du dir mindestens einen Artikel oder eine Dienstleistung leisten kannst.",
+        "uk": "Автоматично відкриває крамницю Такане, якщо вистачає грошей хоча б на один товар або послугу.",
+        "ru": "Автоматически открывает лавку Таканэ, если хватает денег хотя бы на один товар или услугу.",
+        "hu": "Automatikusan megnyitja Takane boltját, ha legalább egy tárgyat vagy szolgáltatást meg tudsz fizetni.",
+        "vi": "Tự mở cửa hàng của Takane nếu đủ tiền mua ít nhất một vật phẩm hoặc dịch vụ."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.QuickStartType"
+      ],
+      "sourceLocale": "en",
+      "source": "Quick Start mode",
+      "values": {
+        "ko": "빠른 시작 방식",
+        "es": "Modo de inicio rápido",
+        "fr": "Mode de démarrage rapide",
+        "de": "Schnellstartmodus",
+        "uk": "Режим швидкого старту",
+        "ru": "Режим быстрого старта",
+        "hu": "Gyorsindítási mód",
+        "vi": "Chế độ bắt đầu nhanh"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.QuickStartTypeDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Determines behaviour of the Quick Start button.\n|LastRun| - Quick Start will choose the last picked character and deck.\n|Random| - Quick Start will randomly choose the character and deck.",
+      "values": {
+        "ko": "빠른 시작 버튼의 동작을 설정합니다.\n|LastRun| - 마지막으로 선택한 캐릭터와 덱으로 시작합니다.\n|Random| - 캐릭터와 덱을 무작위로 선택합니다.",
+        "es": "Determina cómo funciona el botón de inicio rápido.\n|LastRun| - Usa el último personaje y mazo elegidos.\n|Random| - Elige el personaje y el mazo al azar.",
+        "fr": "Règle le comportement du bouton de démarrage rapide.\n|LastRun| - Reprend le dernier personnage et le dernier deck choisis.\n|Random| - Choisit le personnage et le deck au hasard.",
+        "de": "Legt das Verhalten der Schnellstarttaste fest.\n|LastRun| - Nutzt den zuletzt gewählten Charakter und das zuletzt gewählte Deck.\n|Random| - Wählt Charakter und Deck zufällig.",
+        "uk": "Визначає дію кнопки швидкого старту.\n|LastRun| - Починає гру з персонажем і колодою, вибраними минулого разу.\n|Random| - Вибирає персонажа й колоду випадково.",
+        "ru": "Задаёт поведение кнопки быстрого старта.\n|LastRun| - Начинает поход с персонажем и колодой, выбранными в прошлый раз.\n|Random| - Выбирает персонажа и колоду случайно.",
+        "hu": "Meghatározza a gyorsindító gomb működését.\n|LastRun| - A legutóbb választott szereplővel és paklival indít.\n|Random| - Véletlenszerűen választ szereplőt és paklit.",
+        "vi": "Thiết lập cách hoạt động của nút Bắt Đầu Nhanh.\n|LastRun| - Dùng lại nhân vật và bộ bài đã chọn lần trước.\n|Random| - Chọn ngẫu nhiên nhân vật và bộ bài."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.RememberJadeboxes"
+      ],
+      "sourceLocale": "en",
+      "source": "Jadebox memory",
+      "values": {
+        "ko": "보물상자 선택 저장",
+        "es": "Recordar cajas de jade",
+        "fr": "Mémoriser les boîtes de jade",
+        "de": "Jadebox-Auswahl speichern",
+        "uk": "Запам’ятати нефритові скриньки",
+        "ru": "Запоминать нефритовые шкатулки",
+        "hu": "Kiválasztott jádedobozok megjegyzése",
+        "vi": "Ghi nhớ tráp ngọc"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "Setting.RememberJadeboxesDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Remember selected jadeboxes through game restarts.",
+      "values": {
+        "ko": "게임을 다시 시작해도 선택한 보물상자를 유지합니다.",
+        "es": "Conserva las cajas de jade seleccionadas al reiniciar el juego.",
+        "fr": "Conserve les boîtes de jade sélectionnées après un redémarrage du jeu.",
+        "de": "Behält die ausgewählten Jadeboxen beim Neustart des Spiels bei.",
+        "uk": "Зберігає вибрані нефритові скриньки після перезапуску гри.",
+        "ru": "Сохраняет выбранные нефритовые шкатулки после перезапуска игры.",
+        "hu": "Megőrzi a kiválasztott jádedobozokat a játék újraindítása után.",
+        "vi": "Giữ lại các tráp ngọc đã chọn sau khi khởi động lại trò chơi."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "UI.CompanionConfig"
+      ],
+      "sourceLocale": "en",
+      "source": "Companion",
+      "values": {
+        "ko": "도우미",
+        "es": "Acompañante",
+        "fr": "Compagnon",
+        "de": "Begleiter",
+        "uk": "Помічник",
+        "ru": "Помощник",
+        "hu": "Segítő",
+        "vi": "Trợ Thủ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "UI.QuickStartGame"
+      ],
+      "sourceLocale": "en",
+      "source": "Quick Start",
+      "values": {
+        "ko": "빠른 시작",
+        "es": "Inicio rápido",
+        "fr": "Démarrage rapide",
+        "de": "Schnellstart",
+        "uk": "Швидкий старт",
+        "ru": "Быстрый старт",
+        "hu": "Gyorsindítás",
+        "vi": "Bắt Đầu Nhanh"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "UI.ResetGame"
+      ],
+      "sourceLocale": "en",
+      "source": "Reset Run",
+      "values": {
+        "ko": "게임 다시 시작",
+        "es": "Reiniciar partida",
+        "fr": "Recommencer la partie",
+        "de": "Durchlauf zurücksetzen",
+        "uk": "Почати проходження заново",
+        "ru": "Начать поход заново",
+        "hu": "Futam újrakezdése",
+        "vi": "Bắt Đầu Lại Lượt Chạy"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "UI.UnlockProfile"
+      ],
+      "sourceLocale": "en",
+      "source": "Unlock profile",
+      "values": {
+        "ko": "프로필 잠금 해제",
+        "es": "Desbloquear perfil",
+        "fr": "Débloquer le profil",
+        "de": "Profil freischalten",
+        "uk": "Відкрити вміст профілю",
+        "ru": "Открыть содержимое профиля",
+        "hu": "Profil feloldása",
+        "vi": "Mở Khóa Hồ Sơ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "Companion",
+      "category": "Ui",
+      "type": "Companion.Patches.LocalisationPatches",
+      "method": "PostReloadCommon",
+      "path": [
+        "UI.UnlockProfileDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Sets the current profile to unlock level 10, reveals all cards and |Exhibits|.",
+      "values": {
+        "ko": "현재 프로필의 해금 단계를 10으로 설정하고 모든 카드와 |전시품|을 공개합니다.",
+        "es": "Fija el nivel de desbloqueo del perfil actual en 10 y revela todas las cartas y |exhibiciones|.",
+        "fr": "Porte à 10 le niveau de déverrouillage du profil actuel et révèle toutes les cartes et toutes les |merveilles|.",
+        "de": "Setzt die Untersuchungsstufe des aktuellen Profils auf 10 und enthüllt alle Karten und |Ausstellungsstücke|.",
+        "uk": "Установлює рівень розслідування поточного профілю на 10 і відкриває всі карти й |експонати|.",
+        "ru": "Устанавливает уровень расследования текущего профиля на 10 и открывает все карты и |экспонаты|.",
+        "hu": "A jelenlegi profil feloldási szintjét 10-re állítja, és felfedi az összes lapot és |kiállítási tárgyat|.",
+        "vi": "Đặt cấp độ của hồ sơ hiện tại thành 10 và hiển thị toàn bộ thẻ và |chứng vật|."
+      }
+    }
+  ]
+}

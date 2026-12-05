@@ -1,0 +1,4429 @@
+{
+  "schema": 1,
+  "workshopId": "3778175744",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBlackBox2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all of {PlayerName}'s |Principal| and gain an equal amount of <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のすべての|元金|を除去し、等額の<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{PlayerName}의 모든 |원금|을 제거하고, 동일한 금액의 <sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "移除{PlayerName}的所有|本金|,获得等额的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} のすべての|元金|を除去し、等額の<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{PlayerName} 의 모든 |원금|을 제거하고, 동일한 금액의 <sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "移除 {PlayerName} 的所有|本金|,获得等额的<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataRealEconomy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nAfter using {SelfName}, if {PlayerName} has enough <sprite=\"Point\" name=\"Gold\">:\nLose {Value4} <sprite=\"Point\" name=\"Gold\">, and {SelfName}'s damage is permanently increased by {Value5}.\nCurrent upgrade count: {Value6}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n{SelfName}の使用後、{PlayerName}が十分な<sprite=\"Point\" name=\"Gold\">を持っている場合:\n{Value4}点<sprite=\"Point\" name=\"Gold\">を失い、{SelfName}のダメージが永続的に{Value5}上昇する。\n現在のアップグレード回数：{Value6}。",
+        "ko": "모든 적에게 {Damage}의 피해를 줍니다.\n{SelfName} 사용 후, {PlayerName}이 충분한 <sprite=\"Point\" name=\"Gold\">을 가지고 있으면:\n{Value4}점<sprite=\"Point\" name=\"Gold\">을 잃고, {SelfName}의 피해가 영구히 {Value5} 증가합니다.\n현재 강화 횟수: {Value6}.",
+        "zh-Hans": "对所有敌人造成{Damage}伤害。\n使用{SelfName}之后，如果{PlayerName}拥有足够的<sprite=\"Point\" name=\"Gold\">:\n失去{Value4}点<sprite=\"Point\" name=\"Gold\">，{SelfName}的伤害永久提升{Value5}。\n当前已升级次数：{Value6}。"
+      },
+      "authorText": {
+        "ja": "すべての敵に {Damage} ダメージを与える。\n{SelfName} の使用後、 {PlayerName} が十分な<sprite=\"Point\" name=\"Gold\">を持っている場合:\n{Value4} 点<sprite=\"Point\" name=\"Gold\">を失い、 {SelfName} のダメージが永続的に {Value5} 上昇する。\n現在のアップグレード回数： {Value6} 。",
+        "ko": "모든 적에게 {Damage} 의 피해를 줍니다.\n{SelfName} 사용 후, {PlayerName} 이 충분한 <sprite=\"Point\" name=\"Gold\">을 가지고 있으면:\n{Value4} 점<sprite=\"Point\" name=\"Gold\">을 잃고, {SelfName} 의 피해가 영구히 {Value5} 증가합니다.\n현재 강화 횟수: {Value6}.",
+        "zh-Hans": "对所有敌人造成 {Damage} 伤害。\n使用 {SelfName} 之后，如果 {PlayerName} 拥有足够的<sprite=\"Point\" name=\"Gold\">:\n失去 {Value4} 点<sprite=\"Point\" name=\"Gold\">， {SelfName} 的伤害永久提升 {Value5} 。\n当前已升级次数： {Value6} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataPMJJ",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Before the start of {PlayerName}'s next {Value1} turns, all enemies' |Bounty| is doubled.\nAfter the start of {PlayerName}'s next {Value1} turns, all enemies' |Bounty| is reset to zero.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の次の{Value1}ターン開始前、すべての敵の|賞金|が倍になり、\n{PlayerName}の次の{Value1}ターン開始後、すべての敵の|賞金|がゼロになる。",
+        "ko": "{PlayerName}의 다음 {Value1}턴이 시작되기 전, 모든 적의 |현상금|이 두 배가 됩니다.\n{PlayerName}의 다음 {Value1}턴이 시작된 후, 모든 적의 |현상금|이 0이 됩니다.",
+        "zh-Hans": "在{PlayerName}的下{Value1}个回合开始前，所有敌人的|赏金|翻倍，\n在{PlayerName}的下{Value1}个回合开始后，所有敌人的|赏金|归零。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} の次の {Value1} ターン開始前、すべての敵の|賞金|が倍になり、\n{PlayerName} の次の {Value1} ターン開始後、すべての敵の|賞金|がゼロになる。",
+        "ko": "{PlayerName} 의 다음 {Value1} 턴이 시작되기 전, 모든 적의 |현상금|이 두 배가 됩니다.\n{PlayerName} 의 다음 {Value1} 턴이 시작된 후, 모든 적의 |현상금|이 0이 됩니다.",
+        "zh-Hans": "在 {PlayerName} 的下 {Value1} 个回合开始前，所有敌人的|赏金|翻倍，\n在 {PlayerName} 的下 {Value1} 个回合开始后，所有敌人的|赏金|归零。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1072",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\">,\n|Scry| {Scry} and draw {Value1} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、\n|占術|{Scry}し、{Value1}枚引く。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여,\n|예지| {Scry} 하고 {Value1}장의 카드를 뽑습니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ,\n|占卜| {Scry} 并抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、\n|占術| {Scry} し、 {Value1} 枚引く。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여,\n|예지| {Scry} 하고 {Value1} 장의 카드를 뽑습니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ,\n|占卜| {Scry} 并抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataWanted",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to put a bounty on an enemy, granting it {Value1} |Bounty|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、敵1体を指名手配し、{Value1}の|賞金|を付与する。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 적을 수배하고, {Value1}의 |현상금|을 부여합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，通缉一个敌人，使其获得{Value1}的|赏金|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、敵1体を指名手配し、 {Value1} の|賞金|を付与する。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 적을 수배하고, {Value1} 의 |현상금|을 부여합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，通缉一个敌人，使其获得 {Value1} 的|赏金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataOverflow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\">. At the start of {PlayerName}'s turn, |Scry| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費する。{PlayerName}のターン開始時、|占術|{Value1}。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여, {PlayerName}의 턴이 시작될 때 |예지| {Value1} 합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">，{PlayerName}的回合开始时，|占卜| {Value1} 。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費する。 {PlayerName} のターン開始時、|占術| {Value1} 。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여, {PlayerName} 의 턴이 시작될 때 |예지| {Value1} 합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\">， {PlayerName} 的回合开始时，|占卜| {Value1} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDynamicCost",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Gold\"> and |Debt|, then deal damage to an enemy equal to {Value2} of current |Debt| stacks.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">と|借金|を得る。敵1体に現在の|借金|の層数の{Value2}分の1に相当するダメージを与える。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">과 |부채|를 얻고, 적 하나에게 현재 |부채| 스택 수의 {Value2}분의 1에 해당하는 피해를 줍니다.",
+        "zh-Hans": "获得{Value1}点<sprite=\"Point\" name=\"Gold\"> 和|债务|，对一个敌人造成相当于当前|债务|层数{Value2}分之一的伤害。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">と|借金|を得る。敵1体に現在の|借金|の層数の {Value2} 分の1に相当するダメージを与える。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">과 |부채|를 얻고, 적 하나에게 현재 |부채| 스택 수의 {Value2} 분의 1에 해당하는 피해를 줍니다.",
+        "zh-Hans": "获得 {Value1} 点<sprite=\"Point\" name=\"Gold\"> 和|债务|，对一个敌人造成相当于当前|债务|层数 {Value2} 分之一的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataAttackR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Damage}ダメージを与える。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Damage}의 피해를 줍니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">造成{Damage}伤害。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Damage} ダメージを与える。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Damage} 의 피해를 줍니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">造成 {Damage} 伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataMarket",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to randomly purchase |Yin-Yang Orb|, |Unstable Potion|, |Throwing Knife|, |Midsummer Flowers|, or |Eureka!| until hand limit is reached.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、手札上限に達するまで|陰陽玉|、|ポーション|、|投げナイフ|、|真夏の花|、または|閃いた！|をランダムに購入する。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 |음양옥|, |불안정한 물약|, |단검|, |한여름의 꽃|, 또는 |유레카!| 중 무작위로 손패 한도까지 구매합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">随机购买|阴阳玉|、|不稳定魔药|、|飞刀|、|盛夏之花|或|找到灵感了！|直到手牌上限。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、手札上限に達するまで|陰陽玉|、|ポーション|、|投げナイフ|、|真夏の花|、または|閃いた！|をランダムに購入する。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 |음양옥|, |불안정한 물약|, |단검|, |한여름의 꽃|, 또는 |유레카!| 중 무작위로 손패 한도까지 구매합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\">随机购买|阴阳玉|、|不稳定魔药|、|飞刀|、|盛夏之花|或|找到灵感了！|直到手牌上限。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataKeynesian",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} of total <sprite=\"Point\" name=\"Gold\">. For the rest of this combat, all cards that require <sprite=\"Point\" name=\"Gold\"> to play have their cost fixed at 21.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を失う。この戦闘中、<sprite=\"Point\" name=\"Gold\">を消費して使用する必要があるすべてのカードのコストは21点に固定される。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 잃습니다. 이번 전투 중 <sprite=\"Point\" name=\"Gold\">을 지불하여 사용해야 하는 모든 카드의 비용이 21점으로 고정됩니다.",
+        "zh-Hans": "失去{Value1}点<sprite=\"Point\" name=\"Gold\"> ，本场战斗中所有需支付<sprite=\"Point\" name=\"Gold\">才能打出的卡牌费用恒定为21点。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を失う。この戦闘中、<sprite=\"Point\" name=\"Gold\">を消費して使用する必要があるすべてのカードのコストは21点に固定される。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 잃습니다. 이번 전투 중 <sprite=\"Point\" name=\"Gold\">을 지불하여 사용해야 하는 모든 카드의 비용이 21점으로 고정됩니다.",
+        "zh-Hans": "失去 {Value1} 点<sprite=\"Point\" name=\"Gold\"> ，本场战斗中所有需支付<sprite=\"Point\" name=\"Gold\">才能打出的卡牌费用恒定为21点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataPMJJ1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All enemies' |Bounty| doubles, but resets to 0 at start of {PlayerName}'s next {Level} turns.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵の|賞金|が倍になるが、{PlayerName}の次の{Level}ターン目の開始時にゼロになる。",
+        "ko": "모든 적의 |현상금|이 두 배가 되지만, {PlayerName}의 다음 {Level}턴 시작 시 0이 됩니다.",
+        "zh-Hans": "所有敌人的|赏金|翻倍，但{PlayerName}的下{Level}个回合开始时归零。"
+      },
+      "authorText": {
+        "ja": "全ての敵の|賞金|が倍になるが、 {PlayerName} の次の {Level} ターン目の開始時にゼロになる。",
+        "ko": "모든 적의 |현상금|이 두 배가 되지만, {PlayerName} 의 다음 {Level} 턴 시작 시 0이 됩니다.",
+        "zh-Hans": "所有敌人的|赏金|翻倍，但 {PlayerName} 的下 {Level} 个回合开始时归零。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a selected enemy,\nthen deal damage equal to one-tenth of your total <sprite=\"Point\" name=\"Gold\">, losing that amount of <sprite=\"Point\" name=\"Gold\"> and dealing damage equal to the amount lost.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "選択した敵に{Damage}ダメージを与える。\nその後、<sprite=\"Point\" name=\"Gold\">の総量の10分の1をダメージとして与え、その分の<sprite=\"Point\" name=\"Gold\">を失い、同額のダメージを与える。\n|精密|",
+        "zh-Hans": "对选定的敌人造成{Damage}伤害，\n然后将十分之一的<sprite=\"Point\" name=\"Gold\">总数作为伤害打出，失去这些<sprite=\"Point\" name=\"Gold\">并造成等额的伤害。\n|精准|"
+      },
+      "authorText": {
+        "ja": "選択した敵に {Damage} ダメージを与える。\nその後、<sprite=\"Point\" name=\"Gold\">の総量の10分の1をダメージとして与え、その分の<sprite=\"Point\" name=\"Gold\">を失い、同額のダメージを与える。\n|精密|",
+        "zh-Hans": "对选定的敌人造成 {Damage} 伤害，\n然后将十分之一的<sprite=\"Point\" name=\"Gold\">总数作为伤害打出，失去这些<sprite=\"Point\" name=\"Gold\">并造成等额的伤害。\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Bounty| to all enemies, then deal {Damage} damage to all enemies.\nWhen defeating an enemy with |Bounty|, gain <sprite=\"Point\" name=\"Gold\"> equal to their Bounty stacks.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Value1}の|賞金|を付与し、全ての敵に{Damage}ダメージを与える。\n|賞金|を持つ敵を倒した時、その賞金の層数に等しい<sprite=\"Point\" name=\"Gold\">を得る。\n|精密|",
+        "ko": "모든 적에게 {Value1}의 |현상금|을 부여하고, 모든 적에게 {Damage} 피해를 줍니다.\n|현상금|을 가진 적을 격파할 시 현상금 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n|명중|",
+        "zh-Hans": "对所有敌人施加{Value1}的|赏金|，然后对所有敌人造成{Damage}伤害，\n击败具有|赏金|的敌人时获得相当于赏金层数的<sprite=\"Point\" name=\"Gold\">。\n|精准|"
+      },
+      "authorText": {
+        "ja": "全ての敵に {Value1} の|賞金|を付与し、全ての敵に {Damage} ダメージを与える。\n|賞金|を持つ敵を倒した時、その|賞金|の層数に等しい<sprite=\"Point\" name=\"Gold\">を得る。\n|精密|",
+        "ko": "모든 적에게 {Value1} 의 |현상금|을 부여하고, 모든 적에게 {Damage} 피해를 줍니다.\n|현상금|을 가진 적을 격파할 시 현상금 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n|명중|",
+        "zh-Hans": "对所有敌人施加 {Value1} 的|赏金|，然后对所有敌人造成 {Damage} 伤害，\n击败具有|赏金|的敌人时获得相当于赏金层数的<sprite=\"Point\" name=\"Gold\">。\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHybrid",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\">. At the start of {PlayerName}'s next turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費する。{PlayerName}の次のターン開始時、{Mana}を得る。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여, {PlayerName}의 다음 턴이 시작될 때 {Mana}를 얻습니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">, {PlayerName}的下一个回合开始时，获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費する。 {PlayerName} の次のターン開始時、 {Mana} を得る。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여, {PlayerName} 의 다음 턴이 시작될 때 {Mana} 를 얻습니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">, {PlayerName} 的下一个回合开始时，获得 {Mana} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataLiXi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of each turn, add {lixi} |Interest| to discard pile for {Level} turns.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン終了時、捨て札に{lixi}枚の|利息|を加える。残り{Level}ターン。",
+        "ko": "매 턴 종료 시, 버린 카드 더미에 {lixi}장의 |이자|를 넣습니다. 남은 {Level}턴.",
+        "zh-Hans": "每个回合结束时，将{lixi}张|利息|加入弃牌堆。剩余 {Level} 回合。"
+      },
+      "authorText": {
+        "ja": "各ターン終了時、捨て札に {lixi} 枚の|利息|を加える。残り {Level} ターン。",
+        "ko": "매 턴 종료 시, 버린 카드 더미에 {lixi} 장의 |이자|를 넣습니다. 남은 {Level} 턴.",
+        "zh-Hans": "每个回合结束时，将 {lixi} 张|利息|加入弃牌区。剩余 {Level} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataJiDui1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} draws |Interest|, gain {Level} random Mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|利息|を引いた時、{Level}点のランダムマナを得る。",
+        "ko": "{PlayerName}가 |이자|를 뽑을 시, {Level}의 무작위 마나를 얻습니다.",
+        "zh-Hans": "{PlayerName}抽到|利息|时获得{Level}点随机法力。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} が状態カードを引いた時、 {Level} 点のランダムマナを得る。",
+        "ko": "{PlayerName} 가 상태 카드를 뽑을 시, {Level} 의 무작위 마나를 얻습니다.",
+        "zh-Hans": "{PlayerName} 抽到状态牌时获得 {Level} 点随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDuShen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When this enemy deals damage to {PlayerName}, they gain |Bounty| equal to {Level}x actual damage dealt.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この敵が{PlayerName}にダメージを与えた時、実際のダメージの{Level}倍の|賞金|を得る。",
+        "ko": "이 적이 {PlayerName}에게 피해를 줄 시, 실제 피해의 {Level}배에 해당하는 |현상금|을 얻습니다.",
+        "zh-Hans": "该敌人对{PlayerName}造成伤害时获得{Level}倍实际造成伤害值的|赏金|。"
+      },
+      "authorText": {
+        "ja": "この敵が {PlayerName} にダメージを与えた時、実際のダメージの {Level} 倍の|賞金|を得る。",
+        "ko": "이 적이 {PlayerName} 에게 피해를 줄 시, 실제 피해의 {Level} 배에 해당하는 |현상금|을 얻습니다.",
+        "zh-Hans": "该敌人对 {PlayerName} 造成伤害时获得 {Level} 倍实际造成伤害值的|赏金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataYWSH",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}点の|反射|を購入する。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}점의 |반사|를 구매합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> 购买{Value1}点|反射|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 点の|反射|を購入する。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 점의 |반사|를 구매합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> 购买 {Value1} 点|反射|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTongZhang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All Attack and Defense cards are played an extra time.\nFor each card played, lose {Level} <sprite=\"Point\" name=\"Gold\"> at end of turn.\nAccumulated {Count}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての攻撃カードと防御カードが追加でもう1回使用される。\nカードを1回使用するごとに、ターン終了時に{Level}<sprite=\"Point\" name=\"Gold\">を失う。\n累計{Count}。",
+        "zh-Hans": "所有的攻击和防御牌会被打出额外的一次。\n每打出一张牌，回合结束时失去{Level}点<sprite=\"Point\" name=\"Gold\">。\n已累计 {Count} 点。"
+      },
+      "authorText": {
+        "ja": "全ての攻撃カードと防御カードが追加でもう1回使用される。\nカードを1回使用するごとに、ターン終了時に {Level}<sprite=\"Point\" name=\"Gold\">を失う。\n累計 {Count} 。",
+        "zh-Hans": "所有的攻击和防御牌会被打出额外的一次。\n每打出一张牌，回合结束时失去 {Level} 点<sprite=\"Point\" name=\"Gold\">。\n已累计 {Count} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChubei",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to purchase {Shield} |Barrier| and {Value2} |Principal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Shield}|バリア|と{Value2}|元金|を購入する。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Shield}의 |보호막|과 {Value2}의 |원금|을 구매합니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">购买{Shield}|护盾|和{Value2}|本金|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Shield}|バリア|と {Value2}|元金|を購入する。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Shield} 의 |보호막|과 {Value2} 의 |원금|을 구매합니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">购买 {Shield}|护盾|和 {Value2}|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataAssetSecuritization",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 11 <sprite=\"Point\" name=\"Gold\">,\nEvery {Value1} stacks of |Principal| {PlayerName} has provides 1 |Barrier|; every {Value2} stacks of |Debt| provides 1 <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "11点<sprite=\"Point\" name=\"Gold\">を消費し、\n{PlayerName}が持つ|元金|{Value1}層ごとに1点の|バリア|、|借金|{Value2}層ごとに1点の<sprite=\"Point\" name=\"Power\">を得る。",
+        "ko": "11점<sprite=\"Point\" name=\"Gold\">을 지불하여,\n{PlayerName}이 가진 |원금| {Value1}스택당 |보호막| 1점, |부채| {Value2}스택당 <sprite=\"Point\" name=\"Power\"> 1점을 얻습니다.",
+        "zh-Hans": "支付11点<sprite=\"Point\" name=\"Gold\">，\n{PlayerName}拥有的每{Value1}层|本金|提供一点|护盾|、每{Value2}层|债务|提供一点<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "ja": "11点<sprite=\"Point\" name=\"Gold\">を消費し、\n{PlayerName} が持つ|元金|{Value1} 層ごとに1点のバリア、|借金|{Value2} 層ごとに1点の<sprite=\"Point\" name=\"Power\">を提供する。",
+        "ko": "11점<sprite=\"Point\" name=\"Gold\">을 지불하여,\n{PlayerName} 이 가진 |원금| {Value1} 스택당 보호막 1점, |부채| {Value2} 스택당 <sprite=\"Point\" name=\"Power\"> 1점을 얻습니다.",
+        "zh-Hans": "支付11点<sprite=\"Point\" name=\"Gold\">，\n{PlayerName} 拥有的每 {Value1} 层|本金|提供一点护盾、每 {Value2} 层|债务|提供一点<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataVIP",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} takes fatal damage, HP is restored to 1.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が致命的なダメージを受けた時、ライフが1に回復する。",
+        "ko": "{PlayerName}가 치명적인 피해를 받을 시, 체력이 1로 회복됩니다.",
+        "zh-Hans": "{PlayerName}受到致命伤害时，生命回复至1。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} が致命的なダメージを受けた時、ライフが1に回復する。",
+        "ko": "{PlayerName} 가 치명적인 피해를 받을 시, 체력이 1로 회복됩니다.",
+        "zh-Hans": "{PlayerName} 受到致命伤害时，生命值回复至1。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}At the start of {PlayerName}'s turn, lose 1 Firepower and gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{PlayerName}の各ターン開始時、火力を1点失い、{Value1}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendP}{PlayerName}의 매 턴 시작 시, 화력 1점을 잃고 {Value1}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendP}每个{PlayerName}的回合开始时，失去一点火力，获得{Value1}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{PlayerName} の各ターン開始時、火力を1点失い、 {Value1} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendP}{PlayerName} 의 매 턴 시작 시, 화력 1점을 잃고 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendP} 每个 {PlayerName} 的回合开始时，失去一点火力，获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBasicAbility2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}点の|霊力|を購入する。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}점의 |영력|을 구매합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">购买{Value1}点|灵力|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 点の|霊力|を購入する。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 점의 |영력|을 구매합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> 购买 {Value1} 点|灵力|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "The win/loss cap for {SelfName}'s ultimate is 100 <sprite=\"Point\" name=\"Gold\">.\nWhen {PlayerName} holds less than 100 <sprite=\"Point\" name=\"Gold\">, all <sprite=\"Point\" name=\"Gold\"> is used as the wager by default.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}の奥義の勝敗上限は100点<sprite=\"Point\" name=\"Gold\">。\n{PlayerName}が100点未満の<sprite=\"Point\" name=\"Gold\">しか持っていない時、デフォルトですべての<sprite=\"Point\" name=\"Gold\">を賭け金とする。",
+        "ko": "{SelfName}의 궁극기의 승패 상한은 100점<sprite=\"Point\" name=\"Gold\">입니다.\n{PlayerName}이 100점 미만의 <sprite=\"Point\" name=\"Gold\">을 보유하고 있을 때, 기본적으로 모든 <sprite=\"Point\" name=\"Gold\">을 걸고 베팅합니다.",
+        "zh-Hans": "{SelfName}的终结技的输赢上限为100点<sprite=\"Point\" name=\"Gold\">。\n当{PlayerName}持有不足100点<sprite=\"Point\" name=\"Gold\">时，默认以全部<sprite=\"Point\" name=\"Gold\">作为赌注。"
+      },
+      "authorText": {
+        "ja": "{SelfName} の必殺技の勝敗上限は100点<sprite=\"Point\" name=\"Gold\">。\n{PlayerName} が100点未満の<sprite=\"Point\" name=\"Gold\">しか持っていない時、デフォルトですべての<sprite=\"Point\" name=\"Gold\">を賭け金とする。",
+        "ko": "{SelfName} 의 필살기의 승패 상한은 100점<sprite=\"Point\" name=\"Gold\">입니다.\n{PlayerName} 이 100점 미만의 <sprite=\"Point\" name=\"Gold\">을 보유하고 있을 때, 기본적으로 모든 <sprite=\"Point\" name=\"Gold\">을 걸고 베팅합니다.",
+        "zh-Hans": "{SelfName} 的终结技的输赢上限为100点<sprite=\"Point\" name=\"Gold\">。\n当 {PlayerName} 持有不足100点<sprite=\"Point\" name=\"Gold\">时，默认以全部<sprite=\"Point\" name=\"Gold\">作为赌注。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardBuy2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} random uncommon cards into your deck. {SelfName} is removed from combat and the deck after being played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}枚のランダムなアンコモンカードをデッキに購入する。{SelfName}は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}장의 무작위 고급 카드를 덱에 구매합니다. {SelfName}는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">购买{Value1}张随机罕见牌到牌库，{SelfName}打出后移出战斗和牌库。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 枚のランダムなアンコモンカードをデッキに購入する。 {SelfName} は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 장의 무작위 언커먼 카드를 덱에 구매합니다. {SelfName} 는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\">购买 {Value1} 张随机罕见牌到牌库， {SelfName} 打出后移出战斗和牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataJiDui1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} draws |Interest|, gain Mana equal to stacks.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|利息|を引いた時、層数に応じたランダムマナを得る。",
+        "ko": "{PlayerName}가 |이자|를 뽑을 시, 스택 수에 해당하는 무작위 마나를 얻습니다.",
+        "zh-Hans": "{PlayerName}抽到|利息|时获得对应层数的随机法力。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} が状態カードを引いた時、層数に応じたランダムマナを得る。",
+        "ko": "{PlayerName} 가 상태 카드를 뽑을 시, 층수에 해당하는 무작위 마나를 얻습니다.",
+        "zh-Hans": "{PlayerName} 抽到状态牌时获得对应层数的随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDiscover",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} cards from your hand to exile.\nEach exiled attack card provides {Value2} stacks of |Principal|; each defense card provides random mana equal to its mana cost; each status or curse card provides {Value3} stacks of |Debt|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札から最大{Value1}枚のカードを選んで廃棄する。\n廃棄された攻撃カード1枚ごとに{Value2}層の|元金|を得る。防御カードはそのマナコストに等しいランダムなマナを得る。状態異常または厄災カードは{Value3}層の|借金|を得る。",
+        "ko": "손패에서 최대 {Value1}장의 카드를 선택하여 소멸시킵니다.\n소멸된 공격 카드 1장당 {Value2}스택의 |원금|을 얻고, 방어 카드는 마나 비용에 해당하는 무작위 마나를 얻으며, 상태 또는 액운 카드 1장당 {Value3}스택의 |부채|를 얻습니다.",
+        "zh-Hans": "选择手中的最多{Value1}张牌放逐。\n每张被放逐的攻击牌获得{Value2}层|本金|；防御牌获得等同于其法力消耗的随机法力；状态或厄运牌每张获得{Value3}层|债务|。"
+      },
+      "authorText": {
+        "ja": "手札から最大 {Value1} 枚のカードを選んで廃棄する。\n廃棄されたアタックカード1枚ごとに {Value2} 層の|元金|を提供する。ディフェンスカードはそのマナコストに等しいランダムなマナを提供する。状態または呪いカードは {Value3} 層の|借金|を提供する。",
+        "ko": "손패에서 최대 {Value1} 장의 카드를 선택하여 소멸시킵니다.\n소멸된 공격 카드 1장당 {Value2} 스택의 |원금|을 제공하고; 방어 카드는 마나 비용에 해당하는 무작위 마나를 제공하며; 상태 또는 저주 카드 1장당 {Value3} 스택의 |부채|를 제공합니다.",
+        "zh-Hans": "选择手中的最多 {Value1} 张牌放逐。\n每张被放逐的攻击牌提供 {Value2} 层|本金|；防御牌提供等同于其法力消耗的随机法力；状态或诅咒牌提供 {Value3} 层|债务|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataConditional",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} stacks of |Flawless|.\nIf {PlayerName} currently has no <sprite=\"Point\" name=\"Gold\">, {SelfName} |temporarily costs| {Mana}, and gain an additional {Value2} stacks of |Flawless|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}層の|天衣無縫|を得る。\nもし{PlayerName}が現在<sprite=\"Point\" name=\"Gold\">を1つも持っていない場合、{SelfName}は|臨時コスト|{Mana}となり、追加で{Value2}層の|天衣無縫|を得る。",
+        "ko": "{Value1}스택의 |천의무봉|을 얻습니다.\n{PlayerName}가 현재 <sprite=\"Point\" name=\"Gold\">이 전혀 없으면, {SelfName}의 코스트가 |일시적으로| {Mana}가 되며, 추가로 {Value2}스택의 |천의무봉|을 얻습니다.",
+        "zh-Hans": "获得{Value1}层|天衣无缝|。\n如果{PlayerName}现在没有任何<sprite=\"Point\" name=\"Gold\">，则{SelfName}|暂塑|为{Mana}，并且额外获得{Value2}层|天衣无缝|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 層の|天衣無縫|を得る。\nもし {PlayerName} が現在<sprite=\"Point\" name=\"Gold\">を1つも持っていない場合、 {SelfName} は|臨時コスト|{Mana} となり、追加で {Value2} 層の|天衣無縫|を得る。",
+        "ko": "{Value1} 스택의 |천의무봉|을 얻습니다.\n{PlayerName} 이 현재 <sprite=\"Point\" name=\"Gold\">이 전혀 없으면, {SelfName} 가 |일시 코스트 변동|으로 {Mana} 가 되며, 추가로 {Value2} 스택의 |천의무봉|을 얻습니다.",
+        "zh-Hans": "获得 {Value1} 层|天衣无缝|.\n如果 {PlayerName} 现在没有任何<sprite=\"Point\" name=\"Gold\">,则 {SelfName}|暂塑|为 {Mana},并且额外获得 {Value2} 层|天衣无缝|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}loses 200 <sprite=\"Point\" name=\"Power\"> and gains {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}200点<sprite=\"Point\" name=\"Power\">を失い、{Value2}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendU}200점<sprite=\"Point\" name=\"Power\">을 잃고, {Value2}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendU}失去200点<sprite=\"Point\" name=\"Power\">，获得{Value2}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{FriendU}200点<sprite=\"Point\" name=\"Power\">を失い、 {Value2} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendU}200점<sprite=\"Point\" name=\"Power\">을 잃고, {Value2} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendU} 失去200点<sprite=\"Point\" name=\"Power\">，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHeal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 32 <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} HP and {Value2} max HP.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "32点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}点のライフと{Value2}点の最大ライフを購入する。",
+        "ko": "32점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 체력과 {Value2}점 최대 체력을 구매합니다.",
+        "zh-Hans": "支付32点<sprite=\"Point\" name=\"Gold\"> 购买{Value1}生命和{Value2}点最大生命值。"
+      },
+      "authorText": {
+        "ja": "32点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 点のライフと {Value2} 点の最大ライフを購入する。",
+        "ko": "32점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 체력과 {Value2} 점 최대 체력을 구매합니다.",
+        "zh-Hans": "支付32点<sprite=\"Point\" name=\"Gold\"> 购买 {Value1} 生命值和 {Value2} 点最大生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZBZZ",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value99} <sprite=\"Point\" name=\"Gold\">. Each |Upgrade| grants additional <sprite=\"Point\" name=\"Gold\">.\nCan be |Upgrade|d up to 99 times.\n{SelfName} is removed from combat and the deck after being played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value99}点<sprite=\"Point\" name=\"Gold\">を得る。|アップグレード|のたびにより多くの<sprite=\"Point\" name=\"Gold\">を得る。\n最大99回まで|アップグレード|できる。\n{SelfName}は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value99}점<sprite=\"Point\" name=\"Gold\">을 얻습니다. 매번 |강화|할 때마다 더 많은 <sprite=\"Point\" name=\"Gold\">을 얻습니다.\n최대 99번 |강화|할 수 있습니다.\n{SelfName}는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "获得{Value99}点<sprite=\"Point\" name=\"Gold\"> ，每次|升级|都会获得更多的<sprite=\"Point\" name=\"Gold\">。\n可以|升级|最多99次。\n{SelfName}打出后移出战斗和牌库。"
+      },
+      "authorText": {
+        "ja": "{Value99} 点<sprite=\"Point\" name=\"Gold\">を得る。|アップグレード|のたびにより多くの<sprite=\"Point\" name=\"Gold\">を得る。\n最大99回まで|アップグレード|できる。\n{SelfName} は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value99} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다. 매번 |강화|할 때마다 더 많은 <sprite=\"Point\" name=\"Gold\">을 얻습니다.\n최대 99번 |강화|할 수 있습니다.\n{SelfName} 는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "获得 {Value99} 点<sprite=\"Point\" name=\"Gold\"> ，每次|升级|都会获得更多的<sprite=\"Point\" name=\"Gold\">。\n可以|升级|最多99次。\n{SelfName} 打出后移出战斗和牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardBuy1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} random common cards to your deck. {SelfName} is removed from combat and the deck after being played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚のランダムなコモンカードをデッキに加える。{SelfName}は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value1}장의 무작위 일반 카드를 덱에 추가합니다. {SelfName}는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "添加{Value1}张随机普通牌到牌库，{SelfName}打出后移出战斗和牌库。"
+      },
+      "authorText": {
+        "ja": "{Value1} 枚のランダムなコモンカードをデッキに加える。 {SelfName} は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value1} 장의 무작위 일반 카드를 덱에 추가합니다. {SelfName} 는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "添加 {Value1} 张随机普通牌到牌库， {SelfName} 打出后移出战斗和牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataXCost",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each {AnyManaIcon} spent|: Gain {Value1} <sprite=\"Point\" name=\"Gold\">.\n|For each {ColorlessManaIcon} spent|: Gain an additional {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{AnyManaIcon}につき|：{Value1}点<sprite=\"Point\" name=\"Gold\">を得る。\n|{ColorlessManaIcon}につき|：追加で{Value2}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "|사용한 {AnyManaIcon}마다|: <sprite=\"Point\" name=\"Gold\">를 {Value1} 얻습니다.\n|사용한 {ColorlessManaIcon}마다|: 추가로 <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻습니다.",
+        "zh-Hans": "|每支付{AnyManaIcon}|：获得{Value1}点<sprite=\"Point\" name=\"Gold\">。\n|每支付{ColorlessManaIcon}|：额外获得{Value2}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "|毎支払 {AnyManaIcon}|: {Value1} 点<sprite=\"Point\" name=\"Gold\">を得る。\n|毎支払 {ColorlessManaIcon}|: 追加で {Value2} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "|매 지불 {AnyManaIcon}|: {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.\n|매 지불 {ColorlessManaIcon}|: 추가로 {Value2} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "|每支付 {AnyManaIcon}|：获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。\n|每支付 {ColorlessManaIcon}|：额外获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataGainMana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to purchase {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Mana}を購入する。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Mana}를 구매합니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">购买{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Mana} を購入する。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Mana} 를 구매합니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\"> 购买 {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataQuantitativeEasing2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile all |Interest|s in {PlayerName}'s hand, draw pile, and discard pile. For each card exiled, gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の手札、山札、捨て札にあるすべての|利息|を廃棄する。1枚廃棄するごとに{Value1}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{PlayerName}의 손패, 뽑을 카드 더미, 버린 카드 더미에 있는 모든 |이자|를 소멸시킵니다. 1장 소멸시킬 때마다 {Value1}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "放逐{PlayerName}手牌中、抽牌堆和弃牌堆内所有的|利息|，每放逐一张，获得{Value1}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} の手札、山札、捨て札にあるすべての|利息|を廃棄する。1枚廃棄するごとに {Value1} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{PlayerName} 의 손패, 뽑기 더미, 버림 더미에 있는 모든 |이자|를 소멸시킵니다. 1장 소멸시킬 때마다 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "放逐 {PlayerName} 手牌中、抽牌堆和弃牌堆内所有的|利息|，每放逐一张，获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataToken",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "获得{Value1}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataJiDui",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nWhenever {PlayerName} draws a Status card, gain one random mana.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚引く。\n{PlayerName}が状態カードを引くたび、ランダムなマナを1点得る。",
+        "ko": "{Value1}장의 카드를 뽑습니다.\n{PlayerName}이 상태 카드를 뽑을 때마다 무작위 마나 1점을 얻습니다.",
+        "zh-Hans": "抽{Value1}张牌。\n每当{PlayerName}抽到状态牌时，获得一点随机法力。"
+      },
+      "authorText": {
+        "ja": "{Value1} 枚引く。\n{PlayerName} が状態カードを引くたび、ランダムなマナを1点得る。",
+        "ko": "{Value1} 장의 카드를 뽑습니다.\n{PlayerName} 이 상태 카드를 뽑을 때마다 무작위 마나 1점을 얻습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n每当 {PlayerName} 抽到状态牌时，获得一点随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate3",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}At the end of {PlayerName}'s turn, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{PlayerName}の各ターン終了時、{Value1}点の|バリア|を得る。",
+        "ko": "{FriendP}{PlayerName}의 매 턴 종료 시, {Value1}점의 |보호막|을 얻습니다.",
+        "zh-Hans": "{FriendP}每个{PlayerName}的回合结束时，获得{Value1}点|护盾|。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{PlayerName} の各ターン終了時、 {Value1} 点の|バリア|を得る。",
+        "ko": "{FriendP}{PlayerName} 의 매 턴 종료 시, {Value1} 점의 |보호막|을 얻습니다.",
+        "zh-Hans": "{FriendP} 每个 {PlayerName} 的回合结束时，获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZuoJv",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 64 <sprite=\"Point\" name=\"Gold\"> to apply {Value1} stacks of |Poison| to all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "64点<sprite=\"Point\" name=\"Gold\">を消費し、すべての敵に{Value1}層の|毒|を付与する。",
+        "ko": "64점<sprite=\"Point\" name=\"Gold\">을 지불하여 모든 적에게 {Value1}스택의 |중독|을 부여합니다.",
+        "zh-Hans": "支付64点<sprite=\"Point\" name=\"Gold\">对所有敌人施加{Value1}层|中毒|。"
+      },
+      "authorText": {
+        "ja": "64点<sprite=\"Point\" name=\"Gold\">を消費し、すべての敵に {Value1} 層の|毒|を付与する。",
+        "ko": "64점<sprite=\"Point\" name=\"Gold\">을 지불하여 모든 적에게 {Value1} 스택의 |중독|을 부여합니다.",
+        "zh-Hans": "支付64点<sprite=\"Point\" name=\"Gold\">对所有敌人施加 {Value1} 层|中毒|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTokenCard3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to play this card. An upgraded {SelfName} is removed from combat and the deck after being played.\nWhile {SelfName} is in hand, at the end of each of {PlayerName}'s turns, lose 50 <sprite=\"Point\" name=\"Gold\">.\nWhen {SelfName} enters your hand, {PlayerName} gains one stack of |VIP|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費してこのカードを使用する。アップグレードされた{SelfName}は使用後、戦闘とデッキから取り除かれる。\n{SelfName}が手札にある時、{PlayerName}の各ターン終了時、50点<sprite=\"Point\" name=\"Gold\">を失う。\n{SelfName}が手札に入った時、{PlayerName}は1層の|VIP|を得る。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 이 카드를 사용합니다. 강화된 {SelfName}는 사용 후 전투와 덱에서 제거됩니다.\n{SelfName}가 손에 있을 때, {PlayerName}의 각 턴이 끝날 때 50점<sprite=\"Point\" name=\"Gold\">을 잃습니다.\n{SelfName}가 손에 들어올 때, {PlayerName}는 |VIP| 1스택을 얻습니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">打出此卡,升级后的{SelfName}打出后移出战斗和牌库。\n{SelfName}在手中时，{PlayerName}的每个回合结束时，失去50点<sprite=\"Point\" name=\"Gold\">。\n{SelfName}进入手中时，{PlayerName}获得一层|VIP|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費してこのカードを使用する。アップグレードされた {SelfName} は使用後、戦闘とデッキから取り除かれる。\n{SelfName} が手札にある時、 {PlayerName} の各ターン終了時、50点<sprite=\"Point\" name=\"Gold\">を失う。\n{SelfName} が手札に入った時、 {PlayerName} は1層の|VIP|を得る。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 이 카드를 사용합니다. 강화된 {SelfName} 는 사용 후 전투와 덱에서 제거됩니다.\n{SelfName} 가 손에 있을 때, {PlayerName} 의 각 턴이 끝날 때 50점<sprite=\"Point\" name=\"Gold\">을 잃습니다.\n{SelfName} 가 손에 들어올 때, {PlayerName} 는 |VIP| 1스택을 얻습니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">打出此卡,升级后的 {SelfName} 打出后移出战斗和牌库。\n{SelfName} 在手中时， {PlayerName} 的每个回合结束时，失去50点<sprite=\"Point\" name=\"Gold\">。\n{SelfName} 进入手中时， {PlayerName} 获得一层|VIP|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1011",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Market Access- Uncommon",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "市場アクセス：アンコモン",
+        "ko": "시장 진입- 고급"
+      },
+      "authorText": {
+        "ja": "市場アクセス：レア",
+        "ko": "시장 진입- 레어"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBasicAbility",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}点の|火力|を購入する。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}점의 |화력|을 구매합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">购买{Value1}点|火力|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 点の|火力|を購入する。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 점의 |화력|을 구매합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> 购买 {Value1} 点|火力|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDuShen",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When this enemy deals damage to {PlayerName}, they gain |Bounty| based on damage dealt.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この敵が{PlayerName}にダメージを与えた時、実際のダメージに基づいた|賞金|を得る。",
+        "ko": "이 적이 {PlayerName}에게 피해를 줄 시, 실제 피해에 기반한 |현상금|을 얻습니다.",
+        "zh-Hans": "该敌人对{PlayerName}造成伤害时获得基于实际造成伤害值的|赏金|。"
+      },
+      "authorText": {
+        "ja": "この敵が {PlayerName} にダメージを与えた時、実際のダメージに基づいた|賞金|を得る。",
+        "ko": "이 적이 {PlayerName} 에게 피해를 줄 시, 실제 피해에 기반한 |현상금|을 얻습니다.",
+        "zh-Hans": "该敌人对 {PlayerName} 造成伤害时获得基于实际造成伤害值的|赏金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTokenCard2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to play this card. After {SelfName} is played, it is removed from combat and the deck.\nIf the total number of {SelfName} in your hand, draw pile, and discard pile reaches five during combat, you lose the game.\nCurrently {NightmareCount} copies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費してこのカードを使用する。{SelfName}は使用後、戦闘とデッキから取り除かれる。\n戦闘中に手札、山札、捨て札にある{SelfName}が5枚に達すると、ゲームオーバーになる。\n現在{NightmareCount}枚。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 이 카드를 사용합니다. {SelfName}는 사용 후 전투와 덱에서 제거됩니다.\n전투 중 손패, 뽑을 카드 더미, 버린 카드 더미에 있는 {SelfName}가 5장에 도달하면 게임에서 패배합니다.\n현재 {NightmareCount}장.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">打出此卡，{SelfName}打出后移出战斗和牌库。\n战斗中如果手牌，抽牌堆和弃牌堆内拥有的{SelfName}达到五张，则游戏失败。\n现有 {NightmareCount} 张。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費してこのカードを使用する。 {SelfName} は使用後、戦闘とデッキから取り除かれる。\n戦闘中に手札、山札、捨て札にある {SelfName} が5枚に達すると、ゲームオーバーになる。\n現在 {NightmareCount} 枚。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 이 카드를 사용합니다. {SelfName} 는 사용 후 전투와 덱에서 제거됩니다.\n전투 중 손패, 뽑기 더미, 버림 더미에 있는 {SelfName} 가 5장에 도달하면 게임에서 패배합니다.\n현재 {NightmareCount} 장.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">打出此卡， {SelfName} 打出后移出战斗和牌库。\n战斗中如果手牌，抽牌堆和弃牌堆内拥有的 {SelfName} 达到五张，则游戏失败。\n现有 {NightmareCount} 张。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardGeneration",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to store it as |Principal| until the end of combat.\nAt the end of each of {PlayerName}'s next {Value1} turns, for every 100 stacks of |Principal|, add one |Interest| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、それを|元金|として戦闘終了まで保管する。\nその後の{Value1}回の{PlayerName}のターン終了時、|元金|100層ごとに1枚の|利息|を捨て札に加える。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여, 이를 |원금|으로 전투가 끝날 때까지 저장합니다.\n이후 {Value1}번의 {PlayerName}턴이 끝날 때마다, |원금| 100스택당 |이자| 1장을 버린 카드 더미에 추가합니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，将其作为|本金|储存到战斗结束。\n在之后的{Value1}个{PlayerName}的回合结束时，每拥有100层|本金|就将一张|利息|加入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、それを|元金|として戦闘終了まで保管する。\nその後の {Value1} 回の {PlayerName} のターン終了時、|元金|100層ごとに1枚の|利息|を捨て札に加える。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여, 이를 |원금|으로 전투가 끝날 때까지 저장합니다.\n이후 {Value1} 번의 {PlayerName} 턴이 끝날 때마다, |원금| 100스택당 |이자| 1장을 버림 더미에 추가합니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，将其作为|本金|储存到战斗结束。\n在之后的 {Value1} 个 {PlayerName} 的回合结束时，每拥有100层|本金|就将一张|利息|加入弃牌区。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHedgeFund",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During combat, whenever {PlayerName} pays <sprite=\"Point\" name=\"Gold\"> to play a card, gain an equal amount of |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘中、{PlayerName}が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用するたび、等額の|ブロック|を得る。",
+        "ko": "전투 중, {PlayerName}이 <sprite=\"Point\" name=\"Gold\">을 지불하여 카드를 사용할 때마다 동일한 금액의 |방어|를 얻습니다.",
+        "zh-Hans": "战斗中，每当{PlayerName}支付<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得等额的|格挡|。"
+      },
+      "authorText": {
+        "ja": "戦闘中、 {PlayerName} が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用するたび、等額の|ブロック|を得る。",
+        "ko": "전투 중, {PlayerName} 이 <sprite=\"Point\" name=\"Gold\">을 지불하여 카드를 사용할 때마다 동일한 금액의 |방어|를 얻습니다.",
+        "zh-Hans": "战斗中，每当 {PlayerName} 支付<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得等额的|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate3",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Gain {Value2} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}{Value2}層の|グレイズ|を得る。",
+        "ko": "{FriendA}{Value2}스택의 |그레이즈|를 얻습니다.",
+        "zh-Hans": "{FriendA}获得{Value2}层|闪避|。"
+      },
+      "authorText": {
+        "ja": "{FriendA}{Value2} 層の|グレイズ|を得る。",
+        "ko": "{FriendA}{Value2} 스택의 |그레이즈|를 얻습니다.",
+        "zh-Hans": "{FriendA} 获得 {Value2} 层|闪避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBenJin",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of combat, {PlayerName} gains <sprite=\"Point\" name=\"Gold\"> equal to stacks.\nThis effect triggers before |Debt| settlement.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘終了時、{PlayerName}は層数に応じた<sprite=\"Point\" name=\"Gold\">を得る。\nこの効果は|借金|の精算前に発動する。",
+        "ko": "전투 종료 시, {PlayerName}가 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n이 효과는 |부채| 정산 전에 발동됩니다.",
+        "zh-Hans": "战斗结束时，{PlayerName}获得对应层数的<sprite=\"Point\" name=\"Gold\">。\n这个效果会在|债务|结算之前触发。"
+      },
+      "authorText": {
+        "ja": "戦闘終了時、 {PlayerName} は層数に応じた<sprite=\"Point\" name=\"Gold\">を得る。\nこの効果は|借金|の精算前に発動する。",
+        "ko": "전투 종료 시, {PlayerName} 가 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n이 효과는 |부채| 정산 전에 발동됩니다.",
+        "zh-Hans": "战斗结束时， {PlayerName} 获得对应层数的<sprite=\"Point\" name=\"Gold\">。\n这个效果会在|债务|结算之前触发。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataGainExhibit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to pre-order a random exhibit, which will arrive after this combat ends.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、ランダムな展示物を1つ予約する。この戦闘終了後に届く。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 무작위 전시품 1개를 예약하면, 이번 전투 종료 후 도착합니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\"> 预订一件随机展品，会在本场战斗结束后到货。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、ランダムな展示物を1つ予約する。この戦闘終了後に届く。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 무작위 전시품 1개를 예약하면, 이번 전투 종료 후 도착합니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\"> 预订一件随机展品，会在本场战斗结束后到货。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBlockB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Block}|ブロック|を得る。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Block}의 |방어|를 얻습니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">获得{Block}|格挡|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Block}|ブロック|を得る。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Block} 의 |방어|를 얻습니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">获得 {Block} |格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1012",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Market Access- Common",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "시장 진입- 일반"
+      },
+      "authorText": {
+        "ko": "시장 진입- 커먼"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBlackBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all |Bounty| from an enemy. {PlayerName} gains |Principal| equal to that enemy's |Bounty| stacks.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵1体のすべての|賞金|を除去する。{PlayerName}はその敵の|賞金|の層数に相当する|元金|を得る。",
+        "ko": "적 하나의 모든 |현상금|을 제거합니다. {PlayerName}은 해당 적의 |현상금| 스택 수에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "移除一个敌人身上的所有|赏金|。{PlayerName}获得相当于该敌人|赏金|层数的|本金|。"
+      },
+      "authorText": {
+        "ja": "敵1体のすべての|賞金|を除去する。 {PlayerName} はその敵の|賞金|の層数に相当する|元金|を得る。",
+        "ko": "적 하나의 모든 |현상금|을 제거합니다. {PlayerName} 은 해당 적의 |현상금| 스택 수에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "移除一个敌人身上的所有|赏金|。 {PlayerName} 获得相当于该敌人|赏金|层数的|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}At the start of {PlayerName}'s turn, lose 1 Firepower and gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{PlayerName}の各ターン開始時、火力を1点失い、{Value1}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendP}{PlayerName}의 매 턴 시작 시, 화력 1점을 잃고 {Value1}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendP}每个{PlayerName}的回合开始时，失去一点火力，获得{Value1}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{PlayerName} の各ターン開始時、火力を1点失い、 {Value1} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendP}{PlayerName} 의 매 턴 시작 시, 화력 1점을 잃고 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendP} 每个 {PlayerName} 的回合开始时，失去一点火力，获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataNeiMu",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of {PlayerName}'s turn, |Scry| some cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|占術|でカードを見る。",
+        "ko": "{PlayerName}의 턴 시작 시, |예지|로 카드를 봅니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，|占卜|一些牌。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} のターン開始時、|占術|でカードを見る。",
+        "ko": "{PlayerName} 의 턴 시작 시, |예지|로 카드를 봅니다.",
+        "zh-Hans": "{PlayerName} 的回合开始时，|占卜|一些牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZhaiQuan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Immediately gain {Value1} <sprite=\"Point\" name=\"Gold\"> and |Debt|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "即座に{Value1}点<sprite=\"Point\" name=\"Gold\">と|借金|を得る。",
+        "ko": "즉시 {Value1}점<sprite=\"Point\" name=\"Gold\">과 |부채|를 얻습니다.",
+        "zh-Hans": "立即获得{Value1}点<sprite=\"Point\" name=\"Gold\">和|债务|。"
+      },
+      "authorText": {
+        "ja": "即座に {Value1} 点<sprite=\"Point\" name=\"Gold\">と|借金|を得る。",
+        "ko": "즉시 {Value1} 점<sprite=\"Point\" name=\"Gold\">과 |부채|를 얻습니다.",
+        "zh-Hans": "立即获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">和|债务|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBlockAndBarrier",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to purchase {Block} |Block| and {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Block}|ブロック|と{Shield}|バリア|を購入する。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Block}의 |방어|와 {Shield}의 |보호막|을 구매합니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\"> 购买{Block}|格挡|和{Shield}|护盾|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Block}|ブロック|と {Shield}|バリア|を購入する。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Block} 의 |방어|와 {Shield} 의 |보호막|을 구매합니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\"> 购买 {Block}|格挡|和 {Shield}|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTurnGainSpiritSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of {PlayerName}'s turn, gain {Level} {Mana}. Each Mana gained costs 3 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Level}点の{Mana}を得る。得た{Mana}1点につき3<sprite=\"Point\" name=\"Gold\">を消費する。",
+        "ko": "{PlayerName}의 턴 시작 시, {Level}의 {Mana}를 얻습니다. 얻은 {Mana} 1개당 3 <sprite=\"Point\" name=\"Gold\">를 소모합니다.",
+        "zh-Hans": "在{PlayerName}的回合开始时，获得{Level}点{Mana}，每个获得的{Mana}花费3点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} のターン開始時、 {Level} 点の {Mana} を得る。得た {Mana}1点につき3<sprite=\"Point\" name=\"Gold\">を消費する。",
+        "ko": "{PlayerName} 의 턴 시작 시, {Level} 의 {Mana} 를 얻습니다. 얻은 {Mana} 1개당 3 <sprite=\"Point\" name=\"Gold\">를 소모합니다.",
+        "zh-Hans": "在 {PlayerName} 的回合开始时, 获得 {Level} 点 {Mana},每个获得的 {Mana} 花费3点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataGraze",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 18 <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} |Graze| and {Value2} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "18点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}層の|グレイズ|と{Value2}層の|加護|を購入する。",
+        "ko": "18점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}스택의 |그레이즈|와 {Value2}스택의 |부적|을 구매합니다.",
+        "zh-Hans": "支付18点<sprite=\"Point\" name=\"Gold\">购买{Value1}层|闪避|和{Value2}层|护身符|。"
+      },
+      "authorText": {
+        "ja": "18点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 層の|グレイズ|と {Value2} 層の|加護|を購入する。",
+        "ko": "18점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 스택의 |그레이즈|와 {Value2} 스택의 |부적|을 구매합니다.",
+        "zh-Hans": "支付18点<sprite=\"Point\" name=\"Gold\">购买 {Value1} 层|闪避|和 {Value2} 层|护身符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTongZhang2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing Attack, gain {Level} |Firepower|. After playing Defense, gain {Level} |Spirit|. After playing Skill, all enemies gain {Count} |Bounty|.\nWhen playing any card, lose 5 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードを使用後、{Level}点の|火力|を得る。防御カードを使用後、{Level}点の|霊力|を得る。スキルカードを使用後、全ての敵が{Count}点の|賞金|を得る。\nいずれのカードを使用しても5<sprite=\"Point\" name=\"Gold\">を失う。",
+        "zh-Hans": "打出攻击牌后获得{Level}点|火力|，打出防御牌后获得{Level}点|灵力|，打出技能牌后所有敌人获得{Count}点|赏金|。\n任何卡牌打出时都会失去5点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "攻撃カードを使用後、 {Level} 点の|火力|を得る。防御カードを使用後、 {Level} 点の|霊力|を得る。スキルカードを使用後、全ての敵が {Count} 点の|賞金|を得る。\nいずれのカードを使用しても5<sprite=\"Point\" name=\"Gold\">を失う。",
+        "zh-Hans": "打出攻击牌后获得 {Level} 点|火力|，打出防御牌后获得 {Level} 点|灵力|，打出技能牌后所有敌人获得 {Count} 点|赏金|。\n任何卡牌打出时都会失去5点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTransferPayment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard all cards in hand, draw {Value1} cards and gain {Value1} {Mana}.\nFor every 50 <sprite=\"Point\" name=\"Gold\"> {PlayerName} has, draw one fewer card and gain one less {Mana} (up to 4 reduction each).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札をすべて捨て、{Value1}枚のカードを引き、{Value1}点の{Mana}を得る。\n{PlayerName}が50点<sprite=\"Point\" name=\"Gold\">持つごとに、引く枚数が1枚減り、得る{Mana}が1点減る（ドローとマナはそれぞれ最大4まで減少）。",
+        "ko": "손패를 모두 버리고, {Value1}장의 카드를 뽑으며 {Value1}점의 {Mana}를 얻습니다.\n{PlayerName}이 50점<sprite=\"Point\" name=\"Gold\">을 가질 때마다 카드를 1장 덜 뽑고, 얻는 {Mana}가 1점 줄어듭니다 (뽑기와 마나 각각 최대 4까지 감소).",
+        "zh-Hans": "弃掉所有的手牌，抽{Value1}张牌并获得{Value1}点{Mana}。\n{PlayerName}每拥有50点<sprite=\"Point\" name=\"Gold\">，少抽一张牌，获得的{Mana}减少一点（抽牌和法力最多减少4）。"
+      },
+      "authorText": {
+        "ja": "手札をすべて捨て、 {Value1} 枚のカードを引き、 {Value1} 点の {Mana} を得る。\n{PlayerName} が50点<sprite=\"Point\" name=\"Gold\">持つごとに、引く枚数が1枚減り、得る {Mana} が1点減る（ドローとマナはそれぞれ最大4まで減少）。",
+        "ko": "손패를 모두 버리고, {Value1} 장의 카드를 뽑으며 {Value1} 점의 {Mana} 를 얻습니다.\n{PlayerName} 이 50점<sprite=\"Point\" name=\"Gold\">을 가질 때마다 카드를 1장 덜 뽑고, 얻는 {Mana} 가 1점 줄어듭니다 (뽑기와 마나 각각 최대 4까지 감소).",
+        "zh-Hans": "弃掉所有的手牌，抽 {Value1} 张牌并获得 {Value1} 点 {Mana} 。\n{PlayerName} 每拥有50点<sprite=\"Point\" name=\"Gold\">，少抽一张牌，获得的 {Mana} 减少一点（抽牌和法力最多减少4）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHuiKou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For {PlayerName}'s next {Value1} cards that require <sprite=\"Point\" name=\"Gold\"> to play, gain |Principal| equal to 70% of the amount paid.\n|Debut|: Gain {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の次の{Value1}枚の<sprite=\"Point\" name=\"Gold\">を消費するカードを使用した後、支払った金額の70%の|元金|を得る。\n|初見|：{Value2}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{PlayerName}의 다음 {Value1}장의 <sprite=\"Point\" name=\"Gold\">을 지불해야 하는 카드를 사용한 후, 지불한 금액의 70%에 해당하는 |원금|을 얻습니다.\n|선보임|: {Value2}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{PlayerName}的下{Value1}张需要支付<sprite=\"Point\" name=\"Gold\">的卡牌打出后，获得支付金额70%的|本金|。\n|初见|：获得{Value2}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} の次の {Value1} 枚の<sprite=\"Point\" name=\"Gold\">を消費するカードを使用した後、支払った金額の70%の|元金|を得る。\n|初見|: {Value2} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{PlayerName} 의 다음 {Value1} 장의 <sprite=\"Point\" name=\"Gold\">을 지불해야 하는 카드를 사용한 후, 지불한 금액의 70%에 해당하는 |원금|을 얻습니다.\n|선보임|: {Value2} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{PlayerName} 的下 {Value1} 张需要支付<sprite=\"Point\" name=\"Gold\">的卡牌打出后，获得支付金额70%的|本金|。\n|初见|: 获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataPMJJ1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "All enemies' |Bounty| doubles, but resets at start of {PlayerName}'s next turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵の|賞金|が倍になるが、{PlayerName}の次のターン開始時にゼロになる。",
+        "ko": "모든 적의 |현상금|이 두 배가 되지만, {PlayerName}의 다음 턴 시작 시 0이 됩니다.",
+        "zh-Hans": "所有敌人的|赏金|翻倍，但{PlayerName}的下个回合开始时归零。"
+      },
+      "authorText": {
+        "ja": "全ての敵の|賞金|が倍になるが、 {PlayerName} の次のターン開始時にゼロになる。",
+        "ko": "모든 적의 |현상금|이 두 배가 되지만, {PlayerName} 의 다음 턴 시작 시 0이 됩니다.",
+        "zh-Hans": "所有敌人的|赏金|翻倍，但 {PlayerName} 的下个回合开始时归零。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTakane",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Forest Sign",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "삼부"
+      },
+      "authorText": {
+        "ko": "삼 부"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCustomAction",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} loses {Value1} <sprite=\"Point\" name=\"Gold\">, {Value2} HP, {Value4} max HP, and all |Debt|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は{Value1}点<sprite=\"Point\" name=\"Gold\">、{Value2}点のライフ、{Value4}点の最大ライフ、すべての|借金|を失う。",
+        "ko": "{PlayerName}은 {Value1}점<sprite=\"Point\" name=\"Gold\">, {Value2}점 체력, {Value4}점 최대 체력, 그리고 모든 |부채|를 잃습니다.",
+        "zh-Hans": "{PlayerName}失去{Value1}点<sprite=\"Point\" name=\"Gold\">、{Value2}点生命、{Value4}点最大生命值和全部的|债务|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} は {Value1} 点<sprite=\"Point\" name=\"Gold\">、 {Value2} 点のライフ、 {Value4} 点の最大ライフ、すべての|借金|を失う。",
+        "ko": "{PlayerName} 은 {Value1} 점<sprite=\"Point\" name=\"Gold\">, {Value2} 점 체력, {Value4} 점 최대 체력, 그리고 모든 |부채|를 잃습니다.",
+        "zh-Hans": "{PlayerName} 失去 {Value1} 点<sprite=\"Point\" name=\"Gold\">、 {Value2} 点生命值、 {Value4} 点最大生命值和全部的|债务|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate3",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Gain {Value2} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}{Value2}層の|グレイズ|を得る。",
+        "ko": "{FriendA}{Value2}스택의 |그레이즈|를 얻습니다.",
+        "zh-Hans": "{FriendA}获得{Value2}层|闪避|。"
+      },
+      "authorText": {
+        "ja": "{FriendA}{Value2} 層の|グレイズ|を得る。",
+        "ko": "{FriendA}{Value2} 스택의 |그레이즈|를 얻습니다.",
+        "zh-Hans": "{FriendA} 获得 {Value2} 层|闪避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataQuantitativeEasing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 60 <sprite=\"Point\" name=\"Gold\"> to reset {PlayerName}'s current |Debt| stacks to {Value2}% of their original value.\nExile all |Debt Default|s and |Non-Performing Asset|s in {PlayerName}'s hand, draw pile, and discard pile. For each card exiled, gain {Value1} <sprite=\"Point\" name=\"Gold\"> and draw a card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "60点<sprite=\"Point\" name=\"Gold\">を消費し、{PlayerName}の現在の|借金|の層数を元の{Value2}%にリセットする。\n{PlayerName}の手札、山札、捨て札にあるすべての|債務不履行|と|不良資産|を廃棄する。1枚廃棄するごとに{Value1}点<sprite=\"Point\" name=\"Gold\">を得て、1枚引く。",
+        "ko": "60점<sprite=\"Point\" name=\"Gold\">을 지불하여, {PlayerName}의 현재 |부채| 스택 수를 원래의 {Value2}%로 재설정합니다.\n{PlayerName}의 손패, 뽑을 카드 더미, 버린 카드 더미에 있는 모든 |채무 불이행|과 |부실 자산|을 소멸시킵니다. 1장 소멸시킬 때마다 {Value1}점<sprite=\"Point\" name=\"Gold\">을 얻고 카드를 1장 뽑습니다.",
+        "zh-Hans": "支付60点<sprite=\"Point\" name=\"Gold\">，将{PlayerName}当前的|债务|层数重置为原来的{Value2}%。\n放逐{PlayerName}手牌、抽牌堆和弃牌堆内所有的|债务违约|和|不良资产|，每放逐一张，获得{Value1}点<sprite=\"Point\" name=\"Gold\">并抽一张牌。"
+      },
+      "authorText": {
+        "ja": "60点<sprite=\"Point\" name=\"Gold\">を消費し、 {PlayerName} の現在の|借金|の層数を元の {Value2}%にリセットする。\n{PlayerName} の手札、山札、捨て札にあるすべての|債務不履行|と|不良資産|を廃棄する。1枚廃棄するごとに {Value1} 点<sprite=\"Point\" name=\"Gold\">を得て、1枚引く。",
+        "ko": "60점<sprite=\"Point\" name=\"Gold\">을 지불하여, {PlayerName} 의 현재 |부채| 스택 수를 원래의 {Value2}%로 재설정합니다.\n{PlayerName} 의 손패, 뽑기 더미, 버림 더미에 있는 모든 |채무 불이행|과 |부실 자산|을 소멸시킵니다. 1장 소멸시킬 때마다 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻고 카드를 1장 뽑습니다.",
+        "zh-Hans": "支付60点<sprite=\"Point\" name=\"Gold\">，将 {PlayerName} 当前的|债务|层数重置为原来的 {Value2}%\n放逐 {PlayerName} 手牌中、抽牌堆和弃牌堆内所有的|债务违约|和|不良资产|，每放逐一张，获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">并抽一张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBenJin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of combat, {PlayerName} gains {Level} <sprite=\"Point\" name=\"Gold\">.\nThis effect triggers before |Debt| settlement.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘終了時、{PlayerName}は{Level}<sprite=\"Point\" name=\"Gold\">を得る。\nこの効果は|借金|の精算前に発動する。",
+        "ko": "전투 종료 시, {PlayerName}가 {Level} <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n이 효과는 |부채| 정산 전에 발동됩니다.",
+        "zh-Hans": "战斗结束时，{PlayerName}获得{Level}点<sprite=\"Point\" name=\"Gold\">。\n这个效果会在|债务|结算之前触发。"
+      },
+      "authorText": {
+        "ja": "戦闘終了時、 {PlayerName} は {Level}<sprite=\"Point\" name=\"Gold\">を得る。\nこの効果は|借金|の精算前に発動する。",
+        "ko": "전투 종료 시, {PlayerName} 가 {Level} <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n이 효과는 |부채| 정산 전에 발동됩니다.",
+        "zh-Hans": "战斗结束时， {PlayerName} 获得 {Level} 点<sprite=\"Point\" name=\"Gold\">。\n这个效果会在|债务|结算之前触发。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1012",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of each turn, add one random common card to draw pile with |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、ランダムなコモンカードを1枚山札に加える。それは|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 무작위 일반 카드를 1장 뽑을 카드 더미에 섞어 넣습니다. 그 카드는 |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时，将一张随机的普通牌洗入抽牌堆，它具有|放逐|。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、完全にランダムなコモンカードを1枚山札に加える。|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 커먼 카드를 1장 뽑을 카드 더미에 넣습니다. |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时将一张完全随机的普通卡加入抽牌区，自带|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardGeneration2",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to choose and purchase one card from the |Card Trade| pool into your deck, with an additional |Card Trade-Rare| option added.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、|カード取引|関連カードから1枚を選んでデッキに購入し、追加で|カード取引-レア|を1枚オプションに加える。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여, |카드 거래| 관련 카드 중 한 장을 선택하여 덱에 구매하며, 추가로 |카드 거래-레어| 1장을 선택지에 추가합니다.\n|소모품【 {DeckCounter} 】|",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，从|卡牌交易|相关卡牌中选择一张购买至牌库，额外添加一张|卡牌交易-稀有|作为选项。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、|カード取引|関連カードから1枚を選んでデッキに購入し、追加で|カード取引-レア|を1枚オプションに加える。\n|消耗品【 {DeckCounter} 】|",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여, |카드 거래| 관련 카드 중 한 장을 선택하여 덱에 구매하며, 추가로 |카드 거래-레어| 1장을 선택지에 추가합니다.\n|소모품【 {DeckCounter} 】|",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，从|卡牌交易|相关卡牌中选择一张购买至牌库，额外添加一张|卡牌交易-稀有|作为选项。\n|消耗品【 {DeckCounter} 】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataAttackW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Damage}ダメージを与える。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Damage}의 피해를 줍니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">造成{Damage}伤害。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Damage} ダメージを与える。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Damage} 의 피해를 줍니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">造成 {Damage} 伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHayekHand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For this combat, when a card is played, add a random card of the same type to your hand. They have |Exile| and |Ethereal|. Triggers once immediately.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이번 전투 중, 카드를 사용할 때마다 같은 유형의 무작위 카드 1장을 손으로 가져옵니다. 해당 카드에는 |소멸|과 |휘발성|이 붙습니다. 즉시 1회 발동합니다.",
+        "zh-Hans": "本场战斗中，打出卡牌时将一张随机的相同类型的卡牌加入手中。它们具有|放逐|、|虚无|。立即生效一次。"
+      },
+      "authorText": {
+        "ko": "이번 전투 중, 카드를 사용할 때 같은 유형의 무작위 카드 1장을 손에 추가합니다. 이 카드들은 |소멸|과 |휘발성|을 가집니다. 즉시 1회 발동됩니다.",
+        "zh-Hans": "本场战斗中，打出卡牌时将一张随机的相同类型的卡牌加入手中 。它们具有|放逐|、|虚无|。立即生效一次"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZuoJv",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 64 <sprite=\"Point\" name=\"Gold\"> to apply {Value1} stacks of |Poison| and {Value2} stacks of |Lock On| to all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "64点<sprite=\"Point\" name=\"Gold\">を消費し、すべての敵に{Value1}層の|毒|と{Value2}層の|ロックオン|を付与する。",
+        "ko": "64점<sprite=\"Point\" name=\"Gold\">을 지불하여 모든 적에게 {Value1}스택의 |중독|과 {Value2}스택의 |록온|을 부여합니다.",
+        "zh-Hans": "支付64点<sprite=\"Point\" name=\"Gold\">对所有敌人施加{Value1}层|中毒|和{Value2}层|锁定|。"
+      },
+      "authorText": {
+        "ja": "64点<sprite=\"Point\" name=\"Gold\">を消費し、すべての敵に {Value1} 層の|毒|と {Value2} 層の|ロックオン|を付与する。",
+        "ko": "64점<sprite=\"Point\" name=\"Gold\">을 지불하여 모든 적에게 {Value1} 스택의 |중독|과 {Value2} 스택의 |록온|을 부여합니다.",
+        "zh-Hans": "支付64点<sprite=\"Point\" name=\"Gold\">对所有敌人施加 {Value1} 层|中毒|和 {Value2} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}At the end of {PlayerName}'s turn, gain {Value1} HP.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{PlayerName}の各ターン終了時、ライフを{Value1}回復する。",
+        "ko": "{FriendP}{PlayerName}의 매 턴 종료 시, 체력을 {Value1}회복합니다.",
+        "zh-Hans": "{FriendP}每个{PlayerName}的回合结束时，恢复{Value1}点生命。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{PlayerName} の各ターン終了時、 {Value1} 点のライフを得る。",
+        "ko": "{FriendP}{PlayerName} 의 매 턴 종료 시, {Value1} 점의 체력을 얻습니다.",
+        "zh-Hans": "{FriendP} 每个 {PlayerName} 的回合结束时，获得 {Value1} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTurnGainSpiritSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of {PlayerName}'s turn, gain some Mana. Each Mana costs 3 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、マナを得る。得たマナ1点につき3<sprite=\"Point\" name=\"Gold\">を消費する。",
+        "ko": "{PlayerName}의 턴 시작 시, 마나를 얻습니다. 얻은 마나 1개당 3 <sprite=\"Point\" name=\"Gold\">를 소모합니다.",
+        "zh-Hans": "在{PlayerName}的回合开始时，获得一些法力，每个获得的法力花费3点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} のターン開始時、マナを得る。得たマナ1点につき3<sprite=\"Point\" name=\"Gold\">を消費する。",
+        "ko": "{PlayerName} 의 턴 시작 시, 마나를 얻습니다. 얻은 마나 1개당 3 <sprite=\"Point\" name=\"Gold\">를 소모합니다.",
+        "zh-Hans": "在 {PlayerName} 的回合开始时, 获得 一些法力值,每个获得的法力花费3点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardBuy3",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Card Trade-Rare",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드 거래-희귀"
+      },
+      "authorText": {
+        "ko": "카드 거래-레어"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBonusOnUpgrade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If the enemy's current HP is below {Value1}, they are immediately |Expel|ed; otherwise, deal {Damage} damage.\nWhen |Expel|ed, gain {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵の現在のライフが{Value1}未満の場合、直接|退治|される。そうでなければ、{Damage}ダメージを与える。\n|退治|した時、{Value2}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "적의 현재 체력이 {Value1} 미만이면 즉시 |퇴치|되며, 그렇지 않으면 {Damage}의 피해를 줍니다.\n|퇴치| 시 {Value2}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "如果敌人的当前生命低于{Value1}则会被直接|退治|，否则造成{Damage}伤害。\n|退治|时，获得{Value2}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "敵の現在のライフが {Value1} 未満の場合、直接|退治|される。そうでなければ、 {Damage} ダメージを与える。\n|退治|した時、 {Value2} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "적의 현재 체력이 {Value1} 미만이면 즉시 |퇴치|되며, 그렇지 않으면 {Damage} 의 피해를 줍니다.\n|퇴치| 시 {Value2} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "如果敌人的当前生命值低于 {Value1} 则会被直接|退治|，否则造成 {Damage} 伤害。\n|退治|时，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChouYan",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName} takes no HP loss before next turn, gain HP.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始前までに{PlayerName}がライフを失わなかった場合、ライフを回復する。",
+        "ko": "다음 턴 시작 전까지 {PlayerName}가 체력을 잃지 않았을 경우, 체력을 회복합니다.",
+        "zh-Hans": "如果{PlayerName}在下一个回合开始前没有损失任何生命，恢复生命。"
+      },
+      "authorText": {
+        "ja": "次のターン開始前までに {PlayerName} がライフを失わなかった場合、ライフを得る。",
+        "ko": "다음 턴 시작 전까지 {PlayerName} 가 체력을 잃지 않았을 경우, 체력을 얻습니다.",
+        "zh-Hans": "如果 {PlayerName} 在下一个回合开始前没有损失任何生命值，获得生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHedgeFund",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "During combat, whenever {PlayerName} pays <sprite=\"Point\" name=\"Gold\"> to play a card, gain an equal amount of |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘中、{PlayerName}が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用するたび、等額の|バリア|を得る。",
+        "ko": "전투 중, {PlayerName}이 <sprite=\"Point\" name=\"Gold\">을 지불하여 카드를 사용할 때마다 동일한 금액의 |보호막|을 얻습니다.",
+        "zh-Hans": "战斗中，每当{PlayerName}支付<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得等额的|护盾|。"
+      },
+      "authorText": {
+        "ja": "戦闘中、 {PlayerName} が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用するたび、等額の|バリア|を得る。",
+        "ko": "전투 중, {PlayerName} 이 <sprite=\"Point\" name=\"Gold\">을 지불하여 카드를 사용할 때마다 동일한 금액의 |보호막|을 얻습니다.",
+        "zh-Hans": "战斗中，每当 {PlayerName} 支付<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得等额的|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}There is a {Value3}% chance to double a portion of {PlayerName}'s <sprite=\"Point\" name=\"Gold\">; otherwise, lose the same amount of <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}{Value3}%の確率で{PlayerName}の一部の<sprite=\"Point\" name=\"Gold\">を倍にする。そうでなければ、同じ量の<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "{FriendU}{Value3}% 확률로 {PlayerName}의 일부 <sprite=\"Point\" name=\"Gold\">을 두 배로 만들고, 그렇지 않으면 동일한 <sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "{FriendU}以{Value3}%的概率将{PlayerName}的部分<sprite=\"Point\" name=\"Gold\">翻倍，否则失去相同的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{FriendU}{Value3}%の確率で {PlayerName} の一部の<sprite=\"Point\" name=\"Gold\">を倍にする。そうでなければ、同じ量の<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "{FriendU}{Value3}% 확률로 {PlayerName} 의 일부 <sprite=\"Point\" name=\"Gold\">을 두 배로 만들고, 그렇지 않으면 동일한 <sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "{FriendU} 以 {Value3}%的概率将 {PlayerName} 的部分<sprite=\"Point\" name=\"Gold\">翻倍，否则失去相同的<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBuy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose an enemy with no more than 300 current HP to instantly eliminate. Lose <sprite=\"Point\" name=\"Gold\"> equal to that enemy's current HP.\nIf {PlayerName} does not have enough gold, gain |Debt| equal to that enemy's current HP instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "現在のライフが300以下の敵を1体選び、即座に倒す。その敵の現在のライフに相当する<sprite=\"Point\" name=\"Gold\">を失う。\n{PlayerName}の所持金が不足している場合、その敵の現在のライフに相当する|借金|を得る。",
+        "ko": "현재 체력이 300 이하인 적을 선택하여 즉시 처치합니다. 해당 적의 현재 체력에 해당하는 <sprite=\"Point\" name=\"Gold\">을 잃습니다.\n{PlayerName}에게 충분한 금액이 없으면, 해당 적의 현재 체력에 해당하는 |부채|를 얻습니다.",
+        "zh-Hans": "选择一个当前生命不超过300的敌人立即击败。失去相当于该敌人当前生命的<sprite=\"Point\" name=\"Gold\">。\n如果{PlayerName}没有足够的金钱，则获得相当于该敌人当前生命的|债务|。"
+      },
+      "authorText": {
+        "ja": "現在のライフが300以下の敵を1体選び、即座に倒す。その敵の現在のライフに相当する<sprite=\"Point\" name=\"Gold\">を失う。\n{PlayerName} の所持金が不足している場合、その敵の現在のライフに相当する|借金|を得る。",
+        "ko": "현재 체력이 300 이하인 적을 선택하여 즉시 처치합니다. 해당 적의 현재 체력에 해당하는 <sprite=\"Point\" name=\"Gold\">을 잃습니다.\n{PlayerName} 에게 충분한 금액이 없으면, 해당 적의 현재 체력에 해당하는 |부채|를 얻습니다.",
+        "zh-Hans": "选择一个当前生命值不超过300的敌人当场去世。失去相当于该敌人当前生命值的<sprite=\"Point\" name=\"Gold\">。\n如果 {PlayerName} 没有足够的金钱，则获得相当于该敌人当前生命值的|债务|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Before the start of {PlayerName}'s next turn, if {PlayerName} has taken no HP damage, gain {Value2} HP.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}{PlayerName}の次のターン開始前、{PlayerName}がライフを一切失っていない場合、ライフを{Value2}回復する。",
+        "ko": "{FriendA}{PlayerName}의 다음 턴이 시작되기 전, {PlayerName}가 체력 손실이 없으면 체력을 {Value2}회복합니다.",
+        "zh-Hans": "{FriendA}每个{PlayerName}的下一个回合开始前，如果{PlayerName}没有任何生命损失，则恢复{Value2}点生命。"
+      },
+      "authorText": {
+        "ja": "{FriendA}{PlayerName} の次のターン開始前、 {PlayerName} がライフを一切失っていない場合、 {Value2} 点のライフを得る。",
+        "ko": "{FriendA}{PlayerName} 의 다음 턴이 시작되기 전, {PlayerName} 이 체력 손실이 없으면 {Value2} 점의 체력을 얻습니다.",
+        "zh-Hans": "{FriendA} 每个 {PlayerName} 的下一个回合开始前，如果 {PlayerName} 没有任何生命值损失，则获得 {Value2} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardGeneration2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to choose and purchase one card from the |Card Trade| pool into your deck.\n|Consumable [{DeckCounter}]|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、|カード取引|関連カードから1枚を選んでデッキに購入する。\n|消耗品【{DeckCounter}】|",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여, |카드 거래| 관련 카드 중 한 장을 선택하여 덱에 구매합니다.\n|소모품【 {DeckCounter} 】|",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，从|卡牌交易|相关卡牌中选择一张购买至牌库。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、|カード取引|関連カードから1枚を選んでデッキに購入する。\n|消耗品【 {DeckCounter} 】|",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여, |카드 거래| 관련 카드 중 한 장을 선택하여 덱에 구매합니다.\n|소모품【 {DeckCounter} 】|",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，从|卡牌交易|相关卡牌中选择一张购买至牌库。\n|消耗品【 {DeckCounter} 】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataRealEconomy",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "On the xth upgrade:\nGold cost this time: y = x^2 - 2x + 10\nDamage increase this time: y = 5x",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "x回目のアップグレード時：\n今回必要な金額：y = x^2 - 2x + 10\n今回上昇するダメージ：y = 5x",
+        "ko": "x번째 강화 시:\n이번에 필요한 골드: y = x^2 - 2x + 10\n이번에 증가하는 피해: y = 5x",
+        "zh-Hans": "在第 x 次升级时：\n这一次需要花费的金钱：y = x^2 - 2x + 10\n这一次提升的伤害：y = 5x"
+      },
+      "authorText": {
+        "ja": "x回目のアップグレード時:\n今回必要な<sprite=\"Point\" name=\"Gold\">: y = x^2 - 2x + 10\n今回上昇するダメージ:y = 5x",
+        "ko": "x번째 강화 시:\n이번에 필요한 <sprite=\"Point\" name=\"Gold\">: y = x^2 - 2x + 10\n이번에 증가하는 피해: y = 5x",
+        "zh-Hans": "在第x次升级时:\n这一次需要花费的<sprite=\"Point\" name=\"Gold\">: y = x^2 - 2x + 10\n这一次提升的伤害:y = 5x"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardBuy2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Card Trade-Uncommon",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드 거래-고급"
+      },
+      "authorText": {
+        "ko": "카드 거래-언커먼"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataSXF1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of each turn, gain {Count} |Principal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン終了時、{Count}点の|元金|を得る。",
+        "ko": "매 턴 종료 시, {Count}의 |원금|을 얻습니다.",
+        "zh-Hans": "每个回合结束时，获得{Count}点|本金|。"
+      },
+      "authorText": {
+        "ja": "各ターン終了時、 {Count} 点の|元金|を得る。",
+        "ko": "매 턴 종료 시, {Count} 의 |원금|을 얻습니다.",
+        "zh-Hans": "每个回合结束时，获得 {Count} 点|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHayekHand1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During combat, when playing cards, add {Level} same-type cards to hand. They have |Exile|, |Ethereal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "本戦闘中、カードを使用した時、{Level}枚の同じタイプのカードを手札に加える。それらは|廃棄|と|虚無|を持つ。",
+        "ko": "이번 전투 동안, 카드를 사용할 시 {Level}장의 같은 타입 카드를 손에 추가합니다. 그것들은 |소멸|과 |휘발성|을 가집니다.",
+        "zh-Hans": "本场战斗中，打出卡牌时添加{Level}张相同类型的卡牌到手中。它们具有|放逐|、|虚无|。"
+      },
+      "authorText": {
+        "ja": "本戦闘中、カードを使用した時、 {Level} 枚の同じタイプのカードを手札に加える。それらは|廃棄|と|虚無|を持つ。",
+        "ko": "이번 전투 동안, 카드를 사용할 시 {Level} 장의 같은 타입 카드를 손에 추가합니다. 그것들은 |소멸|과 |휘발성|을 가집니다.",
+        "zh-Hans": "本场战斗中，打出卡牌时添加 {Level} 张相同类型的卡牌到手中。它们具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataExhibitA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Tenkyu Chimata| are added to the card pool.\nDividend: {PlayerName} collects {Value1} <sprite=\"Point\" name=\"Gold\"> for each stage advanced.\nMarket Value: Each time {PlayerName} advances a stage, her total <sprite=\"Point\" name=\"Gold\"> changes by one of five rates: +40%, +12%, +2%, -16%, -30%.\nThe probability of each rate is influenced by the total <sprite=\"Point\" name=\"Gold\"> amount, with lower totals resulting in more volatile fluctuations.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|天弓千亦|専用のカードが出現するようになる。\n配当：{PlayerName}はステージを進めるごとに{Value1}<sprite=\"Point\" name=\"Gold\">を獲得する。\n市場価値：{PlayerName}がステージを進めるごとに、<sprite=\"Point\" name=\"Gold\">の総量が次の5種類の変化のいずれか一つで変動する：+40%、+12%、+2%、-16%、-30%。\n変化の確率は<sprite=\"Point\" name=\"Gold\">の総量に影響され、総量が低いほど変動が激しくなる。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |텐큐 치마타|의 전용 카드가 카드 풀에 추가됩니다.\n배당금: {PlayerName}는 스테이지를 진행할 때마다 <sprite=\"Point\" name=\"Gold\">를 {Value1} 획득합니다.\n시장 가치: {PlayerName}가 스테이지를 진행할 때마다 <sprite=\"Point\" name=\"Gold\"> 총량이 다음 5가지 변화 중 하나로 바뀝니다: +40%, +12%, +2%, -16%, -30%.\n변화 확률은 <sprite=\"Point\" name=\"Gold\"> 총량의 영향을 받으며, 총량이 낮을수록 변동이 심해집니다.",
+        "zh-Hans": "提供基础法力{Mana}，|天弓千亦|的专属卡牌会加入牌池。\n股息：{PlayerName}每前进一关就可以收集{Value1}点<sprite=\"Point\" name=\"Gold\">。\n市值：{PlayerName}每前进一关，其<sprite=\"Point\" name=\"Gold\">总数发生以下5种变化中的一种：+40%、+12%、+2%、-16%、-30%。\n市值变化的概率受到<sprite=\"Point\" name=\"Gold\">总数的影响，且总数越低，波动越剧烈。"
+      },
+      "authorText": {
+        "ja": "ベースマナに {Mana} を追加。|天弓千亦|固有のカードがカードプールに追加される。\n配当： {PlayerName} はステージを進めるごとに {Value1}<sprite=\"Point\" name=\"Gold\">を獲得する。\n市場価値： {PlayerName} がステージを進めるごとに、<sprite=\"Point\" name=\"Gold\">の総量が以下の5種類の変化のいずれか一つが起こる：+40%、+12%、+2%、-16%、-30%。\n変化の確率は<sprite=\"Point\" name=\"Gold\">の総量に影響され、総量が低いほど変動が激しくなる。",
+        "ko": "기본 마나에 {Mana} 를 추가합니다. |텐큐 치마타| 고유의 카드가 카드 풀에 추가됩니다.\n배당금: {PlayerName} 는 스테이지를 진행할 때마다 {Value1} <sprite=\"Point\" name=\"Gold\">를 획득합니다.\n시장 가치: {PlayerName} 가 스테이지를 진행할 때마다 <sprite=\"Point\" name=\"Gold\"> 총량이 다음 5가지 변화 중 하나로 바뀝니다: +40%, +12%, +2%, -16%, -30%.\n변화 확률은 <sprite=\"Point\" name=\"Gold\"> 총량의 영향을 받으며, 총량이 낮을수록 변동이 심해집니다.",
+        "zh-Hans": "获得基础法力 {Mana} ， |天弓千亦| 的卡牌已被加入卡池。\n股息： {PlayerName} 每前进一关就可以收集 {Value1} 点<sprite=\"Point\" name=\"Gold\">。\n市值： {PlayerName} 每前进一关，其<sprite=\"Point\" name=\"Gold\">总数发生以下5种变化中的一种：+40%、+12%、+2%、-16%、-30%。\n市值变化的概率受到<sprite=\"Point\" name=\"Gold\">总数的影响，且<sprite=\"Point\" name=\"Gold\">总数越低，波动越剧烈。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChouKa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time a card is played, pay {Value1} <sprite=\"Point\" name=\"Gold\"> to draw a card. Can trigger at most {Value2} times per turn.\nWill not draw cards when funds are insufficient.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを1枚使用するごとに、{Value1}点<sprite=\"Point\" name=\"Gold\">を消費して1枚引く。毎ターン最大{Value2}回まで発動できる。\n資金不足の時は引かない。",
+        "ko": "카드를 1장 사용할 때마다 {Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 카드를 1장 뽑습니다. 매 턴 최대 {Value2}회 발동할 수 있습니다.\n자금이 부족하면 카드를 뽑지 않습니다.",
+        "zh-Hans": "每打出一张牌，支付{Value1}点<sprite=\"Point\" name=\"Gold\">抽一张牌。每个回合可以触发最多{Value2}次。\n资金不足时不会抽牌。"
+      },
+      "authorText": {
+        "ja": "カードを1枚使用するごとに、 {Value1} 点<sprite=\"Point\" name=\"Gold\">を消費して1枚引く。毎ターン最大 {Value2} 回まで発動できる。\n資金不足の時は引かない。",
+        "ko": "카드를 1장 사용할 때마다 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 카드를 1장 뽑습니다. 매 턴 최대 {Value2} 회 발동할 수 있습니다.\n자금이 부족하면 카드를 뽑지 않습니다.",
+        "zh-Hans": "每打出一张牌，支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">抽一张牌。每个回合可以触发最多 {Value2} 次。\n资金不足时不会抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataYLBX",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\">. When taking damage, gain |Principal| equal to {Value1} times the actual damage taken.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費する。ダメージを受けた時、実際に受けたダメージの{Value1}倍に相当する|元金|を得る。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불합니다. 피해를 받을 때 실제로 받은 피해의 {Value1}배에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，受到伤害时获得相当于实际受到的伤害的{Value1}倍|本金|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費する。ダメージを受けた時、実際に受けたダメージの {Value1} 倍に相当する|元金|を得る。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불합니다. 피해를 받을 때 실제로 받은 피해의 {Value1} 배에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，受到伤害时获得相当于实际受到的伤害的 {Value1} 倍|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHaoLing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\">,\nWhen an enemy with |Bounty| is attacked, {PlayerName} gains {Value1} |Block| and |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、\n|賞金|を持つ敵が攻撃を受けた時、{PlayerName}は{Value1}点の|ブロック|と|バリア|を得る。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여,\n|현상금|을 가진 적이 공격받을 때, {PlayerName}은 {Value1}점의 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">，\n当带有|赏金|的敌人受到攻击时，{PlayerName}获得{Value1}点|格挡|和|护盾|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、\n|賞金|を持つ敵が攻撃を受けた時、 {PlayerName} は {Value1} 点の|ブロック|と|バリア|を得る。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여,\n|현상금|을 가진 적이 공격받을 때, {PlayerName} 은 {Value1} 점의 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，\n当带有|赏金|敌人受到攻击时， {PlayerName} 获得 {Value1} 点|格挡|和|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCustomAbility",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Value1} {Mana} and lose {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Value1}点の{Mana}を得て、{Value2}点<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "{PlayerName}의 턴이 시작될 때, {Value1}점의 {Mana}를 얻고 {Value2}점<sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "在{PlayerName}的回合开始时, 获得{Value1}点{Mana}，失去{Value2}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} のターン開始時、 {Value1} 点の {Mana} を得て、 {Value2} 点<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "{PlayerName} 의 턴이 시작될 때, {Value1} 점의 {Mana} 를 얻고 {Value2} 점<sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "在 {PlayerName} 的回合开始时, 获得 {Value1} 点 {Mana} ，失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate3",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}{PlayerName} loses {Value10} <sprite=\"Point\" name=\"Gold\"> and adds one |Trick of Wicked Hermit|, |Feast|, |Glorious Treasure Spear|, and |Devour History| to hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}{PlayerName}は{Value10}点<sprite=\"Point\" name=\"Gold\">を失い、|邪仙の秘法|、|祝宴|、|レイディアントトレジャーガン|、|歴史喰い|をそれぞれ1枚ずつ手札に加える。",
+        "ko": "{FriendU}{PlayerName}은 {Value10}점<sprite=\"Point\" name=\"Gold\">을 잃고, |사선의 비법|, |성연|, |광휘의 보창|, |역사 삼키기| 각 1장을 손에 추가합니다.",
+        "zh-Hans": "{FriendU} {PlayerName}失去{Value10}点<sprite=\"Point\" name=\"Gold\">，将|邪仙秘法|、|盛宴|、|光辉宝枪|和|吞噬历史|各一张加入手中。"
+      },
+      "authorText": {
+        "ja": "{FriendU}{Value10} 点<sprite=\"Point\" name=\"Gold\">を失い、|邪仙の秘法|、|祝宴|、|レイディアントトレジャーガン|、|歴史喰い|をそれぞれ1枚ずつ手札に加える。",
+        "ko": "{FriendU}{Value10} 점<sprite=\"Point\" name=\"Gold\">을 잃고, |사선의 비법|, |성연|, |광휘의 보창|, |역사 삼키기| 각 1장을 손에 추가합니다.",
+        "zh-Hans": "{FriendU} 失去 {Value10} 点<sprite=\"Point\" name=\"Gold\">，将|邪仙秘法|、|盛宴|、|光辉宝枪|和|吞噬历史|各一张加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDebut",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For this combat, all attack and defense cards are played one additional time.\nEach time a card is played, lose {Value1} <sprite=\"Point\" name=\"Gold\"> at the end of the turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中、すべての攻撃カードと防御カードが追加でもう1回使用される。\nカードを1枚使用するごとに、ターン終了時に{Value1}点<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "이번 전투 중, 모든 공격 카드와 방어 카드가 추가로 한 번 더 사용됩니다.\n카드를 1장 사용할 때마다 턴 종료 시 {Value1}점<sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "本场战斗中，所有的攻击和防御牌会被打出额外的一次，\n每打出一张牌，回合结束时失去{Value1}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、すべてのアタックカードとディフェンスカードが追加でもう1回使用される。\nカードを1枚使用するごとに、ターン終了時に {Value1} 点<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "이번 전투 중, 모든 공격 카드와 방어 카드가 추가로 한 번 더 사용됩니다.\n카드를 1장 사용할 때마다 턴 종료 시 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "本场战斗中，所有的攻击和防御牌会被打出额外的一次，\n每打出一张牌，回合结束时失去 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SihunYuSe1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, attract some random enemies into combat.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン終了時、ランダムな敵を戦闘に呼び込む。",
+        "ko": "{OwnerName}의 턴 종료 시, 무작위 적을 전투에 끌어들입니다.",
+        "zh-Hans": "{OwnerName}的回合结束时，吸引一些随机的敌人进入战斗。"
+      },
+      "authorText": {
+        "ja": "{OwnerName} のターン終了時、ランダムな敵を戦闘に呼び込む。",
+        "ko": "{OwnerName} 의 턴 종료 시, 무작위 적을 전투에 끌어들입니다.",
+        "zh-Hans": "{OwnerName} 的回合结束时，吸引一些随机的敌人进入战斗。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHaoLing1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} takes damage, {PlayerName} gains some |Block| and |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}がダメージを受けた時、{PlayerName}は数点の|ブロック|と|バリア|を得る。",
+        "ko": "{OwnerName}가 피해를 받을 시, {PlayerName}는 약간의 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "当{OwnerName}受到伤害时，{PlayerName}获得若干点|格挡|和|护盾|。"
+      },
+      "authorText": {
+        "ja": "|賞金|を持つ敵が攻撃を受けた時、 {PlayerName} は数点の|ブロック|と|バリア|を得る。",
+        "ko": "|현상금|을 가진 적이 공격받을 시, {PlayerName} 는 약간의 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "当拥有|赏金|的敌人受到攻击时， {PlayerName} 获得若干点|格挡|和|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChouKa1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing a card, pay {Level} <sprite=\"Point\" name=\"Gold\"> to draw 1 card, {Count} times left.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを使用後、{Level}<sprite=\"Point\" name=\"Gold\">を消費して1枚のカードを引く。残り{Count}回。",
+        "ko": "카드 사용 후, {Level} <sprite=\"Point\" name=\"Gold\">를 소모하여 카드를 1장 뽑습니다. 남은 {Count}회.",
+        "zh-Hans": "打出卡牌后，花费{Level}点<sprite=\"Point\" name=\"Gold\">抽1张牌，剩余{Count}次。"
+      },
+      "authorText": {
+        "ja": "カードを使用後、 {Level}<sprite=\"Point\" name=\"Gold\">を消費して1枚のカードを引く。残り {Count} 回。",
+        "ko": "카드 사용 후, {Level} <sprite=\"Point\" name=\"Gold\">를 소모하여 1 장의 카드를 뽑습니다. 남은 {LCount} 회.",
+        "zh-Hans": "打出卡牌后，花费 {Level} 点<sprite=\"Point\" name=\"Gold\">抽1张牌，剩余 {Count} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTongZhang2",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing Attack, gain |Firepower|. After playing Defense, gain |Spirit|. After playing Skill, all enemies gain |Bounty|.\nWhen playing any card, lose 5 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "공격 카드 사용 후, |화력|을 얻습니다. 방어 카드 사용 후, |영력|을 얻습니다. 스킬 카드 사용 후, 모든 적이 |현상금|을 얻습니다.\n카드를 사용할 때마다 <sprite=\"Point\" name=\"Gold\">를 5 잃습니다."
+      },
+      "authorText": {
+        "ko": "공격 카드 사용 후, |화력|을 얻습니다. 방어 카드 사용 후, |영력|을 얻습니다. 스킬 카드 사용 후, 모든 적이 |현상금|을 얻습니다.\n어떤 카드를 사용하든 5 <sprite=\"Point\" name=\"Gold\">를 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataExtraTurn",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain two extra turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "追加ターンを2回得る。",
+        "ko": "추가 턴을 2번 얻습니다."
+      },
+      "authorText": {
+        "ja": "2つの追加ターンを得る。",
+        "ko": "추가 턴 2개를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1011",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of each turn, add {Level} random uncommon cards to draw pile with |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、完全にランダムなアンコモンカードを{Level}枚山札に加える。|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 고급 카드를 {Level}장 뽑을 카드 더미에 넣습니다. |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时将{Level}张完全随机的罕见牌加入抽牌堆，自带|放逐|。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、完全にランダムなレアカードを {Level} 枚山札に加える。|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 레어 카드를 {Level} 장 뽑을 카드 더미에 넣습니다. |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时将 {Level} 张完全随机的罕见卡加入抽牌区，自带|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataMultipleKeywords",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to steal {Value1} |Temporary Firepower| from a selected enemy. That enemy gains {Value1} stacks of |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、選択した敵から{Value1}|臨時火力|を窃取する。その敵は{Value1}層の|臨時火力ダウン|を得る。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 선택한 적에게서 {Value1}의 |일시 화력|을 훔칩니다. 해당 적은 {Value1}스택의 |일시 화력 저하|를 얻습니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，从选定的敌人那里窃取{Value1}|暂得火力|，该敌人获得{Value1}层|暂失火力|."
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、選択した敵から {Value1}|臨時火力|を窃取する。その敵は {Value1} 層の|臨時火力ダウン|を得る。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 선택한 적에게서 {Value1} 의 |일시 화력|을 훔칩니다. 해당 적은 {Value1} 스택의 |일시 화력 저하|를 얻습니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，从选定的敌人那里窃取 {Value1}|暂得火力|，该敌人获得 {Value1} 层|暂失火力|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to convert {Value1} random mana into |Philosopher's Mana|, then draw {Value3} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}点のランダムなマナを|彩色|に変換し、その後{Value3}枚引く。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}점의 무작위 마나를 |무지갯빛 마나|로 변환한 후, {Value3}장의 카드를 뽑습니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">将{Value1}点随机的法力转化为|彩色|，然后抽{Value3}张牌。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 点のランダムなマナを|彩色|に変換し、その後 {Value3} 枚引く。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 점의 무작위 마나를 |무지갯빛 마나|로 변환한 후, {Value3} 장의 카드를 뽑습니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\">将 {Value1} 点随机的法力转化为|彩色|，然后抽 {Value3} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1011",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of each turn, add one random uncommon card to draw pile with |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、ランダムなアンコモンカードを1枚山札に加える。それは|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 무작위 고급 카드를 1장 뽑을 카드 더미에 섞어 넣습니다. 그 카드는 |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时，将一张随机的罕见牌洗入抽牌堆，它具有|放逐|。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、完全にランダムなレアカードを1枚山札に加える。|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 레어 카드를 1장 뽑을 카드 더미에 넣습니다. |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时将一张完全随机的罕见卡加入抽牌区，自带|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDebuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 25 <sprite=\"Point\" name=\"Gold\"> to inflict {Value1} stacks of |Lock On| and {Value2} stacks of |Vulnerable| on an enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "25点<sprite=\"Point\" name=\"Gold\">を消費し、敵1体に{Value1}層の|ロックオン|と{Value2}層の|弱体|を付与する。",
+        "ko": "25점<sprite=\"Point\" name=\"Gold\">을 지불하여 적 하나에게 {Value1}스택의 |록온|과 {Value2}스택의 |취약|을 부여합니다.",
+        "zh-Hans": "支付25点<sprite=\"Point\" name=\"Gold\">使一个敌人受到{Value1}层|锁定|和{Value2}层|易伤|。"
+      },
+      "authorText": {
+        "ja": "25点<sprite=\"Point\" name=\"Gold\">を消費し、敵1体に {Value1} 層の|ロックオン|と {Value2} 層の|弱体|を付与する。",
+        "ko": "25점<sprite=\"Point\" name=\"Gold\">을 지불하여 적 하나에게 {Value1} 스택의 |록온|과 {Value2} 스택의 |취약|을 부여합니다.",
+        "zh-Hans": "支付25点<sprite=\"Point\" name=\"Gold\">使一个敌人受到 {Value1} 层|锁定|和 {Value2} 层|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDumping",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 26 <sprite=\"Point\" name=\"Gold\">. All cards in hand |temporarily cost| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "26点<sprite=\"Point\" name=\"Gold\">を消費し、手札をすべて|臨時コスト|{Mana}にする。",
+        "ko": "26점<sprite=\"Point\" name=\"Gold\">을 지불합니다. 손에 있는 모든 카드가 |일시적으로| 코스트 {Mana}가 됩니다.",
+        "zh-Hans": "支付26点<sprite=\"Point\" name=\"Gold\">将所有手牌|暂塑|为{Mana}。"
+      },
+      "authorText": {
+        "ja": "26点<sprite=\"Point\" name=\"Gold\">を消費し、手札をすべて|臨時コスト|{Mana} にする。",
+        "ko": "26점<sprite=\"Point\" name=\"Gold\">을 지불하여 모든 손패를 |일시 코스트 변동|으로 {Mana} 로 만듭니다.",
+        "zh-Hans": "支付26点<sprite=\"Point\" name=\"Gold\">将所有手牌|暂塑|为 {Mana} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataShangJin",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When holder is defeated, {PlayerName} gains <sprite=\"Point\" name=\"Gold\"> equal to stacks.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "持有者が倒された時、{PlayerName}は層数に応じた<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "보유자가 격파될 시, {PlayerName}가 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻습니다.",
+        "zh-Hans": "持有者被击败时，{PlayerName}获得对应层数的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "持有者が倒された時、 {PlayerName} は層数に応じた<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "보유자가 격파될 시, {PlayerName} 가 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 얻습니다.",
+        "zh-Hans": "持有者被击败时， {PlayerName} 获得对应层数的<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZQZR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to remove all of {PlayerName}'s |Debt|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{PlayerName}のすべての|借金|を除去する。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {PlayerName}의 모든 |부채|를 제거합니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">移除{PlayerName}的所有|债务|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {PlayerName} のすべての|借金|を除去する。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {PlayerName} 의 모든 |부채|를 제거합니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">移除 {PlayerName} 的所有|债务|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}At the end of {PlayerName}'s turn, gain {Value1} HP.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{PlayerName}の各ターン終了時、ライフを{Value1}回復する。",
+        "ko": "{FriendP}{PlayerName}의 매 턴 종료 시, 체력을 {Value1}회복합니다.",
+        "zh-Hans": "{FriendP}每个{PlayerName}的回合结束时，恢复{Value1}点生命。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{PlayerName} の各ターン終了時、 {Value1} 点のライフを得る。",
+        "ko": "{FriendP}{PlayerName} 의 매 턴 종료 시, {Value1} 점의 체력을 얻습니다.",
+        "zh-Hans": "{FriendP} 每个 {PlayerName} 的回合结束时，获得 {Value1} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHedgeFund1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} pays <sprite=\"Point\" name=\"Gold\"> to play cards, gain |Block| and |Barrier| equal to {Level}x gold spent.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用した時、消費した額の{Level}倍の|ブロック|と|バリア|を得る。",
+        "ko": "{PlayerName}가 <sprite=\"Point\" name=\"Gold\">를 소모하여 카드를 사용할 시, 소모한 금액의 {Level}배에 해당하는 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "在{PlayerName}花费<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得相当于花费金额的{Level}倍的|格挡|和|护盾|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用した時、消費した<sprite=\"Point\" name=\"Gold\">の {Level} 倍の|ブロック|と {Count} 倍の|バリア|を得る。",
+        "ko": "{PlayerName} 가 <sprite=\"Point\" name=\"Gold\">를 소모하여 카드를 사용할 시, 소모한 <sprite=\"Point\" name=\"Gold\">의 {Level} 배에 해당하는 |방어|와 {Count} 배에 해당하는 |보호막|을 얻습니다.",
+        "zh-Hans": "在 {PlayerName} 花费<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得相当于花费的<sprite=\"Point\" name=\"Gold\">的 {Level} 倍的|格挡|和 {Count} 倍的|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataRealEconomy",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nAfter using {SelfName}, if {PlayerName} has enough <sprite=\"Point\" name=\"Gold\">:\nLose some <sprite=\"Point\" name=\"Gold\"> to permanently increase {SelfName}'s damage by 5 times the upgrade count.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n{SelfName}の使用後、{PlayerName}が十分な<sprite=\"Point\" name=\"Gold\">を持っている場合:\nいくらかの<sprite=\"Point\" name=\"Gold\">を失い、{SelfName}のダメージがアップグレード回数の5倍に相当する分永続的に上昇する。",
+        "ko": "모든 적에게 {Damage}의 피해를 줍니다.\n{SelfName} 사용 후, {PlayerName}이 충분한 <sprite=\"Point\" name=\"Gold\">을 가지고 있으면:\n일부 <sprite=\"Point\" name=\"Gold\">을 잃고 {SelfName}의 피해를 강화 횟수의 5배에 해당하는 만큼 영구히 증가시킵니다.",
+        "zh-Hans": "对所有敌人造成{Damage}伤害。\n使用{SelfName}之后，如果{PlayerName}拥有足够的<sprite=\"Point\" name=\"Gold\">:\n失去一些<sprite=\"Point\" name=\"Gold\">使{SelfName}永久提升相当于5倍提升次数的伤害。"
+      },
+      "authorText": {
+        "ja": "すべての敵に {Damage} ダメージを与える。\n{SelfName} の使用後、 {PlayerName} が十分な<sprite=\"Point\" name=\"Gold\">を持っている場合:\nいくらかの<sprite=\"Point\" name=\"Gold\">を失い、 {SelfName} のダメージがアップグレード回数の5倍に相当する分永続的に上昇する。",
+        "ko": "모든 적에게 {Damage} 의 피해를 줍니다.\n{SelfName} 사용 후, {PlayerName} 이 충분한 <sprite=\"Point\" name=\"Gold\">을 가지고 있으면:\n일부 <sprite=\"Point\" name=\"Gold\">을 잃고 {SelfName} 의 피해를 강화 횟수의 5배에 해당하는 만큼 영구히 증가시킵니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 伤害。\n使用 {SelfName} 之后，如果 {PlayerName} 拥有足够的<sprite=\"Point\" name=\"Gold\">:\n失去一些<sprite=\"Point\" name=\"Gold\">使 {SelfName} 永久提升相当于5倍提升次数的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChangeImage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Immediately gain {Value1} <sprite=\"Point\" name=\"Gold\"> and add {Value2} |Non-Performing Asset|s to your deck.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "即座に{Value1}点<sprite=\"Point\" name=\"Gold\">を得て、{Value2}枚の|不良資産|をデッキに加える。",
+        "ko": "즉시 {Value1}점<sprite=\"Point\" name=\"Gold\">을 얻고, {Value2}장의 |부실 자산|을 덱에 추가합니다.",
+        "zh-Hans": "立即获得{Value1}点<sprite=\"Point\" name=\"Gold\">，将{Value2}张|不良资产|加入牌库。"
+      },
+      "authorText": {
+        "ja": "即座に {Value1} 点<sprite=\"Point\" name=\"Gold\">を得て、 {Value2} 枚の|不良資産|をデッキに加える。",
+        "ko": "즉시 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻고, {Value2} 장의 |부실 자산|을 덱에 추가합니다.",
+        "zh-Hans": "立即获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">，将 {Value2} 张|不良资产|加入牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Before the start of {PlayerName}'s next turn, if {PlayerName} has taken no HP damage, gain {Value2} HP.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}{PlayerName}の次のターン開始前、{PlayerName}がライフを一切失っていない場合、ライフを{Value2}回復する。",
+        "ko": "{FriendA}{PlayerName}의 다음 턴이 시작되기 전, {PlayerName}가 체력 손실이 없으면 체력을 {Value2}회복합니다.",
+        "zh-Hans": "{FriendA}每个{PlayerName}的下一个回合开始前，如果{PlayerName}没有任何生命损失，则恢复{Value2}点生命。"
+      },
+      "authorText": {
+        "ja": "{FriendA}{PlayerName} の次のターン開始前、 {PlayerName} がライフを一切失っていない場合、 {Value2} 点のライフを得る。",
+        "ko": "{FriendA}{PlayerName} 의 다음 턴이 시작되기 전, {PlayerName} 이 체력 손실이 없으면 {Value2} 점의 체력을 얻습니다.",
+        "zh-Hans": "{FriendA} 每个 {PlayerName} 的下一个回合开始前，如果 {PlayerName} 没有任何生命值损失，则获得 {Value2} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata1012",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of each turn, add {Level} random common cards to draw pile with |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、完全にランダムなコモンカードを{Level}枚山札に加える。|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 일반 카드를 {Level}장 뽑을 카드 더미에 넣습니다. |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时将{Level}张完全随机的普通牌加入抽牌堆，自带|放逐|。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、完全にランダムなコモンカードを {Level} 枚山札に加える。|廃棄|を持つ。",
+        "ko": "매 턴 시작 시, 완전히 무작위인 커먼 카드를 {Level} 장 뽑을 카드 더미에 넣습니다. |소멸|을 가집니다.",
+        "zh-Hans": "每个回合开始时将 {Level} 张完全随机的普通卡加入抽牌区，自带|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZhaiWu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of combat, lose {Level} <sprite=\"Point\" name=\"Gold\"> (after |Principal| settlement; if short, lose all).\nPer 100 <sprite=\"Point\" name=\"Gold\"> owed, add one |Debt Default| permanently to deck.\nIf stacks exceed 400, don't lose <sprite=\"Point\" name=\"Gold\">. Per 500 owed, add one |Non-Performing Asset| permanently to deck.\nAt start of each turn, |Debt| stacks increase by 5%.\nIf stacks exceed 950, lose 50 <sprite=\"Point\" name=\"Gold\"> at start of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘終了時、{Level}<sprite=\"Point\" name=\"Gold\">を失う（|元金|の精算後。足りない場合は全て失う）。\n<sprite=\"Point\" name=\"Gold\">を100借りているごとに、|債務不履行|を1枚デッキに永久に加える。\n層数が400を超える場合、<sprite=\"Point\" name=\"Gold\">を失わない。借りている額が500ごとに、|不良資産|を1枚デッキに永久に加える。\n各ターン開始時、|借金|の層数が5%増加する。\n層数が950を超える場合、各ターン開始時に50<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "전투 종료 시, <sprite=\"Point\" name=\"Gold\">를 {Level} 잃습니다 (|원금| 정산 후. 부족하면 전부 잃습니다).\n<sprite=\"Point\" name=\"Gold\">를 100 빚질 때마다 |채무 불이행|을 1장 덱에 영구히 추가합니다.\n스택이 400을 초과하면 <sprite=\"Point\" name=\"Gold\">를 잃지 않습니다. 500 빚질 때마다 |부실 자산|을 1장 덱에 영구히 추가합니다.\n매 턴 시작 시 |부채| 스택이 5% 증가합니다.\n스택이 950을 초과하면 매 턴 시작 시 <sprite=\"Point\" name=\"Gold\">를 50 잃습니다.",
+        "zh-Hans": "战斗结束时，失去{Level}点<sprite=\"Point\" name=\"Gold\">（在|本金|结算之后；不足则全部失去）。\n每欠100点<sprite=\"Point\" name=\"Gold\">，将一张|债务违约|永久加入牌库。\n若层数超过400，则不失去<sprite=\"Point\" name=\"Gold\">；每欠500点，将一张|不良资产|永久加入牌库。\n每个回合开始时，|债务|层数增加5%。\n若层数超过950，每个回合开始时失去50点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "戦闘終了時、 {Level} の<sprite=\"Point\" name=\"Gold\">を失う（他の効果の精算後に発動）。\nその後、100<sprite=\"Point\" name=\"Gold\">借りるごとに|債務不履行|を1枚デッキに永久に加える。\n層数が400を超える場合、<sprite=\"Point\" name=\"Gold\">を失わず、代わりに500借りるごとに|不良資産|を1枚デッキに永久に加える。\n各ターン開始時、|借金|の層数が5%増加する。層数が950を超える場合、追加で50<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "전투 종료 시, {Level} 의 <sprite=\"Point\" name=\"Gold\">를 잃습니다 (다른 효과 정산 후에 발동).\n이후 100 <sprite=\"Point\" name=\"Gold\">를 빌릴 때마다 |채무 불이행|을 1장 덱에 영구히 추가합니다.\n층수가 400을 초과하면 <sprite=\"Point\" name=\"Gold\">를 잃지 않고, 대신 500을 빌릴 때마다 |부실 자산|을 1장 덱에 영구히 추가합니다.\n매 턴 시작 시, |부채| 층수가 5% 증가합니다. 층수가 950을 초과하면, 추가로 50 <sprite=\"Point\" name=\"Gold\">를 잃습니다.",
+        "zh-Hans": "战斗结束时，失去 {Level} 的<sprite=\"Point\" name=\"Gold\">（在其他效果结算后触发）。\n之后每欠100点<sprite=\"Point\" name=\"Gold\">将一张|债务违约|永久加入牌库。\n若层数超过400则不失去<sprite=\"Point\" name=\"Gold\">，改为每欠500点将一张|不良资产|永久加入牌库。\n每回合开始时，|债务|层数增加5%。若层数超过950，额外失去50<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataSXF",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\">. At the end of each turn, gain {Value1} |Principal| for every card played this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費する。カードを1枚使用するごとに、ターン終了時に{Value1}点の|元金|を得る。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불합니다. 이번 턴에 카드를 1장 사용할 때마다 턴 종료 시 {Value1}점의 |원금|을 얻습니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\"> ，每打出一张牌，回合结束时获得{Value1}点|本金|。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費する。カードを1枚使用するごとに、ターン終了時に {Value1} 点の|元金|を得る。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불합니다. 이번 턴에 카드를 1장 사용할 때마다 턴 종료 시 {Value1} 점의 |원금|을 얻습니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\"> ，每打出一张牌，回合结束时获得 {Value1} 点|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataMultiAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 30 <sprite=\"Point\" name=\"Gold\"> to deal {Damage} damage {Value1} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "30点<sprite=\"Point\" name=\"Gold\">を消費し、{Damage}ダメージを{Value1}回与える。",
+        "ko": "30점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Damage}의 피해를 {Value1}회 줍니다.",
+        "zh-Hans": "支付30点<sprite=\"Point\" name=\"Gold\">，造成{Damage}伤害{Value1}次。"
+      },
+      "authorText": {
+        "ja": "30点<sprite=\"Point\" name=\"Gold\">を消費し、 {Damage} ダメージを {Value1} 回与える。",
+        "ko": "30점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Damage} 의 피해를 {Value1} 회 줍니다.",
+        "zh-Hans": "支付30点<sprite=\"Point\" name=\"Gold\">，造成 {Damage} 伤害 {Value1} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate3",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}{PlayerName} loses {Value10} <sprite=\"Point\" name=\"Gold\"> and adds one |Trick of Wicked Hermit|, |Feast|, |Glorious Treasure Spear|, and |Devour History| to hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}{PlayerName}は{Value10}点<sprite=\"Point\" name=\"Gold\">を失い、|邪仙の秘法|、|祝宴|、|レイディアントトレジャーガン|、|歴史喰い|をそれぞれ1枚ずつ手札に加える。",
+        "ko": "{FriendU}{PlayerName}은 {Value10}점<sprite=\"Point\" name=\"Gold\">을 잃고, |사선의 비법|, |성연|, |광휘의 보창|, |역사 삼키기| 각 1장을 손에 추가합니다.",
+        "zh-Hans": "{FriendU} {PlayerName}失去{Value10}点<sprite=\"Point\" name=\"Gold\">，将|邪仙秘法|、|盛宴|、|光辉宝枪|和|吞噬历史|各一张加入手中。"
+      },
+      "authorText": {
+        "ja": "{FriendU}{Value10} 点<sprite=\"Point\" name=\"Gold\">を失い、|邪仙の秘法|、|祝宴|、|レイディアントトレジャーガン|、|歴史喰い|をそれぞれ1枚ずつ手札に加える。",
+        "ko": "{FriendU}{Value10} 점<sprite=\"Point\" name=\"Gold\">을 잃고, |사선의 비법|, |성연|, |광휘의 보창|, |역사 삼키기| 각 1장을 손에 추가합니다.",
+        "zh-Hans": "{FriendU} 失去 {Value10} 点<sprite=\"Point\" name=\"Gold\">，将|邪仙秘法|、|盛宴|、|光辉宝枪|和|吞噬历史|各一张加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataWanted2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The enemy with the highest HP on the field becomes |Fortuna's Trial| for the next {Value1} turns. When it deals damage to {PlayerName}, it gains |Bounty| equal to the damage dealt.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "フィールド上でライフが最も高い敵は次の{Value1}ターンの間|ラッキースター|となり、{PlayerName}にダメージを与えた時、等額の|賞金|を得る。",
+        "ko": "필드에서 체력이 가장 높은 적이 다음 {Value1}턴 동안 |빛나는 행운의 별| 상태가 되며, {PlayerName}에게 피해를 줄 때 그에 해당하는 |현상금|을 얻습니다.",
+        "zh-Hans": "场上生命最高的敌人在接下来{Value1}个回合内|福星高照|，其对{PlayerName}造成伤害时获得等额的|赏金|。"
+      },
+      "authorText": {
+        "ja": "フィールド上でライフが最も高い敵は次の {Value1} ターンの間|ラッキースター|となり、 {PlayerName} にダメージを与えた時、等額の|賞金|を得る。",
+        "ko": "필드에서 체력이 가장 높은 적이 다음 {Value1} 턴 동안 |빛나는 행운의 별| 상태가 되며, {PlayerName} 에게 피해를 줄 때 그에 해당하는 |현상금|을 얻습니다.",
+        "zh-Hans": "场上生命值最高的敌人在接下来 {Value1} 个回合内|福星高照|，其对 {PlayerName} 造成伤害时获得等额的|赏金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataAccurateAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to deal {Damage} damage to a selected enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、選択した敵に{Damage}ダメージを与える。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 선택한 적에게 {Damage}의 피해를 줍니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">对选定的敌人造成{Damage}伤害。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、選択した敵に {Damage} ダメージを与える。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 선택한 적에게 {Damage} 의 피해를 줍니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">对选定的敌人造成 {Damage} 伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataMacroControl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block. Additional effects based on {PlayerName}'s <sprite=\"Point\" name=\"Gold\">:\nWhen {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is no more than 50, gain an additional {Value1} |Barrier|;\nWhen {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is no more than 15, gain an additional {Value2} |Graze|;\nWhen {PlayerName} has no <sprite=\"Point\" name=\"Gold\">, gain one turn of |Flawless|;",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。{PlayerName}の<sprite=\"Point\" name=\"Gold\">に応じて追加効果：\n{PlayerName}の<sprite=\"Point\" name=\"Gold\">が50点以下の時、追加で{Value1}|バリア|を得る。\n{PlayerName}の<sprite=\"Point\" name=\"Gold\">が15点以下の時、追加で{Value2}|グレイズ|を得る。\n{PlayerName}が<sprite=\"Point\" name=\"Gold\">を1つも持たない時、追加で1ターンの|天衣無縫|を得る。",
+        "ko": "{Block}의 방어를 얻고, {PlayerName}의 <sprite=\"Point\" name=\"Gold\">에 따라 추가 효과를 얻습니다:\n{PlayerName}의 <sprite=\"Point\" name=\"Gold\">이 50점 이하일 때, 추가로 {Value1}의 |보호막|을 얻습니다;\n{PlayerName}의 <sprite=\"Point\" name=\"Gold\">이 15점 이하일 때, 추가로 {Value2}의 |그레이즈|를 얻습니다;\n{PlayerName}가 <sprite=\"Point\" name=\"Gold\">이 전혀 없을 때, 추가로 1턴의 |천의무봉|을 얻습니다;",
+        "zh-Hans": "获得{Block}格挡，根据{PlayerName}的<sprite=\"Point\" name=\"Gold\">获得额外效果：\n当{PlayerName}的<sprite=\"Point\" name=\"Gold\">不超过50点时，额外获得{Value1}|护盾|;\n当{PlayerName}的<sprite=\"Point\" name=\"Gold\">不超过15点时，额外获得{Value2}|闪避|;\n当{PlayerName}没有任何<sprite=\"Point\" name=\"Gold\">时，额外获得一回合|天衣无缝|;"
+      },
+      "authorText": {
+        "ja": "{Block} ブロックを得る。 {PlayerName} の<sprite=\"Point\" name=\"Gold\">に応じて追加効果：\n{PlayerName} の<sprite=\"Point\" name=\"Gold\">が50点以下の時、追加で {Value1}|バリア|を得る。\n{PlayerName} の<sprite=\"Point\" name=\"Gold\">が15点以下の時、追加で {Value2}|グレイズ|を得る。\n{PlayerName} が<sprite=\"Point\" name=\"Gold\">を1つも持たない時、追加で1ターンの|天衣無縫|を得る。",
+        "ko": "{Block} 의 방어를 얻고, {PlayerName} 의 <sprite=\"Point\" name=\"Gold\">에 따라 추가 효과를 얻습니다:\n{PlayerName} 의 <sprite=\"Point\" name=\"Gold\">이 50점 이하일 때, 추가로 {Value1} 의 |보호막|을 얻습니다;\n{PlayerName} 의 <sprite=\"Point\" name=\"Gold\">이 15점 이하일 때, 추가로 {Value2} 의 |그레이즈|를 얻습니다;\n{PlayerName} 가 <sprite=\"Point\" name=\"Gold\">이 전혀 없을 때, 추가로 1턴의 |천의무봉|을 얻습니다;",
+        "zh-Hans": "获得 {Block} 格挡，根据 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">获得额外效果：\n当 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">不超过50点时，额外获得 {Value1}|护盾|;\n当 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">不超过15点时，额外获得 {Value2}|闪避|;\n当 {PlayerName} 没有任何<sprite=\"Point\" name=\"Gold\">时，额外获得一回合|天衣无缝|;"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}At the end of {PlayerName}'s turn, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{PlayerName}の各ターン終了時、{Value1}点の|バリア|を得る。",
+        "ko": "{FriendP}{PlayerName}의 매 턴 종료 시, {Value1}점의 |보호막|을 얻습니다.",
+        "zh-Hans": "{FriendP}每个{PlayerName}的回合结束时，获得{Value1}点|护盾|。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{PlayerName} の各ターン終了時、 {Value1} 点の|バリア|を得る。",
+        "ko": "{FriendP}{PlayerName} 의 매 턴 종료 시, {Value1} 점의 |보호막|을 얻습니다.",
+        "zh-Hans": "{FriendP} 每个 {PlayerName} 的回合结束时，获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataYLBX1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} takes damage, gain |Principal| equal to {Level}x actual damage taken.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がダメージを受けた時、実際のダメージの{Level}倍の|元金|を得る。",
+        "ko": "{PlayerName}가 피해를 받을 시, 실제 피해의 {Level}배에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "{PlayerName}受到伤害时获得{Level}倍实际受到的伤害值的|本金|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} がダメージを受けた時、実際のダメージの {Level} 倍の|元金|を得る。",
+        "ko": "{PlayerName} 가 피해를 받을 시, 실제 피해의 {Level} 배에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "{PlayerName} 受到伤害时获得 {Level} 倍实际受到的伤害值的|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHedgeFund1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} pays <sprite=\"Point\" name=\"Gold\"> to play cards, gain |Block|, |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用した時、|ブロック|と|バリア|を得る。",
+        "ko": "{PlayerName}가 <sprite=\"Point\" name=\"Gold\">를 소모하여 카드를 사용할 시, |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "在{PlayerName}花费<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得|格挡|、|护盾|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} が<sprite=\"Point\" name=\"Gold\">を消費してカードを使用した時、|ブロック|と|バリア|を得る。",
+        "ko": "{PlayerName} 가 <sprite=\"Point\" name=\"Gold\">를 소모하여 카드를 사용할 시, |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "在 {PlayerName} 花费<sprite=\"Point\" name=\"Gold\">打出卡牌时，获得|格挡|、|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataFLDF",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose an enemy and clear all of its positive status effects. Gain {Value1} <sprite=\"Point\" name=\"Gold\"> for each effect cleared.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵1体を選び、そのすべてのバフを除去する。バフを1つ除去するごとに{Value1}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "적 하나를 선택하여 모든 긍정적 효과를 제거합니다. 효과를 하나 제거할 때마다 {Value1}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "选择一个敌人清除其全部正面效果。每清除一个正面效果获得{Value1}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "敵1体を選び、そのすべてのポジティブステータスを除去する。1つのステータスを除去するごとに {Value1} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "적 하나를 선택하여 모든 긍정 상태를 제거합니다. 상태를 하나 제거할 때마다 {Value1} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "选择一个敌人清除其全部正面状态。每清除一个状态获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataZhaiWu",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of combat, lose {Level} <sprite=\"Point\" name=\"Gold\"> (after |Principal|).\nStacks increase 5% per turn. >400: add |Non-Performing Asset| instead. >950: lose 50 <sprite=\"Point\" name=\"Gold\"> per turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘終了時、{Level}<sprite=\"Point\" name=\"Gold\">を失う（|元金|の後）。\n層数は毎ターン5%増加する。400超：代わりに|不良資産|を加える。950超：毎ターン50<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "전투 종료 시, <sprite=\"Point\" name=\"Gold\">를 {Level} 잃습니다 (|원금| 이후).\n스택은 매 턴 5% 증가합니다. 400 초과: 대신 |부실 자산|을 추가합니다. 950 초과: 매 턴 <sprite=\"Point\" name=\"Gold\">를 50 잃습니다.",
+        "zh-Hans": "战斗结束时，失去{Level}点<sprite=\"Point\" name=\"Gold\">（在|本金|之后）。\n层数每回合增加5%。超过400：改为加入|不良资产|。超过950：每回合失去50点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "戦闘終了時、層数に応じた<sprite=\"Point\" name=\"Gold\">を失う（他の効果の精算後に発動）。\n各ターン層数が5%増加する。返済不能の場合、100借りるごとに|債務不履行|を1枚デッキに永久に加える。\n層数が400を超える場合、返済せず|不良資産|を代わりに追加する。層数が950を超える場合、 {PlayerName} の各ターン開始時に追加で50<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "전투 종료 시, 층수에 해당하는 <sprite=\"Point\" name=\"Gold\">를 잃습니다 (다른 효과 정산 후에 발동).\n매 턴 층수가 5% 증가합니다. 상환 불가 시, 100을 빌릴 때마다 |채무 불이행|을 1장 덱에 영구히 추가합니다.\n층수 >400: |부실 자산|을 대신 추가합니다. 층수 >950: {PlayerName} 의 매 턴 시작 시 추가로 50 <sprite=\"Point\" name=\"Gold\">를 잃습니다.",
+        "zh-Hans": "战斗结束时失去对应层数的<sprite=\"Point\" name=\"Gold\">（在其他效果结算后结算）。\n每回合层数增加5%，还不起时每剩余100点欠债将一张|债务违约|永久加入牌库。\n层数>400时可不还款，改为塞入|不良资产|。层数>950时每个 {PlayerName} 的回合开始时额外失去50<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataUnplayable",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: At the end of {PlayerName}'s turn, lose {Value1} <sprite=\"Point\" name=\"Gold\"> and gain {Value2} |Principal|.\nDoes not trigger if {PlayerName} has less than {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|手札効果|：{PlayerName}のターン終了時、{Value1}点<sprite=\"Point\" name=\"Gold\">を失い、{Value2}の|元金|を得る。\n{PlayerName}の<sprite=\"Point\" name=\"Gold\">が{Value1}点未満の時、このカードの効果は発動しない。",
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴이 끝날 때, {Value1}점<sprite=\"Point\" name=\"Gold\">을 잃고 {Value2}의 |원금|을 얻습니다.\n{PlayerName}의 <sprite=\"Point\" name=\"Gold\">이 {Value1}점 미만이면 이 카드의 효과가 발동되지 않습니다.",
+        "zh-Hans": "|手牌中|：{PlayerName}的回合结束时，失去{Value1}点<sprite=\"Point\" name=\"Gold\">并获得{Value2}的|本金|。\n{PlayerName}的<sprite=\"Point\" name=\"Gold\">不足{Value1}点时不会触发这张牌的效果。"
+      },
+      "authorText": {
+        "ja": "|手札にある時|: {PlayerName} のターン終了時、 {Value1} 点<sprite=\"Point\" name=\"Gold\">を失い、 {Value2} の|元金|を得る。\n{PlayerName} の<sprite=\"Point\" name=\"Gold\">が {Value1} 点未満の時、このカードの効果は発動しない。",
+        "ko": "|손에 있을 때|: {PlayerName} 의 턴이 끝날 때, {Value1} 점<sprite=\"Point\" name=\"Gold\">을 잃고 {Value2} 의 |원금|을 얻습니다.\n{PlayerName} 의 <sprite=\"Point\" name=\"Gold\">이 {Value1} 점 미만이면 이 카드의 효과가 발동되지 않습니다.",
+        "zh-Hans": "|在手中时|: {PlayerName} 的回合结束时，失去 {Value1} 点<sprite=\"Point\" name=\"Gold\">并获得 {Value2} 的|本金|。\n{PlayerName} 的<sprite=\"Point\" name=\"Gold\">不足 {Value1} 点时不会触发这张牌的效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataYLBX1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} takes damage, gain |Principal| based on damage taken.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がダメージを受けた時、実際のダメージに基づいた|元金|を得る。",
+        "ko": "{PlayerName}가 피해를 받을 시, 실제 피해에 기반한 |원금|을 얻습니다.",
+        "zh-Hans": "{PlayerName}受到伤害时获得基于实际受到的伤害值的|本金|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} がダメージを受けた時、実際のダメージに基づいた|元金|を得る。",
+        "ko": "{PlayerName} 가 피해를 받을 시, 실제 피해에 기반한 |원금|을 얻습니다.",
+        "zh-Hans": "{PlayerName} 受到伤害时获得基于实际受到的伤害值的|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTakane",
+        "Move",
+        2
+      ],
+      "sourceLocale": "en",
+      "source": "Forest Sign",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "삼부"
+      },
+      "authorText": {
+        "ko": "삼 부"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCardBuy3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value2} <sprite=\"Point\" name=\"Gold\"> to purchase {Value1} random neutral rare cards into your deck. {SelfName} is removed from combat and the deck after being played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value2}点<sprite=\"Point\" name=\"Gold\">を消費し、{Value1}枚のランダムな共通のレアカードをデッキに購入する。{SelfName}は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value2}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1}장의 무작위 중립 희귀 카드를 덱에 구매합니다. {SelfName}는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "支付{Value2}点<sprite=\"Point\" name=\"Gold\">购买{Value1}张随机中立稀有牌到牌库，{SelfName}打出后移出战斗和牌库。"
+      },
+      "authorText": {
+        "ja": "{Value2} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Value1} 枚のランダムな中立レアカードをデッキに購入する。 {SelfName} は使用後、戦闘とデッキから取り除かれる。",
+        "ko": "{Value2} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Value1} 장의 무작위 중립 레어 카드를 덱에 구매합니다. {SelfName} 는 사용 후 전투와 덱에서 제거됩니다.",
+        "zh-Hans": "支付 {Value2} 点<sprite=\"Point\" name=\"Gold\">购买 {Value1} 张随机中立稀有牌到牌库， {SelfName} 打出后移出战斗和牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}loses 200 <sprite=\"Point\" name=\"Power\"> and gains {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}200点<sprite=\"Point\" name=\"Power\">を失い、{Value2}点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendU}200점<sprite=\"Point\" name=\"Power\">을 잃고, {Value2}점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendU}失去200点<sprite=\"Point\" name=\"Power\">，获得{Value2}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{FriendU}200点<sprite=\"Point\" name=\"Power\">を失い、 {Value2} 点<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "{FriendU}200점<sprite=\"Point\" name=\"Power\">을 잃고, {Value2} 점<sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "{FriendU} 失去200点<sprite=\"Point\" name=\"Power\">，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataShangJin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When holder is defeated, {PlayerName} gains {Level} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "持有者が倒された時、{PlayerName}は{Level}<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "보유자가 격파될 시, {PlayerName}가 {Level} <sprite=\"Point\" name=\"Gold\">를 얻습니다.",
+        "zh-Hans": "持有者被击败时，{PlayerName}获得{Level}点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "持有者が倒された時、 {PlayerName} は {Level}<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "보유자가 격파될 시, {PlayerName} 가 {Level} <sprite=\"Point\" name=\"Gold\">를 얻습니다.",
+        "zh-Hans": "持有者被击败时， {PlayerName} 获得 {Level} 点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDebut2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For this combat: After playing an attack card, gain {Value1} |Firepower|; after playing a defense card, gain {Value1} |Spirit|; after playing a skill card, all enemies gain {Value2} |Bounty|.\nPlaying any card causes you to lose 5 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中：攻撃カードを使用後、{Value1}点の|火力|を得る。防御カードを使用後、{Value1}点の|霊力|を得る。スキルカードを使用後、すべての敵が{Value2}点の|賞金|を得る。\nいずれのカードを使用しても5点<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "이번 전투 중: 공격 카드 사용 후 {Value1}점의 |화력|을 얻고, 방어 카드 사용 후 {Value1}점의 |영력|을 얻으며, 스킬 카드 사용 후 모든 적이 {Value2}점의 |현상금|을 얻습니다.\n어떤 카드를 사용하든 5점<sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "本场战斗中：打出攻击牌后获得{Value1}点|火力|，打出防御牌后获得{Value1}点|灵力|，打出技能牌后所有敌人获得{Value2}点|赏金|。\n任何卡牌打出时都会失去5点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "この戦闘中：アタックカードを使用後、 {Value1} 点の|火力|を得る。ディフェンスカードを使用後、 {Value1} 点の|霊力|を得る。スキルカードを使用後、すべての敵が {Value2} 点の|賞金|を得る。\nいずれのカードを使用しても5点<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "이번 전투 중: 공격 카드 사용 후 {Value1} 점의 |화력|을 얻고, 방어 카드 사용 후 {Value1} 점의 |영력|을 얻으며, 스킬 카드 사용 후 모든 적이 {Value2} 점의 |현상금|을 얻습니다.\n어떤 카드를 사용하든 5점<sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "本场战斗中：打出攻击牌后获得 {Value1} 点|火力|，打出防御牌后获得 {Value1} 点|灵力|，打出技能牌后所有敌人获得 {Value2} 点|赏金|。\n任何卡牌打出时都会失去5点<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataPCXZ",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to remove all negative status effects from {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{PlayerName}のすべてのデバフを除去する。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {PlayerName}의 모든 부정적 효과를 제거합니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">移除{PlayerName}身上的所有负面状态。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {PlayerName} のすべてのネガティブステータスを除去する。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {PlayerName} 의 모든 부정 상태를 제거합니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">移除 {PlayerName} 身上的所有负面状态。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTeammate2",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}There is a {Value3}% chance to double a portion of {PlayerName}'s <sprite=\"Point\" name=\"Gold\">; otherwise, lose the same amount of <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}{Value3}%の確率で{PlayerName}の一部の<sprite=\"Point\" name=\"Gold\">を倍にする。そうでなければ、同じ量の<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "{FriendU}{Value3}% 확률로 {PlayerName}의 일부 <sprite=\"Point\" name=\"Gold\">을 두 배로 만들고, 그렇지 않으면 동일한 <sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "{FriendU}以{Value3}%的概率将{PlayerName}的部分<sprite=\"Point\" name=\"Gold\">翻倍，否则失去相同的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{FriendU}{Value3}%の確率で {PlayerName} の一部の<sprite=\"Point\" name=\"Gold\">を倍にする。そうでなければ、同じ量の<sprite=\"Point\" name=\"Gold\">を失う。",
+        "ko": "{FriendU}{Value3}% 확률로 {PlayerName} 의 일부 <sprite=\"Point\" name=\"Gold\">을 두 배로 만들고, 그렇지 않으면 동일한 <sprite=\"Point\" name=\"Gold\">을 잃습니다.",
+        "zh-Hans": "{FriendU} 以 {Value3}%的概率将 {PlayerName} 的部分<sprite=\"Point\" name=\"Gold\">翻倍，否则失去相同的<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTakane",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Wood-Concealing Technique",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "나무 숨기 술법",
+        "zh-Hans": "木隐之术"
+      },
+      "authorText": {
+        "ko": "나무 숨기의 술",
+        "zh-Hans": "木隐的技术"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataVIP",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} takes fatal damage, HP is restored to 1. {Level} uses remaining.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が致命的なダメージを受けた時、ライフが1に回復する。残り{Level}回。",
+        "ko": "{PlayerName}가 치명적인 피해를 받을 시, 체력이 1로 회복됩니다. 남은 {Level}회.",
+        "zh-Hans": "{PlayerName}受到致命伤害时，生命回复至1，剩余{Level}次。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} が致命的なダメージを受けた時、ライフが1に回復する。残り {Level} 回。",
+        "ko": "{PlayerName} 가 치명적인 피해를 받을 시, 체력이 1로 회복됩니다. 남은 {Level} 회.",
+        "zh-Hans": "{PlayerName} 受到致命伤害时，生命值回复至1，剩余 {Level} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChouYan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName} takes no HP loss before next turn starts, gain {Level} HP.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始前までに{PlayerName}がライフを失わなかった場合、ライフを{Level}回復する。",
+        "ko": "다음 턴 시작 전까지 {PlayerName}가 체력을 잃지 않았을 경우, 체력을 {Level}회복합니다.",
+        "zh-Hans": "如果{PlayerName}在下一个回合开始前没有损失任何生命，恢复{Level}点生命。"
+      },
+      "authorText": {
+        "ja": "次のターン開始前までに {PlayerName} がライフを失わなかった場合、 {Level} 点のライフを得る。",
+        "ko": "다음 턴 시작 전까지 {PlayerName} 가 체력을 잃지 않았을 경우, {Level} 체력을 얻습니다.",
+        "zh-Hans": "如果 {PlayerName} 在下一个回合开始前没有损失任何生命值，获得 {Level} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataNMSL",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Permanently remove {Value1} cards of your choice from the draw pile for this combat. Gain <sprite=\"Point\" name=\"Gold\"> equal to {Value2} times the sum of those cards' costs.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札から{Value1}枚のカードを選んでこの戦闘から永続的に取り除く。それらのカードのコストの合計の{Value2}倍に相当する<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "뽑을 카드 더미에서 {Value1}장의 카드를 선택하여 이번 전투에서 영구히 제거합니다. 해당 카드들의 비용 합계의 {Value2}배에 해당하는 <sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "从抽牌堆中选择{Value1}张牌永久移出本次战斗。获得相当于那些牌费用之和{Value2}倍的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "山札から {Value1} 枚のカードを選んでこの戦闘から永続的に取り除く。それらのカードのコストの合計の {Value2} 倍に相当する<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "뽑기 더미에서 {Value1} 장의 카드를 선택하여 이번 전투에서 영구히 제거합니다. 해당 카드들의 비용 합계의 {Value2} 배에 해당하는 <sprite=\"Point\" name=\"Gold\">을 얻습니다.",
+        "zh-Hans": "从抽牌区中选择 {Value1} 张牌永久移出本次战斗。获得相当于那些牌费用之和 {Value2} 倍的<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Tenkyu Chimata| are added to the card pool.\nCan cheat in the casino during the first section of each act.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|天弓千亦|専用のカードが出現するようになる。\n各幕の第1節の間、カジノでイカサマができる。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |텐큐 치마타|의 전용 카드가 카드 풀에 추가됩니다.\n각 막의 첫 번째 구간 동안 카지노에서 속임수를 쓸 수 있습니다.",
+        "zh-Hans": "提供基础法力{Mana}，|天弓千亦|的专属卡牌会加入牌池。\n每一幕的第一节内可以在赌场内出老千。"
+      },
+      "authorText": {
+        "ja": "ベースマナに {Mana} を追加。|天弓千亦|固有のカードがカードプールに追加される。\n各幕の第1節の間、カジノでイカサマができる。",
+        "ko": "기본 마나에 {Mana} 를 추가합니다. |텐큐 치마타| 고유의 카드가 카드 풀에 추가됩니다.\n각 막의 첫 번째 구간 동안 카지노에서 속임수를 쓸 수 있습니다.",
+        "zh-Hans": "获得基础法力 {Mana} ， |天弓千亦| 的卡牌已被加入卡池。\n每一幕的第一节内可以在赌场内出老千"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataChouKa1",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Michigan Roll",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ミシガンロール",
+        "ko": "미시간 롤"
+      },
+      "authorText": {
+        "ja": "ミシガンルーレット",
+        "ko": "미시간 룰렛"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataAoeAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage to all enemies equal to {PlayerName}'s |Principal| stacks.\nThen reset {PlayerName}'s |Principal| to zero. All enemies gain |Bounty| equal to the actual damage dealt.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{PlayerName}の|元金|の層数に等しいダメージを与える。\nその後{PlayerName}の|元金|をゼロにし、すべての敵が実際に受けたダメージ値に相当する|賞金|を得る。",
+        "ko": "모든 적에게 {PlayerName}의 |원금| 스택 수에 해당하는 피해를 줍니다.\n그 후 {PlayerName}의 |원금|을 0으로 초기화하고, 모든 적은 실제로 받은 피해량에 해당하는 |현상금|을 얻습니다.",
+        "zh-Hans": "对所有敌人造成相当于{PlayerName}的|本金|层数的伤害。\n然后将{PlayerName}的|本金|清零，所有敌人获得相当于受到的实际伤害值的|赏金|。"
+      },
+      "authorText": {
+        "ja": "すべての敵に {PlayerName} の|元金|の層数に等しいダメージを与える。\nその後 {PlayerName} の|元金|をゼロにし、すべての敵が実際に受けたダメージ値に相当する|賞金|を得る。",
+        "ko": "모든 적에게 {PlayerName} 의 |원금| 스택 수에 해당하는 피해를 줍니다.\n그 후 {PlayerName} 의 |원금|을 0으로 초기화하고, 모든 적은 실제로 받은 피해량에 해당하는 |현상금|을 얻습니다.",
+        "zh-Hans": "对所有敌人造成相当于 {PlayerName} 的|本金|层数的伤害。\n然后将 {PlayerName} 的|本金|清零，所有敌人获得相当于受到的实际伤害值的|赏金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataExtraTurn",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain one extra turn and 30 |Principal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "追加ターンを1回と|元金|30を得る。",
+        "ko": "추가 턴을 1번, |원금|을 30 얻습니다."
+      },
+      "authorText": {
+        "ja": "1つの追加ターンと30|元金|を得る。",
+        "ko": "추가 턴 1개와 30 |원금|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHuiKou1",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After {OwnerName} plays a card requiring <sprite=\"Point\" name=\"Gold\">, gain 70% of payment as |Principal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が<sprite=\"Point\" name=\"Gold\">を消費するカードを使用した後、支払った額の70%の|元金|を得る。",
+        "ko": "{OwnerName}가 <sprite=\"Point\" name=\"Gold\">를 소모하는 카드를 사용한 후, 지불한 금액의 70%에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "当{OwnerName}打出需要支付<sprite=\"Point\" name=\"Gold\">的卡牌后，获得支付金额70%的|本金|。"
+      },
+      "authorText": {
+        "ja": "{OwnerName} が<sprite=\"Point\" name=\"Gold\">を消費するカードを使用した後、支払った<sprite=\"Point\" name=\"Gold\">の70%の|元金|を得る。",
+        "ko": "{OwnerName} 가 <sprite=\"Point\" name=\"Gold\">를 소모하는 카드를 사용한 후, 지불한 <sprite=\"Point\" name=\"Gold\">의 70%에 해당하는 |원금|을 얻습니다.",
+        "zh-Hans": "当 {OwnerName} 打出需要支付<sprite=\"Point\" name=\"Gold\">的卡牌后，获得支付的<sprite=\"Point\" name=\"Gold\">的70%的|本金|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataTongZhang",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "All Attack and Defense cards are played an extra time.\nFor each card played, lose some <sprite=\"Point\" name=\"Gold\"> at end of turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "所有攻击牌和防御牌会额外打出一次。\n每打出一张牌，回合结束时失去一些<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "所有的攻击和防御牌会被打出额外的一次。\n每打出一张牌，回合结束时失去一些<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataLoseHp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose an enemy to gain the |Vampire| effect. If that enemy already has this effect, restore all HP instead.\nThat enemy gains {Value1} stacks of |Bounty| and {Value2} turns of |Flawless|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵を1体選び、|吸血鬼|効果を得る。その敵がすでにこの効果を持っている場合、代わりにライフを全回復する。\nその敵は{Value1}層の|賞金|と{Value2}ターンの|天衣無縫|を得る。",
+        "ko": "적 하나를 선택하여 |흡혈귀| 효과를 얻게 합니다. 해당 적이 이미 이 효과를 가지고 있으면 전체 체력을 회복합니다.\n해당 적은 {Value1}스택의 |현상금|과 {Value2}턴의 |천의무봉|을 얻습니다.",
+        "zh-Hans": "选择一个敌人获得|吸血鬼|效果，如果该敌人已有此效果则回复全部生命。\n该敌人获得{Value1}层|赏金|和{Value2}回合|天衣无缝|。"
+      },
+      "authorText": {
+        "ja": "敵を1体選び、|吸血鬼|効果を得る。その敵がすでにこの効果を持っている場合、代わりにライフを全回復する。\nその敵は {Value1} 層の|賞金|と {Value2} ターンの|天衣無縫|を得る。",
+        "ko": "적 하나를 선택하여 |흡혈귀| 효과를 얻게 합니다. 해당 적이 이미 이 효과를 가지고 있으면 전체 체력을 회복합니다.\n해당 적은 {Value1} 스택의 |현상금|과 {Value2} 턴의 |천의무봉|을 얻습니다.",
+        "zh-Hans": "选择一个敌人获得|吸血鬼|效果，如果该敌人已有此效果则回复全部生命值。\n该敌人获得 {Value1} 层|赏金|和 {Value2} 回合|天衣无缝|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataDebuff2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} gains {Value1} stacks of |Temporary Firepower|, |Temporary Spirit|, |Divine Favor|, and |Debt|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は{Value1}層の|臨時火力|、|臨時霊力|、|神恩|、|借金|を得る。",
+        "ko": "{PlayerName}은 {Value1}스택의 |일시 화력|, |일시 영력|, |은총|, |부채|를 얻습니다.",
+        "zh-Hans": "{PlayerName}获得{Value1}层|暂得火力|、|暂得灵力|、|神恩|和|债务|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} は {Value1} 層の|臨時火力|、|臨時霊力|、|神恩|、|借金|を得る。",
+        "ko": "{PlayerName} 은 {Value1} 스택의 |일시 화력|, |일시 영력|, |은총|, |부채|를 얻습니다.",
+        "zh-Hans": "{PlayerName} 获得 {Value1} 层|暂得火力|、|暂得灵力|、|神恩|和|债务|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataExtraTurn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 30 <sprite=\"Point\" name=\"Gold\"> to choose one of the following two effects:\n{PlayerName} gains two extra turns.\n{PlayerName} gains 30 stacks of |Principal| and one extra turn.\n|Time Limit| {Mana}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "30点<sprite=\"Point\" name=\"Gold\">を消費し、以下の2つの効果から1つを選んで得る：\n{PlayerName}は2つの追加ターンを得る。\n{PlayerName}は30層の|元金|と1つの追加ターンを得る。\n|時間制限|{Mana}",
+        "ko": "30점<sprite=\"Point\" name=\"Gold\">을 지불하여 다음 두 가지 효과 중 하나를 선택하여 얻습니다:\n{PlayerName}은 추가 턴 2개를 얻습니다.\n{PlayerName}은 30스택의 |원금|과 추가 턴 1개를 얻습니다.\n|시간 제한| {Mana}",
+        "zh-Hans": "支付30点<sprite=\"Point\" name=\"Gold\">，从以下两个效果中选择一个获得：\n{PlayerName}获得两个额外回合。\n{PlayerName}获得30层|本金|和一个额外回合。\n|时间有限|{Mana}"
+      },
+      "authorText": {
+        "ja": "30点<sprite=\"Point\" name=\"Gold\">を消費し、以下の2つの効果から1つを選んで得る：\n{PlayerName} は2つの追加ターンを得る。\n{PlayerName} は30層の|元金|と1つの追加ターンを得る。\n|時間制限| {Mana}",
+        "ko": "30점<sprite=\"Point\" name=\"Gold\">을 지불하여 다음 두 가지 효과 중 하나를 선택하여 얻습니다:\n{PlayerName} 은 추가 턴 2개를 얻습니다.\n{PlayerName} 은 30스택의 |원금|과 추가 턴 1개를 얻습니다.\n|시간 제한| {Mana}",
+        "zh-Hans": "支付30点<sprite=\"Point\" name=\"Gold\">从以下两个效果中选择一个获得：\n{PlayerName} 获得两个额外回合。\n{PlayerName} 获得30层|本金|和一个额外回合。\n|时间限制| {Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataCustomReactor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is less than the enemy's current HP,\napply |Lock On| equal to half the gold difference to that enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "もし{PlayerName}の<sprite=\"Point\" name=\"Gold\">が敵の現在のライフより少ない場合、\n金額差の半分に相当する|ロックオン|を敵に付与する。",
+        "ko": "{PlayerName}의 <sprite=\"Point\" name=\"Gold\">이 적의 현재 체력보다 적으면,\n금액 차이의 절반에 해당하는 |록온|을 적에게 부여합니다.",
+        "zh-Hans": "如果{PlayerName}的<sprite=\"Point\" name=\"Gold\">少于敌人的当前生命，\n对敌人施加相当于金钱差额一半的|锁定|。"
+      },
+      "authorText": {
+        "ja": "もし {PlayerName} の<sprite=\"Point\" name=\"Gold\">が敵の現在のライフより少ない場合、\n金額差の半分に相当する|ロックオン|を敵に付与する。",
+        "ko": "{PlayerName} 의 <sprite=\"Point\" name=\"Gold\">이 적의 현재 체력보다 적으면,\n금액 차이의 절반에 해당하는 |록온|을 적에게 부여합니다.",
+        "zh-Hans": "如果 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">少于敌人的当前生命值，\n对敌人施加相当于金钱差额一半的|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataBlockU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay {Value1} <sprite=\"Point\" name=\"Gold\"> to gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}点<sprite=\"Point\" name=\"Gold\">を消費し、{Block}|ブロック|を得る。",
+        "ko": "{Value1}점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Block}의 |방어|를 얻습니다.",
+        "zh-Hans": "支付{Value1}点<sprite=\"Point\" name=\"Gold\">获得{Block}|格挡|。"
+      },
+      "authorText": {
+        "ja": "{Value1} 点<sprite=\"Point\" name=\"Gold\">を消費し、 {Block}|ブロック|を得る。",
+        "ko": "{Value1} 점<sprite=\"Point\" name=\"Gold\">을 지불하여 {Block} 의 |방어|를 얻습니다.",
+        "zh-Hans": "支付 {Value1} 点<sprite=\"Point\" name=\"Gold\">获得 {Block} |格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHuiKou1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After {OwnerName} plays a card requiring <sprite=\"Point\" name=\"Gold\">, gain 70% of payment as |Principal|. {Count} uses remaining.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が<sprite=\"Point\" name=\"Gold\">を消費するカードを使用した後、支払った額の70%の|元金|を得る。残り{Count}回。",
+        "ko": "{OwnerName}가 <sprite=\"Point\" name=\"Gold\">를 소모하는 카드를 사용한 후, 지불한 금액의 70%에 해당하는 |원금|을 얻습니다. 남은 {Count}회.",
+        "zh-Hans": "当{OwnerName}打出需要支付<sprite=\"Point\" name=\"Gold\">的卡牌后，获得支付金额70%的|本金|，剩余{Count}次。"
+      },
+      "authorText": {
+        "ja": "{OwnerName} が<sprite=\"Point\" name=\"Gold\">を消費するカードを使用した後、支払った<sprite=\"Point\" name=\"Gold\">の70%の|元金|を得る。残り {Count} 回。",
+        "ko": "{OwnerName} 가 <sprite=\"Point\" name=\"Gold\">를 소모하는 카드를 사용한 후, 지불한 <sprite=\"Point\" name=\"Gold\">의 70%에 해당하는 |원금|을 얻습니다. 남은 {Count} 회.",
+        "zh-Hans": "当 {OwnerName} 打出需要支付<sprite=\"Point\" name=\"Gold\">的卡牌后，获得支付的<sprite=\"Point\" name=\"Gold\">的70%的|本金|，剩余 {Count} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimata101",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose <sprite=\"Point\" name=\"Gold\"> equal to {Value1}% of {PlayerName}'s |Principal|. At the start of each turn, add a completely random uncommon card to the draw pile with |Exile|.\nIf {PlayerName} has no |Principal| or insufficient <sprite=\"Point\" name=\"Gold\">, the added card becomes a common card instead, with |Exile|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の{Value1}%|元金|に相当する<sprite=\"Point\" name=\"Gold\">を失う。各ターン開始時、完全にランダムなアンコモンカードを1枚山札に加え、|廃棄|を持つ。\n{PlayerName}が|元金|を1つも持たない、または<sprite=\"Point\" name=\"Gold\">が不足する場合、山札に加えるカードはコモンカードになり、|廃棄|を持つ。",
+        "ko": "{PlayerName}의 {Value1}% |원금|에 해당하는 <sprite=\"Point\" name=\"Gold\">을 잃습니다. 매 턴 시작 시 완전히 무작위인 고급 카드 1장을 뽑을 카드 더미에 추가하며, |소멸|을 가집니다.\n{PlayerName}에게 |원금|이 없거나 <sprite=\"Point\" name=\"Gold\">이 부족하면, 뽑을 카드 더미에 추가되는 카드는 일반 카드로 변경되며, |소멸|을 가집니다.",
+        "zh-Hans": "失去相当于{PlayerName}的{Value1}%|本金|的<sprite=\"Point\" name=\"Gold\">，每个回合开始时将一张完全随机的罕见牌加入抽牌堆，自带|放逐|。\n如果{PlayerName}没有任何|本金|或者<sprite=\"Point\" name=\"Gold\">不足，加入抽牌堆的牌改为普通牌，自带|放逐|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} の {Value1}%|元金|に相当する<sprite=\"Point\" name=\"Gold\">を失う。各ターン開始時、完全にランダムなアンコモンカードを1枚山札に加え、|廃棄|を持つ。\n{PlayerName} が|元金|を1つも持たない、または<sprite=\"Point\" name=\"Gold\">が不足する場合、山札に加えるカードはコモンカードになり、|廃棄|を持つ。",
+        "ko": "{PlayerName} 의 {Value1}% |원금|에 해당하는 <sprite=\"Point\" name=\"Gold\">을 잃습니다. 매 턴 시작 시 완전히 무작위인 언커먼 카드 1장을 뽑기 더미에 추가하며, |소멸|을 가집니다.\n{PlayerName} 에게 |원금|이 없거나 <sprite=\"Point\" name=\"Gold\">이 부족하면, 뽑기 더미에 추가되는 카드는 일반 카드로 변경되며, |소멸|을 가집니다.",
+        "zh-Hans": "失去相当于 {PlayerName} 的 {Value1}%|本金|的<sprite=\"Point\" name=\"Gold\">，每个回合开始时将一张完全随机的罕见卡加入抽牌区，自带|放逐|。\n如果 {PlayerName} 没有任何|本金|或者<sprite=\"Point\" name=\"Gold\">不足，加入抽牌区的牌改为普通卡，自带|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataLiXi",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At end of each turn, add some |Interest| to discard pile for some turns.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン終了時、|利息|を捨て札に加える。これが数ターン続く。",
+        "ko": "매 턴 종료 시, 버린 카드 더미에 |이자|를 섞어 넣습니다. 몇 턴간 지속됩니다.",
+        "zh-Hans": "每个回合结束时，将一些|利息|洗入弃牌堆，持续若干回合。"
+      },
+      "authorText": {
+        "ja": "各ターン終了時、捨て札に|利息|を加える。数ターン持続。",
+        "ko": "매 턴 종료 시, 버린 카드 더미에 |이자|를 넣습니다. 몇 턴간 지속됩니다.",
+        "zh-Hans": "每个回合结束时，将一些|利息|加入弃牌区，持续若干回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataNeiMu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of {PlayerName}'s turn, |Scry| {Scry}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|占術|{Scry}。",
+        "ko": "{PlayerName}의 턴 시작 시, |예지| {Scry}.",
+        "zh-Hans": "{PlayerName}的回合开始时，|占卜| {Scry} 。"
+      },
+      "authorText": {
+        "ja": "{PlayerName} のターン開始時、|占術|{Scry} 。",
+        "ko": "{PlayerName} 의 턴 시작 시, |예지| {Scry}.",
+        "zh-Hans": "{PlayerName} 的回合开始时，|占卜| {Scry} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TenkyuChimata_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TenkyuChimataHaoLing1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} takes damage, {PlayerName} gains {Level} |Block| and |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}がダメージを受けた時、{PlayerName}は{Level}点の|ブロック|と|バリア|を得る。",
+        "ko": "{OwnerName}가 피해를 받을 시, {PlayerName}는 {Level}의 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "当{OwnerName}受到伤害时，{PlayerName}获得{Level}点|格挡|和|护盾|。"
+      },
+      "authorText": {
+        "ja": "|賞金|を持つ敵が攻撃を受けた時、 {PlayerName} は {Level} 点の|ブロック|と|バリア|を得る。",
+        "ko": "|현상금|을 가진 적이 공격받을 시, {PlayerName} 는 {Level} 의 |방어|와 |보호막|을 얻습니다.",
+        "zh-Hans": "当拥有|赏金|的敌人受到攻击时， {PlayerName} 获得 {Level} 点|格挡|和|护盾|。"
+      }
+    }
+  ]
+}

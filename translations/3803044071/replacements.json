@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "workshopId": "3803044071",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DanSeQiYue",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "You cannot gain <sprite=\"ManaSprite\" name=\"P\"> (Philosophy) mana.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你无法获得<sprite=\"ManaSprite\" name=\"P\">（彩色）法力。"
+      },
+      "authorText": {
+        "zh-Hans": "你无法获得彩色法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "LieFengDunMian",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first Defense card each combat gains half as much |Barrier| and |Block|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每场战斗中，第一张防御牌获得的|护盾|和|格挡|减半。"
+      },
+      "authorText": {
+        "zh-Hans": "每场战斗第一次防御牌，获得的|护盾|和|格挡|减半。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WanMeiKaiMu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the first turn, draw {Value1} extra cards, double your mana, and convert all mana into <sprite=\"ManaSprite\" name=\"P\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "第一回合开始时，额外抽 {Value1} 张牌，法力翻倍，并将所有法力转换为<sprite=\"ManaSprite\" name=\"P\">。"
+      },
+      "authorText": {
+        "zh-Hans": "第一回合开始时，额外抽 {Value1} 张牌，法力翻倍，并将所有法力转换为|彩色|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "HextechMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "UndyingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When defeated, fully revive, gain |Summon|, and change this turn's intent to Do Nothing.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "被击败时满血复活，并获得|使魔|，本回合意图改为不做什么。"
+      },
+      "authorText": {
+        "zh-Hans": "被击败时满血复活，并获得|使魔|，本回合意图改为浑水摸鱼。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ZhanPinJinNang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "From Common, Uncommon, and Rare rarities, randomly present {Value1} Exhibits and choose {Value2} of them to gain.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从普通、罕见、稀有品质中，随机展示 {Value1} 个展品，选择其中 {Value2} 个获得。"
+      },
+      "authorText": {
+        "zh-Hans": "从普通、罕见、稀有品质中，随机 {Value1} 个展品，选择其中 {Value2} 个获得。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "JiBenFenLie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, duplicate every Basic card in the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获取时，你牌库中每张基础牌各复制一张加入牌库。"
+      },
+      "authorText": {
+        "zh-Hans": "获取时，你牌库中每张基本牌各复制一张加入牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DunKouChaiDao",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first Attack card each combat deals half damage.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每场战斗中，第一张攻击牌造成的伤害减半。"
+      },
+      "authorText": {
+        "zh-Hans": "每场战斗第一次攻击牌，造成伤害减半。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "HextechMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "HardToKillSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Cap damage taken per hit.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "限制单次受到的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "单次最高收到的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WanXiangErChong",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Your Attack and Ability cards are played twice.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你的攻击牌和能力牌打出两次。"
+      },
+      "authorText": {
+        "zh-Hans": "你的攻击牌和技能牌打出两次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DaiDuoJieJie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, all enemies' intent this turn becomes Do Nothing.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，所有敌人本回合的意图变为不做什么。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时，所有敌人意图变为浑水摸鱼。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WuChangJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, Basic Defense cards cost 0.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，基础防御牌费用变为 0。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时，基础防御卡费用变为 0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KongFeiZhouYin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play a card that costs 0, choose 1 card in hand to discard.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打出费用为 0 的牌时，选择 1 张手牌弃掉。"
+      },
+      "authorText": {
+        "zh-Hans": "打出费用为 0 的牌时，选择 1 张手牌弃置。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WuChangDanMu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, Basic Attack cards cost 0.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，基础攻击牌费用变为 0。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时，基础攻击卡费用变为 0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "HextechMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "KaiXuanKuiZeng",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Expel an enemy, gain {Value1} maximum life, {Value2} <sprite=\"Point\" name=\"Gold\">, and take an extra turn after the current turn ends.\nAt the start of Elite and Boss combats, treat this as having Expelled an enemy.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "退治敌人时，获得 {Value1} 点最大生命值，{Value2} 点<sprite=\"Point\" name=\"Gold\">，并在当前回合结束后进行一个额外回合。\n精英战和首领战开始时，视为退治敌人。"
+      },
+      "authorText": {
+        "zh-Hans": "治退敌人时，获得 {Value1} 点最大生命值，{Value2} 点<sprite=\"Point\" name=\"Gold\">，并在当前回合结束后进行一个额外回合。\n精英战和首领战开始时，视为治退敌人。"
+      }
+    }
+  ]
+}

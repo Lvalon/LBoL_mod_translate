@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "workshopId": "3580083850",
+  "entries": [
+    {
+      "assembly": "StagePractice",
+      "type": "StagePractice.JadeBoxes.StagePracticeAct2JadeBoxDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "JadeBox",
+      "path": [
+        "StagePracticeAct2JadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Stage Practice-Act 2-",
+      "values": {
+        "zh-Hans": "分幕练习·第2幕",
+        "zh-Hant": "分幕練習・第2幕",
+        "ja": "ステージ練習：第2章",
+        "ko": "스테이지 연습 – 2장",
+        "es": "Práctica — Acto 2",
+        "fr": "Entraînement — Acte 2",
+        "de": "Training – Akt 2",
+        "uk": "Тренування — Акт 2",
+        "ru": "Тренировка — Акт 2",
+        "hu": "Gyakorlás – 2. szín",
+        "pl": "Trening — Akt 2",
+        "vi": "Luyện tập – Chương 2"
+      }
+    },
+    {
+      "assembly": "StagePractice",
+      "type": "StagePractice.JadeBoxes.StagePracticeAct2JadeBoxDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "JadeBox",
+      "path": [
+        "StagePracticeAct2JadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start the game on Act 2. Allows you to choose additional bonuses.",
+      "values": {
+        "zh-Hans": "从第2幕开始游戏。可以选择额外奖励。",
+        "zh-Hant": "從第2幕開始遊戲。可以選擇額外獎勵。",
+        "ja": "第2章からゲームを始める。追加のボーナスを選べる。",
+        "ko": "2장부터 게임을 시작합니다. 추가 보너스를 선택할 수 있습니다.",
+        "es": "Empieza la partida en el acto 2. Puedes elegir recompensas adicionales.",
+        "fr": "Commencez la partie à l’acte 2. Vous pouvez choisir des bonus supplémentaires.",
+        "de": "Beginne den Durchlauf in Akt 2. Du kannst zusätzliche Boni wählen.",
+        "uk": "Почни гру з акту 2. Можеш вибрати додаткові бонуси.",
+        "ru": "Начните игру с акта 2. Можно выбрать дополнительные бонусы.",
+        "hu": "A futam a 2. színnel kezdődik. További bónuszokat választhatsz.",
+        "pl": "Zacznij grę od aktu 2. Możesz wybrać dodatkowe nagrody.",
+        "vi": "Bắt đầu lượt chạy từ chương 2. Bạn có thể chọn thêm phần thưởng."
+      }
+    },
+    {
+      "assembly": "StagePractice",
+      "type": "StagePractice.JadeBoxes.StagePracticeAct3JadeBoxDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "JadeBox",
+      "path": [
+        "StagePracticeAct3JadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Stage Practice-Act 3-",
+      "values": {
+        "zh-Hans": "分幕练习·第3幕",
+        "zh-Hant": "分幕練習・第3幕",
+        "ja": "ステージ練習：第3章",
+        "ko": "스테이지 연습 – 3장",
+        "es": "Práctica — Acto 3",
+        "fr": "Entraînement — Acte 3",
+        "de": "Training – Akt 3",
+        "uk": "Тренування — Акт 3",
+        "ru": "Тренировка — Акт 3",
+        "hu": "Gyakorlás – 3. szín",
+        "pl": "Trening — Akt 3",
+        "vi": "Luyện tập – Chương 3"
+      }
+    },
+    {
+      "assembly": "StagePractice",
+      "type": "StagePractice.JadeBoxes.StagePracticeAct3JadeBoxDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "JadeBox",
+      "path": [
+        "StagePracticeAct3JadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start the game on Act 3. Allows you to choose additional bonuses.",
+      "values": {
+        "zh-Hans": "从第3幕开始游戏。可以选择额外奖励。",
+        "zh-Hant": "從第3幕開始遊戲。可以選擇額外獎勵。",
+        "ja": "第3章からゲームを始める。追加のボーナスを選べる。",
+        "ko": "3장부터 게임을 시작합니다. 추가 보너스를 선택할 수 있습니다.",
+        "es": "Empieza la partida en el acto 3. Puedes elegir recompensas adicionales.",
+        "fr": "Commencez la partie à l’acte 3. Vous pouvez choisir des bonus supplémentaires.",
+        "de": "Beginne den Durchlauf in Akt 3. Du kannst zusätzliche Boni wählen.",
+        "uk": "Почни гру з акту 3. Можеш вибрати додаткові бонуси.",
+        "ru": "Начните игру с акта 3. Можно выбрать дополнительные бонусы.",
+        "hu": "A futam a 3. színnel kezdődik. További bónuszokat választhatsz.",
+        "pl": "Zacznij grę od aktu 3. Możesz wybrać dodatkowe nagrody.",
+        "vi": "Bắt đầu lượt chạy từ chương 3. Bạn có thể chọn thêm phần thưởng."
+      }
+    },
+    {
+      "assembly": "StagePractice",
+      "type": "StagePractice.JadeBoxes.StagePracticeAct4JadeBoxDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "JadeBox",
+      "path": [
+        "StagePracticeAct4JadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Stage Practice-Act 4-",
+      "values": {
+        "zh-Hans": "分幕练习·第4幕",
+        "zh-Hant": "分幕練習・第4幕",
+        "ja": "ステージ練習：第4章",
+        "ko": "스테이지 연습 – 4장",
+        "es": "Práctica — Acto 4",
+        "fr": "Entraînement — Acte 4",
+        "de": "Training – Akt 4",
+        "uk": "Тренування — Акт 4",
+        "ru": "Тренировка — Акт 4",
+        "hu": "Gyakorlás – 4. szín",
+        "pl": "Trening — Akt 4",
+        "vi": "Luyện tập – Chương 4"
+      }
+    },
+    {
+      "assembly": "StagePractice",
+      "type": "StagePractice.JadeBoxes.StagePracticeAct4JadeBoxDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "JadeBox",
+      "path": [
+        "StagePracticeAct4JadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start the game on Act 4. Allows you to choose additional bonuses.",
+      "values": {
+        "zh-Hans": "从第4幕开始游戏。可以选择额外奖励。",
+        "zh-Hant": "從第4幕開始遊戲。可以選擇額外獎勵。",
+        "ja": "第4章からゲームを始める。追加のボーナスを選べる。",
+        "ko": "4장부터 게임을 시작합니다. 추가 보너스를 선택할 수 있습니다.",
+        "es": "Empieza la partida en el acto 4. Puedes elegir recompensas adicionales.",
+        "fr": "Commencez la partie à l’acte 4. Vous pouvez choisir des bonus supplémentaires.",
+        "de": "Beginne den Durchlauf in Akt 4. Du kannst zusätzliche Boni wählen.",
+        "uk": "Почни гру з акту 4. Можеш вибрати додаткові бонуси.",
+        "ru": "Начните игру с акта 4. Можно выбрать дополнительные бонусы.",
+        "hu": "A futam a 4. színnel kezdődik. További bónuszokat választhatsz.",
+        "pl": "Zacznij grę od aktu 4. Możesz wybrać dodatkowe nagrody.",
+        "vi": "Bắt đầu lượt chạy từ chương 4. Bạn có thể chọn thêm phần thưởng."
+      }
+    }
+  ]
+}

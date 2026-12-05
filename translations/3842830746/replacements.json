@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "workshopId": "3842830746",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoZhendangbo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| and |Vulnerable| to all enemies.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人施加 {Value1} 回合|虚弱|和|易伤|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人施加 {Value1} 层|虚弱|和|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoShandianPili",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies, apply {Value1} stack{Value1:plural one='' other='s'} |Vulnerable|.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，施加 {Value1} 回合|易伤|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，施加 {Value1} 层|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoJienanSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play a |Dark| card, add a random Attack card to your hand.\nThat card has |Exile|, |Ethereal|, and costs 0.",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当你打出一张|黑暗|牌，将一张随机攻击牌加入手中。\n该牌具有|放逐|、|虚无|，且费用为 0。"
+      },
+      "authorText": {
+        "zh-Hans": "每当你打出一张|黑暗|牌，将一张随机攻击牌加入手中。\n该牌具有|放逐|、|虚无|，且费用为<sprite=\"ManaSprite\" name=\"0\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/UltimateSkillsEn.yaml",
+        "PreviousGenerationMiko_windows/UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "MikoUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "She doesn't have any Spell cards. ",
+      "sourceResource": "PreviousGenerationMiko_windows/UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "她没有符卡。"
+      },
+      "authorText": {
+        "zh-Hans": "注意到阿妈的时代在符卡规则之前，因此她没有符卡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoWuqingMenggongSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Your next {Level} Attack card(s) cost 0.",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你接下来 {Level} 张攻击牌费用为 0。"
+      },
+      "authorText": {
+        "zh-Hans": "你接下来 {Level} 张攻击牌费用为<sprite=\"ManaSprite\" name=\"0\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoKuangnuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever an attack card takes effect, gain {Level} Block.",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合内，每有一张攻击牌生效，获得 {Level} 点格挡。"
+      },
+      "authorText": {
+        "zh-Hans": "本回合内，每有一张攻击牌生效，获得 {Level} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoKuangnuSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "kuangnu",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "狂怒"
+      },
+      "authorText": {
+        "zh-Hans": "“铁斩波”"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoDarkSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Dark\" card. ",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "“黑暗”牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|黑暗|牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/ExhibitsEn.yaml",
+        "PreviousGenerationMiko_windows/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MikoHeiyu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the base mana. \nCards unique to |Previous Generation Miko| are added to the card pool.\nAt the start of {PlayerName}'s turn, lose {Value1} life.\nWhen {PlayerName}'s life is at or below half, gain {Value2} |Firepower|.",
+      "sourceResource": "PreviousGenerationMiko_windows/ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{Mana}。\n|先代博丽巫女|的专属卡牌会加入牌池。\n{PlayerName}的回合开始时，失去 {Value1} 点生命。\n当{PlayerName}的生命值不高于一半时，获得 {Value2} 点|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力 {Mana}，|阿妈|的专属卡牌会加入牌池。\n每回合开始时失去 {Value1} 生命，\n当生命值低于或等于半时，获得 {Value2} |火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoJingangbi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage, apply {Value1} |Weak|.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 回合|虚弱|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoDarkSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This card is regarded as a \"Dark\" card.",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "此牌被视为“黑暗”牌。"
+      },
+      "authorText": {
+        "zh-Hans": "此牌被视为|黑暗|牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoJienan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play a |Dark| card, add a random Attack card to your hand, it temporarily costs {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当你打出一张|黑暗|牌，将一张随机攻击牌加入手中，它的费用暂时变为{Mana}，并具有|放逐|、|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当你打出一张|黑暗|牌，将一张随机攻击牌加入手中，它|暂塑|为{Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoQipian",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} time{Value1:plural one='' other='s'}.\nIncrease the number of times by {Value2} for each |Vulnerable| the enemy has. ",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n该敌人每有一层|易伤|，次数增加 {Value2}。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n该敌人每有一层|易伤|，额外造成一次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/UltimateSkillsEn.yaml",
+        "PreviousGenerationMiko_windows/UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "MikoUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "She doesn't have any Spell cards. ",
+      "sourceResource": "PreviousGenerationMiko_windows/UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "她没有符卡。"
+      },
+      "authorText": {
+        "zh-Hans": "注意到阿妈的时代在符卡规则之前，因此她没有符卡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+        "PreviousGenerationMiko_windows/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MikoNiantuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, gain Block equal to {Level} times the number of times you lost life last turn.",
+      "sourceResource": "PreviousGenerationMiko_windows/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合开始时，获得等同于 {Level} 倍于上回合失去生命次数的格挡。"
+      },
+      "authorText": {
+        "zh-Hans": "每回合开始时，获得等同于 {Level} 倍于上回合失去生命次数的|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoTerrot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nEnd {PlayerName}'s turn. Then, take an extra turn.\n|Time Limit| <sprite=\"ManaSprite\" name=\"1\">.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value1} 点生命。\n结束{PlayerName}的回合，进行一个额外的回合。\n|时间有限|<sprite=\"ManaSprite\" name=\"1\">。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value1} 点生命。\n结束主角的回合，进行一个额外回合。\n|时间有限|<sprite=\"ManaSprite\" name=\"1\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoXueqiang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nGain {Block} |Block|.\nIf your life is at or below half, gain {Value2} |Shield| instead.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value1} 点生命。\n获得 {Block} 点|格挡|。\n如果你的生命值不高于一半，改为获得 {Value2} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value1} 点生命。\n获得 {Block} 点|格挡|。\n如果{PlayerName}的生命值低于一半，改为获得 {Value2} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/CardsEn.yaml",
+        "PreviousGenerationMiko_windows/CardsZhHans.yaml"
+      ],
+      "path": [
+        "MikoDiyuKuangtu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you draw a |Dark| card, that card takes effect against a random enemy, then enters the discard pile.",
+      "sourceResource": "PreviousGenerationMiko_windows/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当你抽到一张|黑暗|牌，该牌对随机敌人生效，然后进入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "每当你抽到一张|黑暗|牌，该牌对随机敌人 生效，然后进入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "PreviousGenerationMiko_windows",
+      "resources": [
+        "PreviousGenerationMiko_windows/ExhibitsEn.yaml",
+        "PreviousGenerationMiko_windows/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SealingOfuda",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the base mana. \nCards unique to |Previous Generation Miko| are added to the card pool.\n|Shoot| and |Serial Cleaver| regarded as |Dark| cards.\nAll |Dark| cards deal {Value1} additional damage.",
+      "sourceResource": "PreviousGenerationMiko_windows/ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{Mana}。\n|先代博丽巫女|的专属卡牌会加入牌池。\n|射击|和|深山菜刀狂|被视为|黑暗|牌。\n所有|黑暗|牌额外造成 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力 {Mana}，|阿妈|的专属卡牌会加入牌池。\n|射击|和|深山菜刀狂|牌被视为|黑暗|牌。\n所有|黑暗|牌额外造成 {Value1} 点伤害。"
+      }
+    }
+  ]
+}

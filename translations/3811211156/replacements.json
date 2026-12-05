@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "workshopId": "3811211156",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessShatranga",
+        "OnceBattle.GainContinuous"
+      ],
+      "sourceLocale": "en",
+      "source": "|When gaining| |Continuous|: {Part.AddTrap}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|获得||永续|时：{Part.AddTrap}。",
+        "zh-Hant": "|獲得||永續|時：{Part.AddTrap}。"
+      },
+      "authorText": {
+        "zh-Hans": "|获得||永续||时|：{Part.AddTrap}。",
+        "zh-Hant": "|獲得||永續||時|：{Part.AddTrap}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOSynchroStardust",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When a Status card is added|: |Exile| {SelfName}, then remove all Status cards from combat.\n|When| |Retained|: Gain {Value1} |Temporary Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|状态牌加入时|：|放逐|{SelfName}，然后将所有状态牌移出本场战斗。\n|被||保留|时：获得 {Value1} 点|暂得灵力|。",
+        "zh-Hant": "|狀態牌加入時|：|放逐|{SelfName}，然後將所有狀態牌移出本場戰鬥。\n|被||保留|時：獲得 {Value1} 點|暫得靈力|。"
+      },
+      "authorText": {
+        "zh-Hans": "|状态牌加入时|：|放逐|{SelfName}，然后将所有状态牌移出本场战斗。\n|被保留时|：获得 {Value1} 点|暂得灵力|。",
+        "zh-Hant": "|狀態牌加入時|：|放逐|{SelfName}，然後將所有狀態牌移出本場戰鬥。\n|被保留時|：獲得 {Value1} 點|暫得靈力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessCastellan",
+        "Line.Retained"
+      ],
+      "sourceLocale": "en",
+      "source": "|While| |Retained|: {PlayerName} receives no status effects from enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|保留||中|：{PlayerName}不会受到敌人施加的状态效果。",
+        "zh-Hant": "|保留||中|：{PlayerName}不會受到敵人施加的狀態效果。"
+      },
+      "authorText": {
+        "zh-Hans": "|保留中|：{PlayerName}不会受到敌人施加的状态效果。",
+        "zh-Hant": "|保留中|：{PlayerName}不會受到敵人施加的狀態效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessShatranga",
+        "Line.Retained"
+      ],
+      "sourceLocale": "en",
+      "source": "|While| |Retained|: After being hit by attacks {Value2} times this round, {PlayerName} takes no attack damage for the rest of the round.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|保留||中|：本轮中被攻击命中 {Value2} 次后，{PlayerName}本轮内不会受到攻击伤害。",
+        "zh-Hant": "|保留||中|：本輪中被攻擊命中 {Value2} 次後，{PlayerName}本輪內不會受到攻擊傷害。"
+      },
+      "authorText": {
+        "zh-Hans": "|保留中|：本轮中被攻击命中 {Value2} 次后，{PlayerName}本轮内不会受到攻击伤害。",
+        "zh-Hant": "|保留中|：本輪中被攻擊命中 {Value2} 次後，{PlayerName}本輪內不會受到攻擊傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessBastion",
+        "OnceBattle.GainContinuous"
+      ],
+      "sourceLocale": "en",
+      "source": "|When gaining| |Continuous|: {Part.Paste}, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|获得||永续|时：{Part.Paste}，获得 {Value1} 点|护盾|。",
+        "zh-Hant": "|獲得||永續|時：{Part.Paste}，獲得 {Value1} 點|護盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|获得||永续||时|：{Part.Paste}，获得 {Value1} 点|护盾|。",
+        "zh-Hant": "|獲得||永續||時|：{Part.Paste}，獲得 {Value1} 點|護盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOK9Case",
+        "OnceBattle.PlayedWithoutRetain"
+      ],
+      "sourceLocale": "en",
+      "source": "|When played without| |Retain|: {Part.Add}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|在没有||保留|时被打出：{Part.Add}。",
+        "zh-Hant": "|在沒有||保留|時被打出：{Part.Add}。"
+      },
+      "authorText": {
+        "zh-Hans": "|在没有||保留||时被打出|：{Part.Add}。",
+        "zh-Hant": "|在沒有||保留||時被打出|：{Part.Add}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessCastellan",
+        "OnceBattle.GainContinuous"
+      ],
+      "sourceLocale": "en",
+      "source": "|When gaining| |Continuous|: {Part.AddTrap}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|获得||永续|时：{Part.AddTrap}。",
+        "zh-Hant": "|獲得||永續|時：{Part.AddTrap}。"
+      },
+      "authorText": {
+        "zh-Hans": "|获得||永续||时|：{Part.AddTrap}。",
+        "zh-Hant": "|獲得||永續||時|：{Part.AddTrap}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessDestrier",
+        "OnceBattle.GainContinuous"
+      ],
+      "sourceLocale": "en",
+      "source": "|When gaining| |Continuous|: {Part.Add}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|获得||永续|时：{Part.Add}。",
+        "zh-Hant": "|獲得||永續|時：{Part.Add}。"
+      },
+      "authorText": {
+        "zh-Hans": "|获得||永续||时|：{Part.Add}。",
+        "zh-Hant": "|獲得||永續||時|：{Part.Add}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessDestrier",
+        "Line.Retained"
+      ],
+      "sourceLocale": "en",
+      "source": "|While| |Retained|: After {PlayerName} receives damage from a whole attack, deal {RetainedDamage} damage to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|保留||中|：{PlayerName}受到一整轮攻击后，对所有敌人造成 {RetainedDamage} 点伤害。",
+        "zh-Hant": "|保留||中|：{PlayerName}受到一整輪攻擊後，對所有敵人造成 {RetainedDamage} 點傷害。"
+      },
+      "authorText": {
+        "zh-Hans": "|保留中|：{PlayerName}受到一整轮攻击后，对所有敌人造成 {RetainedDamage} 点伤害。",
+        "zh-Hant": "|保留中|：{PlayerName}受到一整輪攻擊後，對所有敵人造成 {RetainedDamage} 點傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessVerdict",
+        "Once.Exile"
+      ],
+      "sourceLocale": "en",
+      "source": "|When added to discard pile|: You may |Exile| {SelfName}, then |Choose|: {Part.ExileFour}, or {Part.DiscardPaste}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|加入弃牌堆时|：你可以|放逐|{SelfName}，然后|抉择|：{Part.ExileFour}，或{Part.DiscardPaste}。",
+        "zh-Hant": "|加入棄牌堆時|：你可以|放逐|{SelfName}，然後|抉擇|：{Part.ExileFour}，或{Part.DiscardPaste}。"
+      },
+      "authorText": {
+        "zh-Hans": "|加入弃牌堆时|：你可以|放逐|{SelfName}，然后|选择|：{Part.ExileFour}，或{Part.DiscardPaste}。",
+        "zh-Hant": "|加入棄牌堆時|：你可以|放逐|{SelfName}，然後|選擇|：{Part.ExileFour}，或{Part.DiscardPaste}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessEndgame",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw a card.\n|While| |Unplayable|:\n{Line.Unlock}\n{Once.Summon}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽一张牌。\n|具有||禁止|时：\n{Line.Unlock}\n{Once.Summon}",
+        "zh-Hant": "抽一張牌。\n|具有||禁止|時：\n{Line.Unlock}\n{Once.Summon}"
+      },
+      "authorText": {
+        "zh-Hans": "抽一张牌。\n|具有||禁止||时|：\n{Line.Unlock}\n{Once.Summon}",
+        "zh-Hant": "抽一張牌。\n|具有||禁止||時|：\n{Line.Unlock}\n{Once.Summon}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOK9Case",
+        "Line.Retained"
+      ],
+      "sourceLocale": "en",
+      "source": "|While| |Retained|: |K9| cards deal {Value1} more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|保留||中|：|K9|牌造成的伤害增加 {Value1} 点。",
+        "zh-Hant": "|保留||中|：|K9|牌造成的傷害增加 {Value1} 點。"
+      },
+      "authorText": {
+        "zh-Hans": "|保留中|：|K9|牌造成的伤害增加 {Value1} 点。",
+        "zh-Hant": "|保留中|：|K9|牌造成的傷害增加 {Value1} 點。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOChessBastion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|, {Part.Exile}.\n{OnceBattle.GainContinuous}\n|When| |Retained|: Gain {Value2} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|，{Part.Exile}。\n{OnceBattle.GainContinuous}\n|被保留||时|：获得 {Value2} 点|格挡|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|，{Part.Exile}。\n{OnceBattle.GainContinuous}\n|被保留||時|：獲得 {Value2} 點|格擋|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|，{Part.Exile}。\n{OnceBattle.GainContinuous}\n|被保留时|：获得 {Value2} 点|格挡|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|，{Part.Exile}。\n{OnceBattle.GainContinuous}\n|被保留時|：獲得 {Value2} 點|格擋|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonYGO",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "YGOTearPerlereino",
+        "OnceBattle.PlayedWithoutRetain"
+      ],
+      "sourceLocale": "en",
+      "source": "|When played without| |Retain|: {Part.Add}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|在没有||保留|时被打出：{Part.Add}。",
+        "zh-Hant": "|在沒有||保留|時被打出：{Part.Add}。"
+      },
+      "authorText": {
+        "zh-Hans": "|在没有||保留||时被打出|：{Part.Add}。",
+        "zh-Hant": "|在沒有||保留||時被打出|：{Part.Add}。"
+      }
+    }
+  ]
+}

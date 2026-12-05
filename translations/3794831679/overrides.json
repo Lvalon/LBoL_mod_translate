@@ -1,0 +1,627 @@
+{
+  "schema": 1,
+  "workshopId": "3794831679",
+  "entries": [
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Exhibits.ReimuRBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Exhibit",
+      "path": [
+        "ReimuR",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "提供基础法力{BaseMana}，灵梦的专属卡牌会加入牌池。\n每当一名敌人被击败，获得 {Value1} 点|火力|，恢复 {Value2} 点生命。\n每当打出一张|阴阳玉牌|后，获得 {Value3} 点|暂得火力|和|暂得灵力|。",
+      "values": {
+        "en": "Adds {BaseMana} to the mana base. Reimu's exclusive cards are added to the card pool.\nWhenever an enemy is defeated, gain {Value1} |Firepower| and recover {Value2} life.\nWhenever you play a |Yin-Yang Orb| card, gain {Value3} |Temporary Firepower| and {Value3} |Temporary Spirit|.",
+        "zh-Hant": "提供基礎法力{BaseMana}，靈夢的專屬卡牌會加入牌池。\n每當一名敵人被擊敗，獲得 {Value1} 點|火力|，恢復 {Value2} 點生命。\n每當打出一張|陰陽玉牌|後，獲得 {Value3} 點|暫得火力|和|暫得靈力|。",
+        "ja": "マナ基盤に{BaseMana}を加え、霊夢専用のカードが出現するようになる。\n敵を1体倒すたび、|火力|{Value1}を得て、ライフを{Value2}回復する。\n|陰陽玉|カードを使用するたび、|臨時火力|と|臨時霊力|を{Value3}ずつ得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. 레이무의 전용 카드가 카드 풀에 추가됩니다.\n적을 쓰러뜨릴 때마다 |화력|을 {Value1} 얻고 체력을 {Value2} 회복합니다.\n|음양옥| 카드를 사용할 때마다 |일시 화력|과 |일시 영력|을 {Value3}씩 얻습니다.",
+        "es": "Añade {BaseMana} al maná base. Las cartas exclusivas de Reimu se añaden al grupo de cartas.\nCada vez que derrotes a un enemigo, gana {Value1} de |Poder| y cura {Value2} de vida.\nCada vez que juegues una carta de |Orbe yin-yang|, gana {Value3} de |Poder temporal| y {Value3} de |Espíritu temporal|.",
+        "fr": "Ajoute {BaseMana} à la base de mana. Les cartes exclusives à Reimu sont ajoutées aux cartes disponibles.\nChaque fois qu'un ennemi est vaincu, gagnez {Value1} |Puissance{Value1:plural one='' other='s'}| et récupérez {Value2} point{Value2:plural one='' other='s'} de vie.\nChaque fois que vous jouez une carte |Orbe Yin-Yang|, gagnez {Value3} |Puissance{Value3:plural one=' temporaire' other='s temporaires'}| et autant d'|Esprit{Value3:plural one=' temporaire' other='s temporaires'}|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu. Reimus exklusive Karten werden dem Kartenpool hinzugefügt.\nJedes Mal, wenn ein Feind besiegt wird, erhalte {Value1} |Feuerkraft| und heile {Value2} Leben.\nErhalte jedes Mal, wenn du eine |Yin-Yang-Kugel|-Karte spielst, je {Value3} |temporäre Feuerkraft| und |temporären Geist|.",
+        "uk": "Додає {BaseMana} до загальної мани. Унікальні карти Рейму потрапляють до вибору карт.\nЩоразу, коли ворога здолано, отримуєш {Value1} |Сили| й відновлюєш {Value2} здоров'я.\nЩоразу після розіграшу карти |Сфери Їнь-Ян| отримуєш по {Value3} |Тимчасової Сили| й |Тимчасового Духу|.",
+        "ru": "Добавляет {BaseMana} к базовой мане. Уникальные карты Рэйму добавляются в пул карт.\nПри поражении врага даёт {Value1} |Огневой мощи| и восстанавливает {Value2} здоровья.\nПосле розыгрыша каждой карты |Сферы Инь-Ян| даёт по {Value3} |Временной Огневой мощи| и |Временной Духовности|.",
+        "hu": "{BaseMana} manát tesz a manabázisba. Reimu egyedi kártyái bekerülnek a kártyakészletbe.\nMinden legyőzött ellenfél után {Value1} |Tűzerőt| ad és {Value2} életerőt gyógyít.\nMinden kijátszott |Jin-Jang Gömb| kártya után {Value3} |Ideiglenes Tűzerőt| és ugyanennyi |Ideiglenes Lelket| ad.",
+        "pl": "Dodaje {BaseMana} do bazy many. Unikalne karty Reimu trafiają do puli kart.\nGdy wróg zostanie pokonany, zyskaj {Value1} |Mocy| i odzyskaj {Value2:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nPo każdym zagraniu karty |Kuli Yin-Yang| zyskaj po {Value3} |Tymczasowej Mocy| i |Tymczasowego Uduchowienia|.",
+        "vi": "Thêm {BaseMana} vào kho mana. Các lá bài độc quyền của Reimu được thêm vào nguồn thẻ.\nMỗi khi một kẻ địch bị hạ gục, nhận {Value1} |Hỏa Lực| và hồi {Value2} HP.\nMỗi khi chơi một lá thuộc nhóm |Âm Dương Ngọc|, nhận {Value3} |Hỏa Lực Tạm Thời| và {Value3} |Linh Lực Tạm Thời|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Exhibits.YinyangXueyinSeNameDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "StatusEffect",
+      "path": [
+        "YinyangXueyinSe",
+        "Name"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "渴望鲜血的阴阳玉",
+      "values": {
+        "en": "Bloodthirsty Yin-Yang Orb",
+        "zh-Hant": "渴望鮮血的陰陽玉",
+        "ja": "血に飢えた陰陽玉",
+        "ko": "피에 굶주린 음양옥",
+        "es": "Orbe yin-yang sanguinario",
+        "fr": "Orbe Yin-Yang Sanguinaire",
+        "de": "Blutrünstige Yin-Yang-Kugel",
+        "uk": "Кривава Сфера Їнь-Ян",
+        "ru": "Кровожадная сфера Инь-Ян",
+        "hu": "Vérszomjas Jin-Jang Gömb",
+        "pl": "Krwiożercza Kula Yin-Yang",
+        "vi": "Khối cầu Âm Dương khát máu"
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.StatusEffects.GraceBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "StatusEffect",
+      "path": [
+        "Grace",
+        "Brief"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "神恩视为火力和灵力，在对一张卡牌或符卡生效后消失。\n回合结束时，如果仍拥有神恩，获得1层闪避。",
+      "values": {
+        "en": "Divine Favor counts as Firepower and Spirit. It wears off after taking effect on a card or Spell Card.\nAt the end of the turn, if you still have Divine Favor, gain 1 Graze.",
+        "zh-Hant": "神恩視為火力和靈力，在對一張卡牌或符卡生效後消失。\n回合結束時，如果仍擁有神恩，獲得1層閃避。",
+        "ja": "神恩は火力と霊力として扱う。カードまたはスペルカードに効果が適用されると失われる。\nターン終了時、神恩が残っているなら、グレイズを1得る。",
+        "ko": "은총은 화력과 영력으로 취급되며, 카드나 스펠 카드에 효과가 적용된 후 사라집니다.\n턴 종료 시 은총이 남아 있다면 그레이즈를 1 얻습니다.",
+        "es": "Gracia divina cuenta como Poder y Espíritu. Desaparece después de surtir efecto en una carta o Carta mágica.\nAl final del turno, si aún tienes Gracia divina, gana 1 de Evasión.",
+        "fr": "Faveur Divine compte comme Puissance et Esprit. Elle disparaît après avoir affecté une carte ou une Carte Sort.\nÀ la fin du tour, si vous avez encore Faveur Divine, gagnez 1 Esquive.",
+        "de": "Göttliche Gunst zählt als Feuerkraft und Geist. Sie verfällt, nachdem sie sich auf eine Karte oder Zauberkarte ausgewirkt hat.\nErhalte am Ende des Zuges 1 Ausweichen, wenn du noch Göttliche Gunst hast.",
+        "uk": "Благодать діє як Сила й Дух. Вона зникає після того, як подіє на карту або Карту Вмінь.\nНаприкінці ходу, якщо Благодать ще діє, отримуєш 1 Маневр.",
+        "ru": "Божественная милость действует как Огневая мощь и Духовность. Она исчезает после того, как подействует на карту или Спелл-карту.\nВ конце хода, если Божественная милость ещё действует, даёт 1 Уворот.",
+        "hu": "Az Isteni Szívesség Tűzerőnek és Léleknek is számít. Eltűnik, miután hatással volt egy kártyára vagy Varázskártyára.\nA forduló végén, ha még van Isteni Szívességed, 1 Kitérést kapsz.",
+        "pl": "Boska Przychylność działa jak Moc i Uduchowienie. Znika, gdy wpłynie na kartę lub Kartę Zaklęć.\nNa końcu tury, jeśli nadal masz Boską Przychylność, zyskaj 1 Uniku.",
+        "vi": "Phước Lành được tính như Hỏa Lực và Linh Lực, rồi biến mất sau khi có tác dụng lên một lá bài hoặc Bài Phép.\nKhi kết thúc lượt, nếu vẫn còn Phước Lành, nhận 1 Né Tránh."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.StatusEffects.GraceBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "StatusEffect",
+      "path": [
+        "Grace",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "下一次造成攻击伤害或获得格挡、护盾时，其数值增加 {Level}，然后失去|神恩|。\n回合结束时，如果仍拥有|神恩|，获得1层|闪避|。",
+      "values": {
+        "en": "The next time you deal attack damage or gain Block or Barrier, increase that amount by {Level}, then lose |Divine Favor|.\nAt the end of the turn, if you still have |Divine Favor|, gain 1 |Graze|.",
+        "zh-Hant": "下一次造成攻擊傷害或獲得格擋、護盾時，其數值增加 {Level}，然後失去|神恩|。\n回合結束時，如果仍擁有|神恩|，獲得1層|閃避|。",
+        "ja": "次に攻撃ダメージを与えるか、ブロックまたはバリアを得るとき、その値が{Level}増加し、|神恩|を失う。\nターン終了時、|神恩|が残っているなら、|グレイズ|を1得る。",
+        "ko": "다음에 공격 피해를 주거나 방어 또는 보호막을 얻을 때 그 수치가 {Level} 증가하고 |은총|을 잃습니다.\n턴 종료 시 |은총|이 남아 있다면 |그레이즈|를 1 얻습니다.",
+        "es": "La próxima vez que inflijas daño de ataque o ganes Bloqueo o Barrera, aumenta esa cantidad en {Level} y luego pierde |Gracia divina|.\nAl final del turno, si aún tienes |Gracia divina|, gana 1 de |Evasión|.",
+        "fr": "La prochaine fois que vous infligez des dégâts d'attaque ou gagnez du Bouclier ou de la Barrière, augmentez cette valeur de {Level}, puis perdez |Faveur Divine|.\nÀ la fin du tour, si vous avez encore |Faveur Divine|, gagnez 1 |Esquive|.",
+        "de": "Wenn du das nächste Mal Angriffsschaden verursachst oder Block oder Barriere erhältst, erhöhe diesen Wert um {Level} und verliere dann |Göttliche Gunst|.\nErhalte am Ende des Zuges 1 |Ausweichen|, wenn du noch |Göttliche Gunst| hast.",
+        "uk": "Коли наступного разу завдаєш шкоди атакою або отримуєш Блок чи Бар'єр, ця величина збільшується на {Level}, після чого втрачаєш |Благодать|.\nНаприкінці ходу, якщо ще маєш |Благодать|, отримуєш 1 |Маневр|.",
+        "ru": "В следующий раз, когда вы наносите урон атакой или получаете Защиту или Барьер, это значение увеличивается на {Level}, затем вы теряете |Божественную милость|.\nВ конце хода, если у вас ещё есть |Божественная милость|, даёт 1 |Уворот|.",
+        "hu": "Amikor legközelebb támadással sebzel, Blokkolást vagy Gátat kapsz, az érték {Level} ponttal nő, majd elveszted az |Isteni Szívességet|.\nA forduló végén, ha még van |Isteni Szívességed|, 1 |Kitérést| kapsz.",
+        "pl": "Gdy następnym razem zadasz obrażenia atakiem albo zyskasz Blok lub Barierę, zwiększ tę wartość o {Level}, a następnie strać |Boską Przychylność|.\nNa końcu tury, jeśli nadal masz |Boską Przychylność|, zyskaj 1 |Uniku|.",
+        "vi": "Lần tới khi gây sát thương bằng đòn tấn công hoặc nhận Khiên hay Hộ Giáp, tăng giá trị đó thêm {Level}, sau đó mất |Phước Lành|.\nKhi kết thúc lượt, nếu vẫn còn |Phước Lành|, nhận 1 |Né Tránh|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.StatusEffects.ReverseJiejieSeBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "StatusEffect",
+      "path": [
+        "ReverseJiejieSe",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "每当主角获得或失去一个正面效果时，获得 {Level} 点|护盾|。",
+      "values": {
+        "en": "Whenever you gain or lose a buff, gain {Level} |Barrier|.",
+        "zh-Hant": "每當主角獲得或失去一個正面效果時，獲得 {Level} 點|護盾|。",
+        "ja": "プレイヤーがバフを得るか失うたび、{Level}|バリア|を得る。",
+        "ko": "버프를 얻거나 잃을 때마다 |보호막|을 {Level} 얻습니다.",
+        "es": "Cada vez que ganes o pierdas un efecto positivo, gana {Level} de |Barrera|.",
+        "fr": "Chaque fois que vous gagnez ou perdez un bonus, gagnez {Level} |Barrière{Level:plural one='' other='s'}|.",
+        "de": "Jedes Mal, wenn du einen positiven Effekt erhältst oder verlierst, erhalte {Level} |Barriere|.",
+        "uk": "Отримуєш {Level} |Бар'єру| щоразу, коли отримуєш або втрачаєш позитивний ефект.",
+        "ru": "Даёт {Level} |Барьера| каждый раз, когда вы получаете или теряете положительный эффект.",
+        "hu": "Amikor erősítést kapsz vagy vesztesz el, {Level} |Gátat| kapsz.",
+        "pl": "Gdy zyskasz lub stracisz wzmocnienie, zyskaj {Level} |Bariery|.",
+        "vi": "Mỗi khi nhận hoặc mất một hiệu ứng có lợi, nhận {Level} |Hộ Giáp|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ChangzhizhenBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "Changzhizhen",
+        "Name"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "常置阵",
+      "values": {
+        "en": "Permanent Border",
+        "zh-Hant": "常置陣",
+        "ja": "常置陣",
+        "ko": "상치진",
+        "es": "Frontera permanente",
+        "fr": "Frontière Permanente",
+        "de": "Permanente Grenze",
+        "uk": "Одвічний Бар'єр",
+        "ru": "Устойчивый барьер",
+        "hu": "Örök Határ",
+        "pl": "Stała Bariera",
+        "vi": "Pháp Trận Vĩnh Cửu"
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ChangzhizhenBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "Changzhizhen",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "回合结束时：对所有敌人造成 {Value1} 点伤害。\n手牌中：当主角失去一个正面效果时，伤害提高 {Value2} 点。",
+      "values": {
+        "en": "At the end of the turn: Deal {Value1} damage to each enemy.\nWhile in hand: Whenever you lose a buff, increase this card's damage by {Value2}.",
+        "zh-Hant": "回合結束時：對所有敵人造成 {Value1} 點傷害。\n手牌中：當主角失去一個正面效果時，傷害提高 {Value2} 點。",
+        "ja": "ターン終了時：敵全体に{Value1}ダメージを与える。\n手札効果：プレイヤーがバフを失うたび、ダメージが{Value2}増加する。",
+        "ko": "턴 종료 시: 모든 적에게 피해를 {Value1} 줍니다.\n손에 있을 경우: 버프를 잃을 때마다 이 카드의 피해량이 {Value2} 증가합니다.",
+        "es": "Al final del turno: inflige {Value1} de daño a cada enemigo.\nMientras esté en la mano: cada vez que pierdas un efecto positivo, aumenta el daño de esta carta en {Value2}.",
+        "fr": "Fin du tour : infligez {Value1} dégât{Value1:plural one='' other='s'} à chaque ennemi.\nEn main : chaque fois que vous perdez un bonus, augmentez les dégâts de cette carte de {Value2}.",
+        "de": "Am Ende des Zuges: Verursache an allen Feinden {Value1} Schaden.\nAuf der Hand: Jedes Mal, wenn du einen positiven Effekt verlierst, erhöhe den Schaden dieser Karte um {Value2}.",
+        "uk": "Наприкінці ходу: завдає {Value1} шкоди усім ворогам.\nДоки в руці: щоразу, коли втрачаєш позитивний ефект, шкода цієї карти збільшується на {Value2}.",
+        "ru": "В конце хода: наносит {Value1} урона всем врагам.\nПока находится в руке: урон этой карты повышается на {Value2} каждый раз, когда вы теряете положительный эффект.",
+        "hu": "A forduló végén: {Value1} sebzést okoz minden ellenfélnek.\nAmíg kézben van: minden elvesztett erősítés után {Value2} ponttal nő a kártya sebzése.",
+        "pl": "Na końcu tury: zadaj {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nGdy w ręce: gdy stracisz wzmocnienie, zwiększ obrażenia tej karty o {Value2}.",
+        "vi": "Khi kết thúc lượt: Gây {Value1} sát thương lên tất cả kẻ địch.\nKhi trên tay: Mỗi khi mất một hiệu ứng có lợi, sát thương của lá này tăng thêm {Value2}."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReimuFreeAttackBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReimuFreeAttack",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "获得 {Shield} 点|护盾|。\n下 {Value1} 张攻击牌费用为{Mana}。",
+      "values": {
+        "en": "Gain {Shield} |Barrier|.\nThe next {Value1} attack card{Value1:plural one='' other='s'} played cost{Value1:plural one='s' other=''} {Mana} to play.",
+        "zh-Hant": "獲得 {Shield} 點|護盾|。\n下 {Value1} 張攻擊牌費用為{Mana}。",
+        "ja": "{Shield}|バリア|を得る。\n次の{Value1}つの攻撃カードのコストを{Mana}にする。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n앞으로 사용할 {Value1}장의 공격 카드의 코스트가 {Mana}가 됩니다.",
+        "es": "Gana {Shield} de |Barrera|.\nLa{Value1:plural one=' siguiente carta' other='s siguientes % cartas'} de ataque jugada{Value1:plural one=' cuesta' other='s cuestan'} {Mana} para usarse.",
+        "fr": "Gagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.\nLe coût {Value1:plural one='de la prochaine carte' other='des % prochaines cartes'} d'attaque est de {Mana}.",
+        "de": "Erhalte {Shield} |Barriere|.\nDie {Value1:plural one='nächste Angriffskarte kostet' other='nächsten % Angriffskarten kosten'} {Mana}.",
+        "uk": "Отримуєш {Shield} |Бар'єру|.\n{Value1:plural one='Наступна карта' few='Наступні % карти' many='Наступні % карт'} атаки {Value1:plural one='коштуватиме' other='коштуватимуть'} {Mana}.",
+        "ru": "Даёт {Shield} |Барьера|.\n{Value1:plural one='Следующая атака будет' other='Следующие % атаки будут'} стоить {Mana}.",
+        "hu": "{Shield} |Gátat| ad.\nA következő {Value1} kijátszott támadás kártya {Mana} manába kerül.",
+        "pl": "Zyskaj {Shield} |Bariery|.\n{Value1:plural one='Następna karta Ataku kosztuje' other='Koszt kolejnych kart Ataku (% szt.) wynosi'} {Mana}.",
+        "vi": "Nhận {Shield} |Hộ Giáp|.\n{Value1} lá Tấn Công tiếp theo tạm thời tốn {Mana} để chơi."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReimuHeavyAttackBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReimuHeavyAttack",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "随机造成 {Damage} 至 {MaxDamage} 点伤害。",
+      "values": {
+        "en": "Deal a random amount of damage between {Damage} and {MaxDamage}.",
+        "zh-Hant": "隨機造成 {Damage} 至 {MaxDamage} 點傷害。",
+        "ja": "{Damage}～{MaxDamage}の範囲でランダムなダメージを与える。",
+        "ko": "{Damage}에서 {MaxDamage} 사이의 무작위 피해를 줍니다.",
+        "es": "Inflige una cantidad aleatoria de daño entre {Damage} y {MaxDamage}.",
+        "fr": "Infligez une quantité aléatoire de dégâts comprise entre {Damage} et {MaxDamage}.",
+        "de": "Verursache einen zufälligen Schadenswert zwischen {Damage} und {MaxDamage}.",
+        "uk": "Завдає випадкову кількість шкоди від {Damage} до {MaxDamage}.",
+        "ru": "Наносит случайное количество урона от {Damage} до {MaxDamage}.",
+        "hu": "{Damage} és {MaxDamage} közötti véletlenszerű sebzést okoz.",
+        "pl": "Zadaj losową liczbę obrażeń od {Damage} do {MaxDamage}.",
+        "vi": "Gây một lượng sát thương ngẫu nhiên từ {Damage} đến {MaxDamage}."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReimuHeavyAttackBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReimuHeavyAttack",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "随机造成 {Damage} 至 {MaxDamage} 点伤害。",
+      "values": {
+        "en": "Deal a random amount of damage between {Damage} and {MaxDamage}.",
+        "zh-Hant": "隨機造成 {Damage} 至 {MaxDamage} 點傷害。",
+        "ja": "{Damage}～{MaxDamage}の範囲でランダムなダメージを与える。",
+        "ko": "{Damage}에서 {MaxDamage} 사이의 무작위 피해를 줍니다.",
+        "es": "Inflige una cantidad aleatoria de daño entre {Damage} y {MaxDamage}.",
+        "fr": "Infligez une quantité aléatoire de dégâts comprise entre {Damage} et {MaxDamage}.",
+        "de": "Verursache einen zufälligen Schadenswert zwischen {Damage} und {MaxDamage}.",
+        "uk": "Завдає випадкову кількість шкоди від {Damage} до {MaxDamage}.",
+        "ru": "Наносит случайное количество урона от {Damage} до {MaxDamage}.",
+        "hu": "{Damage} és {MaxDamage} közötti véletlenszerű sebzést okoz.",
+        "pl": "Zadaj losową liczbę obrażeń od {Damage} do {MaxDamage}.",
+        "vi": "Gây một lượng sát thương ngẫu nhiên từ {Damage} đến {MaxDamage}."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReimuWeiyanBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReimuWeiyan",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "对所有敌人施加 {Value2} 点|暂失火力|和{Value1} 回合|虚弱|。",
+      "values": {
+        "en": "Apply {Value2} |Temporary Firepower Down| and {Value1} |Weak| to each enemy.",
+        "zh-Hant": "對所有敵人施加 {Value2} 點|暫失火力|和{Value1} 回合|虛弱|。",
+        "ja": "敵全体に|臨時火力ダウン|{Value2}と|脱力|{Value1}を与える。",
+        "ko": "모든 적에게 |일시 화력 저하|를 {Value2}, |허약|을 {Value1} 부여합니다.",
+        "es": "Aplica {Value2} de |Reducción temporal de poder| y {Value1} de |Débil| a cada enemigo.",
+        "fr": "Appliquez {Value2} |Diminution{Value2:plural one='' other='s'} temporaire{Value2:plural one='' other='s'} de puissance| et {Value1} |Faible{Value1:plural one='' other='s'}| à chaque ennemi.",
+        "de": "|Senke temporär die Feuerkraft| aller Feinde um {Value2} und füge ihnen {Value1} |Schwach| zu.",
+        "uk": "Завдає {Value2} |Тимчасової Втрати Сили| та {Value1} |Слабкості| усім ворогам.",
+        "ru": "Накладывает {Value2} |Временного Понижения Огневой мощи| и {Value1} |Слабости| на всех врагов.",
+        "hu": "{Value2} |Ideiglenes Tűzerőcsökkentést| és {Value1} |Gyengeséget| tesz minden ellenfélre.",
+        "pl": "Nałóż {Value2} |Tymczasowej Utraty Mocy| i {Value1} |Bezsilności| na wszystkich wrogów.",
+        "vi": "Yểm {Value2} |Tạm Giảm Hỏa Lực| và {Value1} |Suy Nhược| lên từng kẻ địch."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReimuWeiyanBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReimuWeiyan",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "对所有敌人施加 {Value2} 点|暂失火力|和{Value1} 回合|虚弱|。",
+      "values": {
+        "en": "Apply {Value2} |Temporary Firepower Down| and {Value1} |Weak| to each enemy.",
+        "zh-Hant": "對所有敵人施加 {Value2} 點|暫失火力|和{Value1} 回合|虛弱|。",
+        "ja": "敵全体に|臨時火力ダウン|{Value2}と|脱力|{Value1}を与える。",
+        "ko": "모든 적에게 |일시 화력 저하|를 {Value2}, |허약|을 {Value1} 부여합니다.",
+        "es": "Aplica {Value2} de |Reducción temporal de poder| y {Value1} de |Débil| a cada enemigo.",
+        "fr": "Appliquez {Value2} |Diminution{Value2:plural one='' other='s'} temporaire{Value2:plural one='' other='s'} de puissance| et {Value1} |Faible{Value1:plural one='' other='s'}| à chaque ennemi.",
+        "de": "|Senke temporär die Feuerkraft| aller Feinde um {Value2} und füge ihnen {Value1} |Schwach| zu.",
+        "uk": "Завдає {Value2} |Тимчасової Втрати Сили| та {Value1} |Слабкості| усім ворогам.",
+        "ru": "Накладывает {Value2} |Временного Понижения Огневой мощи| и {Value1} |Слабости| на всех врагов.",
+        "hu": "{Value2} |Ideiglenes Tűzerőcsökkentést| és {Value1} |Gyengeséget| tesz minden ellenfélre.",
+        "pl": "Nałóż {Value2} |Tymczasowej Utraty Mocy| i {Value1} |Bezsilności| na wszystkich wrogów.",
+        "vi": "Yểm {Value2} |Tạm Giảm Hỏa Lực| và {Value1} |Suy Nhược| lên từng kẻ địch."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReverseJiejieBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReverseJiejie",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "当主角获得或失去一个正面效果时，获得 {Value1} 点|护盾|。",
+      "values": {
+        "en": "Whenever you gain or lose a buff, gain {Value1} |Barrier|.",
+        "zh-Hant": "當主角獲得或失去一個正面效果時，獲得 {Value1} 點|護盾|。",
+        "ja": "プレイヤーがバフを得るか失うたび、{Value1}|バリア|を得る。",
+        "ko": "버프를 얻거나 잃을 때마다 |보호막|을 {Value1} 얻습니다.",
+        "es": "Cada vez que ganes o pierdas un efecto positivo, gana {Value1} de |Barrera|.",
+        "fr": "Chaque fois que vous gagnez ou perdez un bonus, gagnez {Value1} |Barrière{Value1:plural one='' other='s'}|.",
+        "de": "Jedes Mal, wenn du einen positiven Effekt erhältst oder verlierst, erhalte {Value1} |Barriere|.",
+        "uk": "Отримуєш {Value1} |Бар'єру| щоразу, коли отримуєш або втрачаєш позитивний ефект.",
+        "ru": "Даёт {Value1} |Барьера| каждый раз, когда вы получаете или теряете положительный эффект.",
+        "hu": "Amikor erősítést kapsz vagy vesztesz el, {Value1} |Gátat| kapsz.",
+        "pl": "Gdy zyskasz lub stracisz wzmocnienie, zyskaj {Value1} |Bariery|.",
+        "vi": "Mỗi khi nhận hoặc mất một hiệu ứng có lợi, nhận {Value1} |Hộ Giáp|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ReverseJiejieBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ReverseJiejie",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "当主角获得或失去一个正面效果时，获得 {Value1} 点|护盾|。",
+      "values": {
+        "en": "Whenever you gain or lose a buff, gain {Value1} |Barrier|.",
+        "zh-Hant": "當主角獲得或失去一個正面效果時，獲得 {Value1} 點|護盾|。",
+        "ja": "プレイヤーがバフを得るか失うたび、{Value1}|バリア|を得る。",
+        "ko": "버프를 얻거나 잃을 때마다 |보호막|을 {Value1} 얻습니다.",
+        "es": "Cada vez que ganes o pierdas un efecto positivo, gana {Value1} de |Barrera|.",
+        "fr": "Chaque fois que vous gagnez ou perdez un bonus, gagnez {Value1} |Barrière{Value1:plural one='' other='s'}|.",
+        "de": "Jedes Mal, wenn du einen positiven Effekt erhältst oder verlierst, erhalte {Value1} |Barriere|.",
+        "uk": "Отримуєш {Value1} |Бар'єру| щоразу, коли отримуєш або втрачаєш позитивний ефект.",
+        "ru": "Даёт {Value1} |Барьера| каждый раз, когда вы получаете или теряете положительный эффект.",
+        "hu": "Amikor erősítést kapsz vagy vesztesz el, {Value1} |Gátat| kapsz.",
+        "pl": "Gdy zyskasz lub stracisz wzmocnienie, zyskaj {Value1} |Bariery|.",
+        "vi": "Mỗi khi nhận hoặc mất một hiệu ứng có lợi, nhận {Value1} |Hộ Giáp|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ShengtianKickBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ShengtianKick",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "将一张|火焰|加入手中。\n获得 {Value2} 点|暂得火力|。",
+      "values": {
+        "en": "Add a |Flame| to the hand.\nGain {Value2} |Temporary Firepower|.",
+        "zh-Hant": "將一張|火焰|加入手中。\n獲得 {Value2} 點|暫得火力|。",
+        "ja": "|火焔|を1枚手札に加える。\n|臨時火力|{Value2}を得る。",
+        "ko": "|화염|을 한 장 손에 추가합니다.\n|일시 화력|을 {Value2} 얻습니다.",
+        "es": "Agrega una |Llama| a la mano.\nGana {Value2} de |Poder temporal|.",
+        "fr": "Ajoutez une |Flamme| à la main.\nGagnez {Value2} |Puissance{Value2:plural one=' temporaire' other='s temporaires'}|.",
+        "de": "Füge |Flamme| deiner Hand hinzu.\nErhalte {Value2} |temporäre Feuerkraft|.",
+        "uk": "Додає |Полум'я| в руку.\nОтримуєш {Value2} |Тимчасової Сили|.",
+        "ru": "Добавляет |Пламя| в руку.\nДаёт {Value2} |Временной Огневой мощи|.",
+        "hu": "Kézbe tesz egy |Lángot|.\n{Value2} |Ideiglenes Tűzerőt| ad.",
+        "pl": "Dodaj |Płomień| do ręki.\nZyskaj {Value2} |Tymczasowej Mocy|.",
+        "vi": "Thêm một lá |Hỏa Diễm| lên tay.\nNhận {Value2} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ShengtianKickBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "ShengtianKick",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "将一张|火焰|加入手中。\n获得 {Value2} 点|暂得火力|。",
+      "values": {
+        "en": "Add a |Flame| to the hand.\nGain {Value2} |Temporary Firepower|.",
+        "zh-Hant": "將一張|火焰|加入手中。\n獲得 {Value2} 點|暫得火力|。",
+        "ja": "|火焔|を1枚手札に加える。\n|臨時火力|{Value2}を得る。",
+        "ko": "|화염|을 한 장 손에 추가합니다.\n|일시 화력|을 {Value2} 얻습니다.",
+        "es": "Agrega una |Llama| a la mano.\nGana {Value2} de |Poder temporal|.",
+        "fr": "Ajoutez une |Flamme| à la main.\nGagnez {Value2} |Puissance{Value2:plural one=' temporaire' other='s temporaires'}|.",
+        "de": "Füge |Flamme| deiner Hand hinzu.\nErhalte {Value2} |temporäre Feuerkraft|.",
+        "uk": "Додає |Полум'я| в руку.\nОтримуєш {Value2} |Тимчасової Сили|.",
+        "ru": "Добавляет |Пламя| в руку.\nДаёт {Value2} |Временной Огневой мощи|.",
+        "hu": "Kézbe tesz egy |Lángot|.\n{Value2} |Ideiglenes Tűzerőt| ad.",
+        "pl": "Dodaj |Płomień| do ręki.\nZyskaj {Value2} |Tymczasowej Mocy|.",
+        "vi": "Thêm một lá |Hỏa Diễm| lên tay.\nNhận {Value2} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.TuimofuLuanwuBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "TuimofuLuanwu",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "每支付{Mana}：随机对敌人造成 {Damage} 点伤害。",
+      "values": {
+        "en": "For each {Mana} spent: Deal {Damage} damage to a random enemy.",
+        "zh-Hant": "每支付{Mana}：隨機對敵人造成 {Damage} 點傷害。",
+        "ja": "{Mana}を支払うごとに：ランダムな敵に{Damage}ダメージを与える。",
+        "ko": "사용한 {Mana}마다: 무작위 적에게 피해를 {Damage} 줍니다.",
+        "es": "Por cada {Mana} gastado: inflige {Damage} de daño a un enemigo aleatorio.",
+        "fr": "Pour chaque {Mana} dépensé : infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire.",
+        "de": "Für jedes ausgegebene {Mana}: Verursache an einem zufälligen Feind {Damage} Schaden.",
+        "uk": "За кожну витрачену {Mana}: завдає {Damage} шкоди випадковому ворогу.",
+        "ru": "За каждую потраченную {Mana}: наносит {Damage} урона случайному врагу.",
+        "hu": "Minden elköltött {Mana} manáért: {Damage} sebzést okoz egy véletlenszerű ellenfélnek.",
+        "pl": "Za każde wydane {Mana}: zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi.",
+        "vi": "Với mỗi {Mana} tiêu hao: Gây {Damage} sát thương lên một kẻ địch ngẫu nhiên."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.TuimofuLuanwuBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "TuimofuLuanwu",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "每支付{Mana}：随机对敌人造成 {Damage} 点伤害{Value1}次。",
+      "values": {
+        "en": "For each {Mana} spent: Deal {Damage} damage {Value1:plural one='% time' other='% times'}, choosing a random enemy for each hit.",
+        "zh-Hant": "每支付{Mana}：隨機對敵人造成 {Damage} 點傷害{Value1}次。",
+        "ja": "{Mana}を支払うごとに：そのつどランダムな敵を選び、{Damage}ダメージを{Value1}回与える。",
+        "ko": "사용한 {Mana}마다: 공격마다 적을 무작위로 선택해 피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Por cada {Mana} gastado: inflige {Damage} de daño {Value1:plural one='% vez' other='% veces'}, eligiendo un enemigo aleatorio en cada golpe.",
+        "fr": "Pour chaque {Mana} dépensé : infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois, à un ennemi choisi au hasard à chaque coup.",
+        "de": "Für jedes ausgegebene {Mana}: Verursache {Value1}-mal {Damage} Schaden, bei jedem Treffer an einem zufälligen Feind.",
+        "uk": "За кожну витрачену {Mana}: завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}, щоразу випадковому ворогу.",
+        "ru": "За каждую потраченную {Mana}: наносит {Damage} урона {Value1:plural one='% раз' few='% раза' other='% раз'}, каждый раз случайному врагу.",
+        "hu": "Minden elköltött {Mana} manáért: {Value1} találatot mér véletlenszerű ellenfelekre, találatonként {Damage} sebzéssel.",
+        "pl": "Za każde wydane {Mana}: zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'}, za każdym razem losowemu wrogowi.",
+        "vi": "Với mỗi {Mana} tiêu hao: Gây {Damage} sát thương {Value1} lần, mỗi lần lên một kẻ địch ngẫu nhiên."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.WorldHarmonyDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "YinyangXueyin",
+        "Name"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "世界调和",
+      "values": {
+        "en": "World Harmony",
+        "zh-Hant": "世界調和",
+        "ja": "世界調和",
+        "ko": "세계 조화",
+        "es": "Armonía del mundo",
+        "fr": "Harmonie du Monde",
+        "de": "Harmonie der Welt",
+        "uk": "Гармонія Світу",
+        "ru": "Гармония мира",
+        "hu": "A Világ Harmóniája",
+        "pl": "Harmonia Świata",
+        "vi": "Hài Hòa Thế Giới"
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.WorldHarmonyDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "YinyangXueyin",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "|战斗开始时|，放逐{SelfName}，|抉择|：\n|承受不幸|：本场战斗每回合少获得{Value1}点法力，储存1点|强运|，至多2点。\n|分配幸运|：消耗1或2点|强运|，免费打出费用最高的牌。\n|维持均衡|：无事发生。",
+      "values": {
+        "en": "|At the start of combat|, Exile {SelfName} and |Choose|:\n|Bear Misfortune|: Gain {Value1} less mana each turn this combat. Store 1 |Fortune|, up to 2.\n|Share Good Luck|: Spend 1 or 2 |Fortune| to play the highest-cost card for free.\n|Maintain Balance|: Nothing happens.",
+        "zh-Hant": "|戰鬥開始時|，放逐{SelfName}，|抉擇|：\n|承受不幸|：本場戰鬥每回合少獲得{Value1}點法力，儲存1點|強運|，至多2點。\n|分配幸運|：消耗1或2點|強運|，免費打出費用最高的牌。\n|維持均衡|：無事發生。",
+        "ja": "|戦闘開始時|、{SelfName}を廃棄し、|チョイス|：\n|不運を引き受ける|：この戦闘中、毎ターン得るマナが{Value1}減る。|強運|を1貯める（上限2）。\n|幸運を分け与える|：|強運|を1または2消費し、コストが最も高いカードをコストを支払わずに使用する。\n|均衡を保つ|：何も起こらない。",
+        "ko": "|전투 시작 시|, {SelfName}을 소멸시키고 |선택|합니다:\n|불운 감수|: 이번 전투 동안 매 턴 마나를 {Value1} 적게 얻고 |강운|을 1 저장합니다. 최대 2까지 저장할 수 있습니다.\n|행운 분배|: |강운|을 1 또는 2 소모하여 코스트가 가장 높은 카드를 코스트 없이 사용합니다.\n|균형 유지|: 아무 일도 일어나지 않습니다.",
+        "es": "|Al comienzo del combate|, exilia {SelfName} y |elige|:\n|Soportar la desdicha|: Gana {Value1} de maná menos cada turno durante este combate. Almacena 1 de |Fortuna|, hasta un máximo de 2.\n|Compartir la buena suerte|: Gasta 1 o 2 de |Fortuna| para jugar gratis la carta con el coste más alto.\n|Mantener el equilibrio|: No pasa nada.",
+        "fr": "|Au début du combat|, exilez {SelfName} et faites un |Choix| :\n|Endurer la malchance| : Gagnez {Value1} point{Value1:plural one='' other='s'} de mana de moins à chaque tour de ce combat. Stockez 1 point de |Fortune|, jusqu'à 2.\n|Partager la chance| : Dépensez 1 ou 2 points de |Fortune| pour jouer gratuitement la carte au coût le plus élevé.\n|Maintenir l'équilibre| : Il ne se passe rien.",
+        "de": "|Zu Beginn des Kampfes|: Schicke {SelfName} ins Exil und |wähle aus|:\n|Unglück auf sich nehmen|: Erhalte in diesem Kampf pro Zug {Value1} Mana weniger. Speichere 1 Punkt |Glück|, bis zu einem Maximum von 2.\n|Glück verteilen|: Gib 1 oder 2 Punkte |Glück| aus, um die Karte mit den höchsten Kosten kostenlos zu spielen.\n|Gleichgewicht wahren|: Es passiert nichts.",
+        "uk": "|На початку битви| знищує {SelfName}. |Вибери|:\n|Прийняти невдачу|: Цієї битви щохід отримуєш на {Value1} мани менше. Накопичуєш 1 очко |Удачі|, щонайбільше 2.\n|Поділитися везінням|: Витрачаєш 1 або 2 очки |Удачі|, щоб безплатно розіграти карту з найвищою вартістю.\n|Зберегти рівновагу|: Нічого не відбувається.",
+        "ru": "|В начале битвы| изгоняет {SelfName}. |Выберите|:\n|Принять неудачу|: В этой битве получать на {Value1} маны меньше каждый ход и накопить 1 очко |Удачи|, но не более 2.\n|Поделиться везением|: Потратить 1 или 2 очка |Удачи|, чтобы бесплатно разыграть карту с наибольшей стоимостью.\n|Сохранить равновесие|: Ничего не происходит.",
+        "hu": "|A csata elején| száműzd ezt a kártyát ({SelfName}), majd |válassz|:\n|Viseld el a balszerencsét|: Ebben a csatában fordulónként {Value1} manával kevesebbet kapsz. Tárolj 1 |Szerencsepontot|, legfeljebb 2 lehet.\n|Oszd meg a szerencsét|: Költs el 1 vagy 2 |Szerencsepontot| a legmagasabb költségű kártya ingyenes kijátszásához.\n|Őrizd meg az egyensúlyt|: Nem történik semmi.",
+        "pl": "|Na początku walki| wygnaj {SelfName} i |wybierz|:\n|Przyjmij pecha|: W tej walce zyskujesz o {Value1} many mniej w każdej turze. Zachowaj 1 punkt |Fortuny|, maksymalnie 2.\n|Podziel się szczęściem|: Wydaj 1 lub 2 punkty |Fortuny|, aby zagrać za darmo kartę o najwyższym koszcie.\n|Utrzymaj równowagę|: Nic się nie dzieje.",
+        "vi": "|Khi bắt đầu trận đấu|, Trục Xuất {SelfName} và |Chọn|:\n|Gánh chịu vận rủi|: Mỗi lượt trong trận này, nhận ít hơn {Value1} mana. Tích 1 điểm |Vận May|, tối đa 2.\n|Chia sẻ may mắn|: Tiêu 1 hoặc 2 điểm |Vận May| để chơi miễn phí lá bài có chi phí cao nhất.\n|Giữ cân bằng|: Không có gì xảy ra."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.WorldHarmonyDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "YinyangXueyin",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "|战斗开始时|，放逐{SelfName}，|抉择|：\n|承受不幸|：本场战斗每回合少获得{Value1}点法力，储存1点|强运|，至多2点。\n|分配幸运|：消耗1或2点|强运|，免费打出任意一张已有的牌。\n|维持均衡|：无事发生。",
+      "values": {
+        "en": "|At the start of combat|, Exile {SelfName} and |Choose|:\n|Bear Misfortune|: Gain {Value1} less mana each turn this combat. Store 1 |Fortune|, up to 2.\n|Share Good Luck|: Spend 1 or 2 |Fortune| to play any existing card for free.\n|Maintain Balance|: Nothing happens.",
+        "zh-Hant": "|戰鬥開始時|，放逐{SelfName}，|抉擇|：\n|承受不幸|：本場戰鬥每回合少獲得{Value1}點法力，儲存1點|強運|，至多2點。\n|分配幸運|：消耗1或2點|強運|，免費打出任意一張已有的牌。\n|維持均衡|：無事發生。",
+        "ja": "|戦闘開始時|、{SelfName}を廃棄し、|チョイス|：\n|不運を引き受ける|：この戦闘中、毎ターン得るマナが{Value1}減る。|強運|を1貯める（上限2）。\n|幸運を分け与える|：|強運|を1または2消費し、既にあるカードを1枚選び、コストを支払わずに使用する。\n|均衡を保つ|：何も起こらない。",
+        "ko": "|전투 시작 시|, {SelfName}을 소멸시키고 |선택|합니다:\n|불운 감수|: 이번 전투 동안 매 턴 마나를 {Value1} 적게 얻고 |강운|을 1 저장합니다. 최대 2까지 저장할 수 있습니다.\n|행운 분배|: |강운|을 1 또는 2 소모하여 가지고 있는 카드 한 장를 코스트 없이 사용합니다.\n|균형 유지|: 아무 일도 일어나지 않습니다.",
+        "es": "|Al comienzo del combate|, exilia {SelfName} y |elige|:\n|Soportar la desdicha|: Gana {Value1} de maná menos cada turno durante este combate. Almacena 1 de |Fortuna|, hasta un máximo de 2.\n|Compartir la buena suerte|: Gasta 1 o 2 de |Fortuna| para jugar gratis cualquier carta existente.\n|Mantener el equilibrio|: No pasa nada.",
+        "fr": "|Au début du combat|, exilez {SelfName} et faites un |Choix| :\n|Endurer la malchance| : Gagnez {Value1} point{Value1:plural one='' other='s'} de mana de moins à chaque tour de ce combat. Stockez 1 point de |Fortune|, jusqu'à 2.\n|Partager la chance| : Dépensez 1 ou 2 points de |Fortune| pour jouer gratuitement n'importe quelle carte déjà présente.\n|Maintenir l'équilibre| : Il ne se passe rien.",
+        "de": "|Zu Beginn des Kampfes|: Schicke {SelfName} ins Exil und |wähle aus|:\n|Unglück auf sich nehmen|: Erhalte in diesem Kampf pro Zug {Value1} Mana weniger. Speichere 1 Punkt |Glück|, bis zu einem Maximum von 2.\n|Glück verteilen|: Gib 1 oder 2 Punkte |Glück| aus, um eine beliebige vorhandene Karte kostenlos zu spielen.\n|Gleichgewicht wahren|: Es passiert nichts.",
+        "uk": "|На початку битви| знищує {SelfName}. |Вибери|:\n|Прийняти невдачу|: Цієї битви щохід отримуєш на {Value1} мани менше. Накопичуєш 1 очко |Удачі|, щонайбільше 2.\n|Поділитися везінням|: Витрачаєш 1 або 2 очки |Удачі|, щоб безплатно розіграти будь-яку наявну карту.\n|Зберегти рівновагу|: Нічого не відбувається.",
+        "ru": "|В начале битвы| изгоняет {SelfName}. |Выберите|:\n|Принять неудачу|: В этой битве получать на {Value1} маны меньше каждый ход и накопить 1 очко |Удачи|, но не более 2.\n|Поделиться везением|: Потратить 1 или 2 очка |Удачи|, чтобы бесплатно разыграть любую имеющуюся карту.\n|Сохранить равновесие|: Ничего не происходит.",
+        "hu": "|A csata elején| száműzd ezt a kártyát ({SelfName}), majd |válassz|:\n|Viseld el a balszerencsét|: Ebben a csatában fordulónként {Value1} manával kevesebbet kapsz. Tárolj 1 |Szerencsepontot|, legfeljebb 2 lehet.\n|Oszd meg a szerencsét|: Költs el 1 vagy 2 |Szerencsepontot| bármelyik meglévő kártya ingyenes kijátszásához.\n|Őrizd meg az egyensúlyt|: Nem történik semmi.",
+        "pl": "|Na początku walki| wygnaj {SelfName} i |wybierz|:\n|Przyjmij pecha|: W tej walce zyskujesz o {Value1} many mniej w każdej turze. Zachowaj 1 punkt |Fortuny|, maksymalnie 2.\n|Podziel się szczęściem|: Wydaj 1 lub 2 punkty |Fortuny|, aby zagrać za darmo dowolną dostępną kartę.\n|Utrzymaj równowagę|: Nic się nie dzieje.",
+        "vi": "|Khi bắt đầu trận đấu|, Trục Xuất {SelfName} và |Chọn|:\n|Gánh chịu vận rủi|: Mỗi lượt trong trận này, nhận ít hơn {Value1} mana. Tích 1 điểm |Vận May|, tối đa 2.\n|Chia sẻ may mắn|: Tiêu 1 hoặc 2 điểm |Vận May| để chơi miễn phí một lá bài sẵn có bất kỳ.\n|Giữ cân bằng|: Không có gì xảy ra."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ZhuizongfuBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "Zhuizongfu",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。\n如果有|暂得火力|，获得 {Mana}。",
+      "values": {
+        "en": "Deal {Damage} damage {Value1:plural one='% time' other='% times'}, choosing a random enemy for each hit.\nIf you have |Temporary Firepower|, gain {Mana}.",
+        "zh-Hant": "隨機對敵人造成 {Damage} 點傷害 {Value1} 次。\n如果有|暫得火力|，獲得 {Mana}。",
+        "ja": "そのつどランダムな敵を選び、{Damage}ダメージを{Value1}回与える。\n|臨時火力|があれば、{Mana}を得る。",
+        "ko": "공격마다 적을 무작위로 선택해 피해를 {Damage}씩 {Value1}번 줍니다.\n|일시 화력|이 있으면 {Mana}를 얻습니다.",
+        "es": "Inflige {Damage} de daño {Value1:plural one='% vez' other='% veces'}, eligiendo un enemigo aleatorio en cada golpe.\nSi tienes |Poder temporal|, gana {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois, à un ennemi choisi au hasard à chaque coup.\nSi vous avez de la |Puissance temporaire|, gagnez {Mana}.",
+        "de": "Verursache {Value1}-mal {Damage} Schaden, bei jedem Treffer an einem zufälligen Feind.\nWenn du |temporäre Feuerkraft| hast, erhalte {Mana}.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}, щоразу випадковому ворогу.\nЯкщо маєш |Тимчасову Силу|, отримуєш {Mana}.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' other='% раз'}, каждый раз случайному врагу.\nЕсли у вас есть |Временная Огневая мощь|, даёт {Mana}.",
+        "hu": "{Value1} találatot mér véletlenszerű ellenfelekre, találatonként {Damage} sebzéssel.\nHa van |Ideiglenes Tűzerőd|, {Mana} manát ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'} losowym celom.\nJeśli masz |Tymczasową Moc|, zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương {Value1} lần, mỗi lần lên một kẻ địch ngẫu nhiên.\nNếu có |Hỏa Lực Tạm Thời|, nhận {Mana}."
+      }
+    },
+    {
+      "assembly": "ReimuBalance",
+      "type": "ReimuBalance.Cards.ZhuizongfuBalanceDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "Zhuizongfu",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。\n如果有|暂得火力|，获得 {Mana}。",
+      "values": {
+        "en": "Deal {Damage} damage {Value1:plural one='% time' other='% times'}, choosing a random enemy for each hit.\nIf you have |Temporary Firepower|, gain {Mana}.",
+        "zh-Hant": "隨機對敵人造成 {Damage} 點傷害 {Value1} 次。\n如果有|暫得火力|，獲得 {Mana}。",
+        "ja": "そのつどランダムな敵を選び、{Damage}ダメージを{Value1}回与える。\n|臨時火力|があれば、{Mana}を得る。",
+        "ko": "공격마다 적을 무작위로 선택해 피해를 {Damage}씩 {Value1}번 줍니다.\n|일시 화력|이 있으면 {Mana}를 얻습니다.",
+        "es": "Inflige {Damage} de daño {Value1:plural one='% vez' other='% veces'}, eligiendo un enemigo aleatorio en cada golpe.\nSi tienes |Poder temporal|, gana {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois, à un ennemi choisi au hasard à chaque coup.\nSi vous avez de la |Puissance temporaire|, gagnez {Mana}.",
+        "de": "Verursache {Value1}-mal {Damage} Schaden, bei jedem Treffer an einem zufälligen Feind.\nWenn du |temporäre Feuerkraft| hast, erhalte {Mana}.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}, щоразу випадковому ворогу.\nЯкщо маєш |Тимчасову Силу|, отримуєш {Mana}.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' other='% раз'}, каждый раз случайному врагу.\nЕсли у вас есть |Временная Огневая мощь|, даёт {Mana}.",
+        "hu": "{Value1} találatot mér véletlenszerű ellenfelekre, találatonként {Damage} sebzéssel.\nHa van |Ideiglenes Tűzerőd|, {Mana} manát ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'} losowym celom.\nJeśli masz |Tymczasową Moc|, zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương {Value1} lần, mỗi lần lên một kẻ địch ngẫu nhiên.\nNếu có |Hỏa Lực Tạm Thời|, nhận {Mana}."
+      }
+    }
+  ]
+}

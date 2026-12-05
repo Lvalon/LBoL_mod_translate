@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "workshopId": "3580110459",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "NightOfNightmaresJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Card costs are increased by Act number while Long Night is in the hand (max 3).\nLong Night now |Exiles| after a single card is played.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "기나긴 밤이 손에 있는 동안 카드의 코스트가 현재 장 수만큼 증가합니다(최대 3).\n기나긴 밤은 이제 카드를 한 장 사용하면 |소멸|됩니다.",
+        "pl": "Gdy Długa Noc jest w ręce, koszt kart jest zwiększony o numer Aktu (maksimum 3).\nDługa Noc zostaje teraz |Wygnana| po zagraniu jednej karty."
+      },
+      "authorText": {
+        "ko": "기나긴 밤이 패에 있을 경우 카드의 비용이 막 수 만큼 증가합니다.(최대 3)\n기나긴 밤이 카드를 한장 사용한 뒤 |소멸|합니다.",
+        "pl": "Długa Noc zwiększa koszt zagranej karty o numer Aktu (maksimum 3).\nDługa Noc zostanie |Wygnana| z dłoni po zagraniu jednej karty."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "MillennialRevelationJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw cards until the hand is full during the draw step.\n{PlayerName} cannot draw cards outside of the draw step.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "드로우 단계에서 손이 가득 찰 때까지 카드를 뽑습니다.\n{PlayerName}는 드로우 단계 외에는 카드를 뽑을 수 없습니다."
+      },
+      "authorText": {
+        "ko": "턴 시작시 손이 가득 찰 때까지 카드를 뽑습니다.\n{PlayerName}는 그 턴동안 추가로 카드를 뽑을 수 없습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "DoubleTroubleJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "In Act 3, in addition to your main boss, simultaneously fight another randomly chosen boss. Their damage is halved until one of them is defeated.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "pl": "W Akcie 3, oprócz głównego bossa, równocześnie walczysz z innym losowo wybranym bossem. Ich obrażenia są zmniejszone o połowę, dopóki jeden z nich nie zostanie pokonany."
+      },
+      "authorText": {
+        "pl": "W Akcie 3, obok wylosowanego bossa, {PlayerName} równocześnie zawalczy z innym losowym bossem. Oba bossy zadają połowę obrażeń, dopóki pozostaną razem na polu walki."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsPl.yaml"
+      ],
+      "path": [
+        "StrengthSuppressionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s attacks deal half damage. Removed when {OwnerName} remains the only enemy in the encounter.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "pl": "{OwnerName} zadaje atakami połowę obrażeń. Efekt zostaje usunięty, gdy {OwnerName} pozostanie jedynym przeciwnikiem w walce."
+      },
+      "authorText": {
+        "pl": "Ataki {OwnerName:g} zadają połowę obrażeń. Usuń ten efekt, kiedy {OwnerName} pozostanie ostatnim przeciwnikiem w walce."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "DoubleTroubleJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Double Trouble",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "더블 트러블"
+      },
+      "authorText": {
+        "ko": "이중 불화"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "ThunderlordJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} PERMANENTLY gains {Value1} |Static Charge| per Act.\nAll enemies PERMANENTLY gain {Value2} |Static Charge| per Act.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 장마다 |정전기|를 영구적으로 {Value1} 얻습니다.\n모든 적이 장마다 |정전기|를 영구적으로 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 행동할 때 마다 |정전기|를 영구적으로 {Value1} 얻습니다.\n모든 적이 행동할 때 마다 |정전기|를 영구적으로 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RainbowCardsJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Convert starting exhibit mana orbs to {Mana}. Card rewards have {Value1} more option{Value1:plural one='' others='s'} (max 5). Cards of all colours are added to the card pool.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "初期展示品のマナを{Mana}に変換する。カード報酬の選択肢が{Value1}つ増加する（最大5）。全ての色のカードがカードプールに追加される。",
+        "pl": "Kule many ze startowego eksponatu zostają zamienione na {Mana}. Nagrody kart za walki mają {Value1:plural one='% dodatkową opcję' few='% dodatkowe opcje' many='% dodatkowych opcji'} (maksimum 5). Karty wszystkich kolorów zostają dodane do puli kart."
+      },
+      "authorText": {
+        "ja": "マナ基盤の5つ目のマナを{Mana}に変化させる。カード報酬の選択肢が{Value1}つ増加する。\n全ての色のカードがカードプールに追加される。",
+        "pl": "Kule many ze startowego eksponatu zostają zamienione na {Mana}. Nagrody kart za walki mają {Value1:plural one='% dodatkową opcję' few='% dodatkowe opcje' many='% dodatkowych opcji'} (maksimum 5). Karty wszystkich kolorów zostają dodane do puli nagród oraz asortymentu sklepu."
+      }
+    }
+  ]
+}

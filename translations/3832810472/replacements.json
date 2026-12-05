@@ -1,0 +1,702 @@
+{
+  "schema": 1,
+  "workshopId": "3832810472",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "strings",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/StringsDe.yaml",
+        "loc/StringsEn.yaml",
+        "loc/StringsEs.yaml",
+        "loc/StringsFr.yaml",
+        "loc/StringsHu.yaml",
+        "loc/StringsJa.yaml",
+        "loc/StringsKo.yaml",
+        "loc/StringsPl.yaml",
+        "loc/StringsRu.yaml",
+        "loc/StringsUk.yaml",
+        "loc/StringsVi.yaml",
+        "loc/StringsZhHans.yaml",
+        "loc/StringsZhHant.yaml"
+      ],
+      "path": [
+        "baseMana"
+      ],
+      "sourceLocale": "en",
+      "source": "Mana base",
+      "sourceResource": "loc/StringsEn.yaml",
+      "values": {},
+      "replace": {
+        "hu": "Mana bázis",
+        "ko": "마나 풀",
+        "vi": "Kho mana"
+      },
+      "authorText": {
+        "hu": "Mana alap",
+        "ko": "기본 마나",
+        "vi": "Mana cơ bản"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "DiscoverPool",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Press the pool key on a card in hand, or the button in a card's details, to see what it can roll as things stand.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Pasa el cursor por una carta en mano y pulsa la tecla de grupo, o el botón de los detalles de la carta, para ver qué puede salir en la situación actual.",
+        "fr": "Survolez une carte en main et appuyez sur la touche des cartes disponibles, ou utilisez le bouton des détails de la carte, pour voir ce qu'elle peut donner dans la situation actuelle."
+      },
+      "authorText": {
+        "es": "Pasa el cursor por una carta en mano y pulsa la tecla de reserva, o el botón de los detalles de la carta, para ver qué puede salir en la situación actual.",
+        "fr": "Survolez une carte en main et appuyez sur la touche de réserve, ou utilisez le bouton des détails de la carte, pour voir ce qu'elle peut donner dans la situation actuelle."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "ShiningPreview",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pool change preview",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Cambios en el grupo de cartas",
+        "fr": "Changements des cartes disponibles"
+      },
+      "authorText": {
+        "es": "Cambios en la reserva",
+        "fr": "Changements de réserve"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "PoolView",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Run card pool",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Grupo de cartas de la partida",
+        "fr": "Cartes disponibles de la partie"
+      },
+      "authorText": {
+        "es": "Reserva de la partida",
+        "fr": "Réserve de la partie"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Prediction",
+        "MapRewards",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Hovering a map node shows its card and exhibit rewards and shop goods.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "de": "Beim Überfahren eines Kartenknotens werden Karten- und Ausstellungsstück-Belohnungen sowie Ladenwaren gezeigt.",
+        "es": "Al pasar el cursor por un nodo del mapa, muestra las recompensas de cartas y exhibiciones y los artículos de la tienda.",
+        "fr": "Au survol d'un nœud de la carte, montre les récompenses de cartes et de merveilles et les articles de la boutique.",
+        "hu": "Térképcsomópontra húzva a kurzort megmutatja a kártya- és kiállítotttárgy-jutalmakat és a bolti árut.",
+        "pl": "Po najechaniu na węzeł mapy pokazuje nagrody w postaci kart i eksponatów oraz towary w sklepie.",
+        "ru": "При наведении на узел карты показывает награды картами и экспонатами и товары магазина.",
+        "uk": "Під час наведення на вузол мапи показує винагороди картами та експонатами й товари крамниці.",
+        "vi": "Di chuột lên nút trên bản đồ để xem phần thưởng thẻ và chứng vật cùng hàng trong cửa hàng."
+      },
+      "authorText": {
+        "de": "Beim Überfahren eines Kartenknotens werden Belohnungen und Ladenwaren gezeigt.",
+        "es": "Al pasar el cursor por un nodo del mapa, muestra las recompensas y los artículos de la tienda.",
+        "fr": "Au survol d'un nœud de la carte, montre les récompenses et les articles de la boutique.",
+        "hu": "Térképcsomópontra húzva a kurzort megmutatja a jutalmakat és a bolti árut.",
+        "pl": "Po najechaniu na węzeł mapy pokazuje nagrody i towary w sklepie.",
+        "ru": "При наведении на узел карты показывает карты, экспонаты и товары магазина.",
+        "uk": "Під час наведення на вузол мапи показує карти, експонати й товари крамниці.",
+        "vi": "Di chuột lên nút trên bản đồ để xem phần thưởng và hàng trong cửa hàng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "strings",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/StringsDe.yaml",
+        "loc/StringsEn.yaml",
+        "loc/StringsEs.yaml",
+        "loc/StringsFr.yaml",
+        "loc/StringsHu.yaml",
+        "loc/StringsJa.yaml",
+        "loc/StringsKo.yaml",
+        "loc/StringsPl.yaml",
+        "loc/StringsRu.yaml",
+        "loc/StringsUk.yaml",
+        "loc/StringsVi.yaml",
+        "loc/StringsZhHans.yaml",
+        "loc/StringsZhHant.yaml"
+      ],
+      "path": [
+        "solverNote"
+      ],
+      "sourceLocale": "en",
+      "source": "Click cards or exhibits to set targets. Grey ones cannot go with them. Press {0} to get a route",
+      "sourceResource": "loc/StringsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードや展示品をクリックして目標に設定。灰色は同時に入手できません。{0} でルートを求める",
+        "ko": "카드나 전시품을 클릭해 목표로 지정. 회색은 함께 얻을 수 없습니다. {0} 키로 경로 얻기",
+        "zh-Hans": "点击卡牌或展品选为目标，灰色的无法与已选目标共存，按 {0} 获取路线",
+        "zh-Hant": "點擊卡牌或展品選為目標，灰色的無法與已選目標共存，按 {0} 獲取路線"
+      },
+      "authorText": {
+        "ja": "カードや展示品をクリックして目標に設定。灰色は同時に入手できません。{0} で地図に戻りルートを計画",
+        "ko": "카드나 전시품을 클릭해 목표로 지정. 회색은 함께 얻을 수 없습니다. {0} 키로 지도로 돌아가 경로를 계획",
+        "zh-Hans": "点击卡牌或展品选为目标，灰色的无法与已选目标共存，按 {0} 返回地图并规划路线",
+        "zh-Hant": "點擊卡牌或展品選為目標，灰色的無法與已選目標共存，按 {0} 返回地圖並規劃路線"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Prediction",
+        "PileTop",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pile preview",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Vista de pilas",
+        "hu": "Halom előnézet",
+        "ru": "Верх стопки",
+        "uk": "Верх стосу",
+        "vi": "Xem trước chồng bài"
+      },
+      "authorText": {
+        "es": "Vista de mazos",
+        "hu": "Pakli előnézet",
+        "ru": "Верх колоды",
+        "uk": "Верх колоди",
+        "vi": "Xem trước chồng thẻ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "PoolViewKey",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pool key",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Tecla de grupo",
+        "fr": "Touche des cartes disponibles"
+      },
+      "authorText": {
+        "es": "Tecla de reserva",
+        "fr": "Touche de réserve"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Prediction",
+        "CardTargets",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Hand cards show what they will draw, scry, dream, discover or pick at random.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "de": "Handkarten zeigen, was sie ziehen, mit Hellsicht ansehen, träumen, entdecken oder zufällig wählen.",
+        "ja": "手札に、引く・占術・夢見・発見・ランダム選択されるカードを表示します。",
+        "pl": "Karty w ręce pokazują, co dobiorą, przewidzą, wyśnią, odkryją lub wybiorą losowo.",
+        "ru": "Карты в руке показывают, что они возьмут, предскажут, увидят во сне, откроют или выберут случайно.",
+        "uk": "Карти в руці показують, що вони візьмуть, спрогнозують, побачать уві сні, відкриють або оберуть випадково.",
+        "vi": "Thẻ trên tay hiện những gì sẽ rút, tiên đoán, nhập mộng, khám phá hoặc chọn ngẫu nhiên."
+      },
+      "authorText": {
+        "de": "Handkarten zeigen, was sie ziehen, vorhersehen, träumen, entdecken oder zufällig wählen.",
+        "ja": "手札に、引く・占術・夢境・発見・ランダム選択されるカードを表示します。",
+        "pl": "Karty w ręce pokazują, co dobiorą, przewidzą, wyślą do snu, odkryją lub wybiorą losowo.",
+        "ru": "Карты в руке показывают, что они возьмут, предскажут, отправят в сон, откроют или выберут случайно.",
+        "uk": "Карти в руці показують, що вони візьмуть, спрогнозують, відправлять у сон, відкриють або оберуть випадково.",
+        "vi": "Thẻ trên tay hiện những gì sẽ rút, tiên đoán, đưa vào mộng, khám phá hoặc chọn ngẫu nhiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "PoolViewKey",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Opens the changes of a pool change preview on screen, the pool of the hovered card, or else this run's pool.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Abre los cambios de la vista previa en pantalla, el grupo de la carta señalada o, si no, el de la partida.",
+        "fr": "Ouvre les changements de l'aperçu à l'écran, les cartes disponibles de la carte survolée, ou sinon celles de la partie."
+      },
+      "authorText": {
+        "es": "Abre los cambios de la vista previa en pantalla, la reserva de la carta señalada o, si no, la de la partida.",
+        "fr": "Ouvre les changements de l'aperçu à l'écran, la réserve de la carte survolée, ou sinon celle de la partie."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Prediction",
+        "DrawOrder",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Unlocks the actual order of the draw pile.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "de": "Zeigt die tatsächliche Reihenfolge des Ziehstapels.",
+        "es": "Muestra el orden real de la pila de robo.",
+        "hu": "Megmutatja a húzó halom valódi sorrendjét.",
+        "pl": "Pokazuje rzeczywistą kolejność stosu doboru.",
+        "ru": "Показывает настоящий порядок карт в стопке добора.",
+        "uk": "Показує справжній порядок карт у стосі добору.",
+        "vi": "Hiện thứ tự thật của chồng bài bốc."
+      },
+      "authorText": {
+        "de": "Zeigt die tatsächliche Reihenfolge des Nachziehstapels.",
+        "es": "Muestra el orden real del mazo de robo.",
+        "hu": "Megmutatja a húzópakli valódi sorrendjét.",
+        "pl": "Pokazuje rzeczywistą kolejność talii dobierania.",
+        "ru": "Показывает настоящий порядок карт в колоде добора.",
+        "uk": "Показує справжній порядок карт у колоді добору.",
+        "vi": "Hiện thứ tự thật của chồng rút."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "MuseumFilters",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "More filters in the card and exhibit Collection. Takes effect after restarting the game.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "hu": "Több szűrő a Gyűjtemény kártyáihoz és kiállított tárgyaihoz. A játék újraindítása után lép életbe."
+      },
+      "authorText": {
+        "hu": "Több szűrő a kártya- és tárgygyűjteményben. A játék újraindítása után lép életbe."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Prediction",
+        "DrawOrder",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw pile order",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "de": "Reihenfolge des Ziehstapels",
+        "es": "Orden de la pila de robo",
+        "hu": "Húzó halom sorrendje",
+        "pl": "Kolejność stosu doboru",
+        "ru": "Порядок стопки добора",
+        "uk": "Порядок стосу добору",
+        "vi": "Thứ tự chồng bài bốc"
+      },
+      "authorText": {
+        "de": "Reihenfolge des Stapels",
+        "es": "Orden del mazo",
+        "hu": "Húzópakli sorrendje",
+        "pl": "Kolejność talii",
+        "ru": "Порядок колоды",
+        "uk": "Порядок колоди",
+        "vi": "Thứ tự chồng rút"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "_Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Card pool",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Grupo de cartas",
+        "fr": "Cartes disponibles"
+      },
+      "authorText": {
+        "es": "Reserva de cartas",
+        "fr": "Réserve de cartes"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "ShiningPreview",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Preview how a shining exhibit, or the base mana picked in the two mana events, changes the pool from what it is now. With fate revealed, also the shining exhibit swap at the start of a run.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "de": "Zeigt, wie ein schimmerndes Ausstellungsstück oder das in 'Reinigung der Edelsteine' und 'Veredelung der Edelsteine' gewählte Mana den aktuellen Pool ändert. Mit Enthülltem Schicksal auch den Tausch des schimmernden Ausstellungsstücks zu Beginn.",
+        "es": "Muestra cómo cambia el grupo de cartas actual una exhibición brillante o el maná elegido en «Purificación de gemas» y «Refinación de gemas». Con «Destino revelado», también el intercambio de la exhibición brillante al empezar.",
+        "fr": "Montre comment une merveille brillante ou le mana choisi dans « Purification de Gemmes » et « Raffinage de Gemmes » modifie les cartes disponibles actuelles. Avec Destin Révélé, aussi l'échange de la merveille brillante au départ.",
+        "hu": "Megmutatja, hogyan változtatja a jelenlegi paklit egy ragyogó kiállított tárgy vagy a 'Fény Jáde Tisztogatás' és 'Fény Jáde Finomítás' eseményben választott mana. Ha a sors fel van fedve, a kezdeti ragyogó kiállított tárgy cseréjét is.",
+        "ja": "光耀の展示品や、「純化光玉」「光玉精製」で選んだマナによるプールの変化を、現在のプールと比較して表示します。「運命を知る」が有効なら、開始時の光耀の展示品の交換も表示します。",
+        "ko": "환상 등급 전시품이나 '구슬 순화', '구슬 제련'에서 고른 마나가 현재 풀을 어떻게 바꾸는지 보여줍니다. '드러난 운명'이 켜져 있으면 시작 시 환상 등급 전시품 교환도 표시합니다.",
+        "uk": "Показує, як блискучий експонат або мана, обрана в подіях «Очищення Нефриту Світла» та «Оброблення Нефриту Світла», змінює поточний пул. З увімкненою «Показаною Долею» також обмін блискучого експоната на початку забігу.",
+        "vi": "Cho thấy chứng vật Hoàn Mỹ hoặc mana chọn trong sự kiện Thanh Tẩy Quang Ngọc và Tu Luyện Quang Ngọc thay đổi nguồn thẻ hiện tại ra sao. Khi bật Tiết Lộ Vận Mệnh, cũng hiện việc đổi chứng vật Hoàn Mỹ lúc đầu."
+      },
+      "authorText": {
+        "de": "Zeigt, wie ein leuchtendes Ausstellungsstück oder das in 'Reinigung der Edelsteine' und 'Veredelung der Edelsteine' gewählte Mana den aktuellen Pool ändert. Mit Enthülltem Schicksal auch den Tausch des leuchtenden Ausstellungsstücks zu Beginn.",
+        "es": "Muestra cómo cambia la reserva actual una exhibición brillante o el maná elegido en «Purificación de gemas» y «Refinación de gemas». Con «Destino revelado», también el intercambio de la exhibición brillante al empezar.",
+        "fr": "Montre comment une merveille brillante ou le mana choisi dans « Purification de Gemmes » et « Raffinage de Gemmes » modifie la réserve actuelle. Avec Destin Révélé, aussi l'échange de la merveille brillante au départ.",
+        "hu": "Megmutatja, hogyan változtatja a jelenlegi paklit egy ragyogó tárgy vagy a 'Fény Jáde Tisztogatás' és 'Fény Jáde Finomítás' eseményben választott mana. Ha a sors fel van fedve, a kezdeti ragyogó tárgy cseréjét is.",
+        "ja": "輝く展示品や、「純化光玉」「光玉精製」で選んだマナによるプールの変化を、現在のプールと比較して表示します。「運命を知る」が有効なら、開始時の輝く展示品の交換も表示します。",
+        "ko": "빛나는 전시품이나 '구슬 순화', '구슬 제련'에서 고른 마나가 현재 풀을 어떻게 바꾸는지 보여줍니다. '드러난 운명'이 켜져 있으면 시작 시 빛나는 전시품 교환도 표시합니다.",
+        "uk": "Показує, як сяйний експонат або мана, обрана в подіях «Очищення Нефриту Світла» та «Оброблення Нефриту Світла», змінює поточний пул. З увімкненою «Показаною Долею» також обмін сяйного експоната на початку забігу.",
+        "vi": "Cho thấy chứng vật tỏa sáng hoặc mana chọn trong sự kiện Thanh Tẩy Quang Ngọc và Tu Luyện Quang Ngọc thay đổi nguồn thẻ hiện tại ra sao. Khi bật Tiết Lộ Vận Mệnh, cũng hiện việc đổi chứng vật tỏa sáng lúc đầu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Codex",
+        "PoolView",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The pool key opens this run's card pool with its odds.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "La tecla de grupo abre el grupo de cartas de la partida con sus probabilidades.",
+        "fr": "La touche des cartes disponibles ouvre celles de la partie avec leurs probabilités."
+      },
+      "authorText": {
+        "es": "La tecla de reserva abre la reserva de cartas de la partida con sus probabilidades.",
+        "fr": "La touche de réserve ouvre la réserve de cartes de la partie avec ses probabilités."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RNGMaster",
+      "resources": [
+        "loc/ModConfigsDe.yaml",
+        "loc/ModConfigsEn.yaml",
+        "loc/ModConfigsEs.yaml",
+        "loc/ModConfigsFr.yaml",
+        "loc/ModConfigsHu.yaml",
+        "loc/ModConfigsJa.yaml",
+        "loc/ModConfigsKo.yaml",
+        "loc/ModConfigsPl.yaml",
+        "loc/ModConfigsRu.yaml",
+        "loc/ModConfigsUk.yaml",
+        "loc/ModConfigsVi.yaml",
+        "loc/ModConfigsZhHans.yaml",
+        "loc/ModConfigsZhHant.yaml"
+      ],
+      "path": [
+        "Prediction",
+        "PileTop",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Hovering the draw or discard pile shows its top 5 cards.",
+      "sourceResource": "loc/ModConfigsEn.yaml",
+      "values": {},
+      "replace": {
+        "de": "Beim Überfahren von Ziehstapel oder Ablagestapel werden die obersten 5 Karten gezeigt.",
+        "es": "Al pasar el cursor por la pila de robo o de descarte, muestra las 5 cartas superiores.",
+        "hu": "A húzó vagy dobó halomra húzva a kurzort megmutatja a felső 5 kártyát.",
+        "pl": "Po najechaniu na stos doboru lub odrzuconych pokazuje 5 kart z wierzchu.",
+        "ru": "При наведении на стопку добора или сброса показывает 5 верхних карт.",
+        "uk": "Під час наведення на стос добору чи скиду показує 5 верхніх карт.",
+        "vi": "Di chuột lên chồng bài bốc hoặc chồng bài bỏ để xem 5 thẻ trên cùng."
+      },
+      "authorText": {
+        "de": "Beim Überfahren von Nachzieh- oder Ablagestapel werden die obersten 5 Karten gezeigt.",
+        "es": "Al pasar el cursor por el mazo de robo o de descarte, muestra las 5 cartas superiores.",
+        "hu": "A húzó- vagy dobópaklira húzva a kurzort megmutatja a felső 5 kártyát.",
+        "pl": "Po najechaniu na talię dobierania lub odrzuconych pokazuje 5 kart z wierzchu.",
+        "ru": "При наведении на колоду добора или сброса показывает 5 верхних карт.",
+        "uk": "Під час наведення на колоду добору чи скиду показує 5 верхніх карт.",
+        "vi": "Di chuột lên chồng rút hoặc chồng bỏ để xem 5 thẻ trên cùng."
+      }
+    }
+  ]
+}

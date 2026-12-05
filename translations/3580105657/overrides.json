@@ -1,0 +1,2530 @@
+{
+  "schema": 1,
+  "workshopId": "3580105657",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "EndlessMode",
+      "resources": [
+        "BgmEn.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyukoStageBgm",
+        "Original"
+      ],
+      "sourceLocale": "en",
+      "source": "Ultimate Truth",
+      "sourceResource": "BgmEn.yaml",
+      "values": {
+        "zh-Hans": "究极的真实",
+        "zh-Hant": "究極的真實",
+        "ja": "アルティメットトゥルース",
+        "ko": "얼티밋 트루스",
+        "es": "Verdad definitiva",
+        "fr": "Vérité ultime",
+        "de": "Ultimative Wahrheit",
+        "uk": "Остаточна істина",
+        "ru": "Высшая истина",
+        "hu": "A végső igazság",
+        "pl": "Ostateczna prawda",
+        "vi": "Chân lý tối thượng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "EndlessMode",
+      "resources": [
+        "BgmEn.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyukoStageBgm",
+        "TrackName"
+      ],
+      "sourceLocale": "en",
+      "source": "Above the Gorgeous Cherry Blossoms",
+      "sourceResource": "BgmEn.yaml",
+      "values": {
+        "zh-Hans": "绚烂樱花之上",
+        "zh-Hant": "絢爛櫻花之上",
+        "ja": "華やかな桜の上に",
+        "ko": "화려한 벚꽃 위로",
+        "es": "Sobre los espléndidos cerezos en flor",
+        "fr": "Au-dessus des cerisiers aux fleurs éclatantes",
+        "de": "Über der prächtigen Kirschblüte",
+        "uk": "Над пишним цвітом сакури",
+        "ru": "Над пышным цветением сакуры",
+        "hu": "A pompázó cseresznyevirágok fölött",
+        "pl": "Nad wspaniałymi kwiatami wiśni",
+        "vi": "Trên những tán anh đào rực rỡ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "EndlessMode",
+      "resources": [
+        "BgmEn.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Original"
+      ],
+      "sourceLocale": "en",
+      "source": "Bloom Nobly, Ink-Black Cherry Blossom ~ Border of Life",
+      "sourceResource": "BgmEn.yaml",
+      "values": {
+        "zh-Hans": "幽雅地绽放吧，墨染的樱花 ～ Border of Life",
+        "zh-Hant": "幽雅地綻放吧，墨染的櫻花 ～ Border of Life",
+        "ja": "幽雅に咲かせ、墨染の桜 ～ Border of Life",
+        "ko": "유아하게 피어라, 묵염의 벚꽃 ~ Border of Life",
+        "es": "Bloom Nobly, Ink-Black Cherry Blossom ~ Border of Life",
+        "fr": "Éclosion Noble, Fleur de Cerisier Noire Comme l'Encre ~ Border of Life",
+        "de": "Bloom Nobly, Ink-Black Cherry Blossom ~ Border of Life",
+        "uk": "Розквітни вишукано, чорнильно-чорна сакуро ~ Border of Life",
+        "ru": "Bloom Nobly, Ink-Black Cherry Blossom ~ Border of Life",
+        "hu": "Virágozz büszkén, tintaszín cseresznye ~ Border of Life",
+        "pl": "Bloom Nobly, Ink-Black Cherry Blossom ~ Border of Life",
+        "vi": "Hãy Nở Rộ Thật Duyên Dáng, Anh Đào Nhuộm Mực ~ Border of Life"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "EndlessMode",
+      "resources": [
+        "BgmEn.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "TrackName"
+      ],
+      "sourceLocale": "en",
+      "source": "A Butterfly Amidst Scattering Petals",
+      "sourceResource": "BgmEn.yaml",
+      "values": {
+        "zh-Hans": "落英间的蝴蝶",
+        "zh-Hant": "落英間的蝴蝶",
+        "ja": "舞い散る花びらの中の蝶",
+        "ko": "흩날리는 꽃잎 사이의 나비",
+        "es": "Una mariposa entre pétalos al viento",
+        "fr": "Un papillon parmi les pétales qui s’envolent",
+        "de": "Ein Schmetterling zwischen wirbelnden Blütenblättern",
+        "uk": "Метелик серед розвіяних пелюсток",
+        "ru": "Бабочка среди разлетающихся лепестков",
+        "hu": "Egy lepke a szálló szirmok között",
+        "pl": "Motyl wśród wirujących płatków",
+        "vi": "Cánh bướm giữa làn hoa rơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "EndlessMode",
+      "resources": [
+        "BgmEn.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko2Bgm",
+        "Original"
+      ],
+      "sourceLocale": "en",
+      "source": "Border of Life",
+      "sourceResource": "BgmEn.yaml",
+      "values": {
+        "zh-Hans": "生命的边界",
+        "zh-Hant": "生命的邊界",
+        "ja": "ボーダーオブライフ",
+        "ko": "보더 오브 라이프",
+        "es": "El límite de la vida",
+        "fr": "La frontière de la vie",
+        "de": "Grenze des Lebens",
+        "uk": "Межа життя",
+        "ru": "Граница жизни",
+        "hu": "Az élet határa",
+        "pl": "Granica życia",
+        "vi": "Ranh giới sinh mệnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "EndlessMode",
+      "resources": [
+        "BgmEn.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko2Bgm",
+        "TrackName"
+      ],
+      "sourceLocale": "en",
+      "source": "BORDER_OF_LIFE",
+      "sourceResource": "BgmEn.yaml",
+      "values": {
+        "zh-Hans": "BORDER_OF_LIFE",
+        "zh-Hant": "BORDER_OF_LIFE",
+        "ja": "BORDER_OF_LIFE",
+        "ko": "BORDER_OF_LIFE",
+        "es": "BORDER_OF_LIFE",
+        "fr": "BORDER_OF_LIFE",
+        "de": "BORDER_OF_LIFE",
+        "uk": "BORDER_OF_LIFE",
+        "ru": "BORDER_OF_LIFE",
+        "hu": "BORDER_OF_LIFE",
+        "pl": "BORDER_OF_LIFE",
+        "vi": "BORDER_OF_LIFE"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeBrick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be played, copied, moved, discarded, |Exiled|, removed, or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{SelfName}不能被打出，複製，移動，丟棄，|放逐|，移除或變形。",
+        "es": "{SelfName} no se puede jugar, copiar, mover, descartar, |exiliar|, eliminar ni transformar.",
+        "fr": "Impossible de jouer, copier, déplacer, défausser, |exiler|, retirer ou transformer {SelfName}.",
+        "de": "{SelfName} kann nicht gespielt, kopiert, verschoben, abgeworfen, ins |Exil| geschickt, entfernt oder verwandelt werden.",
+        "uk": "{SelfName} неможливо зіграти, скопіювати, перемістити, скинути, |знищити|, вилучити чи перетворити.",
+        "ru": "{SelfName} нельзя разыграть, скопировать, переместить, сбросить, |изгнать|, удалить или преобразовать.",
+        "hu": "{SelfName} nem játszható ki, nem másolható, nem mozgatható, nem dobható el, nem |száműzhető|, nem távolítható el és nem alakítható át.",
+        "pl": "Nie można zagrać, skopiować, przenieść, odrzucić, |wygnać|, usunąć ani przemienić karty {SelfName}.",
+        "vi": "Không thể chơi, sao chép, di chuyển, bỏ, |trục xuất|, loại bỏ hay biến đổi {SelfName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeBrick",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be played, copied, moved, discarded, |Exiled|, removed, or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{SelfName}不能被打出，複製，移動，丟棄，|放逐|，移除或變形。",
+        "es": "{SelfName} no se puede jugar, copiar, mover, descartar, |exiliar|, eliminar ni transformar.",
+        "fr": "Impossible de jouer, copier, déplacer, défausser, |exiler|, retirer ou transformer {SelfName}.",
+        "de": "{SelfName} kann nicht gespielt, kopiert, verschoben, abgeworfen, ins |Exil| geschickt, entfernt oder verwandelt werden.",
+        "uk": "{SelfName} неможливо зіграти, скопіювати, перемістити, скинути, |знищити|, вилучити чи перетворити.",
+        "ru": "{SelfName} нельзя разыграть, скопировать, переместить, сбросить, |изгнать|, удалить или преобразовать.",
+        "hu": "{SelfName} nem játszható ki, nem másolható, nem mozgatható, nem dobható el, nem |száműzhető|, nem távolítható el és nem alakítható át.",
+        "pl": "Nie można zagrać, skopiować, przenieść, odrzucić, |wygnać|, usunąć ani przemienić karty {SelfName}.",
+        "vi": "Không thể chơi, sao chép, di chuyển, bỏ, |trục xuất|, loại bỏ hay biến đổi {SelfName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeBrick",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Brick",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "磚頭",
+        "es": "Ladrillo",
+        "fr": "Brique",
+        "de": "Ziegelstein",
+        "uk": "Цеглина",
+        "ru": "Кирпич",
+        "hu": "Tégla",
+        "pl": "Cegła",
+        "vi": "Viên Gạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeEternalNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards cost {Mana2} more to play.\n{SelfName} cannot be removed or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "打出所有牌的费用增加{Mana2}。\n{SelfName}无法被移除或变形。",
+        "zh-Hant": "打出所有牌的費用增加{Mana2}。\n{SelfName}無法被移除或變形。",
+        "es": "Jugar cualquier carta cuesta {Mana2} más.\n{SelfName} no se puede eliminar ni transformar.",
+        "fr": "Toutes les cartes coûtent {Mana2} de plus à jouer.\nImpossible de retirer ou de transformer {SelfName}.",
+        "de": "Alle Karten kosten beim Spielen {Mana2} mehr.\n{SelfName} kann nicht entfernt oder verwandelt werden.",
+        "uk": "Розіграш усіх карт коштує на {Mana2} більше.\n{SelfName} неможливо вилучити чи перетворити.",
+        "ru": "Розыгрыш всех карт стоит на {Mana2} дороже.\n{SelfName} нельзя удалить или преобразовать.",
+        "hu": "Minden kártya kijátszása {Mana2} manával többe kerül.\n{SelfName} nem távolítható el és nem alakítható át.",
+        "pl": "Zagranie każdej karty kosztuje o {Mana2} więcej.\nNie można usunąć ani przemienić karty {SelfName}.",
+        "vi": "Chơi mỗi lá bài tốn thêm {Mana2}.\nKhông thể loại bỏ hay biến đổi {SelfName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeEternalNight",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards cost {Mana2} more to play.\n{SelfName} cannot be removed or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "打出所有牌的费用增加{Mana2}。\n{SelfName}无法被移除或变形。",
+        "zh-Hant": "打出所有牌的費用增加{Mana2}。\n{SelfName}無法被移除或變形。",
+        "es": "Jugar cualquier carta cuesta {Mana2} más.\n{SelfName} no se puede eliminar ni transformar.",
+        "fr": "Toutes les cartes coûtent {Mana2} de plus à jouer.\nImpossible de retirer ou de transformer {SelfName}.",
+        "de": "Alle Karten kosten beim Spielen {Mana2} mehr.\n{SelfName} kann nicht entfernt oder verwandelt werden.",
+        "uk": "Розіграш усіх карт коштує на {Mana2} більше.\n{SelfName} неможливо вилучити чи перетворити.",
+        "ru": "Розыгрыш всех карт стоит на {Mana2} дороже.\n{SelfName} нельзя удалить или преобразовать.",
+        "hu": "Minden kártya kijátszása {Mana2} manával többe kerül.\n{SelfName} nem távolítható el és nem alakítható át.",
+        "pl": "Zagranie każdej karty kosztuje o {Mana2} więcej.\nNie można usunąć ani przemienić karty {SelfName}.",
+        "vi": "Chơi mỗi lá bài tốn thêm {Mana2}.\nKhông thể loại bỏ hay biến đổi {SelfName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeEternalNight",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Eternal Night",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "永夜",
+        "zh-Hant": "永夜",
+        "es": "Noche eterna",
+        "fr": "Nuit éternelle",
+        "de": "Ewige Nacht",
+        "uk": "Вічна ніч",
+        "ru": "Вечная ночь",
+        "hu": "Örök Éjszaka",
+        "pl": "Wieczna Noc",
+        "vi": "Đêm Vĩnh Hằng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeTeleportGap",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start boss fight immediately.\n|Limited【{DeckCounter}】|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "立即开始首领战。\n|消耗品【{DeckCounter}】|",
+        "zh-Hant": "立即開始首領戰。\n|消耗品【{DeckCounter}】|",
+        "es": "Inicia de inmediato el combate contra el jefe.\n|Limitado【{DeckCounter}】|",
+        "fr": "Engagez immédiatement le combat contre le boss.\n|Limité【{DeckCounter}】|",
+        "de": "Beginne sofort den Bosskampf.\n|Limited【{DeckCounter}】|",
+        "uk": "Негайно розпочни битву з босом.\n|Обмеження【{DeckCounter}】|",
+        "ru": "Немедленно начните битву с боссом.\n|Кол-во использований [{DeckCounter}]|",
+        "hu": "Azonnal megkezdi a főellenfél elleni harcot.\n|Korlátozott【{DeckCounter}】|",
+        "pl": "Natychmiast rozpocznij walkę z bossem.\n|Limit【{DeckCounter}】|",
+        "vi": "Lập tức bắt đầu trận đánh trùm.\n|Hạn Mức【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeTeleportGap",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Start boss fight immediately.\n|Limited【{DeckCounter}】|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "立即开始首领战。\n|消耗品【{DeckCounter}】|",
+        "zh-Hant": "立即開始首領戰。\n|消耗品【{DeckCounter}】|",
+        "es": "Inicia de inmediato el combate contra el jefe.\n|Limitado【{DeckCounter}】|",
+        "fr": "Engagez immédiatement le combat contre le boss.\n|Limité【{DeckCounter}】|",
+        "de": "Beginne sofort den Bosskampf.\n|Limited【{DeckCounter}】|",
+        "uk": "Негайно розпочни битву з босом.\n|Обмеження【{DeckCounter}】|",
+        "ru": "Немедленно начните битву с боссом.\n|Кол-во использований [{DeckCounter}]|",
+        "hu": "Azonnal megkezdi a főellenfél elleni harcot.\n|Korlátozott【{DeckCounter}】|",
+        "pl": "Natychmiast rozpocznij walkę z bossem.\n|Limit【{DeckCounter}】|",
+        "vi": "Lập tức bắt đầu trận đánh trùm.\n|Hạn Mức【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeTeleportGap",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Teleport Gap",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "隙间传送",
+        "zh-Hant": "隙間傳送",
+        "es": "Brecha de teletransporte",
+        "fr": "Faille de téléportation",
+        "de": "Teleportspalt",
+        "uk": "Щілина телепортації",
+        "ru": "Телепортационный разрыв",
+        "hu": "Teleportáló Rés",
+        "pl": "Szczelina teleportacyjna",
+        "vi": "Khe Dịch Chuyển"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeWangling",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Soul Butterfly",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "魂蝶",
+        "zh-Hant": "魂蝶",
+        "ja": "魂の蝶",
+        "es": "Mariposa de almas",
+        "fr": "Papillon des âmes",
+        "de": "Seelenschmetterling",
+        "uk": "Метелик душ",
+        "ru": "Бабочка душ",
+        "hu": "Lélekpilangó",
+        "pl": "Motyl dusz",
+        "vi": "Linh Điệp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeWangling",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Mislead",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "迷惑",
+        "zh-Hant": "迷惑",
+        "ja": "誘導",
+        "es": "Desorientar",
+        "fr": "Égarement",
+        "de": "Irreführung",
+        "uk": "Дезорієнтація",
+        "ru": "Дезориентация",
+        "hu": "Félrevezetés",
+        "pl": "Zmyłka",
+        "vi": "Mê Hoặc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Ghost of Flawless Immaculate Beauty",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "天衣无缝的亡灵",
+        "zh-Hant": "天衣無縫的亡靈",
+        "ja": "天衣無縫の亡霊",
+        "es": "Fantasma de belleza perfecta e inmaculada",
+        "fr": "Fantôme de la Beauté Immaculée",
+        "de": "Geist der makellosen Schönheit",
+        "uk": "Привид Бездоганної Непорочної Краси",
+        "ru": "Призрак безупречной Безукоризненной красоты",
+        "hu": "A Hibátlan és Makulátlan Szépség Szelleme",
+        "pl": "Duch Niskazitelnie Perfekcyjnej Piękności",
+        "vi": "Vong Linh Với Vẻ Đẹp Hoàn Mỹ Vô Khuyết"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Awaken",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "觉醒",
+        "zh-Hant": "覺醒",
+        "ja": "覚醒",
+        "es": "Despertar",
+        "fr": "Éveil",
+        "de": "Erwachen",
+        "uk": "Пробудження",
+        "ru": "Пробуждение",
+        "hu": "Ébredés",
+        "pl": "Przebudzenie",
+        "vi": "Thức Tỉnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Temptation of the Next World",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "冥界的诱惑",
+        "zh-Hant": "冥界的誘惑",
+        "ja": "冥界の誘惑",
+        "es": "Tentación del más allá",
+        "fr": "Tentation de l’au-delà",
+        "de": "Versuchung des Jenseits",
+        "uk": "Спокуса потойбіччя",
+        "ru": "Искушение загробного мира",
+        "hu": "A túlvilág csábítása",
+        "pl": "Pokusa zaświatów",
+        "vi": "Cám Dỗ Của Minh Giới"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        2
+      ],
+      "sourceLocale": "en",
+      "source": "Immaculate Beauty",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "天衣无缝",
+        "zh-Hant": "天衣無縫",
+        "ja": "天衣無縫",
+        "es": "Perfección",
+        "fr": "Perfection",
+        "de": "Makellos",
+        "uk": "Бездоганність",
+        "ru": "Безупречность",
+        "hu": "Hibátlan",
+        "pl": "Nieskazitelny Jedwab",
+        "vi": "Không Tì Vết"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        3
+      ],
+      "sourceLocale": "en",
+      "source": "Ageless Dream",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "无寿之梦",
+        "zh-Hant": "無壽之夢",
+        "ja": "无寿の夢",
+        "es": "Sueño eterno",
+        "fr": "Rêve sans Vie",
+        "de": "Endloser Traum",
+        "uk": "Одвічний Сон",
+        "ru": "Мечта о долголетии",
+        "hu": "Kortalan Álom",
+        "pl": "Bezwieczny Sen",
+        "vi": "Giấc Mộng Không Già"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        4
+      ],
+      "sourceLocale": "en",
+      "source": "Moonlit Flight of Dead Butterflies",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "死蝶浮月",
+        "zh-Hant": "死蝶浮月",
+        "ja": "死蝶浮月",
+        "es": "Vuelo lunar de las mariposas muertas",
+        "fr": "Vol de papillons morts au clair de lune",
+        "de": "Mondflug der toten Schmetterlinge",
+        "uk": "Політ мертвих метеликів під місяцем",
+        "ru": "Полёт мёртвых бабочек под луной",
+        "hu": "Holt pillangók holdfényes röpte",
+        "pl": "Księżycowy lot martwych motyli",
+        "vi": "Tử Điệp Phù Nguyệt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        5
+      ],
+      "sourceLocale": "en",
+      "source": "Deadly Dance",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "亡舞",
+        "zh-Hant": "亡舞",
+        "ja": "亡舞",
+        "es": "Danza Mortal",
+        "fr": "Danse Mortelle",
+        "de": "Tödlicher Tanz",
+        "uk": "Танець Смерті",
+        "ru": "Смертельный танец",
+        "hu": "Haláltánc",
+        "pl": "Śmiercionośny Taniec",
+        "vi": "Vong Vũ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        6
+      ],
+      "sourceLocale": "en",
+      "source": "Law of Mortality",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "生者必灭之理",
+        "zh-Hant": "生者必滅之理",
+        "ja": "生者必滅の理",
+        "es": "Ley de la Mortalidad",
+        "fr": "Loi de la Mortalité",
+        "de": "Gesetz der Sterblichkeit",
+        "uk": "Закон Смертності",
+        "ru": "Закон смертности",
+        "hu": "Halandóság Törvénye",
+        "pl": "Prawo Śmiertelności",
+        "vi": "Sinh Giả Tất Diệt Lý"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        7
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -10% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -10%再开-",
+        "zh-Hant": "反魂蝶 -10%再開-",
+        "ja": "反魂蝶 -10%咲き-",
+        "es": "Mariposa de resurrección -10% de refloración-",
+        "fr": "Papillon de résurrection -10 % de refloraison-",
+        "de": "Auferstehungsschmetterling -10 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -10% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -10% повторного цветения-",
+        "hu": "Feltámadó Pilangó -10% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -10% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 10%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        8
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -20% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -20%再开-",
+        "zh-Hant": "反魂蝶 -20%再開-",
+        "ja": "反魂蝶 -20%咲き-",
+        "es": "Mariposa de resurrección -20% de refloración-",
+        "fr": "Papillon de résurrection -20 % de refloraison-",
+        "de": "Auferstehungsschmetterling -20 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -20% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -20% повторного цветения-",
+        "hu": "Feltámadó Pilangó -20% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -20% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 20%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        9
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -30% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -30%再开-",
+        "zh-Hant": "反魂蝶 -30%再開-",
+        "ja": "反魂蝶 -30%咲き-",
+        "es": "Mariposa de resurrección -30% de refloración-",
+        "fr": "Papillon de résurrection -30 % de refloraison-",
+        "de": "Auferstehungsschmetterling -30 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -30% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -30% повторного цветения-",
+        "hu": "Feltámadó Pilangó -30% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -30% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 30%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        10
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -40% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -40%再开-",
+        "zh-Hant": "反魂蝶 -40%再開-",
+        "ja": "反魂蝶 -40%咲き-",
+        "es": "Mariposa de resurrección -40% de refloración-",
+        "fr": "Papillon de résurrection -40 % de refloraison-",
+        "de": "Auferstehungsschmetterling -40 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -40% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -40% повторного цветения-",
+        "hu": "Feltámadó Pilangó -40% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -40% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 40%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        11
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -50% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -50%再开-",
+        "zh-Hant": "反魂蝶 -50%再開-",
+        "ja": "反魂蝶 -50%咲き-",
+        "es": "Mariposa de resurrección -50% de refloración-",
+        "fr": "Papillon de résurrection -50 % de refloraison-",
+        "de": "Auferstehungsschmetterling -50 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -50% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -50% повторного цветения-",
+        "hu": "Feltámadó Pilangó -50% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -50% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 50%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        12
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -60% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -60%再开-",
+        "zh-Hant": "反魂蝶 -60%再開-",
+        "ja": "反魂蝶 -60%咲き-",
+        "es": "Mariposa de resurrección -60% de refloración-",
+        "fr": "Papillon de résurrection -60 % de refloraison-",
+        "de": "Auferstehungsschmetterling -60 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -60% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -60% повторного цветения-",
+        "hu": "Feltámadó Pilangó -60% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -60% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 60%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        13
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -70% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -70%再开-",
+        "zh-Hant": "反魂蝶 -70%再開-",
+        "ja": "反魂蝶 -70%咲き-",
+        "es": "Mariposa de resurrección -70% de refloración-",
+        "fr": "Papillon de résurrection -70 % de refloraison-",
+        "de": "Auferstehungsschmetterling -70 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -70% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -70% повторного цветения-",
+        "hu": "Feltámadó Pilangó -70% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -70% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 70%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Move",
+        14
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly -80% Reflowering-",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶 -80%再开-",
+        "zh-Hant": "反魂蝶 -80%再開-",
+        "ja": "反魂蝶 -80%咲き-",
+        "es": "Mariposa de resurrección -80% de refloración-",
+        "fr": "Papillon de résurrection -80 % de refloraison-",
+        "de": "Auferstehungsschmetterling -80 % der zweiten Blüte-",
+        "uk": "Метелик воскресіння -80% повторного цвітіння-",
+        "ru": "Бабочка воскрешения -80% повторного цветения-",
+        "hu": "Feltámadó Pilangó -80% újravirágzás-",
+        "pl": "Motyl wskrzeszenia -80% ponownego rozkwitu-",
+        "vi": "Phản Hồn Điệp -Tái nở 80%-"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBattery",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce <sprite=\"Point\" name=\"Power\"> gained by {Counter}%. Increased by {Value1}% per loop, up to {Value2}%.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "获得的<sprite=\"Point\" name=\"Power\">减少{Counter}%。每次循环使减幅增加{Value1}个百分点，最多减少{Value2}%。",
+        "zh-Hant": "獲得的<sprite=\"Point\" name=\"Power\">減少{Counter}%。每次循環使減幅增加{Value1}個百分點，最多減少{Value2}%。",
+        "es": "Reduce un {Counter}% la cantidad de <sprite=\"Point\" name=\"Power\"> que se obtiene. La reducción aumenta {Value1} puntos porcentuales por ciclo, hasta un {Value2}%.",
+        "fr": "Les gains de <sprite=\"Point\" name=\"Power\"> sont réduits de {Counter} %. Cette réduction augmente de {Value1} points de pourcentage à chaque boucle, jusqu’à {Value2} %.",
+        "de": "Erhaltener <sprite=\"Point\" name=\"Power\"> wird um {Counter} % verringert. Der Abzug steigt pro Durchlauf um {Value1} Prozentpunkte auf höchstens {Value2} %.",
+        "uk": "Кількість отриманих <sprite=\"Point\" name=\"Power\"> зменшено на {Counter}%. Зниження зростає на {Value1} відсоткових пунктів за цикл, до {Value2}%.",
+        "ru": "Получаемые <sprite=\"Point\" name=\"Power\"> уменьшаются на {Counter}%. Снижение растёт на {Value1} процентных пунктов за цикл, до {Value2}%.",
+        "hu": "A kapott <sprite=\"Point\" name=\"Power\"> mennyisége {Counter}%-kal csökken. A csökkenés ciklusonként {Value1} százalékponttal nő, legfeljebb {Value2}%-ig.",
+        "pl": "Ilość otrzymywanych <sprite=\"Point\" name=\"Power\"> jest mniejsza o {Counter}%. Redukcja rośnie o {Value1} p.p. na cykl, maksymalnie do {Value2}%.",
+        "vi": "Lượng <sprite=\"Point\" name=\"Power\"> nhận được giảm {Counter}%. Mỗi vòng, mức giảm tăng thêm {Value1} điểm phần trăm, tối đa {Value2}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBattery",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBattery",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Battery",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "电池诅咒",
+        "zh-Hant": "電池詛咒",
+        "es": "Maldición de la batería",
+        "fr": "Malédiction de la batterie",
+        "de": "Batteriefluch",
+        "uk": "Прокляття батареї",
+        "ru": "Проклятие батареи",
+        "hu": "Az Elem Átka",
+        "pl": "Klątwa baterii",
+        "vi": "Lời Nguyền Pin"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBleeding",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce life gained by {Counter}%. Increased by {Value1}% per loop, up to {Value2}%.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "生命恢復減少 {Counter}% 。每次循環提升 {Value1}% ，至多為 {Value2}% 。",
+        "es": "Reduce un {Counter}% la vida recuperada. La reducción aumenta {Value1} puntos porcentuales por ciclo, hasta un {Value2}%.",
+        "fr": "Les soins reçus sont réduits de {Counter} %. Cette réduction augmente de {Value1} points de pourcentage à chaque boucle, jusqu’à {Value2} %.",
+        "de": "Die Heilung wird um {Counter} % verringert. Der Abzug steigt pro Durchlauf um {Value1} Prozentpunkte auf höchstens {Value2} %.",
+        "uk": "Відновлення здоров’я зменшено на {Counter}%. Зниження зростає на {Value1} відсоткових пунктів за цикл, до {Value2}%.",
+        "ru": "Восстанавливаемое здоровье уменьшается на {Counter}%. Снижение растёт на {Value1} процентных пунктов за цикл, до {Value2}%.",
+        "hu": "A visszanyert életerő mennyisége {Counter}%-kal csökken. A csökkenés ciklusonként {Value1} százalékponttal nő, legfeljebb {Value2}%-ig.",
+        "pl": "Ilość odzyskiwanego życia jest mniejsza o {Counter}%. Redukcja rośnie o {Value1} p.p. na cykl, maksymalnie do {Value2}%.",
+        "vi": "Lượng máu hồi được giảm {Counter}%. Mỗi vòng, mức giảm tăng thêm {Value1} điểm phần trăm, tối đa {Value2}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBleeding",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBleeding",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Bleeding",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "流血詛咒",
+        "es": "Maldición de la hemorragia",
+        "fr": "Malédiction du saignement",
+        "de": "Blutungsfluch",
+        "uk": "Прокляття кровотечі",
+        "ru": "Проклятие кровотечения",
+        "hu": "A Vérzés Átka",
+        "pl": "Klątwa krwawienia",
+        "vi": "Lời Nguyền Chảy Máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofCapitalism",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Takane's shop prices are {Counter2}% higher. Increased by {Value1}% per loop, up to {Value2}%.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "高岭商店的价格提高{Counter2}%。每次循环使涨幅增加{Value1}个百分点，最多提高{Value2}%。",
+        "zh-Hant": "高嶺商店的價格提高{Counter2}%。每次循環使漲幅增加{Value1}個百分點，最多提高{Value2}%。",
+        "es": "Los precios de la tienda de Takane suben un {Counter2}%. El recargo aumenta {Value1} puntos porcentuales por ciclo, hasta un {Value2}%.",
+        "fr": "Les prix de la boutique de Takane augmentent de {Counter2} %. Cette hausse augmente de {Value1} points de pourcentage à chaque boucle, jusqu’à {Value2} %.",
+        "de": "Die Preise in Takanes Laden sind um {Counter2} % erhöht. Der Aufschlag steigt pro Durchlauf um {Value1} Prozentpunkte auf höchstens {Value2} %.",
+        "uk": "Ціни в крамниці Такане вищі на {Counter2}%. Надбавка зростає на {Value1} відсоткових пунктів за цикл, до {Value2}%.",
+        "ru": "Цены в магазине Таканэ выше на {Counter2}%. Наценка растёт на {Value1} процентных пунктов за цикл, до {Value2}%.",
+        "hu": "Takane boltjában {Counter2}%-kal magasabbak az árak. A felár ciklusonként {Value1} százalékponttal nő, legfeljebb {Value2}%-ig.",
+        "pl": "Ceny w sklepie Takane są wyższe o {Counter2}%. Podwyżka rośnie o {Value1} p.p. na cykl, maksymalnie do {Value2}%.",
+        "vi": "Giá ở cửa hàng Takane tăng {Counter2}%. Mỗi vòng, mức tăng giá tăng thêm {Value1} điểm phần trăm, tối đa {Value2}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofCapitalism",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofCapitalism",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Capitalism",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "资本主义诅咒",
+        "zh-Hant": "資本主義詛咒",
+        "es": "Maldición del capitalismo",
+        "fr": "Malédiction du capitalisme",
+        "de": "Fluch des Kapitalismus",
+        "uk": "Прокляття капіталізму",
+        "ru": "Проклятие капитализма",
+        "hu": "A Kapitalizmus Átka",
+        "pl": "Klątwa kapitalizmu",
+        "vi": "Lời Nguyền Chủ Nghĩa Tư Bản"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofChaos",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, apply |p:completely random| buff to each enemy.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "戰鬥開始時，為所有敵人施加|p:完全隨機|的增益。",
+        "es": "Al comienzo del combate, aplica una mejora |p:completamente aleatoria| a cada enemigo.",
+        "fr": "Au début du combat, appliquez un effet bénéfique |p:complètement aléatoire| à chaque ennemi.",
+        "de": "Verleihe zu Beginn des Kampfes jedem Gegner einen |p:völlig zufälligen| positiven Statuseffekt.",
+        "uk": "На початку битви накладає на кожного ворога |p:цілком випадкове| посилення.",
+        "ru": "В начале битвы накладывает на каждого врага |p:совершенно случайное| усиление.",
+        "hu": "A csata elején minden ellenfél |p:teljesen véletlenszerű| erősítést kap.",
+        "pl": "Na początku walki nałóż na każdego wroga |p:całkowicie losowe| wzmocnienie.",
+        "vi": "Vào đầu trận đấu, áp dụng một hiệu ứng có lợi |p:hoàn toàn ngẫu nhiên| lên mỗi kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofChaos",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofChaos",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Chaos",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "混沌詛咒",
+        "es": "Maldición del caos",
+        "fr": "Malédiction du chaos",
+        "de": "Fluch des Chaos",
+        "uk": "Прокляття хаосу",
+        "ru": "Проклятие хаоса",
+        "hu": "A Káosz Átka",
+        "pl": "Klątwa chaosu",
+        "vi": "Lời Nguyền Hỗn Loạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofEternalNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Long Night| would have added, add an |Eternal Night| instead.\nIncrease |Eternal Night|'s mana by {Mana} per {Value1} loops, up to {Mana2}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "每當即將加入|月黑風高|時，改為加入|永夜|。\n每{Value1}次循環，|永夜|的額外費用增加{Mana}，最高為{Mana2}。",
+        "es": "Cada vez que se vaya a añadir una carta de |Noche Larga|, añade en su lugar una de |Noche eterna|.\nCada {Value1} ciclos, aumenta en {Mana} el coste adicional de |Noche eterna|, hasta {Mana2}.",
+        "fr": "Chaque fois qu’une carte |Longue Nuit| devrait être ajoutée, ajoutez une |Nuit éternelle| à la place.\nTous les {Value1} cycles, augmentez de {Mana} le surcoût de |Nuit éternelle|, jusqu’à {Mana2}.",
+        "de": "Wenn eine |Lange Nacht| hinzugefügt würde, füge stattdessen eine |Ewige Nacht| hinzu.\nDie Zusatzkosten von |Ewige Nacht| steigen alle {Value1} Durchläufe um {Mana} auf höchstens {Mana2}.",
+        "uk": "Щоразу, коли мала б додатися карта |Довга Ніч|, натомість додається |Вічна ніч|.\nКожні {Value1:plural one='% цикл' few='% цикли' many='% циклів' other='% циклів'} додаткова вартість |Вічної ночі| зростає на {Mana}, щонайбільше до {Mana2}.",
+        "ru": "Вместо карты |Длинная ночь| добавляется |Вечная ночь|.\n{Value1:plural one='Каждый % цикл' few='Каждые % цикла' many='Каждые % циклов' other='Каждые % циклов'} надбавка к стоимости от |Вечной ночи| увеличивается на {Mana}, максимум до {Mana2}.",
+        "hu": "Ha egy |Hosszú Éjszaka| kerülne hozzáadásra, helyette egy |Örök Éjszaka| kerül hozzáadásra.\nAz |Örök Éjszaka| által okozott többletköltség {Value1} ciklusonként {Mana} manával nő, legfeljebb {Mana2} manáig.",
+        "pl": "Za każdym razem, gdy ma zostać dodana karta |Długa Noc|, zamiast niej dodaj kartę |Wieczna Noc|.\nCo {Value1:plural one='% cykl' few='% cykle' many='% cykli' other='% cyklu'} zwiększ dodatkowy koszt nakładany przez |Wieczną Noc| o {Mana}, maksymalnie do {Mana2}.",
+        "vi": "Mỗi khi một lá |Đêm Dài Dằng Dặc| sắp được thêm vào, thay bằng một lá |Đêm Vĩnh Hằng|.\nCứ sau {Value1} vòng, phí tăng thêm do |Đêm Vĩnh Hằng| tăng {Mana}, tối đa {Mana2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofEternalNight",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofEternalNight",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Eternal Night",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "永夜詛咒",
+        "es": "Maldición de la noche eterna",
+        "fr": "Malédiction de la nuit éternelle",
+        "de": "Fluch der ewigen Nacht",
+        "uk": "Прокляття вічної ночі",
+        "ru": "Проклятие вечной ночи",
+        "hu": "Az Örök Éjszaka Átka",
+        "pl": "Klątwa wiecznej nocy",
+        "vi": "Lời Nguyền Đêm Vĩnh Hằng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofFortress",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All enemies gain |Barrier| equal to their maximum life.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "所有敌人获得等同于其最大生命值的|护盾|。",
+        "zh-Hant": "所有敵人獲得等同於其最大生命值的|護盾|。",
+        "es": "Todos los enemigos ganan una |Barrera| igual a su vida máxima.",
+        "fr": "Tous les ennemis gagnent autant de |Barrière| que leur maximum de vie.",
+        "de": "Alle Gegner erhalten |Barriere| in Höhe ihres maximalen Lebens.",
+        "uk": "Усі вороги отримують |Бар'єр| у розмірі свого максимального запасу здоров’я.",
+        "ru": "Все враги получают |Барьер|, равный их максимальному здоровью.",
+        "hu": "Minden ellenfél a maximális életerejével megegyező mennyiségű |Gátat| kap.",
+        "pl": "Każdy wróg zyskuje tyle |Bariery|, ile wynosi jego maksymalne życie.",
+        "vi": "Mỗi kẻ địch nhận |Hộ Giáp| bằng lượng máu tối đa của mình."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofFortress",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofFortress",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Fortress",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "要塞诅咒",
+        "zh-Hant": "要塞詛咒",
+        "es": "Maldición de la fortaleza",
+        "fr": "Malédiction de la forteresse",
+        "de": "Festungsfluch",
+        "uk": "Прокляття фортеці",
+        "ru": "Проклятие крепости",
+        "hu": "Az Erőd Átka",
+        "pl": "Klątwa twierdzy",
+        "vi": "Lời Nguyền Pháo Đài"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofLiberation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All bosses cannot lose life more than {Value1}% of their maximum life per turn.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "BOSS每回合最多隻能失去 {Value1}% 的最大生命值。",
+        "es": "Cada jefe solo puede perder hasta un {Value1}% de su vida máxima por turno.",
+        "fr": "Chaque boss peut perdre au maximum {Value1} % de sa vie maximale par tour.",
+        "de": "Jeder Boss kann pro Zug höchstens {Value1} % seines maximalen Lebens verlieren.",
+        "uk": "Кожен бос може втратити щонайбільше {Value1}% свого максимального здоров’я за хід.",
+        "ru": "Каждый босс может потерять не более {Value1}% от своего максимального здоровья за ход.",
+        "hu": "A főellenfelek fordulónként legfeljebb a maximális életerejük {Value1}%-át veszíthetik el.",
+        "pl": "Każdy boss może stracić w turze najwyżej {Value1}% swojego maksymalnego życia.",
+        "vi": "Mỗi trùm chỉ có thể mất tối đa {Value1}% lượng máu tối đa mỗi lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofLiberation",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofLiberation",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Liberation",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "解放詛咒",
+        "es": "Maldición de la liberación",
+        "fr": "Malédiction de la libération",
+        "de": "Fluch der Befreiung",
+        "uk": "Прокляття визволення",
+        "ru": "Проклятие освобождения",
+        "hu": "A Felszabadulás Átka",
+        "pl": "Klątwa wyzwolenia",
+        "vi": "Lời Nguyền Giải Phóng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofMicrotransaction",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} advances a level, lose {Counter} <sprite=\"Point\" name=\"Gold\">. Increased by {Value1} per loop, up to {Value2}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "{PlayerName}每前往下一个地点，失去{Counter} <sprite=\"Point\" name=\"Gold\">。每次循环使损失量增加{Value1}，最高为{Value2}。",
+        "zh-Hant": "{PlayerName}每前往下一個地點，失去{Counter} <sprite=\"Point\" name=\"Gold\">。每次循環使損失量增加{Value1}，最高為{Value2}。",
+        "es": "Cada vez que {PlayerName} avanza a la siguiente casilla, pierde {Counter} <sprite=\"Point\" name=\"Gold\">. La pérdida aumenta en {Value1} por ciclo, hasta {Value2}.",
+        "fr": "À chaque passage de {PlayerName} à la case suivante, perte de {Counter} <sprite=\"Point\" name=\"Gold\">. La perte augmente de {Value1} à chaque boucle, jusqu’à {Value2}.",
+        "de": "{PlayerName} verliert beim Betreten jedes neuen Feldes {Counter} <sprite=\"Point\" name=\"Gold\">. Der Verlust steigt pro Durchlauf um {Value1} auf höchstens {Value2}.",
+        "uk": "Щоразу, коли {PlayerName} переходить до наступної точки маршруту, втрачає {Counter} <sprite=\"Point\" name=\"Gold\">. Втрата зростає на {Value1} за цикл, щонайбільше до {Value2}.",
+        "ru": "При переходе на следующую клетку {PlayerName} теряет {Counter} <sprite=\"Point\" name=\"Gold\">. Потери растут на {Value1} за цикл, максимум до {Value2}.",
+        "hu": "Valahányszor {PlayerName} a következő mezőre lép, a vesztesége {Counter} <sprite=\"Point\" name=\"Gold\">. A veszteség ciklusonként {Value1}-gyel nő, legfeljebb {Value2}-ig.",
+        "pl": "Gdy {PlayerName} przechodzi na następne pole, traci {Counter} <sprite=\"Point\" name=\"Gold\">. Strata rośnie o {Value1} na cykl, maksymalnie do {Value2}.",
+        "vi": "Mỗi khi {PlayerName} tiến tới ô tiếp theo, mất {Counter} <sprite=\"Point\" name=\"Gold\">. Mỗi vòng, lượng mất tăng thêm {Value1}, tối đa {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofMicrotransaction",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofMicrotransaction",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Microtransaction",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "微交易诅咒",
+        "zh-Hant": "微交易詛咒",
+        "es": "Maldición de las microtransacciones",
+        "fr": "Malédiction des microtransactions",
+        "de": "Fluch der Mikrotransaktionen",
+        "uk": "Прокляття мікротранзакцій",
+        "ru": "Проклятие микротранзакций",
+        "hu": "A Mikrotranzakciók Átka",
+        "pl": "Klątwa mikropłatności",
+        "vi": "Lời Nguyền Vi Giao Dịch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofShuffle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The draw pile can only be shuffled once per turn.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "每回合只能洗一次抽牌堆。",
+        "zh-Hant": "每回合只能洗一次抽牌堆。",
+        "es": "La pila de robo solo se puede barajar una vez por turno.",
+        "fr": "La pioche ne peut être mélangée qu’une seule fois par tour.",
+        "de": "Der Nachziehstapel kann pro Zug nur einmal gemischt werden.",
+        "uk": "Стос добору можна перетасувати лише раз за хід.",
+        "ru": "Стопку добора можно перетасовать только один раз за ход.",
+        "hu": "A húzóhalom fordulónként csak egyszer keverhető meg.",
+        "pl": "Stos doboru można potasować tylko raz na turę.",
+        "vi": "Chồng Bài Bốc chỉ có thể được xáo một lần mỗi lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofShuffle",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofShuffle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Shuffle",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "洗牌诅咒",
+        "zh-Hant": "洗牌詛咒",
+        "es": "Maldición de barajar",
+        "fr": "Malédiction du mélange",
+        "de": "Fluch des Mischens",
+        "uk": "Прокляття тасування",
+        "ru": "Проклятие перетасовки",
+        "hu": "A Keverés Átka",
+        "pl": "Klątwa tasowania",
+        "vi": "Lời Nguyền Xáo Bài"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofSmallHand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The maximum hand size is reduced by {Value1}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "手牌上限減少{Value1}張。",
+        "es": "El tamaño máximo de la mano se reduce en {Value1}.",
+        "fr": "La taille maximale de la main est réduite de {Value1}.",
+        "de": "Das Handkartenlimit sinkt um {Value1}.",
+        "uk": "Максимальний розмір руки зменшено на {Value1}.",
+        "ru": "Максимальный размер руки уменьшается на {Value1}.",
+        "hu": "A kézben tartható lapok maximális száma {Value1}-gyel csökken.",
+        "pl": "Maksymalna liczba kart w ręce zmniejsza się o {Value1}.",
+        "vi": "Giới hạn bài trên tay giảm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofSmallHand",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofSmallHand",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Small Hand",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "小手詛咒",
+        "es": "Maldición de la mano reducida",
+        "fr": "Malédiction de la main réduite",
+        "de": "Fluch der kleinen Hand",
+        "uk": "Прокляття малої руки",
+        "ru": "Проклятие малой руки",
+        "hu": "A Kevés Kézben Tartott Lap Átka",
+        "pl": "Klątwa małej ręki",
+        "vi": "Lời Nguyền Tay Bài Nhỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofTengu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During odd-numbered round, {PlayerName}'s attacks cannot be |Accurate|.\nDuring even-numbered round, all enemy attacks are |Accurate|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "奇数轮，{PlayerName}的攻击无法|精准|。\n偶数轮，所有敌人的攻击均为|精准|。",
+        "zh-Hant": "奇數輪，{PlayerName}的攻擊無法|精準|。\n偶數輪，所有敵人的攻擊均為|精準|。",
+        "es": "En las rondas impares, los ataques de {PlayerName} no pueden ser |certeros|.\nEn las rondas pares, todos los ataques enemigos son |certeros|.",
+        "fr": "Pendant les rounds impairs, les attaques de {PlayerName} ne peuvent pas être |précises|.\nPendant les rounds pairs, toutes les attaques ennemies sont |précises|.",
+        "de": "In ungeraden Runden können die Angriffe von {PlayerName} nicht |präzise| sein.\nIn geraden Runden sind alle gegnerischen Angriffe |präzise|.",
+        "uk": "У непарні раунди атаки {PlayerName} не можуть бути |точними|.\nУ парні раунди всі ворожі атаки |точні|.",
+        "ru": "В нечётных раундах атаки {PlayerName} не могут обладать |Точностью|.\nВ чётных раундах все атаки врагов обладают |Точностью|.",
+        "hu": "A páratlan fordulókban {PlayerName} támadásai nem lehetnek |pontosak|.\nA páros fordulókban minden ellenséges támadás |pontos|.",
+        "pl": "W nieparzystych rundach ataki {PlayerName} nie mogą być |celne|.\nW parzystych rundach wszystkie ataki wrogów są |celne|.",
+        "vi": "Trong các hiệp lẻ, đòn tấn công của {PlayerName} không thể có |Chuẩn Xác|.\nTrong các hiệp chẵn, mọi đòn tấn công của địch đều có |Chuẩn Xác|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofTengu",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofTengu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Tengu",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "天狗诅咒",
+        "zh-Hant": "天狗詛咒",
+        "es": "Maldición del tengu",
+        "fr": "Malédiction du tengu",
+        "de": "Tengu-Fluch",
+        "uk": "Прокляття тенґу",
+        "ru": "Проклятие тэнгу",
+        "hu": "A Tengu Átka",
+        "pl": "Klątwa tengu",
+        "vi": "Lời Nguyền Thiên Cẩu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofUnmotivated",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName}'s attacks deal {Counter}% less damage. Increased by {Value1}% per loop, up to {Value2}%.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "{PlayerName}的攻击伤害降低{Counter}%。每次循环使减幅增加{Value1}个百分点，最多降低{Value2}%。",
+        "zh-Hant": "{PlayerName}的攻擊傷害降低{Counter}%。每次循環使減幅增加{Value1}個百分點，最多降低{Value2}%。",
+        "es": "Los ataques de {PlayerName} infligen un {Counter}% menos de daño. La reducción aumenta {Value1} puntos porcentuales por ciclo, hasta un {Value2}%.",
+        "fr": "Les attaques de {PlayerName} infligent {Counter} % de dégâts en moins. Cette réduction augmente de {Value1} points de pourcentage à chaque boucle, jusqu’à {Value2} %.",
+        "de": "Die Angriffe von {PlayerName} verursachen {Counter} % weniger Schaden. Der Abzug steigt pro Durchlauf um {Value1} Prozentpunkte auf höchstens {Value2} %.",
+        "uk": "Атаки {PlayerName} завдають на {Counter}% менше шкоди. Зниження зростає на {Value1} відсоткових пунктів за цикл, до {Value2}%.",
+        "ru": "Атаки {PlayerName} наносят на {Counter}% меньше урона. Снижение растёт на {Value1} процентных пунктов за цикл, до {Value2}%.",
+        "hu": "{PlayerName} támadásai {Counter}%-kal kevesebb sebzést okoznak. A csökkenés ciklusonként {Value1} százalékponttal nő, legfeljebb {Value2}%-ig.",
+        "pl": "Ataki {PlayerName} zadają o {Counter}% mniej obrażeń. Redukcja rośnie o {Value1} p.p. na cykl, maksymalnie do {Value2}%.",
+        "vi": "Đòn tấn công của {PlayerName} gây sát thương giảm {Counter}%. Mỗi vòng, mức giảm tăng thêm {Value1} điểm phần trăm, tối đa {Value2}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofUnmotivated",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Effect disabled.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "效果已禁用。",
+        "zh-Hant": "效果已停用。",
+        "ja": "効果は無効です。",
+        "ko": "효과가 비활성화되어 있습니다.",
+        "es": "Efecto desactivado.",
+        "fr": "Effet désactivé.",
+        "de": "Effekt deaktiviert.",
+        "uk": "Ефект вимкнено.",
+        "ru": "Эффект отключён.",
+        "hu": "A hatás ki van kapcsolva.",
+        "pl": "Efekt wyłączony.",
+        "vi": "Hiệu ứng đã bị tắt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofUnmotivated",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse of Unmotivated",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "倦怠诅咒",
+        "zh-Hant": "倦怠詛咒",
+        "es": "Maldición de la apatía",
+        "fr": "Malédiction de l’apathie",
+        "de": "Fluch der Antriebslosigkeit",
+        "uk": "Прокляття апатії",
+        "ru": "Проклятие апатии",
+        "hu": "A Kedvetlenség Átka",
+        "pl": "Klątwa apatii",
+        "vi": "Lời Nguyền Uể Oải"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EndlessMode",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxJa.yaml",
+        "JadeBoxKo.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Endless Mode",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "無盡模式",
+        "es": "Modo sin fin",
+        "fr": "Mode sans fin",
+        "de": "Endlosmodus",
+        "uk": "Нескінченний режим",
+        "ru": "Бесконечный режим",
+        "hu": "Végtelen Mód",
+        "pl": "Tryb nieskończony",
+        "vi": "Chế độ Vô Tận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EndlessMode",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxJa.yaml",
+        "JadeBoxKo.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Defeating Act {Final} boss will send you back to Act 1. Each loop increases all enemies' stats.\nWhenever {PlayerName} loops, choose 1 of {Value1} random |Curses| to gain.\n|Current loop|: {Loop}\n|Current Hp Multiplier|: {HpMultiplier}%\n|Current Damage Multiplier|: {DamageMultiplier}%\n|Current Status Effect Multiplier|: {SeMultiplier}%",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "擊敗第{Final}幕的首領後，回到第1幕。每次循環都會提升所有敵人的屬性。\n{PlayerName}每次循環時，從{Value1}個隨機的|詛咒|中選擇1個獲得。\n|目前循環數|：{Loop}\n|目前生命倍率|：{HpMultiplier}%\n|目前傷害倍率|：{DamageMultiplier}%\n|目前狀態效果倍率|：{SeMultiplier}%",
+        "es": "Tras derrotar al jefe del acto {Final}, vuelves al acto 1. Cada ciclo aumenta los atributos de todos los enemigos.\nCada vez que {PlayerName} completa un ciclo, elige y obtén 1 |Maldición| entre {Value1:plural one='% propuesta aleatoria' other='% propuestas aleatorias'}.\n|Ciclo actual|: {Loop}\n|Multiplicador actual de vida|: {HpMultiplier}%\n|Multiplicador actual de daño|: {DamageMultiplier}%\n|Multiplicador actual de efectos de estado|: {SeMultiplier}%",
+        "fr": "Après avoir vaincu le boss de l’acte {Final}, vous revenez à l’acte 1. Chaque boucle renforce les caractéristiques de tous les ennemis.\nChaque fois que {PlayerName} termine une boucle, choisissez et gagnez 1 |Malédiction| parmi {Value1:plural one='% proposition aléatoire' other='% propositions aléatoires'}.\n|Boucle actuelle| : {Loop}\n|Multiplicateur de vie actuel| : {HpMultiplier} %\n|Multiplicateur de dégâts actuel| : {DamageMultiplier} %\n|Multiplicateur d’effets de statut actuel| : {SeMultiplier} %",
+        "de": "Nach dem Sieg über den Boss von Akt {Final} kehrst du zu Akt 1 zurück. Jeder Durchlauf erhöht die Werte aller Gegner.\nNach jedem abgeschlossenen Durchlauf von {PlayerName} wählst du 1 |Fluch| aus {Value1:plural one='% zufälligen Vorschlag' other='% zufälligen Vorschlägen'}. Du erhältst den gewählten Fluch.\n|Aktueller Durchlauf|: {Loop}\n|Aktueller Lebensmultiplikator|: {HpMultiplier} %\n|Aktueller Schadensmultiplikator|: {DamageMultiplier} %\n|Aktueller Statuseffektmultiplikator|: {SeMultiplier} %",
+        "uk": "Після перемоги над босом акту {Final} ти повертаєшся до акту 1. Кожен цикл підвищує характеристики всіх ворогів.\nЩоразу, коли {PlayerName} завершує цикл, вибери й отримай 1 |Прокляття| з {Value1} випадково запропонованих.\n|Поточний цикл|: {Loop}\n|Поточний множник здоров’я|: {HpMultiplier}%\n|Поточний множник шкоди|: {DamageMultiplier}%\n|Поточний множник ефектів стану|: {SeMultiplier}%",
+        "ru": "После победы над боссом акта {Final} вы вернётесь в акт 1. Каждый цикл повышает характеристики всех врагов.\nКогда {PlayerName} завершает цикл, выберите и получите 1 |Проклятие| из {Value1} случайно предложенных.\n|Текущий цикл|: {Loop}\n|Текущий множитель здоровья|: {HpMultiplier}%\n|Текущий множитель урона|: {DamageMultiplier}%\n|Текущий множитель эффектов состояния|: {SeMultiplier}%",
+        "hu": "A {Final}. felvonás főellenfelének legyőzése után visszatérsz az 1. felvonásba. Minden ciklus növeli az összes ellenfél értékeit.\nHa {PlayerName} befejez egy ciklust, válassz 1 |Rontást| {Value1} véletlenszerű lehetőség közül, és megkapod.\n|Jelenlegi ciklus|: {Loop}\n|Jelenlegi életerő-szorzó|: {HpMultiplier}%\n|Jelenlegi sebzésszorzó|: {DamageMultiplier}%\n|Jelenlegi állapothatás-szorzó|: {SeMultiplier}%",
+        "pl": "Po pokonaniu bossa aktu {Final} wracasz do aktu 1. Każdy cykl zwiększa statystyki wszystkich wrogów.\nGdy {PlayerName} kończy cykl, wybierz i otrzymaj 1 |Złorzeczenie| spośród {Value1} wylosowanych.\n|Bieżący cykl|: {Loop}\n|Bieżący mnożnik życia|: {HpMultiplier}%\n|Bieżący mnożnik obrażeń|: {DamageMultiplier}%\n|Bieżący mnożnik efektów stanu|: {SeMultiplier}%",
+        "vi": "Sau khi hạ trùm màn {Final}, bạn sẽ quay lại màn 1. Mỗi vòng làm tăng các chỉ số của mọi kẻ địch.\nMỗi khi {PlayerName} hoàn thành một vòng, chọn và nhận 1 trong số {Value1} |Nguyền Rủa| ngẫu nhiên.\n|Vòng hiện tại|: {Loop}\n|Hệ số HP hiện tại|: {HpMultiplier}%\n|Hệ số sát thương hiện tại|: {DamageMultiplier}%\n|Hệ số hiệu ứng trạng thái hiện tại|: {SeMultiplier}%"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Curse| is a negative exhibit that cannot be removed. Its effect strenghtens with each loop.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "|詛咒|是無法移除的負面展品。每次循環，效果均會提升。",
+        "es": "Una |Maldición| es una exhibición de efecto negativo que no se puede eliminar. Su efecto se intensifica con cada ciclo.",
+        "fr": "Une |Malédiction| est une merveille à effet négatif impossible à retirer. Son effet s’intensifie à chaque boucle.",
+        "de": "Ein |Fluch| ist ein Ausstellungsstück mit negativem Effekt und kann nicht entfernt werden. Seine Wirkung verstärkt sich mit jedem Durchlauf.",
+        "uk": "|Прокляття| — це експонат із негативним ефектом, який неможливо вилучити. Його ефект посилюється з кожним циклом.",
+        "ru": "|Проклятие| — это экспонат с отрицательным эффектом, который нельзя удалить. Его эффект усиливается с каждым циклом.",
+        "hu": "A |Rontás| nem távolítható el, és negatív hatású kiállítási tárgy. Hatása minden ciklusban erősödik.",
+        "pl": "|Złorzeczenie| to eksponat o negatywnym działaniu, którego nie można usunąć. Jego efekt nasila się z każdym cyklem.",
+        "vi": "|Nguyền Rủa| là một Chứng Vật có tác dụng bất lợi và không thể bị loại bỏ. Tác dụng của nó mạnh dần sau mỗi vòng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Curse| is a negative exhibit that cannot be removed. Its effect strenghtens with each loop.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "|詛咒|是無法移除的負面展品。每次循環，效果均會提升。",
+        "es": "Una |Maldición| es una exhibición de efecto negativo que no se puede eliminar. Su efecto se intensifica con cada ciclo.",
+        "fr": "Une |Malédiction| est une merveille à effet négatif impossible à retirer. Son effet s’intensifie à chaque boucle.",
+        "de": "Ein |Fluch| ist ein Ausstellungsstück mit negativem Effekt und kann nicht entfernt werden. Seine Wirkung verstärkt sich mit jedem Durchlauf.",
+        "uk": "|Прокляття| — це експонат із негативним ефектом, який неможливо вилучити. Його ефект посилюється з кожним циклом.",
+        "ru": "|Проклятие| — это экспонат с отрицательным эффектом, который нельзя удалить. Его эффект усиливается с каждым циклом.",
+        "hu": "A |Rontás| nem távolítható el, és negatív hatású kiállítási tárgy. Hatása minden ciklusban erősödik.",
+        "pl": "|Złorzeczenie| to eksponat o negatywnym działaniu, którego nie można usunąć. Jego efekt nasila się z każdym cyklem.",
+        "vi": "|Nguyền Rủa| là một Chứng Vật có tác dụng bất lợi và không thể bị loại bỏ. Tác dụng của nó mạnh dần sau mỗi vòng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Curse",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "詛咒",
+        "es": "Maldición",
+        "fr": "Malédiction",
+        "de": "Fluch",
+        "uk": "Прокляття",
+        "ru": "Проклятие",
+        "hu": "Rontás",
+        "pl": "Złorzeczenie",
+        "vi": "Nguyền Rủa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeInvincibleEternalSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes {Value}% less damage.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}受到的伤害降低{Value}%。",
+        "zh-Hant": "{OwnerName}受到的傷害降低{Value}%。",
+        "ja": "{OwnerName}が受けるダメージが{Value}%減少する。",
+        "ko": "{OwnerName}이 받는 피해가 {Value}% 감소합니다.",
+        "es": "{OwnerName} recibe un {Value}% menos de daño.",
+        "fr": "{OwnerName} subit {Value} % de dégâts en moins.",
+        "de": "{OwnerName} erleidet {Value} % weniger Schaden.",
+        "uk": "{OwnerName} отримує на {Value}% менше шкоди.",
+        "ru": "{OwnerName} получает на {Value}% меньше урона.",
+        "hu": "{OwnerName} {Value}%-kal kevesebb sebzést szenved el.",
+        "pl": "{OwnerName} otrzymuje o {Value}% mniej obrażeń.",
+        "vi": "{OwnerName} nhận sát thương giảm {Value}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeInvincibleEternalSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes {Value}% less damage.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}受到的伤害降低{Value}%。",
+        "zh-Hant": "{OwnerName}受到的傷害降低{Value}%。",
+        "ja": "{OwnerName}が受けるダメージが{Value}%減少する。",
+        "ko": "{OwnerName}이 받는 피해가 {Value}% 감소합니다.",
+        "es": "{OwnerName} recibe un {Value}% menos de daño.",
+        "fr": "{OwnerName} subit {Value} % de dégâts en moins.",
+        "de": "{OwnerName} erleidet {Value} % weniger Schaden.",
+        "uk": "{OwnerName} отримує на {Value}% менше шкоди.",
+        "ru": "{OwnerName} получает на {Value}% меньше урона.",
+        "hu": "{OwnerName} {Value}%-kal kevesebb sebzést szenved el.",
+        "pl": "{OwnerName} otrzymuje o {Value}% mniej obrażeń.",
+        "vi": "{OwnerName} nhận sát thương giảm {Value}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeInvincibleEternalSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Flawless",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "天衣无缝",
+        "zh-Hant": "天衣無縫",
+        "ja": "天衣無縫",
+        "ko": "천의무봉",
+        "es": "Perfección",
+        "fr": "Perfection",
+        "de": "Makellos",
+        "uk": "Бездоганність",
+        "ru": "Безупречность",
+        "hu": "Hibátlan",
+        "pl": "Nieskazitelny Jedwab",
+        "vi": "Không Tì Vết"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyukoBuffSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes half as much damage.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}受到的伤害减半。",
+        "zh-Hant": "{OwnerName}受到的傷害減半。",
+        "ja": "{OwnerName}が受けるダメージが半減する。",
+        "es": "{OwnerName} recibe la mitad de daño.",
+        "fr": "{OwnerName} subit moitié moins de dégâts.",
+        "de": "{OwnerName} erleidet nur halb so viel Schaden.",
+        "uk": "{OwnerName} отримує лише половину шкоди.",
+        "ru": "{OwnerName} получает вдвое меньше урона.",
+        "hu": "{OwnerName} feleannyi sebzést szenved el.",
+        "pl": "{OwnerName} otrzymuje o połowę mniej obrażeń.",
+        "vi": "{OwnerName} chỉ nhận một nửa lượng sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyukoBuffSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes half as much damage.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}受到的伤害减半。",
+        "zh-Hant": "{OwnerName}受到的傷害減半。",
+        "ja": "{OwnerName}が受けるダメージが半減する。",
+        "es": "{OwnerName} recibe la mitad de daño.",
+        "fr": "{OwnerName} subit moitié moins de dégâts.",
+        "de": "{OwnerName} erleidet nur halb so viel Schaden.",
+        "uk": "{OwnerName} отримує лише половину шкоди.",
+        "ru": "{OwnerName} получает вдвое меньше урона.",
+        "hu": "{OwnerName} feleannyi sebzést szenved el.",
+        "pl": "{OwnerName} otrzymuje o połowę mniej obrażeń.",
+        "vi": "{OwnerName} chỉ nhận một nửa lượng sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyukoBuffSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spiritual Body",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "灵体",
+        "zh-Hant": "靈體",
+        "ja": "霊体",
+        "es": "Cuerpo espiritual",
+        "fr": "Corps spirituel",
+        "de": "Geisterkörper",
+        "uk": "Духовне тіло",
+        "ru": "Духовное тело",
+        "hu": "Szellemtest",
+        "pl": "Ciało duchowe",
+        "vi": "Linh Thể"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EndlessMode",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyukoSpell",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Resurrection Butterfly",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "反魂蝶",
+        "zh-Hant": "反魂蝶",
+        "ja": "反魂蝶",
+        "es": "Mariposa de resurrección",
+        "fr": "Papillon de résurrection",
+        "de": "Auferstehungsschmetterling",
+        "uk": "Метелик воскресіння",
+        "ru": "Бабочка воскрешения",
+        "hu": "Feltámadó Pilangó",
+        "pl": "Motyl wskrzeszenia",
+        "vi": "Phản Hồn Điệp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "EndlessMode",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelKo.yaml"
+      ],
+      "path": [
+        "EndlessModeWangling",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Death Butterfly",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hans": "死蝶灵",
+        "zh-Hant": "死蝶靈",
+        "ja": "死の蝶々",
+        "es": "Mariposa de la Muerte",
+        "fr": "Papillon de la Mort",
+        "de": "Todesschmetterling",
+        "uk": "Метелик Смерті",
+        "ru": "Бабочка смерти",
+        "hu": "Halál Pille",
+        "pl": "Motyl Śmierci",
+        "vi": "Tử Điệp Linh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "EndlessMode",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Yuyuko Saigyouji",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hans": "西行寺幽幽子",
+        "zh-Hant": "西行寺幽幽子",
+        "ja": "西行寺幽々子",
+        "es": "Yuyuko Saigyouji",
+        "fr": "Saigyouji Yuyuko",
+        "de": "Yuyuko Saigyouji",
+        "uk": "Ююко Сайґьоджі",
+        "ru": "Ююко Сайгёдзи",
+        "hu": "Saigyouji Yuyuko",
+        "pl": "Yuyuko Saigyouji",
+        "vi": "Saigyouji Yuyuko"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "EndlessMode",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelKo.yaml"
+      ],
+      "path": [
+        "EndlessModeYuyuko",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Yuyuko",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hans": "幽幽子",
+        "zh-Hant": "幽幽子",
+        "ja": "幽々子",
+        "es": "Yuyuko",
+        "fr": "Yuyuko",
+        "de": "Yuyuko",
+        "uk": "Ююко",
+        "ru": "Ююко",
+        "hu": "Yuyuko",
+        "pl": "Yuyuko",
+        "vi": "Yuyuko"
+      }
+    }
+  ]
+}

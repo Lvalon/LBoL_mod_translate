@@ -1,0 +1,1290 @@
+{
+  "schema": 1,
+  "workshopId": "3573026893",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BalancedBasicCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|. \nDeal {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "获得 {Block} 点|格挡|。 \n造成 {Damage} 点伤害。",
+        "zh-Hant": "獲得 {Block} 點|格擋|。 \n造成 {Damage} 點傷害。",
+        "es": "Gana {Block} de |Bloqueo|. \nInflige {Damage} de daño.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|. \nInfligez {Damage} dégât{Damage:plural one='' other='s'}.",
+        "de": "Erhalte {Block} |Block|. \nVerursache {Damage} Schaden.",
+        "uk": "Отримуєш {Block} |Блоку|. \nЗавдає {Damage} шкоди.",
+        "ru": "Даёт {Block} |Защиты|. \nНаносит {Damage} урона.",
+        "hu": "{Block} |Blokkolást| ad. \n{Damage} sebzést okoz.",
+        "pl": "Zyskaj {Block} |Bloku|. \nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "Nhận {Block} |Khiên|. \nGây {Damage} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BalancedBasicCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Balanced Boundary",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "均衡结界",
+        "zh-Hant": "均衡結界",
+        "es": "Barrera equilibrada",
+        "fr": "Barrière équilibrée",
+        "de": "Ausgewogene Barriere",
+        "uk": "Зрівноважений бар'єр",
+        "ru": "Уравновешенный барьер",
+        "hu": "Kiegyensúlyozott határ",
+        "pl": "Zrównoważona bariera",
+        "vi": "Kết Giới Cân Bằng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "RollingPebbleCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|For each <sprite=\"ManaSprite\" name=\"C\"> or <sprite=\"ManaSprite\" name=\"P\"> spent|: Until the end of the combat, |this| card deals {Value1} more damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|每支付一点<sprite=\"ManaSprite\" name=\"C\">或<sprite=\"ManaSprite\" name=\"P\">|：本场战斗中，|这张牌|的伤害提高 {Value1} 点。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n|每支付一點<sprite=\"ManaSprite\" name=\"C\">或<sprite=\"ManaSprite\" name=\"P\">|：本場戰鬥中，|這張牌|的傷害提高 {Value1} 點。",
+        "es": "Inflige {Damage} de daño.\n|Por cada <sprite=\"ManaSprite\" name=\"C\"> o <sprite=\"ManaSprite\" name=\"P\"> que gastes|: |esta| carta inflige {Value1} de daño adicional hasta el final del combate.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n|Pour chaque <sprite=\"ManaSprite\" name=\"C\"> ou <sprite=\"ManaSprite\" name=\"P\"> dépensé| : jusqu’à la fin du combat, |cette| carte inflige {Value1} dégât{Value1:plural one='' other='s'} de plus.",
+        "de": "Verursache {Damage} Schaden.\n|Für jedes ausgegebene <sprite=\"ManaSprite\" name=\"C\"> oder <sprite=\"ManaSprite\" name=\"P\">|: |Diese| Karte verursacht bis zum Ende des Kampfes {Value1} zusätzlichen Schaden.",
+        "uk": "Завдає {Damage} шкоди.\n|За кожну витрачену одиницю мани <sprite=\"ManaSprite\" name=\"C\"> або <sprite=\"ManaSprite\" name=\"P\">|: до кінця бою |ця| карта завдає на {Value1} шкоди більше.",
+        "ru": "Наносит {Damage} урона.\n|За каждую потраченную единицу маны <sprite=\"ManaSprite\" name=\"C\"> или <sprite=\"ManaSprite\" name=\"P\">|: до конца боя |эта| карта наносит на {Value1} урона больше.",
+        "hu": "{Damage} sebzést okoz.\n|Minden elköltött <sprite=\"ManaSprite\" name=\"C\"> vagy <sprite=\"ManaSprite\" name=\"P\"> után|: |ez| a kártya a harc végéig {Value1} ponttal több sebzést okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Za każde wydane <sprite=\"ManaSprite\" name=\"C\"> lub <sprite=\"ManaSprite\" name=\"P\">|: |ta| karta zadaje o {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń' other='% obrażeń'} więcej do końca walki.",
+        "vi": "Gây {Damage} sát thương.\n|Với mỗi <sprite=\"ManaSprite\" name=\"C\"> hoặc <sprite=\"ManaSprite\" name=\"P\"> đã dùng|: |lá này| gây thêm {Value1} sát thương cho đến hết trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "RollingPebbleCard",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"C\"> or <sprite=\"ManaSprite\" name=\"P\"> spent|: Until the end of the combat, |this| card deals {Value1} more damage.\nDeal {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "|每支付一点<sprite=\"ManaSprite\" name=\"C\">或<sprite=\"ManaSprite\" name=\"P\">|：本场战斗中，|这张牌|的伤害提高 {Value1} 点。\n造成 {Damage} 点伤害。",
+        "zh-Hant": "|每支付一點<sprite=\"ManaSprite\" name=\"C\">或<sprite=\"ManaSprite\" name=\"P\">|：本場戰鬥中，|這張牌|的傷害提高 {Value1} 點。\n造成 {Damage} 點傷害。",
+        "es": "|Por cada <sprite=\"ManaSprite\" name=\"C\"> o <sprite=\"ManaSprite\" name=\"P\"> que gastes|: |esta| carta inflige {Value1} de daño adicional hasta el final del combate.\nInflige {Damage} de daño.",
+        "fr": "|Pour chaque <sprite=\"ManaSprite\" name=\"C\"> ou <sprite=\"ManaSprite\" name=\"P\"> dépensé| : jusqu’à la fin du combat, |cette| carte inflige {Value1} dégât{Value1:plural one='' other='s'} de plus.\nInfligez {Damage} dégât{Damage:plural one='' other='s'}.",
+        "de": "|Für jedes ausgegebene <sprite=\"ManaSprite\" name=\"C\"> oder <sprite=\"ManaSprite\" name=\"P\">|: |Diese| Karte verursacht bis zum Ende des Kampfes {Value1} zusätzlichen Schaden.\nVerursache {Damage} Schaden.",
+        "uk": "|За кожну витрачену одиницю мани <sprite=\"ManaSprite\" name=\"C\"> або <sprite=\"ManaSprite\" name=\"P\">|: до кінця бою |ця| карта завдає на {Value1} шкоди більше.\nЗавдає {Damage} шкоди.",
+        "ru": "|За каждую потраченную единицу маны <sprite=\"ManaSprite\" name=\"C\"> или <sprite=\"ManaSprite\" name=\"P\">|: до конца боя |эта| карта наносит на {Value1} урона больше.\nНаносит {Damage} урона.",
+        "hu": "|Minden elköltött <sprite=\"ManaSprite\" name=\"C\"> vagy <sprite=\"ManaSprite\" name=\"P\"> után|: |ez| a kártya a harc végéig {Value1} ponttal több sebzést okoz.\n{Damage} sebzést okoz.",
+        "pl": "|Za każde wydane <sprite=\"ManaSprite\" name=\"C\"> lub <sprite=\"ManaSprite\" name=\"P\">|: |ta| karta zadaje o {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń' other='% obrażeń'} więcej do końca walki.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "|Với mỗi <sprite=\"ManaSprite\" name=\"C\"> hoặc <sprite=\"ManaSprite\" name=\"P\"> đã dùng|: |lá này| gây thêm {Value1} sát thương cho đến hết trận.\nGây {Damage} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "RollingPebbleCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rolling Pebble",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "滚动的石子",
+        "zh-Hant": "滾動的石子",
+        "es": "Guijarro rodante",
+        "fr": "Galet roulant",
+        "de": "Rollender Kiesel",
+        "uk": "Камінчик, що котиться",
+        "ru": "Катящийся камешек",
+        "hu": "Guruló kavics",
+        "pl": "Toczący się kamyk",
+        "vi": "Viên Sỏi Lăn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ConsequenceOfHickeysCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nDeal {Damage} damage.\nAdd {Value2} |Throwing Knifes| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "失去 {Value1} 点生命。\n造成 {Damage} 点伤害。\n将 {Value2} 张|飞刀|加入手中。",
+        "zh-Hant": "失去 {Value1} 點生命。\n造成 {Damage} 點傷害。\n將 {Value2} 張|飛刀|加入手中。",
+        "es": "Pierde {Value1} de vida.\nInflige {Damage} de daño.\nAñade {Value2} |{Value2:plural one='Cuchillo arrojadizo' other='Cuchillos arrojadizos'}| a la mano.",
+        "fr": "Perdez {Value1} point{Value1:plural one='' other='s'} de vie.\nInfligez {Damage} dégât{Damage:plural one='' other='s'}.\nAjoutez {Value2} |{Value2:plural one='Couteau de Lancer' other='Couteaux de Lancer'}| à la main.",
+        "de": "Verliere {Value1} Leben.\nVerursache {Damage} Schaden.\nFüge deiner Hand {Value2} |Wurfmesser| hinzu.",
+        "uk": "Втрачаєш {Value1} здоров'я.\nЗавдає {Damage} шкоди.\nДодає в руку {Value2} |{Value2:plural one='Метальний Ніж' few='Метальні Ножі' many='Метальних Ножів' other='Метальних Ножів'}|.",
+        "ru": "Отнимает {Value1} здоровья.\nНаносит {Damage} урона.\nДобавляет в руку {Value2} |{Value2:plural one='Метательный нож' few='Метательных ножа' many='Метательных ножей' other='Метательных ножей'}|.",
+        "hu": "Elveszt {Value1} életerőt.\n{Damage} sebzést okoz.\nKézbe tesz {Value2} |Dobókést|.",
+        "pl": "Strać {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nDodaj do ręki {Value2} |{Value2:plural one='Sztylet do Rzucania' few='Sztylety do Rzucania' many='Sztyletów do Rzucania' other='Sztyletów do Rzucania'}|.",
+        "vi": "Mất {Value1} HP.\nGây {Damage} sát thương.\nThêm {Value2} lá |Phóng Dao| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ConsequenceOfHickeysCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Consequence of Hickeys",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "吻痕的代价",
+        "zh-Hant": "吻痕的代價",
+        "es": "El precio de los chupetones",
+        "fr": "Le prix des suçons",
+        "de": "Folgen der Knutschflecke",
+        "uk": "Розплата за засоси",
+        "ru": "Расплата за засосы",
+        "hu": "A szívásnyomok ára",
+        "pl": "Cena malinek",
+        "vi": "Cái Giá Của Vết Hôn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ChaoticBloodMagicCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nWhen an enemy is defeated using {SelfName}, gain {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n用{SelfName}击败敌人时，获得{Mana}。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n用{SelfName}擊敗敵人時，獲得{Mana}。",
+        "es": "Inflige {Damage} de daño a cada enemigo.\nCuando derrotes a un enemigo con {SelfName}, gana {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nGagnez {Mana} quand un ennemi est vaincu avec {SelfName}.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\nErhalte {Mana}, wenn ein Feind durch {SelfName} besiegt wird.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nКоли ворога здолано за допомогою {SelfName}, отримуєш {Mana}.",
+        "ru": "Наносит {Damage} урона всем врагам.\nПри победе над врагом с помощью {SelfName} даёт {Mana}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\nHa {SelfName} legyőz egy ellenfelet, ad {Mana} manát.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nGdy wróg zostanie pokonany za pomocą {SelfName}, zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nKhi dùng {SelfName} đánh bại một kẻ địch, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ChaoticBloodMagicCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Chaotic Blood Magic",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "混沌血魔法",
+        "zh-Hant": "混沌血魔法",
+        "es": "Magia de sangre caótica",
+        "fr": "Magie du sang chaotique",
+        "de": "Chaotische Blutmagie",
+        "uk": "Хаотична магія крові",
+        "ru": "Хаотическая магия крови",
+        "hu": "Kaotikus vérmágia",
+        "pl": "Chaotyczna magia krwi",
+        "vi": "Huyết Thuật Hỗn Loạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "<i>|Bloody Ripper| band-aid</i>\n|For the rest of the battle|: Whenever {PlayerName} would lose life, reduce life lost by <color=#B2FFFF>1</color>.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "<i>|染血屠刀|专用创可贴</i>\n|本场战斗剩余时间内|：每当{PlayerName}将要失去生命时，少失去 <color=#B2FFFF>1</color> 点生命。",
+        "zh-Hant": "<i>|染血屠刀|專用 OK 繃</i>\n|本場戰鬥剩餘時間內|：每當{PlayerName}將要失去生命時，少失去 <color=#B2FFFF>1</color> 點生命。",
+        "ja": "<i>|血塗れ包丁|用の絆創膏</i>\n|この戦闘中|：{PlayerName}がライフを失うたび、そのライフの減少量を<color=#B2FFFF>1</color>減らす。",
+        "es": "<i>Tirita para |Cuchilla sangrienta|</i>\n|Durante el resto del combate|: Cada vez que {PlayerName} vaya a perder vida, pierde <color=#B2FFFF>1</color> punto de vida menos.",
+        "fr": "<i>Pansement pour |Lame sanglante|</i>\n|Jusqu’à la fin du combat| : Chaque fois que {PlayerName} devrait perdre des points de vie, réduisez la perte de <color=#B2FFFF>1</color>.",
+        "de": "<i>Pflaster für |Blutiger Spalter|</i>\n|Für den Rest dieses Kampfes|: Immer wenn {PlayerName} Leben verlieren würde, verringere den Lebensverlust um <color=#B2FFFF>1</color>.",
+        "uk": "<i>Пластир для |Закривавленого сікача|</i>\n|До кінця бою|: Щоразу, коли {PlayerName} має втратити здоров’я, зменшуй втрату на <color=#B2FFFF>1</color>.",
+        "ru": "<i>Пластырь для |Окровавленного тесака|</i>\n|До конца боя|: Каждый раз, когда {PlayerName} теряет здоровье, потеря здоровья уменьшается на <color=#B2FFFF>1</color>.",
+        "hu": "<i>Ragtapasz a |Véres bárdhoz|</i>\n|A harc végéig|: Valahányszor {PlayerName} életerőt veszítene, az életerővesztés <color=#B2FFFF>1</color> ponttal csökken.",
+        "pl": "<i>Plaster do |Krwawego tasaka|</i>\n|Do końca walki|: Ilekroć {PlayerName} ma stracić życie, zmniejsz tę stratę o <color=#B2FFFF>1</color>.",
+        "vi": "<i>Băng cá nhân cho |Dao Phay Đẫm Máu|</i>\n|Cho đến hết trận|: Mỗi khi {PlayerName} sắp mất HP, giảm <color=#B2FFFF>1</color> điểm HP bị mất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Broken Spacesuit",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "破损的宇航服",
+        "zh-Hant": "破損的太空衣",
+        "ja": "壊れた宇宙服",
+        "es": "Traje espacial roto",
+        "fr": "Combinaison spatiale endommagée",
+        "de": "Kaputter Raumanzug",
+        "uk": "Пошкоджений скафандр",
+        "ru": "Повреждённый скафандр",
+        "hu": "Sérült űrruha",
+        "pl": "Uszkodzony skafander",
+        "vi": "Bộ Đồ Vũ Trụ Bị Hỏng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EverHoardingCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {CardCounter} cards are played, increase {JustNameBlue} cost by {Mana}.\nAdd as many random cards to the |Library| as there was mana spend casting this card minus <color=#B2FFFF>1</color>, up to <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Comm:<b>{CommonChance}</b></color> <color={UncommonColor}>Uncomm:<b>{UncommonChance}</b></color> <color={RareColor}>Rare:<b>{RareChance}</b></color> ",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "每打出 {CardCounter} 张牌，{JustNameBlue}的费用增加{Mana}。\n将随机卡牌加入|牌库|，数量为打出此牌支付的法术力点数减 <color=#B2FFFF>1</color>，最多 <color=#B2FFFF>{MaxGen}</color> 张。（<color=#B2FFFF><b>{GenAmount}</b></color>）\n<color={CommonColor}>普通：<b>{CommonChance}</b></color> <color={UncommonColor}>罕见：<b>{UncommonChance}</b></color> <color={RareColor}>稀有：<b>{RareChance}</b></color>",
+        "zh-Hant": "每打出 {CardCounter} 張牌，{JustNameBlue}的費用增加{Mana}。\n將隨機卡牌加入|牌庫|，數量為打出此牌支付的法力點數減 <color=#B2FFFF>1</color>，最多 <color=#B2FFFF>{MaxGen}</color> 張。（<color=#B2FFFF><b>{GenAmount}</b></color>）\n<color={CommonColor}>普通：<b>{CommonChance}</b></color> <color={UncommonColor}>罕見：<b>{UncommonChance}</b></color> <color={RareColor}>稀有：<b>{RareChance}</b></color>",
+        "es": "Cada vez que se jueguen {CardCounter:plural one='% carta' other='% cartas'}, aumenta el coste de {JustNameBlue} en {Mana}.\nAñade a la |Biblioteca| tantas cartas aleatorias como puntos de maná gastados al jugar esta carta, menos <color=#B2FFFF>1</color>, hasta un máximo de <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Común: <b>{CommonChance}</b></color> <color={UncommonColor}>Poco común: <b>{UncommonChance}</b></color> <color={RareColor}>Raro: <b>{RareChance}</b></color>",
+        "fr": "Toutes les {CardCounter} cartes jouées, augmentez le coût de {JustNameBlue} de {Mana}.\nAjoutez à la |Bibliothèque| autant de cartes aléatoires que de points de mana dépensés pour jouer cette carte, moins <color=#B2FFFF>1</color>, jusqu’à un maximum de <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Commun : <b>{CommonChance}</b></color> <color={UncommonColor}>Inhabituel : <b>{UncommonChance}</b></color> <color={RareColor}>Rare : <b>{RareChance}</b></color>",
+        "de": "Erhöhe die Kosten von {JustNameBlue} für jeweils {CardCounter} gespielte Karten um {Mana}.\nFüge der |Bibliothek| zufällige Karten hinzu. Ihre Anzahl entspricht dem für diese Karte ausgegebenen Mana minus <color=#B2FFFF>1</color>, maximal <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Gewöhnlich: <b>{CommonChance}</b></color> <color={UncommonColor}>Ungewöhnlich: <b>{UncommonChance}</b></color> <color={RareColor}>Selten: <b>{RareChance}</b></color>",
+        "uk": "За кожні {CardCounter:plural one='% зіграну карту' few='% зіграні карти' many='% зіграних карт' other='% зіграних карт'} вартість {JustNameBlue} зростає на {Mana}.\nДо |Бібліотеки| додаються випадкові карти. Їхня кількість дорівнює витраченій на цю карту мані мінус <color=#B2FFFF>1</color>, максимум <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Звичайні: <b>{CommonChance}</b></color> <color={UncommonColor}>Незвичайні: <b>{UncommonChance}</b></color> <color={RareColor}>Рідкісні: <b>{RareChance}</b></color>",
+        "ru": "За каждые {CardCounter:plural one='% разыгранную карту' few='% разыгранные карты' many='% разыгранных карт' other='% разыгранных карт'} стоимость {JustNameBlue} увеличивается на {Mana}.\nДобавляет в |колоду| случайные карты. Их число равно количеству маны, потраченной на розыгрыш этой карты, минус <color=#B2FFFF>1</color>, но не больше <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Обычные: <b>{CommonChance}</b></color> <color={UncommonColor}>Необычные: <b>{UncommonChance}</b></color> <color={RareColor}>Редкие: <b>{RareChance}</b></color>",
+        "hu": "Minden {CardCounter} kijátszott kártya után {Mana} manával nő {JustNameBlue} költsége.\nVéletlenszerű lapokat tesz a |Könyvtárba|. A számuk az erre a lapra költött mana mínusz <color=#B2FFFF>1</color>, legfeljebb <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Közönséges: <b>{CommonChance}</b></color> <color={UncommonColor}>Különleges: <b>{UncommonChance}</b></color> <color={RareColor}>Ritka: <b>{RareChance}</b></color>",
+        "pl": "Za każde {CardCounter:plural one='% zagraną kartę' few='% zagrane karty' many='% zagranych kart' other='% zagranych kart'} zwiększ koszt karty {JustNameBlue} o {Mana}.\nDodaj do |Biblioteki| losowe karty w liczbie równej manie wydanej na zagranie tej karty minus <color=#B2FFFF>1</color>, maksymalnie <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Pospolite: <b>{CommonChance}</b></color> <color={UncommonColor}>Niepospolite: <b>{UncommonChance}</b></color> <color={RareColor}>Rzadkie: <b>{RareChance}</b></color>",
+        "vi": "Cứ mỗi {CardCounter} lá được chơi, tăng chi phí của {JustNameBlue} thêm {Mana}.\nThêm bài ngẫu nhiên vào |Thư Viện|. Số lá bằng lượng mana đã dùng để chơi lá này trừ <color=#B2FFFF>1</color>, tối đa <color=#B2FFFF>{MaxGen}</color> lá. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Thường: <b>{CommonChance}</b></color> <color={UncommonColor}>Ít Gặp: <b>{UncommonChance}</b></color> <color={RareColor}>Hiếm: <b>{RareChance}</b></color>"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EverHoardingCard",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "The more mana is spent casting this card, the greater Uncommon and Rare chances. Caps at |14|. {JustNameBlue} cannot be randomly generated in combat.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "打出此牌时支付的法术力越多，获得罕见和稀有牌的概率越高，概率提升在 |14| 时达到上限。战斗中无法随机生成{JustNameBlue}。",
+        "zh-Hant": "打出此牌時支付的法力越多，獲得罕見和稀有牌的機率越高，機率提升在 |14| 時達到上限。戰鬥中無法隨機生成{JustNameBlue}。",
+        "es": "Cuanto más maná gastes en jugar esta carta, mayor será la probabilidad de obtener cartas poco comunes y raras. El límite es |14|. {JustNameBlue} no se puede generar al azar en combate.",
+        "fr": "Plus vous dépensez de mana pour jouer cette carte, plus les chances d’obtenir des cartes inhabituelles et rares augmentent. Le plafond est de |14|. {JustNameBlue} ne peut pas être générée au hasard en combat.",
+        "de": "Je mehr Mana du für diese Karte ausgibst, desto höher ist die Chance auf ungewöhnliche und seltene Karten. Die Obergrenze liegt bei |14|. {JustNameBlue} kann im Kampf nicht zufällig erzeugt werden.",
+        "uk": "Що більше мани витрачено на цю карту, то вищі шанси отримати незвичайні й рідкісні карти. Максимум — |14|. {JustNameBlue} не може випадково з’явитися в бою.",
+        "ru": "Чем больше маны потрачено на эту карту, тем выше шанс получить необычные и редкие карты. Предел — |14|. {JustNameBlue} нельзя случайно создать в бою.",
+        "hu": "Minél több manába kerül a lap kijátszása, annál nagyobb eséllyel ad különleges és ritka lapokat. A felső határ |14|. {JustNameBlue} harc közben nem hozható létre véletlenszerűen.",
+        "pl": "Im więcej many wydasz na zagranie tej karty, tym większa szansa na karty niepospolite i rzadkie. Limit wynosi |14|. Karta {JustNameBlue} nie może zostać losowo wygenerowana podczas walki.",
+        "vi": "Dùng càng nhiều mana để chơi lá này thì xác suất nhận bài Ít Gặp và Hiếm càng cao. Giới hạn là |14|. {JustNameBlue} không thể được tạo ngẫu nhiên trong trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EverHoardingCard",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Ever Hoarding",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "囤积成瘾",
+        "zh-Hant": "囤積成癮",
+        "es": "Afán de acumular",
+        "fr": "Manie d’accumuler",
+        "de": "Sammelwut",
+        "uk": "Потяг до накопичення",
+        "ru": "Страсть к накопительству",
+        "hu": "Gyűjtögetési mánia",
+        "pl": "Mania chomikowania",
+        "vi": "Thói Tích Trữ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "FakePackForCommonLoc",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, randomly transform {JustNameBlue} to one of the following set of cards: \n{ListCards}",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "游戏开始时，{JustNameBlue}会变成下列随机一组卡牌：\n{ListCards}",
+        "zh-Hant": "遊戲開始時，{JustNameBlue}會變成下列隨機一組卡牌：\n{ListCards}",
+        "es": "Al comenzar la partida, {JustNameBlue} se convierte en uno de los siguientes grupos de cartas elegido al azar:\n{ListCards}",
+        "fr": "Au début de la partie, {JustNameBlue} se transforme en l’un des lots de cartes suivants, choisi au hasard :\n{ListCards}",
+        "de": "Zu Beginn des Durchlaufs verwandelt sich {JustNameBlue} in eine zufällig ausgewählte der folgenden Kartengruppen:\n{ListCards}",
+        "uk": "На початку забігу {JustNameBlue} перетворюється на один із наведених наборів карт, вибраний випадково:\n{ListCards}",
+        "ru": "В начале забега {JustNameBlue} превращается в один из следующих случайно выбранных наборов карт:\n{ListCards}",
+        "hu": "A játék elején {JustNameBlue} véletlenszerűen átalakul az alábbi kártyacsomagok egyikévé:\n{ListCards}",
+        "pl": "Na początku rozgrywki {JustNameBlue} zamienia się w losowy zestaw kart spośród poniższych:\n{ListCards}",
+        "vi": "Khi bắt đầu lượt chơi, {JustNameBlue} biến thành một trong các nhóm bài sau, chọn ngẫu nhiên:\n{ListCards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicTreasurePack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Treasured Junk",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "当宝贝的破烂",
+        "zh-Hant": "當寶貝的破爛",
+        "es": "Chatarra preciada",
+        "fr": "Bric-à-brac précieux",
+        "de": "Heiß geliebter Plunder",
+        "uk": "Дорогий серцю мотлох",
+        "ru": "Драгоценный хлам",
+        "hu": "Kincset érő kacat",
+        "pl": "Cenne rupiecie",
+        "vi": "Đồ Đồng Nát Quý Giá"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicAttacksPack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Rusting Equipment",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "生锈的装备",
+        "zh-Hant": "生鏽的裝備",
+        "es": "Equipo oxidado",
+        "fr": "Équipement rouillé",
+        "de": "Verrostete Ausrüstung",
+        "uk": "Іржаве спорядження",
+        "ru": "Ржавая экипировка",
+        "hu": "Rozsdás felszerelés",
+        "pl": "Zardzewiały sprzęt",
+        "vi": "Trang Bị Gỉ Sét"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicDefencePack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Dusty Books",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "积灰的书",
+        "zh-Hant": "積灰的書",
+        "es": "Libros polvorientos",
+        "fr": "Livres poussiéreux",
+        "de": "Verstaubte Bücher",
+        "uk": "Запилені книжки",
+        "ru": "Пыльные книги",
+        "hu": "Poros könyvek",
+        "pl": "Zakurzone księgi",
+        "vi": "Sách Bám Bụi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicMiseryPack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Something Stinky",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hans": "什么东西臭了",
+        "zh-Hant": "什麼東西臭了",
+        "es": "Algo que apesta",
+        "fr": "Un truc qui pue",
+        "de": "Etwas Stinkendes",
+        "uk": "Щось смердюче",
+        "ru": "Что-то вонючее",
+        "hu": "Valami büdös",
+        "pl": "Coś śmierdzącego",
+        "vi": "Thứ Gì Đó Bốc Mùi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "ChocolateCoinEx",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Chocolate Coin",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "巧克力金币",
+        "zh-Hant": "巧克力金幣",
+        "es": "Moneda de chocolate",
+        "fr": "Pièce en chocolat",
+        "de": "Schokoladenmünze",
+        "uk": "Шоколадна монета",
+        "ru": "Шоколадная монета",
+        "hu": "Csokoládéérme",
+        "pl": "Czekoladowa moneta",
+        "vi": "Đồng Xu Sô Cô La"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "ChocolateCoinEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Reimu| are added to the card pool.\nAt the start of the first {Value1} turns of each combat, |Exile| a random |Basic| card from the drawpile, discard or hand, prioritizing drawpile first, discard second and hand last.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}，|灵梦|的专属卡牌会加入牌池。\n每场战斗的前 {Value1} 个回合开始时，随机|放逐|一张|基础|牌，依次优先从抽牌堆、弃牌堆、手牌中选择。",
+        "zh-Hant": "提供基礎法力{BaseMana}，|靈夢|的專屬卡牌會加入牌池。\n每場戰鬥的前 {Value1} 個回合開始時，隨機|放逐|一張|基礎|牌，依序優先從抽牌堆、棄牌堆、手牌中選擇。",
+        "es": "Agrega {BaseMana} al maná base. Cartas exclusivas de |Reimu| se agregan al grupo de cartas.\nAl principio de cada uno de los primeros {Value1} turnos de cada combate, manda al |Exilio| una carta |Básica| al azar. Da prioridad, por orden, a la pila de robo, la pila de descarte y la mano.",
+        "fr": "Ajoute {BaseMana} à la base de mana. Les cartes exclusives à |Reimu| sont ajoutées aux cartes disponibles.\nAu début de chacun des {Value1} premiers tours de chaque combat, envoyez en |Exil| une carte |Basique| aléatoire. Cherchez d’abord dans la pioche, puis dans la défausse et enfin dans la main.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu. |Reimus| exklusive Karten werden dem Kartenpool hinzugefügt.\nSchicke zu Beginn der ersten {Value1} Züge jedes Kampfes eine zufällige |Basiskarte| ins |Exil|. Wähle zuerst aus dem Ziehstapel, dann aus dem Ablagestapel und zuletzt aus der Hand.",
+        "uk": "Додає {BaseMana} до загальної мани. Карти унікальні для |Рейму| потрапляють до вибору карт.\nНа початку кожного з перших {Value1} ходів у бою |знищуєш| випадкову |базову| карту. Спочатку шукай у стосі добору, потім у стосі скиду і насамкінець у руці.",
+        "ru": "Добавляет {BaseMana} к базовой мане. Уникальные карты |Рэйму| добавляются в набор доступных карт.\nВ начале первых {Value1} ходов каждого боя отправляет в |изгнание| случайную |стартовую| карту. Сначала выбирает из стопки добора, затем из стопки сброса и в последнюю очередь из руки.",
+        "hu": "{BaseMana} manát tesz a manabázisba. |Reimu| egyedi kártyái bekerülnek a pakliba.\nMinden harc első {Value1} körének kezdetén |száműz| egy véletlenszerű |Egyszerű| kártyát. Először a húzó halomból, aztán a dobó halomból, végül a kézből választ.",
+        "pl": "Dodaje {BaseMana} do bazy many. Karty unikalne dla |Reimu| są dodane do puli kart.\nNa początku pierwszych {Value1} tur każdej walki |wygnaj| losową kartę |Podstawową|. Wybieraj najpierw ze stosu doboru, potem ze stosu odrzuconych, a na końcu z ręki.",
+        "vi": "Thêm {BaseMana} vào kho mana. Các lá bài độc quyền của |Reimu| được thêm vào nguồn thẻ.\nVào đầu mỗi lượt trong {Value1} lượt đầu tiên của mỗi trận, |Trục Xuất| một lá bài |Cơ Bản| ngẫu nhiên, ưu tiên theo thứ tự chồng bài bốc, chồng bài bỏ, rồi đến bài trên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperEx",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bloody Ripper",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "染血屠刀",
+        "zh-Hant": "染血屠刀",
+        "es": "Cuchilla sangrienta",
+        "fr": "Lame sanglante",
+        "de": "Blutiger Spalter",
+        "uk": "Закривавлений сікач",
+        "ru": "Окровавленный тесак",
+        "hu": "Véres bárd",
+        "pl": "Krwawy tasak",
+        "vi": "Dao Phay Đẫm Máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Sakuya| are added to the card pool.\nWhile this Exhibit is in {PlayerName}'s possession increase maximum life by {Value1}.\nAfter a non-|Knife| card is played lose <color=#B2FFFF>1~3</color> life. This lifeloss can never kill {PlayerName}.\nWhenever {PlayerName} plays an attack card increase counter by <color=#B2FFFF>1</color>. When the counter reaches {Value2}, reset the counter and gain |Blood Drain|. Counter is decreased by <color=#B2FFFF>1</color> at the end of the turn.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}，|咲夜|的专属卡牌会加入牌池。\n{PlayerName}持有此展品时，最大生命值增加 {Value1} 点。\n每打出一张非|飞刀|牌后，失去 <color=#B2FFFF>1~3</color> 点生命。{PlayerName}不会因此死亡。\n每当{PlayerName}打出一张攻击牌，计数增加 <color=#B2FFFF>1</color>。计数达到 {Value2} 时，重置计数并获得|吸血|。回合结束时，计数减少 <color=#B2FFFF>1</color>。",
+        "zh-Hant": "提供基礎法力{BaseMana}，|咲夜|的專屬卡牌會加入牌池。\n{PlayerName}持有此展品時，最大生命值增加 {Value1} 點。\n每打出一張非|飛刀|牌後，失去 <color=#B2FFFF>1~3</color> 點生命。{PlayerName}不會因此死亡。\n每當{PlayerName}打出一張攻擊牌，計數增加 <color=#B2FFFF>1</color>。計數達到 {Value2} 時，重設計數並獲得|吸血|。回合結束時，計數減少 <color=#B2FFFF>1</color>。",
+        "es": "Agrega {BaseMana} al maná base. Cartas exclusivas de |Sakuya| se agregan al grupo de cartas.\nMientras {PlayerName} tenga esta exhibición, aumenta la vida máxima en {Value1}.\nTras jugar una carta que no sea un |Cuchillo arrojadizo|, pierde <color=#B2FFFF>1~3</color> de vida. Esta pérdida de vida nunca puede matar a {PlayerName}.\nCada vez que {PlayerName} juegue una carta de ataque, aumenta el contador en <color=#B2FFFF>1</color>. Cuando llegue a {Value2}, reinícialo y gana |Succión de sangre|. Al final del turno, reduce el contador en <color=#B2FFFF>1</color>.",
+        "fr": "Ajoute {BaseMana} à la base de mana. Les cartes exclusives à |Sakuya| sont ajoutées aux cartes disponibles.\nTant que {PlayerName} possède cette merveille, la vie maximale augmente de {Value1}.\nAprès avoir joué une carte autre qu’un |Couteau de Lancer|, perdez <color=#B2FFFF>1~3</color> points de vie. Cette perte de vie ne peut pas tuer {PlayerName}.\nChaque fois que {PlayerName} joue une carte d’attaque, augmentez le compteur de <color=#B2FFFF>1</color>. Lorsqu’il atteint {Value2}, remettez-le à zéro et gagnez |Siphon de sang|. À la fin du tour, diminuez le compteur de <color=#B2FFFF>1</color>.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu. |Sakuyas| exklusive Karten werden dem Kartenpool hinzugefügt.\nSolange {PlayerName} dieses Ausstellungsstück besitzt, erhöht sich das maximale Leben um {Value1}.\nVerliere nach jeder ausgespielten Karte, die kein |Wurfmesser| ist, <color=#B2FFFF>1~3</color> Leben. Dieser Lebensverlust kann {PlayerName} nicht töten.\nImmer wenn {PlayerName} eine Angriffskarte spielt, erhöhe den Zähler um <color=#B2FFFF>1</color>. Erreicht der Zähler {Value2}, setze ihn zurück und erhalte |Blutentzug|. Am Ende des Zuges sinkt der Zähler um <color=#B2FFFF>1</color>.",
+        "uk": "Додає {BaseMana} до загальної мани. Карти унікальні для |Сакуї| потрапляють до вибору карт.\nПоки {PlayerName} має цей експонат, максимальне здоров’я збільшується на {Value1}.\nПісля розіграшу карти, відмінної від |Метального Ножа|, втрачаєш <color=#B2FFFF>1~3</color> здоров’я. Від цієї втрати здоров’я {PlayerName} не може загинути.\nЩоразу, коли {PlayerName} розігрує карту атаки, лічильник зростає на <color=#B2FFFF>1</color>. Коли він сягає {Value2}, скинь його й отримай |Висмоктування крові|. Наприкінці ходу лічильник зменшується на <color=#B2FFFF>1</color>.",
+        "ru": "Добавляет {BaseMana} к базовой мане. Уникальные карты |Сакуи| добавляются в набор доступных карт.\nПока {PlayerName} владеет этим экспонатом, максимальное здоровье увеличивается на {Value1}.\nПосле розыгрыша любой карты, кроме |Метательного ножа|, теряется <color=#B2FFFF>1~3</color> здоровья. Эта потеря здоровья не может убить {PlayerName}.\nКаждый раз, когда {PlayerName} разыгрывает карту атаки, счётчик увеличивается на <color=#B2FFFF>1</color>. Когда он достигает {Value2}, сбрасывает счётчик и даёт |Поглощение крови|. В конце хода счётчик уменьшается на <color=#B2FFFF>1</color>.",
+        "hu": "{BaseMana} manát tesz a manabázisba. |Sakuya| egyedi kártyái bekerülnek a pakliba.\nAmíg {PlayerName} birtokában van ez a Kiállítási Tárgy, a maximális életerő {Value1} ponttal nő.\nMinden kijátszott lappal, amely nem |Dobókés|, <color=#B2FFFF>1~3</color> életerőt veszít. Ez az életerővesztés nem ölheti meg {PlayerName} karakterét.\nValahányszor {PlayerName} támadáskártyát játszik ki, a számláló <color=#B2FFFF>1</color>-gyel nő. Amikor eléri a(z) {Value2} értéket, visszaáll nullára, és |Vérszívást| ad. A kör végén a számláló <color=#B2FFFF>1</color>-gyel csökken.",
+        "pl": "Dodaje {BaseMana} do bazy many. Karty unikalne dla |Sakuyi| są dodane do puli kart.\nDopóki {PlayerName} posiada ten Eksponat, maksymalne życie wzrasta o {Value1}.\nPo zagraniu karty innej niż |Sztylet do Rzucania| strać <color=#B2FFFF>1~3</color> punkty życia. Utrata życia w ten sposób nie może zabić postaci {PlayerName}.\nIlekroć {PlayerName} zagra kartę ataku, zwiększ licznik o <color=#B2FFFF>1</color>. Gdy licznik osiągnie {Value2}, wyzeruj go i zyskaj |Wysysanie krwi|. Na koniec tury zmniejsz licznik o <color=#B2FFFF>1</color>.",
+        "vi": "Thêm {BaseMana} vào kho mana. Các lá bài độc quyền của |Sakuya| được thêm vào nguồn thẻ.\nKhi {PlayerName} giữ Vật Trưng Bày này, HP tối đa tăng {Value1}.\nSau khi chơi một lá khác |Phóng Dao|, mất <color=#B2FFFF>1~3</color> HP. Mất HP theo cách này không thể khiến {PlayerName} tử vong.\nMỗi khi {PlayerName} chơi một lá Tấn Công, bộ đếm tăng <color=#B2FFFF>1</color>. Khi bộ đếm đạt {Value2}, đặt lại bộ đếm và nhận |Hút Máu|. Cuối lượt, bộ đếm giảm <color=#B2FFFF>1</color>."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "PachyBagEx",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Treasure Sack",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "百宝袋",
+        "zh-Hant": "百寶袋",
+        "es": "Saco de tesoros",
+        "fr": "Sac aux trésors",
+        "de": "Schatzsack",
+        "uk": "Мішок зі скарбами",
+        "ru": "Мешок сокровищ",
+        "hu": "Kincses zsák",
+        "pl": "Worek skarbów",
+        "vi": "Túi Báu Vật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "PachyBagEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Marisa| are added to the card pool.\nAt the start of {PlayerName}'s turn, for every {Value1} cards in the |Library| gain 1 random mana.\n\nThe number of choices for card rewards is decreased by {Value2} but |non-boss| combats reward an additional card reward.\n\nChanges |Innate| keyword behavior. At the start of the battle, instead of being placed at the top of the Draw Pile, |Innate| cards are guaranteed to be shuffled into the <i>first half</i> of the Draw Pile. ",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}，|魔理沙|的专属卡牌会加入牌池。\n{PlayerName}的回合开始时，|牌库|中每有 {Value1} 张牌，获得一点随机法术力。\n\n卡牌奖励的可选项减少 {Value2} 个，但|非首领|战斗会额外提供一次卡牌奖励。\n\n改变|固有|的效果。战斗开始时，|固有|牌必定会洗入抽牌堆的<i>前半部分</i>，而非置于抽牌堆顶。",
+        "zh-Hant": "提供基礎法力{BaseMana}，|魔理沙|的專屬卡牌會加入牌池。\n{PlayerName}的回合開始時，|牌庫|中每有 {Value1} 張牌，獲得一點隨機法力。\n\n卡牌獎勵的選項減少 {Value2} 個，但|非首領|戰鬥會額外提供一次卡牌獎勵。\n\n改變|固有|的效果。戰鬥開始時，|固有|牌必定會洗入抽牌堆的<i>前半部分</i>，而非置於抽牌堆頂。",
+        "es": "Agrega {BaseMana} al maná base. Cartas exclusivas de |Marisa| se agregan al grupo de cartas.\nAl principio del turno de {PlayerName}, gana 1 maná aleatorio por cada {Value1} cartas en la |Biblioteca|.\n\nLas recompensas de cartas tienen {Value2} opciones menos, pero los combates |sin jefe| conceden una recompensa de cartas adicional.\n\nCambia el efecto de |Innato|. Al comienzo del combate, las cartas |Innatas| se barajan en la <i>primera mitad</i> de la pila de robo en vez de colocarse encima.",
+        "fr": "Ajoute {BaseMana} à la base de mana. Les cartes exclusives à |Marisa| sont ajoutées aux cartes disponibles.\nAu début du tour de {PlayerName}, gagnez 1 mana aléatoire par tranche de {Value1} cartes dans la |Bibliothèque|.\n\nLes récompenses de cartes proposent {Value2} choix de moins, mais les combats |sans boss| accordent une récompense de cartes supplémentaire.\n\nModifie l’effet d’|Inné|. Au début du combat, les cartes |Innées| sont forcément mélangées dans la <i>première moitié</i> de la pioche au lieu d’être placées au sommet.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu. |Marisas| exklusive Karten werden dem Kartenpool hinzugefügt.\nErhalte zu Beginn von {PlayerName}s Zug für je {Value1} Karten in der |Bibliothek| 1 zufälliges Mana.\n\nKartenbelohnungen bieten {Value2} Optionen weniger, aber Kämpfe |ohne Boss| gewähren eine zusätzliche Kartenbelohnung.\n\nÄndert die Wirkung von |Angeboren|. Zu Beginn des Kampfes werden |angeborene| Karten garantiert in die <i>erste Hälfte</i> des Ziehstapels gemischt, statt obenauf gelegt zu werden.",
+        "uk": "Додає {BaseMana} до загальної мани. Карти унікальні для |Маріси| потрапляють до вибору карт.\nНа початку ходу персонажа {PlayerName} отримуєш 1 випадкову ману за кожні {Value1} карт у |Бібліотеці|.\n\nЗа кожну карткову нагороду пропонується на {Value2} варіантів менше, але бої |без боса| дають додаткову карткову нагороду.\n\nЗмінює дію ключового слова |Стартова|. На початку бою |стартові| карти гарантовано замішуються в <i>першу половину</i> стосу добору замість того, щоб опинитися на його вершині.",
+        "ru": "Добавляет {BaseMana} к базовой мане. Уникальные карты |Марисы| добавляются в набор доступных карт.\nВ начале хода персонажа {PlayerName} даёт 1 случайную ману за каждые {Value1} карт в |колоде|.\n\nВ наградах с картами на {Value2} варианта меньше, но за бои |без босса| даётся дополнительная награда с картами.\n\nМеняет работу свойства |Начальная|. В начале боя |начальные| карты гарантированно замешиваются в <i>первую половину</i> стопки добора вместо того, чтобы оказаться на её вершине.",
+        "hu": "{BaseMana} manát tesz a manabázisba. |Marisa| egyedi kártyái bekerülnek a pakliba.\n{PlayerName} körének kezdetén a |Könyvtárban| lévő minden {Value1} kártya után 1 véletlenszerű manát ad.\n\nA kártyajutalmaknál {Value2}-vel kevesebb lapból választhatsz, de a |nem főellenség elleni| harcok egy további kártyajutalmat adnak.\n\nMódosítja a |Természetadta| kulcsszó működését. A harc elején a |Természetadta| kártyák biztosan a húzó halom <i>első felébe</i> keverednek ahelyett, hogy a tetejére kerülnének.",
+        "pl": "Dodaje {BaseMana} do bazy many. Karty unikalne dla |Marisy| są dodane do puli kart.\nNa początku tury postaci {PlayerName} zyskaj 1 losową manę za każde {Value1} kart w |Bibliotece|.\n\nLiczba opcji w nagrodach karcianych jest mniejsza o {Value2}, ale walki |bez bossa| dają dodatkową nagrodę karcianą.\n\nZmienia działanie słowa kluczowego |Starter|. Na początku walki karty ze słowem |Starter| trafiają po przetasowaniu do <i>pierwszej połowy</i> stosu doboru zamiast na jego wierzch.",
+        "vi": "Thêm {BaseMana} vào kho mana. Các lá bài độc quyền của |Marisa| được thêm vào nguồn thẻ.\nVào đầu lượt của {PlayerName}, cứ mỗi {Value1} lá trong |Thư Viện| thì nhận 1 mana ngẫu nhiên.\n\nMỗi phần thưởng bài giảm {Value2} lựa chọn, nhưng các trận |không có trùm| cho thêm một phần thưởng bài.\n\nThay đổi hiệu ứng |Bẩm Sinh|. Khi bắt đầu trận, các lá |Bẩm Sinh| chắc chắn được xáo vào <i>nửa trên</i> của chồng bài bốc thay vì được đặt lên trên cùng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodDrainSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blood Drain",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "吸血",
+        "zh-Hant": "吸血",
+        "es": "Succión de sangre",
+        "fr": "Siphon de sang",
+        "de": "Blutentzug",
+        "uk": "Висмоктування крові",
+        "ru": "Поглощение крови",
+        "hu": "Vérszívás",
+        "pl": "Wysysanie krwi",
+        "vi": "Hút Máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodDrainSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When attack damage is dealt, {OwnerName} gains life equal to unblocked damage dealt and lose <color=#B2FFFF>1</color> |Blood Drain|. |Blood Drain| is removed at the start of the next turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}造成攻击伤害时，回复等同于未被格挡的伤害量的生命，并失去 <color=#B2FFFF>1</color> 层|吸血|。下个回合开始时移除|吸血|。",
+        "zh-Hant": "{OwnerName}造成攻擊傷害時，恢復等同於未被格擋的傷害量的生命，並失去 <color=#B2FFFF>1</color> 層|吸血|。下個回合開始時移除|吸血|。",
+        "es": "Cuando {OwnerName} inflija daño de ataque, recupera tanta vida como daño no bloqueado haya infligido y pierde <color=#B2FFFF>1</color> de |Succión de sangre|. |Succión de sangre| se elimina al principio del siguiente turno.",
+        "fr": "Quand {OwnerName} inflige des dégâts d’attaque, le personnage récupère autant de points de vie que de dégâts non bloqués et perd <color=#B2FFFF>1</color> charge de |Siphon de sang|. |Siphon de sang| disparaît au début du prochain tour.",
+        "de": "Wenn {OwnerName} Angriffsschaden verursacht, heilt sich die Figur um den Betrag des ungeblockten Schadens und verliert <color=#B2FFFF>1</color> |Blutentzug|. |Blutentzug| wird zu Beginn des nächsten Zuges entfernt.",
+        "uk": "Коли {OwnerName} завдає шкоди атакою, відновлює здоров’я в обсязі незаблокованої шкоди та втрачає <color=#B2FFFF>1</color> рів. |Висмоктування крові|. Ефект |Висмоктування крові| зникає на початку наступного ходу.",
+        "ru": "Когда {OwnerName} наносит урон атакой, восстанавливает здоровье в размере незаблокированного урона и теряет <color=#B2FFFF>1</color> ур. |Поглощения крови|. |Поглощение крови| снимается в начале следующего хода.",
+        "hu": "Amikor {OwnerName} támadással sebez, a blokkolatlan sebzéssel egyenlő életerőt nyer, és veszít <color=#B2FFFF>1</color> |Vérszívást|. A |Vérszívás| a következő kör elején megszűnik.",
+        "pl": "Gdy {OwnerName} zadaje obrażenia atakiem, odzyskuje tyle życia, ile wynoszą niezablokowane obrażenia, i traci <color=#B2FFFF>1</color> poziom |Wysysania krwi|. |Wysysanie krwi| znika na początku następnej tury.",
+        "vi": "Khi {OwnerName} gây sát thương Tấn Công, hồi HP bằng lượng sát thương không bị chặn và mất <color=#B2FFFF>1</color> tầng |Hút Máu|. |Hút Máu| biến mất vào đầu lượt tiếp theo."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodDrainSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When attack damage is dealt, {OwnerName} gains life equal to unblocked damage dealt and lose <color=#B2FFFF>1</color> |Blood Drain|. |Blood Drain| is removed at the start of the next turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}造成攻击伤害时，回复等同于未被格挡的伤害量的生命，并失去 <color=#B2FFFF>1</color> 层|吸血|。下个回合开始时移除|吸血|。",
+        "zh-Hant": "{OwnerName}造成攻擊傷害時，恢復等同於未被格擋的傷害量的生命，並失去 <color=#B2FFFF>1</color> 層|吸血|。下個回合開始時移除|吸血|。",
+        "es": "Cuando {OwnerName} inflija daño de ataque, recupera tanta vida como daño no bloqueado haya infligido y pierde <color=#B2FFFF>1</color> de |Succión de sangre|. |Succión de sangre| se elimina al principio del siguiente turno.",
+        "fr": "Quand {OwnerName} inflige des dégâts d’attaque, le personnage récupère autant de points de vie que de dégâts non bloqués et perd <color=#B2FFFF>1</color> charge de |Siphon de sang|. |Siphon de sang| disparaît au début du prochain tour.",
+        "de": "Wenn {OwnerName} Angriffsschaden verursacht, heilt sich die Figur um den Betrag des ungeblockten Schadens und verliert <color=#B2FFFF>1</color> |Blutentzug|. |Blutentzug| wird zu Beginn des nächsten Zuges entfernt.",
+        "uk": "Коли {OwnerName} завдає шкоди атакою, відновлює здоров’я в обсязі незаблокованої шкоди та втрачає <color=#B2FFFF>1</color> рів. |Висмоктування крові|. Ефект |Висмоктування крові| зникає на початку наступного ходу.",
+        "ru": "Когда {OwnerName} наносит урон атакой, восстанавливает здоровье в размере незаблокированного урона и теряет <color=#B2FFFF>1</color> ур. |Поглощения крови|. |Поглощение крови| снимается в начале следующего хода.",
+        "hu": "Amikor {OwnerName} támadással sebez, a blokkolatlan sebzéssel egyenlő életerőt nyer, és veszít <color=#B2FFFF>1</color> |Vérszívást|. A |Vérszívás| a következő kör elején megszűnik.",
+        "pl": "Gdy {OwnerName} zadaje obrażenia atakiem, odzyskuje tyle życia, ile wynoszą niezablokowane obrażenia, i traci <color=#B2FFFF>1</color> poziom |Wysysania krwi|. |Wysysanie krwi| znika na początku następnej tury.",
+        "vi": "Khi {OwnerName} gây sát thương Tấn Công, hồi HP bằng lượng sát thương không bị chặn và mất <color=#B2FFFF>1</color> tầng |Hút Máu|. |Hút Máu| biến mất vào đầu lượt tiếp theo."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bloody Ripper",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "染血屠刀",
+        "zh-Hant": "染血屠刀",
+        "es": "Cuchilla sangrienta",
+        "fr": "Lame sanglante",
+        "de": "Blutiger Spalter",
+        "uk": "Закривавлений сікач",
+        "ru": "Окровавленный тесак",
+        "hu": "Véres bárd",
+        "pl": "Krwawy tasak",
+        "vi": "Dao Phay Đẫm Máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cosmetic counter for Bloody Ripper.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "染血屠刀的计数显示。",
+        "zh-Hant": "染血屠刀的計數顯示。",
+        "es": "Indica el contador de Cuchilla sangrienta.",
+        "fr": "Affiche le compteur de Lame sanglante.",
+        "de": "Zeigt den Zähler für Blutiger Spalter an.",
+        "uk": "Відображає лічильник «Закривавленого сікача».",
+        "ru": "Отображает счётчик «Окровавленного тесака».",
+        "hu": "A Véres bárd számlálóját jelzi.",
+        "pl": "Wyświetla licznik Krwawego tasaka.",
+        "vi": "Hiển thị bộ đếm của Dao Phay Đẫm Máu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Cosmetic counter for Bloody Ripper.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "染血屠刀的计数显示。",
+        "zh-Hant": "染血屠刀的計數顯示。",
+        "es": "Indica el contador de Cuchilla sangrienta.",
+        "fr": "Affiche le compteur de Lame sanglante.",
+        "de": "Zeigt den Zähler für Blutiger Spalter an.",
+        "uk": "Відображає лічильник «Закривавленого сікача».",
+        "ru": "Отображает счётчик «Окровавленного тесака».",
+        "hu": "A Véres bárd számlálóját jelzi.",
+        "pl": "Wyświetla licznik Krwawego tasaka.",
+        "vi": "Hiển thị bộ đếm của Dao Phay Đẫm Máu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Video game design",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "电子游戏设计",
+        "zh-Hant": "電子遊戲設計",
+        "ja": "ゲームデザイン",
+        "es": "Diseño de videojuegos",
+        "fr": "Conception de jeux vidéo",
+        "de": "Videospieldesign",
+        "uk": "Дизайн відеоігор",
+        "ru": "Дизайн видеоигр",
+        "hu": "Videojáték-tervezés",
+        "pl": "Projektowanie gier wideo",
+        "vi": "Thiết Kế Trò Chơi Điện Tử"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life, reduce life lost by <color=#B2FFFF>1</color>.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}将要失去生命时，少失去 <color=#B2FFFF>1</color> 点生命。",
+        "zh-Hant": "每當{PlayerName}將要失去生命時，少失去 <color=#B2FFFF>1</color> 點生命。",
+        "ja": "{PlayerName}がライフを失うたび、そのライフの減少量を<color=#B2FFFF>1</color>減らす。",
+        "es": "Cada vez que {PlayerName} vaya a perder vida, pierde <color=#B2FFFF>1</color> punto de vida menos.",
+        "fr": "Chaque fois que {PlayerName} devrait perdre des points de vie, réduisez la perte de <color=#B2FFFF>1</color>.",
+        "de": "Immer wenn {PlayerName} Leben verlieren würde, verringere den Lebensverlust um <color=#B2FFFF>1</color>.",
+        "uk": "Щоразу, коли {PlayerName} має втратити здоров’я, зменшуй втрату на <color=#B2FFFF>1</color>.",
+        "ru": "Каждый раз, когда {PlayerName} теряет здоровье, потеря здоровья уменьшается на <color=#B2FFFF>1</color>.",
+        "hu": "Valahányszor {PlayerName} életerőt veszítene, az életerővesztés <color=#B2FFFF>1</color> ponttal csökken.",
+        "pl": "Ilekroć {PlayerName} ma stracić życie, zmniejsz tę stratę o <color=#B2FFFF>1</color>.",
+        "vi": "Mỗi khi {PlayerName} sắp mất HP, giảm <color=#B2FFFF>1</color> điểm HP bị mất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life, reduce life lost by <color=#B2FFFF>1</color>.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "每当{PlayerName}将要失去生命时，少失去 <color=#B2FFFF>1</color> 点生命。",
+        "zh-Hant": "每當{PlayerName}將要失去生命時，少失去 <color=#B2FFFF>1</color> 點生命。",
+        "ja": "{PlayerName}がライフを失うたび、そのライフの減少量を<color=#B2FFFF>1</color>減らす。",
+        "es": "Cada vez que {PlayerName} vaya a perder vida, pierde <color=#B2FFFF>1</color> punto de vida menos.",
+        "fr": "Chaque fois que {PlayerName} devrait perdre des points de vie, réduisez la perte de <color=#B2FFFF>1</color>.",
+        "de": "Immer wenn {PlayerName} Leben verlieren würde, verringere den Lebensverlust um <color=#B2FFFF>1</color>.",
+        "uk": "Щоразу, коли {PlayerName} має втратити здоров’я, зменшуй втрату на <color=#B2FFFF>1</color>.",
+        "ru": "Каждый раз, когда {PlayerName} теряет здоровье, потеря здоровья уменьшается на <color=#B2FFFF>1</color>.",
+        "hu": "Valahányszor {PlayerName} életerőt veszítene, az életerővesztés <color=#B2FFFF>1</color> ponttal csökken.",
+        "pl": "Ilekroć {PlayerName} ma stracić życie, zmniejsz tę stratę o <color=#B2FFFF>1</color>.",
+        "vi": "Mỗi khi {PlayerName} sắp mất HP, giảm <color=#B2FFFF>1</color> điểm HP bị mất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "JabReimuCUlt",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "A Fist in YOUR face",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "照你脸上来一拳",
+        "zh-Hant": "照你臉上來一拳",
+        "ja": "お前の顔面に一発",
+        "es": "Un puñetazo en TU cara",
+        "fr": "Un coup de poing dans TA figure",
+        "de": "Eine Faust in DEIN Gesicht",
+        "uk": "Кулаком просто ТОБІ в пику",
+        "ru": "Кулаком прямо ТЕБЕ в лицо",
+        "hu": "Egy ököl a TE képedbe",
+        "pl": "Pięść prosto w TWOJĄ twarz",
+        "vi": "Một Cú Đấm Vào MẶT MI"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "JabReimuCUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Jab",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "刺拳",
+        "zh-Hant": "刺拳",
+        "es": "Jab",
+        "fr": "Jab",
+        "de": "Jab",
+        "uk": "Джеб",
+        "ru": "Джеб",
+        "hu": "Szúróütés",
+        "pl": "Cios prosty",
+        "vi": "Đấm Thẳng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "JabReimuCUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage (non-accurate).",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害（不具备精准）。",
+        "zh-Hant": "造成 {Damage} 點傷害（不具備精準）。",
+        "es": "Inflige {Damage} de daño (sin el atributo Certero).",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} (non précis).",
+        "de": "Verursache {Damage} Schaden (nicht präzise).",
+        "uk": "Завдає {Damage} шкоди (без властивості «Точна»).",
+        "ru": "Наносит {Damage} урона (без точности).",
+        "hu": "{Damage} sebzést okoz (nem pontos).",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} (bez cechy „Celna”).",
+        "vi": "Gây {Damage} sát thương (không Chuẩn Xác)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "BatFormUlt",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Blood Slurping Half-human Psycho Killer",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "嗜血的半人疯杀手",
+        "zh-Hant": "嗜血的半人瘋殺手",
+        "ja": "血をすする半人の狂った殺人鬼",
+        "es": "Asesina psicópata mitad humana y chupasangre",
+        "fr": "Tueuse psychopathe mi-humaine et suceuse de sang",
+        "de": "Blutsaugende halbmenschliche Psychokillerin",
+        "uk": "Кровосисна напівлюдина, схиблена вбивця",
+        "ru": "Кровососущая полукровка-психопатка",
+        "hu": "Vérszívó félember pszichogyilkos",
+        "pl": "Krwiopijcza, półludzka psychopatyczna zabójczyni",
+        "vi": "Kẻ Sát Nhân Nửa Người Khát Máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "BatFormUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Bat Form",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "蝙蝠形态",
+        "zh-Hant": "蝙蝠形態",
+        "es": "Forma de murciélago",
+        "fr": "Forme de chauve-souris",
+        "de": "Fledermausgestalt",
+        "uk": "Подоба кажана",
+        "ru": "Облик летучей мыши",
+        "hu": "Denevéralak",
+        "pl": "Postać nietoperza",
+        "vi": "Dạng Dơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "BatFormUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Blood Drain|. \nAdd {Value2} |Throwing Knifes| to the hand.",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "获得 {Value1} 层|吸血|。 \n将 {Value2} 张|飞刀|加入手中。",
+        "zh-Hant": "獲得 {Value1} 層|吸血|。 \n將 {Value2} 張|飛刀|加入手中。",
+        "es": "Gana {Value1} de |Succión de sangre|. \nAñade {Value2} |{Value2:plural one='Cuchillo arrojadizo' other='Cuchillos arrojadizos'}| a la mano.",
+        "fr": "Gagnez {Value1} charge{Value1:plural one='' other='s'} de |Siphon de sang|. \nAjoutez {Value2} |{Value2:plural one='Couteau de Lancer' other='Couteaux de Lancer'}| à la main.",
+        "de": "Erhalte {Value1} |Blutentzug|. \nFüge deiner Hand {Value2} |Wurfmesser| hinzu.",
+        "uk": "Отримуєш {Value1} рів. |Висмоктування крові|. \nДодає в руку {Value2} |{Value2:plural one='Метальний Ніж' few='Метальні Ножі' many='Метальних Ножів' other='Метальних Ножів'}|.",
+        "ru": "Даёт {Value1} ур. |Поглощения крови|. \nДобавляет в руку {Value2} |{Value2:plural one='Метательный нож' few='Метательных ножа' many='Метательных ножей' other='Метательных ножей'}|.",
+        "hu": "{Value1} |Vérszívást| ad. \nKézbe tesz {Value2} |Dobókést|.",
+        "pl": "Zyskaj {Value1:plural one='% poziom' few='% poziomy' many='% poziomów' other='% poziomów'} |Wysysania krwi|. \nDodaj do ręki {Value2} |{Value2:plural one='Sztylet do Rzucania' few='Sztylety do Rzucania' many='Sztyletów do Rzucania' other='Sztyletów do Rzucania'}|.",
+        "vi": "Nhận {Value1} tầng |Hút Máu|. \nThêm {Value2} lá |Phóng Dao| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "I'll wash your ass!",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "给你洗洗屁股！",
+        "zh-Hant": "給你洗洗屁股！",
+        "ja": "お尻を洗ってやる！",
+        "es": "¡Te voy a lavar el culo!",
+        "fr": "Je vais te laver le cul !",
+        "de": "Ich wasche dir den Arsch!",
+        "uk": "Я тобі дупу помию!",
+        "ru": "Я тебе задницу отмою!",
+        "hu": "Megmosom a segged!",
+        "pl": "Umyję ci tyłek!",
+        "vi": "Ta sẽ rửa mông cho ngươi!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Spring Cleaning",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "春季大扫除",
+        "zh-Hant": "春季大掃除",
+        "es": "Limpieza de primavera",
+        "fr": "Grand ménage de printemps",
+        "de": "Frühjahrsputz",
+        "uk": "Весняне прибирання",
+        "ru": "Весенняя уборка",
+        "hu": "Tavaszi nagytakarítás",
+        "pl": "Wiosenne porządki",
+        "vi": "Tổng Vệ Sinh Mùa Xuân"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Several"
+      ],
+      "sourceLocale": "en",
+      "source": "several",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "若干",
+        "zh-Hant": "若干",
+        "es": "varias",
+        "fr": "plusieurs",
+        "de": "mehrere",
+        "uk": "кілька",
+        "ru": "несколько",
+        "hu": "néhány",
+        "pl": "kilka",
+        "vi": "vài"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly select {HalfDeckWrap} <i>unupgraded</i> cards in the |Library|. The amount is equal to half the |Library| size, at most. \n<color=#B2FFFF>Ever Hoarding</color> can never be selected.\nRemove half{ToRemoveWrap} of the selected cards and |Upgrade| half{ToUpgradeWrap} of the other half. \nUpdate cards on the |battlefield| accordingly.\nGain a random |Misfortune|.\n\nDiscard all cards in the hand and draw pile.\nDraw {Value1} cards. Gain {Mana}.\n\n<i>Removed/Upgraded cards can be reviewed in battle log, default bind |F4|.</i>",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {
+        "zh-Hans": "从|牌库|中随机选出 {HalfDeckWrap} 张<i>未升级</i>的牌，最多选出相当于|牌库|一半张数的牌。\n<color=#B2FFFF>囤积成瘾</color>不会被选中。\n移除所选牌的一半{ToRemoveWrap}，再|升级|剩余牌的一半{ToUpgradeWrap}。\n同步更改|战场|上的对应卡牌。\n获得一张随机|厄运|牌。\n\n弃掉手牌和抽牌堆中的所有牌。\n抽 {Value1} 张牌。获得{Mana}。\n\n<i>移除和升级的卡牌可在战斗日志中查看，默认按键为 |F4|。</i>",
+        "zh-Hant": "從|牌庫|中隨機選出 {HalfDeckWrap} 張<i>未升級</i>的牌，最多選出相當於|牌庫|一半張數的牌。\n<color=#B2FFFF>囤積成癮</color>不會被選中。\n移除所選牌的一半{ToRemoveWrap}，再|升級|剩餘牌的一半{ToUpgradeWrap}。\n同步更改|戰場|上的對應卡牌。\n獲得一張隨機|厄運|牌。\n\n棄掉手牌和抽牌堆中的所有牌。\n抽 {Value1} 張牌。獲得{Mana}。\n\n<i>移除和升級的卡牌可在戰鬥記錄中查看，預設按鍵為 |F4|。</i>",
+        "es": "Selecciona al azar {HalfDeckWrap} cartas <i>sin mejorar</i> de la |Biblioteca|. Selecciona como máximo la mitad de las cartas de la |Biblioteca|.\n<color=#B2FFFF>Afán de acumular</color> nunca puede salir elegida.\nElimina la mitad{ToRemoveWrap} de las cartas seleccionadas y |mejora| la mitad{ToUpgradeWrap} de las restantes.\nAplica los mismos cambios a las cartas en el |campo de batalla|.\nObtén una carta de |Desgracia| al azar.\n\nDescarta todas las cartas de la mano y la pila de robo.\nRoba {Value1:plural one='% carta' other='% cartas'}. Gana {Mana}.\n\n<i>Consulta las cartas eliminadas o mejoradas en el registro de combate, asignado a |F4| por defecto.</i>",
+        "fr": "Sélectionnez au hasard des cartes <i>non améliorées</i> dans la |Bibliothèque| (nombre choisi : {HalfDeckWrap}), sans dépasser la moitié des cartes de la |Bibliothèque|.\n<color=#B2FFFF>Manie d’accumuler</color> ne peut jamais être sélectionnée.\nRetirez la moitié{ToRemoveWrap} des cartes sélectionnées et |améliorez| la moitié{ToUpgradeWrap} des cartes restantes.\nAppliquez les mêmes changements aux cartes du |champ de bataille|.\nGagnez une carte |Malheur| aléatoire.\n\nDéfaussez toutes les cartes de la main et de la pioche.\nPiochez {Value1:plural one='% carte' other='% cartes'}. Gagnez {Mana}.\n\n<i>Consultez les cartes retirées ou améliorées dans le journal de combat, accessible avec |F4| par défaut.</i>",
+        "de": "Wähle zufällig {HalfDeckWrap} <i>nicht verbesserte</i> Karten in der |Bibliothek| aus. Wähle höchstens die Hälfte aller Karten der |Bibliothek|.\n<color=#B2FFFF>Sammelwut</color> kann nie ausgewählt werden.\nEntferne die Hälfte{ToRemoveWrap} der ausgewählten Karten und |verbessere| die Hälfte{ToUpgradeWrap} der übrigen Karten.\nÜbertrage diese Änderungen auf die Karten auf dem |Schlachtfeld|.\nErhalte ein zufälliges |Unglück|.\n\nWirf alle Karten auf der Hand und im Ziehstapel ab.\nZiehe {Value1:plural one='% Karte' other='% Karten'}. Erhalte {Mana}.\n\n<i>Entfernte und verbesserte Karten kannst du im Kampfprotokoll ansehen, standardmäßig über |F4|.</i>",
+        "uk": "Випадково вибираєш карти <i>без покращень</i> у |Бібліотеці| (кількість: {HalfDeckWrap}). Можна вибрати щонайбільше половину карт у |Бібліотеці|.\n<color=#B2FFFF>Потяг до накопичення</color> вибрати неможливо.\nВидаляєш половину{ToRemoveWrap} вибраних карт і |покращуєш| половину{ToUpgradeWrap} решти.\nТак само змінюєш відповідні карти на |полі битви|.\nОтримуєш випадкове |Лихо|.\n\nСкидаєш усі карти з руки та стосу добору.\nДобираєш {Value1:plural one='% карту' few='% карти' many='% карт'}. Отримуєш {Mana}.\n\n<i>Видалені й покращені карти можна переглянути в журналі бою, за замовчуванням клавішею |F4|.</i>",
+        "ru": "Случайно выбирает карты <i>без улучшений</i> в |колоде| (количество: {HalfDeckWrap}). Можно выбрать не более половины всей |колоды|.\n<color=#B2FFFF>Страсть к накопительству</color> выбрать невозможно.\nУдаляет половину{ToRemoveWrap} выбранных карт и |улучшает| половину{ToUpgradeWrap} оставшихся.\nПрименяет те же изменения к соответствующим картам на |поле боя|.\nДобавляет случайное |несчастье|.\n\nСбрасывает все карты из руки и стопки добора.\nВозьмите {Value1:plural one='% карту' few='% карты' other='% карт'}. Получите {Mana}.\n\n<i>Удалённые и улучшенные карты можно посмотреть в журнале боя. Клавиша по умолчанию: |F4|.</i>",
+        "hu": "Véletlenszerűen kiválaszt {HalfDeckWrap} <i>nem fejlesztett</i> kártyát a |Könyvtárból|. Legfeljebb a |Könyvtár| lapjainak felét választja ki.\nA <color=#B2FFFF>Gyűjtögetési mánia</color> nem választható ki.\nEltávolítja a kiválasztott kártyák felét{ToRemoveWrap}, és |fejleszti| a többi felét{ToUpgradeWrap}.\nA |Csatatéren| lévő megfelelő kártyák is ennek megfelelően változnak.\nAd egy véletlenszerű |Szerencsétlenséget|.\n\nEldobja a kézben és a húzó halomban lévő összes lapot.\nHúz {Value1} kártyát. {Mana} manát ad.\n\n<i>Az eltávolított és fejlesztett lapok megtekinthetők a harci naplóban, alapértelmezésben az |F4| gombbal.</i>",
+        "pl": "Wybierz losowo <i>nieulepszone</i> karty w |Bibliotece| (liczba: {HalfDeckWrap}). Wybierz najwyżej połowę kart z |Biblioteki|.\n<color=#B2FFFF>Mania chomikowania</color> nie może zostać wybrana.\nUsuń połowę{ToRemoveWrap} wybranych kart i |ulepsz| połowę{ToUpgradeWrap} z pozostałych.\nWprowadź te same zmiany na odpowiednich kartach na |polu bitwy|.\nZyskaj losowe |Nieszczęście|.\n\nOdrzuć wszystkie karty z ręki i stosu doboru.\nDobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}. Zyskaj {Mana}.\n\n<i>Usunięte i ulepszone karty można sprawdzić w dzienniku walki, domyślnie pod klawiszem |F4|.</i>",
+        "vi": "Chọn ngẫu nhiên {HalfDeckWrap} lá <i>chưa nâng cấp</i> trong |Thư Viện|. Số lá được chọn tối đa bằng một nửa số lá trong |Thư Viện|.\n<color=#B2FFFF>Thói Tích Trữ</color> không bao giờ được chọn.\nLoại bỏ một nửa{ToRemoveWrap} số lá đã chọn và |Nâng Cấp| một nửa{ToUpgradeWrap} số lá còn lại.\nCập nhật các lá tương ứng trên |Chiến Trường|.\nNhận một lá |Vận Rủi| ngẫu nhiên.\n\nBỏ mọi lá bài trên tay và trong chồng bài bốc.\nBốc {Value1} lá. Nhận {Mana}.\n\n<i>Có thể xem các lá đã loại bỏ hoặc nâng cấp trong nhật ký chiến đấu. Phím mặc định là |F4|.</i>"
+      }
+    }
+  ]
+}

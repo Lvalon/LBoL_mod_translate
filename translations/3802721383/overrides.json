@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "workshopId": "3802721383",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "JadeboxesEn.yaml"
+      ],
+      "path": [
+        "MoreCardRewardsJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "More Card Rewards",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "更多卡牌奖励选项",
+        "zh-Hant": "更多卡牌獎勵選項",
+        "ja": "カード報酬の選択肢増加",
+        "ko": "카드 보상 선택지 추가",
+        "es": "Más cartas en las recompensas",
+        "fr": "Plus de cartes au choix",
+        "de": "Mehr Karten zur Auswahl",
+        "uk": "Більше карт у винагороді",
+        "ru": "Больше карт на выбор",
+        "hu": "Több választható jutalomkártya",
+        "pl": "Więcej kart do wyboru",
+        "vi": "Thêm lựa chọn thẻ thưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "JadeboxesEn.yaml"
+      ],
+      "path": [
+        "MoreCardRewardsJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add more to your card rewards. (Up to maximum of 5)",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "卡牌奖励提供更多选项，最多 5 张。",
+        "zh-Hant": "卡牌獎勵提供更多選項，最多 5 張。",
+        "ja": "カード報酬の選択肢が増える。最大5枚。",
+        "ko": "카드 보상 선택지가 최대 5장까지 늘어납니다.",
+        "es": "Las recompensas de cartas ofrecen más opciones, hasta un máximo de 5.",
+        "fr": "Les récompenses de carte proposent davantage de cartes, jusqu’à 5 au choix.",
+        "de": "Kartenbelohnungen bieten mehr Auswahl, bis zu 5 Karten.",
+        "uk": "У винагородах більше карт на вибір, щонайбільше 5.",
+        "ru": "В карточных наградах больше карт на выбор, максимум 5.",
+        "hu": "Kártyajutalomként több, legfeljebb 5 lap közül választhatsz.",
+        "pl": "Nagrody kart oferują większy wybór, maksymalnie 5 kart.",
+        "vi": "Tăng số lựa chọn khi nhận thẻ thưởng, tối đa 5 thẻ."
+      }
+    }
+  ]
+}

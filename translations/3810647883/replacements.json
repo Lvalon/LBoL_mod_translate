@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "workshopId": "3810647883",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "TurnsTip"
+      ],
+      "sourceLocale": "en",
+      "source": "What this enemy may do in each of the next 4 turns, with the odds when it may do several things.",
+      "sourceResource": "UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "该敌人接下来 4 回合各回合可能的行动；有多种可能时标示概率。"
+      },
+      "authorText": {
+        "zh-Hans": "该敌人接下来 4 回合各回合可能的行动；有多种可能时标示机率。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "BossExhibits"
+      ],
+      "sourceLocale": "en",
+      "source": "Boss exhibits: {Exhibits}",
+      "sourceResource": "UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "首领展品：{Exhibits}",
+        "zh-Hant": "首領展品：{Exhibits}"
+      },
+      "authorText": {
+        "zh-Hans": "头目展品：{Exhibits}",
+        "zh-Hant": "頭目展品：{Exhibits}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Collection",
+        "Tooltip"
+      ],
+      "sourceLocale": "en",
+      "source": "Open the Collection.",
+      "sourceResource": "UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打开收集总览。"
+      },
+      "authorText": {
+        "zh-Hans": "打開收集总览。"
+      }
+    }
+  ]
+}

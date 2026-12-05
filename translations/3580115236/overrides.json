@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "workshopId": "3580115236",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "TakanesCheats",
+      "resources": [
+        "ExhibitEn.yaml"
+      ],
+      "path": [
+        "TakanesCheats",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|p:Click this exhibit to open cheat menu.|\nIt will have different options during battle.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "|p:点击此展品打开作弊菜单。|\n战斗中的可用选项有所不同。",
+        "zh-Hant": "|p:點擊此展品開啟作弊選單。|\n戰鬥中的可用選項有所不同。",
+        "ja": "|p:この展示品をクリックするとチートメニューが開く。|\n戦闘中は選べる項目が変わる。",
+        "ko": "|p:이 전시품을 클릭하면 치트 메뉴가 열립니다.|\n전투 중에는 선택할 수 있는 항목이 달라집니다.",
+        "es": "|p:Haz clic en esta exhibición para abrir el menú de trucos.|\nLas opciones cambian durante el combate.",
+        "fr": "|p:Cliquez sur cette merveille pour ouvrir le menu de triche.|\nLes options disponibles changent en combat.",
+        "de": "|p:Klicke auf dieses Ausstellungsstück, um das Cheat-Menü zu öffnen.|\nIm Kampf stehen andere Optionen zur Verfügung.",
+        "uk": "|p:Натисніть на цей експонат, щоб відкрити меню читів.|\nУ бою доступні інші параметри.",
+        "ru": "|p:Нажмите на этот экспонат, чтобы открыть меню читов.|\nВ бою доступны другие параметры.",
+        "hu": "|p:Kattints erre a kiállítási tárgyra a csalásmenü megnyitásához.|\nHarc közben más lehetőségek érhetők el.",
+        "pl": "|p:Kliknij ten eksponat, aby otworzyć menu cheatów.|\nPodczas walki dostępne są inne opcje.",
+        "vi": "|p:Nhấp vào chứng vật này để mở menu gian lận.|\nCác tùy chọn khả dụng sẽ thay đổi trong chiến đấu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "TakanesCheats",
+      "resources": [
+        "ExhibitEn.yaml"
+      ],
+      "path": [
+        "TakanesCheats",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Takane's Cheats",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hans": "高岭的作弊菜单",
+        "zh-Hant": "高嶺的作弊選單",
+        "ja": "たかねのチートメニュー",
+        "ko": "타카네의 치트 메뉴",
+        "es": "Trucos de Takane",
+        "fr": "Menu de triche de Takane",
+        "de": "Takanes Cheats",
+        "uk": "Чити Такане",
+        "ru": "Читы Таканэ",
+        "hu": "Takane csalásai",
+        "pl": "Menu cheatów Takane",
+        "vi": "Menu gian lận của Takane"
+      }
+    }
+  ]
+}

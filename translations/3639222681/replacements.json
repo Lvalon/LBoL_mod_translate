@@ -1,0 +1,4532 @@
+{
+  "schema": 1,
+  "workshopId": "3639222681",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSymbioticRootSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses HP, if the damage source is an enemy, trigger their |Natural Decay|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每次失去生命时，如果伤害来源是敌人，触发敌人的|自然消亡|。",
+        "zh-Hant": "{PlayerName}每次失去生命時，如果傷害來源是敵人，觸發敵人的|自然消亡|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName} 每次失去生命时, 如果伤害来源于敌人，触发敌人的|自然消亡|。",
+        "zh-Hant": "{PlayerName} 每次失去生命時，如果傷害來源於敵人，觸發敵人的|自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWither",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"G\"> spent|: Apply {Value1} |Nature's Demise| to all enemies.\n|For each {Mana} spent|: Trigger |Nature's Demise| on all enemies once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|<sprite=\"ManaSprite\" name=\"G\">につき|：敵全体に|自然消亡|{Value1}を与える。\n|{Mana}につき|：敵全体の|自然消亡|を1回発動する。",
+        "zh-Hans": "|每支付<sprite=\"ManaSprite\" name=\"G\">|：对所有敌人施加 {Value1} 层|自然消亡|。\n|每支付{Mana}|：触发所有敌人的|自然消亡|一次。",
+        "zh-Hant": "|每支付<sprite=\"ManaSprite\" name=\"G\">|：對所有敵人施加 {Value1} 層|自然消亡|。\n|每支付{Mana}|：觸發所有敵人的|自然消亡|一次。"
+      },
+      "authorText": {
+        "ja": "|<sprite=\"ManaSprite\" name=\"G\">ごとに|：敵全体に|自然消亡|を{Value1}層付与する。\n|{Mana}ごとに|：敵全体の|自然消亡|を1回発動する。",
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"G\">：对所有敌人施加 {Value1} 层|自然消亡|。\n|每支付|{Mana}：触发所有敌人的|自然消亡|一次。",
+        "zh-Hant": "|每支付|<sprite=\"ManaSprite\" name=\"G\">：對所有敵人施加 {Value1} 層|自然消亡|。\n|每支付|{Mana}：觸發所有敵人的|自然消亡|一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostColumns",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Frost Sign『Frost Columns』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "霜符『フロストコラムス』"
+      },
+      "authorText": {
+        "ja": "霜符『氷襲方陣』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairySpin",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Sign『Fairy Spin』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『フェアリースピン』"
+      },
+      "authorText": {
+        "ja": "氷符『妖精回転』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagram",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever you play a Blue card, gain {Value1} |Temporary Firepower| and {Value2} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、青いカードを使用するごとに、|臨時火力|を{Value1}、|バリア|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "このターン中、青いカードを使用するごとに、|暫得火力|を{Value1}と|バリア|を{Value2}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterBloodShield",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life, gain {Value2} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失い、{Value2}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}失い、|バリア|を{Value2}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGreatCrusher",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Freeze Beam| with |Exile| and |Ethereal| to your hand.\n|Exile| up to {Value2} cards. For each card exiled this way, add {Value3} |Freeze Beam| with |Exile| and |Ethereal| to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|と|虚無|を持つ|氷霜射線|を{Value1}枚手札に加える。\nカードを最大{Value2}枚選んで|廃棄|する。このようにして廃棄したカード1枚につき、|廃棄|と|虚無|を持つ|氷霜射線|を{Value3}枚手札に加える。",
+        "ko": "|소멸| 및 |휘발성|을 가진 |냉동광선|을 {Value1}장 손에 추가합니다.\n카드를 최대 {Value2}장 |소멸|시킵니다.\n이 방법으로 소멸한 카드 1장마다 |소멸| 및 |휘발성|을 가진 |냉동광선|을 {Value3}장 손에 추가합니다.",
+        "zh-Hans": "将 {Value1} 张具有|放逐|、|虚无|的|冰霜射线|加入手中。\n选择至多 {Value2} 张牌|放逐|，每放逐一张牌，将 {Value3} 张具有|放逐|、|虚无|的|冰霜射线|加入手中。",
+        "zh-Hant": "將 {Value1} 張具有|放逐|、|虛無|的|冰霜射線|加入手中。\n選擇至多 {Value2} 張牌|放逐|，每放逐一張牌，將 {Value3} 張具有|放逐|、|虛無|的|冰霜射線|加入手中。"
+      },
+      "authorText": {
+        "ja": "|放逐|と|虚無|を持つ|氷霜射線|を{Value1}枚手札に加える。\n手札から最大{Value2}枚のカードを選んで|放逐|する。このようにしてカードを1枚|放逐|するごとに、|放逐|と|虚無|を持つ|氷霜射線|を{Value3}枚手札に加える。",
+        "ko": "|소멸| 및 |휘발성|을 가진 |냉동광선|을 {Value1}장 손에 추가합니다.\n카드를 최대 {Value2}장 |소멸|시킵니다.\n이 방법으로 |소멸|한 카드 1장마다 |냉동광선|을 {Value3}장 손에 추가합니다.",
+        "zh-Hans": "将 {Value1} 张具有|放逐|、|虚无|的|冰霜射线|加入手中。\n选择至多 {Value2} 张牌|放逐|，每|放逐|一张牌，将 {Value3} 张具有|放逐|、|虚无|的|冰霜射线|加入手中。",
+        "zh-Hant": "將 {Value1} 張具有|放逐|、|虛無|的|冰霜射線|加入手中。\n選擇至多 {Value2} 張牌|放逐|，每|放逐|一張牌，將 {Value3} 張具有|放逐|、|虛無|的|冰霜射線|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterUltB",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Lonely Dreaming Girl",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "孤独な夢見る少女",
+        "zh-Hans": "孤独的梦想少女",
+        "zh-Hant": "孤獨的夢想少女"
+      },
+      "authorText": {
+        "ja": "Lonely Dreaming Girl",
+        "zh-Hans": "Lonely Dreaming Girl",
+        "zh-Hant": "Lonely Dreaming Girl"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWindGodBoost",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Wind God Boost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|風神助推|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "|風神助推|を{Value1}層得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMuggleWand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to an enemy {Value1} time{Value1:plural one='' other='s'}.\nApply |Gunshot Wound|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵に{Damage}ダメージを{Value1}回与える。\n|銃傷|を与える。"
+      },
+      "authorText": {
+        "ja": "敵に{Damage}ダメージを{Value1}回与える。\n|銃傷|を付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostUpSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage dealt by |Frostbite| is increased by {Value1} time{Value1:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|凍傷|が与えるダメージが{Value1}倍増加する。"
+      },
+      "authorText": {
+        "ja": "|凍傷|によるダメージが増加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFriendMana",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain{Mana}.\nDraw {Value1} card{Value1:plural one='' other='s'}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\nカードを{Value1}枚引く。\n|オーバードラフト|を{Value2}。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\nカードを{Value1}枚引く。\n|透支|を{Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFuryFairy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply {Value1} |Nature's Demise|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|自然消亡|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|自然消亡|を{Value1}層付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSpringAndTheFairySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Barrier| and recover {Value2} life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を{Value1}得て、ライフを{Value2}回復する。",
+        "zh-Hant": "{PlayerName}的回合結束時，獲得 {Value1} 點|護盾|並恢復 {Value2} 點生命。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を得て、ライフを回復する。",
+        "zh-Hant": "{PlayerName}的回合結束時，獲得 {Value1} 點|護盾|並恢複 {Value2} 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFullyArmed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value2} additional |Frost Armor| for each enemy with |Nature's Demise|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ブロック|を{Block}得る。\n|自然消亡|を持つ敵1体ごとに、追加で|フロストアーマー|を{Value2}得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|자연의 종말|이 있는 적 1명마다 |얼음 갑옷|을 {Value2} 추가로 얻습니다."
+      },
+      "authorText": {
+        "ja": "|ブロック|を{Block}得る。\n|自然消亡|を持つ敵1体ごとに、追加で|寒冰甲|を{Value2}層得る。",
+        "ko": "방어를 {Block} 얻습니다.\n|자연의 종말|이 있는 적 1명마다 |얼음 갑옷|을 {Value2} 추가로 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDeathOfNatureSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of their turn, or when {PlayerName} performs a heal, a character with this imprint loses {loseHpValue} life. If the enemy has |Frostbite|, lose an additional {loseHpValueForFrost} life.\n|Nature's Demise| cannot be removed.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この印を持つキャラクターは、自分のターン終了時、または{PlayerName}が回復を行った時、ライフを{loseHpValue}失う。敵が|凍傷|を持っている場合、さらにライフを{loseHpValueForFrost}失う。\n|自然消亡|は取り除けない。",
+        "ko": "이 표식을 가진 캐릭터는 자신의 턴 종료 시, 또는 {PlayerName}의 회복 시 체력을 {loseHpValue} 잃습니다. 적에게 |동상|이 있다면 추가로 체력을 {loseHpValueForFrost} 잃습니다.\n|자연의 종말|은 제거할 수 없습니다.",
+        "zh-Hans": "拥有此印记的角色在自己的回合结束时或{PlayerName}进行治疗时，失去 {loseHpValue} 点生命；如果敌人拥有|冻伤|，额外失去 {loseHpValueForFrost} 点生命。\n|自然消亡|无法被移除。",
+        "zh-Hant": "擁有此印記的角色在自己的回合結束時或{PlayerName}進行治療時，失去 {loseHpValue} 點生命；如果敵人擁有|凍傷|，額外失去 {loseHpValueForFrost} 點生命。\n|自然消亡|無法被移除。"
+      },
+      "authorText": {
+        "ja": "この印を持つキャラクターは、自身のターン終了時または{PlayerName}が治癒を行う時、ライフを失う。敵が|凍傷|を持っている場合、さらにライフを失う。\n|自然消亡|は解除できない。",
+        "ko": "자신의 턴 종료 시, 또는 {PlayerName}가 회복할 때 체력을 {loseHpValue} 잃습니다. 적에게 |동상|이 있다면 추가로 {loseHpValueForFrost} 잃습니다.\n|자연의 종말|은 제거할 수 없습니다.",
+        "zh-Hans": "拥有此印记的角色在他的回合结束时或者{PlayerName}施展治愈时，失去{loseHpValue}点生命，如果敌人拥有|冻伤|, 额外失去{loseHpValueForFrost}点生命。\n|自然消亡|无法被移除。",
+        "zh-Hant": "擁有此印記的角色在他的回合結束時或者{PlayerName}施展治愈時，失去{loseHpValue}點生命，如果敵人擁有|凍傷|, 額外失去{loseHpValueForFrost}點生命。\n|自然消亡|無法被移除。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIcewindBarrier",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} card{Value1:plural one='' other='s'} from the hand. For each card exiled this way, gain {Value2} |Barrier|, |Block|, and |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札からカードを最大{Value1}枚|廃棄|する。このようにして廃棄したカード1枚につき、|バリア|、|ブロック|、|反射|を{Value2}ずつ得る。",
+        "ko": "손에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n이 방법으로 소멸한 카드 1장마다 |보호막|을 {Value2} 얻고, |방어|를 {Value2} 얻고, |반사|를 {Value2} 얻습니다.",
+        "zh-Hans": "选择至多 {Value1} 张手牌|放逐|，每放逐一张牌，获得 {Value2} 点|护盾|、|格挡|和|反射|。",
+        "zh-Hant": "選擇至多 {Value1} 張手牌|放逐|，每放逐一張牌，獲得 {Value2} 點|護盾|、|格擋|和|反射|。"
+      },
+      "authorText": {
+        "ja": "手札から最大{Value1}枚のカードを|放逐|し、|放逐|した枚数ごとに、|バリア|、|ブロック|、|反射|を{Block}得る。",
+        "ko": "손에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n이 방법으로 |소멸|한 카드 1장마다 |보호막|을 {Value2} 얻고, 방어를 {Value2} 얻고, |반사|를 {Value2} 얻습니다.",
+        "zh-Hans": "选择至多 {Value1} 张手牌|放逐|，每|放逐|一张牌，获得 {Block} 点|护盾|、|格挡|和|反射|。",
+        "zh-Hant": "選擇至多 {Value1} 張手牌|放逐|，每|放逐|一張牌，獲得 {Value2} 點|護盾|、|格擋|和|反射|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMoistSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Base damage dealt by |Frost| and |Frostbite| is increased by {Value1}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|霜凍|と|凍傷|による基本ダメージが{Value1}点上昇する。"
+      },
+      "authorText": {
+        "ja": "|霜凍|と|凍傷|による基本ダメージが上昇する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostbiteSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, lose {StackDamage} HP.\nWhen damage taken from |Frostbite| at the start of turn reaches {damageCount} times, {OwnerName} gains 1 |Frozen| and resets the counter.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}回合开始时，失去 {StackDamage} 点生命。\n每当因|冻伤|在回合开始时受到伤害达到 {damageCount} 次，{OwnerName}获得 1 层|冰封|，并重置计数器。",
+        "zh-Hant": "{OwnerName}回合開始時，失去 {StackDamage} 點生命。\n每當因|凍傷|在回合開始時受到傷害達到 {damageCount} 次，{OwnerName}獲得 1 層|冰封|，並重置計數器。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName} 回合开始时，失去 {StackDamage} 点生命。\n因为|冻伤|在回合开始受到伤害达到 {damageCount} 次时，{OwnerName}获得一层|冰封|，重置计数器。",
+        "zh-Hant": "{OwnerName} 回合開始時，失去 {StackDamage} 點生命。\n因爲|凍傷|在回合開始受到傷害達到 {damageCount} 次時，{OwnerName}獲得壹層|冰封|，重置計數器。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterEntangledRootsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cannot act for {Level} turn{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Level}ターンの間、行動できない。"
+      },
+      "authorText": {
+        "ja": "{Level}ターン行動不能。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSuperIceKick",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDraw {Value1} card{Value1:plural one='' other='s'}.\nApply {Value2} |Frost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nカードを{Value1}枚引く。\n|霜凍|を{Value2}回付与する。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nカードを{Value1}枚引く。\n|霜凍|を{Value2}回かける。。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIcicleFall",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Sign『Icicle Fall』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『アイシクルフォール』"
+      },
+      "authorText": {
+        "ja": "氷符『氷瀑』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyTeaPartySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time a blue card is played, draw a card; each time a green card is played, gain <sprite=\"ManaSprite\" name=\"P\">. (Cumulative draws and mana gains cannot exceed {limitValue} time{limitValue:plural one='' other='s'}, {leftValue} left). Removed at the end of the turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每打出一张蓝色牌，抽一张牌；每打出一张绿色牌，获得 <sprite=\"ManaSprite\" name=\"P\">（抽牌数和获得法力数累计不超过 {limitValue} 次，剩余 {leftValue} 次）。回合结束时移除该效果。",
+        "zh-Hant": "每打出一張藍色牌，抽一張牌；每打出一張綠色牌，獲得 <sprite=\"ManaSprite\" name=\"P\">（抽牌數和獲得法力數累計不超過 {limitValue} 次，剩餘 {leftValue} 次）。回合結束時移除該效果。"
+      },
+      "authorText": {
+        "zh-Hans": "每打出一张蓝色牌，抽一张牌；每打出一张绿色牌，获得 <sprite=\"ManaSprite\" name=\"P\">，(抽牌数和获得法力数累计不超过 {limitValue} 次, 剩余 {leftValue} 次)，回合结束时移除该增益。",
+        "zh-Hant": "每打出壹張藍色牌，抽壹張牌；每打出壹張綠色牌，獲得 <sprite=\"ManaSprite\" name=\"P\">，(抽牌數和獲得法力數累計不超過 {limitValue} 次, 剩余 {leftValue} 次)，回合結束時移除該增益。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml",
+        "EnemyUnitZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMod",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Night",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "夜",
+        "ko": "밤",
+        "zh-Hans": "夜",
+        "zh-Hant": "夜"
+      },
+      "authorText": {
+        "ja": "氷雪の夜",
+        "ko": "기사",
+        "zh-Hans": "冰雪之夜",
+        "zh-Hant": "冰雪之夜"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceTearsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses HP, if the damage source is an enemy, apply |Frost| to that enemy and trigger |Frostbite|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每次失去生命时，如果伤害来源是敌人，对该敌人施加|霜冻|并触发|冻伤|。",
+        "zh-Hant": "{PlayerName}每次失去生命時，如果傷害來源是敵人，對該敵人施加|霜凍|並觸發|凍傷|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName} 每次失去生命时, 如果伤害来源于敌人，对该敌人施加|霜冻|并触发|冻伤|。",
+        "zh-Hant": "{PlayerName} 每次失去生命時，如果傷害來源於敵人，對該敵人施加|霜凍|並觸發|凍傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostCondensationSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time damage is dealt to an enemy, lose 1 stack and apply |Frost| to the target enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵にダメージを与えるたび、層数が1減少し、対象の敵に|霜凍|を与える。",
+        "zh-Hans": "每次对敌人造成伤害时，层数减一，并对目标敌人施加|霜冻|。",
+        "zh-Hant": "每次對敵人造成傷害時，層數減一，並對目標敵人施加|霜凍|。"
+      },
+      "authorText": {
+        "ja": "敵にダメージを与えるたび、層数が1減少し、対象の敵に|霜凍|を付与する。",
+        "zh-Hans": "每次对敌人造成伤害时, 层数减一, 对目标敌人施加|霜冻|",
+        "zh-Hant": "每次對敵人造成傷害時, 層數減壹, 對目標敵人施加|霜凍|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterTheGiftOfFogLake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}, gain {Mana}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引き、{Mana}を得る。\n|オーバードラフト|を{Value2}。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引き、{Mana}を得る。\n|透支|を{Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDiscover",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value2} cards from |Ice Soul|, |Freeze Sign 'Perfect Freeze'|, |Ice Sign 'Ultimate Blizzard'| and {Value1} |Rare| cards to add to your hand. These cards have |Exile| and |Ethereal|. Non-|X Cost| cards become |Temporary| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|氷魄|、|凍符『パーフェクトフリーズ』|、|氷符『アルティメットブリザード』|と{Value1}枚の|レア|カードから{Value2}枚を選び、手札に加える。これらのカードは|廃棄|と|虚無|を持つ。|Xコスト|でないカードは|臨時コスト|が{Mana}になる。",
+        "ko": "|얼음의 영혼|, |동부『퍼펙트 프리즈』|, |빙부『얼티밋 블리자드』| 및 |희귀| 카드 {Value1}장 중에서 {Value2}장을 선택하여 손에 추가합니다.\n이 카드들은 |소멸|과 |휘발성|을 가집니다.\n|코스트 X|가 아닌 카드는 |일시적으로| 코스트가 {Mana}가 됩니다.",
+        "zh-Hans": "从|冰魄|、|冻符『完美冻结』|、|冰符『终极风暴』|和 {Value1} 张|稀有|卡牌中选择 {Value2} 张加入手中，这些牌具有|放逐|、|虚无|，非|费用 X|牌|暂塑|为{Mana}。",
+        "zh-Hant": "從|冰魄|、|凍符『完美凍結』|、|冰符『終極風暴』|和 {Value1} 張|稀有|卡牌中選擇 {Value2} 張加入手中，這些牌具有|放逐|、|虛無|，非|費用 X|牌|暫塑|為{Mana}。"
+      },
+      "authorText": {
+        "ja": "|氷魄|、|凍符『完美凍結』|、|氷符『究極风暴』|と{Value1}枚の|レア|カードから{Value2}枚を選び、手札に加える。これらのカードは|放逐|と|虚無|を持つ。|Xコスト|でないカードは|一時的|に{Mana}となる。",
+        "ko": "|얼음의 영혼|, |동부 '퍼펙트 프리즈'|, |빙부 '얼티밋 블리자드'| 및 |희귀| 카드 중에서 {Value2}장을 선택하여 손에 추가합니다.\n이 카드들은 |소멸|과 |휘발성|을 가집니다.\n|X 비용|이 아닌 카드는 |일시적으로| 비용이 {Mana}가 됩니다.",
+        "zh-Hans": "从|冰魄|、|冻符『完美冻结』|、|冰符『终极风暴』|和 {Value1} 张|稀有|卡牌中选择 {Value2} 张加入手中，这些牌牌具有|放逐|、|虚无|，非|费用X|牌|暂塑|为{Mana}。",
+        "zh-Hant": "從|冰魄|、|凍符『完美凍結』|、|冰符『終極風暴』|和 {Value1} 張|稀有|卡牌中選擇 {Value2} 張加入手中，這些牌牌具有|放逐|、|虛無|，非|費用X|牌|暫塑|為{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGuardianOfNatureSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time damage is taken from an enemy source, lose 1 stack, and apply {Value1} |Nature's Demise| to the damage source.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵からのダメージを受けるたび、層数が1減少し、ダメージ源に|自然消亡|{Value1}を与える。",
+        "zh-Hans": "每次受到敌人造成的伤害时，层数减一，并对伤害来源施加 {Value1} 层|自然消亡|。",
+        "zh-Hant": "每次受到敵人造成的傷害時，層數減一，並對傷害來源施加 {Value1} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "敵からのダメージを受けるたび、層数が1減少し、ダメージ源に{Value1}層の|自然消亡|を付与する。",
+        "zh-Hans": "每次受到来源敌人的伤害时，层数减一，并对伤害来源施加{Value1}层|自然消亡|。",
+        "zh-Hant": "每次受到來源敵人的傷害時，層數減壹，並對傷害來源施加{Value1}層|自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalFieldSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of each {PlayerName}'s turn, lose 1 stack, apply {Value1} |Nature's Demise| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、層数が1減少し、全ての敵に|自然消亡|{Value1}を与える。",
+        "zh-Hans": "每次{PlayerName}回合结束时，层数减一，对所有敌人施加 {Value1} 层|自然消亡|。",
+        "zh-Hant": "每次{PlayerName}回合結束時，層數減一，對所有敵人施加 {Value1} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、層数が1減少し、全ての敵に|自然消亡|を付与する。",
+        "zh-Hans": "每次{PlayerName}回合结束时, 层数减一, 对所有敌人施加{Value1}层|自然消亡|",
+        "zh-Hant": "每次{PlayerName}回合結束時, 層數減壹, 對所有敵人施加{Value1}層|自然消亡|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterCoolAfternoon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Gain{Mana}; or gain {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|チョイス|：{Mana}を得る；または|バリア|を{Shield}得る。",
+        "zh-Hans": "|抉择|：获得{Mana}；或获得 {Shield} 点|护盾|。",
+        "zh-Hant": "|抉擇|：獲得{Mana}；或獲得 {Shield} 點|護盾|。"
+      },
+      "authorText": {
+        "ja": "|選択|：{Mana}を得る；または|バリア|を{Shield}層得る。",
+        "zh-Hans": "|抉择|：获得{Mana}；或获得 {Shield} 层|护盾|。",
+        "zh-Hant": "|抉擇|：獲得{Mana}；或獲得 {Shield} 層|護盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterElfFlowerFieldSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each {PlayerName}'s turn, gain {Mana}.\nAt the start of each {PlayerName}'s turn, add {TempCirnoRCharacterFairyFlowerValue} |Fairy Flowers| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n{PlayerName}のターン開始時、|妖精之花|を{TempCirnoRCharacterFairyFlowerValue}枚手札に加える。",
+        "zh-Hans": "每次{PlayerName}回合开始时，获得{Mana}。\n每次{PlayerName}回合开始时，将{TempCirnoRCharacterFairyFlowerValue}张|妖精之花|加入手中。",
+        "zh-Hant": "每次{PlayerName}回合開始時，獲得{Mana}。\n每次{PlayerName}回合開始時，將{TempCirnoRCharacterFairyFlowerValue}張|妖精之花|加入手中。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n{PlayerName}のターン開始時、手札に|妖精之花|を追加する。",
+        "zh-Hans": "每次{PlayerName}回合开始时, 获得{Mana}。\n每次{PlayerName}回合开始时, 将{TempCirnoRCharacterFairyFlowerValue}张|妖精之花|加入手中。",
+        "zh-Hant": "每次{PlayerName}回合開始時, 獲得{Mana}。\n每次{PlayerName}回合開始時, 將{TempCirnoRCharacterFairyFlowerValue}張|妖精之花|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceTearsSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses HP, if the damage source is an enemy, apply |Frost| and trigger |Frostbite| on that enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每次失去生命时，如果伤害来源是敌人，对该敌人施加|霜冻|并触发|冻伤|。",
+        "zh-Hant": "{PlayerName}每次失去生命時，如果傷害來源是敵人，對該敵人施加|霜凍|並觸發|凍傷|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName} 每次失去生命时, 如果伤害来源于敌人，对该敌人施加|霜冻|并触发|冻伤|。",
+        "zh-Hant": "{PlayerName} 每次失去生命時，如果傷害來源於敵人，對該敵人施加|霜凍|並觸發|凍傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostflowSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, {PlayerName} gains {CirnoRCharacterFrostValue} |Frost Condensation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、{PlayerName}は|凝霜|{CirnoRCharacterFrostValue}を得る。",
+        "zh-Hans": "每回合开始时，{PlayerName}获得 {CirnoRCharacterFrostValue} 层|凝霜|。",
+        "zh-Hant": "每回合開始時，{PlayerName}獲得 {CirnoRCharacterFrostValue} 層|凝霜|。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、{PlayerName}は{CirnoRCharacterFrostValue}層の|凝霜|を得る。",
+        "zh-Hans": "每回合开始时, {PlayerName}获得{CirnoRCharacterFrostValue}层|凝霜|.",
+        "zh-Hant": "每回合開始時, {PlayerName}獲得{CirnoRCharacterFrostValue}層|凝霜|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSymbioticRootSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Symbiotic Roots",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "共栖根络"
+      },
+      "authorText": {
+        "zh-Hans": "共栖根络​"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalGrowthSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For every {Value1} {Mana} spent, add a |Fairy Flower| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を{Value1}つ使用するごとに、|妖精之花|を1枚手札に加える。",
+        "ko": "{Mana}를 {Value1}개 사용할 때마다 |요정의 꽃|을 한 장 손에 추가합니다.",
+        "zh-Hans": "每使用 {Value1} 个{Mana}，将一张|妖精之花|加入手中。",
+        "zh-Hant": "每使用 {Value1} 個{Mana}，將一張|妖精之花|加入手中。"
+      },
+      "authorText": {
+        "ja": "{Value1}点の{Mana}を使用するごとに、手札に|妖精之花|を1枚追加する。",
+        "ko": "{Mana}를 {Value1} 사용할 때마다 |요정의 꽃|을 한 장 손에 추가합니다.",
+        "zh-Hans": "每使用{Value1}点{Mana}点法力, 将一张|妖精之花|加入手中。",
+        "zh-Hant": "每使用{Value1}點{Mana}點法力, 將壹張|妖精之花|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterHeal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nEach enemy gains {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "恢復 {Value1} 點生命。\n所有敵人恢復 {Value2} 點生命。"
+      },
+      "authorText": {
+        "zh-Hant": "恢複 {Value1} 點生命。\n所有敵人恢複 {Value2} 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyTeaPartySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time a blue card is played, draw a card; each time a green card is played, gain <sprite=\"ManaSprite\" name=\"P\">. (Cumulative draws and mana gains cannot exceed {limitValue} time{limitValue:plural one='' other='s'}, {leftValue} left). Removed at the end of the turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每打出一张蓝色牌，抽一张牌；每打出一张绿色牌，获得 <sprite=\"ManaSprite\" name=\"P\">（抽牌数和获得法力数累计不超过 {limitValue} 次，剩余 {leftValue} 次）。回合结束时移除该效果。",
+        "zh-Hant": "每打出一張藍色牌，抽一張牌；每打出一張綠色牌，獲得 <sprite=\"ManaSprite\" name=\"P\">（抽牌數和獲得法力數累計不超過 {limitValue} 次，剩餘 {leftValue} 次）。回合結束時移除該效果。"
+      },
+      "authorText": {
+        "zh-Hans": "每打出一张蓝色牌，抽一张牌；每打出一张绿色牌，获得 <sprite=\"ManaSprite\" name=\"P\">，(抽牌数和获得法力数累计不超过 {limitValue} 次, 剩余 {leftValue} 次)，回合结束时移除该增益。",
+        "zh-Hant": "每打出壹張藍色牌，抽壹張牌；每打出壹張綠色牌，獲得 <sprite=\"ManaSprite\" name=\"P\">，(抽牌數和獲得法力數累計不超過 {limitValue} 次, 剩余 {leftValue} 次)，回合結束時移除該增益。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSymbioticRoot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses HP, if the damage source is an enemy, trigger their |Nature's Demise|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がライフを失うたび、ダメージ源が敵の場合、その敵の|自然消亡|を発動する。",
+        "ko": "{PlayerName}가 체력을 잃을 때마다, 피해 원인이 적이라면 그 적의 |자연의 종말|을 발동시킵니다.",
+        "zh-Hans": "{PlayerName}每次失去生命时，如果伤害来源是敌人，触发该敌人的|自然消亡|。",
+        "zh-Hant": "{PlayerName}每次失去生命時，如果傷害來源是敵人，觸發該敵人的|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}がライフを失うたび、ダメージ源が敵の場合、敵の|自然消亡|を発動する。",
+        "ko": "{PlayerName}가 적에게 피해를 받으면, 해당 적의 |자연의 종말|을 발동시킵니다.",
+        "zh-Hans": "{PlayerName} 每次失去生命时, 如果伤害来源于敌人，触发敌人的|自然消亡|。",
+        "zh-Hant": "{PlayerName}每次失去生命時，如果傷害來源於敵人，觸發敵人的|自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagramSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing a blue card, {PlayerName} gains |Temporary Firepower| and |Barrier|, lose 1 stack at the end of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青のカードを使用した後、{PlayerName}は|臨時火力|と|バリア|を得る。各ターン終了時に層数が1減少する。",
+        "zh-Hans": "打出蓝色牌后，{PlayerName}获得|暂得火力|和|护盾|，每回合结束时层数减一。",
+        "zh-Hant": "打出藍色牌後，{PlayerName}獲得|暫得火力|和|護盾|，每回合結束時層數減一。"
+      },
+      "authorText": {
+        "ja": "青いカードを使用後、{PlayerName}は|臨時火力|と|バリア|を得る。各ターン終了時に層数が1減少する。",
+        "zh-Hans": "打出蓝色牌后, {PlayerName}获得{TempFirepowerValue}层|暂得火力|和{ShieldValue}层|护盾|, 每回合结束减少一层.",
+        "zh-Hant": "打出藍色牌後, {PlayerName}獲得{TempFirepowerValue}層|暫得火力|和{ShieldValue}層|護盾|, 每回合結束減少壹層."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyWind",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all positive status from all enemies.\nEnd {PlayerName}'s turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵の全てのバフを解除する。\n{PlayerName}のターンを終了する。",
+        "ko": "모든 적에게 적용된 모든 긍정적 효과를 제거합니다.\n{PlayerName}의 턴을 종료합니다."
+      },
+      "authorText": {
+        "ja": "全ての敵から全てのバフ効果を除去する。\n{PlayerName}のターンを終了する。",
+        "ko": "모든 적에게 적용된 모든 긍정적 효과를 제거한다.\n{PlayerName}의 턴을 종료합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDreamCirno",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Magic Grenade| and {Value1} |Muggle Wand| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|마력 수류탄|과 |머글 완드|를 각각 {Value1}장 버린 카드 더미에 추가합니다."
+      },
+      "authorText": {
+        "ko": "|마력 수류탄|와 |머글 완드|를 각각 {Value1}장 버린 카드 더미에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyFeather",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nThis turn, whenever a green card is used, apply {Value2} |Nature's Demise| to a random enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n이번 턴 동안 녹색 카드를 사용할 때마다 무작위 적에게 |자연의 종말|을 {Value2} 줍니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合内，每打出一张绿色牌，对随机敌人施加 {Value2} 层|自然消亡|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n本回合內，每打出一張綠色牌，對隨機敵人施加 {Value2} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.\n이번 턴 동안 녹색 카드를 사용할 때마다 무작위 적에게 |자연의 종말|을 {Value2} 줍니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合内，每次使用绿色卡，对随机敌人施加 {Value2} 层|自然消亡|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n本回合內，每次使用綠色卡，對隨機敵人施加 {Value2} 層|自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyWind",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy Wind",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "妖精の風"
+      },
+      "authorText": {
+        "ja": "妖精之风"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterHailstorm",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hail Sign『Hailstorm』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "雹符『ヘイルストーム』"
+      },
+      "authorText": {
+        "ja": "雹符『氷雹暴風』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSymbioticRootSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses HP, if the damage source is an enemy, trigger their |Natural Decay|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每次失去生命时，如果伤害来源是敌人，触发敌人的|自然消亡|。",
+        "zh-Hant": "{PlayerName}每次失去生命時，如果傷害來源是敵人，觸發敵人的|自然消亡|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName} 每次失去生命时, 如果伤害来源于敌人，触发敌人的|自然消亡|。",
+        "zh-Hant": "{PlayerName} 每次失去生命時，如果傷害來源於敵人，觸發敵人的|自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSpringAndTheFairy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Barrier| and gain {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を{Value1}得て、ライフを{Value1}回復する。",
+        "zh-Hant": "{PlayerName}的回合結束時，獲得 {Value1} 點|護盾|並恢復 {Value1} 點生命。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を{Value1}とライフを{Value1}回復する。",
+        "zh-Hant": "{PlayerName}的回合結束時，獲得 {Value1} 點|護盾|並恢複 {Value1} 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagram",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower| and {Value2} |Barrier|.\nThis turn, whenever you play a Blue card, gain {Value1} |Temporary Firepower| and {Value2} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|臨時火力|を{Value1}、|バリア|を{Value2}得る。\nこのターン中、青いカードを使用するごとに、|臨時火力|を{Value1}、|バリア|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "|暫得火力|を{Value1}と|バリア|を{Value2}得る\nこのターン中、青いカードを使用するごとに、|暫得火力|を{Value1}と|バリア|を{Value2}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterForceOfNatureSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Voice of Nature",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自然の声"
+      },
+      "authorText": {
+        "ja": "自然之声"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterEntangledRoots",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Target cannot act for {Value1} turn{Value1:plural one='' other='s'}.\nAfter playing this card, |Exile| all {SelfName} from the hand, draw pile, and discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象を{Value1}ターン行動不能にする。\nカードを使用後、手札、山札、捨て札の全ての{SelfName}を|廃棄|する。"
+      },
+      "authorText": {
+        "ja": "対象を{Value1}ターン行動不能にする。\nカードを使用後、手札、山札、捨て札の全ての{SelfName}を|放逐|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMuggleWandSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, lose 3% of Max HP.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン終了時、ライフ最大値の3%分のライフを失う。",
+        "ko": "{OwnerName}의 턴 종료 시 최대 체력의 3%만큼 체력을 잃습니다.",
+        "zh-Hans": "{OwnerName}回合结束时，失去相当于生命上限3%的生命。",
+        "zh-Hant": "{OwnerName}回合結束時，失去相當於生命上限3%的生命。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン終了時、ライフ最大値の3%を失う。",
+        "ko": "{OwnerName}의 턴 종료 시 최대 체력의 3%를 잃습니다.",
+        "zh-Hans": "{OwnerName}回合结束时，失去生命上限3%点的生命。",
+        "zh-Hant": "{OwnerName}回合結束時，失去生命上限3%点的生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSymbioticRoot",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Symbiotic Roots",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "共栖根络",
+        "zh-Hant": "共棲根絡"
+      },
+      "authorText": {
+        "zh-Hans": "共栖根络​",
+        "zh-Hant": "共棲根絡​"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSuperIceKick",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cold Body『Super Spin Ice Kick』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "冷体『スーパースピンアイスキック』"
+      },
+      "authorText": {
+        "ja": "冷体『スーパー回転氷キック』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceSoulSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time a blue card is played, gain {blockValue} |Block|.\nEach time |Frost| is applied to an enemy, gain {shieldValue} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青いカードを使用するたび、|ブロック|を{blockValue}得る。\n敵に|霜凍|を付与するたび、|バリア|を{shieldValue}得る。",
+        "zh-Hans": "每当打出一张蓝色牌，获得 {blockValue} 点|格挡|。\n每当对敌人施加|霜冻|，获得 {shieldValue} 点|护盾|。",
+        "zh-Hant": "每當打出一張藍色牌，獲得 {blockValue} 點|格擋|。\n每當對敵人施加|霜凍|，獲得 {shieldValue} 點|護盾|。"
+      },
+      "authorText": {
+        "ja": "青いカードを使用するたび、|ブロック|を得る。\n敵に|霜凍|を付与するたび、|バリア|を得る。",
+        "zh-Hans": "每次使用蓝色牌, 获得 {blockValue} 点格挡。\n每次对敌人施加|霜冻|时，获得 {shieldValue} 点护盾。",
+        "zh-Hant": "每次使用藍色牌, 獲得 {blockValue} 點格擋。\n每次對敵人施加|霜凍|時，獲得 {shieldValue} 點護盾。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all positive status from all enemies.\nEnd {PlayerName}'s turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵の全てのバフを解除する。\n{PlayerName}のターンを終了する。",
+        "ko": "모든 적에게 적용된 모든 긍정적 효과를 제거합니다.\n{PlayerName}의 턴을 종료합니다."
+      },
+      "authorText": {
+        "ja": "全ての敵から全てのバフ効果を除去する。\n{PlayerName}のターンを終了する。",
+        "ko": "모든 적에게 적용된 모든 긍정적 효과를 제거한다.\n{PlayerName}의 턴을 종료합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceAndFlowers",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply |Frost| {Value1} time{Value1:plural one='' other='s'}.\nAdd {Value2} |Fairy Flower| to the hand. They |temporarily cost|{Mana}, have |Exile|, |Ethereal|, and |Accurate|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|霜凍|を{Value1}回付与する。\n|妖精之花|を{Value2}枚手札に加える。それらは|臨時コスト|が{Mana}になり、|廃棄|、|虚無|、|精密|を持つ。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|혹한|을 {Value1}회 줍니다.\n|일시적으로| 코스트가 {Mana}가 되고 |소멸|, |휘발성|, |명중|을 가진 |요정의 꽃|을 {Value2}장 손에 추가합니다.",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n施加 {Value1} 次|霜凍|。\n將 {Value2} 張|妖精之花|加入手中，它們|暫塑|為{Mana}，具有|放逐|、|虛無|、|精準|。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|霜凍|を{Value1}回付与する。\n|妖精之花|を{Value2}枚手札に加える。それらは|暫塑|で{Mana}となり、|放逐|、|虚無|、|精密|を持つ。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|혹한|을 {Value1}회 줍니다.\n비용이 일시적으로 {Mana}가 되고 |소멸|, |휘발성|, |명중|을 가진 |요정의 꽃|을 {Value2}장 손에 추가합니다.",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n施加 {Value1} 次|霜凍|。\n將 {Value2} 張|妖精之花|加入手中，它們|暫塑|爲{Mana}，具有|放逐|、|虛無|、|精准|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply |Frost| to ALL enemies.\nEnd {PlayerName}'s turn and begin a new turn. |Time Limit|{Value1}.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|霜凍|を付与する。\n{PlayerName}のターンを終了し、新しいターンを開始する。|時間制限|{Value1}。"
+      },
+      "authorText": {
+        "ja": "敵全体に|霜凍|を与える。\n{PlayerName}のターンを終了し、新しいターンを開始する。|時間制限|{Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostbiteSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, lose {StackDamage} HP.\nWhen damage taken from |Frostbite| reaches {damageCount} times, gain |Frozen| and reset counter.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}回合开始时，失去 {StackDamage} 点生命。\n因|冻伤|受到伤害达到 {damageCount} 次时，获得|冰封|并重置计数器。",
+        "zh-Hant": "{OwnerName}回合開始時，失去 {StackDamage} 點生命。\n因|凍傷|受到傷害達到 {damageCount} 次時，獲得|冰封|並重置計數器。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName} 回合开始时，失去 {StackDamage} 点生命。\n因为|冻伤|在回合开始受到伤害达到 {damageCount} 次时，{OwnerName}获得一层|冰封|，重置计数器。",
+        "zh-Hant": "{OwnerName} 回合開始時，失去 {StackDamage} 點生命。\n因爲|凍傷|在回合開始受到傷害達到 {damageCount} 次時，{OwnerName}獲得壹層|冰封|，重置計數器。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalPlague",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Nature's Demise| to the targeted enemy.\nApply {Value2} |Nature's Demise| to other enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象の敵に|自然消亡|{Value1}を与える。\nその他の敵に|自然消亡|{Value2}を与える。"
+      },
+      "authorText": {
+        "ja": "指定した敵に|自然消亡|を{Value1}層付与する。\nその他の敵に|自然消亡|を{Value2}層付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGuardianOfDaiyouseiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of each {PlayerName}'s turn, gain {TempCirnoRCharacterGuardianOfNatureSeValue} |Nature's Protection|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|自然庇護|{TempCirnoRCharacterGuardianOfNatureSeValue}を得る。",
+        "zh-Hans": "每次{PlayerName}回合结束时，获得{TempCirnoRCharacterGuardianOfNatureSeValue}层|自然庇护|。",
+        "zh-Hant": "每次{PlayerName}回合結束時，獲得{TempCirnoRCharacterGuardianOfNatureSeValue}層|自然庇護|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{TempCirnoRCharacterGuardianOfNatureSeValue}層の|自然庇護|を得る。",
+        "zh-Hans": "每次{PlayerName}回合结束时, 获得{TempCirnoRCharacterGuardianOfNatureSeValue}层|自然庇护|。",
+        "zh-Hant": "每次{PlayerName}回合結束時, 獲得{TempCirnoRCharacterGuardianOfNatureSeValue}層|自然庇護|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalFieldSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of each {PlayerName}'s turn, lose 1 stack, apply {Value1} |Nature's Demise| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、層数が1減少し、全ての敵に|自然消亡|{Value1}を与える。",
+        "zh-Hans": "每次{PlayerName}回合结束时，层数减一，对所有敌人施加 {Value1} 层|自然消亡|。",
+        "zh-Hant": "每次{PlayerName}回合結束時，層數減一，對所有敵人施加 {Value1} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、層数が1減少し、全ての敵に{Value1}層の|自然消亡|を付与する。",
+        "zh-Hans": "每次{PlayerName}回合结束时, 层数减一, 对所有敌人施加{Value1}层|自然消亡|",
+        "zh-Hant": "每次{PlayerName}回合結束時, 層數減壹, 對所有敵人施加{Value1}層|自然消亡|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterForceOfNatureSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Level}{Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Level}{Mana}を得る。",
+        "ko": "{PlayerName}의 턴 시작 시 {Level}{Mana}를 얻습니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Level}{Mana}。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Level}{Mana}。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Level}点の{Mana}を得る。",
+        "ko": "{PlayerName}의 턴 시작 시 {Mana}를 {Level} 얻습니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Level} 点{Mana}。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得 {Level} 點{Mana}。    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostflowSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, {PlayerName} gains {CirnoRCharacterFrostValue} |Frost Condensation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、{PlayerName}は|凝霜|{CirnoRCharacterFrostValue}を得る。",
+        "zh-Hans": "每回合开始时，{PlayerName}获得 {CirnoRCharacterFrostValue} 层|凝霜|。",
+        "zh-Hant": "每回合開始時，{PlayerName}獲得 {CirnoRCharacterFrostValue} 層|凝霜|。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、{PlayerName}は{CirnoRCharacterFrostValue}層の|凝霜|を得る。",
+        "zh-Hans": "每回合开始时, {PlayerName}获得{CirnoRCharacterFrostValue}层|凝霜|.",
+        "zh-Hant": "每回合開始時, {PlayerName}獲得{CirnoRCharacterFrostValue}層|凝霜|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalPlague",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Nature's Demise| to the targeted enemy.\nApply {Value2} |Nature's Demise| to other enemies.\nTrigger |Nature's Demise| once on each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象の敵に|自然消亡|{Value1}を与える。\nその他の敵に|自然消亡|{Value2}を与える。\n全ての敵の|自然消亡|を1回発動する。"
+      },
+      "authorText": {
+        "ja": "指定した敵に|自然消亡|を{Value1}層付与する。\nその他の敵に|自然消亡|を{Value2}層付与する。\n敵全体の|自然消亡|を1回発動する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDiamondBlizzard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Snow Sign『Diamond Blizzard』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "雪符『ダイアモンドブリザード』"
+      },
+      "authorText": {
+        "ja": "雪符『ダイヤモンドストーム』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGraze",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nGain {Value2} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失う。\n|グレイズ|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}失う。\n|閃避|を{Value2}層得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDaiyouseiBlessSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time {PlayerName} plays a green card, gain {TempFirepowerValue} |Temporary Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、|臨時火力|{TempFirepowerValue}を得る。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时，获得{TempFirepowerValue}点|暂得火力|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時，獲得{TempFirepowerValue}點|暫得火力|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、|臨時火力|を得る。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时, 获得{TempFirepowerValue}层|暂得火力|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時, 獲得{TempFirepowerValue}層|暫得火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterBloodShield",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value3} life, gain {Value4} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value3}失い、{Value4}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value3}失い、|バリア|を{Value4}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterBindIceIntoASword",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Talisman 『Bind Ice into a Sword』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『氷を束ねて剣に』",
+        "ko": "빙부『얼음을 검으로』"
+      },
+      "authorText": {
+        "ja": "冰符「氷束を剣に」",
+        "ko": "빙부 『얼음을 검으로』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterColdSprinkler",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Block『Cold Sprinkler』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷塊『コールドスプリンクラー』"
+      },
+      "authorText": {
+        "ja": "氷塊『冷凍散水器』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDaiyouseiBlessSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time {PlayerName} plays a green card, gain {TempFirepowerValue} |Temporary Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、|臨時火力|{TempFirepowerValue}を得る。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时，获得{TempFirepowerValue}点|暂得火力|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時，獲得{TempFirepowerValue}點|暫得火力|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、{TempFirepowerValue}層の|臨時火力|を得る。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时, 获得{TempFirepowerValue}层|暂得火力|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時, 獲得{TempFirepowerValue}層|暫得火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterTheGiftOfFogLake",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}, gain {Mana}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引き、{Mana}を得る。\n|オーバードラフト|{Value2}。",
+        "zh-Hans": "抽 {Value1} 张牌，获得 {Mana}。\n|透支| {Value2} 。",
+        "zh-Hant": "抽 {Value1} 張牌，獲得 {Mana}。\n|透支| {Value2} 。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引き、{Mana}を得る。",
+        "zh-Hans": "抽 {Value1} 张牌，获得 {Mana}。",
+        "zh-Hant": "抽 {Value1} 張牌，獲得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWalkingInTheRain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nThis turn, whenever you play a Green card, gain {Value2} Block.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\nこのターン中、緑のカードを使用するごとに、{Value2}ブロックを得る。"
+      },
+      "authorText": {
+        "ja": "{Block} 点の|ブロック|を得る。\nこのターン中、緑のカードを1枚使用するごとに、{Value2} 点の|ブロック|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWindGodBoostSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {GrazeLevel} |Graze|, lose 1 stack.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|グレイズ|{GrazeLevel}を得て、層数が1減少する。",
+        "zh-Hans": "{PlayerName}每回合结束时，获得{GrazeLevel}层|闪避|，层数减一。",
+        "zh-Hant": "{PlayerName}每回合結束時，獲得{GrazeLevel}層|閃避|，層數減一。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{GrazeLevel}層の|グレイズ|を得て、層数が1減少する。",
+        "zh-Hans": "{PlayerName}每回合结束时，获得{GrazeLevel}层数的|闪避|，层数减一。",
+        "zh-Hant": "{PlayerName}每回合結束時，獲得{GrazeLevel}層數的|閃避|，層數減壹。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMakeASnowman",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nGain {Value2} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|バリア|を{Shield}得る。\n|グレイズ|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "|バリア|を{Shield}得る。\n|閃避|を{Value2}層得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIcicleMachineGun",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Sign『Icicle Machine Gun』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『アイシクルマシンガン』"
+      },
+      "authorText": {
+        "ja": "氷符『氷柱機銃』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyFeatherSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time {PlayerName} plays a green card, apply {Value1} |Nature's Demise| to a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、ランダムな敵に|自然消亡|{Value1}を与える。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时，对随机敌人施加 {Value1} 层|自然消亡|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時，對隨機敵人施加 {Value1} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、ランダムな敵に|自然消亡|を付与する。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时, 对随机敌人施加 {Value1}层 |自然消亡|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時, 對隨機敵人施加 {Value1}層 |自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterThornyJungle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Value2} |Nature's Protection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻고 |자연의 수호|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻고 |자연의 수호|를 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterBravePressure",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} turn{Value1:plural one='' other='s'} of |Weak| and |Vulnerable|.\nApply {Value2} |Temporary Firepower Down| and {Value2} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|脱力|と|弱体|を{Value1}ターン付与する。\n|臨時火力ダウン|と|ロックオン|を{Value2}ずつ付与する。",
+        "ko": "|허약|과 |취약|을 {Value1}턴 줍니다.\n|일시 화력 저하|와 |록온|을 각각 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ja": "|虚弱|と|易傷|を{Value1}ターン付与する。\n|暫失火力|を{Value2}と|鎖定|を{Value2}層付与する。",
+        "ko": "모든 적에게 |허약|과 |취약|을 {Value1}턴 줍니다.\n모든 적에게 |일시 화력 저하|와 |록온|을 {Value2} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostEnergyBlessing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Gain {Value1} |Temporary Firepower|; or gain {Value2} |Temporary Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|チョイス|：|臨時火力|を{Value1}得る；または|臨時霊力|を{Value2}得る。",
+        "ko": "|선택|: |일시 화력|을 {Value1} 얻습니다; 또는 |일시 영력|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|選択|：{Value1}点の|暫得火力|を獲得するか、{Value2}点の|暫得霊力|を獲得するか。",
+        "ko": "|선택|: {Value1} 포인트의 |일시 화력| 획득 또는 {Value2} 포인트의 |일시 영력| 획득."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterElfFlowerFieldSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each {PlayerName}'s turn, gain {Mana}.\nAt the start of each {PlayerName}'s turn, add {TempCirnoRCharacterFairyFlowerValue} |Fairy Flower| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n{PlayerName}のターン開始時、|妖精之花|を{TempCirnoRCharacterFairyFlowerValue}枚手札に加える。",
+        "zh-Hans": "每次{PlayerName}回合开始时，获得{Mana}。\n每次{PlayerName}回合开始时，将{TempCirnoRCharacterFairyFlowerValue}张|妖精之花|加入手中。",
+        "zh-Hant": "每次{PlayerName}回合開始時，獲得{Mana}。\n每次{PlayerName}回合開始時，將{TempCirnoRCharacterFairyFlowerValue}張|妖精之花|加入手中。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n{PlayerName}のターン開始時、手札に{TempCirnoRCharacterFairyFlowerValue}枚の|妖精之花|を追加する。",
+        "zh-Hans": "每次{PlayerName}回合开始时, 获得{Mana}。\n每次{PlayerName}回合开始时, 将{TempCirnoRCharacterFairyFlowerValue}张|妖精之花|加入手中。",
+        "zh-Hant": "每次{PlayerName}回合開始時, 獲得{Mana}。\n每次{PlayerName}回合開始時, 將{TempCirnoRCharacterFairyFlowerValue}張|妖精之花|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterAFragranceWithinReach",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nFor each |Fairy Flower| played this combat, gain an additional {Value2} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\nこの戦闘中、|妖精之花|を使用した回数1回につき、{Value2}|ブロック|を追加で得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n이번 전투에서 |요정의 꽃|을 사용한 횟수 1회마다 |방어|를 {Value2} 추가로 얻습니다.",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n本場戰鬥每打出一張|妖精之花|，額外獲得 {Value2} 點|格擋|。"
+      },
+      "authorText": {
+        "ja": "{Block}点の|ブロック|を得る。\nこの戦闘中、|妖精之花|を1枚使用するごとに、{Value2}点の|ブロック|を追加で得る。",
+        "ko": "방어를 {Block} 얻습니다.\n이번 전투에서 사용한 |요정의 꽃| 1장마다 방어를 {Value2} 추가로 얻습니다.",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n本場戰鬥每打出一張|妖精之花|，額外獲得 {Value2} 點|格檔|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGuardianOfNatureSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time damage is taken from an enemy source, lose 1 stack, and apply {Value1} |Nature's Demise| to the damage source.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵からのダメージを受けるたび、層数が1減少し、ダメージ源に|自然消亡|{Value1}を与える。",
+        "zh-Hans": "每次受到敌人造成的伤害时，层数减一，并对伤害来源施加 {Value1} 层|自然消亡|。",
+        "zh-Hant": "每次受到敵人造成的傷害時，層數減一，並對傷害來源施加 {Value1} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "敵からのダメージを受けるたび、層数が1減少し、ダメージ源に|自然消亡|を付与する。",
+        "zh-Hans": "每次受到来源敌人的伤害时，层数减一，并对伤害来源施加{Value1}层|自然消亡|。",
+        "zh-Hant": "每次受到來源敵人的傷害時，層數減壹，並對傷害來源施加{Value1}層|自然消亡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyFlowerSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{SourceCardName} deals {additionalDamageValue} additional damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SourceCardName}が与えるダメージが{additionalDamageValue}増加する。",
+        "zh-Hans": "{SourceCardName}额外造成 {additionalDamageValue} 点伤害。",
+        "zh-Hant": "{SourceCardName}額外造成 {additionalDamageValue} 點傷害。"
+      },
+      "authorText": {
+        "ja": "{SourceCardName}が追加ダメージを与える。",
+        "zh-Hans": "{SourceCardName}额外造成{additionalDamageValue}点伤害。",
+        "zh-Hant": "{SourceCardName}額外造成{additionalDamageValue}點傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterAlert",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Value2} |Reflection|.\nIf any enemy intends to attack, gain an additional {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ブロック|を{Block}、|反射|を{Value2}得る。\n攻撃を予定している敵がいる場合、追加で|バリア|を{Shield}得る。",
+        "ko": "|방어|를 {Block} 얻고 |반사|를 {Value2} 얻습니다.\n적 중 공격 의도가 있는 대상이 있다면 |보호막|을 {Shield} 추가로 얻습니다.",
+        "zh-Hant": "獲得 {Block} 點|格擋|和 {Value2} 點|反射|。\n如果有敵人的意圖為攻擊，額外獲得 {Shield} 點|護盾|。"
+      },
+      "authorText": {
+        "ja": "|ブロック|を{Block}と|反射|を{Value2}得る。\n敵の意图が攻撃の場合、追加で|バリア|を{Shield}得る。",
+        "ko": "방어를 {Block} 얻고 |반사|를 {Value2} 얻습니다.\n적 중 공격 의도가 있는 대상이 있다면 |보호막|을 {Shield} 추가로 얻습니다.",
+        "zh-Hant": "獲得 {Block} 點|格擋|和 {Value2} 點|反射|。\n如果有敵人的意圖爲攻擊，額外獲得 {Shield} 點|護盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, gain {TempFirepowerNegativeValue} |Temporary Firepower Down|, then remove |Frost|.\nWhen |Frost| is applied again, take {BaseDamage} damage and apply |Frostbite|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、|臨時火力ダウン|{TempFirepowerNegativeValue}を得て、|霜凍|が解除される。\n再度|霜凍|を受けた時、{BaseDamage}ダメージを受け、|凍傷|を与えられる。",
+        "ko": "{OwnerName}의 턴 시작 시 |일시 화력 저하|를 {TempFirepowerNegativeValue} 얻고, |혹한|을 제거합니다.\n|혹한|이 다시 부여될 때 피해를 {BaseDamage} 받고 |동상|을 받습니다.",
+        "zh-Hans": "{OwnerName}回合开始时，获得{TempFirepowerNegativeValue}点|暂失火力|，移除|霜冻|。\n再次受到|霜冻|效果时受到{BaseDamage}点伤害并施加|冻伤|。",
+        "zh-Hant": "{OwnerName}回合開始時，獲得{TempFirepowerNegativeValue}點|暫失火力|，移除|霜凍|。\n再次受到|霜凍|效果時受到{BaseDamage}點傷害並施加|凍傷|。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン開始時、{TempFirepowerNegativeValue}点の|臨時火力ダウン|を得て、|霜凍|が解除される。\n再度|霜凍|効果を受けた時、{BaseDamage}点のダメージを受け、|凍傷|が付与される。",
+        "ko": "{OwnerName}의 턴 시작 시 |일시 화력 저하|를 {TempFirepowerNegativeValue} 얻고, |혹한|을 제거합니다.\n|혹한|이 다시 부여될 때 {BaseDamage} 피해를 받고 |동상|을 줍니다.",
+        "zh-Hans": "{OwnerName}回合开始时，获得{TempFirepowerNegativeValue}点|暂失火力|，移除|霜冻|。\n再次受到|霜冻|效果时受到{BaseDamage}点伤害并施加|冻伤|，",
+        "zh-Hant": "{OwnerName}回合開始時，獲得{TempFirepowerNegativeValue}點|暫失火力|，移除|霜凍|。\n再次受到|霜凍|效果時受到{BaseDamage}點傷害並施加|凍傷|，"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagramShieldSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {ShieldValue} |Barrier|, and {PlayerName} gains {LockedOnValue} |Lock On|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、{ShieldValue}|バリア|を得て、{PlayerName}は|ロックオン|{LockedOnValue}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{ShieldValue}点の|バリア|を得て、{PlayerName}に{LockedOnValue}層の|ロックオン|を追加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterOmnislash",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Illusion Sign『Super ⑨ Omnislash』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "幻符『超⑨武神覇斬』"
+      },
+      "authorText": {
+        "ja": "幻符『超⑨武神霸斬』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWither",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Nature's Demise| to all enemies.\n|For each <sprite=\"ManaSprite\" name=\"G\"> spent|: Apply {Value1} |Nature's Demise| to all enemies.\n|For each {Mana} spent|: Trigger |Nature's Demise| on all enemies once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|自然消亡|{Value1}を与える。\n|<sprite=\"ManaSprite\" name=\"G\">につき|：敵全体に|自然消亡|{Value1}を与える。\n|{Mana}につき|：敵全体の|自然消亡|を1回発動する。",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|自然消亡|。\n|每支付<sprite=\"ManaSprite\" name=\"G\">|：对所有敌人施加 {Value1} 层|自然消亡|。\n|每支付{Mana}|：触发所有敌人的|自然消亡|一次。",
+        "zh-Hant": "對所有敵人施加 {Value1} 層|自然消亡|。\n|每支付<sprite=\"ManaSprite\" name=\"G\">|：對所有敵人施加 {Value1} 層|自然消亡|。\n|每支付{Mana}|：觸發所有敵人的|自然消亡|一次。"
+      },
+      "authorText": {
+        "ja": "敵全体に|自然消亡|を{Value1}層付与する。\n|<sprite=\"ManaSprite\" name=\"G\">ごとに|：敵全体に|自然消亡|を{Value1}層付与する。\n|{Mana}ごとに|：敵全体の|自然消亡|を1回発動する。",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|自然消亡|。\n|每支付|<sprite=\"ManaSprite\" name=\"G\">：对所有敌人施加 {Value1} 层|自然消亡|。\n|每支付|{Mana}：触发所有敌人的|自然消亡|一次。",
+        "zh-Hant": "對所有敵人施加 {Value1} 層|自然消亡|。\n|每支付|<sprite=\"ManaSprite\" name=\"G\">：對所有敵人施加 {Value1} 層|自然消亡|。\n|每支付|{Mana}：觸發所有敵人的|自然消亡|一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagramShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Barrier| and {Value2} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を{Value1}、|ロックオン|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を{Value1}と|鎖定|を{Value2}層得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterCoolAfternoon",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|バリア|を{Shield}得る。",
+        "zh-Hans": "获得 {Shield} 点|护盾|。",
+        "zh-Hant": "獲得 {Shield} 點|護盾|。"
+      },
+      "authorText": {
+        "ja": "|バリア|を{Shield}層得る。",
+        "zh-Hans": "获得 {Shield} 层|护盾|。",
+        "zh-Hant": "獲得 {Shield} 層|護盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceTornado",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nAdd {Value2} |Freeze Beam| with |Exile| and |Ethereal| to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|廃棄|と|虚無|を持つ|氷霜射線|を{Value2}枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}点のダメージを与える。\n|放逐|と|虚無|を持つ|氷霜射線|を{Value2}枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterBloodShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Lose {Value1} life, gain {Value2} |Barrier|; or lose {Value3} life, gain {Value4} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|チョイス|：ライフを{Value1}失い、{Value2}|バリア|を得る；もしくはライフを{Value3}失い、{Value4}|バリア|を得る。",
+        "ko": "|선택|: 체력을 {Value1} 잃고 |보호막|을 {Value2} 얻습니다; 혹은 체력을 {Value3} 잃고 |보호막|을 {Value4} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|選択|：ライフを{Value1}失い、|バリア|を{Value2}得る；またはライフを{Value3}失い、|バリア|を{Value4}得る。",
+        "ko": "|선택|: 체력을 {Value1} 잃고 |보호막|을 {Value2} 얻습니다; 또는 체력을 {Value3} 잃고 |보호막|을 {Value4} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFriendMana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain{Mana}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n|オーバードラフト|を{Value2}。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|透支|を{Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMuggleWandSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, lose 3% of Max HP.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン終了時、ライフ最大値の3%分のライフを失う。",
+        "ko": "{OwnerName}의 턴 종료 시 최대 체력의 3%만큼 체력을 잃습니다.",
+        "zh-Hans": "{OwnerName}回合结束时，失去相当于生命上限3%的生命。",
+        "zh-Hant": "{OwnerName}回合結束時，失去相當於生命上限3%的生命。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン終了時、ライフ最大値の3%を失う。",
+        "ko": "{OwnerName}의 턴 종료 시 최대 체력의 3%를 잃습니다.",
+        "zh-Hans": "{OwnerName}回合结束时，失去生命上限3%点的生命。",
+        "zh-Hant": "{OwnerName}回合結束時，失去生命上限3%点的生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDreamCirno",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Add {Value1} |Magic Grenade| to the discard pile; or add {Value1} |Muggle Wand| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|チョイス|：|魔法手雷|を{Value1}枚捨て札に加える；もしくは|麻瓜魔杖|を{Value1}枚捨て札に加える。",
+        "ko": "|선택|: |마력 수류탄|을 {Value1}장 버린 카드 더미에 추가합니다; 혹은 |머글 완드|를 {Value1}장 버린 카드 더미에 추가합니다."
+      },
+      "authorText": {
+        "ja": "|選択|：|魔法手雷|を{Value1}枚捨て札に加える；または|麻瓜魔杖|を{Value1}枚捨て札に加える。",
+        "ko": "|선택|: |마력 수류탄|을 {Value1}장 버린 카드 더미에 추가합니다; 또는 |머글 완드|를 {Value1}장 버린 카드 더미에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWalkingInTheRainSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever you play a Green card, gain {Value1} Block.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、緑のカードを使用するたび、ブロックを{Value1}得る。",
+        "ko": "이번 턴 동안 녹색 카드를 사용할 때마다 방어를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "このターン中、緑のカードを1枚使用するごとに、{Value1}点の|ブロック|を得る。",
+        "ko": "이번 턴 동안 녹색 카드를 사용할 때마다 |방어|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGraze",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mist Body",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "霧化身軀"
+      },
+      "authorText": {
+        "ja": "霧化身躯"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostUpSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage dealt by |Frostbite| is increased by {Value1} time{Value1:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|凍傷|が与えるダメージが{Value1}倍増加する。"
+      },
+      "authorText": {
+        "ja": "|凍傷|によるダメージが{Value1}倍になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSpringAndTheFairySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Barrier| and recover {Value2} life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を{Value1}得て、ライフを{Value2}回復する。",
+        "zh-Hant": "{PlayerName}的回合結束時，獲得 {Value1} 點|護盾|並恢復 {Value2} 點生命。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{Value1}点の|バリア|を得て、{Value2}点のライフを回復する。",
+        "zh-Hant": "{PlayerName}的回合結束時，獲得 {Value1} 點|護盾|並恢複 {Value2} 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFriendDraw",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain{Mana}.\nRefill the hand to {Value1} card{Value1:plural one='' other='s'}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n手札が{Value1}枚になるまでカードを引く。\n|オーバードラフト|{Value2}。",
+        "ko": "{Mana}를 얻습니다.\n손의 총 카드 수가 {Value1}장이 될 때까지 카드를 뽑습니다.\n|가불| {Value2}.",
+        "zh-Hans": "获得{Mana}。\n将手牌补充至 {Value1} 张。\n|透支| {Value2}。",
+        "zh-Hant": "獲得{Mana}。\n將手牌補充至 {Value1} 張。\n|透支| {Value2}。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n手札を{Value1}枚まで補充する。\n|透支|を{Value2}。",
+        "ko": "{Mana}를 얻습니다.\n손패가 {Value1}장이 될 때까지 카드를 뽑습니다.\n|가불| {Value2}.",
+        "zh-Hans": "获得{Mana}。\n将手牌补充至 {Value1} 张。\n|透支| {Value2} 。",
+        "zh-Hant": "獲得{Mana}。\n將手牌補充至 {Value1} 張。\n|透支| {Value2} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostColumns",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and |Barrier|.\nIf any enemy intends to attack, apply {Value2} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}の|ブロック|と|バリア|を得る。\n攻撃を予定している敵がいる場合、敵全体に|臨時火力ダウン|を{Value2}付与する。",
+        "zh-Hant": "獲得 {Block} 點|格擋|和|護盾|。\n如果有敵人的意圖為攻擊，對所有敵人施加 {Value2} 點|暫失火力|。"
+      },
+      "authorText": {
+        "ja": "{Block}の|バリア|と|ブロック|を得る。\n敵の意图が攻撃の場合、敵全体に{Value2}の|暫失火力|を付与する。",
+        "zh-Hant": "獲得 {Block} 點|護盾|和|格擋|。\n如果有敵人的意圖爲攻擊，對所有敵人施加 {Value2} 點|暫失火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterUltimateBlizzard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"U\"> spent|: Gain {Shield} |Barrier|.\n|For each {Mana} spent|: Deal {Damage} damage to each enemy and apply |Frost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|<sprite=\"ManaSprite\" name=\"U\">ごとに|：|バリア|を{Shield}得る。\n|{Mana}ごとに|：敵全体に{Damage}ダメージを与え、|霜凍|を付与する。",
+        "zh-Hans": "|每支付<sprite=\"ManaSprite\" name=\"U\">|：获得 {Shield} 点|护盾|。\n|每支付{Mana}|：对所有敌人造成 {Damage} 点伤害并施加|霜冻|。",
+        "zh-Hant": "|每支付<sprite=\"ManaSprite\" name=\"U\">|：獲得 {Shield} 點|護盾|。\n|每支付{Mana}|：對所有敵人造成 {Damage} 點傷害並施加|霜凍|。"
+      },
+      "authorText": {
+        "ja": "|<sprite=\"ManaSprite\" name=\"U\">ごとに|：|バリア|を{Shield}層得る。\n|{Mana}ごとに|：敵全体に{Damage}ダメージを与え、|霜凍|を付与する。",
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"U\">：获得 {Shield} 层|护盾|。\n|每支付|{Mana}：对所有敌人造成 {Damage} 点伤害并施加|霜冻|。",
+        "zh-Hant": "|每支付|<sprite=\"ManaSprite\" name=\"U\">：獲得 {Shield} 層|護盾|。\n|每支付|{Mana}：對所有敵人造成 {Damage} 點傷害並施加|霜凍|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagramSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing a blue card, {PlayerName} gains {TempFirepowerValue} |Temporary Firepower| and {ShieldValue} |Barrier|, lose 1 stack at the end of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青のカードを使用した後、{PlayerName}は|臨時火力|{TempFirepowerValue}と|バリア|{ShieldValue}を得る。各ターン終了時に層数が1減少する。",
+        "zh-Hans": "打出蓝色牌后，{PlayerName}获得{TempFirepowerValue}点|暂得火力|和{ShieldValue}点|护盾|，每回合结束时层数减一。",
+        "zh-Hant": "打出藍色牌後，{PlayerName}獲得{TempFirepowerValue}點|暫得火力|和{ShieldValue}點|護盾|，每回合結束時層數減一。"
+      },
+      "authorText": {
+        "ja": "青いカードを使用後、{PlayerName}は{TempFirepowerValue}層の|臨時火力|と{ShieldValue}層の|バリア|を得る。各ターン終了時に層数が1減少する。",
+        "zh-Hans": "打出蓝色牌后, {PlayerName}获得{TempFirepowerValue}层|暂得火力|和{ShieldValue}层|护盾|, 每回合结束减少一层.",
+        "zh-Hant": "打出藍色牌後, {PlayerName}獲得{TempFirepowerValue}層|暫得火力|和{ShieldValue}層|護盾|, 每回合結束減少壹層."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyTeaParty",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, for each blue card played, draw {Value1} card{Value1:plural one='' other='s'}; for each green card played, gain{Mana}.\nThe total number of draws and mana gain cannot exceed {Value2}.\nAfter playing this card, |Exile| all {SelfName} from the hand, draw pile, and discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、青のカードを使用するごとに、カードを{Value1}枚引く。緑のカードを使用するごとに、{Mana}を得る。\nカードを引く枚数とマナを得る回数は、合計で{Value2}回まで。\nこのカードの使用後、手札、山札、捨て札にある全ての{SelfName}を|廃棄|する。",
+        "ko": "이번 턴 동안 청색 카드를 사용할 때마다 카드를 {Value1}장 뽑고, 녹색 카드를 사용할 때마다 {Mana}를 얻습니다.\n카드 뽑기와 마나 획득의 총합은 최대 {Value2}번입니다.\n사용 후 손, 뽑을 카드 더미, 버린 카드 더미의 모든 {SelfName}를 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "このターン中、青いカードを使用するごとに、カードを{Value1}枚引く；緑色のカードを使用するごとに、{Mana}を得る。\n引く枚数と得るマナは合計{Value2}回まで。\nカードを使用後、手札、山札、捨て札の全ての{SelfName}を|放逐|する。",
+        "ko": "이번 턴 동안 청색 카드를 사용할 때마다 카드를 {Value1}장 뽑고, 녹색 카드를 사용할 때마다 {Mana}를 얻습니다.\n카드 뽑기와 마나 획득의 총합은 최대 {Value2}입니다.\n사용 후 손, 뽑을 카드 더미, 버린 카드 더미의 모든 {SelfName}를 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterEncounterRain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Frozen Rain| and {Value2} |Frostflow|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|凍雨|{Value1}と|氷脈|{Value2}を得る。",
+        "ko": "|얼어붙은 비|를 {Value1}, |혹한의 흐름|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 层|冻雨|和 {Value2} 层|冰脉|。",
+        "zh-Hant": "獲得 {Value1} 層|凍雨|和 {Value2} 層|冰脈|。"
+      },
+      "authorText": {
+        "ja": "|氷脈|を{Value1}層得る。\n|凍雨|を{Value2}層得る。",
+        "ko": "|혹한의 흐름|을 {Value1} 얻습니다.\n|얼어붙은 비|를 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 层|冰脉| 和 {Value2} 层|冻雨|。",
+        "zh-Hant": "獲得 {Value1} 層|冰脈| 和 {Value2} 層|凍雨|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSummerCoolness",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "恢復 {Value1} 點生命。"
+      },
+      "authorText": {
+        "zh-Hant": "恢複 {Value1} 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostEtchingImprintSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing a blue card, apply |Frost| {Value1} time{Value1:plural one='' other='s'} to a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青のカードを使用した後、ランダムな敵に|霜凍|を{Value1}回与える。",
+        "zh-Hans": "打出蓝色牌后，对随机敌人施加 {Value1} 次|霜冻|。",
+        "zh-Hant": "打出藍色牌後，對隨機敵人施加 {Value1} 次|霜凍|。"
+      },
+      "authorText": {
+        "ja": "青いカードを使用後、ランダムな敵に|霜凍|を{Value1}回付与する。",
+        "zh-Hans": "打出蓝色牌后, 对随机敌人施加|霜冻| {Value1} 次.",
+        "zh-Hant": "打出藍色牌後, 對隨機敵人施加|霜凍| {Value1} 次."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMagicGrenadeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, 30% chance to cannot act. Then, remove this effect.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、30%の確率で行動できなくなる。その後、この効果は取り除かれる。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン開始時、30%の確率で行動不能になる。その後、この効果は取り除かれる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGuardianOfDaiyouseiSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of each {PlayerName}'s turn, gain {TempCirnoRCharacterGuardianOfNatureSeValue} |Nature's Protection|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|自然庇護|{TempCirnoRCharacterGuardianOfNatureSeValue}を得る。",
+        "zh-Hans": "每次{PlayerName}回合结束时，获得{TempCirnoRCharacterGuardianOfNatureSeValue}层|自然庇护|。",
+        "zh-Hant": "每次{PlayerName}回合結束時，獲得{TempCirnoRCharacterGuardianOfNatureSeValue}層|自然庇護|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|自然庇護|を得る。",
+        "zh-Hans": "每次{PlayerName}回合结束时, 获得{TempCirnoRCharacterGuardianOfNatureSeValue}层|自然庇护|。",
+        "zh-Hant": "每次{PlayerName}回合結束時, 獲得{TempCirnoRCharacterGuardianOfNatureSeValue}層|自然庇護|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterCirnoDoNotGetSick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all negative status from {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 모든 부정적 효과를 제거합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 모든 약화 효과를 제거합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMinusK",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nGain {Value2} |Frost Armor| and {Value3} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失う。\n|フロストアーマー|を{Value2}、|反射|を{Value3}得る。",
+        "ko": "체력을 {Value1} 잃습니다.\n|얼음 갑옷|을 {Value2} 얻고 |반사|를 {Value3} 얻습니다."
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}失う。\n|寒冰甲|を{Value2}層と|反射|を{Value3}得る。",
+        "ko": "체력을 {Value1} 잃습니다.\n|얼음 갑옷|을 {Value2} 얻습니다.\n|반사|를 {Value3} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterMagicGrenade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply |Magic Aftermath|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|魔法余波|を与える。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|魔法余波|を付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterColdSprinkler",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply |Frost| to each enemy.\nApply {Value1} turn{Value1:plural one='' other='s'} of |Weak| and |Vulnerable|.\nApply {Value2} |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|霜凍|を付与する。\n|脱力|と|弱体|を{Value1}ターン付与する。\n|臨時火力ダウン|を{Value2}付与する。"
+      },
+      "authorText": {
+        "ja": "敵全体に|霜凍|を付与する。\n|虚弱|と|易傷|を{Value1}ターン付与する。\n|暫失火力|を{Value2}付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} gains {Value1} stack of |Daiyousei's Blessing|.\nAdd {Value2} copies of |Fairy Flower| to your hand, |Temporarily Shaped| to cost <sprite=\"ManaSprite\" name=\"0\">. Attacks from these cards have |Precise|.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は|大妖精の祝福|を{Value1}層得る。\n|妖精之花|を{Value2}枚、|臨時コスト|で<sprite=\"ManaSprite\" name=\"0\">にして手札に加える。これらのカードの攻撃は|精密|を持つ。",
+        "ko": "{PlayerName}가 |대요정의 가호|를 {Value1} 얻습니다.\n|요정의 꽃|을 {Value2}장 손에 추가하고, |일시적으로| 코스트를 <sprite=\"ManaSprite\" name=\"0\">로 만듭니다. 이 카드들의 공격은 |명중|을 가집니다.",
+        "zh-Hans": "{PlayerName}获得 {Value1} 点|大妖精的祝福|。\n将 {Value2} 张|妖精之花|加入手中，并|暂塑|为<sprite=\"ManaSprite\" name=\"0\">。这些牌的攻击具有|精准|。",
+        "zh-Hant": "{PlayerName}獲得 {Value1} 點|大妖精的祝福|。\n將 {Value2} 張|妖精之花|加入手中，並|暫塑|為<sprite=\"ManaSprite\" name=\"0\">。這些牌的攻擊具有|精準|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}は|大妖精の祝福|を{Value1}得る。\n|妖精の花|を{Value2}枚手札に加える。それらは|臨時コスト|を<sprite=\"ManaSprite\" name=\"0\">となり、これらのカードの攻撃は|精密|を持つ。",
+        "ko": "{PlayerName}가 |대요정의 가호|를 {Value1} 얻습니다.\n|요정의 꽃|을 {Value2}장 손에 추가합니다. 이 카드들은 비용이 일시적으로 <sprite=\"ManaSprite\" name=\"0\">가 되며, |명중|을 얻습니다.",
+        "zh-Hans": "{PlayerName}获得{Value1}点|大妖精的祝福|。\n将{Value2}张|妖精之花|暂塑为<sprite=\"ManaSprite\" name=\"0\">加入手中，这些牌的攻击具有|精准|。",
+        "zh-Hant": "{PlayerName}獲得{Value1}點|大妖精的祝福|。\n將{Value2}張|妖精之花|暫塑為<sprite=\"ManaSprite\" name=\"0\">加入手中，這些牌的攻擊具有|精準|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFreezeBloodIntoIceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of own turn, lose {loseHpValue} life, gain {firepowerValue} |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自身のターン開始時、ライフを{loseHpValue}失い、|火力|を{firepowerValue}得る。",
+        "zh-Hans": "自己的回合开始时，失去 {loseHpValue} 点生命，获得 {firepowerValue} 点|火力|。",
+        "zh-Hant": "自己的回合開始時，失去 {loseHpValue} 點生命，獲得 {firepowerValue} 點|火力|。"
+      },
+      "authorText": {
+        "ja": "自身のターン開始時、{loseHpValue}点のライフを失い、{firepowerValue}点の|火力|を得る。",
+        "zh-Hans": "每次自己回合开始时, 失去 {loseHpValue} 点生命, 获得 {firepowerValue} 点火力。",
+        "zh-Hant": "每次自己回合開始時, 失去 {loseHpValue} 點生命, 獲得 {firepowerValue} 點火力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterColdDivinity",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Freeze Sign『Frozen Divinity』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "凍符『コールドディヴィニティ』"
+      },
+      "authorText": {
+        "ja": "凍符『冷凍之神』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostCondensationSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time damage is dealt to an enemy, lose 1 stack and apply |Frost| to the target enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵にダメージを与えるたび、層数が1減少し、対象の敵に|霜凍|を与える。",
+        "zh-Hans": "每次对敌人造成伤害时，层数减一，并对目标敌人施加|霜冻|。",
+        "zh-Hant": "每次對敵人造成傷害時，層數減一，並對目標敵人施加|霜凍|。"
+      },
+      "authorText": {
+        "ja": "敵にダメージを与えるたび、層数が1減少し、対象の敵に|霜凍|を付与する。",
+        "zh-Hans": "每次对敌人造成伤害时, 层数减一, 对目标敌人施加|霜冻|",
+        "zh-Hant": "每次對敵人造成傷害時, 層數減壹, 對目標敵人施加|霜凍|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceSoulSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time a blue card is played, gain {blockValue} |Block|.\nEach time |Frost| is applied to an enemy, gain {shieldValue} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青いカードを使用するたび、|ブロック|を{blockValue}得る。\n敵に|霜凍|を付与するたび、|バリア|を{shieldValue}得る。",
+        "zh-Hans": "每当打出一张蓝色牌，获得 {blockValue} 点|格挡|。\n每当对敌人施加|霜冻|，获得 {shieldValue} 点|护盾|。",
+        "zh-Hant": "每當打出一張藍色牌，獲得 {blockValue} 點|格擋|。\n每當對敵人施加|霜凍|，獲得 {shieldValue} 點|護盾|。"
+      },
+      "authorText": {
+        "ja": "青いカードを使用するたび、{blockValue}点の|ブロック|を得る。\n敵に|霜凍|を付与するたび、{shieldValue}点の|バリア|を得る。",
+        "zh-Hans": "每次使用蓝色牌, 获得 {blockValue} 点格挡。\n每次对敌人施加|霜冻|时，获得 {shieldValue} 点护盾。",
+        "zh-Hant": "每次使用藍色牌, 獲得 {blockValue} 點格擋。\n每次對敵人施加|霜凍|時，獲得 {shieldValue} 點護盾。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, gain |Temporary Firepower Down|, then remove |Frost|.\nWhen |Frost| is applied again, take damage and apply |Frostbite|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、|臨時火力ダウン|を得て、|霜凍|が解除される。\n再度|霜凍|を受けた時、ダメージを受け、|凍傷|を与えられる。",
+        "ko": "{OwnerName}의 턴 시작 시 |일시 화력 저하|를 얻고, |혹한|을 제거합니다.\n|혹한|이 다시 부여될 때 피해를 받고 |동상|을 받습니다.",
+        "zh-Hans": "{OwnerName}回合开始时，获得|暂失火力|，移除|霜冻|。\n再次受到|霜冻|效果时受到伤害并施加|冻伤|。",
+        "zh-Hant": "{OwnerName}回合開始時，獲得|暫失火力|，移除|霜凍|。\n再次受到|霜凍|效果時受到傷害並施加|凍傷|。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン開始時、|臨時火力ダウン|を得て、|霜凍|が解除される。\n再度|霜凍|効果を受けた時、ダメージを受け、|凍傷|が付与される。",
+        "ko": "{OwnerName}의 턴 시작 시 |일시 화력 저하|를 얻고, |혹한|을 제거합니다.\n|혹한|이 다시 부여될 때 피해를 받고 |동상|을 줍니다.",
+        "zh-Hans": "{OwnerName}回合开始时，获得{TempFirepowerNegativeValue}点|暂失火力|，移除|霜冻|。\n再次受到|霜冻|效果时受到{BaseDamage}点伤害并施加|冻伤|，",
+        "zh-Hant": "{OwnerName}回合開始時，獲得{TempFirepowerNegativeValue}點|暫失火力|，移除|霜凍|。\n再次受到|霜凍|效果時受到{BaseDamage}點傷害並施加|凍傷|，"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSummerCoolness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "恢復 {Value1} 點生命。"
+      },
+      "authorText": {
+        "zh-Hant": "恢複 {Value1} 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDreamCirno",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Muggle Wand| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|머글 완드|를 {Value1}장 버린 카드 더미에 추가합니다."
+      },
+      "authorText": {
+        "ko": "|머글 완드|을 {Value1}장 버린 카드 더미에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostEnergyBlessing",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|臨時火力|を{Value1}得る。",
+        "zh-Hans": "获得 {Value1} 点|暂得火力|。",
+        "zh-Hant": "獲得 {Value1} 點|暫得火力|。"
+      },
+      "authorText": {
+        "ja": "|暫得火力|を{Value1}得る。",
+        "zh-Hans": "获得 {Value1} 点|暂得火力|。。",
+        "zh-Hant": "獲得 {Value1} 點|暫得火力|。。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalOutbreak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} stack of |Nature's Demise| to all enemies.\nDouble the stack count of |Nature's Demise| on all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に|自然消亡|{Value1}を与える。\n全ての敵の|自然消亡|の値を2倍にする。",
+        "ko": "모든 적에게 |자연의 종말|을 {Value1} 줍니다.\n모든 적의 |자연의 종말|을 두 배로 늘립니다."
+      },
+      "authorText": {
+        "ja": "全ての敵に{Value1}層の|自然消亡|を付与する。\n全ての敵の|自然消亡|の層数を2倍にする。",
+        "ko": "모든 적에게 |자연의 종말|을 {Value1} 줍니다.\n모든 적의 |자연의 종말| 중첩을 두 배로 만듭니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterInstantFreezeRay",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply |Frost|.\nDeal {Value1} additional damage for each stack of |Frostbite|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|霜凍|を与える。\n|凍傷|1層ごとに、追加で{Value1}ダメージを与える。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加|霜冻|。\n每有一层|冻伤|，额外造成 {Value1} 点伤害。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n施加|霜凍|。\n每有一層|凍傷|，額外造成 {Value1} 點傷害。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|霜凍|を付与する。\n|凍傷|1点ごとに、追加で{Value1}ダメージを与える。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加|霜冻|。\n每有一点|冻伤|，额外造成 {Value1} 点伤害。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n施加|霜凍|。\n每有一點|凍傷|，額外造成 {Value1} 點傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalize",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} card{Value1:plural one='' other='s'} from the hand. For each card exiled this way, draw {Value2} card{Value2:plural one='' other='s'} and gain{Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札から最大{Value1}枚のカードを|廃棄|し、廃棄した枚数ごとに、カードを{Value2}枚引き{Mana}を得る。",
+        "ko": "손에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n이 방법으로 소멸한 카드 1장마다 카드를 {Value2}장 뽑고 {Mana}를 얻습니다.",
+        "zh-Hans": "选择至多 {Value1} 张手牌|放逐|，每放逐一张牌，抽 {Value2} 张牌并获得{Mana}。",
+        "zh-Hant": "選擇至多 {Value1} 張手牌|放逐|，每放逐一張牌，抽 {Value2} 張牌並獲得{Mana}。"
+      },
+      "authorText": {
+        "ja": "手札から最大{Value1}枚のカードを|放逐|し、|放逐|した枚数ごとに、カードを{Value2}枚引き{Mana}を得る。",
+        "ko": "손에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n이 방법으로 |소멸|한 카드 1장마다 카드를 {Value2}장 뽑고 {Mana}를 얻습니다.",
+        "zh-Hans": "选择至多 {Value1} 张手牌|放逐|，每|放逐|一张牌，抽 {Value2} 张牌并获得{Mana}。",
+        "zh-Hant": "選擇至多 {Value1} 張手牌|放逐|，每|放逐|一張牌，抽 {Value2} 張牌並獲得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterForceOfNatureSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Level}{Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Level}{Mana}を得る。",
+        "ko": "{PlayerName}의 턴 시작 시 {Level}{Mana}를 얻습니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Level}{Mana}。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Level}{Mana}。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Level}点の{Mana}を得る。",
+        "ko": "{PlayerName}의 턴 시작 시 {Mana}를 {Level} 얻습니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Level} 点{Mana}。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得 {Level} 點{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterCoolSunflower",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Fairy Flower| to the hand.\nAdd {Value1} |Fairy Flower| that |temporarily cost|{Mana} to the draw pile.\nDraw {Value2} card{Value2:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|妖精之花|を{Value1}枚手札に加える。\n|臨時コスト|が{Mana}の|妖精之花|を{Value1}枚山札に加える。\nカードを{Value2}枚引く。",
+        "ko": "|요정의 꽃|을 {Value1}장 손에 추가합니다.\n|일시적으로| 코스트가 {Mana}인 |요정의 꽃|을 {Value1}장 뽑을 카드 더미에 추가합니다.\n카드를 {Value2}장 뽑습니다.",
+        "zh-Hans": "将 {Value1} 张|妖精之花|加入手中。\n将 {Value1} 张|妖精之花|加入抽牌堆，它|暂塑|为{Mana}。\n抽 {Value2} 张牌。",
+        "zh-Hant": "將 {Value1} 張|妖精之花|加入手中。\n將 {Value1} 張|妖精之花|加入抽牌堆，它|暫塑|為{Mana}。\n抽 {Value2} 張牌。"
+      },
+      "authorText": {
+        "ja": "|妖精之花|を{Value1}枚手札に加える。\n|妖精之花|を{Value1}枚|暫塑|で{Mana}にして山札に加える。\nカードを{Value2}枚引く。",
+        "ko": "|요정의 꽃|을 {Value1}장 손에 추가합니다.\n비용이 일시적으로 {Mana}인 |요정의 꽃|을 {Value1}장 뽑을 카드 더미에 추가합니다.\n카드를 {Value2}장 뽑습니다.",
+        "zh-Hans": "将 {Value1} 张|妖精之花|加入手中。\n将 {Value1} 张|妖精之花|暂塑为{Mana}并加入抽牌堆。\n抽 {Value2} 张牌。",
+        "zh-Hant": "將 {Value1} 張|妖精之花|加入手中。\n將 {Value1} 張|妖精之花|暫塑爲{Mana}並加入抽牌堆。\n抽 {Value2} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Provide {Mana} base mana. Add |Brave of Ice - Cirno|'s signature cards to the card pool.\nAt the start of combat, {PlayerName} gains {Value1} |Daiyousei's Blessing| and {Value1} |Natural Growth|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|氷の勇者-チルノ|専用のカードが出現するようになる。\n戦闘開始時、{PlayerName}は|大妖精の祝福|{Value1}と|自然生長|{Value1}を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |얼음의 용사 치르노|의 전용 카드가 카드 풀에 추가됩니다.\n전투 시작 시 {PlayerName}가 |대요정의 가호|를 {Value1} 얻고 |자연 성장|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Mana}を提供する。|氷の勇者-チルノ|専用カードをカードプールに加える。\n戦闘開始時、{PlayerName}は|大妖精の祝福|を{Value1}と|自然成長|を{Value1}得る。",
+        "ko": "기본 마나를 {Mana} 제공합니다. |얼음의 용사 치르노|의 전용 카드를 카드 풀에 추가합니다.\n전투 시작 시 {PlayerName}가 |대요정의 가호|를 {Value1} 얻고 |자연 성장|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterOmnislash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For each attack card played this turn, {SelfName} costs{Mana} less.\nGain {Value1} |Graze|.\nDeal {Damage} damage to each enemy {Value2} time{Value2:plural one='' other='s'}.\nGain {Value3} |Temporary Firepower| each time damage is dealt.\nGain 1 |Firepower| for every {Value4} damage instance dealt.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、攻撃カードを使用するごとに、{SelfName}のコストが{Mana}減少する。\n|グレイズ|を{Value1}得る。\n敵全体に{Damage}ダメージを{Value2}回与える。\nダメージを与えるごとに、|臨時火力|を{Value3}得る。\n{Value4}回ダメージを与えるごとに、|火力|を1得る。",
+        "ko": "이번 턴 동안 공격 카드를 1장 사용할 때마다 {SelfName}의 비용이 {Mana} 감소합니다.\n|그레이즈|를 {Value1} 얻습니다.\n모든 적에게 피해를 {Damage}씩 {Value2}번 줍니다.\n피해를 줄 때마다 |일시 화력|을 {Value3} 얻습니다.\n피해를 {Value4}회 줄 때마다 |화력|을 1 얻습니다."
+      },
+      "authorText": {
+        "ja": "このターン中、攻撃カードを使用するごとに、{SelfName}のコストが{Mana}減少する。\n|閃避|を{Value1}層得る。\n敵全体に{Damage}ダメージを{Value2}回与える。\nダメージを与えるごとに、|暫得火力|を{Value3}得る。\n{Value4}回ダメージを与えるごとに、|火力|を1得る。",
+        "ko": "이번 턴 동안 공격 카드를 1장 사용할 때마다 {SelfName}의 비용이 {Mana} 감소합니다.\n|그레이즈|를 {Value1} 얻습니다.\n모든 적에게 피해를 {Damage}씩 {Value2}번 줍니다.\n피해를 줄 때마다 |일시 화력|을 {Value3} 얻습니다.\n피해를 {Value4}회 줄 때마다  |화력|을 1 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterThornyJungle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Thorny Jungle",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "荊棘叢林"
+      },
+      "authorText": {
+        "ja": "荆棘丛林"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterCoaching",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|オーバードラフト|を{Value2}。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|透支|を{Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterPerfectFreeze",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Freeze Sign『Perfect Freeze』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "凍符『パーフェクトフリーズ』"
+      },
+      "authorText": {
+        "ja": "凍符『完美凍結』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFreezeAtmosphere",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower|.\nEach enemy gains {Value2} |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|臨時火力|を{Value1}得る。\n敵全体に|臨時火力ダウン|を{Value2}付与する。"
+      },
+      "authorText": {
+        "ja": "|暫得火力|を{Value1}得る。\n敵全体に|暫失火力|を{Value2}付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterPerfectGlacialist",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Sign『Perfect Glacialist』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『パーフェクトグレイシャリスト』"
+      },
+      "authorText": {
+        "ja": "氷符『完美氷河学者』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFuryFairy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply {Value1} |Nature's Demise|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|自然消亡|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|自然消亡|を{Value1}層付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterGreatCrusher",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Block『Great Ice Crusher』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷塊『グレートクラッシャー』"
+      },
+      "authorText": {
+        "ja": "氷塊『巨氷破碎』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyFeatherSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time {PlayerName} plays a green card, apply {Value1} |Nature's Demise| to a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、ランダムな敵に|自然消亡|{Value1}を与える。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时，对随机敌人施加 {Value1} 层|自然消亡|。",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時，對隨機敵人施加 {Value1} 層|自然消亡|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が緑のカードを使用するたび、ランダムな敵に{Value1}層の|自然消亡|を付与する。",
+        "zh-Hans": "每次{PlayerName}打出绿色牌时, 对随机敌人施加 {Value1}层 |自然消亡|",
+        "zh-Hant": "每次{PlayerName}打出綠色牌時, 對隨機敵人施加 {Value1}層 |自然消亡|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFreezeBloodIntoIce",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nAt the start of {PlayerName}'s turn, lose {Value1} life, Gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火力|{Value1}を得る。\n{PlayerName}のターン開始時、ライフを{Value1}失い、|火力|{Value1}を得る。",
+        "zh-Hant": "獲得 {Value1} 點|火力|。\n{PlayerName}的回合開始時，失去 {Value1} 點生命，獲得 {Value1} 點|火力|。"
+      },
+      "authorText": {
+        "ja": "|火力|を{Value1}得る。\n{PlayerName}のターン開始時、ライフを{Value1}失う, |火力|を{Value1}得る。",
+        "zh-Hant": "獲得 {Value1} 點|火力|。\n{PlayerName}的回合開始時，失去 {Value1} 點生命, 獲得 {Value1} 點|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFriendDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain{Mana}.\nRefill the hand to {Value1} card{Value1:plural one='' other='s'}.\n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n手札が{Value1}枚になるまでカードを引く。\n|オーバードラフト|{Value2}。",
+        "ko": "{Mana}를 얻습니다.\n손의 총 카드 수가 {Value1}장이 될 때까지 카드를 뽑습니다.\n|가불| {Value2}.",
+        "zh-Hans": "获得{Mana}。\n将手牌补充至 {Value1} 张。\n|透支| {Value2}。",
+        "zh-Hant": "獲得{Mana}。\n將手牌補充至 {Value1} 張。\n|透支| {Value2}。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n手札を{Value1}枚まで補充する。\n|透支|を{Value2}。",
+        "ko": "{Mana}를 얻습니다.\n손패가 {Value1}장이 될 때까지 카드를 뽑습니다.\n|가불| {Value2}.",
+        "zh-Hans": "获得{Mana}。\n将手牌补充至 {Value1} 张。\n|透支| {Value2} 。",
+        "zh-Hant": "獲得{Mana}。\n將手牌補充至 {Value1} 張。\n|透支| {Value2} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostEnergyBlessing",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Temporary Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|일시 영력|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|일시 영력|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceSoul",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a blue card is used, gain {Value1} |Block|.\nWhenever |Frost| is applied to an enemy, gain {Value2} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青のカードを使用するごとに、{Value1}|ブロック|を得る。\n敵に|霜凍|を与えるごとに、{Value2}|バリア|を得る。",
+        "ko": "청색 카드를 사용할 때마다 |방어|를 {Value1} 얻습니다.\n적에게 |혹한|이 적용될 때마다 |보호막|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "青いカードを使用するごとに、|ブロック|を{Value1}得る。\n敵に|霜凍|を付与するごとに、|バリア|を{Value2}得る。",
+        "ko": "청색 카드를 사용할 때마다 방어를 {Value1} 얻습니다.\n적에게 |혹한|이 적용될 때마다 |보호막|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterExhibitA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Provide {Mana} base mana. Add |Brave of Ice - Cirno|'s signature cards to the card pool.\nAt the start of the first turn each combat, gain {Value1} |Extreme Frost|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|氷の勇者-チルノ|専用のカードが出現するようになる。\n各戦闘の最初のターン開始時、|極度霜寒|{Value1}を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |얼음의 용사 치르노|의 전용 카드가 카드 풀에 추가됩니다.\n각 전투의 첫 턴 시작 시 |극한의 혹한|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Mana}を提供する。|氷の勇者-チルノ|専用カードをカードプールに加える。\n各戦闘の最初のターン開始時、|極度の霜寒|を{Value1}得る。",
+        "ko": "기본 마나를 {Mana} 제공합니다. |얼음의 용사 치르노|의 전용 카드를 카드 풀에 추가합니다.\n전투 시작 시 |극한의 혹한|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterUltimateBlizzard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Sign『Ultimate Blizzard』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『アルティメットブリザード』"
+      },
+      "authorText": {
+        "ja": "氷符『究極风暴』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterSwordFreezer",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ice Sign『Sword Freezer』",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "氷符『ソードフリーザー』"
+      },
+      "authorText": {
+        "ja": "氷符『劍式製氷器』"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterBindIceIntoASword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Firepower| increases {SelfName}'s damage {Value1} time{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n{SelfName}は|火力|の効果が{Value1}倍になる。",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}에 한해 |화력|의 효과가 {Value1}배로 적용됩니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|火力|から受ける効果{Value1}倍。",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}에 한해 |화력|의 효과가 {Value1} 배로 적용됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFireworksFestival",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of {Value1} random defense card{Value1:plural one='' other='s'} to add to the hand. It |temporarily costs|{Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚のランダムな防御カードから1枚を選び、手札に加える。\n選んだカードの|臨時コスト|を{Mana}にする。",
+        "ko": "무작위 방어 카드 {Value1}장 중에서 하나를 골라 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다.",
+        "zh-Hant": "從 {Value1} 張隨機的防禦牌中選擇一張加入手中，它|暫塑|為{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Value1}枚のランダムな防御カードから1枚を選択し、手札に加える。それは|暫塑|で{Mana}となる。",
+        "ko": "무작위 방어 카드 {Value1}장 중 1장을 선택하여 손에 추가합니다.\n이 카드는 비용이 일시적으로 {Mana}가 됩니다.",
+        "zh-Hant": "從 {Value1} 張隨機的防禦牌中選擇一張加入手中，它|暫塑|爲{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWalkingInTheRainSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever you play a Green card, gain {Value1} Block.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、緑のカードを使用するたび、ブロックを{Value1}得る。",
+        "ko": "이번 턴 동안 녹색 카드를 사용할 때마다 방어를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "このターン中、緑のカードを1枚使用するごとに、{Value1}点の|ブロック|を得る。",
+        "ko": "이번 턴 동안 녹색 카드를 사용할 때마다 |방어|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFreezeBloodIntoIce",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, lose {Value1} life, Gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、ライフを{Value1}失い、|火力|{Value1}を得る。",
+        "zh-Hant": "{PlayerName}的回合開始時，失去 {Value1} 點生命，獲得 {Value1} 點|火力|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、ライフを{Value1}失う, |火力|を{Value1}得る。",
+        "zh-Hant": "{PlayerName}的回合開始時，失去 {Value1} 點生命, 獲得 {Value1} 點|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterWindGodBoostSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {GrazeLevel} |Graze|, lose 1 stack.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|グレイズ|{GrazeLevel}を得て、層数が1減少する。",
+        "zh-Hans": "{PlayerName}每回合结束时，获得{GrazeLevel}层|闪避|，层数减一。",
+        "zh-Hant": "{PlayerName}每回合結束時，獲得{GrazeLevel}層|閃避|，層數減一。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|グレイズ|を得て、層数が1減少する。",
+        "zh-Hans": "{PlayerName}每回合结束时，获得{GrazeLevel}层数的|闪避|，层数减一。",
+        "zh-Hant": "{PlayerName}每回合結束時，獲得{GrazeLevel}層數的|閃避|，層數減壹。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterDeathOfNatureSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of their turn, or when {PlayerName} performs a heal, a character with this imprint loses {loseHpValue} life. If the enemy has |Frostbite|, lose an additional {loseHpValueForFrost} life.\n|Nature's Demise| cannot be removed.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この印を持つキャラクターは、自分のターン終了時、または{PlayerName}が回復を行った時、ライフを{loseHpValue}失う。敵が|凍傷|を持っている場合、さらにライフを{loseHpValueForFrost}失う。\n|自然消亡|は取り除けない。",
+        "ko": "이 표식을 가진 캐릭터는 자신의 턴 종료 시, 또는 {PlayerName}의 회복 시 체력을 {loseHpValue} 잃습니다. 적에게 |동상|이 있다면 추가로 체력을 {loseHpValueForFrost} 잃습니다.\n|자연의 종말|은 제거할 수 없습니다.",
+        "zh-Hans": "拥有此印记的角色在自己的回合结束时或{PlayerName}进行治疗时，失去 {loseHpValue} 点生命；如果敌人拥有|冻伤|，额外失去 {loseHpValueForFrost} 点生命。\n|自然消亡|无法被移除。",
+        "zh-Hant": "擁有此印記的角色在自己的回合結束時或{PlayerName}進行治療時，失去 {loseHpValue} 點生命；如果敵人擁有|凍傷|，額外失去 {loseHpValueForFrost} 點生命。\n|自然消亡|無法被移除。"
+      },
+      "authorText": {
+        "ja": "この印を持つキャラクターは、自身のターン終了時または{PlayerName}が治癒を行う時、{loseHpValue}点のライフを失う。敵が|凍傷|を持っている場合、さらに{loseHpValueForFrost}点のライフを失う。\n|自然消亡|は解除できない。",
+        "ko": "해당 효과를 가진 캐릭터는 자신의 턴 종료 시, 또는 {PlayerName}가 회복할 때 체력을 {loseHpValue} 잃습니다. 적에게 |동상|이 있다면 추가로 {loseHpValueForFrost} 잃습니다.\n|자연의 종말|은 제거할 수 없습니다.",
+        "zh-Hans": "拥有此印记的角色在他的回合结束时或者{PlayerName}施展治愈时，失去{loseHpValue}点生命，如果敌人拥有|冻伤|, 额外失去{loseHpValueForFrost}点生命。\n|自然消亡|无法被移除。",
+        "zh-Hant": "擁有此印記的角色在他的回合結束時或者{PlayerName}施展治愈時，失去{loseHpValue}點生命，如果敵人擁有|凍傷|, 額外失去{loseHpValueForFrost}點生命。\n|自然消亡|無法被移除。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterTheCounterattackBegins",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nFor each enemy with |Nature's Demise|, deal an additional instance of damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n|自然消亡|を持つ敵1体につき、追加で1回ダメージを与える。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每有一个敌人具有|自然消亡|，额外造成一次伤害。"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}点のダメージを与える。\n|自然消亡|を持つ敵1体につき、追加でダメージを与える。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每有一个敌人具有|自然消亡|, 额外造成一次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterNaturalGrowthSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "For every {Value1} {Mana} spent, add a |Fairy Flower| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を{Value1}つ使用するごとに、|妖精之花|を1枚手札に加える。",
+        "ko": "{Mana}를 {Value1}개 사용할 때마다 |요정의 꽃|을 한 장 손에 추가합니다.",
+        "zh-Hans": "每使用 {Value1} 个{Mana}，将一张|妖精之花|加入手中。",
+        "zh-Hant": "每使用 {Value1} 個{Mana}，將一張|妖精之花|加入手中。"
+      },
+      "authorText": {
+        "ja": "{Value1}点の{Mana}を使用するごとに、手札に|妖精之花|を1枚追加する。",
+        "ko": "{Mana}를 {Value1} 사용할 때마다 |요정의 꽃|을 한 장 손에 추가합니다.",
+        "zh-Hans": "每使用{Value1}点{Mana}法力, 将一张|妖精之花|加入手中。",
+        "zh-Hant": "每使用{Value1}點{Mana}法力, 將壹張|妖精之花|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterTheGarland",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a green card is played, gain {Value2} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "緑色のカードを使用するごとに、|臨時火力|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "緑色のカードを使用するごとに、|暫得火力|を{Value2}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFairyFlowerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{SourceCardName} deals {additionalDamageValue} additional damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SourceCardName}が与えるダメージが{additionalDamageValue}増加する。",
+        "zh-Hans": "{SourceCardName}额外造成 {additionalDamageValue} 点伤害。",
+        "zh-Hant": "{SourceCardName}額外造成 {additionalDamageValue} 點傷害。"
+      },
+      "authorText": {
+        "ja": "{SourceCardName}が{additionalDamageValue}点の追加ダメージを与える。",
+        "zh-Hans": "{SourceCardName}额外造成{additionalDamageValue}点伤害。",
+        "zh-Hant": "{SourceCardName}額外造成{additionalDamageValue}點傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrozenHexagramShieldSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain |Barrier|, and {PlayerName} gains |Lock On|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を得て、{PlayerName}は|ロックオン|を得る。",
+        "zh-Hans": "在{PlayerName}的回合结束时，获得|护盾|，{PlayerName}获得|锁定|。",
+        "zh-Hant": "在{PlayerName}的回合結束時，獲得|護盾|，{PlayerName}獲得|鎖定|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|バリア|を得て、{PlayerName}に|ロックオン|を追加する。",
+        "zh-Hans": "在{PlayerName}的回合结束时，获得{ShieldValue}点|护盾|，增加{PlayerName}{LockedOnValue}层|锁定|。",
+        "zh-Hant": "在{PlayerName}的回合結束時，獲得{ShieldValue}點|護盾|，增加{PlayerName}{LockedOnValue}層|鎖定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFrostEtchingImprintSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing a blue card, apply |Frost| {Value1} time{Value1:plural one='' other='s'} to a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "青のカードを使用した後、ランダムな敵に|霜凍|を{Value1}回与える。",
+        "zh-Hans": "打出蓝色牌后，对随机敌人施加 {Value1} 次|霜冻|。",
+        "zh-Hant": "打出藍色牌後，對隨機敵人施加 {Value1} 次|霜凍|。"
+      },
+      "authorText": {
+        "ja": "青いカードを使用後、ランダムな敵に|霜凍|を{Value1}回付与する。",
+        "zh-Hans": "打出蓝色牌后, 对随机敌人施加|霜冻| {Value1} 次.",
+        "zh-Hant": "打出藍色牌後, 對隨機敵人施加|霜凍| {Value1} 次."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterIceBead",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply |Frost|.\nThis turn, for each blue card played, increase {SelfName}'s damage by {Value2}.\nDeal {Value3} additional damage if the enemy has |Nature's Demise|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|霜凍|を与える。\nこのターン中、青のカードを使用するごとに、{SelfName}のダメージが{Value2}増加する。\n敵が|自然消亡|を持つ場合、追加で{Value3}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|霜凍|を付与する。\nこのターン中、青いカードを使用するごとに、{SelfName}のダメージが{Value2}増加する。\n敵が|自然消亡|を持つ場合、追加で{Value3}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterFreezeBloodIntoIceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of own turn, lose {loseHpValue} life, gain {firepowerValue} |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自身のターン開始時、ライフを{loseHpValue}失い、|火力|を{firepowerValue}得る。",
+        "zh-Hans": "自己的回合开始时，失去 {loseHpValue} 点生命，获得 {firepowerValue} 点|火力|。",
+        "zh-Hant": "自己的回合開始時，失去 {loseHpValue} 點生命，獲得 {firepowerValue} 點|火力|。"
+      },
+      "authorText": {
+        "ja": "自身のターン開始時、ライフを失い、|火力|を得る。",
+        "zh-Hans": "每次自己回合开始时, 失去 {loseHpValue} 点生命, 获得 {firepowerValue} 点火力。",
+        "zh-Hant": "每次自己回合開始時, 失去 {loseHpValue} 點生命, 獲得 {firepowerValue} 點火力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CirnoRCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "CirnoRCharacterEntangledRootsSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Cannot act for {Level} turn{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Level}ターンの間、行動できない。"
+      },
+      "authorText": {
+        "ja": "{Level}ターン行動不能。"
+      }
+    }
+  ]
+}

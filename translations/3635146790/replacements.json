@@ -1,0 +1,1846 @@
+{
+  "schema": 1,
+  "workshopId": "3635146790",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouGoldRush",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nLose {Value1} <sprite=\"Point\" name=\"Gold\">.\n|Vigorous|: gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n<sprite=\"Point\" name=\"Gold\">{Value1}を失う。\n|奮迅状態|：<sprite=\"Point\" name=\"Gold\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n<sprite=\"Point\" name=\"Gold\">{Value1}を失う。。\n|奮迅状態|: <sprite=\"Point\" name=\"Gold\">{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouVigorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {ExtraDamage}% more attack damage {Duration:plural one='until end of turn' other='for the next % turns'}",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "与える攻撃ダメージが{ExtraDamage}%増加する。残り{Duration}ターン持続。"
+      },
+      "authorText": {
+        "ja": "次の{Duration}ターンの間、与える攻撃ダメージが{ExtraDamage}%増加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouWantNot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, exile up to 3 |Gemstones| from the discard pile.\nGain {Value1} |Barrier| for each card exiled this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、捨て札から|宝石|を最大3枚廃棄する。\nこの方法で廃棄されたカード1枚ごとに、|バリア|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "プレイヤーのターン終了時に、捨て札から最大3枚までの|宝石|を廃棄する。\nこの方法で廃棄されたカード1枚ごとに、{Value1}|バリア|を得る "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouBloodMoney",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a non-|Summon| enemy dies, gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|使い魔|以外の敵が倒れる度、<sprite=\"Point\" name=\"Gold\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "召還されてない敵が倒れるたびに、<sprite=\"Point\" name=\"Gold\">{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouAmber",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}得る。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}得る。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouGlint",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add 1 of each |Gemstone| to the draw pile.\nSelect up to {Value2} |Gemstone|s in the draw and discard piles, and add them to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての|宝石|を1枚ずつ山札に加える。\n山札と捨て札から最大{Value2}枚の|宝石|を選び、手札に加える。"
+      },
+      "authorText": {
+        "ja": "すべての|宝石|を1枚ず山札に加える。\n山札と捨て札から最大{Value2}枚の|宝石|を選び、手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouOneMansTrash",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} cards from the hand, draw, and discard piles.\nAdd a number of |Gemstones| to the hand equal to the number of cards exiled.\nThe added |Gemstones| are determined by the types of cards exiled.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札、山札、捨て札から最大{Value1}枚のカードを|廃棄|する。\n廃棄したカードの枚数と同じ枚数の|宝石|を手札に加える。\n加えられる|宝石|の種類は、廃棄したカードの種類によって決まる。"
+      },
+      "authorText": {
+        "ja": "手札、山札、捨て札から最大{Value1}枚のカードを廃棄する。\n廃棄したカードの枚数と同じ枚数の|宝石|を手札に加える。\n加えられる|宝石|の種類は、廃棄したカードの種類によって決まる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouCrimsonTearsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Level} time{Level:plural one='' others='s'} that {OwnerName} is dealt attack damage each turn, add a |Ruby| to the discard pile.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン、{OwnerName}が攻撃ダメージを最初の{Level}回受ける度、捨て札に|ルビー|を1枚加える。"
+      },
+      "authorText": {
+        "ja": "毎ターン、{OwnerName}がダメージを受けるたび(最初の{Level}回まで)、山札に|ルビー|を加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammateBuffSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a Completely Random Rare card to the hand. It has |Exile| and |Ethereal|, and costs {Mana} to cast.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、完全ランダムなレアカードを1枚手札に加える。それは|廃棄|と|虚無|を持ち、コストは{Mana}になる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札に完全ランダムなレアカードを１枚加える。それは|廃棄|と|虚無|を持ち、そのコストは{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouPrimalPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 Vigor\nAfter the next {Value1} Attacks {PlayerName} plays this turn, add {Mana}, draw a card, and gain 3 |Resonance|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "奮迅の気1を得る。\nこのターン、{PlayerName}が次に攻撃カードを{Value1}回使用した後、{Mana}を得て、カードを1枚引き、|宝光共振|3を得る。"
+      },
+      "authorText": {
+        "ja": "|奮迅の気|1を得る。\nこのターンに{PlayerName}が{Value1}回攻撃した後、{Mana}を得て、カードを1枚引き、|宝光共振|3を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouWantNotSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, exile up to 3 |Gemstones| from the discard pile.\nGain |Barrier| for each card exiled this way.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、捨て札から|宝石|を最大3枚廃棄する。\nこの方法で廃棄されたカード1枚ごとに、|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時に、捨て札から最大3枚までの|宝石|を廃棄する。\nこの方法で廃棄されたカード1枚ごとに、幾分の|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammate",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon}At the start of {PlayerName}'s turn, add a completely random rare card to the hand. It has |Exile| and |Ethereal|, and costs {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}{PlayerName}のターン開始時、完全ランダムなレアカードを1枚手札に加える。それは|廃棄|と|虚無|を持ち、コストは{Mana}になる。"
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}{PlayerName}のターン開始時、手札に完全ランダムなレアカードを１枚加える。それは|廃棄|と|虚無|を持ち、そのコストは{Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouGemstoneReferenceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing this card X times, Exile it.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードをX回プレイした後、それを廃棄する。"
+      },
+      "authorText": {
+        "ja": "その戦闘中のみ有効なカード。\n消耗品0の状態で廃棄場から戻されたカードは、そのカードはプレイされるまでデッキ内に留まり、プレイされた時点で再び廃棄される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouScatteredTreasure",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Select {Value1} of {Value2} Random |Gemstones|.\nAdd the selected |Gemstones| to the Hand, and the unselected |Gemstones| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ランダムな|宝石|{Value2}枚から{Value1}枚選ぶ。\n選んだ|宝石|を手札に、選ばなかった|宝石|を山札に加える。"
+      },
+      "authorText": {
+        "ja": "山札にランダムな|宝石|を{Value1}枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouHungryTiger",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Expel|: Gain {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|退治|：ライフを{Value1}回復する。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|退治|: ライフを{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouColdCash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add an |Opal| and a |Sapphire| to the hand.\nWhenever a |Gemstone| is played this turn, inflict |Cold| on a random enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札に|オパール|を1枚、|サファイア|を1枚加える。\nこのターンに|宝石|をプレイする度に、ランダムな敵に|冷気|を与える。"
+      },
+      "authorText": {
+        "ja": "手札に|オパール|を1枚、|サファイア|を1枚加える。\nこのターンに|宝石|をプレイする度に、ランダムな敵に|凍結|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouGemstoneReferenceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing this card X times, Exile it.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードをX回プレイした後、それを廃棄する。"
+      },
+      "authorText": {
+        "ja": "その戦闘中のみ有効なカード。X回プレイした後、それを廃棄する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouPrimalPowerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After the next {Level} Attack cards are played this turn, add {Mana}, draw a card, and gain 3 |Resonance|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン、攻撃カードが次に{Level}回使用された後、{Mana}を得て、カードを1枚引き、|宝光共振|3を得る。"
+      },
+      "authorText": {
+        "ja": "このターン、次の{Level}回の攻撃の後、{Mana}を獲得し、カードを1枚引き、|宝光共振|3を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouOpal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouValuableVajra",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Exile| up to {Value1} random |Gemstones| from the discard pile. For each |Gemstone| exiled this way, gain {Value2} |Vigor|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n捨て札からランダムな|宝石|を最大{Value1}枚|廃棄|する。この方法で廃棄された|宝石|ごとに、|奮迅の気|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n捨て札からランダムな|宝石|を最大{Value1}枚廃棄する。この方法で廃棄された|宝石|ごとに、|奮迅の気|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouDivineProtectorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is played, {OwnerName} gains {Level} |Resonance|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードをプレイする度に、{OwnerName}は|宝光共振|{Level}を得る。"
+      },
+      "authorText": {
+        "ja": "カードをプレイする度に、{PlayerName}は|宝光共振|{Level}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammate",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon}At the start of {PlayerName}'s turn, add a completely random rare card to the hand. It has |Exile| and |Ethereal|, and costs {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}{PlayerName}のターン開始時、完全ランダムなレアカードを1枚手札に加える。それは|廃棄|と|虚無|を持ち、コストは{Mana}になる。"
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}{PlayerName}のターン開始時、手札に完全ランダムなレアカードを１枚加える。それは|廃棄|と|虚無|を持ち、そのコストは{Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouScatteredProtectionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals attack damage, if they have an |Harden|, apply {Level} |Temporary Firepower Down| to the target.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを与える度、|護法結界|を持っていれば、対象に|臨時火力ダウン|{Level}を与える。"
+      },
+      "authorText": {
+        "ja": "|護法結界|を持っているならば、{OwnerName}が対象を攻撃する度に|臨時火力ダウン|{Level}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouBloodMoneySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a non-|Summon| enemy dies, gain {Level} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|使い魔|以外の敵が倒れる度、<sprite=\"Point\" name=\"Gold\">{Level}を得る。"
+      },
+      "authorText": {
+        "ja": "召還されてない敵が倒れるたびに、<sprite=\"Point\" name=\"Gold\">{Level}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouAdmonitionOfAvarice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Graze|.\n|Exile| up to 2 random |Gemstones| from the discard pile.\nGain {Value1} |Resonance| for each |Gemstone| exiled.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value2}を得る。\n捨て札からランダムな|宝石|を最大2枚|廃棄|する。\nこの方法で廃棄された|宝石|1枚ごとに、|宝光共振|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "捨て札からランダムな|宝石|を最大{Value1}枚廃棄する。\nこの方法で廃棄された|宝石|1枚ごとに|グレイズ|1を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouHardenedSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName} has any |Harden|, then they are |Hardened|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|護法結界|を持っている場合、|護法状態|になる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|護法結界|のバフを持っている状態。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouDiamondDust",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Exile| up to {Value1} |Gemstones| from the draw and discard piles. Gain {Value2} |Frost Armor| for each |Gemstone| exiled this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n山札と捨て札から|宝石|を最大{Value1}枚|廃棄|する。この方法で廃棄された|宝石|ごとに、|フロストアーマー|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n山札と捨て札から|宝石|を最大{Value1}枚廃棄する。この方法で廃棄された|宝石|ごとに、|フロストアーマー|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouDiamond",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Amulet| and {Value1} |Ward|.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|加護|{Value1}と|庇護|{Value1}を得る。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "|加護|{Value1}と|庇護|{Value1}を得る。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouReleasingDesires",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal damage an additional time for every {Value1} |Resonance| {PlayerName} has.\nRemove {PlayerName}'s |Resonance|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}の|宝光共振|{Value1}ごとに、追加でもう1回ダメージを与える。\n{PlayerName}の|宝光共振|を取り除く。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}の|宝光共振|{Value1}ごとに、追加で一回攻撃する。\n{PlayerName}の|宝光共振|を取り除く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouShatterbeam",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nYou may |Exile| a |Gemstone| from the discard pile. If you do, deal damage an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n捨て札から|宝石|を1枚|廃棄|してもよい。そうした場合、もう1回ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n捨て札の中から|宝石|を1枚廃棄できる。もし廃棄したなら、さらにもう1回ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouScatteredProtectionSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals attack damage, if they have an |Harden|, apply |Temporary Firepower Down| to the target.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを与える度、|護法結界|を持っていれば、対象に|臨時火力ダウン|を与える。"
+      },
+      "authorText": {
+        "ja": "|護法結界|を持っているならば、{OwnerName}が対象を攻撃する度に|臨時火力ダウン|を与える。\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouBarrierofWealth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|. |Exile| a random |Gemstone| from the discard pile. If a |Gemstone| is exiled this way, gain {Value2} |Harden|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。捨て札からランダムな|宝石|を1枚|廃棄|する。この方法で|宝石|が廃棄された場合、|護法結界|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n捨て札からランダムな|宝石|を1枚廃棄する。もし|宝石|がこの方法で廃棄されたのならば、|護法結界|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "ShouMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml"
+      ],
+      "path": [
+        "ShouTreasureGun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nAdd {Value2} random |Gemstones| to the hand.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n手札にランダムな|宝石|を{Value2}枚加える。\n|精密|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n手札にランダムな|宝石|を{Value2}枚加える。\n|精密|    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouCrimsonTears",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Value1} times {PlayerName} takes damage each turn, add a |Ruby| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン、{PlayerName}が最初の{Value1}回ダメージを受ける度、捨て札に|ルビー|を1枚加える。"
+      },
+      "authorText": {
+        "ja": "毎ターン、{PlayerName}がダメージを受けるたび(最初の{Value1}回まで)、山札に|ルビー|を加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouVigorousSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName} has any |Vigor|, then they are |Vigorous|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|奮迅の気|を持っている場合、|奮迅状態|になる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|奮迅の気|のバフを持っている状態。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouResonanceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Vigor| and |Harden| are x% more effective.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|奮迅の気|と|護法結界|の効果がx%増加する。"
+      },
+      "authorText": {
+        "ja": "|奮迅の気|と|護法結界|の効果が{Level}%増加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouEndlessWealthSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, add a |Gemstone| to the hand based on the count of {SelfName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、{SelfName}のカウントに基づいて、手札に|宝石|を1枚加える。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターンの開始時、現在の{SelfName}のカウントに基づいて、手札に|宝石|を加える。\n\n加えられる順番\n|ルビー| -> |オニキス| -> |サファイア| \n-> |パール| -> |エメラルド| -> |オパール|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouOneMansTrash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} cards from the hand.\nAdd a number of |Gemstones| to the hand equal to the number of cards exiled.\nThe added |Gemstones| are determined by the types of cards exiled.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札から最大{Value1}枚のカードを|廃棄|する。\n廃棄したカードの枚数と同じ枚数の|宝石|を手札に加える。\n加えられる|宝石|の種類は、廃棄したカードの種類によって決まる。"
+      },
+      "authorText": {
+        "ja": "手札から最大{Value1}枚のカードを廃棄する。\n廃棄したカードの枚数と同じ枚数の|宝石|を手札に加える。\n加えられる|宝石|の種類は、廃棄したカードの種類によって決まる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouNazrinTeammate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent}Choose {Value1} of {Value2} |Gemstones|. Add the selected card to the discard pile.\n{PassiveCostIcon}Add a random |Gemstone| from the draw and discard piles to the Hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Indent}{Value2}枚の|宝石|から{Value1}枚選ぶ。選んだカードを捨て札に加える。\n{PassiveCostIcon}山札と捨て札からランダムな|宝石|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Indent}{Value2}枚の|宝石|から{Value1}枚選ぶ。選んだカードを捨て札に加える。 \n{PassiveCostIcon}山札と捨て札からランダムな|宝石|を手札に1枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouEmerald",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouBloodMoneySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a non-|Summon| enemy dies, gain 8 <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|使い魔|以外の敵が倒れる度、<sprite=\"Point\" name=\"Gold\">8を得る。"
+      },
+      "authorText": {
+        "ja": "召還されてない敵が倒れるたびに、<sprite=\"Point\" name=\"Gold\">8を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouTreasureImmaterial",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} Cards.\n|Vigorous|: Gain {Mana}.\n|Hardened|: Upgrade {Value1} random card{Value1:plural one='' other='s'} in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|奮迅状態|：{Mana}を得る。\n|護法状態|：手札のランダムなカード{Value1}枚をアップグレードする。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|奮迅状態|: {Mana}を得る。\n|護法状態|: 手札のランダムなカード{Value1}枚をアップグレードする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouCycleofWealthSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Gemstone| is played, exile it.\nWhenever a Gemstone is exiled this way, add a random |Gemstone| to the discard pile.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|宝石|をプレイする度、それを廃棄する。\nこの方法で宝石が廃棄された時、捨て札にランダムな|宝石|を1枚加える。"
+      },
+      "authorText": {
+        "ja": "|宝石|をプレイする度、それを廃棄する。\nこの方法で|宝石|が廃棄された時、捨て札にランダムな|宝石|を1枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouNazrinTeammate",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon}Deal {Damage} accurate attack damage to all enemies. If an Elite or Boss Enemy is defeated by this attack, gain an extra Exhibit as a combat reward.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}敵全体に{Damage}の精密な攻撃ダメージを与える。この攻撃でエリートまたはボスを倒した場合、戦闘報酬として展示品を1つ追加で得る。"
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}敵全体に{Damage}ダメージを与える。|精密|。もしこの攻撃でエリートかボスを倒したとき、報酬に追加の展示品を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammateBuffSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a Completely Random Rare card to the hand. It has |Exile| and |Ethereal|, and costs {Mana} to cast.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、完全ランダムなレアカードを1枚手札に加える。それは|廃棄|と|虚無|を持ち、コストは{Mana}になる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札に完全ランダムなレアカードを１枚加える。それは|廃棄|と|虚無|を持ち、そのコストは{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent}Gain {Value1} |Firepower|.\n{PassiveCostIcon}Gain {Block} |Block| and |Reflection| for every 3 cards played this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Indent}|火力|{Value1}を得る。\n{PassiveCostIcon}このターンにカードを3枚使用する度に、{Block}|ブロック|と|反射|{Block}を得る。"
+      },
+      "authorText": {
+        "ja": "{Indent}|火力|{Value1}を得る。\n{PassiveCostIcon}このターンカードを3枚プレイする度に、{Block}|ブロック|と|反射|{Block}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouScatteredProtection",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Harden|.\nWhenever {PlayerName} deals attack damage to an opponent, if they have |Harden|, apply {Value1} |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|護法結界|{Value2}を得る。\n{PlayerName}が対象に攻撃ダメージを与える度、|護法結界|を持っていれば、|臨時火力ダウン|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "|護法結界|{Value2}を得る。。\n|護法結界|を持っているならば、{PlayerName}が対象を攻撃する度に|臨時火力ダウン|{Value1}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouGemWall",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd a |Ruby| and an |Onyx| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|ルビー|と|オニキス|を1枚ずつ捨て札に加える。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|ルビー|または|オニキス|を捨て札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouRefractedDefenses",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd a random |Gemstone| in the draw or discard piles to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n山札または捨て札からランダムな|宝石|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n捨て札にある|宝石|をランダムに1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouWantNotSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, exile up to 3 |Gemstones| from the discard pile.\nGain {Level} |Barrier| for each card exiled this way.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、捨て札から|宝石|を最大3枚廃棄する。\nこの方法で廃棄されたカード1枚ごとに、|バリア|{Level}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時に、捨て札から最大3枚までの|宝石|を廃棄する。\nこの方法で廃棄されたカード1枚ごとに、{Level}|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammate",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent}Gain {Value1} |Firepower|.\n{PassiveCostIcon}Gain {Block} |Block| and |Reflection| for every 3 cards played this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Indent}|火力|{Value1}を得る。\n{PassiveCostIcon}このターンにカードを3枚使用する度に、{Block}|ブロック|と|反射|{Block}を得る。"
+      },
+      "authorText": {
+        "ja": "{Indent}|火力|{Value1}を得る。\n{PassiveCostIcon}このターンカードを3枚プレイする度に、{Block}|ブロック|と|反射|{Block}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouTimeisMoney",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "End the turn.\nAt the start of the next turn, instead of drawing cards, add {Value1} random |Gemstones| to the hand.\n|d:Time Limit {Mana}.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターンを終了する。\n次のターン開始時、カードを引く代わりに手札にランダムな|宝石|を{Value1}枚加える。\n|d:時間制限{Mana}。|"
+      },
+      "authorText": {
+        "ja": "ターンを終了する。\n次のターン開始時、カードを引く代わりに手札にランダムな|宝石|を{Value1}枚加える。\n|時間制限{Mana}|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouColdCashSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Gemstone| is played this turn, inflict |Cold| on a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンに|宝石|をプレイする度に、ランダムな敵に|冷気|を与える。"
+      },
+      "authorText": {
+        "ja": "このターンに|宝石|をプレイする度に、ランダムな敵に|凍結|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouRuby",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouMerchantCall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand.\nIf a |Gemstone| card is exiled, choose {Value1} of {Value2} random tool cards to add to the hand. It can only be played once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札からカードを1枚|廃棄|する。\nもし|宝石|を廃棄したのならば、{Value2}枚のランダムな道具カードから{Value1}枚選び、手札に加える。\nそれは一度だけ使える。"
+      },
+      "authorText": {
+        "ja": "手札からカードを1枚廃棄する。\nもし|宝石|を廃棄したのならば、{Value2}枚のランダムな道具の中から{Value1}枚選び、手札に加える。\nそれは一度だけ使える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouCycleofWealth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Gemstone| is played, |Exile| it.\nWhenever a |Gemstone| is exiled this way, add a random |Gemstone| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|宝石|をプレイする度、それを|廃棄|する。\nこの方法で|宝石|が廃棄された時、捨て札にランダムな|宝石|を1枚加える。"
+      },
+      "authorText": {
+        "ja": "|宝石|をプレイする度、それを廃棄する。\nこの方法で|宝石|が廃棄された時、捨て札にランダムな|宝石|を1枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShouMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "ShouDullPagoda",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Shou| are added to the card pool.\nAt the start of the first turn each combat, gain {Mana} and {Value1} |Firepower|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加え、|星|専用のカードが出現するようになる。\n各戦闘の最初のターン開始時、{Mana}と|火力|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加え、|星|専用のカードが出現するようになる。\n最初のターン開始時、{Mana}と|火力|{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouLimitlessBenevolenceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} takes attack damage, if they have any |Vigor|, apply |Lock On| to the attacker.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを受ける度、|奮迅の気|を持っていれば、攻撃者に|ロックオン|を与える。"
+      },
+      "authorText": {
+        "ja": "|奮迅の気|を持っているとき、{OwnerName}が攻撃を受ける度に、攻撃者に|ロックオン|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouGemstoneReferenceSe",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "A card returned from exile with Unstable 0 will remain in the deck until played, at which point it will be exiled.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "消耗品0の状態で廃棄から戻されたカードは、プレイされるまでデッキに残り、プレイされた時点で再び廃棄される。"
+      },
+      "authorText": {
+        "ja": "その戦闘中のみ有効なカード。\n消耗品0の状態で廃棄場から戻されたカードは、そのカードはプレイされるまでデッキ内に留まり、プレイされた時点で再び廃棄される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouVigorousSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName} has any |Vigor|, then they are |Vigorous|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|奮迅の気|を持っている場合、|奮迅状態|になる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|奮迅の気|のバフを持っている状態。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouHardenedSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "If {PlayerName} has any |Harden|, then they are |Hardened|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|護法結界|を持っている場合、|護法状態|になる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|護法結界|のバフを持っている状態。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouColdCashSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Gemstone| is played this turn, inflict |Cold| on a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンに|宝石|をプレイする度に、ランダムな敵に|冷気|を与える。"
+      },
+      "authorText": {
+        "ja": "このターンに|宝石|をプレイする度に、ランダムな敵に|凍結|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ShouMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "ShouMouseBasket",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Shou| are added to the card pool.\nAt the start of the first turn each combat, add a |Nazrin, Dowser General| with |Retain| to the hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|星|専用のカードが出現するようになる。\n各戦闘の最初のターン開始時、|ダウザーの小さな大将、ナズーリン|を手札に加える。それは|保留|を持つ。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加え、|星|専用のカードが出現するようになる。\n最初のターン開始時、|ダウザーの小さな大将、ナズーリン|を手札に加える。それは|保留|を持つ。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouLimitlessBenevolence",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Vigor|.\nWhenever {PlayerName} takes attack damage, if they have |Vigor|, apply {Value1} |Lock On| to the attacker.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|奮迅の気|{Value2}を得る。\n{PlayerName}が攻撃ダメージを受ける度、|奮迅の気|を持っていれば、攻撃者に|ロックオン|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "|奮迅の気|{Value2}を得る。\n{PlayerName}が攻撃を受ける度に、攻撃者に|ロックオン|{Value1}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouRainbowGems",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nAdd 1 of each |Gemstone| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\nすべての|宝石|を1枚ずつ山札に加える。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\nすべての|宝石|を1枚ず山札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouByakurenTeammateBuffSe",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Byakuren, Enlightened Magician| cannot be generated from this effect.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|封印された大魔法使い、白蓮|はこの効果により生成されない。"
+      },
+      "authorText": {
+        "ja": "|封印された大魔法使い|はこの効果により生成されない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouTreasureBlast",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Exile| up to {Value1} |Gemstones| from the discard pile. Deal {Value2} additional damage for each |Gemstone| exiled.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n捨て札から|宝石|を最大{Value1}枚|廃棄|する。この方法で廃棄された|宝石|1枚ごとに、追加で{Value2}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n捨て札から|宝石|を最大{Value1}枚廃棄する。今回廃棄された|宝石|ごとに追加で{Value2}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouLimitlessBenevolenceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} takes attack damage, if they have any |Vigor|, apply {Level} |Lock On| to the attacker.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを受ける度、|奮迅の気|を持っていれば、攻撃者に|ロックオン|{Level}を与える。"
+      },
+      "authorText": {
+        "ja": "|奮迅の気|を持っているとき、{OwnerName}が攻撃を受ける度に、攻撃者に|ロックオン|{Value1}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouOnyx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouSapphire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouNazrinTeammate",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent}Choose {Value1} of {Value2} |Gemstones|. Add the selected card to the discard pile.\n{PassiveCostIcon}Add a random |Gemstone| from the draw and discard piles to the Hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Indent}{Value2}枚の|宝石|から{Value1}枚選ぶ。選んだカードを捨て札に加える。\n{PassiveCostIcon}山札と捨て札からランダムな|宝石|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Indent}{Value2}枚の|宝石|から{Value1}枚選ぶ。選んだカードを捨て札に加える。 \n{PassiveCostIcon}山札と捨て札からランダムな|宝石|を手札に1枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouPearl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\n|Unstable [{DeckCounter}]|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|消耗品 【{DeckCounter}】|。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|消耗品 [{DeckCounter}]|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouAmberblast",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nChoose |Emerald| or |Amber|. Add {Value2} copies of the selected card to the hand, and {Value2} copies of the unselected card to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|エメラルド|か|アンバー|を選ぶ。選んだカードを{Value2}枚手札に加え、選ばなかったカードを{Value2}枚捨て札に加える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|エメラルド|か|アンバー|を選ぶ。選んだカードの{Value2}枚のコピーを手札に加え、選ばれなかったカードの{Value2}枚のコピーを山札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouDowsingAssistance",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd {Value1} random |Gemstones| from the draw or discard piles to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n山札または捨て札からランダムな|宝石|を{Value1}枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n捨て札からランダムな|宝石|{Value1}枚を手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouScorchedEarthMandalaSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an Attack card is played, gain {Level} |Resonance|.\nWhenever a Defense card is played, remove {PlayerName}'s |Vigor|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードをプレイする度に、|宝光共振|{Level}を得る。\n防御カードをプレイする度に、{PlayerName}の|奮迅の気|を取り除く。"
+      },
+      "authorText": {
+        "ja": "攻撃カードをプレイする度に、|宝光共振|を得る。\n防御カードをプレイする度に、{PlayerName}の|奮迅の気|を取り除く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouDowsingAssistance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd {Value1} random |Gemstone| from the draw or discard piles to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n山札または捨て札からランダムな|宝石|を{Value1}枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n捨て札からランダムな|宝石|{Value1}枚を手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ShouMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml"
+      ],
+      "path": [
+        "ShouNazrinTeammate",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon}Deal {Damage} accurate attack damage to all enemies. If an Elite or Boss Enemy is defeated by this attack, gain an extra Exhibit as a combat reward.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}敵全体に{Damage}の精密な攻撃ダメージを与える。この攻撃でエリートまたはボスを倒した場合、戦闘報酬として展示品を1つ追加で得る。"
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}敵全体に{Damage}ダメージを与える。|精密|。もしこの攻撃でエリートかボスを倒したとき、報酬に追加の展示品を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouCrimsonTearsSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time that {PlayerName} is dealt attack damage each turn, add a |Ruby| to the discard pile.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン、{PlayerName}が最初に攻撃ダメージを受けた時、捨て札に|ルビー|を1枚加える。"
+      },
+      "authorText": {
+        "ja": "毎ターン、{OwnerName}がダメージを受けるたび(最初の数回まで)、山札に|ルビー|を加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouHardenSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {ExtraShield}% extra |Block| and |Barrier| {Duration:plural one='until end of turn' other='for the next % turns'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{ExtraShield}%の追加の|ブロック|と|バリア|を得る。残り{Duration}ターン持続。"
+      },
+      "authorText": {
+        "ja": "{ExtraShield}%の追加の|ブロック|と|バリア|を得る。その効果は次の{Duration}ターンの間持続する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ShouMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ShouPrimalPowerSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After an Attack card is played, gain {Mana}, draw a card, and gain 3 |Resonance|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードを使用した後、{Mana}を得て、カードを1枚引き、|宝光共振|3を得る。"
+      },
+      "authorText": {
+        "ja": "このターン、次の数回の攻撃の後、{Mana}を獲得し、カードを1枚引き、|宝光共振|3を得る。"
+      }
+    }
+  ]
+}

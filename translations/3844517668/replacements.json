@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "workshopId": "3844517668",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Torment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of its turn, take 12 damage. Cannot stack; removed when its source dies.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、12ダメージを受ける。重複しない。付与者が死亡すると解除される。",
+        "ko": "턴 종료 시 피해를 12 받습니다. 중첩되지 않으며, 부여한 대상이 사망하면 해제됩니다.",
+        "zh-Hans": "回合结束时，受到 12 点伤害。不可叠加；施加者阵亡时解除。"
+      },
+      "authorText": {
+        "ja": "|ターン終了時|：12 ダメージを受ける。重複不可。付与者が死亡すると解除される。",
+        "ko": "|턴 종료 시|: 12의 피해를 받는다. 중첩되지 않으며, 부여자가 사망하면 해제된다.",
+        "zh-Hans": "|回合结束时|：受到 12 点伤害。不可叠加；施加者阵亡时解除。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Curiosity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When an enemy on the opposite side casts a spell card, gain 1 Firepower.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対面の敵がスペルカードを使った時、火力を1得る。",
+        "ko": "반대편 적이 스펠 카드를 사용할 때 화력을 1 얻습니다."
+      },
+      "authorText": {
+        "ja": "対面の敵がスペルカードを使った時、火力を 1 得る。",
+        "ko": "반대편 적이 스펠 카드를 사용할 때 화력을 1 얻는다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Shendeng",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of Seija's turn, apply 3 stacks of Weak, Frail, or Vulnerable at random to the target.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "正邪のターン終了時、対象に脱力、脆弱化、弱体のうちランダムな一つを3与える。",
+        "ko": "세이자의 턴 종료 시 대상에게 허약, 연약, 취약 중 무작위 하나를 3 줍니다.",
+        "zh-Hans": "正邪回合结束时，随机对目标施加 3 回合虚弱、脆弱或易伤。"
+      },
+      "authorText": {
+        "ja": "|ターン終了時|：対象に脱力・脆弱化・弱体のいずれかをランダムで 3 層付与する。",
+        "ko": "|턴 종료 시|: 대상에게 허약, 연약, 취약 중 하나를 무작위로 3중첩 부여한다.",
+        "zh-Hans": "|回合结束时|：随机对目标施加 3 层虚弱、脆弱或易伤。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Wound",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of its turn, take 12 damage. Lasts the original debuff duration; cannot stack.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、12ダメージを受ける。元のデバフのターン数だけ持続する。重複しない。",
+        "ko": "턴 종료 시 피해를 12 받습니다. 원래 디버프의 턴 수만큼 지속됩니다. 중첩되지 않습니다.",
+        "zh-Hans": "回合结束时，受到 12 点伤害。持续回合数与原负面状态相同，不可叠加。"
+      },
+      "authorText": {
+        "ja": "|ターン終了時|：12 ダメージを受ける。元のデバフのターン数だけ持続する。重複不可。",
+        "ko": "|턴 종료 시|: 12의 피해를 받는다. 원래 디버프의 턴 수만큼 지속된다. 중첩되지 않는다.",
+        "zh-Hans": "|回合结束时|：受到 12 点伤害。持续对应回合数，不可叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/JadeBoxesEn.yaml",
+        "localization/JadeBoxesJa.yaml",
+        "localization/JadeBoxesKo.yaml",
+        "localization/JadeBoxesZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_ElectronicCricketJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the exhibit |Electronic Pet|.\nClick |Electronic Pet| to open the debug window and add units to either side.",
+      "sourceResource": "localization/JadeBoxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "게임 시작 시 전시품 |전자 애완동물|을 획득합니다.\n|전자 애완동물|을 클릭하면 디버그 창이 열리며, 좌우 유닛을 추가할 수 있습니다."
+      },
+      "authorText": {
+        "ko": "게임 시작 시 전시품 |전자 애완동물|을 획득한다.\n|전자 애완동물|을 클릭하면 디버그 창이 열리고, 좌우 유닛을 추가할 수 있다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_FirepowerJustice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When an enemy on the opposite side casts a spell card, gain 1 Firepower.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対面の敵がスペルカードを使った時、火力を1得る。",
+        "ko": "반대편 적이 스펠 카드를 사용할 때 화력을 1 얻습니다."
+      },
+      "authorText": {
+        "ja": "対面の敵がスペルカードを使った時、火力を 1 得る。",
+        "ko": "반대편 적이 스펠 카드를 사용할 때 화력을 1 얻는다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_SpectatorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Takes no damage and does not draw cards.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "어떠한 피해도 받지 않으며, 카드도 뽑지 않습니다."
+      },
+      "authorText": {
+        "ko": "어떠한 피해도 받지 않으며, 카드도 뽑지 않는다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_SilverLock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of Sakuya's turn, deal attack damage equal to this buff's level to the target. Gain 3 levels after casting a spell card.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "咲夜のターン終了時、レベルに等しい攻撃ダメージを対象に与える。スペルカードを使うと3レベルを得る。",
+        "ko": "사쿠야의 턴 종료 시 대상에게 레벨만큼의 공격 피해를 줍니다. 스펠 카드를 사용하면 3레벨을 얻습니다.",
+        "zh-Hans": "咲夜回合结束时，对目标造成等同于层数的攻击伤害。释放符卡后获得 3 层。"
+      },
+      "authorText": {
+        "ja": "|ターン終了時|：レベルに等しい攻撃ダメージを対象に与える。スペルカードを使うと 3 レベルを得る。",
+        "ko": "|턴 종료 시|: 대상에게 레벨만큼의 공격 피해를 준다. 스펠 카드를 사용하면 3레벨을 얻는다.",
+        "zh-Hans": "|回合结束时|：对目标造成等同于层数的攻击伤害。释放符卡后获得 3 层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_LarvaWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When taking attack damage, apply 1 Poison to the damage source, if any.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃ダメージを受けた時、ダメージに発生源があれば、その発生源に毒を1与える。",
+        "ko": "공격 피해를 받을 때, 피해에 발생원이 있으면 그 발생원에게 중독을 1 줍니다."
+      },
+      "authorText": {
+        "ja": "攻撃ダメージを受けた時、ダメージに発生源があれば、その発生源に毒を 1 層付与する。",
+        "ko": "공격 피해를 받을 때, 피해에 발생원이 있으면 그 발생원에게 중독을 1중첩 부여한다."
+      }
+    }
+  ]
+}

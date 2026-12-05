@@ -1,0 +1,2431 @@
+{
+  "schema": 1,
+  "workshopId": "3580376802",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterYoumuFriend",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}At the start of each turn, the leftmost highest cost card in the hand |temporarily costs| {ZeroMana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}ターン開始時、手札の中で最もコストが高いカードのうち一番左のものの|臨時コスト|を{ZeroMana}にする。",
+        "ko": "{FriendU}매 턴 시작 시, 손에서 코스트가 가장 높은 카드 중 가장 왼쪽 카드의 코스트가 |일시적으로| {ZeroMana}로 변경됩니다.",
+        "zh-Hans": "{FriendU}每回合开始时，将手牌中最左侧的费用最高的牌|暂塑|为{ZeroMana}。"
+      },
+      "authorText": {
+        "ja": "{FriendU}ターン開始時、手札の左からカウントして一番コストの高いカードのコストを{ZeroMana}にする。",
+        "ko": "{FriendU}매 턴 시작시, 왼쪽부터 가장 비싼 카드의 비용을 {ZeroMana}로 줄입니다.",
+        "zh-Hans": "{FriendU}{PlayerName}的回合开始时，将手牌中最左侧的费用最高的牌的费用|暂塑|为{ZeroMana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterTicketToTheAgelessLand",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ticket to the Ageless Land",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "無寿国への約束手形"
+      },
+      "authorText": {
+        "ja": "无寿国への約束手形"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDreamOfDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Dream| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合开始时，|入梦| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，|入梦| {Value1}。\n被|入梦|的牌会被视作|梦境|牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLostAgain",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nIf the last card played this combat was white, gain {ManaWhite}.\nIf the last card played this combat was green, gain {ManaGreen}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n이번 전투에서 마지막으로 사용한 카드가 백색이면, {ManaWhite}를 얻습니다.\n이번 전투에서 마지막으로 사용한 카드가 녹색이면, {ManaGreen}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n마지막으로 사용한 카드가 백색이면, {ManaWhite}를 얻습니다.\n마지막으로 사용한 카드가 녹색이면, {ManaGreen}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFalseSoul",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf there are more cards in the draw pile than the discard pile, |Dream| {Value1}.\nOtherwise, |Reanimate| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n若抽牌堆中的牌数多于弃牌堆，则|入梦| {Value1}。\n否则，|返魂| {Value2}。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n若抽牌堆中的牌数多于弃牌堆，则 |入梦| {Value1}。\n否则，|返魂| {Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFoolishBurial",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card in the draw pile. Place it on top of the draw pile.\n|Dream| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에서 카드를 최대 {Value1}장까지 골라 뽑을 카드 더미 맨 위에 놓습니다.\n|꿈결| {Value1}."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에서 카드를 {Value1}장 골라, 뽑을 카드 더미 맨 위에 놓습니다.\n|꿈결| {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterWeepingHiganSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life from a |Status effect|, each enemy loses that much life instead.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|ステータス効果|によってライフを失う時、代わりに敵全体が同じ値のライフを失う。",
+        "ko": "{PlayerName}가 |상태 이상|으로 체력을 잃을 때마다, 대신 모든 적이 그만큼 체력을 잃습니다.",
+        "zh-Hans": "当{PlayerName}将要因|状态效果|失去生命时，改为令所有敌人失去等量的生命。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が敵か自機のステータスによりライフを失う度に、代わりに敵全体が同じ値のライフを失う。",
+        "ko": "|상태 이상|으로 {PlayerName}가 체력을 잃을 때 마다, 대신 모든 적이 그만큼 체력을 {Level}번 잃습니다.",
+        "zh-Hans": "当{PlayerName}将要因一个|状态效果|失去生命时，改为令所有敌人失去 {Level} 倍的生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDanceOfTheDeadButterflies",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dance of the Dead Butterflies",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "死蝶の舞"
+      },
+      "authorText": {
+        "ja": "蝶の舞"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterComeFullCircle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Come Full Circle",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대단원"
+      },
+      "authorText": {
+        "ko": "죽음으로서 전부 대단원"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFalseSoul",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|d:If there are more cards in the draw pile than the discard pile, Dream {Value1}.|\nOtherwise, |Reanimate| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|d:뽑을 카드 더미가 버린 카드 더미보다 많다면, 꿈결 {Value1}.|\n아니라면, |소생| {Value2}."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|d:뽑을 카드 더미가 버린 카드 더미보다 많다면, |꿈결| {Value1}.|\n아니라면, |소생| {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeadButterflySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, Add {Level} |Cherry Blossom Seal| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|桜の木の封印|を{Level}枚手札に加える。",
+        "ko": "{PlayerName}의 턴 시작 시, |벚꽃의 문양|을 {Level}장 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札に|桜の木の封印|を{Level}枚を加える。",
+        "ko": "{PlayerName}의 턴 시작시, |벚꽃의 문양|을 {Level}장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterCherryBlossomSeal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Border|: Apply {Value1} |Law of Mortality| to each enemy.\n|If this card was Reanimated|: Trigger the enemies' |Law of Mortality|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|彷徨|: 敵全体に|生者必滅|{Value1}を与える。\n|このカードが反魂されていた場合|: 敵全体の|生者必滅|を発動する。",
+        "zh-Hans": "|彷徨|：对所有敌人施加 {Value1} 层|生者必灭|。\n|若此牌是被返魂的|：触发所有敌人的|生者必灭|。"
+      },
+      "authorText": {
+        "ja": "|彷徨|: 敵全体に|生者必滅|{Value1}を与える。\n|反魂されている場合|: 敵の|生者必滅|を発動する。",
+        "zh-Hans": "|入梦|: 对所有敌人施加 {Value1} 层|生者必灭|。\n|返魂|: 触发所有敌人的|生者必灭|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Yuyuko| are added to the card pool.\nAt the start of {PlayerName}'s first turn each combat, gain {Mana}.\nWhenever the draw pile is shuffled, gain {Value2} |Block|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|幽々子|専用のカードが出現するようになる。\n各戦闘の{PlayerName}の最初のターン開始時、{Mana}を得る。\n山札がシャッフルされる度に、{Value2}|ブロック|を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |유유코|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투에서 {PlayerName}의 첫 턴 시작 시, {Mana}를 얻습니다.\n뽑을 카드 더미가 섞일 때마다 |방어|를 {Value2} 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}，|幽幽子|的专属卡牌会加入牌池。\n每场战斗中{PlayerName}的第一回合开始时，获得{Mana}。\n每当重洗抽牌堆时，获得 {Value2} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加える。|幽々子|専用のカードが出現するようになる。\n{PlayerName}の最初のターン開始時、{Mana}を得る。\n山札がシャッフルされる度に、{Value2}|ブロック|を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |유유코|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 첫번째 턴 시작시, {Mana}를 얻습니다.\n뽑을 카드 더미가 섞일 때 마다, |방어|를 {Value2} 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}。|幽幽子|的专属卡牌会加入牌池。\n{PlayerName}的第一回合开始时，获得{Mana}。\n重洗抽牌堆时，获得 {Value2} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDreamOfDeath",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Dream| {Value1}.\n|Dream| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合开始时，|入梦| {Value1}。\n|入梦| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，|入梦| {Value1}。\n被|入梦|的牌会被视作|梦境|牌。\n|入梦| {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPurpleHigan",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Can be |Reanimated| for {ZeroMana}.\n|Border|: Apply {Value1} |Law of Mortality| to each enemy. Trigger the enemies' |Law of Mortality| and gain {Mana} then |Exile| {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反魂|する際、コストを{ZeroMana}として扱う。\n|彷徨|: 敵全体に|生者必滅|{Value1}を与える。敵全体の|生者必滅|を発動し、{Mana}を得て、{SelfName}を|廃棄|する。",
+        "ko": "{ZeroMana}로 |소생|할 수 있습니다.\n|경계|: 모든 적에게 |생자필멸|을 {Value1} 줍니다. 모든 적의 |생자필멸|을 발동하고 {Mana}를 얻은 뒤 {SelfName}을(를) |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "|反魂|コストは{ZeroMana}で使用できる。\n|彷徨|: 敵全体に|生者必滅|{Value1}を与える。|生者必滅|を発動する。\n{Mana}を得て、{SelfName}を|廃棄|する。",
+        "ko": "{ZeroMana}로 |소생|할할 수 있습니다.\n|경계|: 모든 적에게 |생자필멸|을 {Value1} 줍니다. \n모든 적의 |생자필멸|을 발동합니다. \n{Mana}를 얻고 {SelfName}을 |소멸|됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFlowerButterflyWindMoon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Cherry Blossom Blooms| deal {Value1} additional damage for each |Exiled| |Cherry Blossom Bloom|. \nAdd {Value2} |Cherry Blossom Bloom{Value2:plural one='' other='s'}| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|桜の木の開花|は、|廃棄|された|桜の木の開花|1枚につき追加で{Value1}ダメージを与える。 \n山札に|桜の木の開花|を{Value2}枚加える。",
+        "ko": "|벚꽃의 개화|는 |소멸|된 |벚꽃의 개화| 1장마다 피해를 {Value1} 추가로 줍니다. \n뽑을 카드 더미에 |벚꽃의 개화|를 {Value2}장 추가합니다.",
+        "zh-Hans": "每有一张|樱花绽放|被|放逐|，所有|樱花绽放|额外造成 {Value1} 点伤害。 \n将 {Value2} 张|樱花绽放|洗入抽牌堆。"
+      },
+      "authorText": {
+        "ja": "|桜の木の開花|は廃棄された|桜の木の開花|の枚数一枚ごとに、追加で{Value1}ダメージを与える。\n山札に|桜の木の開花|を{Value2}枚加える。",
+        "ko": "|벚꽃의 개화|의 피해량이 |소멸|된 |벚꽃의 개화|마다 {Value1}만큼 증가합니다.\n뽑을 카드 더미에 |벚꽃의 개화|를 {Value2}장 추가합니다.",
+        "zh-Hans": "本场战斗中，每|放逐|过一张|樱花绽放|，所有的|樱花绽放|额外造成{Value1}点伤害。\n将{Value2}张|樱花绽放|洗入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSenseOfElegance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Border|: At the start of {PlayerName}'s next turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n|彷徨|: {PlayerName}の次のターン開始時、{Mana}を得る。",
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n|彷徨|：{PlayerName}的下个回合开始时，获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "グレイズ{Value1}を得る。\n|彷徨|: {PlayerName}の次のターン開始時、{Mana}を得る。",
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n|入梦| {Value2}。\n|彷徨|：|入梦| {Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPastSin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Law of Mortality| to each enemy.\n|Border|: Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |생자필멸|을 {Value1} 줍니다.\n|경계|: |방어|를 {Block} 얻습니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n|彷徨|：获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "ko": "모든 적에게 |생자필멸|을 {Value1} 줍니다.\n|경계|: |방어|를 {Block}  얻습니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n|彷徨|：获得{Block} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFeastOfLingeringRegretsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Border| effects that activated without playing a card trigger {Level} additional time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードをプレイせずに発動した|彷徨|の効果は、追加で{Level}回発動する。",
+        "ko": "카드를 사용하지 않고 발동한 |경계| 효과가 추가로 {Level}번 발동합니다.",
+        "zh-Hans": "未打出牌而触发的|彷徨|效果额外触发 {Level} 次。"
+      },
+      "authorText": {
+        "ja": "|彷徨|の効果がカードをプレイせずに発動した場合、その発動回数を{Level}回増やす。",
+        "ko": "사용하는 것 외로 발동된 |경계| 효과가 추가로 {Level}회 발동합니다.",
+        "zh-Hans": "未打出牌而触发|彷徨|效果时，额外触发一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLifeOfDrunk",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Border|: Gain {Value1} |Firepower| and |Exile| {SelfName} if it wasn't played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|彷徨|: |火力|{Value1}を得る。プレイされていない場合、{SelfName}を|廃棄|する。",
+        "ko": "|경계|: |화력|을 {Value1} 얻습니다. 사용되지 않았다면 {SelfName}을(를) |소멸|시킵니다.",
+        "zh-Hans": "|彷徨|：获得 {Value1} 点|火力|，若未被打出，则|放逐|{SelfName}。"
+      },
+      "authorText": {
+        "ja": "|彷徨|: もしプレイされていないなら、|火力|{Value1}を得て、{SelfName}を|廃棄|する。",
+        "ko": "|경계|: |화력|을 {Value1} 얻고, {SelfName}이 사용되지 않았다면 |소멸|됩니다.",
+        "zh-Hans": "|彷徨|：获得 {Value1} 点|火力|，被自动打出时|放逐|{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPhantomSpirit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Reanimate| {Value2}.\nDraw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|返魂| {Value2}。\n抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|返魂| {Value2} 。\n抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSoulButterfly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\n|Dream| {Value1}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻습니다.\n|꿈결| {Value1}. ",
+        "zh-Hans": "获得{Mana}。\n|入梦| {Value1}。 "
+      },
+      "authorText": {
+        "ko": "{Mana}를 얻습니다.\n|꿈결| {Value1}.",
+        "zh-Hans": "获得{Mana}。\n|彷徨|：获得{MilledMana}。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. |Accurate|\nAdd {Value1} |Cherry Blossom Bloom| to the top of the draw pile.\n|Dream| {Value2}.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。|精密|。\n山札の一番上に|桜の木の開花|を{Value1}枚置く。\n|夢見|{Value2}。",
+        "ko": "피해를 {Damage} 줍니다. |명중|\n뽑을 카드 더미 맨 위에 |벚꽃의 개화|를 {Value1}장 추가합니다.\n|꿈결| {Value2}."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。|精密|\n山札の一番上に|桜の木の開花|を{Value1}枚加える。\n|夢見|{Value2}。",
+        "ko": "피해를 {Damage} 줍니다. |명중|\n뽑을 카드 더미 맨 위에 |벚꽃의 개화|를 {Value1}장 추가합니다.\n|꿈결| {Value2}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterButterflyEffect",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Butterfly's Wingbeats| to the hand. It |temporarily costs| {Mana} and has |Replenish|. \n|Upgrade| all |Butterfly's Wingbeats| on the |battlefield| {Value2} time{Value2:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|蝶の羽風|を手札に加える。その|臨時コスト|を{Mana}にし、|補充|を付与する。 \n|フィールド|にある全ての|蝶の羽風|を{Value2}回|アップグレード|する。",
+        "ko": "|나비 날개바람|을 1장 얻습니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경되고 |보충|을 얻습니다. \n|전장|의 모든 |나비 날개바람|을 {Value2}번 |강화|합니다.",
+        "zh-Hans": "将一张|蝶之羽风|加入手中，它|暂塑|为{Mana}并具有|填充|。 \n|升级||战场|中的所有|蝶之羽风| {Value2} 次。"
+      },
+      "authorText": {
+        "ja": "|蝶の羽風|を手札に加える。それの|臨時コスト|{Mana}で|補充|を持つ。\n|フィールド|にあるすべての|蝶の羽風|を{Value2}回アップグレードする。",
+        "ko": "|일시적으로| 비용이 {Mana}인 |나비 날개바람|을 한장 얻습니다.\n|전장|의 모든 |나비 날개바람|을 {Value2}번 강화합니다.",
+        "zh-Hans": "将一张|蝶之羽风|加入手中。它|暂塑|为{Mana}。\n|升级||战场|中的所有|蝶之羽风| {Value2} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterAncientPlaceOfDeathSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy dies, deal damage equal to half its maximum life to each enemy times {Level}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が倒れる度に、その最大ライフの半分の{Level}倍のダメージを敵全体に与える。 ",
+        "ko": "적이 쓰러질 때마다, 그 적의 최대 체력의 절반의 {Level}배만큼 모든 적에게 피해를 줍니다. ",
+        "zh-Hans": "每当一名敌人死亡时，对所有敌人造成等同于其最大生命值一半的 {Level} 倍的伤害。 "
+      },
+      "authorText": {
+        "ja": "敵が倒れる度に、その最大HPの半分に等しいダメージを敵全体に与える（{Level}倍）。",
+        "ko": "적이 처치될 시, 그 적의 최대 체력 만큼 모든 적에게 피해를 {Level}번 줍니다.",
+        "zh-Hans": "当一个敌人被击败后，对所有敌人造成等同于前者最大生命值 {Level} 倍的伤害。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterNetherworldMysterySpot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time a colored card is played each turn, gain {Value1} mana of each of that card's color.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン、最初に色付きのカードがプレイされた時、そのカードの各色のマナを{Value1}ずつ得る。",
+        "ko": "매 턴 처음으로 유색 카드를 사용할 때, 그 카드의 색마다 해당 색의 마나를 {Value1} 얻습니다.",
+        "zh-Hans": "每回合首次打出有色牌时，按该牌的每种颜色各获得 {Value1} 点该颜色的法力。"
+      },
+      "authorText": {
+        "ja": "各ターンプレイしたカードが最初の色カードだった時、そのカードの色のマナを{Value1}つ得る。",
+        "ko": "매 턴 처음으로 유색 카드가 사용될 때, 그 카드의 색깔마다 해당하는 색의 마나를 {Value1} 얻습니다.",
+        "zh-Hans": "{PlayerName}的每个回合中打出第一张费用为{ZeroMana}的牌时，获得{Mana}，并抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. |Accurate|\nAdd {Value1} |Cherry Blossom Seal| to the discard pile.\n|Reanimate| {ReanimateValue}.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。|精密|。\n捨て札に|桜の木の封印|を{Value1}枚加える。\n|反魂|{ReanimateValue}。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。|精密|\n捨て札に|桜の木の封印|を{Value1}枚加える。\n|反魂|{ReanimateValue} "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterGhostlyElegance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Reanimate| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n|反魂|{Value2}。",
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n|返魂| {Value2}。"
+      },
+      "authorText": {
+        "ja": "グレイズ{Value1}を得る。\n|反魂|{Value2}。",
+        "zh-Hans": "获得 {Value1} 点|闪避|。\n|返魂| {Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterYoumuFriend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Gain {Mana}.\nWhenever a card is sent from the draw to the discard pile, {SelfName} gains {Unity} |Unity|.\n{FriendP}|Dream| {Value1}. Draw {Value2} card{Value2:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}{Mana}를 얻습니다.\n카드가 뽑을 카드 더미에서 버린 카드 더미로 보내질 때마다, {SelfName}이(가) |지원력|을 {Unity} 얻습니다.\n{FriendP}|꿈결| {Value1}. 카드를 {Value2}장 뽑습니다.",
+        "zh-Hans": "{FriendS}获得{Mana}。\n每当有牌从抽牌堆进入弃牌堆时，{SelfName}获得 {Unity} 点|支援度|。\n{FriendP}|入梦| {Value1}。抽 {Value2} 张牌。"
+      },
+      "authorText": {
+        "ko": "{FriendS}{Mana}를 얻습니다.\n카드가 뽑을 카드 더미에서 버린 카드 더미로 보내질 때 마다, {SelfName}가 |결속력|을 {Unity} 얻습니다.\n{FriendP}|꿈결| {Value1}. 카드를 {Value2}장 뽑습니다.",
+        "zh-Hans": "{FriendS}获得{Mana}。\n每当有卡牌从|抽牌堆|进入|弃牌堆|时，{SelfName}获得 {Unity} 点|支援度|。\n{FriendP}|入梦| {Value1}。抽{Value2}张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFlowerySoul",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd {Value1} |Cherry Blossom Bloom{Value1:plural one='' other='s'}| to the draw pile.\n|Dream| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n将 {Value1} 张|樱花绽放|洗入抽牌堆。\n|入梦| {Value2}。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n将 {Value2} 张|樱花绽放|洗入抽牌堆。\n|彷徨|：获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeepRootedButterfly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nWhenever the player is attacked this turn, apply {Value1} |Law of Mortality| to the attacker.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\nこのターン、プレイヤーが攻撃される度に、攻撃者に|生者必滅|{Value1}を与える。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合中，玩家每次受到攻击时，对攻击者施加 {Value1} 层|生者必灭|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\nこのターンにプレイヤーが攻撃される度に、攻撃者に|生者必滅|{Value1}を与える。  ",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合中，当{PlayerName}被攻击时，对攻击者施加 {Value1} 层|生者必灭|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterFalseSoul",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf there are more cards in the draw pile than the discard pile, |Dream| {Value1}.\n|d:Otherwise, Reanimate {Value2}.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n뽑을 카드 더미가 버린 카드 더미보다 많다면, |꿈결| {Value1}.\n|d:아니라면, 소생 {Value2}.|",
+        "zh-Hans": "造成 {Damage} 点伤害。\n若抽牌堆中的牌数多于弃牌堆，则|入梦| {Value1}。\n|d:否则，返魂 {Value2}。|"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n뽑을 카드 더미가 버린 카드 더미보다 많다면, |꿈결| {Value1}.\n|d:아니라면, |소생| {Value2}.|",
+        "zh-Hans": "造成 {Damage} 点伤害。\n若抽牌堆中的牌数多于弃牌堆，则 |入梦| {Value1}。\n|d:否则，返魂 {Value2}。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterBewilderment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Border|: Apply {Value1} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|경계|: 모든 적에게 |일시 화력 저하|를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다\n|경계|: 모든 적에게 |일시 화력 저하|를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeceasedSpirit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} time{Value1:plural one='' other='s'}.\nApply {Value2} |Law of Mortality|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|생자필멸|을 {Value2} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n施加 {Value2} 层|生者必灭|。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다\n|생자필멸|을 {Value2} 줍니다.",
+        "zh-Hans": "造成 {Damage} 伤害 {Value1} 次。\n施加 {Value2} 层|生者必灭|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterRiseFromYomi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Reanimate| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|返魂| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "获得{Block}点|格挡|。\n|返魂| {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterAllThingsWondering",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Border|: Add {Value1} |Cherry Blossom Seal| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|彷徨|：将 {Value1} 张|樱花封印|放入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|彷徨|: 将 {Value1} 张|樱花封印|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSaigyoujiParinirvanaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, triggers the enemies' |Law of Mortality| {Level} time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、敵の|生者必滅|を{Level}回発動させる。",
+        "zh-Hans": "{PlayerName}的回合结束时，触发敌人的|生者必灭| {Level} 次。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|生者必滅|を{Level}回発動する。",
+        "zh-Hans": "{PlayerName}的回合结束时，触发敌人的|生者必灭之理|效果 {Level} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterNativeButterflyStorm",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot trigger the |Border| effect of {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{SelfName}无法触发{SelfName}自身的|彷徨|效果。"
+      },
+      "authorText": {
+        "zh-Hans": "不会触发{SelfName}的|彷徨|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLandOfDeath",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is sent to the discard pile, gain {Value1} |Block|.\n|Dream| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが捨て札に送られる度に、{Value1}|ブロック|を得る。\n|夢見|{Value2}。"
+      },
+      "authorText": {
+        "ja": "カードが捨て札に送られる度、{Value1}ブロックを得る。\n|夢見|{Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterNativeButterflyStorm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Dream| {Value1}.\nReturn up to {Value2} |Dream card{Value2:plural one='' other='s'}| from the discard pile to the hand.\n|Border|: Trigger the |Border| effect of each card in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|夢見|{Value1}。\n捨て札の|夢境|を持つカードを{Value2}枚まで選び手札に戻す。\n|彷徨|: 手札の全てのカードの|彷徨|効果を発動する。",
+        "ko": "|꿈결| {Value1}.\n버린 카드 더미에서 |꿈결 카드|를 최대 {Value2}장까지 골라 손으로 가져옵니다.\n|경계|: 손에 있는 모든 카드의 |경계| 효과를 발동합니다.",
+        "zh-Hans": "|入梦| {Value1}。\n从弃牌堆的|梦境牌|中选择至多 {Value2} 张移回手中。\n|彷徨|：触发手中所有牌的|彷徨|效果。"
+      },
+      "authorText": {
+        "ja": "|夢見|{Value1}。\n捨て札から|夢見カード|を{Value2}枚まで手札に戻す。\n|彷徨|: 手札にあるカードの|彷徨|効果を発動する。",
+        "ko": "|꿈결| {Value1}.\n|꿈결 카드|를 {Value2}장 까지 버린 카드 더미에서 손으로 가져옵니다.\n|경계|: 손의 모든 카드의 |경계| 효과를 발동합니다.",
+        "zh-Hans": "|入梦| {Value1}。\n将被|入梦|的牌从弃牌堆移回手中。\n|彷徨|：触发手中所有牌的|彷徨|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeadlyDance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Border|: Add {Value1} |Cherry Blossom Seal| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|彷徨|：将 {Value1} 张|樱花封印|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n将 {Value1} 张|樱花封印|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterCherryBlossomBonusSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Cherry Blossom Blooms| deal {Level} additional damage for each |Exiled| |Cherry Blossom Bloom|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|された|桜の木の開花|1枚につき、|桜の木の開花|のダメージを{Level}増加させる。",
+        "ko": "|소멸|된 |벚꽃의 개화| 1장마다 |벚꽃의 개화|의 피해량이 {Level} 증가합니다.",
+        "zh-Hans": "每有一张|放逐|的|樱花绽放|，|樱花绽放|额外造成 {Level} 点伤害。"
+      },
+      "authorText": {
+        "ja": "|廃棄された桜の木の開花|1枚ごとに、|桜の木の開花|のダメージを{Level}増加させる",
+        "ko": "|벚꽃의 개화|의 피해량이 |소멸|된 |벚꽃의 개화|마다 {Level}만큼 증가합니다.",
+        "zh-Hans": "|樱花绽放|在本场战斗中额外造成 {Level} 点伤害，额外获得 {Level} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterBriefInLife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Cherry Blossom Bloom{Value1:plural one='' other='s'}| to the draw pile.\n|Border|: Add {Value2} |Cherry Blossom Bloom{Value2:plural one='' other='s'}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将 {Value1} 张|樱花绽放|洗入抽牌堆。\n|彷徨|：将 {Value2} 张|樱花绽放|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "将 {Value1} 张|樱花绽放|洗入抽牌堆。\n|彷徨|：将{Value2} 张|樱花绽放|加入手中。\n                                                       "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterReflowering",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Cherry Blossom Seals| always trigger the enemies' |Law of Mortality| or trigger it an additional time. Add {Value2} |Cherry Blossom Seal| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|桜の木の封印|は常に敵の|生者必滅|を発動し、既に発動する場合は追加で1回発動する。手札に|桜の木の封印|を{Value2}枚加える。",
+        "ko": "|벚꽃의 문양|이 항상 적의 |생자필멸|을 발동하며, 이미 발동한다면 1번 추가로 발동합니다. |벚꽃의 문양|을 {Value2}장 얻습니다.",
+        "zh-Hans": "|樱花封印|总会触发敌人的|生者必灭|，若本就会触发则额外触发一次。将 {Value2} 张|樱花封印|加入手中。"
+      },
+      "authorText": {
+        "ja": "|桜の木の封印|は|生者必滅|を発動する、又は追加で|生者必滅|を1回発動する。\n手札に|桜の木の封印|を{Value2}枚加える。",
+        "ko": "|벚꽃의 문양|이 항상 적의 |생자필멸|을 {Level}번 발동하거나, {Level}번 추가로 발동합니다.\n|벚꽃의 문양|을 {Value2}장 얻습니다.",
+        "zh-Hans": "|樱花封印|额外触发一次敌人的|生者必灭|。将{Value2}张|樱花封印|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDemonWorld",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Law of Mortality| to each enemy.\n|Reanimate| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n|返魂| {Value2}。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n触发所有敌人的|生者必灭|效果。\n|返魂| {Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDivineSpirit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value2} of {Value1} random |Yuyuko| card{Value1:plural one='' other='s'} to add to the hand. It |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ランダムな|幽々子|のカード{Value1}枚から{Value2}枚を選び手札に加える。その|臨時コスト|を{Mana}にし、|廃棄|と|虚無|を付与する。",
+        "ko": "무작위 |유유코| 카드 {Value1}장 중 {Value2}장을 골라 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경되고 |소멸|과 |휘발성|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Value1}枚のランダムな|幽々子|のカードから{Value2}を選び手札に加える。それは|臨時コスト|{Mana}で|廃棄|と|虚無|を持つ。",
+        "ko": "무작위 |유유코|카드 {Value1}장 중 {Value2}장을 골라 손에 추가합니다. 그 비용이 |일시적으로| {Mana}가 되고 |소멸|과 |휘발성|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterBorderKeywordSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Border| effects activate when the card is played, sent from the draw pile to the discard pile or added from the discard pile to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|彷徨|の効果は、カードがプレイされた時、山札から捨て札に送られた時、または捨て札から手札に加えられた時に発動する。",
+        "zh-Hans": "|彷徨|效果在这张牌被打出、从抽牌堆置入弃牌堆或从弃牌堆加入手牌时触发。"
+      },
+      "authorText": {
+        "ja": "|彷徨|の効果は次の時に有効になる。\nカードがプレイされた時、山札から捨て札に送られた時、捨て札から手札に追加された時。",
+        "zh-Hans": "这张卡被打出、被从|抽牌堆|置入|弃牌堆|或被从|弃牌堆|置入手牌中时触发。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLandOfDeathSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is sent to the discard pile, gain {Level} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札にカードが送られる度に、|ブロック|を{Level}得る。",
+        "zh-Hans": "每当一张牌被置入弃牌堆时，获得 {Level} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "捨て札にカードが送られる度に、{Level}ブロックを得る。",
+        "zh-Hans": "当一张牌被置入弃牌堆时，获得 {Value1} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterComeFullCircle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shuffle the discard pile into the draw pile.\n|Dream| {Value1}.\nDraw {Value2} card{Value2:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札を山札に加え、山札をシャッフルする。\n|夢見|{Value1}。\nカードを{Value2}枚引く。",
+        "zh-Hans": "将弃牌堆洗入抽牌堆。\n|入梦| {Value1}。\n抽 {Value2} 张牌。"
+      },
+      "authorText": {
+        "ja": "捨て札を山札に混ぜシャッフルする。\n|夢見|{Value1}。\nカードを{Value2}枚引く。",
+        "zh-Hans": "将弃牌堆洗入抽牌堆。\n|入梦| {Value3}。\n抽{Value2}张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterRepositoryOfHirokawaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a {Mana}-cost card is played, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}コストのカードをプレイする度に、|バリア|を{Level}得る。"
+      },
+      "authorText": {
+        "ja": "{Mana}コストのカードをプレイする度に、{Level}|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterExhibitA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Yuyuko| are added to the card pool.\nAt the start of {PlayerName}'s first turn each combat, add a |Cherry Blossom Seal| to the hand.\nOnce per turn, when the draw pile is shuffled, add a |Cherry Blossom Seal| to the discard pile.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|幽々子|専用のカードが出現するようになる。\n各戦闘の{PlayerName}の最初のターン開始時、|桜の木の封印|を1枚手札に加える。\n1ターンに1回まで、山札がシャッフルされた時、|桜の木の封印|を1枚捨て札に加える。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |유유코|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투에서 {PlayerName}의 첫 턴 시작 시, |벚꽃의 문양|을 1장 얻습니다.\n턴마다 한 번, 뽑을 카드 더미가 섞일 때 버린 카드 더미에 |벚꽃의 문양|을 1장 추가합니다.",
+        "zh-Hans": "提供基础法力{Mana}，|幽幽子|的专属卡牌会加入牌池。\n每场战斗中{PlayerName}的第一回合开始时，将一张|樱花封印|加入手中。\n每回合限一次，重洗抽牌堆时，将一张|樱花封印|放入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加える。|幽々子|専用のカードが出現するようになる。    \n{PlayerName}の最初のターン開始時、|桜の木の封印|を手札に1枚加える。\nターンに1回まで、山札がシャッフルされる度に、|桜の木の封印|を捨て札に1枚加える。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |유유코|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 첫번째 턴 시작시, |벚꽃의 문양|을 한장 얻습니다.\n뽑을 카드 더미가 섞일 때, 버린 카드 더미에 |벚꽃의 문양|을 한장 추가합니다.",
+        "zh-Hans": "提供基础法力{Mana}。|幽幽子|的专属卡牌会加入牌池。\n{PlayerName}的第一回合开始时，将 1 张|樱花封印|加入手中。\n每回合限一次，重洗抽牌堆时，将 1 张|樱花封印|放入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterRefloweringSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Cherry Blossom Seals| always trigger the enemies' |Law of Mortality| {Level} time{Level:plural one='' other='s'} or trigger it an additional {Level} time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|桜の木の封印|は常に敵の|生者必滅|を{Level}回発動させる、または追加で{Level}回発動させる。",
+        "zh-Hans": "|樱花封印|总会触发敌人的|生者必灭| {Level} 次，或额外触发 {Level} 次。"
+      },
+      "authorText": {
+        "ja": "|桜の木の封印|は敵の|生者必滅|を{Level}回発動させるか、追加で{Level}回発動させる。",
+        "zh-Hans": "|樱花封印|额外触发一次敌人的|生者必灭|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSpringSleep",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} card{Value1:plural one='' other='s'} in the hand. \nAdd a |Cherry Blossom Bloom| to the draw pile and a |Cherry Blossom Seal| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value1}枚まで|廃棄|する。 \n山札に|桜の木の開花|を1枚、捨て札に|桜の木の封印|を1枚加える。",
+        "ko": "손의 카드를 최대 {Value1}장까지 |소멸|시킵니다. \n뽑을 카드 더미에 |벚꽃의 개화|를, 버린 카드 더미에 |벚꽃의 문양|을 각각 1장씩 추가합니다.",
+        "zh-Hans": "选择手中至多 {Value1} 张牌|放逐|。 \n将一张|樱花绽放|洗入抽牌堆，一张|樱花封印|放入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "手札のカードを{Value1}枚まで廃棄する。\n山札に|桜の木の開花|を1枚、捨て札に|桜の木の封印|を1枚加える。",
+        "ko": "손의 카드를 최대 {Value1}장까지 소멸시킵니다. \n|벚꽃의 개화|를 뽑을 카드 더미에, |벚꽃의 문양|을 버린 카드 더미에 각각 한장씩 추가합니다.",
+        "zh-Hans": "选择手中至多 {Value1} 张牌|放逐|，将一张|樱花绽放|洗入抽牌堆，一张|樱花封印|放入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLandOfDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is sent to the discard pile, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが捨て札に送られる度に、{Value1}|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "カードが捨て札に送られる度、{Value1}ブロックを得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPastDance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nAdd {Value1} |Cherry Blossom Bloom| to the draw pile.\nAdd {Value1} |Cherry Blossom Seal| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n将 {Value1} 张|樱花绽放|洗入抽牌堆。\n将 {Value1} 张|樱花封印|放入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n将 {Value1} 张|樱花绽放|洗入抽牌堆。\n将 {Value1}张|樱花封印|放入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDreamOfDeathSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Dream| {Level}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、|夢見|{Level}。",
+        "ko": "턴 시작 시, |꿈결| {Level}.",
+        "zh-Hans": "每回合开始时，|入梦| {Level}。"
+      },
+      "authorText": {
+        "ja": "各ターン開始時、|夢見|{Level}.",
+        "ko": "매 턴 시작시, |꿈결| {Level}.",
+        "zh-Hans": "{PlayerName}的回合开始时，|入梦| {Level} 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterWeepingHigan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life from a |Status effect|, each enemy loses that much life instead.\nGain {Value2} |Law of Mortality|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|ステータス効果|によってライフを失う時、代わりに敵全体が同じ値のライフを失う。\n|生者必滅|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}がステータス効果によりライフを失う度に、代わりにすべての敵が同じ値のライフを失う。\n|生者必滅|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLostAgain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nIf the last card played this combat was white, gain {ManaWhite}.\nIf the last card played this combat was green, gain {ManaGreen}.\n(Gain {ManaToGain}).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこの戦闘で最後にプレイしたカードが白のカードの時、{ManaWhite}を得る。\nこの戦闘で最後にプレイしたカードが緑のカードの時、{ManaGreen}を得る。\n({ManaToGain}を得る。)",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이번 전투에서 마지막으로 사용한 카드가 백색이면, {ManaWhite}를 얻습니다.\n이번 전투에서 마지막으로 사용한 카드가 녹색이면, {ManaGreen}를 얻습니다.\n({ManaToGain}를 얻습니다)."
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこの戦闘で最後にプレイしたカードが白のカードの時、{ManaWhite}を得る。\nこの戦闘で最後にプレイしたカードが緑のカードの時、{ManaGreen}を得る。 \n({ManaToGain}を得る。)",
+        "ko": "카드를 {Value1}장 뽑습니다.\n마지막으로 사용한 카드가 백색이면, {ManaWhite}를 얻습니다.\n마지막으로 사용한 카드가 녹색이면, {ManaGreen}를 얻습니다.\n({ManaToGain}를 얻습니다)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterTemptationOfTheNextWorld",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Law of Mortality|.\n|For each {Mana} spent|: Apply {Value2} additional |Law of Mortality|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|生者必滅|{Value1}を与える。\n|{Mana}を消費するごとに|: 追加で|生者必滅|{Value2}を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n|생자필멸|을 {Value1} 줍니다.\n|소모한 {Mana}마다|: 추가로 |생자필멸|을 {Value2} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 层|生者必灭|。\n|每支付{Mana}|：额外施加 {Value2} 层|生者必灭|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n対象に|生者必滅|{Value1}を与える。\n|{Mana}ごとに|: 追加で|生者必滅|{Value2}を与える。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|생자필멸|을 {Value2} 줍니다.\n|{Mana}를 지불할 시|: 추가로 |생자필멸|을 {Value3} 줍니다.",
+        "zh-Hans": "造成 {Damage} 伤害 {Value1} 次。\n施加 {Value2} 层|生者必灭|。\n|每支付{Mana}|：额外施加 {Value3} 层|生者必灭|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterInvitationFromNetherSide",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Dream| cards equal to the number of cards in the draw pile, gain {Value1} |Block| for each card |Dreamed|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札のカードの枚数と同じ数だけ|夢見|し、|夢見|したカード1枚につき{Value1}|ブロック|を得る。",
+        "zh-Hans": "|入梦|等同于抽牌堆中牌数的牌，每|入梦|一张牌，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "山札にあるカードの枚数と同じ枚数の|夢見|を行う。その後、|夢見した|カード1枚につき{Value1}|ブロック|を得る。 ",
+        "zh-Hans": "|入梦|抽牌堆中的所有牌，每|入梦|一张牌，获得 {Value1} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterButterflyStorm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\n|Border|: |Upgrade| a random card in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|彷徨|: 手札のランダムなカード1枚を|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|彷徨|: 手札のランダムなカードを１枚|アップグレード|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeepRootedButterflySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever the player is attacked this turn, apply {Level} |Law of Mortality|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合中，玩家每次受到攻击时，对攻击者施加 {Level} 层|生者必灭|。"
+      },
+      "authorText": {
+        "zh-Hans": "本回合中，当{PlayerName}被攻击时，施加 {Level} 层|生者必灭|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterTicketToTheAgelessLand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Law of Mortality| to each enemy. Trigger the enemies' |Law of Mortality|.\nEnd {PlayerName}'s turn. Then, take an Extra Turn.\n|Time Limit| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|生者必滅|{Value1}を与える。敵全体の|生者必滅|を発動する。\n{PlayerName}はターンを終了し、追加ターンを得る。\n|時間制限|{Mana}。",
+        "ko": "모든 적에게 |생자필멸|을 {Value1} 줍니다. 모든 적의 |생자필멸|을 발동합니다.\n{PlayerName}의 턴을 종료합니다. 그 후, 추가 턴을 얻습니다.\n|시간 제한| {Mana}.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。触发所有敌人的|生者必灭|。\n结束{PlayerName}的回合，进行一个额外的回合。\n|时间有限|{Mana}。"
+      },
+      "authorText": {
+        "ja": "敵全体に|生者必滅|{Value1}を与える。敵の|生者必滅|を発動する。\nターンを終了し、追加ターンを得る。\n|時間制限|{Mana}。",
+        "ko": "모든 적에게 |생자필멸|을 {Value1} 줍니다.\n모든 적의 |생자필멸|을 발동합니다.\n턴을 종료합니다. 그 후, |추가 턴|을 얻습니다.\n시간 제한 {Mana}",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n触发所有敌人的|生者必灭|效果。\n结束{PlayerName}的回合。然后获得一个额外回合。\n时间有限{Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterImmaculateBeauty",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nCan be |Reanimated| for {Mana}.\n|Border|: Gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|反魂|する際、コストを{Mana}として扱う。\n|彷徨|: |火力|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|反魂|コストは{Mana}で使用できる。\n|彷徨|: |火力|{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterButterflyEffect",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Butterfly's Wingbeats+1| to the hand. It |temporarily costs| {Mana} and has |Replenish|. \n|Upgrade| all |Butterfly's Wingbeats| on the |battlefield| {Value2} time{Value2:plural one='' other='s'}.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|蝶の羽風+1|を手札に加える。その|臨時コスト|を{Mana}にし、|補充|を付与する。 \n|フィールド|にある全ての|蝶の羽風|を{Value2}回|アップグレード|する。  ",
+        "ko": "|나비 날개바람+1|을 1장 얻습니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경되고 |보충|을 얻습니다. \n|전장|의 모든 |나비 날개바람|을 {Value2}번 |강화|합니다.  ",
+        "zh-Hans": "将一张|蝶之羽风+1|加入手中，它|暂塑|为{Mana}并具有|填充|。 \n|升级||战场|中的所有|蝶之羽风| {Value2} 次。  "
+      },
+      "authorText": {
+        "ja": "|蝶の羽風+1|を手札に加える。それの|臨時コスト|{Mana}で|補充|を持つ。\n|フィールド|にあるすべての|蝶の羽風|を{Value2}回アップグレードする。  ",
+        "ko": "|일시적으로| 비용이 {Mana}인 |나비 날개바람+1|을 한장 얻습니다.\n|전장|의 모든 |나비 날개바람|을 {Value2}번 강화합니다.",
+        "zh-Hans": "将一张|蝶之羽风+1|加入手中。它|暂塑|为{Mana}。\n|升级||战场|中的所有|蝶之羽风| {Value2} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterAllThingsWondering",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd {Value1} |Cherry Blossom Seal| to the hand.\n|Border|: Add {Value1} |Cherry Blossom Seal| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n将 {Value1} 张|樱花封印|加入手中。\n|彷徨|：将 {Value1} 张|樱花封印|放入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n将 {Value1} 张|樱花封印|加入手中。\n|彷徨|: 将 {Value1} 张|樱花封印|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterRepositoryOfHirokawa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a {Mana}-cost card is played, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana} 코스트 카드를 사용할 때마다 |보호막|을 {Value1} 얻습니다.",
+        "zh-Hans": "每当打出一张费用为{Mana}的牌时，获得 {Value1} 点|护盾|。"
+      },
+      "authorText": {
+        "ko": "{Mana}-비용의 카드를 사용할 때 마다, |보호막|을 {Value1} 얻습니다.",
+        "zh-Hans": "当{PlayerName}打出一张费用为{Mana}的牌时，获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeathSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the character's turn, they lose 1 life. When applied, the character can no longer gain life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、ライフを1失う。付与されている間、ライフを回復できない。",
+        "zh-Hans": "拥有者的回合结束时，失去 1 点生命。被施加后，拥有者无法回复生命。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、ライフ1を失う。|生者必滅|の影響を受けている時、回復できない。",
+        "zh-Hans": "拥有者的回合结束时，失去 1 点生命。拥有者不能回复生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterReanimateKeywordSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reanimate X",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "返魂 X"
+      },
+      "authorText": {
+        "zh-Hans": "返魂"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterEndlessCherryBlossoms",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value2} |Cherry Blossom Bloom{Value2:plural one='' other='s'}| to the draw pile.\nAt the start of {PlayerName}'s turn, add {Value1} |Cherry Blossom Bloom{Value1:plural one='' other='s'}| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札に|桜の木の開花|を{Value2}枚加える。\n{PlayerName}のターン開始時、山札に|桜の木の開花|を{Value1}枚加える。"
+      },
+      "authorText": {
+        "ja": "山札に|桜の木の開花|を{Value2}枚加える。\n{PlayerName}のターン開始時、 山札に|桜の木の開花|を{Value1}枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLightTrapOfPassingAwaySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Level} card{Level:plural one='' other='s'} played each turn that costs {Mana} is played twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、最初にプレイするコスト{Mana}のカード{Level}枚は二回使用される。",
+        "ko": "매 턴 처음 사용하는 {Mana} 코스트 카드 {Level}장이 두 번 발동합니다."
+      },
+      "authorText": {
+        "ja": "各ターン最初にプレイした{Mana}コストのカードが{Level}回プレイされる。",
+        "ko": "매 턴 처음 사용하는 {Level}장의 {Mana}-비용의 카드가 두번 사용됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDeathOfOnesHome",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\nDraw {Value1} card{Value1:plural one='' other='s'}.\nAt the start of {PlayerName}'s next turn, lose {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\nカードを{Value1}枚引く。\n{PlayerName}の次のターン開始時、ライフを{Value2}失う。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\nカードを{Value1}枚引く。\n{PlayerName}の次のターン開始時、ライフを{Value2}失う"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterLightTrapOfPassingAway",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Mana}-cost card played each turn is played twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "매 턴 처음 사용하는 {Mana} 코스트 카드가 두 번 발동합니다."
+      },
+      "authorText": {
+        "ko": "매 턴 처음 사용하는 {Mana}-비용의 카드가 두번 사용됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPastDance",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Past Dance",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "往昔之舞"
+      },
+      "authorText": {
+        "zh-Hans": "亡舞"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterGhostlyDream",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times to each enemy. |Border|: Gain {Mana}.\n{SelfName} costs {Reduction} less for each card sent from the draw pile to the discard pile this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを{Value1}回与える。|彷徨|: {Mana}を得る。\nこのターン、山札から捨て札に送られたカード1枚につき、{SelfName}のコストが{Reduction}減る。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다. |경계|: {Mana}를 얻습니다.\n이번 턴에 뽑을 카드 더미에서 버린 카드 더미로 보내진 카드 1장마다 {SelfName}의 코스트가 {Reduction} 감소합니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。|彷徨|：获得{Mana}。\n本回合中每有一张牌从抽牌堆进入弃牌堆，{SelfName}的费用就降低{Reduction}。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを{Value1}回与える。\n|彷徨|: {Mana}を得る。\nこのターン中、山札から捨て札に送られたカード1枚につき、{SelfName}のコストが{Reduction}減る。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다. |경계|: {Mana}를 얻습니다.\n{SelfName}의 비용은 이번 턴에 뽑을 카드 더미에서 버린 카드 더미로 간 카드 마다 {Reduction} 감소합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n本回合中每有一张牌从抽牌堆进入弃牌堆，{SelfName}的费用就减少{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPurpleHigan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Can be |Reanimated| for {ZeroMana}.\n|Border|: Apply {Value1} |Law of Mortality| to each enemy. Gain {Mana} then |Exile| {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反魂|する際、コストを{ZeroMana}として扱う。\n|彷徨|: 敵全体に|生者必滅|{Value1}を与える。{Mana}を得て、{SelfName}を|廃棄|する。",
+        "ko": "{ZeroMana}로 |소생|할 수 있습니다.\n|경계|: 모든 적에게 |생자필멸|을 {Value1} 줍니다. {Mana}를 얻고 {SelfName}을(를) |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "|反魂|コストは{ZeroMana}で使用できる。\n|彷徨|: 敵全体に|生者必滅|{Value1}を与える。{Mana}を得て、{SelfName}を|廃棄|する。",
+        "ko": "{ZeroMana}로 |소생|할할 수 있습니다.\n|경계|: 모든 적에게 |생자필멸|을 {Value1} 줍니다. \n{Mana}를 얻고 {SelfName}을 |소멸|됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterCherryBlossomBloom",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Border|: If {SelfName} wasn't played, deal {Damage} damage to the enemy with the least life and |Exile| {SelfName}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|彷徨|: {SelfName}がプレイされていない場合、ライフが最も少ない敵に{Damage}ダメージを与え、{SelfName}を|廃棄|する。 ",
+        "ko": "피해를 {Damage} 줍니다.\n|경계|: {SelfName}이(가) 사용되지 않았다면, 체력이 가장 적은 적에게 피해를 {Damage} 주고 {SelfName}을(를) |소멸|시킵니다. ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|彷徨|：若{SelfName}未被打出，对生命值最低的敌人造成 {Damage} 点伤害，然后|放逐|{SelfName}。 "
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|彷徨|: もし{SelfName}がプレイされてなかったならば、最もライフの少ない敵に{Damage}ダメージを与え、{SelfName}を|廃棄する|。",
+        "ko": "피해를 {Damage} 줍니다.\n|경계|: {SelfName}이 사용하는 것 이외로 발동되었다면, 체력이 가장 적은 적에게 피해를 {Damage} 주고, {SelfName}는 |소멸|됩니다. ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|彷徨|：对生命值最低的敌人造成 {Damage} 点伤害，然后|放逐|{SelfName}。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterNetherworldMysterySpotSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Level} time{Level:plural one='' other='s'} a colored card is played each turn, gain 1 mana of each of that card's color.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン最初の{Level}回、有色のカードをプレイした時、そのカードの色ごとにその色のマナを1得る。",
+        "ko": "매 턴 처음 {Level}번, 유색 카드를 사용할 때 그 카드의 각 색상의 마나를 1씩 얻습니다.",
+        "zh-Hans": "每个回合中，前 {Level} 次打出有色牌时，获得该牌每种颜色的法力各 1 点。"
+      },
+      "authorText": {
+        "ja": "各ターン最初の{Level}枚の色のカードをプレイした時、その色のマナを1得る。",
+        "ko": "매 턴 처음 {Level}번 까지, 유색 카드를 사용할 때 마다, 그 카드의 색깔마다 해당하는 색의 마나를 1 얻습니다.",
+        "zh-Hans": "每个回合中，前 {Level} 张费用为{ZeroMana}的牌被打出后，获得{Mana}并抽 1 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterRiseFromYomi",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rise from Yomi",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "황천 귀환"
+      },
+      "authorText": {
+        "ko": "환상향의 소생"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterEndlessEvening",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nCan be |Reanimated| for {ZeroMana}.\n|Border|: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|反魂|する際、コストを{ZeroMana}として扱う。\n|彷徨|: {Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|反魂|コストは{ZeroMana}で使用できる。\n|彷徨|: {Mana}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterWeepingHigan",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Doesn't prevent |lose the game| effects such as |True Full Moon| or |Event Horizon|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|真実の満月|や|イベント・ホライゾン|などの|ゲーム敗北|効果は防げない。",
+        "zh-Hans": "无法阻止|真实的满月|或|黑洞视界|等导致|游戏失败|的效果。"
+      },
+      "authorText": {
+        "ja": "|真実の満月|や|イベント・ホライゾン|のような|ゲーム敗北|エフェクトは肩代わりできない。\nステータスは自機や敵についているステータスアイコン(バフ・デバフ・特殊効果)のことです。",
+        "zh-Hans": "不会抵挡|真实的满月|或|黑洞视界|之类的牌导致的|死亡|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterAncientPlaceOfDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Law of Mortality| to each enemy.\nWhenever an enemy dies, deal damage equal to half its maximum life to each enemy. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|生者必滅|{Value1}を与える。\n敵が倒れる度に、その最大ライフの半分に等しいダメージを敵全体に与える。 ",
+        "ko": "모든 적에게 |생자필멸|을 {Value1} 줍니다.\n적이 쓰러질 때마다, 그 적의 최대 체력의 절반만큼 모든 적에게 피해를 줍니다. ",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n每当一名敌人死亡时，对所有敌人造成等同于其最大生命值一半的伤害。 "
+      },
+      "authorText": {
+        "ja": "敵全体に|生者必滅|{Value1}を与える。\n敵が倒れるたびに、その最大HPの半分に等しいダメージをすべての敵に与える。",
+        "ko": "모든 적에게 |생자필멸|을 {Value1} 줍니다.\n적이 처치될 시, 그 적의 최대 체력 만큼 모든 적에게 피해를 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|生者必灭|。\n当一个敌人被击败后，对所有敌人造成等同于前者最大生命值的伤害。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterReanimateKeywordSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a card that costs X or less from the discard pile to the hand. It |temporarily costs| <sprite=\"ManaSprite\" name=\"0\">. |Reanimate| cannot add |Reanimate| cards or |Deep Memories|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札からコストX以下のカードを1枚手札に加え、その|臨時コスト|を<sprite=\"ManaSprite\" name=\"0\">にする。|反魂|では|反魂|カードや|深層記憶|を加えることはできない。",
+        "ko": "코스트가 X 이하인 카드를 버린 카드 더미에서 1장 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 <sprite=\"ManaSprite\" name=\"0\">로 변경됩니다. |소생|으로는 |소생| 카드나 |딥 메모리|를 가져올 수 없습니다.",
+        "zh-Hans": "将弃牌堆中一张费用不高于 X 的牌加入手中，它|暂塑|为<sprite=\"ManaSprite\" name=\"0\">。|返魂|无法加入|返魂|牌或|深沉回忆|。"
+      },
+      "authorText": {
+        "ja": "捨て札からコストX以下のカードを1枚手札に加える。|臨時コスト|<sprite=\"ManaSprite\" name=\"0\">。\n|反魂|は|反魂|カード又は|深層記憶|を加えることはできない。",
+        "ko": "비용 X 이하의 카드를 한장 버린 카드 더미에서 손에 넣습니다. 그 카드는 |일시적으로| 비용이 <sprite=\"ManaSprite\" name=\"0\">이 됩니다. |소생|은 |소생|카드 또는 |딥 메모리|를 추가할 수 없습니다.",
+        "zh-Hans": "将弃牌堆中的一张费用总数不高于 X 的牌加入手中，|暂塑|为<sprite=\\\"ManaSprite\\\" name=\\\"0\\\">。无法|返魂|可触发|返魂|的牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterCherryOfHakugyokurou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nCan be |Reanimated| for {ZeroMana}.\n|Border|: Increase {SelfName}'s damage by {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|反魂|する際、コストを{ZeroMana}として扱う。\n|彷徨|: {SelfName}のダメージを{Value1}増加させる。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|返魂|时视为{ZeroMana}。\n|彷徨|：{SelfName}的伤害提高 {Value1} 点。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|反魂|コストは{ZeroMana}で使用できる。\n|彷徨|: {SelfName}のダメージを{Value1}増加させる。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得{Mana}。\n如果本回合中打出过费用为{ZeroMana}的牌，改为获得{ConditionalMana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterDanceOfDreamingButterfly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nPlace up to {Value1} card{Value1:plural one='' other='s'} from the discard pile on top of the draw pile.\n|Dream| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n버린 카드 더미에서 카드를 최대 {Value1}장까지 골라 뽑을 카드 더미 맨 위에 놓습니다.\n|꿈결| {Value2}."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n버린 카드 더미의 카드를 {Value1}장 뽑을 카드 더미 맨 위에 놓습니다.\n|꿈결| {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSelfLoss",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nAt the start of {PlayerName}'s next turn, lose {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n{PlayerName}的下个回合开始时，失去 {Value2} 点生命。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 伤害 {Value1} 次。\n{PlayerName}的下个回合开始时，失去 {Value2} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSaigyoujiParinirvana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies' |Law of Mortality| also triggers at the end of the Player's turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "玩家的回合结束时，敌人的|生者必灭|也会触发。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，也会触发敌人的|生者必灭|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterPathToYomotsuHirasaka",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nCan be |Reanimated| for {Mana}.\n|When Drawn|: Once per turn, Draw {Value1} card{Value1:plural one='' other='s'} and discard {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|反魂|する際、コストを{Mana}として扱う。\n|カードを引いた時|: 1ターンに1回まで、カードを{Value1}枚引き、{SelfName}を捨てる。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n{Mana}로 |소생|할 수 있습니다.\n|카드를 뽑을 시|: 턴마다 한 번, 카드를 {Value1}장 뽑고 {SelfName}을(를) 버립니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|返魂|时视为{Mana}。\n|抽取时|：每回合限一次，抽 {Value1} 张牌，然后丢弃{SelfName}。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|反魂|コストは{Mana}で使用できる。\n|カードを引いた時|: 各ターンにつき１回まで、カードを{Value1}枚引き、{SelfName}を捨てる。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n{Mana}로 |소생|할 수 있습니다.\n|뽑을 시|: 턴마다 한번, 카드를 {Value1}장 뽑고 {SelfName}를 버립니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|返魂|时视为{ZeroMana}。\n|抽取时|：每回合限一次，抽 {Value1} 张牌，然后丢弃{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterInkBlackCherryBlossom",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply {Value1} |Law of Mortality| to each enemy.\n|Border|: Trigger the enemies' |Law of Mortality|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n对所有敌人施加 {Value1} 层|生者必灭|。\n|彷徨|：触发所有敌人的|生者必灭|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n对所有敌人施加 {Value1} |生者必灭|。\n|彷徨|：触发所有敌人的|生者必灭|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterSubtleMelody",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 回合|虚弱|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "YuyukoCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "YuyukoCharacterYoumuFriendSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start {PlayerName}'s turn, the leftmost highest cost card in the hand |temporarily costs| {ZeroMana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、手札で最もコストが高いカードのうち一番左のものを|臨時コスト|{ZeroMana}にする。",
+        "ko": "{PlayerName}의 턴 시작 시, 손에 있는 가장 비싼 카드 중 가장 왼쪽 카드의 코스트가 |일시적으로| {ZeroMana}로 변경됩니다."
+      },
+      "authorText": {
+        "ja": "ターン開始時、手札の左からカウントして一番コストの高いカードのコストを{ZeroMana}にする。",
+        "ko": "{PlayerName}의 턴 시작시, 왼쪽부터 가장 비싼 카드의 비용을 {ZeroMana}로 줄입니다."
+      }
+    }
+  ]
+}

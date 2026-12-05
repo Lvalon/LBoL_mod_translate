@@ -1,0 +1,767 @@
+{
+  "schema": 1,
+  "workshopId": "3719934984",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Doormaker",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Wither",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wither",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "凋萎",
+        "ja": "衰枯",
+        "ko": "시듦",
+        "es": "Marchitez",
+        "fr": "Flétrissement",
+        "de": "Verdorren",
+        "uk": "Зів’янення",
+        "ru": "Увядание",
+        "hu": "Hervadás",
+        "pl": "Więdnięcie",
+        "vi": "Héo Úa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Doormaker",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Wither",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Take {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "|回合結束時|：受到 {Damage} 點傷害。",
+        "ja": "|ターン終了時|：{Damage}ダメージを受ける。",
+        "ko": "|턴 종료 시|: 피해를 {Damage} 받습니다.",
+        "es": "|Al final del turno|: Recibe {Damage} de daño.",
+        "fr": "|Fin du tour| : Subissez {Damage} dégât{Damage:plural one='' other='s'}.",
+        "de": "|Am Ende des Zuges|: Erleide {Damage} Schaden.",
+        "uk": "|Наприкінці ходу|: Отримуєш {Damage} шкоди.",
+        "ru": "|В конце хода|: получите {Damage} урона.",
+        "hu": "|A forduló végén|: {Damage} sebzést kap.",
+        "pl": "|Na końcu tury:| Otrzymaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "|Khi kết thúc lượt|: Chịu {Damage} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Doormaker",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Wither",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Take {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "|回合結束時|：受到 {Damage} 點傷害。",
+        "ja": "|ターン終了時|：{Damage}ダメージを受ける。",
+        "ko": "|턴 종료 시|: 피해를 {Damage} 받습니다.",
+        "es": "|Al final del turno|: Recibe {Damage} de daño.",
+        "fr": "|Fin du tour| : Subissez {Damage} dégât{Damage:plural one='' other='s'}.",
+        "de": "|Am Ende des Zuges|: Erleide {Damage} Schaden.",
+        "uk": "|Наприкінці ходу|: Отримуєш {Damage} шкоди.",
+        "ru": "|В конце хода|: получите {Damage} урона.",
+        "hu": "|A forduló végén|: {Damage} sebzést kap.",
+        "pl": "|Na końcu tury:| Otrzymaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "|Khi kết thúc lượt|: Chịu {Damage} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Doormaker",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Doormaker",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "門扉締造者",
+        "ja": "扉の創造者",
+        "ko": "문을 만드는 자",
+        "es": "Hacedor de puertas",
+        "fr": "Faiseur de portes",
+        "de": "Türenschöpfer",
+        "uk": "Творець дверей",
+        "ru": "Создатель дверей",
+        "hu": "Ajtóalkotó",
+        "pl": "Twórca Wrót",
+        "vi": "Kẻ Tạo Cửa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Doormaker",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Dramatic Opening",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "戲劇性開場",
+        "ja": "劇的な幕開け",
+        "ko": "극적인 시작",
+        "es": "Apertura dramática",
+        "fr": "Ouverture dramatique",
+        "de": "Dramatischer Auftakt",
+        "uk": "Драматичний початок",
+        "ru": "Драматическое начало",
+        "hu": "Drámai nyitány",
+        "pl": "Dramatyczne otwarcie",
+        "vi": "Mở màn kịch tính"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Doormaker",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Hunger",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "飢餓",
+        "ja": "飢え",
+        "ko": "굶주림",
+        "es": "Hambre",
+        "fr": "Faim",
+        "de": "Hunger",
+        "uk": "Голод",
+        "ru": "Голод",
+        "hu": "Éhség",
+        "pl": "Głód",
+        "vi": "Đói Khát"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Doormaker",
+        "Move",
+        2
+      ],
+      "sourceLocale": "en",
+      "source": "Scrutiny",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "審視",
+        "ja": "凝視",
+        "ko": "주시",
+        "es": "Escrutinio",
+        "fr": "Examen",
+        "de": "Musterung",
+        "uk": "Пильний погляд",
+        "ru": "Пристальный взгляд",
+        "hu": "Vizslatás",
+        "pl": "Baczna obserwacja",
+        "vi": "Dòm Xét"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Doormaker",
+        "Move",
+        3
+      ],
+      "sourceLocale": "en",
+      "source": "Grasp",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "緊握",
+        "ja": "締めつけ",
+        "ko": "움켜쥐기",
+        "es": "Agarre",
+        "fr": "Saisie",
+        "de": "Griff",
+        "uk": "Хватка",
+        "ru": "Хватка",
+        "hu": "Szorítás",
+        "pl": "Uścisk",
+        "vi": "Siết Chặt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Aeonglass",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Aeonglass",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "永世沙漏",
+        "ja": "永劫の砂時計",
+        "ko": "영겁의 모래시계",
+        "es": "Reloj de la eternidad",
+        "fr": "Sablier des éons",
+        "de": "Äonenglas",
+        "uk": "Пісочний годинник віків",
+        "ru": "Песочные часы вечности",
+        "hu": "Éonhomokóra",
+        "pl": "Klepsydra Eonów",
+        "vi": "Đồng hồ cát Vĩnh Hằng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Aeonglass",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Ebb",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "消退",
+        "ja": "引き潮",
+        "ko": "쇠퇴",
+        "es": "Reflujo",
+        "fr": "Reflux",
+        "de": "Ebbe",
+        "uk": "Відплив",
+        "ru": "Отлив",
+        "hu": "Apály",
+        "pl": "Odpływ",
+        "vi": "Thoái Triều"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Aeonglass",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Eye Lasers",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "眼部雷射",
+        "ja": "目からレーザー",
+        "ko": "눈 레이저",
+        "es": "Rayos láser oculares",
+        "fr": "Lasers oculaires",
+        "de": "Augenlaser",
+        "uk": "Лазери з очей",
+        "ru": "Лазеры из глаз",
+        "hu": "Szemlézerek",
+        "pl": "Lasery z oczu",
+        "vi": "Tia la-de từ mắt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Doormaker",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "Aeonglass",
+        "Move",
+        2
+      ],
+      "sourceLocale": "en",
+      "source": "Increasing Intensity",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "加大力度",
+        "ja": "強度上昇",
+        "ko": "강도 증가",
+        "es": "Intensidad creciente",
+        "fr": "Intensité croissante",
+        "de": "Steigende Intensität",
+        "uk": "Наростання сили",
+        "ru": "Рост интенсивности",
+        "hu": "Fokozódó intenzitás",
+        "pl": "Narastająca intensywność",
+        "vi": "Tăng cường độ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "HungerSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play an Attack, Defense or Skill，it is |Exiled|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}打出攻擊牌、防禦牌或技能牌時，將該牌|放逐|。",
+        "ja": "{PlayerName}が攻撃、防御、スキルのいずれかのカードを使用するたび、それを|廃棄|する。",
+        "ko": "{PlayerName}가 공격, 방어 또는 스킬 카드를 사용할 때마다 그 카드가 |소멸|합니다.",
+        "es": "Cada vez que {PlayerName} juegue una carta de ataque, defensa o técnica, esa carta se |Exilia|.",
+        "fr": "Chaque fois que {PlayerName} joue une carte d’attaque, de défense ou de talent, cette carte est |Exilée|.",
+        "de": "Immer wenn {PlayerName} eine Angriffs-, Abwehr- oder Fähigkeitskarte spielt, geht diese Karte ins |Exil|.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту атаки, захисту або вміння, та карта |Знищується|.",
+        "ru": "Когда {PlayerName} разыгрывает карту атаки, обороны или умения, эта карта |Изгоняется|.",
+        "hu": "Valahányszor {PlayerName} támadás-, védekezés- vagy készségkártyát játszik ki, a kártya |száműzetésbe| kerül.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagrywa kartę ataku, obrony lub biegłości, ta karta zostaje |Wygnana|.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá Tấn Công, Phòng Thủ hoặc Kỹ Năng, lá đó bị |Trục Xuất|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "HungerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play an Attack, Defense or Skill，it is |Exiled|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}打出攻擊牌、防禦牌或技能牌時，將該牌|放逐|。",
+        "ja": "{PlayerName}が攻撃、防御、スキルのいずれかのカードを使用するたび、それを|廃棄|する。",
+        "ko": "{PlayerName}가 공격, 방어 또는 스킬 카드를 사용할 때마다 그 카드가 |소멸|합니다.",
+        "es": "Cada vez que {PlayerName} juegue una carta de ataque, defensa o técnica, esa carta se |Exilia|.",
+        "fr": "Chaque fois que {PlayerName} joue une carte d’attaque, de défense ou de talent, cette carte est |Exilée|.",
+        "de": "Immer wenn {PlayerName} eine Angriffs-, Abwehr- oder Fähigkeitskarte spielt, geht diese Karte ins |Exil|.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту атаки, захисту або вміння, та карта |Знищується|.",
+        "ru": "Когда {PlayerName} разыгрывает карту атаки, обороны или умения, эта карта |Изгоняется|.",
+        "hu": "Valahányszor {PlayerName} támadás-, védekezés- vagy készségkártyát játszik ki, a kártya |száműzetésbe| kerül.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagrywa kartę ataku, obrony lub biegłości, ta karta zostaje |Wygnana|.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá Tấn Công, Phòng Thủ hoặc Kỹ Năng, lá đó bị |Trục Xuất|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "HungerSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hunger",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "飢餓",
+        "ja": "飢え",
+        "ko": "굶주림",
+        "es": "Hambre",
+        "fr": "Faim",
+        "de": "Hunger",
+        "uk": "Голод",
+        "ru": "Голод",
+        "hu": "Éhség",
+        "pl": "Głód",
+        "vi": "Đói Khát"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ScrutinySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} cannot draw additional cards during {PlayerName}'s turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}無法在自己的回合中額外抽牌。",
+        "ja": "{PlayerName}は自身のターン中、カードを追加で引けない。",
+        "ko": "{PlayerName}는 자신의 턴에 추가로 카드를 뽑을 수 없습니다.",
+        "es": "{PlayerName} no puede robar cartas adicionales durante su turno.",
+        "fr": "{PlayerName} ne peut pas piocher de cartes supplémentaires pendant son tour.",
+        "de": "{PlayerName} kann im eigenen Zug keine zusätzlichen Karten ziehen.",
+        "uk": "{PlayerName} не може добирати додаткові карти протягом свого ходу.",
+        "ru": "{PlayerName} не может брать дополнительные карты в свой ход.",
+        "hu": "{PlayerName} nem húzhat további kártyákat a saját fordulójában.",
+        "pl": "Postać {PlayerName} nie może dobierać dodatkowych kart w swojej turze.",
+        "vi": "{PlayerName} không thể bốc thêm bài trong lượt của mình."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ScrutinySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} cannot draw additional cards during {PlayerName}'s turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}無法在自己的回合中額外抽牌。",
+        "ja": "{PlayerName}は自身のターン中、カードを追加で引けない。",
+        "ko": "{PlayerName}는 자신의 턴에 추가로 카드를 뽑을 수 없습니다.",
+        "es": "{PlayerName} no puede robar cartas adicionales durante su turno.",
+        "fr": "{PlayerName} ne peut pas piocher de cartes supplémentaires pendant son tour.",
+        "de": "{PlayerName} kann im eigenen Zug keine zusätzlichen Karten ziehen.",
+        "uk": "{PlayerName} не може добирати додаткові карти протягом свого ходу.",
+        "ru": "{PlayerName} не может брать дополнительные карты в свой ход.",
+        "hu": "{PlayerName} nem húzhat további kártyákat a saját fordulójában.",
+        "pl": "Postać {PlayerName} nie może dobierać dodatkowych kart w swojej turze.",
+        "vi": "{PlayerName} không thể bốc thêm bài trong lượt của mình."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ScrutinySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Scrutiny",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "審視",
+        "ja": "凝視",
+        "ko": "주시",
+        "es": "Escrutinio",
+        "fr": "Examen",
+        "de": "Musterung",
+        "uk": "Пильний погляд",
+        "ru": "Пристальный взгляд",
+        "hu": "Vizslatás",
+        "pl": "Baczna obserwacja",
+        "vi": "Dòm Xét"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "GraspSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play a card, lose {Any1} of the most abundant mana color.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}打出一張牌，就失去{Any1}，從目前最多的法力顏色扣除。",
+        "ja": "{PlayerName}がカードを使用するたび、その時点で最も多い色のマナを{Any1}失う。",
+        "ko": "{PlayerName}가 카드를 사용할 때마다 가장 많이 남아 있는 색의 마나를 {Any1} 잃습니다.",
+        "es": "Cada vez que {PlayerName} juegue una carta, pierde {Any1} del color de maná que más abunde en tu reserva.",
+        "fr": "Chaque fois que {PlayerName} joue une carte, perdez {Any1} du mana de la couleur dont vous avez le plus.",
+        "de": "Immer wenn {PlayerName} eine Karte spielt, verliere {Any1} der Manafarbe, von der du am meisten hast.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту, втрачайте {Any1} мани того кольору, якого у вас найбільше.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает карту, теряйте {Any1} маны того цвета, которого у вас больше всего.",
+        "hu": "Valahányszor {PlayerName} kijátszik egy kártyát, elveszít {Any1} manát abból a színből, amelyikből a legtöbbje van.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagra kartę, strać {Any1} many z koloru, którego masz najwięcej.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá bài, mất {Any1} mana thuộc màu đang có nhiều nhất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "GraspSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} play a card, lose {Any1} of the most abundant mana color.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}打出一張牌，就失去{Any1}，從目前最多的法力顏色扣除。",
+        "ja": "{PlayerName}がカードを使用するたび、その時点で最も多い色のマナを{Any1}失う。",
+        "ko": "{PlayerName}가 카드를 사용할 때마다 가장 많이 남아 있는 색의 마나를 {Any1} 잃습니다.",
+        "es": "Cada vez que {PlayerName} juegue una carta, pierde {Any1} del color de maná que más abunde en tu reserva.",
+        "fr": "Chaque fois que {PlayerName} joue une carte, perdez {Any1} du mana de la couleur dont vous avez le plus.",
+        "de": "Immer wenn {PlayerName} eine Karte spielt, verliere {Any1} der Manafarbe, von der du am meisten hast.",
+        "uk": "Щоразу, коли {PlayerName} розігрує карту, втрачайте {Any1} мани того кольору, якого у вас найбільше.",
+        "ru": "Каждый раз, когда {PlayerName} разыгрывает карту, теряйте {Any1} маны того цвета, которого у вас больше всего.",
+        "hu": "Valahányszor {PlayerName} kijátszik egy kártyát, elveszít {Any1} manát abból a színből, amelyikből a legtöbbje van.",
+        "pl": "Za każdym razem, gdy postać {PlayerName} zagra kartę, strać {Any1} many z koloru, którego masz najwięcej.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá bài, mất {Any1} mana thuộc màu đang có nhiều nhất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "GraspSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Grasp",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "緊握",
+        "ja": "締めつけ",
+        "ko": "움켜쥐기",
+        "es": "Agarre",
+        "fr": "Saisie",
+        "de": "Griff",
+        "uk": "Хватка",
+        "ru": "Хватка",
+        "hu": "Szorítás",
+        "pl": "Uścisk",
+        "vi": "Siết Chặt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "WitheringPresenceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Every {Value6} cards {PlayerName} play, add {Value1} |Wither| to {PlayerName}'s |Hand|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}每打出 {Value6} 張牌，將 {Value1} 張|凋萎|加入其|手牌|。",
+        "ja": "{PlayerName}がカードを{Value6}枚使用するたび、|衰枯|を{Value1}枚|手札|に加える。",
+        "ko": "{PlayerName}가 카드를 {Value6}장 사용할 때마다 |시듦|을 {Value1}장 |손|에 추가합니다.",
+        "es": "Por cada {Value6} cartas que juegue {PlayerName}, añade {Value1:plural one='% carta' other='% cartas'} de |Marchitez| a su |mano|.",
+        "fr": "Toutes les {Value6} cartes jouées par {PlayerName}, ajoutez {Value1:plural one='% carte' other='% cartes'} |Flétrissement| à sa |main|.",
+        "de": "Füge nach jeweils {Value6} von {PlayerName} gespielten Karten der |Hand| von {PlayerName} {Value1} |Verdorren| hinzu.",
+        "uk": "За кожні {Value6} карт, які розігрує {PlayerName}, додавайте їй у |руку| {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} |«Зів’янення»|.",
+        "ru": "За каждые {Value6} карт, которые разыгрывает {PlayerName}, добавляйте ей в |руку| {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} |«Увядание»|.",
+        "hu": "Valahányszor {PlayerName} kijátszik {Value6} lapot, a |kezébe| kerül {Value1} |Hervadás| kártya.",
+        "pl": "Za każde {Value6} kart zagranych przez postać {PlayerName} dodaj jej do |ręki| {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} |Więdnięcie|.",
+        "vi": "Mỗi khi {PlayerName} chơi đủ {Value6} lá bài, thêm {Value1} lá |Héo Úa| lên |tay| của nhân vật đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "WitheringPresenceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Every {Value6} cards {PlayerName} play, add {Value1} |Wither| to {PlayerName}'s |Hand|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}每打出 {Value6} 張牌，將 {Value1} 張|凋萎|加入其|手牌|。",
+        "ja": "{PlayerName}がカードを{Value6}枚使用するたび、|衰枯|を{Value1}枚|手札|に加える。",
+        "ko": "{PlayerName}가 카드를 {Value6}장 사용할 때마다 |시듦|을 {Value1}장 |손|에 추가합니다.",
+        "es": "Por cada {Value6} cartas que juegue {PlayerName}, añade {Value1:plural one='% carta' other='% cartas'} de |Marchitez| a su |mano|.",
+        "fr": "Toutes les {Value6} cartes jouées par {PlayerName}, ajoutez {Value1:plural one='% carte' other='% cartes'} |Flétrissement| à sa |main|.",
+        "de": "Füge nach jeweils {Value6} von {PlayerName} gespielten Karten der |Hand| von {PlayerName} {Value1} |Verdorren| hinzu.",
+        "uk": "За кожні {Value6} карт, які розігрує {PlayerName}, додавайте їй у |руку| {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'} |«Зів’янення»|.",
+        "ru": "За каждые {Value6} карт, которые разыгрывает {PlayerName}, добавляйте ей в |руку| {Value1:plural one='% карту' few='% карты' many='% карт' other='% карт'} |«Увядание»|.",
+        "hu": "Valahányszor {PlayerName} kijátszik {Value6} lapot, a |kezébe| kerül {Value1} |Hervadás| kártya.",
+        "pl": "Za każde {Value6} kart zagranych przez postać {PlayerName} dodaj jej do |ręki| {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'} |Więdnięcie|.",
+        "vi": "Mỗi khi {PlayerName} chơi đủ {Value6} lá bài, thêm {Value1} lá |Héo Úa| lên |tay| của nhân vật đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Doormaker",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "WitheringPresenceSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "WitheringPresence",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "凋萎氣息",
+        "ja": "衰枯の気配",
+        "ko": "시드는 기운",
+        "es": "Presencia marchitante",
+        "fr": "Présence flétrissante",
+        "de": "Verdorrende Präsenz",
+        "uk": "В’януча присутність",
+        "ru": "Увядающее присутствие",
+        "hu": "Hervasztó jelenlét",
+        "pl": "Więdnąca obecność",
+        "vi": "Hiện Diện Héo Úa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "Doormaker",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "Aeonglass",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Aeonglass",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hant": "永世沙漏",
+        "ja": "永劫の砂時計",
+        "ko": "영겁의 모래시계",
+        "es": "Reloj de la eternidad",
+        "fr": "Sablier des éons",
+        "de": "Äonenglas",
+        "uk": "Пісочний годинник віків",
+        "ru": "Песочные часы вечности",
+        "hu": "Éonhomokóra",
+        "pl": "Klepsydra Eonów",
+        "vi": "Đồng hồ cát Vĩnh Hằng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "Doormaker",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "Aeonglass",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Aeonglass",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hant": "永世沙漏",
+        "ja": "永劫の砂時計",
+        "ko": "영겁의 모래시계",
+        "es": "Reloj de la eternidad",
+        "fr": "Sablier des éons",
+        "de": "Äonenglas",
+        "uk": "Пісочний годинник віків",
+        "ru": "Песочные часы вечности",
+        "hu": "Éonhomokóra",
+        "pl": "Klepsydra Eonów",
+        "vi": "Đồng hồ cát Vĩnh Hằng"
+      }
+    }
+  ]
+}

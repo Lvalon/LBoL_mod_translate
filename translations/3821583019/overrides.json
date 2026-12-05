@@ -1,0 +1,3806 @@
+{
+  "schema": 1,
+  "workshopId": "3821583019",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "AdventureEn.yaml",
+        "AdventureZhHans.yaml"
+      ],
+      "path": [
+        "HearthStone",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Harth Stonebrew",
+      "sourceResource": "AdventureEn.yaml",
+      "values": {
+        "zh-Hant": "哈斯·石酒",
+        "ja": "ハース・ストーンブルー",
+        "ko": "하스 스톤브루",
+        "es": "Harth Stonebrew",
+        "fr": "Harth Stonebrew",
+        "de": "Harth Steinbräu",
+        "uk": "Гарт Каменевар",
+        "ru": "Харт Камневар",
+        "hu": "Harth Stonebrew",
+        "pl": "Harth Kamienny Wywar",
+        "vi": "Harth Stonebrew"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "AdventureEn.yaml",
+        "AdventureZhHans.yaml"
+      ],
+      "path": [
+        "HearthStone",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Hearthstone Tarven",
+      "sourceResource": "AdventureEn.yaml",
+      "values": {
+        "zh-Hant": "爐石酒館",
+        "ja": "ハースストーン酒場",
+        "ko": "하스스톤 선술집",
+        "es": "Taberna de Hearthstone",
+        "fr": "Taverne de Hearthstone",
+        "de": "Hearthstone-Taverne",
+        "uk": "Таверна Hearthstone",
+        "ru": "Таверна Hearthstone",
+        "hu": "Hearthstone fogadó",
+        "pl": "Karczma Hearthstone",
+        "vi": "Quán Trọ Hearthstone"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "FirstCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Five Signs of the Dying Deva",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "天人亦五衰",
+        "ja": "天人の五衰",
+        "ko": "천인의 오쇠",
+        "es": "Los cinco signos de la decadencia de un deva",
+        "fr": "Les cinq signes du déclin d’un deva",
+        "de": "Die fünf Zeichen des Verfalls eines Deva",
+        "uk": "П’ять ознак згасання деви",
+        "ru": "Пять признаков угасания дэва",
+        "hu": "A déva hanyatlásának öt jele",
+        "pl": "Pięć oznak upadku dewy",
+        "vi": "Thiên Nhân Ngũ Suy"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "FirstCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On| , |Vulnerable| , |Weak| , |Temp Firepower Down| , |Law of Mortality| to the enemy.\nIf the target is |Flawless|, double the effect.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "施加 {Value1} 層 |鎖定|、|易傷|、|虛弱|、|暫失火力|、|生者必滅|。\n如果目標具有 |天衣無縫|，效果翻倍。",
+        "ja": "敵に|ロックオン|、|弱体|、|脱力|、|臨時火力ダウン|、|生者必滅|をそれぞれ{Value1}与える。\n対象が|天衣無縫|を持つなら、効果は2倍になる。",
+        "ko": "적에게 |록온|, |취약|, |허약|, |일시 화력 저하|, |생자필멸|을 각각 {Value1} 부여합니다.\n대상에게 |천의무봉|이 있으면 효과가 두 배가 됩니다.",
+        "es": "Aplica al enemigo {Value1} de |Marcado|, |Vulnerable|, |Débil|, |Reducción temporal de poder| y |Ley de la mortalidad|.\nSi el objetivo tiene |Perfección|, duplica el efecto.",
+        "fr": "Appliquez à l’ennemi {Value1} de chacun des effets suivants : |Verrouillé|, |Vulnérable|, |Faible|, |Diminution Temporaire de Puissance| et |Loi de la Mortalité|.\nSi la cible est |Parfaite|, doublez l’effet.",
+        "de": "Füge dem Feind je {Value1} |Anvisieren|, |Verwundbar|, |Schwach|, |Temporär Feuerkraft Senken| und |Gesetz der Sterblichkeit| zu.\nIst das Ziel |Makellos|, wird der Effekt verdoppelt.",
+        "uk": "Накладає на ворога по {Value1} ефектів |Ціль|, |Вразливість|, |Слабкість|, |Тимчасова Втрата Сили| та |Закон Смертності|.\nЯкщо ціль має |Бездоганність|, ефект подвоюється.",
+        "ru": "Накладывает на врага по {Value1} эффектов |Захват|, |Уязвимость|, |Слабость|, |Временное понижение Огневой мощи| и |Закон смертности|.\nЕсли на цели есть |Безупречность|, эффект удваивается.",
+        "hu": "{Value1} |Rögzítést|, |Sebezhetőséget|, |Gyengét|, |Ideglenes Csökkentett Tűzerőt| és |Halandóság Törvényét| ad az ellenfélnek.\nHa a célpont |Hibátlan|, a hatás megduplázódik.",
+        "pl": "Nałóż na wroga po {Value1} efektów |Namiar|, |Wrażliwy|, |Słabość|, |Tymczasowa Utrata Mocy| i |Prawo Śmiertelności|.\nJeśli cel ma |Nieskazitelny Jedwab|, podwój efekt.",
+        "vi": "Áp dụng lên kẻ địch {Value1} cộng dồn mỗi hiệu ứng |Bị Nhắm Tới|, |Dễ Tổn Hại|, |Suy Nhược|, |Tạm Giảm Hỏa Lực| và |Sinh Giả Tất Diệt|.\nNếu mục tiêu có |Không Tì Vết|, nhân đôi hiệu ứng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "RenoJackson",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reno Jackson",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "雷諾·傑克遜",
+        "ja": "レノ・ジャクソン",
+        "ko": "리노 잭슨",
+        "es": "Reno Jackson",
+        "fr": "Reno Jackson",
+        "de": "Reno Jackson",
+        "uk": "Рено Джексон",
+        "ru": "Рено Джексон",
+        "hu": "Reno Jackson",
+        "pl": "Reno Jackson",
+        "vi": "Reno Jackson"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "RenoJackson",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Draw {Value1} card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendP} 抽 {Value1} 張牌。",
+        "ja": "{FriendP} カードを{Value1}枚引く。",
+        "ko": "{FriendP} 카드를 {Value1}장 뽑습니다.",
+        "es": "{FriendP} Roba {Value1:plural one='% carta' other='% cartas'}.",
+        "fr": "{FriendP} Piochez {Value1:plural one='% carte' other='% cartes'}.",
+        "de": "{FriendP} Ziehe {Value1:plural one='% Karte' other='% Karten'}.",
+        "uk": "{FriendP} Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.",
+        "ru": "{FriendP} Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.",
+        "hu": "{FriendP} Húz {Value1} kártyát.",
+        "pl": "{FriendP} Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.",
+        "vi": "{FriendP} Bốc {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "RenoJackson",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} If your draw pile, hand and discard pile has no duplicates, fully heal player. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendU} 若抽牌堆、手牌和棄牌堆合計沒有重複的卡牌，將生命恢復至上限。|一次性|",
+        "ja": "{FriendU} 山札・手札・捨て札の中に同じカードがなければ、ライフを全回復する。|消尽|",
+        "ko": "{FriendU} 뽑을 카드 더미, 손, 버린 카드 더미를 합쳐 중복된 카드가 없다면 체력을 모두 회복합니다. |일회성|",
+        "es": "{FriendU} Si no hay cartas repetidas entre tu mano, la pila de robo y la de descarte, recupera toda tu vida. |Desvanecer|",
+        "fr": "{FriendU} Si votre main, votre pioche et votre défausse ne contiennent aucun doublon, récupérez tous vos points de vie. |Jetable|",
+        "de": "{FriendU} Gibt es in Hand, Zieh- und Ablagestapel zusammen keine doppelten Karten, stelle dein gesamtes Leben wieder her. |Einweg|",
+        "uk": "{FriendU} Якщо серед карт у руці, стосі добору та стосі скиду немає повторів, повністю відновлює здоров’я. |Одноразова|",
+        "ru": "{FriendU} Если среди карт в руке, стопке добора и стопке сброса нет повторов, полностью восстановите здоровье. |Одноразовая|",
+        "hu": "{FriendU} Ha a kézben, a húzó és a dobó halomban együtt nincsenek ismétlődő kártyák, teljesen helyreállítja az életerőt. |Kámfor|",
+        "pl": "{FriendU} Jeśli na ręce, w stosie doboru i stosie odrzuconych nie ma powtarzających się kart, odzyskaj całe życie. |Przepadająca|",
+        "vi": "{FriendU} Nếu không có lá nào trùng nhau trong tay, chồng bài bốc và chồng bài bỏ, hồi đầy HP. |Dùng Một Lần|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BrannBronzebeard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Brann Bronzebeard",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "布萊恩·銅須",
+        "ja": "ブラン・ブロンズビアード",
+        "ko": "브란 브론즈비어드",
+        "es": "Brann Barbabronce",
+        "fr": "Brann Barbe-de-Bronze",
+        "de": "Brann Bronzebart",
+        "uk": "Бранн Бронзобород",
+        "ru": "Бранн Бронзобород",
+        "hu": "Brann Bronzebeard",
+        "pl": "Brann Miedziobrody",
+        "vi": "Brann Bronzebeard"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BrannBronzebeard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Gain {Block} Block.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendP} 獲得 {Block} 點格擋。",
+        "ja": "{FriendP} {Block}ブロックを得る。",
+        "ko": "{FriendP} 방어를 {Block} 얻습니다.",
+        "es": "{FriendP} Gana {Block} de Bloqueo.",
+        "fr": "{FriendP} Gagnez {Block} Bouclier{Block:plural one='' other='s'}.",
+        "de": "{FriendP} Erhalte {Block} Block.",
+        "uk": "{FriendP} Отримуєш {Block} Блоку.",
+        "ru": "{FriendP} Даёт {Block} Защиты.",
+        "hu": "{FriendP} {Block} Blokkolást ad.",
+        "pl": "{FriendP} Zyskaj {Block} Bloku.",
+        "vi": "{FriendP} Nhận {Block} Khiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BrannBronzebeard",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Get another starting Exhibit. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendU} 獲得另一個初始光耀展品。|一次性|",
+        "ja": "{FriendU} もう一つの初期展示品を得る。|消尽|",
+        "ko": "{FriendU} 다른 시작 전시품을 얻습니다. |일회성|",
+        "es": "{FriendU} Obtén la otra Exhibición inicial. |Desvanecer|",
+        "fr": "{FriendU} Obtenez l’autre Merveille de départ. |Jetable|",
+        "de": "{FriendU} Erhalte das andere Startexponat. |Einweg|",
+        "uk": "{FriendU} Отримуєш інший початковий Експонат. |Одноразова|",
+        "ru": "{FriendU} Получите другой начальный Экспонат. |Одноразовая|",
+        "hu": "{FriendU} Megkapja a másik kezdő Kiállítási Tárgyat. |Kámfor|",
+        "pl": "{FriendU} Zdobądź drugi początkowy Eksponat. |Przepadająca|",
+        "vi": "{FriendU} Nhận Bảo Vật khởi đầu còn lại. |Dùng Một Lần|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EliseStarseeker",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Elise Starseeker",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "伊莉斯·逐星",
+        "ja": "エリーズ・スターシーカー",
+        "ko": "엘리스 스타시커",
+        "es": "Elise Buscaestelar",
+        "fr": "Élise Cherchétoile",
+        "de": "Elise Sternensucher",
+        "uk": "Еліза Зорешукачка",
+        "ru": "Элиза Звездочёт",
+        "hu": "Elise Starseeker",
+        "pl": "Eliza Astrowidzka",
+        "vi": "Elise Starseeker"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EliseStarseeker",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Gain{Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendP} 獲得{Mana}。",
+        "ja": "{FriendP} {Mana}を得る。",
+        "ko": "{FriendP} {Mana}를 얻습니다.",
+        "es": "{FriendP} Gana {Mana}.",
+        "fr": "{FriendP} Gagnez {Mana}.",
+        "de": "{FriendP} Erhalte {Mana}.",
+        "uk": "{FriendP} Отримуєш {Mana}.",
+        "ru": "{FriendP} Даёт {Mana}.",
+        "hu": "{FriendP} {Mana} manát ad.",
+        "pl": "{FriendP} Zyskaj {Mana}.",
+        "vi": "{FriendP} Nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EliseStarseeker",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Shuffle {Value1} 'Map to the Golden Monkey' to discard pile. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendU} 將 {Value1} 張黃金猿藏寶圖洗入棄牌堆。|一次性|",
+        "ja": "{FriendU} 「黄金のサルへの地図」{Value1}枚を捨て札に混ぜる。|消尽|",
+        "ko": "{FriendU} 「황금 원숭이 지도」 {Value1}장을 버린 카드 더미에 섞어 넣습니다. |일회성|",
+        "es": "{FriendU} Baraja en la pila de descarte {Value1:plural one='% copia' other='% copias'} de «Mapa del Mono Dorado». |Desvanecer|",
+        "fr": "{FriendU} Mélangez {Value1:plural one='% copie' other='% copies'} de « Carte du Singe doré » dans la défausse. |Jetable|",
+        "de": "{FriendU} Mische {Value1:plural one='% Exemplar' other='% Exemplare'} von „Karte zum Goldenen Affen“ in den Ablagestapel. |Einweg|",
+        "uk": "{FriendU} Замішує в стос скиду {Value1:plural one='% копію' few='% копії' many='% копій'} карти «Мапа до Золотої Мавпи». |Одноразова|",
+        "ru": "{FriendU} Замешайте в стопку сброса {Value1:plural one='% копию' few='% копии' many='% копий'} карты «Карта к Золотой Обезьяне». |Одноразовая|",
+        "hu": "{FriendU} {Value1} „Térkép az aranymajomhoz” kártyát kever a dobó halomba. |Kámfor|",
+        "pl": "{FriendU} Wtasuj do stosu odrzuconych {Value1:plural one='% kopię' few='% kopie' many='% kopii'} karty „Mapa do Złotej Małpy”. |Przepadająca|",
+        "vi": "{FriendU} Trộn {Value1} lá Bản Đồ Đến Khỉ Vàng vào chồng bài bỏ. |Dùng Một Lần|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkeyMap",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Map to the Golden Monkey",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "黃金猿藏寶圖",
+        "ja": "黄金のサルへの地図",
+        "ko": "황금 원숭이 지도",
+        "es": "Mapa del Mono Dorado",
+        "fr": "Carte du Singe doré",
+        "de": "Karte zum Goldenen Affen",
+        "uk": "Мапа до Золотої Мавпи",
+        "ru": "Карта к Золотой Обезьяне",
+        "hu": "Térkép az aranymajomhoz",
+        "pl": "Mapa do Złotej Małpy",
+        "vi": "Bản Đồ Đến Khỉ Vàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkeyMap",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shuffle {Value1} Golden Monkey to discard pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "將 {Value1} 張黃金猿洗入棄牌堆。",
+        "ja": "「黄金のサル」{Value1}枚を捨て札に混ぜる。",
+        "ko": "「황금 원숭이」 {Value1}장을 버린 카드 더미에 섞어 넣습니다.",
+        "es": "Baraja en la pila de descarte {Value1:plural one='% copia' other='% copias'} de «Mono Dorado».",
+        "fr": "Mélangez {Value1:plural one='% copie' other='% copies'} de « Singe doré » dans la défausse.",
+        "de": "Mische {Value1:plural one='% Exemplar' other='% Exemplare'} von „Goldener Affe“ in den Ablagestapel.",
+        "uk": "Замішує в стос скиду {Value1:plural one='% копію' few='% копії' many='% копій'} карти «Золота Мавпа».",
+        "ru": "Замешайте в стопку сброса {Value1:plural one='% копию' few='% копии' many='% копий'} карты «Золотая Обезьяна».",
+        "hu": "{Value1} Aranymajom kártyát kever a dobó halomba.",
+        "pl": "Wtasuj do stosu odrzuconych {Value1:plural one='% kopię' few='% kopie' many='% kopii'} karty „Złota Małpa”.",
+        "vi": "Trộn {Value1} lá Khỉ Vàng vào chồng bài bỏ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkey",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Golden Monkey",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "黃金猿",
+        "ja": "黄金のサル",
+        "ko": "황금 원숭이",
+        "es": "Mono Dorado",
+        "fr": "Singe doré",
+        "de": "Goldener Affe",
+        "uk": "Золота Мавпа",
+        "ru": "Золотая Обезьяна",
+        "hu": "Aranymajom",
+        "pl": "Złota Małpa",
+        "vi": "Khỉ Vàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkey",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Permanent |Upgrade| {PlayerName}'s' every card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "永久|升級|{PlayerName}的所有牌。",
+        "ja": "{PlayerName}のすべてのカードを永続的に|アップグレード|する。",
+        "ko": "{PlayerName}의 모든 카드를 영구적으로 |강화|합니다.",
+        "es": "|Mejora| permanentemente todas las cartas de {PlayerName}.",
+        "fr": "|Améliorez| définitivement toutes les cartes de {PlayerName}.",
+        "de": "|Verbessere| alle Karten von {PlayerName} dauerhaft.",
+        "uk": "Назавжди |покращує| всі карти гравця {PlayerName}.",
+        "ru": "Навсегда |улучшите| все карты персонажа {PlayerName}.",
+        "hu": "Végleg |fejleszti| {PlayerName} összes kártyáját.",
+        "pl": "Trwale |ulepsz| wszystkie karty postaci {PlayerName}.",
+        "vi": "|Nâng Cấp| vĩnh viễn mọi lá bài của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "SirFinley",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sir Finley Mrrgglton",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "芬利·莫格頓爵士",
+        "ja": "サー・フィンレー・マルグルトン",
+        "ko": "핀리 므르글턴 경",
+        "es": "Sir Finley Mrrgglton",
+        "fr": "Sir Finley Mrrgglton",
+        "de": "Sir Finley Mrrgglton",
+        "uk": "Сер Фінлі Мррґґлтон",
+        "ru": "Сэр Финли Мрргглтон",
+        "hu": "Sir Finley Mrrgglton",
+        "pl": "Sir Płetwin Mrrggłton",
+        "vi": "Ngài Finley Mrrgglton"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "SirFinley",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Random |Upgrade| {Value1} card in hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendP} 隨機|升級| {Value1} 張手牌。",
+        "ja": "{FriendP} 手札のランダムなカード{Value1}枚を|アップグレード|する。",
+        "ko": "{FriendP} 무작위 손 카드 {Value1}장을 |강화|합니다.",
+        "es": "{FriendP} |Mejora| {Value1:plural one='% carta aleatoria' other='% cartas aleatorias'} de tu mano.",
+        "fr": "{FriendP} |Améliorez| au hasard {Value1:plural one='% carte' other='% cartes'} de votre main.",
+        "de": "{FriendP} |Verbessere| {Value1:plural one='% zufällige Handkarte' other='% zufällige Handkarten'}.",
+        "uk": "{FriendP} |Покращує| випадкові карти з руки в кількості {Value1}.",
+        "ru": "{FriendP} |Улучшите| {Value1:plural one='% случайную карту' few='% случайные карты' many='% случайных карт'} в руке.",
+        "hu": "{FriendP} A kézből {Value1} véletlenszerű kártyát |fejleszt|.",
+        "pl": "{FriendP} |Ulepsz| {Value1:plural one='% losową kartę' few='% losowe karty' many='% losowych kart'} na ręce.",
+        "vi": "{FriendP} |Nâng Cấp| {Value1} lá ngẫu nhiên trên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "SirFinley",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Gain {Value2} <sprite=\"Point\" name=\"Power\">.\n{PlayerName}'s Spell Card will have both Spell Card effect. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendU} 獲得 {Value2} <sprite=\"Point\" name=\"Power\">。\n{PlayerName}的符卡將具有兩種符卡的效果。|一次性|",
+        "ja": "{FriendU} {Value2} <sprite=\"Point\" name=\"Power\">を得る。\n{PlayerName}のスペルカードは2種類の効果を発動する。|消尽|",
+        "ko": "{FriendU} {Value2} <sprite=\"Point\" name=\"Power\">를 얻습니다.\n{PlayerName}의 스펠 카드에 두 스펠 카드의 효과가 모두 적용됩니다. |일회성|",
+        "es": "{FriendU} Gana {Value2} <sprite=\"Point\" name=\"Power\">.\nLa Spell Card de {PlayerName} tendrá los efectos de ambas Spell Cards. |Desvanecer|",
+        "fr": "{FriendU} Gagnez {Value2} <sprite=\"Point\" name=\"Power\">.\nLa Carte Sort de {PlayerName} aura les effets des deux Cartes Sorts. |Jetable|",
+        "de": "{FriendU} Erhalte {Value2} <sprite=\"Point\" name=\"Power\">.\n{PlayerName}s Zauberkarte erhält die Effekte beider Zauberkarten. |Einweg|",
+        "uk": "{FriendU} Отримуєш {Value2} <sprite=\"Point\" name=\"Power\">.\nКарта Вмінь персонажа {PlayerName} матиме ефекти обох Карт Вмінь. |Одноразова|",
+        "ru": "{FriendU} Получите {Value2} <sprite=\"Point\" name=\"Power\">.\nСпелл-карта персонажа {PlayerName} получит эффекты обеих Спелл-карт. |Одноразовая|",
+        "hu": "{FriendU} {Value2} <sprite=\"Point\" name=\"Power\">-t ad.\n{PlayerName} Varázskártyája mindkét Varázskártya hatását megkapja. |Kámfor|",
+        "pl": "{FriendU} Zyskaj {Value2} <sprite=\"Point\" name=\"Power\">.\nKarta Zaklęć postaci {PlayerName} zyska efekty obu Kart Zaklęć. |Przepadająca|",
+        "vi": "{FriendU} Nhận {Value2} <sprite=\"Point\" name=\"Power\">.\nBài Phép của {PlayerName} sẽ có hiệu ứng của cả hai Bài Phép. |Dùng Một Lần|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Raffam",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Arch-Thief Rafaam",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "虛靈大盜拉法姆",
+        "ja": "大怪盗ラファーム",
+        "ko": "대도 라팜",
+        "es": "Archiladrón Rafaam",
+        "fr": "Rafaam, le voleur suprême",
+        "de": "Erzdieb Rafaam",
+        "uk": "Архізлодій Рафаам",
+        "ru": "Верховный вор Рафаам",
+        "hu": "Rafaam, a mestertolvaj",
+        "pl": "Arc złodziej Rafaam",
+        "vi": "Đại Đạo Rafaam"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Raffam",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Apply {Value1} |Vulnerable| or |Weak| to all enemies.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendP} 對所有敵人隨機施加 {Value1} 層|易傷|或|虛弱|。",
+        "ja": "{FriendP} 敵全体に|弱体|か|脱力|のどちらかをランダムに{Value1}ターン与える。",
+        "ko": "{FriendP} 모든 적에게 |취약| 또는 |허약| 중 하나를 무작위로 {Value1} 부여합니다.",
+        "es": "{FriendP} Aplica al azar a todos los enemigos {Value1} de |Vulnerable| o |Débil|.",
+        "fr": "{FriendP} Appliquez au hasard {Value1} de |Vulnérable| ou de |Faible| à tous les ennemis.",
+        "de": "{FriendP} Füge allen Feinden nach Zufall {Value1} |Verwundbar| oder |Schwach| zu.",
+        "uk": "{FriendP} Випадково накладає на всіх ворогів {Value1} |Вразливості| або |Слабкості|.",
+        "ru": "{FriendP} Наложите на всех врагов {Value1} |Уязвимости| или |Слабости| случайным образом.",
+        "hu": "{FriendP} Véletlenszerűen {Value1} |Sebezhetőséget| vagy |Gyengét| ad minden ellenfélnek.",
+        "pl": "{FriendP} Nałóż na wszystkich wrogów losowo {Value1} efektów |Wrażliwy| lub |Słabość|.",
+        "vi": "{FriendP} Ngẫu nhiên áp dụng {Value1} |Dễ Tổn Hại| hoặc |Suy Nhược| lên mọi kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Raffam",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} |Discover| {Value2} powerful Artifact, and add it to {PlayerName}'s library. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{FriendU} |發現| {Value2} 張強大的神器牌，並將其加入{PlayerName}的牌庫。|一次性|",
+        "ja": "{FriendU} 強力なアーティファクト{Value2}枚を|発見|し、{PlayerName}のデッキに加える。|消尽|",
+        "ko": "{FriendU} 강력한 유물 카드 {Value2}장을 |발견|해 {PlayerName}의 덱에 넣습니다. |일회성|",
+        "es": "{FriendU} |Descubre| {Value2:plural one='% Artefacto poderoso' other='% Artefactos poderosos'} y añade la selección a la Biblioteca de {PlayerName}. |Desvanecer|",
+        "fr": "{FriendU} |Découvrez| {Value2:plural one='% puissant Artefact' other='% puissants Artefacts'} et ajoutez votre choix à la Bibliothèque de {PlayerName}. |Jetable|",
+        "de": "{FriendU} |Entdecke| {Value2:plural one='% mächtiges Artefakt' other='% mächtige Artefakte'} und füge deine Auswahl {PlayerName}s Bibliothek hinzu. |Einweg|",
+        "uk": "{FriendU} |Відкриваєш| могутні Артефакти в кількості {Value2} й додаєш вибране до Бібліотеки персонажа {PlayerName}. |Одноразова|",
+        "ru": "{FriendU} |Раскопайте| {Value2:plural one='% могучий Артефакт' few='% могучих Артефакта' many='% могучих Артефактов'} и добавьте выбранное в Колоду персонажа {PlayerName}. |Одноразовая|",
+        "hu": "{FriendU} |Felfedez| {Value2} erős ereklyét, és a kiválasztottat {PlayerName} könyvtárába teszi. |Kámfor|",
+        "pl": "{FriendU} |Odkryj| {Value2:plural one='% potężny Artefakt' few='% potężne Artefakty' many='% potężnych Artefaktów'} i dodaj wybór do Biblioteki postaci {PlayerName}. |Przepadająca|",
+        "vi": "{FriendU} |Khám Phá| {Value2} lá cổ vật hùng mạnh và thêm lựa chọn vào thư viện của {PlayerName}. |Dùng Một Lần|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "MirrorOfDoom",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mirror of Doom",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "末日鏡像",
+        "ja": "破滅の鏡",
+        "ko": "파멸의 거울",
+        "es": "Espejo de fatalidad",
+        "fr": "Miroir de malheur",
+        "de": "Spiegel der Verdammnis",
+        "uk": "Дзеркало загибелі",
+        "ru": "Зеркало рока",
+        "hu": "A végzet tükre",
+        "pl": "Zwierciadło zagłady",
+        "vi": "Gương Tận Thế"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "MirrorOfDoom",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add |p:completely random| card to your hand until it's full. They |temporarily costs|{Mana},and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "用|p:完全隨機|的卡牌加入手中，直到手牌上限。它們|暫塑|為{Mana}，具有|放逐|、|虛無|。",
+        "ja": "手札が上限になるまで|p:完全にランダム|なカードを手札に加える。それらのコストは|一時的に|{Mana}になり、|廃棄|と|虚無|を得る。",
+        "ko": "손이 가득 찰 때까지 |p:완전히 무작위| 카드를 손에 추가합니다. 그 카드들은 |일시적으로 비용이| {Mana}이 되며 |소멸|과 |휘발성|을 얻습니다.",
+        "es": "Añade cartas |p:completamente aleatorias| a tu mano hasta llenarla. |Cuestan temporalmente| {Mana} y tienen |Exilio| y |Etéreo|.",
+        "fr": "Ajoutez des cartes |p:entièrement aléatoires| à votre main jusqu’à ce qu’elle soit pleine. Elles |coûtent temporairement| {Mana} et reçoivent |Exil| et |Éthéré|.",
+        "de": "Fülle deine Hand mit |p:vollkommen zufälligen| Karten. Sie |kosten vorübergehend| {Mana} und erhalten |Exil| und |Ätherisch|.",
+        "uk": "Додає |p:цілком випадкові| карти в руку, доки вона не заповниться. Вони |тимчасово коштують| {Mana} та отримують |Знищується| і |Ефемерна|.",
+        "ru": "Добавляйте в руку |p:совершенно случайные| карты, пока рука не заполнится. Они |временно стоят| {Mana} и получают |Изгнание| и |Эфирная|.",
+        "hu": "|p:Teljesen véletlenszerű| kártyákkal tölti fel a kezet. Ezek |ideiglenesen| {Mana} manába kerülnek, és |Száműz|, valamint |Éteri| hatást kapnak.",
+        "pl": "Zapełnij rękę |p:całkowicie losowymi| kartami. |Tymczasowo kosztują| {Mana} i zyskują |Wygnaj| oraz |Eteryczna|.",
+        "vi": "Thêm các lá |p:hoàn toàn ngẫu nhiên| vào tay đến khi đầy. Chúng |tạm thời có giá| {Mana} và có |Trục Xuất| cùng |Hư Vô|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TimepieceOfHorror",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Timepiece of Horror",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "恐怖喪鐘",
+        "ja": "恐怖の時計",
+        "ko": "공포의 시계",
+        "es": "Reloj del horror",
+        "fr": "Horloge de l’horreur",
+        "de": "Chronometer des Grauens",
+        "uk": "Годинник жаху",
+        "ru": "Часы ужаса",
+        "hu": "A rémület órája",
+        "pl": "Zegar grozy",
+        "vi": "Đồng Hồ Kinh Hoàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TimepieceOfHorror",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "對隨機敵人造成 {Damage} 點傷害 {Value1} 次。",
+        "ja": "ランダムな敵に{Damage}ダメージを{Value1}回与える。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Inflige {Damage} de daño a un enemigo aleatorio {Value1:plural one='% vez' other='% veces'}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire {Value1} fois.",
+        "de": "Verursache an einem zufälligen Feind {Value1} Mal {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди випадковому ворогу {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона случайному врагу {Value1:plural one='% раз' few='% раза' many='% раз'}.",
+        "hu": "{Damage} sebzést okoz egy véletlenszerű ellenfélnek {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi {Value1:plural one='% raz' other='% razy'}.",
+        "vi": "Gây {Damage} sát thương ngẫu nhiên {Value1} lần lên kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "LanternOfPower",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lantern of Power",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "能量之光",
+        "ja": "力のランタン",
+        "ko": "힘의 등불",
+        "es": "Farol de poder",
+        "fr": "Lanterne de puissance",
+        "de": "Laterne der Macht",
+        "uk": "Ліхтар сили",
+        "ru": "Фонарь силы",
+        "hu": "A hatalom lámpása",
+        "pl": "Latarnia mocy",
+        "vi": "Đèn Lồng Sức Mạnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "LanternOfPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower| and |Spirit|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} 點|火力|和|靈力|。",
+        "ja": "{Value1}点の|火力|と|霊力|を得る。",
+        "ko": "|화력|과 |영력|을 {Value1} 얻습니다.",
+        "es": "Gana {Value1} de |Poder| y |Espíritu|.",
+        "fr": "Gagnez {Value1} |Puissance{Value1:plural one='' other='s'}| et |Esprit{Value1:plural one='' other='s'}|.",
+        "de": "Erhalte {Value1} |Feuerkraft| und |Geist|.",
+        "uk": "Отримуєш {Value1} |Сили| та |Духу|.",
+        "ru": "Даёт {Value1} |Огневой мощи| и |Духовности|.",
+        "hu": "{Value1} |Tűzerőt| és |Lelket| ad.",
+        "pl": "Zyskaj {Value1} |Mocy| i |Uduchowienia|.",
+        "vi": "Nhận {Value1} |Hỏa Lực| và |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GreatZephrys",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Zephrys the Great",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "了不起的傑弗里斯",
+        "ja": "偉大なるゼフリス",
+        "ko": "위대한 제피르스",
+        "es": "Zephrys el Grande",
+        "fr": "Zéphrys le Grand",
+        "de": "Zephrys der Große",
+        "uk": "Зефріс Великий",
+        "ru": "Зефрис Великий",
+        "hu": "Zephrys, a Nagy",
+        "pl": "Zephrys Wielki",
+        "vi": "Zephrys Vĩ Đại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GreatZephrys",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If your library has no duplicates, wish for the |p:perfect| card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "如果你的牌庫裡沒有相同的牌，則可以許願獲得一張|p:完美|的卡牌。",
+        "ja": "デッキに同じカードがなければ、|p:完璧な|カードを願って手に入れる。",
+        "ko": "덱에 중복된 카드가 없다면 소원을 빌어 |p:완벽한| 카드를 얻습니다.",
+        "es": "Si no hay cartas repetidas en tu Biblioteca, pide como deseo la carta |p:perfecta|.",
+        "fr": "Si votre Bibliothèque ne contient aucun doublon, faites le vœu d’obtenir la carte |p:parfaite|.",
+        "de": "Enthält deine Bibliothek keine doppelten Karten, wünsche dir die |p:perfekte| Karte.",
+        "uk": "Якщо в Бібліотеці немає повторів, загадуєш бажання отримати |p:ідеальну| карту.",
+        "ru": "Если в Колоде нет повторов, загадайте желание получить |p:идеальную| карту.",
+        "hu": "Ha a könyvtárban nincsenek ismétlődő kártyák, kívánd a |p:tökéletes| kártyát.",
+        "pl": "Jeśli w Bibliotece nie ma powtarzających się kart, zażycz sobie |p:idealnej| karty.",
+        "vi": "Nếu thư viện không có lá nào trùng nhau, hãy ước lấy lá bài |p:hoàn hảo|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GreatZephrys",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "If your library has no duplicates, wish for the |p:perfect| card and upgrade it.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "如果你的牌庫裡沒有相同的牌，則可以許願獲得一張|p:完美|的卡牌，並將其升級。",
+        "ja": "デッキに同じカードがなければ、|p:完璧な|カードを願って手に入れ、それをアップグレードする。",
+        "ko": "덱에 중복된 카드가 없다면 소원을 빌어 |p:완벽한| 카드를 얻고 강화합니다.",
+        "es": "Si no hay cartas repetidas en tu Biblioteca, pide como deseo la carta |p:perfecta| y mejórala.",
+        "fr": "Si votre Bibliothèque ne contient aucun doublon, faites le vœu d’obtenir la carte |p:parfaite| et améliorez-la.",
+        "de": "Enthält deine Bibliothek keine doppelten Karten, wünsche dir die |p:perfekte| Karte und verbessere sie.",
+        "uk": "Якщо в Бібліотеці немає повторів, загадуєш бажання отримати |p:ідеальну| карту й покращуєш її.",
+        "ru": "Если в Колоде нет повторов, загадайте желание получить |p:идеальную| карту и улучшите её.",
+        "hu": "Ha a könyvtárban nincsenek ismétlődő kártyák, kívánd a |p:tökéletes| kártyát, majd fejleszd.",
+        "pl": "Jeśli w Bibliotece nie ma powtarzających się kart, zażycz sobie |p:idealnej| karty i ulepsz ją.",
+        "vi": "Nếu thư viện không có lá nào trùng nhau, hãy ước lấy lá bài |p:hoàn hảo| và nâng cấp nó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Cthun",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "C'Thun",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "克蘇恩",
+        "ja": "クトゥーン",
+        "ko": "크툰",
+        "es": "C’Thun",
+        "fr": "C’Thun",
+        "de": "C’Thun",
+        "uk": "К’Тун",
+        "ru": "К’Тун",
+        "hu": "C’Thun",
+        "pl": "C’Thun",
+        "vi": "C’Thun"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Cthun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} times.\nAdd |C'Thun|'s servants to pool.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "隨機對敵人造成 {Damage} 點傷害 {Value1} 次。\n|克蘇恩|的隨從會加入牌池。",
+        "ja": "ランダムな敵に{Damage}ダメージを{Value1}回与える。\n|クトゥーン|の下僕がカードプールに追加される。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {Value1}번 줍니다.\n|크툰|의 하수인이 카드 풀에 추가됩니다.",
+        "es": "Inflige {Damage} de daño a un enemigo aleatorio {Value1:plural one='% vez' other='% veces'}.\nAñade los sirvientes de |C’Thun| al conjunto de cartas disponibles.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire {Value1} fois.\nAjoutez les serviteurs de |C’Thun| à la réserve de cartes.",
+        "de": "Verursache an einem zufälligen Feind {Value1} Mal {Damage} Schaden.\nFüge die Diener von |C’Thun| dem Kartenvorrat hinzu.",
+        "uk": "Завдає {Damage} шкоди випадковому ворогу {Value1:plural one='% раз' few='% рази' many='% разів'}.\nДодає слуг |К’Туна| до пулу карт.",
+        "ru": "Наносит {Damage} урона случайному врагу {Value1:plural one='% раз' few='% раза' many='% раз'}.\nДобавьте слуг |К’Туна| в пул карт.",
+        "hu": "{Damage} sebzést okoz egy véletlenszerű ellenfélnek {Value1} alkalommal.\n|C’Thun| szolgái bekerülnek az elérhető kártyák közé.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi {Value1:plural one='% raz' other='% razy'}.\nDodaj sługi |C’Thuna| do puli kart.",
+        "vi": "Gây {Damage} sát thương ngẫu nhiên {Value1} lần lên kẻ địch.\nThêm các tay sai của |C’Thun| vào nguồn bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YoggSaron",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Yogg-Saron, Hope's End",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "尤格·薩隆",
+        "ja": "希望の終焉ヨグ＝サロン",
+        "ko": "희망의 끝 요그사론",
+        "es": "Yogg-Saron, Fin de la Esperanza",
+        "fr": "Yogg-Saron, la fin de l’espoir",
+        "de": "Yogg-Saron, Hoffnungsende",
+        "uk": "Йоґґ-Сарон, Кінець Надії",
+        "ru": "Йогг-Сарон, Конец Надежды",
+        "hu": "Yogg-Saron, a remény vége",
+        "pl": "Yogg-Saron, Kres Nadziei",
+        "vi": "Yogg-Saron, Tận Cùng Hy Vọng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YoggSaron",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Play a random skill card as |Follow-Up| for each different skill card you've played this battle.(Total {Count} cards)",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "本場戰鬥中，每打出過一種不同的技能牌，便以|追擊|打出一張隨機技能牌。（共 {Count} 張）",
+        "ja": "この戦闘で使ったスキルカード1種類につき、ランダムなスキルカード1枚を|追撃|として使う。（合計{Count}枚）",
+        "ko": "이번 전투에서 사용한 서로 다른 스킬 카드 한 종류당 무작위 스킬 카드 한 장을 |연계 카드|로 사용합니다. (총 {Count}장)",
+        "es": "Por cada carta de Habilidad diferente que hayas jugado en este combate, juega una carta de Habilidad aleatoria como |Carta Continua|. (Total: {Count})",
+        "fr": "Pour chaque carte de compétence différente jouée durant ce combat, jouez une carte de compétence aléatoire comme carte |Consécutive|. (Total : {Count})",
+        "de": "Spiele für jede unterschiedliche Fertigkeitskarte, die du in diesem Kampf gespielt hast, eine zufällige Fertigkeitskarte als |Folgeaktion|. (Insgesamt {Count})",
+        "uk": "За кожну відмінну карту Навички, зіграну в цьому бою, грає випадкову карту Навички як |Карту Додаткової Атаки|. (Усього {Count})",
+        "ru": "За каждую отличающуюся карту навыка, сыгранную в этом бою, сыграйте случайную карту навыка как |карту-продолжение|. (Всего {Count})",
+        "hu": "Minden, ebben a csatában kijátszott különböző képességkártya után kijátszik egy véletlenszerű képességkártyát |rákövető kártyaként|. (Összesen {Count})",
+        "pl": "Za każdą inną kartę Umiejętności zagraną w tej walce zagraj losową kartę Umiejętności jako |Kartę Reakcji|. (Łącznie {Count})",
+        "vi": "Với mỗi lá Kỹ Năng khác nhau đã đánh trong trận này, đánh một lá Kỹ Năng ngẫu nhiên dưới dạng lá |Liên Tiếp|. (Tổng cộng {Count} lá)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YoggSaron",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Play a random skill card as |Follow-Up| for each skill card you've played this battle.(Total {Count} cards)",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "本場戰鬥中，每打出過一張技能牌，便以|追擊|打出一張隨機技能牌。（共 {Count} 張）",
+        "ja": "この戦闘で使ったスキルカード1枚につき、ランダムなスキルカード1枚を|追撃|として使う。（合計{Count}枚）",
+        "ko": "이번 전투에서 사용한 스킬 카드 한 장당 무작위 스킬 카드 한 장을 |연계 카드|로 사용합니다. (총 {Count}장)",
+        "es": "Por cada carta de Habilidad que hayas jugado en este combate, juega una carta de Habilidad aleatoria como |Carta Continua|. (Total: {Count})",
+        "fr": "Pour chaque carte de compétence jouée durant ce combat, jouez une carte de compétence aléatoire comme carte |Consécutive|. (Total : {Count})",
+        "de": "Spiele für jede Fertigkeitskarte, die du in diesem Kampf gespielt hast, eine zufällige Fertigkeitskarte als |Folgeaktion|. (Insgesamt {Count})",
+        "uk": "За кожну карту Навички, зіграну в цьому бою, грає випадкову карту Навички як |Карту Додаткової Атаки|. (Усього {Count})",
+        "ru": "За каждую карту навыка, сыгранную в этом бою, сыграйте случайную карту навыка как |карту-продолжение|. (Всего {Count})",
+        "hu": "Minden, ebben a csatában kijátszott képességkártya után kijátszik egy véletlenszerű képességkártyát |rákövető kártyaként|. (Összesen {Count})",
+        "pl": "Za każdą kartę Umiejętności zagraną w tej walce zagraj losową kartę Umiejętności jako |Kartę Reakcji|. (Łącznie {Count})",
+        "vi": "Với mỗi lá Kỹ Năng đã đánh trong trận này, đánh một lá Kỹ Năng ngẫu nhiên dưới dạng lá |Liên Tiếp|. (Tổng cộng {Count} lá)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Yshaarj",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Y'Shaarj, Rage Unbound",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "亞煞極",
+        "ja": "解き放たれし激昂ヤシャラージュ",
+        "ko": "속박 풀린 분노 이샤라즈",
+        "es": "Y’Shaarj, Furia Desatada",
+        "fr": "Y’Shaarj, rage déchaînée",
+        "de": "Y’Shaarj, entfesselter Zorn",
+        "uk": "І’Шарадж, Нестримна Лють",
+        "ru": "И’Шарадж, Необузданная Ярость",
+        "hu": "Y’Shaarj, a féktelen harag",
+        "pl": "Y’Shaarj, Uwolniony Gniew",
+        "vi": "Y’Shaarj, Cuồng Nộ Giải Phóng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Yshaarj",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, put random {Value1} card from the draw pile into the hand. |Ratain| it this turn, |Cost|{Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，從抽牌堆將 {Value1} 張隨機的牌移入手牌，|保留|它一回合，|重塑|為{Mana}。",
+        "ja": "{PlayerName}のターン終了時、山札からランダムなカード{Value1}枚を手札に移す。このターンは|保留|し、|コスト|を{Mana}にする。",
+        "ko": "{PlayerName}의 턴 종료 시 뽑을 카드 더미에서 무작위 카드 {Value1}장을 손으로 가져옵니다. 이번 턴 동안 |보존|하고 |비용|을 {Mana}(으)로 바꿉니다.",
+        "es": "Al final del turno de {PlayerName}, lleva a tu mano {Value1:plural one='% carta aleatoria' other='% cartas aleatorias'} de la pila de robo. Dales |Retener| este turno y fija su |coste| en {Mana}.",
+        "fr": "À la fin du tour de {PlayerName}, prenez au hasard {Value1:plural one='% carte' other='% cartes'} dans la pioche et mettez-les dans votre main. Donnez-leur |Retenue| pour ce tour et fixez leur |coût| à {Mana}.",
+        "de": "Nimm am Ende des Zuges von {PlayerName} {Value1:plural one='% zufällige Karte' other='% zufällige Karten'} vom Ziehstapel auf die Hand. Gib ihnen für diesen Zug |Beibehalten| und setze ihre |Kosten| auf {Mana}.",
+        "uk": "Наприкінці ходу персонажа {PlayerName} переміщує випадкові карти в кількості {Value1} зі стосу добору в руку. Дає їм |Залишається| до кінця ходу та встановлює їхню |вартість| на {Mana}.",
+        "ru": "В конце хода персонажа {PlayerName} переложите {Value1:plural one='% случайную карту' few='% случайные карты' many='% случайных карт'} из стопки добора в руку. В этом ходу они |Оставляются|, а их |стоимость| становится равна {Mana}.",
+        "hu": "{PlayerName} fordulójának végén a húzó halomból {Value1} véletlenszerű kártyát tesz a kézbe. Erre a fordulóra |Visszatart| hatást kapnak, és |költségük| {Mana} lesz.",
+        "pl": "Na koniec tury postaci {PlayerName} przenieś {Value1:plural one='% losową kartę' few='% losowe karty' many='% losowych kart'} ze stosu doboru na rękę. Nadaj im |Przetrzymaj| na tę turę i ustaw ich |koszt| na {Mana}.",
+        "vi": "Cuối lượt của {PlayerName}, chuyển {Value1} lá ngẫu nhiên từ chồng bài bốc lên tay. Chúng có |Bảo Lưu| trong lượt này và được đổi |giá| thành {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Yshaarj",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, choose {Value1} card from the draw pile and put it into the hand. |Ratain| it this turn, |Cost|{Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，從抽牌堆選擇 {Value1} 張牌移入手牌，|保留|它一回合，|重塑|為{Mana}。",
+        "ja": "{PlayerName}のターン終了時、山札からカードを{Value1}枚選び、手札に移す。このターンは|保留|し、|コスト|を{Mana}にする。",
+        "ko": "{PlayerName}의 턴 종료 시 뽑을 카드 더미에서 카드 {Value1}장을 골라 손으로 가져옵니다. 이번 턴 동안 |보존|하고 |비용|을 {Mana}(으)로 바꿉니다.",
+        "es": "Al final del turno de {PlayerName}, elige {Value1:plural one='% carta' other='% cartas'} de la pila de robo y ponlas en tu mano. Dales |Retener| este turno y fija su |coste| en {Mana}.",
+        "fr": "À la fin du tour de {PlayerName}, choisissez {Value1:plural one='% carte' other='% cartes'} dans la pioche et mettez-les dans votre main. Donnez-leur |Retenue| pour ce tour et fixez leur |coût| à {Mana}.",
+        "de": "Wähle am Ende des Zuges von {PlayerName} {Value1:plural one='% Karte' other='% Karten'} vom Ziehstapel und nimm sie auf die Hand. Gib ihnen für diesen Zug |Beibehalten| und setze ihre |Kosten| auf {Mana}.",
+        "uk": "Наприкінці ходу персонажа {PlayerName} обирає карти в кількості {Value1} зі стосу добору та додає їх у руку. Дає їм |Залишається| до кінця ходу та встановлює їхню |вартість| на {Mana}.",
+        "ru": "В конце хода персонажа {PlayerName} выберите {Value1:plural one='% карту' few='% карты' many='% карт'} из стопки добора и переложите в руку. В этом ходу они |Оставляются|, а их |стоимость| становится равна {Mana}.",
+        "hu": "{PlayerName} fordulójának végén kiválaszt a húzó halomból {Value1} kártyát, és a kézbe teszi őket. Erre a fordulóra |Visszatart| hatást kapnak, és |költségük| {Mana} lesz.",
+        "pl": "Na koniec tury postaci {PlayerName} wybierz {Value1:plural one='% kartę' few='% karty' many='% kart'} ze stosu doboru i weź je na rękę. Nadaj im |Przetrzymaj| na tę turę i ustaw ich |koszt| na {Mana}.",
+        "vi": "Cuối lượt của {PlayerName}, chọn {Value1} lá từ chồng bài bốc và chuyển lên tay. Chúng có |Bảo Lưu| trong lượt này và được đổi |giá| thành {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nzoth",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "N'Zoth, the Corruptor",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "恩佐斯",
+        "ja": "頽廃させしものン＝ゾス",
+        "ko": "타락자 느조스",
+        "es": "N’Zoth, el Corruptor",
+        "fr": "N’Zoth le corrupteur",
+        "de": "N’Zoth, der Verderber",
+        "uk": "Н’Зот, Осквернитель",
+        "ru": "Н’Зот, Осквернитель",
+        "hu": "N’Zoth, a Megrontó",
+        "pl": "N’Zoth, Skaziciel",
+        "vi": "N’Zoth, Kẻ Tha Hóa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nzoth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return any cards from |Exile| to the hand, gain |Block| equal to twice the sum of the total costs of cards returned.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "從|放逐|區選擇任意張牌移回手中，獲得等同於它們基礎費用之和的兩倍的|格擋|。",
+        "ja": "|廃棄場|から好きな枚数のカードを手札に戻す。戻したカードの基本コストの合計の2倍に等しい|ブロック|を得る。",
+        "ko": "|소멸된 카드 더미|에서 원하는 만큼 카드를 손으로 가져옵니다. 가져온 카드의 기본 비용 총합의 두 배만큼 |방어|를 얻습니다.",
+        "es": "Devuelve cualquier cantidad de cartas del |Exilio| a tu mano. Gana |Bloqueo| igual al doble de la suma de sus costes base.",
+        "fr": "Renvoyez autant de cartes que vous voulez de la |zone d’Exil| dans votre main. Gagnez autant de |Bouclier| que le double de la somme de leurs coûts de base.",
+        "de": "Nimm beliebig viele Karten aus dem |Exil| auf die Hand zurück. Erhalte |Block| in Höhe der doppelten Summe ihrer Grundkosten.",
+        "uk": "Повертає в руку довільну кількість карт зі |Знищених Карт|. Дає |Блок|, що дорівнює подвоєній сумі їхньої базової вартості.",
+        "ru": "Верните любое число карт из |Изгнания| в руку. Получите |Защиту| в размере удвоенной суммы их базовой стоимости.",
+        "hu": "Tetszőleges számú kártyát vesz vissza a |Száműz| halomból a kézbe. A visszavett kártyák alapköltsége összegének kétszeresét adja |Blokkolásként|.",
+        "pl": "Przywróć dowolną liczbę kart z |Wygnania| na rękę. Zyskaj |Blok| równy dwukrotności sumy ich kosztów bazowych.",
+        "vi": "Đưa số lá tùy ý từ |Khu Trục Xuất| về tay. Nhận |Khiên| bằng hai lần tổng giá gốc của các lá đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nzoth",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Return any cards from |Exile| to the hand, gain |Shield| equal to twice the sum of the total costs of cards returned.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "從|放逐|區選擇任意張牌移回手中，獲得等同於它們基礎費用之和的兩倍的|護盾|。",
+        "ja": "|廃棄場|から好きな枚数のカードを手札に戻す。戻したカードの基本コストの合計の2倍に等しい|バリア|を得る。",
+        "ko": "|소멸된 카드 더미|에서 원하는 만큼 카드를 손으로 가져옵니다. 가져온 카드의 기본 비용 총합의 두 배만큼 |보호막|을 얻습니다.",
+        "es": "Devuelve cualquier cantidad de cartas del |Exilio| a tu mano. Gana |Barrera| igual al doble de la suma de sus costes base.",
+        "fr": "Renvoyez autant de cartes que vous voulez de la |zone d’Exil| dans votre main. Gagnez autant de |Barrière| que le double de la somme de leurs coûts de base.",
+        "de": "Nimm beliebig viele Karten aus dem |Exil| auf die Hand zurück. Erhalte |Barriere| in Höhe der doppelten Summe ihrer Grundkosten.",
+        "uk": "Повертає в руку довільну кількість карт зі |Знищених Карт|. Дає |Бар’єр|, що дорівнює подвоєній сумі їхньої базової вартості.",
+        "ru": "Верните любое число карт из |Изгнания| в руку. Получите |Барьер| в размере удвоенной суммы их базовой стоимости.",
+        "hu": "Tetszőleges számú kártyát vesz vissza a |Száműz| halomból a kézbe. A visszavett kártyák alapköltsége összegének kétszeresét adja |Gátként|.",
+        "pl": "Przywróć dowolną liczbę kart z |Wygnania| na rękę. Zyskaj |Barierę| równą dwukrotności sumy ich kosztów bazowych.",
+        "vi": "Đưa số lá tùy ý từ |Khu Trục Xuất| về tay. Nhận |Hộ Giáp| bằng hai lần tổng giá gốc của các lá đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BeckonerofEvil",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Beckoner of Evil",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "邪靈召喚師",
+        "ja": "邪悪の誘い手",
+        "ko": "악의 신도",
+        "es": "Invocadora del mal",
+        "fr": "Héraut du mal",
+        "de": "Herold des Bösen",
+        "uk": "Закликачка зла",
+        "ru": "Призывательница зла",
+        "hu": "A gonosz megidézője",
+        "pl": "Wysłanniczka zła",
+        "vi": "Kẻ Triệu Hồi Tà Ác"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BeckonerofEvil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Give |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "使|克蘇恩|攻擊次數增加 {Value1}。",
+        "ja": "|クトゥーン|の攻撃回数を{Value1}回増やす。",
+        "ko": "|크툰|의 공격 횟수가 {Value1}회 증가합니다.",
+        "es": "Aumenta en {Value1} el número de ataques de |C’Thun|.",
+        "fr": "Augmentez de {Value1} le nombre d’attaques de |C’Thun|.",
+        "de": "Erhöhe die Anzahl der Angriffe von |C’Thun| um {Value1}.",
+        "uk": "Збільшує кількість атак |К’Туна| на {Value1}.",
+        "ru": "Увеличьте число атак |К’Туна| на {Value1}.",
+        "hu": "{Value1} értékkel növeli |C’Thun| támadásainak számát.",
+        "pl": "Zwiększ liczbę ataków |C’Thuna| o {Value1}.",
+        "vi": "Tăng số lần tấn công của |C’Thun| thêm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DiscipleofCthun",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Disciple of C'Thun",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "克蘇恩的信徒",
+        "ja": "クトゥーンの門弟",
+        "ko": "크툰의 사도",
+        "es": "Discípulo de C’Thun",
+        "fr": "Disciple de C’Thun",
+        "de": "Jünger von C’Thun",
+        "uk": "Послідовник К’Туна",
+        "ru": "Послушник К’Туна",
+        "hu": "C’Thun tanítványa",
+        "pl": "Uczeń C’Thuna",
+        "vi": "Môn Đồ của C’Thun"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DiscipleofCthun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGive |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n使|克蘇恩|攻擊次數增加 {Value1}。",
+        "ja": "{Damage}ダメージを与える。\n|クトゥーン|の攻撃回数を{Value1}回増やす。",
+        "ko": "피해를 {Damage} 줍니다.\n|크툰|의 공격 횟수가 {Value1}회 증가합니다.",
+        "es": "Inflige {Damage} de daño.\nAumenta en {Value1} el número de ataques de |C’Thun|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nAugmentez de {Value1} le nombre d’attaques de |C’Thun|.",
+        "de": "Verursache {Damage} Schaden.\nErhöhe die Anzahl der Angriffe von |C’Thun| um {Value1}.",
+        "uk": "Завдає {Damage} шкоди.\nЗбільшує кількість атак |К’Туна| на {Value1}.",
+        "ru": "Наносит {Damage} урона.\nУвеличьте число атак |К’Туна| на {Value1}.",
+        "hu": "{Damage} sebzést okoz.\n{Value1} értékkel növeli |C’Thun| támadásainak számát.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZwiększ liczbę ataków |C’Thuna| o {Value1}.",
+        "vi": "Gây {Damage} sát thương.\nTăng số lần tấn công của |C’Thun| thêm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwilightElder",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Twilight Elder",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "暮光尊者",
+        "ja": "トワイライトの古老",
+        "ko": "황혼의 장로",
+        "es": "Anciano del Crepúsculo",
+        "fr": "Ancien du Crépuscule",
+        "de": "Zwielichtältester",
+        "uk": "Старійшина Сутінків",
+        "ru": "Сумеречный старейшина",
+        "hu": "Alkonyi vén",
+        "pl": "Starszy Zmierzchu",
+        "vi": "Trưởng Lão Chạng Vạng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwilightElder",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, give |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，使|克蘇恩|的攻擊次數增加 {Value1}。",
+        "ja": "{PlayerName}のターン終了時、|クトゥーン|の攻撃回数を{Value1}回増やす。",
+        "ko": "{PlayerName}의 턴 종료 시 |크툰|의 공격 횟수가 {Value1}회 증가합니다.",
+        "es": "Al final del turno de {PlayerName}, aumenta en {Value1} el número de ataques de |C’Thun|.",
+        "fr": "À la fin du tour de {PlayerName}, augmentez de {Value1} le nombre d’attaques de |C’Thun|.",
+        "de": "Erhöhe am Ende des Zuges von {PlayerName} die Anzahl der Angriffe von |C’Thun| um {Value1}.",
+        "uk": "Наприкінці ходу персонажа {PlayerName} збільшує кількість атак |К’Туна| на {Value1}.",
+        "ru": "В конце хода персонажа {PlayerName} увеличьте число атак |К’Туна| на {Value1}.",
+        "hu": "{PlayerName} fordulójának végén {Value1} értékkel növeli |C’Thun| támadásainak számát.",
+        "pl": "Na koniec tury postaci {PlayerName} zwiększ liczbę ataków |C’Thuna| o {Value1}.",
+        "vi": "Cuối lượt của {PlayerName}, tăng số lần tấn công của |C’Thun| thêm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Doomcaller",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Doomcaller",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "厄運召喚者",
+        "ja": "破滅の招き手",
+        "ko": "파멸의 사절",
+        "es": "Clamador del Sino",
+        "fr": "Annonciateur funeste",
+        "de": "Verdammnisrufer",
+        "uk": "Вісник загибелі",
+        "ru": "Вестник рока",
+        "hu": "Végzethírnök",
+        "pl": "Herold zagłady",
+        "vi": "Sứ Giả Tận Thế"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Doomcaller",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Give |C'Thun| {Value1} more attack times.\nIf |C'Thun| has |Exiled|, return it to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "使|克蘇恩|攻擊次數增加 {Value1}。\n如果|克蘇恩|在|放逐|區，將其移回手中。",
+        "ja": "|クトゥーン|の攻撃回数を{Value1}回増やす。\n|クトゥーン|が|廃棄|されていれば、手札に戻す。",
+        "ko": "|크툰|의 공격 횟수가 {Value1}회 증가합니다.\n|크툰|이 |소멸|된 카드 더미에 있다면 손으로 가져옵니다.",
+        "es": "Aumenta en {Value1} el número de ataques de |C’Thun|.\nSi |C’Thun| está en el |Exilio|, devuélvelo a tu mano.",
+        "fr": "Augmentez de {Value1} le nombre d’attaques de |C’Thun|.\nSi |C’Thun| est dans la |zone d’Exil|, renvoyez-le dans votre main.",
+        "de": "Erhöhe die Anzahl der Angriffe von |C’Thun| um {Value1}.\nIst |C’Thun| im |Exil|, nimm ihn zurück auf die Hand.",
+        "uk": "Збільшує кількість атак |К’Туна| на {Value1}.\nЯкщо |К’Тун| серед |Знищених Карт|, повертає його в руку.",
+        "ru": "Увеличьте число атак |К’Туна| на {Value1}.\nЕсли |К’Тун| в |Изгнании|, верните его в руку.",
+        "hu": "{Value1} értékkel növeli |C’Thun| támadásainak számát.\nHa |C’Thun| a |Száműz| halomban van, visszaveszi a kézbe.",
+        "pl": "Zwiększ liczbę ataków |C’Thuna| o {Value1}.\nJeśli |C’Thun| jest na |Wygnaniu|, przywróć go na rękę.",
+        "vi": "Tăng số lần tấn công của |C’Thun| thêm {Value1}.\nNếu |C’Thun| nằm trong |Khu Trục Xuất|, đưa lá đó về tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwilightGeomancer",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Twilight Geomancer",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "暮光地卜師",
+        "ja": "トワイライトの鎚の地霊術師",
+        "ko": "황혼의 풍수사",
+        "es": "Geomántica del Crepúsculo",
+        "fr": "Géomancienne du Crépuscule",
+        "de": "Zwielichtgeomantin",
+        "uk": "Геомантка Сутінків",
+        "ru": "Сумеречная геомантка",
+        "hu": "Alkonyi geomanta",
+        "pl": "Geomantka Zmierzchu",
+        "vi": "Thầy Địa Thuật Chạng Vạng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwilightGeomancer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Give |C'Thun| {Value1} more attack times.\nGive |C'Thun| |Retain|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "使|克蘇恩|攻擊次數增加 {Value1}。\n賦予|克蘇恩||保留|。",
+        "ja": "|クトゥーン|の攻撃回数を{Value1}回増やす。\n|クトゥーン|に|保留|を与える。",
+        "ko": "|크툰|의 공격 횟수가 {Value1}회 증가합니다.\n|크툰|에 |보존|을 부여합니다.",
+        "es": "Aumenta en {Value1} el número de ataques de |C’Thun|.\nDa |Retener| a |C’Thun|.",
+        "fr": "Augmentez de {Value1} le nombre d’attaques de |C’Thun|.\nDonnez |Retenue| à |C’Thun|.",
+        "de": "Erhöhe die Anzahl der Angriffe von |C’Thun| um {Value1}.\nGib |C’Thun| |Beibehalten|.",
+        "uk": "Збільшує кількість атак |К’Туна| на {Value1}.\nДає |К’Туну| |Залишається|.",
+        "ru": "Увеличьте число атак |К’Туна| на {Value1}.\nДайте |К’Туну| свойство |Оставляется|.",
+        "hu": "{Value1} értékkel növeli |C’Thun| támadásainak számát.\n|Visszatart| hatást ad |C’Thunnak|.",
+        "pl": "Zwiększ liczbę ataków |C’Thuna| o {Value1}.\nNadaj |C’Thunowi| |Przetrzymaj|.",
+        "vi": "Tăng số lần tấn công của |C’Thun| thêm {Value1}.\nCho |C’Thun| |Bảo Lưu|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AncientShieldbearer",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ancient Shieldbearer",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "上古之神護衛",
+        "ja": "古代の盾持ち",
+        "ko": "고대의 방패병",
+        "es": "Portaescudos ancestral",
+        "fr": "Porte-bouclier antique",
+        "de": "Uralter Schildträger",
+        "uk": "Стародавній щитоносець",
+        "ru": "Древний щитоносец",
+        "hu": "Ősi pajzshordozó",
+        "pl": "Pradawny tarczownik",
+        "vi": "Vệ Binh Khiên Cổ Đại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AncientShieldbearer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Shield| equal to |C'Thun|'s attack time.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得等同於|克蘇恩|攻擊次數的|護盾|。",
+        "ja": "|クトゥーン|の攻撃回数に等しい|バリア|を得る。",
+        "ko": "|크툰|의 공격 횟수만큼 |보호막|을 얻습니다.",
+        "es": "Gana |Barrera| igual al número de ataques de |C’Thun|.",
+        "fr": "Gagnez autant de |Barrière| que le nombre d’attaques de |C’Thun|.",
+        "de": "Erhalte |Barriere| in Höhe der Anzahl der Angriffe von |C’Thun|.",
+        "uk": "Отримуєш |Бар’єр| у розмірі кількості атак |К’Туна|.",
+        "ru": "Получите |Барьер| в размере числа атак |К’Туна|.",
+        "hu": "|C’Thun| támadásainak számával megegyező |Gátat| ad.",
+        "pl": "Zyskaj |Barierę| równą liczbie ataków |C’Thuna|.",
+        "vi": "Nhận |Hộ Giáp| bằng số lần tấn công của |C’Thun|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BladeofCthun",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blade of C'Thun",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "克蘇恩之刃",
+        "ja": "クトゥーンの刃",
+        "ko": "크툰의 자객",
+        "es": "Hoja de C’Thun",
+        "fr": "Lame de C’Thun",
+        "de": "Klinge von C’Thun",
+        "uk": "Клинок К’Туна",
+        "ru": "Клинок К’Туна",
+        "hu": "C’Thun pengéje",
+        "pl": "Ostrze C’Thuna",
+        "vi": "Lưỡi Đao C’Thun"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BladeofCthun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage, With each |C'Thun|'s attack time, increase damage by {Value1}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害，|克蘇恩|的攻擊次數每有一次，傷害提高 {Value1} 點。",
+        "ja": "{Damage}ダメージを与える。|クトゥーン|の攻撃回数1回につき、ダメージが{Value1}増加する。",
+        "ko": "피해를 {Damage} 줍니다. |크툰|의 공격 횟수 1회당 피해가 {Value1} 증가합니다.",
+        "es": "Inflige {Damage} de daño. Por cada ataque de |C’Thun|, aumenta el daño en {Value1}.",
+        "fr": "Infligez {Damage:plural one='% dégât' other='% dégâts'}. Les dégâts augmentent de {Value1} pour chaque attaque de |C’Thun|.",
+        "de": "Verursache {Damage} Schaden. Erhöhe den Schaden um {Value1} pro Angriff von |C’Thun|.",
+        "uk": "Завдає {Damage} шкоди. За кожну атаку |К’Туна| шкода зростає на {Value1}.",
+        "ru": "Наносит {Damage} урона. За каждую атаку |К’Туна| урон увеличивается на {Value1}.",
+        "hu": "{Damage} sebzést okoz. |C’Thun| minden támadása {Value1} értékkel növeli a sebzést.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. Zwiększ obrażenia o {Value1} za każdy atak |C’Thuna|.",
+        "vi": "Gây {Damage} sát thương. Mỗi lần tấn công của |C’Thun| tăng sát thương thêm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "CrazedWorshipper",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crazed Worshipper",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "瘋狂的信徒",
+        "ja": "狂信者",
+        "ko": "광기의 신봉자",
+        "es": "Sectario enloquecido",
+        "fr": "Adorateur dément",
+        "de": "Wahnsinniger Anbeter",
+        "uk": "Збожеволілий культист",
+        "ru": "Безумный служитель",
+        "hu": "Őrült hívő",
+        "pl": "Obłąkany wyznawca",
+        "vi": "Tín Đồ Điên Loạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "CrazedWorshipper",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIn this turn, when {PlayerName} damaged, give |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n本回合內，{PlayerName}每受到一次攻擊，使|克蘇恩|攻擊次數增加 {Value1}。",
+        "ja": "{Block}|ブロック|を得る。\nこのターン中、{PlayerName}が攻撃ダメージを受けるたび、|クトゥーン|の攻撃回数を{Value1}回増やす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n이번 턴에 {PlayerName}이 공격 피해를 받을 때마다 |크툰|의 공격 횟수가 {Value1}회 증가합니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nCada vez que {PlayerName} sufra daño de un ataque este turno, aumenta en {Value1} el número de ataques de |C’Thun|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nChaque fois que {PlayerName} subit des dégâts d’attaque ce tour-ci, augmentez de {Value1} le nombre d’attaques de |C’Thun|.",
+        "de": "Erhalte {Block} |Block|.\nErhöhe die Anzahl der Angriffe von |C’Thun| um {Value1}, wann immer {PlayerName} in diesem Zug Angriffsschaden erleidet.",
+        "uk": "Отримуєш {Block} |Блоку|.\nЦього ходу щоразу, коли персонаж {PlayerName} отримує шкоду від атаки, збільшує кількість атак |К’Туна| на {Value1}.",
+        "ru": "Даёт {Block} |Защиты|.\nВ этом ходу каждый раз, когда персонаж {PlayerName} получает урон от атаки, увеличьте число атак |К’Туна| на {Value1}.",
+        "hu": "{Block} |Blokkolást| ad.\nHa {PlayerName} ebben a fordulóban sebzést szenved egy támadástól, {Value1} értékkel növeli |C’Thun| támadásainak számát.",
+        "pl": "Zyskaj {Block} |Bloku|.\nIlekroć w tej turze postać {PlayerName} otrzyma obrażenia od ataku, zwiększ liczbę ataków |C’Thuna| o {Value1}.",
+        "vi": "Nhận {Block} |Khiên|.\nMỗi khi {PlayerName} nhận sát thương từ đòn tấn công trong lượt này, tăng số lần tấn công của |C’Thun| thêm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "KlaxxiAmberWeaver",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Klaxxi Amber-Weaver",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "卡拉克西織珀者",
+        "ja": "クラッシの琥珀織師",
+        "ko": "클락시 호박술사",
+        "es": "Tejeámbar klaxxi",
+        "fr": "Tisse-ambre klaxxi",
+        "de": "Bernsteinweber der Klaxxi",
+        "uk": "Бурштинопряд клаксі",
+        "ru": "Прядильщик янтаря клакси",
+        "hu": "Klaxxi borostyánszövő",
+        "pl": "Bursztyniarz Klaxxi",
+        "vi": "Thợ Dệt Hổ Phách Klaxxi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "KlaxxiAmberWeaver",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIf |C'Thun| has at least {Value2} attack times, gain  {Value1} life. This effect only trigger once each battle.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n如果你的|克蘇恩|攻擊次數至少有 {Value2} 次，恢復 {Value1} 點生命。這個效果每場戰鬥僅觸發一次。",
+        "ja": "{Block}|ブロック|を得る。\n|クトゥーン|の攻撃回数が{Value2}回以上なら、ライフを{Value1}回復する。この効果は各戦闘で1回だけ発動する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|크툰|의 공격 횟수가 {Value2}회 이상이면 체력을 {Value1} 회복합니다. 이 효과는 전투당 한 번만 발동합니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nSi |C’Thun| tiene al menos {Value2} ataques, recupera {Value1} de vida. Este efecto solo se activa una vez por combate.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nSi |C’Thun| a au moins {Value2} attaques, récupérez {Value1} points de vie. Cet effet ne se déclenche qu’une fois par combat.",
+        "de": "Erhalte {Block} |Block|.\nHat |C’Thun| mindestens {Value2} Angriffe, stelle {Value1} Leben wieder her. Dieser Effekt wird nur einmal pro Kampf ausgelöst.",
+        "uk": "Отримуєш {Block} |Блоку|.\nЯкщо |К’Тун| має щонайменше {Value2} атак, відновлює {Value1} здоров’я. Ефект спрацьовує лише раз за бій.",
+        "ru": "Даёт {Block} |Защиты|.\nЕсли у |К’Туна| не менее {Value2} атак, восстановите {Value1} здоровья. Этот эффект срабатывает только раз за бой.",
+        "hu": "{Block} |Blokkolást| ad.\nHa |C’Thunnak| legalább {Value2} támadása van, visszaállít {Value1} életerőt. Ez a hatás csatánként csak egyszer lép életbe.",
+        "pl": "Zyskaj {Block} |Bloku|.\nJeśli |C’Thun| ma co najmniej {Value2} ataków, odzyskaj {Value1} życia. Ten efekt aktywuje się tylko raz na walkę.",
+        "vi": "Nhận {Block} |Khiên|.\nNếu |C’Thun| có ít nhất {Value2} lần tấn công, hồi {Value1} HP. Hiệu ứng này chỉ kích hoạt một lần mỗi trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "KlaxxiAmberWeaver",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|d:If C'Thun has at least {Value2} attack times, gain  {Value1} life. (Has triggered)|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n|d:如果你的克蘇恩攻擊次數至少有 {Value2} 次，恢復 {Value1} 點生命。（已觸發）|",
+        "ja": "{Block}|ブロック|を得る。\n|d:クトゥーンの攻撃回数が{Value2}回以上なら、ライフを{Value1}回復する。（発動済み）|",
+        "ko": "|방어|를 {Block} 얻습니다.\n|d:크툰의 공격 횟수가 {Value2}회 이상이면 체력을 {Value1} 회복합니다. (이미 발동함)|",
+        "es": "Gana {Block} de |Bloqueo|.\n|d:Si C’Thun tiene al menos {Value2} ataques, recupera {Value1} de vida. (Ya activado)|",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\n|d:Si C’Thun a au moins {Value2} attaques, récupérez {Value1} points de vie. (Déjà déclenché)|",
+        "de": "Erhalte {Block} |Block|.\n|d:Hat C’Thun mindestens {Value2} Angriffe, stelle {Value1} Leben wieder her. (Bereits ausgelöst)|",
+        "uk": "Отримуєш {Block} |Блоку|.\n|d:Якщо К’Тун має щонайменше {Value2} атак, відновлює {Value1} здоров’я. (Уже спрацював)|",
+        "ru": "Даёт {Block} |Защиты|.\n|d:Если у К’Туна не менее {Value2} атак, восстановите {Value1} здоровья. (Уже сработало)|",
+        "hu": "{Block} |Blokkolást| ad.\n|d:Ha C’Thunnak legalább {Value2} támadása van, visszaállít {Value1} életerőt. (Már aktiválódott)|",
+        "pl": "Zyskaj {Block} |Bloku|.\n|d:Jeśli C’Thun ma co najmniej {Value2} ataków, odzyskaj {Value1} życia. (Już aktywowano)|",
+        "vi": "Nhận {Block} |Khiên|.\n|d:Nếu C’Thun có ít nhất {Value2} lần tấn công, hồi {Value1} HP. (Đã kích hoạt)|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeklor",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Twin Emperor Vek'lor",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "維克洛爾大帝",
+        "ja": "双皇帝ヴェク＝ロア",
+        "ko": "쌍둥이 제왕 베클로어",
+        "es": "Emperador gemelo Vek’lor",
+        "fr": "Empereur jumeau Vek’lor",
+        "de": "Zwillingsimperator Vek’lor",
+        "uk": "Імператор-близнюк Век’лор",
+        "ru": "Император-близнец Век’лор",
+        "hu": "Vek’lor ikercsászár",
+        "pl": "Cesarz bliźniak Vek’lor",
+        "vi": "Song Đế Vek’lor"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeklor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nIf |C'Thun| has at least {Value2} attack times, add |Twin Emperor Vek'nilash| to hand. This effect only trigger once each battle.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "抽 {Value1} 張牌。\n如果|克蘇恩|攻擊次數至少有 {Value2} 次，將|維克尼拉斯大帝|加入手中。這個效果每場戰鬥僅觸發一次。",
+        "ja": "カードを{Value1}枚引く。\n|クトゥーン|の攻撃回数が{Value2}回以上なら、|双皇帝ヴェク＝ニラシュ|を手札に加える。この効果は各戦闘で1回だけ発動する。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|크툰|의 공격 횟수가 {Value2}회 이상이면 |쌍둥이 제왕 베크닐라쉬|를 손에 추가합니다. 이 효과는 전투당 한 번만 발동합니다.",
+        "es": "Roba {Value1:plural one='% carta' other='% cartas'}.\nSi |C’Thun| tiene al menos {Value2} ataques, añade a tu mano al |Emperador gemelo Vek’nilash|. Este efecto solo se activa una vez por combate.",
+        "fr": "Piochez {Value1:plural one='% carte' other='% cartes'}.\nSi |C’Thun| a au moins {Value2} attaques, ajoutez |Empereur jumeau Vek’nilash| à votre main. Cet effet ne se déclenche qu’une fois par combat.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.\nHat |C’Thun| mindestens {Value2} Angriffe, füge |Zwillingsimperator Vek’nilash| deiner Hand hinzu. Dieser Effekt wird nur einmal pro Kampf ausgelöst.",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\nЯкщо |К’Тун| має щонайменше {Value2} атак, додає |Імператора-близнюка Век’нілаша| в руку. Ефект спрацьовує лише раз за бій.",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\nЕсли у |К’Туна| не менее {Value2} атак, добавьте |Императора-близнеца Век’нилаша| в руку. Этот эффект срабатывает только раз за бой.",
+        "hu": "Húz {Value1} kártyát.\nHa |C’Thunnak| legalább {Value2} támadása van, a kézbe teszi |Vek’lor ikertestvérét, Vek’nilash ikercsászárt|. Ez a hatás csatánként csak egyszer lép életbe.",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nJeśli |C’Thun| ma co najmniej {Value2} ataków, dodaj |Cesarza bliźniaka Vek’nilasha| na rękę. Ten efekt aktywuje się tylko raz na walkę.",
+        "vi": "Bốc {Value1} lá.\nNếu |C’Thun| có ít nhất {Value2} lần tấn công, thêm |Song Đế Vek’nilash| lên tay. Hiệu ứng này chỉ kích hoạt một lần mỗi trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeklor",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\n|d:If C'Thun has at least {Value2} attack times, add Twin Emperor Vek'nilash to hand. (Has triggered)|",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "抽 {Value1} 張牌。\n|d:如果克蘇恩攻擊次數至少有 {Value2} 次，將維克尼拉斯大帝加入手中。（已觸發）|",
+        "ja": "カードを{Value1}枚引く。\n|d:クトゥーンの攻撃回数が{Value2}回以上なら、双皇帝ヴェク＝ニラシュを手札に加える。（発動済み）|",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|d:크툰의 공격 횟수가 {Value2}회 이상이면 쌍둥이 제왕 베크닐라쉬를 손에 추가합니다. (이미 발동함)|",
+        "es": "Roba {Value1:plural one='% carta' other='% cartas'}.\n|d:Si C’Thun tiene al menos {Value2} ataques, añade a tu mano al Emperador gemelo Vek’nilash. (Ya activado)|",
+        "fr": "Piochez {Value1:plural one='% carte' other='% cartes'}.\n|d:Si C’Thun a au moins {Value2} attaques, ajoutez Empereur jumeau Vek’nilash à votre main. (Déjà déclenché)|",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.\n|d:Hat C’Thun mindestens {Value2} Angriffe, füge Zwillingsimperator Vek’nilash deiner Hand hinzu. (Bereits ausgelöst)|",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\n|d:Якщо К’Тун має щонайменше {Value2} атак, додає Імператора-близнюка Век’нілаша в руку. (Уже спрацював)|",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\n|d:Если у К’Туна не менее {Value2} атак, добавьте Императора-близнеца Век’нилаша в руку. (Уже сработало)|",
+        "hu": "Húz {Value1} kártyát.\n|d:Ha C’Thunnak legalább {Value2} támadása van, a kézbe teszi Vek’nilash ikercsászárt. (Már aktiválódott)|",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\n|d:Jeśli C’Thun ma co najmniej {Value2} ataków, dodaj Cesarza bliźniaka Vek’nilasha na rękę. (Już aktywowano)|",
+        "vi": "Bốc {Value1} lá.\n|d:Nếu C’Thun có ít nhất {Value2} lần tấn công, thêm Song Đế Vek’nilash lên tay. (Đã kích hoạt)|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeknilash",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Twin Emperor Vek'nilash",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "維克尼拉斯大帝",
+        "ja": "双皇帝ヴェク＝ニラシュ",
+        "ko": "쌍둥이 제왕 베크닐라쉬",
+        "es": "Emperador gemelo Vek’nilash",
+        "fr": "Empereur jumeau Vek’nilash",
+        "de": "Zwillingsimperator Vek’nilash",
+        "uk": "Імператор-близнюк Век’нілаш",
+        "ru": "Император-близнец Век’нилаш",
+        "hu": "Vek’nilash ikercsászár",
+        "pl": "Cesarz bliźniak Vek’nilash",
+        "vi": "Song Đế Vek’nilash"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeknilash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得{Mana}。",
+        "ja": "{Mana}を得る。",
+        "ko": "{Mana}를 얻습니다.",
+        "es": "Gana {Mana}.",
+        "fr": "Gagnez {Mana}.",
+        "de": "Erhalte {Mana}.",
+        "uk": "Отримуєш {Mana}.",
+        "ru": "Даёт {Mana}.",
+        "hu": "{Mana} manát ad.",
+        "pl": "Zyskaj {Mana}.",
+        "vi": "Nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Octosari",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Octosari",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "八爪巨怪",
+        "ja": "オクトサリ",
+        "ko": "옥토사리",
+        "es": "Octosari",
+        "fr": "Octosari",
+        "de": "Octosari",
+        "uk": "Октосарі",
+        "ru": "Октосари",
+        "hu": "Octosari",
+        "pl": "Octosari",
+        "vi": "Octosari"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Octosari",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nFor each undrawn card, lose {Value2} life, deal {Damage} to each enemy.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "抽 {Value1} 張牌。\n每有一張未能抽取的牌，失去 {Value2} 點生命，對所有敵人造成 {Damage} 點傷害。",
+        "ja": "カードを{Value1}枚引く。\n引けなかったカード1枚につき、ライフを{Value2}失い、敵全体に{Damage}ダメージを与える。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n뽑지 못한 카드 한 장당 체력을 {Value2} 잃고 모든 적에게 피해를 {Damage} 줍니다.",
+        "es": "Roba {Value1:plural one='% carta' other='% cartas'}.\nPor cada carta que no puedas robar, pierde {Value2} de vida e inflige {Damage} de daño a cada enemigo.",
+        "fr": "Piochez {Value1:plural one='% carte' other='% cartes'}.\nPour chaque carte que vous n’avez pas pu piocher, perdez {Value2} points de vie et infligez {Damage:plural one='% dégât' other='% dégâts'} à chaque ennemi.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.\nVerliere für jede nicht gezogene Karte {Value2} Leben und verursache an allen Feinden {Damage} Schaden.",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\nЗа кожну недобрану карту втрачає {Value2} здоров’я та завдає {Damage} шкоди всім ворогам.",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\nЗа каждую невзятую карту потеряйте {Value2} здоровья и нанесите {Damage} урона всем врагам.",
+        "hu": "Húz {Value1} kártyát.\nMinden fel nem húzott kártyáért elveszít {Value2} életerőt, és {Damage} sebzést okoz minden ellenfélnek.",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nZa każdą niedobraną kartę strać {Value2} życia i zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.",
+        "vi": "Bốc {Value1} lá.\nVới mỗi lá không bốc được, mất {Value2} HP và gây {Damage} sát thương cho từng kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Alexstrasza",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Alexstrasza",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "阿萊克絲塔薩",
+        "ja": "アレクストラーザ",
+        "ko": "알렉스트라자",
+        "es": "Alexstrasza",
+        "fr": "Alexstrasza",
+        "de": "Alexstrasza",
+        "uk": "Алекстраза",
+        "ru": "Алекстраза",
+        "hu": "Alexstrasza",
+        "pl": "Alexstrasza",
+        "vi": "Alexstrasza"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Alexstrasza",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore life to half of {PlayerName}'s maximum life, or set enemy's life to half of its maximum life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "恢復{PlayerName}生命至最大生命值的一半，或將敵人的生命值設定為其最大生命值的一半。",
+        "ja": "{PlayerName}のライフを最大値の半分まで回復するか、敵1体のライフをその最大値の半分にする。",
+        "ko": "{PlayerName}의 체력을 최대 체력의 절반까지 회복하거나 적의 체력을 그 적의 최대 체력의 절반으로 설정합니다.",
+        "es": "Recupera la vida de {PlayerName} hasta la mitad de su máximo o fija la vida de un enemigo en la mitad de su máximo.",
+        "fr": "Restaurez la vie de {PlayerName} jusqu’à la moitié de son maximum, ou fixez la vie d’un ennemi à la moitié de son maximum.",
+        "de": "Stelle {PlayerName}s Leben bis zur Hälfte des Maximums wieder her oder setze das Leben eines Feindes auf die Hälfte seines Maximums.",
+        "uk": "Відновлює здоров’я персонажа {PlayerName} до половини максимуму або встановлює здоров’я ворога на половину його максимуму.",
+        "ru": "Восстановите здоровье персонажа {PlayerName} до половины максимума или установите здоровье врага на половину его максимума.",
+        "hu": "{PlayerName} életerejét a maximum feléig helyreállítja, vagy egy ellenfél életerejét a maximuma felére állítja.",
+        "pl": "Odzyskaj życie postaci {PlayerName} do połowy maksimum lub ustaw życie wroga na połowę jego maksimum.",
+        "vi": "Hồi HP của {PlayerName} lên một nửa HP tối đa, hoặc đặt HP của một kẻ địch về một nửa HP tối đa của nó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AlexstraszaLife",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Life",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "生命值",
+        "ja": "ライフ",
+        "ko": "체력",
+        "es": "Vida",
+        "fr": "Vie",
+        "de": "Leben",
+        "uk": "Здоров'я",
+        "ru": "Здоровье",
+        "hu": "Élet",
+        "pl": "Życie",
+        "vi": "HP"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AlexstraszaLife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore life to half of {PlayerName}'s maximum life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "恢復{PlayerName}生命至最大生命值的一半。",
+        "ja": "{PlayerName}のライフを最大値の半分まで回復する。",
+        "ko": "{PlayerName}의 체력을 최대 체력의 절반까지 회복합니다.",
+        "es": "Recupera la vida de {PlayerName} hasta la mitad de su máximo.",
+        "fr": "Restaurez la vie de {PlayerName} jusqu’à la moitié de son maximum.",
+        "de": "Stelle {PlayerName}s Leben bis zur Hälfte des Maximums wieder her.",
+        "uk": "Відновлює здоров’я персонажа {PlayerName} до половини максимуму.",
+        "ru": "Восстановите здоровье персонажа {PlayerName} до половины максимума.",
+        "hu": "{PlayerName} életerejét a maximum feléig helyreállítja.",
+        "pl": "Odzyskaj życie postaci {PlayerName} do połowy maksimum.",
+        "vi": "Hồi HP của {PlayerName} lên một nửa HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AlexstraszaDeath",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Death",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "死亡",
+        "ja": "死",
+        "ko": "죽음",
+        "es": "Muerte",
+        "fr": "Mort",
+        "de": "Tod",
+        "uk": "Смерть",
+        "ru": "Смерть",
+        "hu": "Halál",
+        "pl": "Śmierć",
+        "vi": "Cái Chết"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AlexstraszaDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Set enemy's life to half of its maximum life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "將敵人的生命值設定為其最大生命值的一半。",
+        "ja": "敵1体のライフをその最大値の半分にする。",
+        "ko": "적의 체력을 그 적의 최대 체력의 절반으로 설정합니다.",
+        "es": "Fija la vida de un enemigo en la mitad de su máximo.",
+        "fr": "Fixez la vie d’un ennemi à la moitié de son maximum.",
+        "de": "Setze das Leben eines Feindes auf die Hälfte seines Maximums.",
+        "uk": "Встановлює здоров’я ворога на половину його максимуму.",
+        "ru": "Установите здоровье врага на половину его максимума.",
+        "hu": "Egy ellenfél életerejét a maximuma felére állítja.",
+        "pl": "Ustaw życie wroga na połowę jego maksimum.",
+        "vi": "Đặt HP của một kẻ địch về một nửa HP tối đa của nó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DeathWing",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Deathwing",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "死亡之翼",
+        "ja": "デスウィング",
+        "ko": "데스윙",
+        "es": "Alamuerte",
+        "fr": "Aile de mort",
+        "de": "Todesschwinge",
+        "uk": "Смертокрил",
+        "ru": "Смертокрыл",
+        "hu": "Deathwing",
+        "pl": "Skrzydła Śmierci",
+        "vi": "Deathwing"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DeathWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Exile| all other cards in the hand, deal that damage one additional time for each card |Exiled|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n|放逐|所有其他手牌，每|放逐|一張牌，額外造成一次傷害。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n残りの手札をすべて|廃棄|する。|廃棄|したカード1枚につき、同じダメージを追加で1回与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n다른 손 카드를 모두 |소멸|시킵니다. |소멸|시킨 카드 한 장당 같은 피해를 한 번 더 줍니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\n|Exilia| las demás cartas de tu mano. Repite ese daño una vez por cada carta |exiliada|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\n|Exilez| toutes les autres cartes de votre main. Infligez à nouveau ces dégâts pour chaque carte |exilée|.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\nSchicke alle anderen Handkarten ins |Exil|. Verursache diesen Schaden einmal zusätzlich für jede so |exilierte| Karte.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\n|Знищує| всі інші карти в руці й завдає цієї шкоди ще раз за кожну |знищену| карту.",
+        "ru": "Наносит {Damage} урона всем врагам.\n|Изгоните| все остальные карты в руке. За каждую |изгнанную| карту нанесите этот урон ещё раз.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\nAz összes többi kézben lévő kártyát |Száműzi|. Minden |Száműzött| kártyáért még egyszer ennyi sebzést okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\n|Wygnaj| wszystkie pozostałe karty z ręki. Za każdą |Wygnaną| kartę zadaj te obrażenia dodatkowy raz.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\n|Trục Xuất| tất cả lá khác trên tay. Với mỗi lá bị |Trục Xuất|, gây lại lượng sát thương đó một lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Malygos",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Malygos",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "瑪裡苟斯",
+        "ja": "マリゴス",
+        "ko": "말리고스",
+        "es": "Malygos",
+        "fr": "Malygos",
+        "de": "Malygos",
+        "uk": "Маліґос",
+        "ru": "Малигос",
+        "hu": "Malygos",
+        "pl": "Malygos",
+        "vi": "Malygos"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Malygos",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Put {Value1} random skill cards from the draw pile to the hand. Grant them |Echo| and |Temporarily costs| {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "將抽牌堆中的隨機 {Value1} 張技能牌移入手中，賦予它們|迴響|，|暫塑|為{Mana}。",
+        "ja": "山札からランダムなスキルカード{Value1}枚を手札に移す。それらに|反復|を与え、コストを|一時的に|{Mana}にする。",
+        "ko": "뽑을 카드 더미에서 무작위 스킬 카드 {Value1}장을 손으로 가져옵니다. 그 카드에 |메아리|를 부여하고 |일시적으로 비용을| {Mana}(으)로 바꿉니다.",
+        "es": "Lleva a tu mano {Value1:plural one='% carta de Habilidad aleatoria' other='% cartas de Habilidad aleatorias'} de la pila de robo. Dales |Eco| y haz que |cuesten temporalmente| {Mana}.",
+        "fr": "Prenez au hasard {Value1:plural one='% carte de compétence' other='% cartes de compétence'} dans la pioche et mettez-les dans votre main. Donnez-leur |Écho|. Elles |coûtent temporairement| {Mana}.",
+        "de": "Nimm {Value1:plural one='% zufällige Fähigkeitskarte' other='% zufällige Fähigkeitskarten'} vom Ziehstapel auf die Hand. Gib ihnen |Echo|. Sie |kosten temporär| {Mana}.",
+        "uk": "Переміщує випадкові карти Навичок у кількості {Value1} зі стосу добору в руку. Дає їм |Відлуння|, і вони |тимчасово коштують| {Mana}.",
+        "ru": "Возьмите {Value1:plural one='% случайную карту навыка' few='% случайные карты навыков' many='% случайных карт навыков'} из стопки добора в руку. Они получают |Эхо| и |временно стоят| {Mana}.",
+        "hu": "A húzó halomból {Value1} véletlenszerű képességkártyát tesz a kézbe. |Visszhang| hatást kapnak, és |ideiglenesen| {Mana} manába kerülnek.",
+        "pl": "Przenieś {Value1:plural one='% losową kartę Biegłości' few='% losowe karty Biegłości' many='% losowych kart Biegłości'} ze stosu doboru na rękę. Zyskują |Echo| i |tymczasowo kosztują| {Mana}.",
+        "vi": "Chuyển {Value1} lá Kỹ Năng ngẫu nhiên từ chồng bài bốc lên tay. Chúng có |Vang Vọng| và |tạm thời tốn| {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nozdormu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Nozdormu",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "諾茲多姆",
+        "ja": "ノズドルム",
+        "ko": "노즈도르무",
+        "es": "Nozdormu",
+        "fr": "Nozdormu",
+        "de": "Nozdormu",
+        "uk": "Ноздорму",
+        "ru": "Ноздорму",
+        "hu": "Nozdormu",
+        "pl": "Nozdormu",
+        "vi": "Nozdormu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nozdormu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Grant all cards in the hand, draw pile, and discard pile |cost| {Mana}.\n{PlayerName} only have 15 seconds to take turn.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "將手牌、抽牌堆和棄牌堆中所有牌|重塑|為{Mana}。\n{PlayerName}的回合只有 15 秒。",
+        "ja": "手札、山札、捨て札の全カードの|コスト|を{Mana}にする。\n{PlayerName}のターンの制限時間は15秒。",
+        "ko": "손, 뽑을 카드 더미, 버린 카드 더미에 있는 모든 카드의 |비용|을 {Mana}(으)로 바꿉니다.\n{PlayerName}에게 주어지는 턴 시간은 15초뿐입니다.",
+        "es": "Fija en {Mana} el |coste| de todas las cartas de tu mano, pila de robo y pila de descarte.\n{PlayerName} solo dispone de 15 segundos por turno.",
+        "fr": "Fixez le |coût| de toutes les cartes de votre main, de votre pioche et de votre défausse à {Mana}.\n{PlayerName} n’a que 15 secondes par tour.",
+        "de": "Setze die |Kosten| aller Karten auf der Hand, im Zieh- und im Ablagestapel auf {Mana}.\n{PlayerName} hat nur 15 Sekunden pro Zug.",
+        "uk": "Встановлює |вартість| усіх карт у руці, стосі добору та стосі скиду на {Mana}.\nПерсонаж {PlayerName} має лише 15 секунд на хід.",
+        "ru": "Установите |стоимость| всех карт в руке, стопке добора и стопке сброса на {Mana}.\nУ персонажа {PlayerName} только 15 секунд на ход.",
+        "hu": "A kéz, a húzó és a dobó halom összes kártyájának |költségét| {Mana} manára állítja.\n{PlayerName} fordulója csak 15 másodpercig tart.",
+        "pl": "Ustaw |koszt| wszystkich kart na ręce, w stosie doboru i w stosie odrzuconych na {Mana}.\nPostać {PlayerName} ma tylko 15 sekund na turę.",
+        "vi": "Đặt |giá| của mọi lá trên tay, trong chồng bài bốc và chồng bài bỏ thành {Mana}.\n{PlayerName} chỉ có 15 giây mỗi lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Ysera",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ysera",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "伊瑟拉",
+        "ja": "イセラ",
+        "ko": "이세라",
+        "es": "Ysera",
+        "fr": "Ysera",
+        "de": "Ysera",
+        "uk": "Ізера",
+        "ru": "Изера",
+        "hu": "Ysera",
+        "pl": "Ysera",
+        "vi": "Ysera"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Ysera",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "{PlayerName}的回合结束时，|入梦| {Value1}。\n每次|入梦|时，将 {Value1} 张|g:伊瑟拉的梦境牌|加入手中。",
+      "sourceResource": "CardZhHans.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，|入夢| {Value1}。\n每次|入夢|時，將 {Value1} 張|g:伊瑟拉的夢境牌|加入手牌。",
+        "ja": "{PlayerName}のターン終了時、|夢見|{Value1}を行う。\n{PlayerName}が|夢見|を行うたび、|g:イセラの夢カード|を{Value1}枚手札に加える。",
+        "ko": "{PlayerName}의 턴 종료 시 |꿈결| {Value1}.\n{PlayerName}이 |꿈결|을 할 때마다 |g:이세라의 꿈 카드| {Value1}장을 손에 추가합니다.",
+        "es": "Al final del turno de {PlayerName}, gana {Value1} |Sueño|.\nCada vez que {PlayerName} |sueñe|, añade a tu mano {Value1:plural one='% carta' other='% cartas'} de |g:Sueño de Ysera|.",
+        "fr": "À la fin du tour de {PlayerName}, |Rêve| {Value1}.\nChaque fois que {PlayerName} |Rêve|, ajoutez {Value1:plural one='% carte' other='% cartes'} de |g:Rêve d’Ysera| à votre main.",
+        "de": "Am Ende des Zuges von {PlayerName}: |Traum| {Value1}.\nWann immer {PlayerName} |träumt|, füge deiner Hand {Value1:plural one='% Karte' other='% Karten'} aus |g:Yseras Traumkarten| hinzu.",
+        "uk": "Наприкінці ходу персонажа {PlayerName}: |Сон| {Value1}.\nЩоразу, коли персонаж {PlayerName} бачить |Сон|, додає в руку |g:Карти Сну Ізери| в кількості {Value1}.",
+        "ru": "В конце хода персонажа {PlayerName}: |Сновидение| {Value1}.\nКаждый раз, когда персонаж {PlayerName} видит |Сновидение|, добавьте в руку {Value1:plural one='% карту' few='% карты' many='% карт'} из набора |g:Сны Изеры|.",
+        "hu": "{PlayerName} fordulójának végén |Álmod| {Value1} kártyát.\nValahányszor {PlayerName} |álmodik|, {Value1} |g:Ysera álomkártyát| tesz a kézbe.",
+        "pl": "Na koniec tury postaci {PlayerName} |Wyśnij| {Value1}.\nIlekroć postać {PlayerName} |śni|, dodaj na rękę {Value1:plural one='% kartę' few='% karty' many='% kart'} z |g:Kart Snu Ysery|.",
+        "vi": "Cuối lượt của {PlayerName}, |Nhập Mộng| {Value1}.\nMỗi khi {PlayerName} |Nhập Mộng|, thêm {Value1} lá |g:Bài Mộng của Ysera| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YseraNightmare",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Nightmare",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "噩夢",
+        "ja": "悪夢",
+        "ko": "악몽",
+        "es": "Pesadilla",
+        "fr": "Cauchemar",
+        "de": "Albtraum",
+        "uk": "Кошмари",
+        "ru": "Кошмар",
+        "hu": "Rémálom",
+        "pl": "Koszmar",
+        "vi": "Ác Mộng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YseraNightmare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower| and |Temporary Spirit|.\nGain {Mana}.\nAt the start of {PlayerName}'s next turn, lose {Value2} life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} 點|暫得火力|和|暫得靈力|。\n獲得{Mana}。\n{PlayerName}的下個回合開始時，失去 {Value2} 點生命。",
+        "ja": "{Value1}点の|臨時火力|と|臨時霊力|を得る。\n{Mana}を得る。\n{PlayerName}の次のターン開始時、{Value2}点のライフを失う。",
+        "ko": "|일시 화력|과 |일시 영력|을 {Value1} 얻습니다.\n{Mana}를 얻습니다.\n{PlayerName}의 다음 턴 시작 시 체력을 {Value2} 잃습니다.",
+        "es": "Gana {Value1} de |Poder temporal| y |Espíritu temporal|.\nGana {Mana}.\nAl inicio del próximo turno de {PlayerName}, pierde {Value2} de vida.",
+        "fr": "Gagnez {Value1} de |Puissance Temporaire| et d’|Esprit Temporaire|.\nGagnez {Mana}.\nAu début du prochain tour de {PlayerName}, perdez {Value2} points de vie.",
+        "de": "Erhalte {Value1} |Temporäre Feuerkraft| und |Temporären Geist|.\nErhalte {Mana}.\n{PlayerName} verliert zu Beginn des nächsten Zuges {Value2} Leben.",
+        "uk": "Отримуєш {Value1} |Тимчасової Сили| та |Тимчасового Духу|.\nОтримуєш {Mana}.\nПерсонаж {PlayerName} втрачає {Value2} здоров’я на початку наступного ходу.",
+        "ru": "Даёт {Value1} |Временной Огневой мощи| и |Временной Духовности|.\nДаёт {Mana}.\nВ начале следующего хода персонажа {PlayerName} потеряйте {Value2} здоровья.",
+        "hu": "{Value1} |Ideiglenes Tűzerőt| és |Ideiglenes Lelket| ad.\n{Mana} manát ad.\n{PlayerName} a következő fordulója elején {Value2} életerőt veszít.",
+        "pl": "Zyskaj {Value1} |Tymczasowej Mocy| i |Tymczasowego Uduchowienia|.\nZyskaj {Mana}.\nNa początku następnej tury postaci {PlayerName} strać {Value2} życia.",
+        "vi": "Nhận {Value1} |Hỏa Lực Tạm Thời| và |Linh Lực Tạm Thời|.\nNhận {Mana}.\n{PlayerName} mất {Value2} HP ở đầu lượt tiếp theo của bản thân."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Dream",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dream",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "夢境",
+        "ja": "夢",
+        "ko": "꿈",
+        "es": "Sueño",
+        "fr": "Rêve",
+        "de": "Traum",
+        "uk": "Сон",
+        "ru": "Сон",
+        "hu": "Álom",
+        "pl": "Sen",
+        "vi": "Giấc Mơ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Dream",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} |Dream Cards| from the discard pile and return them to the hand. Grant them |Retain|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "從棄牌堆的|夢境牌|中選擇至多 {Value1} 張移回手中，賦予|保留|。",
+        "ja": "捨て札から|夢カード|を最大{Value1}枚選んで手札に戻す。それらに|保留|を与える。",
+        "ko": "버린 카드 더미에서 |꿈 카드|를 최대 {Value1}장 골라 손으로 가져옵니다. 그 카드에 |보존|을 부여합니다.",
+        "es": "Elige hasta {Value1:plural one='% carta' other='% cartas'} de |Sueño| de la pila de descarte y devuélvelas a tu mano. Dales |Retener|.",
+        "fr": "Choisissez jusqu’à {Value1:plural one='% carte' other='% cartes'} de |Rêve| dans la défausse et renvoyez-les dans votre main. Donnez-leur |Retenue|.",
+        "de": "Wähle bis zu {Value1} |Traumkarte{Value1:plural one='' other='n'}| aus dem Ablagestapel, nimm die Karten auf die Hand zurück und gib ihnen |Beibehalten|.",
+        "uk": "Обирає до {Value1} |Карт Сну| зі стосу скиду й повертає їх у руку. Дає їм |Залишається|.",
+        "ru": "Выберите до {Value1} |карт Сновидения| из стопки сброса и верните их в руку. Они получают свойство |Оставляется|.",
+        "hu": "Legfeljebb {Value1} |álomkártyát| választ a dobó halomból, visszateszi őket a kézbe, és |Visszatart| hatást ad nekik.",
+        "pl": "Wybierz do {Value1} |Kart Snu| ze stosu odrzuconych i przywróć je na rękę. Nadaj im |Przetrzymaj|.",
+        "vi": "Chọn tối đa {Value1} lá |Bài Mộng| từ chồng bài bỏ và đưa về tay. Cho chúng |Bảo Lưu|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "LaughingSister",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Laughing Sister",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "歡笑的姐妹",
+        "ja": "笑う姉妹",
+        "ko": "웃음 띤 자매",
+        "es": "Hermana risueña",
+        "fr": "Sœur rieuse",
+        "de": "Lachende Schwester",
+        "uk": "Усміхнена сестра",
+        "ru": "Смеющаяся сестра",
+        "hu": "Nevető nővér",
+        "pl": "Roześmiana siostra",
+        "vi": "Chị Em Hay Cười"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "LaughingSister",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Ward|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n獲得 {Value1} 層|庇護|。",
+        "ja": "{Block}|ブロック|を得る。\n|庇護|{Value1}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|비호|를 {Value1} 얻습니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nGana {Value1} de |Resguardo|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nGagnez {Value1} |Exorcisme{Value1:plural one='' other='s'}|.",
+        "de": "Erhalte {Block} |Block|.\nErhalte {Value1} |Bannkreis|.",
+        "uk": "Отримуєш {Block} |Блоку|.\nОтримуєш {Value1} |Обряду|.",
+        "ru": "Даёт {Block} |Защиты|.\nДаёт {Value1} |Отвода|.",
+        "hu": "{Block} |Blokkolást| ad.\n{Value1} |Őrzést| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.\nZyskaj {Value1} |Odparcia|.",
+        "vi": "Nhận {Block} |Khiên|.\nNhận {Value1} |Ngăn Ngừa|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YseraAwakens",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ysera Awakens",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "伊瑟拉甦醒",
+        "ja": "イセラの目覚め",
+        "ko": "이세라의 각성",
+        "es": "Ysera despierta",
+        "fr": "Réveil d’Ysera",
+        "de": "Ysera erwacht",
+        "uk": "Ізера пробуджується",
+        "ru": "Пробуждение Изеры",
+        "hu": "Ysera felébred",
+        "pl": "Przebudzenie Ysery",
+        "vi": "Ysera Thức Tỉnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YseraAwakens",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy. (ESPECIALLY |p:sleeping| |p:Doremy Sweet|!)",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。（尤其是|p:熟睡中|的|p:哆來咪·蘇伊特|！）",
+        "ja": "敵全体に{Damage}ダメージを与える。（特に|p:眠っている| |p:ドレミー・スイート|に！）",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다. (특히 |p:잠든| |p:도레미 스위트|에게!)",
+        "es": "Inflige {Damage} de daño a cada enemigo. (¡Sobre todo a |p:Doremy Sweet| cuando está |p:dormida|!)",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi. (Surtout à |p:Doremy Sweet| quand elle |p:dort| !)",
+        "de": "Verursache an allen Feinden {Damage} Schaden. (Besonders, wenn |p:Doremy Sweet| |p:schläft|!)",
+        "uk": "Завдає {Damage} шкоди усім ворогам. (Особливо |p:сонній| |p:Доремі Світ|!)",
+        "ru": "Наносит {Damage} урона всем врагам. (Особенно |p:спящей| |p:Дореми Свит|!)",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek. (Különösen az |p:alvó| |p:Doremy Sweetnek|!)",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom. (Zwłaszcza |p:śpiącej| |p:Doremy Sweet|!)",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch. (Nhất là |p:Doremy Sweet| đang |p:ngủ|!)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EmeraldDrake",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Emerald Drake",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "翡翠幼龍",
+        "ja": "エメラルド・ドレイク",
+        "ko": "에메랄드 비룡",
+        "es": "Draco esmeralda",
+        "fr": "Drake d’émeraude",
+        "de": "Smaragddrache",
+        "uk": "Смарагдовий дракон",
+        "ru": "Изумрудный дракон",
+        "hu": "Smaragdsárkány",
+        "pl": "Szmaragdowy drak",
+        "vi": "Rồng Lục Bảo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EmeraldDrake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "對隨機敵人造成 {Damage} 點傷害 {Value1} 次。",
+        "ja": "ランダムな敵に{Damage}ダメージを{Value1}回与える。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Inflige {Damage} de daño a un enemigo aleatorio {Value1:plural one='% vez' other='% veces'}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire {Value1} fois.",
+        "de": "Verursache an einem zufälligen Feind {Value1} Mal {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди випадковому ворогу {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона случайному врагу {Value1:plural one='% раз' few='% раза' many='% раз'}.",
+        "hu": "{Damage} sebzést okoz egy véletlenszerű ellenfélnek {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi {Value1:plural one='% raz' other='% razy'}.",
+        "vi": "Gây {Damage} sát thương ngẫu nhiên {Value1} lần lên kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Baku",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Baku the Mooneater",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "噬月者巴庫",
+        "ja": "月を食らうものバク",
+        "ko": "달을 삼킨 구렁이 바쿠",
+        "es": "Baku, la Devoralunas",
+        "fr": "Baku la Gobe-lune",
+        "de": "Baku die Mondschlingerin",
+        "uk": "Баку, Пожирачка Місяця",
+        "ru": "Баку Пожирательница Луны",
+        "hu": "Baku, a holdfaló",
+        "pl": "Baku, Pożeraczka Księżyca",
+        "vi": "Baku, Kẻ Nuốt Trăng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Baku",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: If your deck contains only odd-Cost cards, |Exile| {SelfName}, |Upgrade| all cards until the end of combat.\nRemove {Value1} even-Cost cards from the library.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "|戰鬥開始時|，若牌庫中只有費用為奇數的牌，|放逐|{SelfName}，並|升級|所有牌，直到本場戰鬥結束。\n從牌庫中移除 {Value1} 張費用為偶數的牌。",
+        "ja": "|戦闘開始時|、デッキに奇数コストのカードしかないなら、{SelfName}を|廃棄|し、この戦闘が終わるまですべてのカードを|アップグレード|する。\nデッキから偶数コストのカードを{Value1}枚削除する。",
+        "ko": "|전투 시작 시| 덱에 비용이 홀수인 카드만 있다면 {SelfName}를 |소멸|시키고 전투가 끝날 때까지 모든 카드를 |강화|합니다.\n덱에서 비용이 짝수인 카드 {Value1}장을 제거합니다.",
+        "es": "|Al inicio del combate|, si tu Biblioteca solo contiene cartas de coste impar, |exilia| {SelfName} y |mejora| todas las cartas hasta el final del combate.\nElimina de la Biblioteca {Value1:plural one='% carta de coste par' other='% cartas de coste par'}.",
+        "fr": "|Au début du combat|, si votre Bibliothèque ne contient que des cartes de coût impair, |exilez| {SelfName} et |améliorez| toutes les cartes jusqu’à la fin du combat.\nRetirez {Value1:plural one='% carte de coût pair' other='% cartes de coût pair'} de la Bibliothèque.",
+        "de": "|Zu Kampfbeginn|: Enthält deine Bibliothek nur Karten mit ungeraden Kosten, schicke {SelfName} ins |Exil| und |verbessere| alle Karten bis zum Ende des Kampfes.\nEntferne {Value1:plural one='% Karte' other='% Karten'} mit geraden Kosten aus der Bibliothek.",
+        "uk": "|На початку бою|, якщо в Бібліотеці є лише карти з непарною вартістю, |знищує| {SelfName} й |покращує| всі карти до кінця бою.\nПрибирає з Бібліотеки карти з парною вартістю в кількості {Value1}.",
+        "ru": "|В начале боя|, если в Колоде только карты нечётной стоимости, |изгоните| {SelfName} и |улучшите| все карты до конца боя.\nУдалите из Колоды {Value1:plural one='% карту' few='% карты' many='% карт'} чётной стоимости.",
+        "hu": "|A csata kezdetén|, ha a könyvtárban csak páratlan költségű kártyák vannak, |száműzi| ezt a kártyát ({SelfName}), és a csata végéig |fejleszti| az összes kártyát.\nEltávolít {Value1} páros költségű kártyát a könyvtárból.",
+        "pl": "|Na początku walki|, jeśli w Bibliotece są tylko karty o nieparzystym koszcie, |wygnaj| {SelfName} i |ulepsz| wszystkie karty do końca walki.\nUsuń z Biblioteki {Value1:plural one='% kartę' few='% karty' many='% kart'} o parzystym koszcie.",
+        "vi": "|Khi bắt đầu trận|, nếu thư viện chỉ có lá giá lẻ, |Trục Xuất| {SelfName} và |Nâng Cấp| mọi lá đến hết trận.\nLoại {Value1} lá giá chẵn khỏi thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GennGreymane",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Genn Greymane",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "吉恩·格雷邁恩",
+        "ja": "ゲン・グレイメイン",
+        "ko": "겐 그레이메인",
+        "es": "Genn Cringrís",
+        "fr": "Genn Grisetête",
+        "de": "Genn Graumähne",
+        "uk": "Ґенн Сивогрив",
+        "ru": "Генн Седогрив",
+        "hu": "Genn Greymane",
+        "pl": "Genn Szarogrzywy",
+        "vi": "Genn Greymane"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GennGreymane",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: If your deck contains only even-Cost cards, |Exile| {SelfName}, all cards |cost| {Value2} random mana less until the end of combat.\nRemove {Value1} odd-Cost cards from the library.",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "|戰鬥開始時|，若牌庫中只有費用為偶數的牌，|放逐|{SelfName}，所有牌的費用隨機|降低| {Value2} 點，直到本場戰鬥結束。\n從牌庫中移除 {Value1} 張費用為奇數的牌。",
+        "ja": "|戦闘開始時|、デッキに偶数コストのカードしかないなら、{SelfName}を|廃棄|する。この戦闘が終わるまで、すべてのカードの|コスト|をランダムなマナ{Value2}点分減らす。\nデッキから奇数コストのカードを{Value1}枚削除する。",
+        "ko": "|전투 시작 시| 덱에 비용이 짝수인 카드만 있다면 {SelfName}를 |소멸|시킵니다. 전투가 끝날 때까지 모든 카드의 |비용|이 무작위 마나 {Value2}만큼 감소합니다.\n덱에서 비용이 홀수인 카드 {Value1}장을 제거합니다.",
+        "es": "|Al inicio del combate|, si tu Biblioteca solo contiene cartas de coste par, |exilia| {SelfName}. Todas las cartas |cuestan| {Value2} de maná aleatorio menos hasta el final del combate.\nElimina de la Biblioteca {Value1:plural one='% carta de coste impar' other='% cartas de coste impar'}.",
+        "fr": "|Au début du combat|, si votre Bibliothèque ne contient que des cartes de coût pair, |exilez| {SelfName}. Réduisez le |coût| de toutes les cartes de {Value2} manas aléatoires jusqu’à la fin du combat.\nRetirez {Value1:plural one='% carte de coût impair' other='% cartes de coût impair'} de la Bibliothèque.",
+        "de": "|Zu Kampfbeginn|: Enthält deine Bibliothek nur Karten mit geraden Kosten, schicke {SelfName} ins |Exil|. Bis zum Ende des Kampfes |kosten| alle Karten {Value2} zufälliges Mana weniger.\nEntferne {Value1:plural one='% Karte' other='% Karten'} mit ungeraden Kosten aus der Bibliothek.",
+        "uk": "|На початку бою|, якщо в Бібліотеці є лише карти з парною вартістю, |знищує| {SelfName}. До кінця бою |вартість| усіх карт зменшується на {Value2} випадкової мани.\nПрибирає з Бібліотеки карти з непарною вартістю в кількості {Value1}.",
+        "ru": "|В начале боя|, если в Колоде только карты чётной стоимости, |изгоните| {SelfName}. До конца боя все карты |стоят| на {Value2} случайной маны меньше.\nУдалите из Колоды {Value1:plural one='% карту' few='% карты' many='% карт'} нечётной стоимости.",
+        "hu": "|A csata kezdetén|, ha a könyvtárban csak páros költségű kártyák vannak, |száműzi| ezt a kártyát ({SelfName}). A csata végéig az összes kártya |költsége| {Value2} véletlenszerű manával csökken.\nEltávolít {Value1} páratlan költségű kártyát a könyvtárból.",
+        "pl": "|Na początku walki|, jeśli w Bibliotece są tylko karty o parzystym koszcie, |wygnaj| {SelfName}. Wszystkie karty |kosztują| o {Value2} losowej many mniej do końca walki.\nUsuń z Biblioteki {Value1:plural one='% kartę' few='% karty' many='% kart'} o nieparzystym koszcie.",
+        "vi": "|Khi bắt đầu trận|, nếu thư viện chỉ có lá giá chẵn, |Trục Xuất| {SelfName}. |Giá| của mọi lá giảm {Value2} mana ngẫu nhiên đến hết trận.\nLoại {Value1} lá giá lẻ khỏi thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "HarthStonebrew",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Harth Stonebrew",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "哈斯·石酒",
+        "ja": "ハース・ストーンブルー",
+        "ko": "하스 스톤브루",
+        "es": "Harth Stonebrew",
+        "fr": "Harth Stonebrew",
+        "de": "Harth Steinbräu",
+        "uk": "Гарт Каменевар",
+        "ru": "Харт Камневар",
+        "hu": "Harth Stonebrew",
+        "pl": "Harth Kamienny Wywar",
+        "vi": "Harth Stonebrew"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "HarthStonebrew",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Inn Keeper",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "旅店老闆",
+        "ja": "酒場の主人",
+        "ko": "여관주인",
+        "es": "Tabernero",
+        "fr": "Aubergiste",
+        "de": "Gastwirt",
+        "uk": "Шинкар",
+        "ru": "Трактирщик",
+        "hu": "Fogadós",
+        "pl": "Karczmarz",
+        "vi": "Chủ Quán Trọ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "HarthStonebrew",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Harth Stonebrew",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "哈斯·石酒",
+        "ja": "ハース・ストーンブルー",
+        "ko": "하스 스톤브루",
+        "es": "Harth Stonebrew",
+        "fr": "Harth Stonebrew",
+        "de": "Harth Steinbräu",
+        "uk": "Гарт Каменевар",
+        "ru": "Харт Камневар",
+        "hu": "Harth Stonebrew",
+        "pl": "Harth Kamienny Wywar",
+        "vi": "Harth Stonebrew"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "HarthStonebrew",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Stonebrew",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {
+        "zh-Hant": "石酒",
+        "ja": "ストーンブルー",
+        "ko": "스톤브루",
+        "es": "Stonebrew",
+        "fr": "Stonebrew",
+        "de": "Steinbräu",
+        "uk": "Каменевар",
+        "ru": "Камневар",
+        "hu": "Stonebrew",
+        "pl": "Kamienny Wywar",
+        "vi": "Stonebrew"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkeyExhibit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Golden Moneky",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "黃金猿",
+        "ja": "黄金のサル",
+        "ko": "황금 원숭이",
+        "es": "Mono Dorado",
+        "fr": "Singe doré",
+        "de": "Goldener Affe",
+        "uk": "Золота Мавпа",
+        "ru": "Золотая Обезьяна",
+        "hu": "Aranymajom",
+        "pl": "Złota Małpa",
+        "vi": "Khỉ Vàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkeyExhibit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is added to the library, |Upgrade| it.\nWhenever the Player adds a card during combat, |Upgrade| it.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "每當有牌加入牌庫時，|升級|該牌。\n每當玩家在戰鬥中加入一張牌時，|升級|該牌。",
+        "ja": "カードがデッキに加わるたび、そのカードを|アップグレード|する。\n戦闘中にカードを追加するたび、そのカードを|アップグレード|する。",
+        "ko": "카드가 덱에 추가될 때마다 그 카드를 |강화|합니다.\n전투 중 카드를 추가할 때마다 그 카드를 |강화|합니다.",
+        "es": "Cada vez que se añada una carta a la Biblioteca, |mejórala|.\nCada vez que añadas una carta durante el combate, |mejórala|.",
+        "fr": "Chaque fois qu’une carte est ajoutée à la Bibliothèque, |améliorez|-la.\nChaque fois que vous ajoutez une carte en combat, |améliorez|-la.",
+        "de": "Immer wenn eine Karte der Bibliothek hinzugefügt wird, |verbessere| sie.\nImmer wenn du im Kampf eine Karte hinzufügst, |verbessere| sie.",
+        "uk": "Щоразу, коли карта додається до Бібліотеки, |покращує| її.\nЩоразу, коли гравець додає карту під час бою, |покращує| її.",
+        "ru": "Всякий раз, когда карта добавляется в Колоду, |улучшите| её.\nВсякий раз, когда вы добавляете карту во время боя, |улучшите| её.",
+        "hu": "Valahányszor egy kártya a könyvtárba kerül, |fejleszti|.\nValahányszor csata közben hozzáadsz egy kártyát, |fejleszti|.",
+        "pl": "Ilekroć karta trafia do Biblioteki, |ulepsz| ją.\nIlekroć dodajesz kartę w trakcie walki, |ulepsz| ją.",
+        "vi": "Mỗi khi một lá được thêm vào thư viện, |Nâng Cấp| nó.\nMỗi khi bạn thêm một lá trong trận, |Nâng Cấp| nó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "CrookandFlail",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crook and Flail",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "鉤杖與連枷",
+        "ja": "曲杖と連枷",
+        "ko": "갈고리 지팡이와 도리깨",
+        "es": "Cayado y flagelo",
+        "fr": "Crosse et fléau",
+        "de": "Krummstab und Geißel",
+        "uk": "Посох і ціп",
+        "ru": "Посох и плеть",
+        "hu": "Kampós bot és korbács",
+        "pl": "Pastorał i cep",
+        "vi": "Gậy Móc và Né Vụt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "CrookandFlail",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName}'s Spell Card will have both Spell Card effect.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的符卡將具有兩種符卡的效果。",
+        "ja": "{PlayerName}のスペルカードは2種類の効果を発動する。",
+        "ko": "{PlayerName}의 스펠 카드에 두 스펠 카드의 효과가 모두 적용됩니다.",
+        "es": "La Spell Card de {PlayerName} tendrá los efectos de ambas Spell Cards.",
+        "fr": "La Carte Sort de {PlayerName} aura les effets des deux Cartes Sorts.",
+        "de": "{PlayerName}s Zauberkarte erhält die Effekte beider Zauberkarten.",
+        "uk": "Карта Вмінь персонажа {PlayerName} матиме ефекти обох Карт Вмінь.",
+        "ru": "Спелл-карта персонажа {PlayerName} получит эффекты обеих Спелл-карт.",
+        "hu": "{PlayerName} Varázskártyája mindkét Varázskártya hatását megkapja.",
+        "pl": "Karta Zaklęć postaci {PlayerName} zyska efekty obu Kart Zaklęć.",
+        "vi": "Bài Phép của {PlayerName} sẽ có hiệu ứng của cả hai Bài Phép."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "HearthStoneJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hearth Stone",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "爐石傳說",
+        "ja": "ハースストーン",
+        "ko": "하스스톤",
+        "es": "Hearthstone",
+        "fr": "Hearthstone",
+        "de": "Hearthstone",
+        "uk": "Hearthstone",
+        "ru": "Hearthstone",
+        "hu": "Hearthstone",
+        "pl": "Hearthstone",
+        "vi": "Hearthstone"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "HearthStoneJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick a card from random Hearth Stone card pack.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "遊戲開始時，從隨機的爐石卡包中選擇一張加入牌庫。",
+        "ja": "ゲーム開始時、ランダムに選ばれたハースストーンのカードパックから1枚選び、デッキに加える。",
+        "ko": "게임 시작 시 무작위 하스스톤 카드 팩에서 카드 한 장을 골라 덱에 넣습니다.",
+        "es": "Al comienzo de la partida, elige una carta de un sobre aleatorio de Hearthstone y añádela a tu Biblioteca.",
+        "fr": "Au début de la partie, choisissez une carte d’un paquet Hearthstone aléatoire et ajoutez-la à votre Bibliothèque.",
+        "de": "Wähle zu Spielbeginn eine Karte aus einer zufälligen Hearthstone-Kartenpackung und füge sie deiner Bibliothek hinzu.",
+        "uk": "На початку гри обираєш карту з випадкового набору Hearthstone та додаєш її до Бібліотеки.",
+        "ru": "В начале игры выберите карту из случайного комплекта Hearthstone и добавьте её в Колоду.",
+        "hu": "A játék kezdetén válassz egy kártyát egy véletlenszerű Hearthstone-csomagból, és tedd a könyvtáradba.",
+        "pl": "Na początku gry wybierz kartę z losowej paczki Hearthstone i dodaj ją do Biblioteki.",
+        "vi": "Khi bắt đầu ván, chọn một lá từ gói bài Hearthstone ngẫu nhiên rồi thêm vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CthunSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "C'Thun",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "克蘇恩",
+        "ja": "クトゥーン",
+        "ko": "크툰",
+        "es": "C’Thun",
+        "fr": "C’Thun",
+        "de": "C’Thun",
+        "uk": "К’Тун",
+        "ru": "К’Тун",
+        "hu": "C’Thun",
+        "pl": "C’Thun",
+        "vi": "C’Thun"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CthunSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|C'Thun| attack {Level} more times.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "|克蘇恩|的攻擊次數增加 {Level}。",
+        "ja": "|クトゥーン|の攻撃回数が{Level}回増える。",
+        "ko": "|크툰|의 공격 횟수가 {Level}회 증가합니다.",
+        "es": "El número de ataques de |C’Thun| aumenta en {Level}.",
+        "fr": "Le nombre d’attaques de |C’Thun| augmente de {Level}.",
+        "de": "|C’Thun| greift {Level} Mal öfter an.",
+        "uk": "Кількість атак |К’Туна| збільшується на {Level}.",
+        "ru": "Число атак |К’Туна| увеличивается на {Level}.",
+        "hu": "|C’Thun| {Level} alkalommal többször támad.",
+        "pl": "Liczba ataków |C’Thuna| rośnie o {Level}.",
+        "vi": "Số lần tấn công của |C’Thun| tăng thêm {Level}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YshaarjSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Yshaarj's Power",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "亞煞極之力",
+        "ja": "ヤシャラージュの力",
+        "ko": "이샤라즈의 힘",
+        "es": "Poder de Y’Shaarj",
+        "fr": "Pouvoir d’Y’Shaarj",
+        "de": "Y’Shaarjs Macht",
+        "uk": "Сила І’Шараджа",
+        "ru": "Сила И’Шараджа",
+        "hu": "Y’Shaarj ereje",
+        "pl": "Moc Y’Shaarja",
+        "vi": "Sức Mạnh Y’Shaarj"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YshaarjSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, put random {Level} card from the draw pile into the hand. |Ratain| it this turn, |Cost|{Mana}.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，從抽牌堆將 {Level} 張隨機的牌移入手牌，|保留|它一回合，|重塑|為{Mana}。",
+        "ja": "{PlayerName}のターン終了時、山札からランダムなカード{Level}枚を手札に移す。このターンは|保留|し、|コスト|を{Mana}にする。",
+        "ko": "{PlayerName}의 턴 종료 시 뽑을 카드 더미에서 무작위 카드 {Level}장을 손으로 가져옵니다. 이번 턴 동안 |보존|하고 |비용|을 {Mana}(으)로 바꿉니다.",
+        "es": "Al final del turno de {PlayerName}, lleva a tu mano {Level:plural one='% carta aleatoria' other='% cartas aleatorias'} de la pila de robo. Dales |Retener| este turno y fija su |coste| en {Mana}.",
+        "fr": "À la fin du tour de {PlayerName}, prenez au hasard {Level:plural one='% carte' other='% cartes'} dans la pioche et mettez-les dans votre main. Donnez-leur |Retenue| pour ce tour et fixez leur |coût| à {Mana}.",
+        "de": "Nimm am Ende des Zuges von {PlayerName} {Level:plural one='% zufällige Karte' other='% zufällige Karten'} vom Ziehstapel auf die Hand. Gib ihnen für diesen Zug |Beibehalten| und setze ihre |Kosten| auf {Mana}.",
+        "uk": "Наприкінці ходу персонажа {PlayerName} переміщує випадкові карти в кількості {Level} зі стосу добору в руку. Дає їм |Залишається| до кінця ходу та встановлює їхню |вартість| на {Mana}.",
+        "ru": "В конце хода персонажа {PlayerName} переложите {Level:plural one='% случайную карту' few='% случайные карты' many='% случайных карт'} из стопки добора в руку. В этом ходу они |Оставляются|, а их |стоимость| становится равна {Mana}.",
+        "hu": "{PlayerName} fordulójának végén a húzó halomból {Level} véletlenszerű kártyát tesz a kézbe. Erre a fordulóra |Visszatart| hatást kapnak, és |költségük| {Mana} lesz.",
+        "pl": "Na koniec tury postaci {PlayerName} przenieś {Level:plural one='% losową kartę' few='% losowe karty' many='% losowych kart'} ze stosu doboru na rękę. Nadaj im |Przetrzymaj| na tę turę i ustaw ich |koszt| na {Mana}.",
+        "vi": "Cuối lượt của {PlayerName}, chuyển {Level} lá ngẫu nhiên từ chồng bài bốc lên tay. Chúng có |Bảo Lưu| trong lượt này và được đổi |giá| thành {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YshaarjSe",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "{PlayerName}的回合结束时，从抽牌堆选择 {Level} 张牌移入手牌，|保留|它一回合，|重塑|为{Mana}。",
+      "sourceResource": "StatusEffectZhHans.yaml",
+      "entityAlias": {
+        "entity": "YshaarjSe",
+        "originals": {
+          "zh-Hans": {
+            "resource": "StatusEffectZhHans.yaml",
+            "text": "{PlayerName}的回合结束时，从抽牌堆选择 {Level} 张牌移入手牌，|保留|它一回合，|重塑|为{Mana}。"
+          }
+        },
+        "field": "ExtradDescription"
+      },
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，從抽牌堆選擇 {Level} 張牌移入手牌。這些牌本回合內|保留|，|重塑|為{Mana}。",
+        "ja": "{PlayerName}のターン終了時、山札からカードを{Level}枚選び、手札に移す。このターンは|保留|し、|コスト|を{Mana}にする。",
+        "ko": "{PlayerName}의 턴 종료 시 뽑을 카드 더미에서 카드 {Level}장을 골라 손으로 가져옵니다. 이번 턴 동안 |보존|하고 |비용|을 {Mana}(으)로 바꿉니다.",
+        "es": "Al final del turno de {PlayerName}, elige {Level:plural one='% carta' other='% cartas'} de la pila de robo y ponlas en tu mano. Dales |Retener| este turno y fija su |coste| en {Mana}.",
+        "fr": "À la fin du tour de {PlayerName}, choisissez {Level:plural one='% carte' other='% cartes'} dans la pioche et mettez-les dans votre main. Donnez-leur |Retenue| pour ce tour et fixez leur |coût| à {Mana}.",
+        "de": "Wähle am Ende des Zuges von {PlayerName} {Level:plural one='% Karte' other='% Karten'} vom Ziehstapel und nimm sie auf die Hand. Gib ihnen für diesen Zug |Beibehalten| und setze ihre |Kosten| auf {Mana}.",
+        "uk": "Наприкінці ходу персонажа {PlayerName} обирає карти в кількості {Level} зі стосу добору та додає їх у руку. Дає їм |Залишається| до кінця ходу та встановлює їхню |вартість| на {Mana}.",
+        "ru": "В конце хода персонажа {PlayerName} выберите {Level:plural one='% карту' few='% карты' many='% карт'} из стопки добора и переложите в руку. В этом ходу они |Оставляются|, а их |стоимость| становится равна {Mana}.",
+        "hu": "{PlayerName} fordulójának végén kiválaszt a húzó halomból {Level} kártyát, és a kézbe teszi őket. Erre a fordulóra |Visszatart| hatást kapnak, és |költségük| {Mana} lesz.",
+        "pl": "Na koniec tury postaci {PlayerName} wybierz {Level:plural one='% kartę' few='% karty' many='% kart'} ze stosu doboru i weź je na rękę. Nadaj im |Przetrzymaj| na tę turę i ustaw ich |koszt| na {Mana}.",
+        "vi": "Cuối lượt của {PlayerName}, chọn {Level} lá từ chồng bài bốc và chuyển lên tay. Chúng có |Bảo Lưu| trong lượt này và được đổi |giá| thành {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YshaarjSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Put card to hand and make it free.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "将牌移入手牌并使其费用为零。",
+        "zh-Hant": "將牌移入手牌並使其費用為零。",
+        "ja": "カードを手札に移し、コストを0にする。",
+        "ko": "카드를 손으로 가져오고 비용을 0으로 만듭니다.",
+        "es": "Lleva cartas a tu mano y haz que cuesten 0.",
+        "fr": "Mettez des cartes dans votre main et rendez-les gratuites.",
+        "de": "Nimm Karten auf die Hand und setze ihre Kosten auf 0.",
+        "uk": "Додає карти в руку й робить їх безкоштовними.",
+        "ru": "Переложите карты в руку и сделайте их бесплатными.",
+        "hu": "A kártyákat a kézbe teszi, és ingyenessé teszi őket.",
+        "pl": "Weź karty na rękę i ustaw ich koszt na 0.",
+        "vi": "Chuyển bài lên tay và đặt giá của chúng về 0."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CthunCallSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "C'Thun's Call",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "克蘇恩的召喚",
+        "ja": "クトゥーンの呼び声",
+        "ko": "크툰의 부름",
+        "es": "Llamada de C’Thun",
+        "fr": "Appel de C’Thun",
+        "de": "C’Thuns Ruf",
+        "uk": "Поклик К’Туна",
+        "ru": "Зов К’Туна",
+        "hu": "C’Thun hívása",
+        "pl": "Zew C’Thuna",
+        "vi": "Tiếng Gọi C’Thun"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CthunCallSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, give |C'Thun| {Level} more attack times.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，使|克蘇恩|的攻擊次數增加 {Level}。",
+        "ja": "{PlayerName}のターン終了時、|クトゥーン|の攻撃回数を{Level}回増やす。",
+        "ko": "{PlayerName}의 턴 종료 시 |크툰|의 공격 횟수가 {Level}회 증가합니다.",
+        "es": "Al final del turno de {PlayerName}, aumenta en {Level} el número de ataques de |C’Thun|.",
+        "fr": "À la fin du tour de {PlayerName}, augmentez de {Level} le nombre d’attaques de |C’Thun|.",
+        "de": "Erhöhe am Ende des Zuges von {PlayerName} die Anzahl der Angriffe von |C’Thun| um {Level}.",
+        "uk": "Наприкінці ходу персонажа {PlayerName} збільшує кількість атак |К’Туна| на {Level}.",
+        "ru": "В конце хода персонажа {PlayerName} увеличьте число атак |К’Туна| на {Level}.",
+        "hu": "{PlayerName} fordulójának végén {Level} értékkel növeli |C’Thun| támadásainak számát.",
+        "pl": "Na koniec tury postaci {PlayerName} zwiększ liczbę ataków |C’Thuna| o {Level}.",
+        "vi": "Cuối lượt của {PlayerName}, tăng số lần tấn công của |C’Thun| thêm {Level}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CrazedWorshipperSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Worshipper's lash",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "信徒的鞭笞",
+        "ja": "信者の鞭打ち",
+        "ko": "신도의 채찍질",
+        "es": "Azote del sectario",
+        "fr": "Fouet de l’adorateur",
+        "de": "Peitschenhieb des Anbeters",
+        "uk": "Батіг культиста",
+        "ru": "Кнут служителя",
+        "hu": "A hívő ostora",
+        "pl": "Bicz wyznawcy",
+        "vi": "Roi Của Tín Đồ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CrazedWorshipperSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "In this turn, when {PlayerName} damaged, give |C'Thun| {Level} more attack times.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "本回合內，{PlayerName}每受到一次攻擊，使|克蘇恩|攻擊次數增加 {Level}。",
+        "ja": "このターン中、{PlayerName}が攻撃ダメージを受けるたび、|クトゥーン|の攻撃回数を{Level}回増やす。",
+        "ko": "이번 턴에 {PlayerName}이 공격 피해를 받을 때마다 |크툰|의 공격 횟수가 {Level}회 증가합니다.",
+        "es": "Cada vez que {PlayerName} sufra daño de un ataque este turno, aumenta en {Level} el número de ataques de |C’Thun|.",
+        "fr": "Chaque fois que {PlayerName} subit des dégâts d’attaque ce tour-ci, augmentez de {Level} le nombre d’attaques de |C’Thun|.",
+        "de": "Erhöhe die Anzahl der Angriffe von |C’Thun| um {Level}, wann immer {PlayerName} in diesem Zug Angriffsschaden erleidet.",
+        "uk": "Цього ходу щоразу, коли персонаж {PlayerName} отримує шкоду від атаки, збільшує кількість атак |К’Туна| на {Level}.",
+        "ru": "В этом ходу каждый раз, когда персонаж {PlayerName} получает урон от атаки, увеличьте число атак |К’Туна| на {Level}.",
+        "hu": "Ha {PlayerName} ebben a fordulóban sebzést szenved egy támadástól, {Level} értékkel növeli |C’Thun| támadásainak számát.",
+        "pl": "Ilekroć w tej turze postać {PlayerName} otrzyma obrażenia od ataku, zwiększ liczbę ataków |C’Thuna| o {Level}.",
+        "vi": "Mỗi khi {PlayerName} nhận sát thương từ đòn tấn công trong lượt này, tăng số lần tấn công của |C’Thun| thêm {Level}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YseraSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Emerald Dream",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "翡翠夢境",
+        "ja": "エメラルドの夢",
+        "ko": "에메랄드의 꿈",
+        "es": "Sueño Esmeralda",
+        "fr": "Rêve d’émeraude",
+        "de": "Smaragdgrüner Traum",
+        "uk": "Смарагдовий Сон",
+        "ru": "Изумрудный Сон",
+        "hu": "Smaragdálom",
+        "pl": "Szmaragdowy Sen",
+        "vi": "Giấc Mơ Lục Bảo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YseraSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, |Dream| {Level}.\nWhenever {PlayerName} |Dreams|, put {Level} |g:Ysera's Dreamcard| to the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，|入夢| {Level}。\n每次|入夢|時，將 {Level} 張|g:伊瑟拉的夢境牌|加入手中。",
+        "ja": "{PlayerName}のターン終了時、|夢見|{Level}を行う。\n{PlayerName}が|夢見|を行うたび、|g:イセラの夢カード|を{Level}枚手札に加える。",
+        "ko": "{PlayerName}의 턴 종료 시 |꿈결| {Level}.\n{PlayerName}이 |꿈결|을 할 때마다 |g:이세라의 꿈 카드| {Level}장을 손에 추가합니다.",
+        "es": "Al final del turno de {PlayerName}, gana {Level} |Sueño|.\nCada vez que {PlayerName} |sueñe|, añade a tu mano {Level:plural one='% carta' other='% cartas'} de |g:Sueño de Ysera|.",
+        "fr": "À la fin du tour de {PlayerName}, |Rêve| {Level}.\nChaque fois que {PlayerName} |Rêve|, ajoutez {Level:plural one='% carte' other='% cartes'} de |g:Rêve d’Ysera| à votre main.",
+        "de": "Am Ende des Zuges von {PlayerName}: |Traum| {Level}.\nWann immer {PlayerName} |träumt|, füge deiner Hand {Level:plural one='% Karte' other='% Karten'} aus |g:Yseras Traumkarten| hinzu.",
+        "uk": "Наприкінці ходу персонажа {PlayerName}: |Сон| {Level}.\nЩоразу, коли персонаж {PlayerName} бачить |Сон|, додає в руку |g:Карти Сну Ізери| в кількості {Level}.",
+        "ru": "В конце хода персонажа {PlayerName}: |Сновидение| {Level}.\nКаждый раз, когда персонаж {PlayerName} видит |Сновидение|, добавьте в руку {Level:plural one='% карту' few='% карты' many='% карт'} из набора |g:Сны Изеры|.",
+        "hu": "{PlayerName} fordulójának végén |Álmod| {Level} kártyát.\nValahányszor {PlayerName} |álmodik|, {Level} |g:Ysera álomkártyát| tesz a kézbe.",
+        "pl": "Na koniec tury postaci {PlayerName} |Wyśnij| {Level}.\nIlekroć postać {PlayerName} |śni|, dodaj na rękę {Level:plural one='% kartę' few='% karty' many='% kart'} z |g:Kart Snu Ysery|.",
+        "vi": "Cuối lượt của {PlayerName}, |Nhập Mộng| {Level}.\nMỗi khi {PlayerName} |Nhập Mộng|, thêm {Level} lá |g:Bài Mộng của Ysera| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NozdormuSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Time Limited",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "時間有限",
+        "ja": "時間制限",
+        "ko": "시간 제한",
+        "es": "Tiempo limitado",
+        "fr": "Temps limité",
+        "de": "Zeitlimit",
+        "uk": "Обмежений час",
+        "ru": "Ограничение по времени",
+        "hu": "Időkorlát",
+        "pl": "Limit czasu",
+        "vi": "Giới Hạn Thời Gian"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NozdormuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} only have 15 seconds to take turn.\n{Count} seconds Left!",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合只有 15 秒。\n剩餘 {Count} 秒！",
+        "ja": "{PlayerName}のターンの制限時間は15秒。\n残り{Count}秒！",
+        "ko": "{PlayerName}에게 주어지는 턴 시간은 15초뿐입니다.\n{Count}초 남았습니다!",
+        "es": "{PlayerName} solo dispone de 15 segundos por turno.\n¡Quedan {Count:plural one='% segundo' other='% segundos'}!",
+        "fr": "{PlayerName} n’a que 15 secondes par tour.\nTemps restant : {Count:plural one='% seconde' other='% secondes'} !",
+        "de": "{PlayerName} hat nur 15 Sekunden pro Zug.\nNoch {Count:plural one='% Sekunde' other='% Sekunden'}!",
+        "uk": "Персонаж {PlayerName} має лише 15 секунд на хід.\nЗалишилося {Count:plural one='% секунда' few='% секунди' many='% секунд'}!",
+        "ru": "У персонажа {PlayerName} только 15 секунд на ход.\nОсталось {Count:plural one='% секунда' few='% секунды' many='% секунд'}!",
+        "hu": "{PlayerName} fordulója csak 15 másodpercig tart.\nMég {Count} másodperc!",
+        "pl": "Postać {PlayerName} ma tylko 15 sekund na turę.\nPozostało {Count:plural one='% sekundę' few='% sekundy' many='% sekund'}!",
+        "vi": "{PlayerName} chỉ có 15 giây mỗi lượt.\nCòn {Count} giây!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:Harth_001"
+      ],
+      "sourceLocale": "en",
+      "source": "Welcome to my inn! Pull up a chair by the hearth!",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "歡迎來到酒館，在火爐旁找個地方隨便坐。",
+        "ja": "ようこそ、うちの宿へ！暖炉のそばに椅子を引き寄せて、ゆっくりしていってくれ！",
+        "ko": "내 여관에 온 걸 환영해! 난롯가에 의자를 끌어다 앉으렴!",
+        "es": "¡Bienvenidos a mi posada! ¡Acerquen una silla junto al hogar!",
+        "fr": "Bienvenue dans mon auberge ! Approchez une chaise près du foyer !",
+        "de": "Willkommen in meinem Gasthaus! Zieh dir einen Stuhl ans Kaminfeuer!",
+        "uk": "Ласкаво прошу до моєї корчми! Присувайся стільцем ближче до вогнища!",
+        "ru": "Добро пожаловать в мой трактир! Придвигайте стул поближе к очагу!",
+        "hu": "Isten hozott a fogadómban! Húzz egy széket a kandalló mellé!",
+        "pl": "Witajcie w mojej gospodzie! Przysuńcie krzesło do paleniska!",
+        "vi": "Chào mừng đến quán trọ của tôi! Kéo ghế lại gần lò sưởi đi nào!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:opt_pay"
+      ],
+      "sourceLocale": "en",
+      "source": "[Open card pack] Pay {0} <sprite=\"Point\" name=\"Gold\">. Select one of cards to get.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "【開包】 支付 {0} 點<sprite=\"Point\" name=\"Gold\">, 從一包卡包中選擇並獲得一張卡牌。",
+        "ja": "【パックを開ける】 {0} <sprite=\"Point\" name=\"Gold\">を支払い、パックからカードを1枚選んで入手する。",
+        "ko": "[팩 열기] {0} <sprite=\"Point\" name=\"Gold\">를 지불하고 팩에서 카드 한 장을 골라 얻습니다.",
+        "es": "[Abrir un sobre] Paga {0} <sprite=\"Point\" name=\"Gold\"> y elige una carta del sobre.",
+        "fr": "[Ouvrir un paquet] Payez {0} <sprite=\"Point\" name=\"Gold\"> et choisissez une carte du paquet.",
+        "de": "[Kartenpackung öffnen] Zahle {0} <sprite=\"Point\" name=\"Gold\"> und wähle eine Karte aus der Packung.",
+        "uk": "[Відкрити набір] Сплати {0} <sprite=\"Point\" name=\"Gold\"> та вибери карту з набору.",
+        "ru": "[Открыть набор] Заплатите {0} <sprite=\"Point\" name=\"Gold\"> и выберите карту из набора.",
+        "hu": "[Csomag kibontása] Fizess {0} <sprite=\"Point\" name=\"Gold\"> összeget, és válassz egy kártyát a csomagból.",
+        "pl": "[Otwórz paczkę] Zapłać {0} <sprite=\"Point\" name=\"Gold\"> i wybierz kartę z paczki.",
+        "vi": "[Mở gói bài] Trả {0} <sprite=\"Point\" name=\"Gold\"> và chọn một lá trong gói để nhận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:opt_nomoney"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invalid] Insufficient <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "【無效】 <sprite=\"Point\" name=\"Gold\">不足",
+        "ja": "【選択不可】 <sprite=\"Point\" name=\"Gold\">が足りない。",
+        "ko": "[선택 불가] <sprite=\"Point\" name=\"Gold\">가 부족합니다.",
+        "es": "[No disponible] <sprite=\"Point\" name=\"Gold\"> insuficiente.",
+        "fr": "[Indisponible] Pas assez de <sprite=\"Point\" name=\"Gold\">.",
+        "de": "[Nicht verfügbar] Nicht genug <sprite=\"Point\" name=\"Gold\">.",
+        "uk": "[Недоступно] Недостатньо <sprite=\"Point\" name=\"Gold\">.",
+        "ru": "[Недоступно] Недостаточно <sprite=\"Point\" name=\"Gold\">.",
+        "hu": "[Nem elérhető] Nincs elég <sprite=\"Point\" name=\"Gold\">.",
+        "pl": "[Niedostępne] Za mało <sprite=\"Point\" name=\"Gold\">.",
+        "vi": "[Không khả dụng] Thiếu <sprite=\"Point\" name=\"Gold\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:Decision_001"
+      ],
+      "sourceLocale": "en",
+      "source": "You pick a card from the pack.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "你從卡包中挑選了一張牌加入的你的套牌。",
+        "ja": "パックから選んだカード1枚をデッキに加えた。",
+        "ko": "팩에서 고른 카드 한 장을 덱에 넣었습니다.",
+        "es": "Has elegido una carta del sobre y la has añadido a tu Biblioteca.",
+        "fr": "Vous avez choisi une carte du paquet et l’avez ajoutée à votre Bibliothèque.",
+        "de": "Du hast eine Karte aus der Packung gewählt und deiner Bibliothek hinzugefügt.",
+        "uk": "Ти вибираєш карту з набору й додаєш її до Бібліотеки.",
+        "ru": "Вы выбрали карту из набора и добавили её в Колоду.",
+        "hu": "Kiválasztottál egy kártyát a csomagból, és a könyvtáradba tetted.",
+        "pl": "Wybierasz kartę z paczki i dodajesz ją do Biblioteki.",
+        "vi": "Bạn chọn một lá từ gói bài và thêm vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:opt_rest"
+      ],
+      "sourceLocale": "en",
+      "source": "[Take a seat] Restore {0} life.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "【休憩】 恢復 {0} 點生命。",
+        "ja": "【ひと休みする】 ライフを{0}回復する。",
+        "ko": "[자리에 앉기] 체력을 {0} 회복합니다.",
+        "es": "[Tomar asiento] Recupera {0} de vida.",
+        "fr": "[Prendre place] Récupérez {0} PV.",
+        "de": "[Platz nehmen] Stelle {0} Leben wieder her.",
+        "uk": "[Присісти] Віднови {0} здоров’я.",
+        "ru": "[Присесть] Восстановите {0} здоровья.",
+        "hu": "[Leülés] Visszanyersz {0} életerőt.",
+        "pl": "[Usiądź] Odzyskaj {0} PŻ.",
+        "vi": "[Ngồi nghỉ] Hồi {0} HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:Decision_002"
+      ],
+      "sourceLocale": "en",
+      "source": "You have a sound sleep near the hearth.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "你在火爐旁睡著了。（獲得爐石未實裝）",
+        "ja": "暖炉のそばでぐっすり眠った。",
+        "ko": "난롯가에서 푹 잠들었다.",
+        "es": "Duermes profundamente junto al hogar.",
+        "fr": "Vous dormez à poings fermés près du foyer.",
+        "de": "Du schläfst tief und fest am Kamin.",
+        "uk": "Ти міцно спиш біля вогнища.",
+        "ru": "Вы крепко спите возле очага.",
+        "hu": "Mélyen alszol a kandalló mellett.",
+        "pl": "Śpisz smacznie przy palenisku.",
+        "vi": "Bạn ngủ một giấc ngon lành bên lò sưởi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:card_pack_tLoE"
+      ],
+      "sourceLocale": "en",
+      "source": "The League of Explorers",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "探險家協會",
+        "ja": "探検同盟",
+        "ko": "탐험가 연맹",
+        "es": "La Liga de Expedicionarios",
+        "fr": "La Ligue des explorateurs",
+        "de": "Die Forscherliga",
+        "uk": "Ліга дослідників",
+        "ru": "Лига исследователей",
+        "hu": "A Felfedezők Ligája",
+        "pl": "Liga Odkrywców",
+        "vi": "Liên Minh Thám Hiểm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:card_pack_WofOG"
+      ],
+      "sourceLocale": "en",
+      "source": "Whispers of the Old Gods",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "上古之神的低語",
+        "ja": "旧神のささやき",
+        "ko": "고대 신의 속삭임",
+        "es": "Susurros de los Dioses Antiguos",
+        "fr": "Murmures des Dieux très anciens",
+        "de": "Das Flüstern der Alten Götter",
+        "uk": "Шепіт Прадавніх Богів",
+        "ru": "Пробуждение древних богов",
+        "hu": "Az Ősi Istenek suttogása",
+        "pl": "Przedwieczni Bogowie",
+        "vi": "Lời Thì Thầm của Cổ Thần"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:card_pack_Classic"
+      ],
+      "sourceLocale": "en",
+      "source": "Classic",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "懷舊",
+        "ja": "クラシック",
+        "ko": "클래식",
+        "es": "Clásico",
+        "fr": "Classique",
+        "de": "Klassik",
+        "uk": "Класика",
+        "ru": "Классика",
+        "hu": "Klasszikus",
+        "pl": "Klasyka",
+        "vi": "Cổ Điển"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:card_pack_Witchwood"
+      ],
+      "sourceLocale": "en",
+      "source": "The Witchwood",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {
+        "zh-Hant": "女巫森林",
+        "ja": "妖の森ウィッチウッド",
+        "ko": "마녀숲",
+        "es": "El Bosque Embrujado",
+        "fr": "Le Bois Maudit",
+        "de": "Der Hexenwald",
+        "uk": "Відьомський ліс",
+        "ru": "Ведьмин лес",
+        "hu": "A Boszorkányerdő",
+        "pl": "Wiedźmi Las",
+        "vi": "Rừng Phù Thủy"
+      }
+    }
+  ]
+}

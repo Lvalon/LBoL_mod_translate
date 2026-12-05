@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "workshopId": "3846723062",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillZhHans.yaml"
+      ],
+      "path": [
+        "YoumuUltW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} |Accurate| damage to all enemies.\n |Possess| {PlayerName}: Gain {Value1} |Barrier|.\n |Possess| an enemy: Apply {Value2} |Weak| and |Vulnerable|.",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点|精准|的伤害。\n |附魂|{PlayerName}：获得 {Value1} 点|护盾|。\n |附魂|敌人：施加 {Value2} 回合|虚弱|和|易伤|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点|精准|的伤害。\n |附魂|自身：获得 {Value1} 点|护盾|。\n |附魂|敌人：施加 {Value2} 层|虚弱|和|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "FullofFlaws",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy receives a negative status, gain {Value1} |Block|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当敌人获得负面状态时，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当敌人受到负面状态时，获得 {Value1} 点格挡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "WorldlyDelusionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time you |Exile| a card each turn, return |c:{CardName}| from the |Exile| pile to your hand. It is |Temporarily Costed| at {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合你第一次|放逐|牌时，从|放逐|区将|c:{CardName}|移回手中，它|暂塑|为{Mana}，具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "每回合第一次|放逐|时，从|放逐|区将|c:{CardName}|移回手中，暂塑为{Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "WorldlyDelusion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nChoose a Defense card in your hand and |Exile| it.\nThe first time you |Exile| a card each turn, return it from the |Exile| pile to your hand. It is |Temporarily Costed| at {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n选择一张手牌中的防御牌并|放逐|。\n每回合你第一次|放逐|牌时，从|放逐|区将其移回手中，它|暂塑|为{Mana}，具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n选择一张手牌中的防御牌|放逐|。\n每回合第一次|放逐|时，从|放逐|区将其移回手中，暂塑为{Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "PhantomPossession",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: |Possess| {PlayerName} or an enemy.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抉择|：|附魂|{PlayerName}或敌人。"
+      },
+      "authorText": {
+        "zh-Hans": "|抉择|：|附魂|{PlayerName}或|附魂|敌人。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "YoumuW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Youmu| are added to the card pool.\nAt the start of combat, |Possess| yourself.\nAt the end of {PlayerName}'s turn, if |Possessing| {PlayerName}, gain {Value1} |Block|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}，|妖梦|的专属卡牌会加入牌池。\n战斗开始时，|附魂|自身。\n{PlayerName}的回合结束时，若|附魂|{PlayerName}，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}，|妖梦|的专属卡牌会加入牌池。\n战斗开始时，|附魂|自身。\n回合结束时，若|附魂|自身，获得 {Value1} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "HalfBodyDisillusion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lock On| cannot be reduced in any way.\nApply {Value1} |Lock On| to all enemies.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|锁定|不能以任何方式减少。\n对所有敌人施加 {Value1} 层|锁定|。"
+      },
+      "authorText": {
+        "zh-Hans": "锁定不能以任何方式减少。\n对所有敌人施加 {Value1} 层|锁定|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "CleartheSixSenses",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| your entire hand and shuffle the same number of |Fierce Swordlight| into the draw pile.\nDraw {Value1} cards.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|放逐|所有手牌，将等量的|凛冽剑光|洗入抽牌堆。\n抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "放逐所有手牌，将等量的|凛冽剑光|洗入抽牌堆。\n抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "KonpakuYoumu",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "CleartheSixSenses",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| your entire hand and shuffle the same number of |Fierce Swordlight| into the draw pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|放逐|所有手牌，将等量的|凛冽剑光|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "放逐所有手牌，将等量的|凛冽剑光|洗入抽牌堆。"
+      }
+    }
+  ]
+}

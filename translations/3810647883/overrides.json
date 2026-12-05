@@ -1,0 +1,3531 @@
+{
+  "schema": 1,
+  "workshopId": "3810647883",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Zone",
+        "Hand"
+      ],
+      "sourceLocale": "en",
+      "source": "Hand",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "手札",
+        "ko": "손패",
+        "es": "Mano",
+        "fr": "Main",
+        "de": "Hand",
+        "uk": "Рука",
+        "ru": "Рука",
+        "hu": "Kéz",
+        "pl": "Ręka",
+        "vi": "Bài trên tay"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Zone",
+        "Play"
+      ],
+      "sourceLocale": "en",
+      "source": "Play",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "カード使用",
+        "ko": "카드 사용",
+        "es": "Jugar",
+        "fr": "Jouer",
+        "de": "Ausspielen",
+        "uk": "Розіграш",
+        "ru": "Розыгрыш",
+        "hu": "Kijátszás",
+        "pl": "Graj",
+        "vi": "Chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Collection",
+        "Tooltip"
+      ],
+      "sourceLocale": "en",
+      "source": "Open the Collection.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "コレクションを開きます。",
+        "ko": "콜렉션을 엽니다.",
+        "es": "Abre la Colección.",
+        "fr": "Ouvre la Collection.",
+        "de": "Öffnet die Sammlung.",
+        "uk": "Відкрити Колекцію.",
+        "ru": "Открыть коллекцию.",
+        "hu": "Megnyitja a gyűjteményt.",
+        "pl": "Otwiera kolekcję.",
+        "vi": "Mở Bộ Sưu Tập."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Collection",
+        "CardPool"
+      ],
+      "sourceLocale": "en",
+      "source": "Card Pool",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "カードプール",
+        "ko": "카드 풀",
+        "es": "Grupo de cartas",
+        "fr": "Cartes Disponibles",
+        "de": "Kartenpool",
+        "uk": "Пул Карт",
+        "ru": "Пул карт",
+        "hu": "Pakli",
+        "pl": "Pula kart",
+        "vi": "Nguồn Thẻ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Collection",
+        "BoosterPacks"
+      ],
+      "sourceLocale": "en",
+      "source": "Booster Packs",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "拡張\nパック",
+        "ko": "확장 팩",
+        "es": "Paquete de cartas",
+        "fr": "Packs d'extension",
+        "de": "Erweiterungen",
+        "uk": "Набори карт",
+        "ru": "Набор",
+        "hu": "Kártyacsomag",
+        "pl": "Boostery",
+        "vi": "Gói Tăng Cường"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Collection",
+        "BoosterPacksTooltip"
+      ],
+      "sourceLocale": "en",
+      "source": "Only show the cards of booster packs.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "拡張パックのカードだけを表示します。",
+        "ko": "확장 팩에 포함된 카드만 표시합니다.",
+        "es": "Muestra solo las cartas de los paquetes de cartas.",
+        "fr": "Affiche uniquement les cartes des packs d’extension.",
+        "de": "Zeigt nur Karten aus Erweiterungen an.",
+        "uk": "Показує лише карти з наборів карт.",
+        "ru": "Показывает только карты из наборов.",
+        "hu": "Csak a kártyacsomagok lapjait jeleníti meg.",
+        "pl": "Pokazuje tylko karty z boosterów.",
+        "vi": "Chỉ hiển thị thẻ trong các Gói Tăng Cường."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Drafting Odds",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "出現確率",
+        "ko": "등장 확률",
+        "es": "Probabilidades de aparición",
+        "fr": "Probabilités d’apparition",
+        "de": "Angebotswahrscheinlichkeiten",
+        "uk": "Імовірність появи",
+        "ru": "Вероятность появления",
+        "hu": "Megjelenési esélyek",
+        "pl": "Szanse pojawienia się",
+        "vi": "Xác suất xuất hiện"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Header"
+      ],
+      "sourceLocale": "en",
+      "source": "Chances to appear at each occasion:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "入手機会ごとの出現確率：",
+        "ko": "획득 기회별 등장 확률:",
+        "es": "Probabilidad de aparición en cada caso:",
+        "fr": "Probabilité d’apparition selon la situation :",
+        "de": "Erscheint in den folgenden Situationen mit diesen Wahrscheinlichkeiten:",
+        "uk": "Імовірність появи в кожній ситуації:",
+        "ru": "Вероятность появления в каждой ситуации:",
+        "hu": "Megjelenési esély az egyes helyzetekben:",
+        "pl": "Szansa pojawienia się w poszczególnych sytuacjach:",
+        "vi": "Xác suất xuất hiện trong từng trường hợp:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Normal"
+      ],
+      "sourceLocale": "en",
+      "source": "Battle reward: {Rate} (weight {Weight})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "戦闘報酬：{Rate}（重み {Weight}）",
+        "ko": "전투 보상: {Rate} (가중치 {Weight})",
+        "es": "Recompensa de combate: {Rate} (peso {Weight})",
+        "fr": "Récompense de combat : {Rate} (poids {Weight})",
+        "de": "Kampfbelohnung: {Rate} (Gewicht {Weight})",
+        "uk": "Нагорода за бій: {Rate} (вага {Weight})",
+        "ru": "Награда за бой: {Rate} (вес {Weight})",
+        "hu": "Harci jutalom: {Rate} (súly: {Weight})",
+        "pl": "Nagroda za walkę: {Rate} (waga {Weight})",
+        "vi": "Thưởng trận chiến: {Rate} (trọng số {Weight})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Elite"
+      ],
+      "sourceLocale": "en",
+      "source": "Elite reward: {Rate} (weight {Weight})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "エリート報酬：{Rate}（重み {Weight}）",
+        "ko": "정예 보상: {Rate} (가중치 {Weight})",
+        "es": "Recompensa de élite: {Rate} (peso {Weight})",
+        "fr": "Récompense d’élite : {Rate} (poids {Weight})",
+        "de": "Elitebelohnung: {Rate} (Gewicht {Weight})",
+        "uk": "Нагорода за елітного ворога: {Rate} (вага {Weight})",
+        "ru": "Награда за элитного врага: {Rate} (вес {Weight})",
+        "hu": "Elit jutalma: {Rate} (súly: {Weight})",
+        "pl": "Nagroda za elitarnego wroga: {Rate} (waga {Weight})",
+        "vi": "Thưởng Địch Tinh Nhuệ: {Rate} (trọng số {Weight})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Boss"
+      ],
+      "sourceLocale": "en",
+      "source": "Boss reward: {Rate} (weight {Weight})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ボス報酬：{Rate}（重み {Weight}）",
+        "ko": "보스 보상: {Rate} (가중치 {Weight})",
+        "es": "Recompensa de jefe: {Rate} (peso {Weight})",
+        "fr": "Récompense de boss : {Rate} (poids {Weight})",
+        "de": "Bossbelohnung: {Rate} (Gewicht {Weight})",
+        "uk": "Нагорода за боса: {Rate} (вага {Weight})",
+        "ru": "Награда за босса: {Rate} (вес {Weight})",
+        "hu": "Főellenség jutalma: {Rate} (súly: {Weight})",
+        "pl": "Nagroda za bossa: {Rate} (waga {Weight})",
+        "vi": "Thưởng Kẻ Địch Trùm: {Rate} (trọng số {Weight})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Tea"
+      ],
+      "sourceLocale": "en",
+      "source": "Drink tea: {Rate} (weight {Weight})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "お茶を飲む：{Rate}（重み {Weight}）",
+        "ko": "차 마시기: {Rate} (가중치 {Weight})",
+        "es": "Tomar té: {Rate} (peso {Weight})",
+        "fr": "Boire du thé : {Rate} (poids {Weight})",
+        "de": "Tee trinken: {Rate} (Gewicht {Weight})",
+        "uk": "Випити чаю: {Rate} (вага {Weight})",
+        "ru": "Выпить чаю: {Rate} (вес {Weight})",
+        "hu": "Teázás: {Rate} (súly: {Weight})",
+        "pl": "Wypicie herbaty: {Rate} (waga {Weight})",
+        "vi": "Uống trà: {Rate} (trọng số {Weight})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Shop"
+      ],
+      "sourceLocale": "en",
+      "source": "Shop: {Rate} (weight {Weight})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ショップ：{Rate}（重み {Weight}）",
+        "ko": "상점: {Rate} (가중치 {Weight})",
+        "es": "Tienda: {Rate} (peso {Weight})",
+        "fr": "Boutique : {Rate} (poids {Weight})",
+        "de": "Laden: {Rate} (Gewicht {Weight})",
+        "uk": "Крамниця: {Rate} (вага {Weight})",
+        "ru": "Лавка: {Rate} (вес {Weight})",
+        "hu": "Bolt: {Rate} (súly: {Weight})",
+        "pl": "Sklep: {Rate} (waga {Weight})",
+        "vi": "Cửa hàng: {Rate} (trọng số {Weight})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Odds",
+        "Misfortune"
+      ],
+      "sourceLocale": "en",
+      "source": "Misfortune events: {Rate}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "厄災イベント：{Rate}",
+        "ko": "액운 사건: {Rate}",
+        "es": "Eventos de Desgracia: {Rate}",
+        "fr": "Événements de Malheur : {Rate}",
+        "de": "Unglücksereignisse: {Rate}",
+        "uk": "Події Лиха: {Rate}",
+        "ru": "События с несчастьями: {Rate}",
+        "hu": "Szerencsétlenséges események: {Rate}",
+        "pl": "Wydarzenia z nieszczęściami: {Rate}",
+        "vi": "Sự kiện Vận Rủi: {Rate}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "RunLogger",
+        "UploadOnReturn"
+      ],
+      "sourceLocale": "en",
+      "source": "Uploads on Return",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "戻る際にアップロード",
+        "ko": "돌아갈 때 업로드",
+        "es": "Se subirá al volver",
+        "fr": "Envoi au retour",
+        "de": "Upload bei Rückkehr",
+        "uk": "Вивантажиться після повернення",
+        "ru": "Загрузится при возврате",
+        "hu": "Feltöltés visszatéréskor",
+        "pl": "Prześle po powrocie",
+        "vi": "Tải lên khi quay về"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Preview",
+        "NextTurn"
+      ],
+      "sourceLocale": "en",
+      "source": "Next turn: {Name}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "次のターン：{Name}",
+        "ko": "다음 턴: {Name}",
+        "es": "Próximo turno: {Name}",
+        "fr": "Tour suivant : {Name}",
+        "de": "Nächste Runde: {Name}",
+        "uk": "Наступний хід: {Name}",
+        "ru": "Следующий ход: {Name}",
+        "hu": "Következő kör: {Name}",
+        "pl": "Następna tura: {Name}",
+        "vi": "Lượt sau: {Name}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Preview",
+        "InTurns"
+      ],
+      "sourceLocale": "en",
+      "source": "In {N} turns: {Name}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{N} ターン後：{Name}",
+        "ko": "{N}턴 후: {Name}",
+        "es": "Dentro de {N} turnos: {Name}",
+        "fr": "Dans {N} tours : {Name}",
+        "de": "In {N} Runden: {Name}",
+        "uk": "Ходів до дії: {N} · {Name}",
+        "ru": "Ходов до действия: {N} · {Name}",
+        "hu": "{N} kör múlva: {Name}",
+        "pl": "Za {N} tur: {Name}",
+        "vi": "Sau {N} lượt: {Name}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "InTurns"
+      ],
+      "sourceLocale": "en",
+      "source": "In {N}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{N} ターン後",
+        "ko": "{N}턴 후",
+        "es": "En {N}",
+        "fr": "Dans {N} tours",
+        "de": "In {N} Runden",
+        "uk": "Через {N}",
+        "ru": "Через {N}",
+        "hu": "{N} kör múlva",
+        "pl": "Za {N}",
+        "vi": "Sau {N} lượt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "Later"
+      ],
+      "sourceLocale": "en",
+      "source": "In {N}+",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{N}+ ターン後",
+        "ko": "{N}+턴 후",
+        "es": "En {N}+",
+        "fr": "Dans {N}+ tours",
+        "de": "In {N}+ Runden",
+        "uk": "Через {N}+",
+        "ru": "Через {N}+",
+        "hu": "{N}+ kör múlva",
+        "pl": "Za {N}+",
+        "vi": "Sau {N}+ lượt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "First"
+      ],
+      "sourceLocale": "en",
+      "source": "First time",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "初回",
+        "ko": "처음",
+        "es": "Primera vez",
+        "fr": "Première fois",
+        "de": "Beim ersten Mal",
+        "uk": "Уперше",
+        "ru": "В первый раз",
+        "hu": "Első alkalommal",
+        "pl": "Za pierwszym razem",
+        "vi": "Lần đầu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "SixthTool"
+      ],
+      "sourceLocale": "en",
+      "source": "6th tool",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "6 個目の道具",
+        "ko": "6번째 도구",
+        "es": "6.ª herramienta",
+        "fr": "6e outil",
+        "de": "6. Werkzeug",
+        "uk": "6-й інструмент",
+        "ru": "6-й инструмент",
+        "hu": "6. eszköz",
+        "pl": "6. narzędzie",
+        "vi": "Công cụ thứ 6"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "NoRepeat"
+      ],
+      "sourceLocale": "en",
+      "source": "Not twice in a row",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "連続で同じ行動をしない",
+        "ko": "같은 행동을 연속으로 하지 않음",
+        "es": "Sin repetir dos veces seguidas",
+        "fr": "Jamais deux fois de suite",
+        "de": "Keine direkte Wiederholung",
+        "uk": "Без повтору поспіль",
+        "ru": "Без повторов подряд",
+        "hu": "Nincs ismétlés egymás után",
+        "pl": "Bez powtórek z rzędu",
+        "vi": "Không lặp hai lần liên tiếp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "InTurn"
+      ],
+      "sourceLocale": "en",
+      "source": "In turn",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "交互に行動",
+        "ko": "번갈아 사용",
+        "es": "Por turnos",
+        "fr": "En alternance",
+        "de": "Abwechselnd",
+        "uk": "Почергово",
+        "ru": "По очереди",
+        "hu": "Felváltva",
+        "pl": "Na zmianę",
+        "vi": "Luân phiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "HpHalf"
+      ],
+      "sourceLocale": "en",
+      "source": "Life ≤ 50%",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ライフ ≤ 50%",
+        "ko": "체력 ≤ 50%",
+        "es": "Vida ≤ 50 %",
+        "fr": "Vie ≤ 50 %",
+        "de": "Leben ≤ 50 %",
+        "uk": "Здоров’я ≤ 50%",
+        "ru": "Здоровье ≤ 50%",
+        "hu": "Élet ≤ 50%",
+        "pl": "Życie ≤ 50%",
+        "vi": "HP ≤ 50%"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "Hit"
+      ],
+      "sourceLocale": "en",
+      "source": "Once hit",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "被弾後",
+        "ko": "피격 후",
+        "es": "Al recibir un golpe",
+        "fr": "Après avoir été touché",
+        "de": "Nach einem Treffer",
+        "uk": "Після отриманого удару",
+        "ru": "После попадания",
+        "hu": "Találat után",
+        "pl": "Po trafieniu",
+        "vi": "Sau khi trúng đòn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "DroneHurt"
+      ],
+      "sourceLocale": "en",
+      "source": "Drone damaged",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ドローンがダメージを受けた",
+        "ko": "드론이 피해를 받음",
+        "es": "Dron dañado",
+        "fr": "Drone endommagé",
+        "de": "Drohne beschädigt",
+        "uk": "Дрон пошкоджено",
+        "ru": "Дрон повреждён",
+        "hu": "A drón megsérült",
+        "pl": "Dron uszkodzony",
+        "vi": "Drone bị hư hại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "Alone"
+      ],
+      "sourceLocale": "en",
+      "source": "Alone",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "単独",
+        "ko": "혼자 남음",
+        "es": "En solitario",
+        "fr": "Seul",
+        "de": "Allein",
+        "uk": "Наодинці",
+        "ru": "В одиночку",
+        "hu": "Egyedül",
+        "pl": "W pojedynkę",
+        "vi": "Đơn độc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "NoDrones"
+      ],
+      "sourceLocale": "en",
+      "source": "No drones",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ドローン全滅",
+        "ko": "남은 드론 없음",
+        "es": "Sin drones",
+        "fr": "Aucun drone restant",
+        "de": "Keine Drohnen übrig",
+        "uk": "Дронів не залишилося",
+        "ru": "Дронов не осталось",
+        "hu": "Nem maradt drón",
+        "pl": "Brak dronów",
+        "vi": "Không còn drone"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "AllyDown"
+      ],
+      "sourceLocale": "en",
+      "source": "Ally defeated",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "味方が倒された",
+        "ko": "아군이 쓰러짐",
+        "es": "Aliado derrotado",
+        "fr": "Allié vaincu",
+        "de": "Verbündeter besiegt",
+        "uk": "Союзника переможено",
+        "ru": "Союзник побеждён",
+        "hu": "Szövetséges legyőzve",
+        "pl": "Sojusznik pokonany",
+        "vi": "Đồng minh bị đánh bại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "FraudLeave"
+      ],
+      "sourceLocale": "en",
+      "source": "Turn 4, alone or no money",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "4 ターン目に、単独または所持金なし",
+        "ko": "4턴, 혼자이거나 돈이 없을 때",
+        "es": "Turno 4, si está solo o sin dinero",
+        "fr": "Tour 4, si seul ou sans argent",
+        "de": "Runde 4, wenn allein oder ohne Geld",
+        "uk": "На 4-му ході, якщо наодинці або без грошей",
+        "ru": "На 4-м ходу, если в одиночку или без денег",
+        "hu": "4. kör, ha egyedül van vagy nincs pénze",
+        "pl": "W 4. turze, jeśli jest w pojedynkę lub bez pieniędzy",
+        "vi": "Lượt 4, nếu chỉ còn một mình hoặc hết tiền"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "FewAllies"
+      ],
+      "sourceLocale": "en",
+      "source": "Allies ≤ 1",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "味方 ≤ 1",
+        "ko": "아군 ≤ 1",
+        "es": "Aliados ≤ 1",
+        "fr": "Alliés ≤ 1",
+        "de": "Verbündete ≤ 1",
+        "uk": "Союзників ≤ 1",
+        "ru": "Союзников ≤ 1",
+        "hu": "Szövetségesek ≤ 1",
+        "pl": "Sojusznicy ≤ 1",
+        "vi": "Đồng minh ≤ 1"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "LastInLine"
+      ],
+      "sourceLocale": "en",
+      "source": "Last in line",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "列の最後尾",
+        "ko": "대열 맨 뒤",
+        "es": "En la última posición",
+        "fr": "En dernière position",
+        "de": "An letzter Stelle",
+        "uk": "Останнє місце в ряду",
+        "ru": "Последний в ряду",
+        "hu": "A sor végén",
+        "pl": "Na końcu szeregu",
+        "vi": "Cuối hàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "TwoTurns"
+      ],
+      "sourceLocale": "en",
+      "source": "2 turns",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "2 ターン継続",
+        "ko": "2턴 동안 지속",
+        "es": "Dura 2 turnos",
+        "fr": "Dure 2 tours",
+        "de": "Dauert 2 Runden",
+        "uk": "Триває 2 ходи",
+        "ru": "Длится 2 хода",
+        "hu": "2 körig tart",
+        "pl": "Trwa 2 tury",
+        "vi": "Kéo dài 2 lượt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "GrowsBy"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage +{N} each time",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ダメージは毎回 +{N}",
+        "ko": "피해가 매번 +{N}",
+        "es": "Daño +{N} cada vez",
+        "fr": "Dégâts +{N} à chaque fois",
+        "de": "Schaden jedes Mal +{N}",
+        "uk": "Шкода щоразу +{N}",
+        "ru": "Урон каждый раз +{N}",
+        "hu": "Sebzés minden alkalommal +{N}",
+        "pl": "Obrażenia za każdym razem +{N}",
+        "vi": "Sát thương +{N} mỗi lần"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "GrowsNext"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage +{N} next time",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "次回のダメージ +{N}",
+        "ko": "다음 사용 시 피해 +{N}",
+        "es": "Daño +{N} la próxima vez",
+        "fr": "Dégâts +{N} la prochaine fois",
+        "de": "Schaden beim nächsten Mal +{N}",
+        "uk": "Шкода наступного разу +{N}",
+        "ru": "Урон в следующий раз +{N}",
+        "hu": "Sebzés a következő alkalommal +{N}",
+        "pl": "Obrażenia następnym razem +{N}",
+        "vi": "Sát thương lần sau +{N}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "NextTurn"
+      ],
+      "sourceLocale": "en",
+      "source": "Next turn",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "次のターン",
+        "ko": "다음 턴",
+        "es": "Próximo turno",
+        "fr": "Tour suivant",
+        "de": "Nächste Runde",
+        "uk": "Наступний хід",
+        "ru": "Следующий ход",
+        "hu": "Következő kör",
+        "pl": "Następna tura",
+        "vi": "Lượt sau"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "Missed"
+      ],
+      "sourceLocale": "en",
+      "source": "A prediction missed: The map may be off",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "予測が外れました。意図グラフが正確でない可能性があります",
+        "ko": "예측이 빗나갔습니다. 의도 그래프가 정확하지 않을 수 있습니다",
+        "es": "Ha fallado una predicción. El diagrama puede contener errores",
+        "fr": "Une prédiction était erronée. Le graphe peut être inexact",
+        "de": "Eine Vorhersage traf nicht ein. Das Absichtsdiagramm kann fehlerhaft sein",
+        "uk": "Прогноз не справдився. Схема намірів може бути неточною",
+        "ru": "Прогноз не сбылся. Схема намерений может быть неточной",
+        "hu": "Egy előrejelzés téves volt. A szándékdiagram pontatlan lehet",
+        "pl": "Przewidywanie się nie sprawdziło. Diagram zamiarów może być niedokładny",
+        "vi": "Dự đoán đã sai. Sơ đồ ý định có thể thiếu chính xác"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "ShowMap"
+      ],
+      "sourceLocale": "en",
+      "source": "Intention Graph",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "意図グラフ",
+        "ko": "의도 그래프",
+        "es": "Diagrama de intenciones",
+        "fr": "Graphe d’intentions",
+        "de": "Absichtsdiagramm",
+        "uk": "Схема намірів",
+        "ru": "Схема намерений",
+        "hu": "Szándékdiagram",
+        "pl": "Diagram zamiarów",
+        "vi": "Sơ đồ ý định"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "MapTip"
+      ],
+      "sourceLocale": "en",
+      "source": "All of this enemy's moves, joined by arrows: What it does now is highlighted, what it may do next turn glows, and dashed arrows are taken only if their condition is met.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この敵の全行動を矢印で結んだ図です。現在の行動は強調表示され、次のターンに取りうる行動は光ります。破線の矢印は条件を満たしたときだけたどります。",
+        "ko": "이 적의 모든 행동을 화살표로 연결해 보여 줍니다. 현재 행동은 강조되고, 다음 턴에 할 수 있는 행동은 빛납니다. 점선 화살표는 조건을 충족할 때에만 따라갑니다.",
+        "es": "Todas las acciones de este enemigo, unidas por flechas. La acción actual está resaltada y las posibles acciones del próximo turno brillan. Las flechas discontinuas solo se siguen si se cumple su condición.",
+        "fr": "Toutes les actions de cet ennemi, reliées par des flèches. Son action actuelle est mise en évidence et celles du prochain tour qui sont possibles brillent. Les flèches en pointillés ne sont suivies que si leur condition est remplie.",
+        "de": "Alle Aktionen dieses Gegners sind durch Pfeile verbunden. Die aktuelle Aktion ist hervorgehoben, mögliche Aktionen der nächsten Runde leuchten. Gestrichelte Pfeile gelten nur, wenn ihre Bedingung erfüllt ist.",
+        "uk": "Усі дії цього ворога з’єднано стрілками. Поточну дію виділено, а можливі дії наступного ходу підсвічено. Пунктирні стрілки діють лише за виконання їхньої умови.",
+        "ru": "Все действия этого врага соединены стрелками. Текущее действие выделено, а возможные действия на следующем ходу светятся. Пунктирные стрелки действуют только при выполнении их условия.",
+        "hu": "Az ellenség összes lépését nyilak kötik össze. A jelenlegi lépés ki van emelve, a következő kör lehetséges lépései világítanak. A szaggatott nyilak csak akkor érvényesek, ha teljesül a feltételük.",
+        "pl": "Wszystkie działania tego wroga połączone strzałkami. Bieżące działanie jest wyróżnione, a możliwe działania w następnej turze świecą. Przerywane strzałki obowiązują tylko po spełnieniu ich warunku.",
+        "vi": "Tất cả hành động của kẻ địch này được nối bằng mũi tên. Hành động hiện tại được làm nổi bật, các hành động có thể xảy ra ở lượt sau phát sáng. Mũi tên nét đứt chỉ có hiệu lực khi thỏa điều kiện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "ShowTurns"
+      ],
+      "sourceLocale": "en",
+      "source": "Next 4 turns",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "次の 4 ターン",
+        "ko": "다음 4턴",
+        "es": "Próximos 4 turnos",
+        "fr": "4 prochains tours",
+        "de": "Nächste 4 Runden",
+        "uk": "Наступні 4 ходи",
+        "ru": "Следующие 4 хода",
+        "hu": "Következő 4 kör",
+        "pl": "Następne 4 tury",
+        "vi": "4 lượt tiếp theo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "TurnsTip"
+      ],
+      "sourceLocale": "en",
+      "source": "What this enemy may do in each of the next 4 turns, with the odds when it may do several things.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この敵が次の 4 ターンで取りうる行動をターンごとに表示します。行動の候補が複数ある場合は、それぞれの確率も表示します。",
+        "ko": "이 적이 다음 4턴 동안 각 턴에 할 수 있는 행동을 보여 줍니다. 가능한 행동이 여러 개라면 각각의 확률도 표시합니다.",
+        "es": "Las acciones que puede realizar este enemigo en cada uno de los próximos 4 turnos. Si hay varias opciones, se muestra la probabilidad de cada una.",
+        "fr": "Les actions possibles de cet ennemi à chacun des 4 prochains tours. S’il y en a plusieurs, leur probabilité est indiquée.",
+        "de": "Zeigt die möglichen Aktionen dieses Gegners in jeder der nächsten 4 Runden. Sind mehrere Aktionen möglich, werden ihre Wahrscheinlichkeiten angezeigt.",
+        "uk": "Можливі дії цього ворога в кожному з наступних 4 ходів. Якщо варіантів кілька, показано їхні ймовірності.",
+        "ru": "Возможные действия этого врага в каждом из следующих 4 ходов. Если вариантов несколько, показана вероятность каждого.",
+        "hu": "Az ellenség lehetséges lépései a következő 4 kör mindegyikében, az esélyekkel együtt, ha többféle lépés lehetséges.",
+        "pl": "Możliwe działania tego wroga w każdej z następnych 4 tur. Gdy jest kilka możliwości, wyświetlana jest ich szansa.",
+        "vi": "Các hành động kẻ địch này có thể thực hiện trong mỗi lượt của 4 lượt tiếp theo. Khi có nhiều khả năng, xác suất của từng hành động cũng được hiển thị."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "If"
+      ],
+      "sourceLocale": "en",
+      "source": "Only if",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "条件を満たす場合のみ",
+        "ko": "조건을 충족할 때만",
+        "es": "Solo si",
+        "fr": "Seulement si",
+        "de": "Nur wenn",
+        "uk": "Лише якщо",
+        "ru": "Только если",
+        "hu": "Csak akkor, ha",
+        "pl": "Tylko gdy",
+        "vi": "Chỉ khi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "Any"
+      ],
+      "sourceLocale": "en",
+      "source": "After any move",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "どの行動の後でも",
+        "ko": "어떤 행동 이후든",
+        "es": "Tras cualquier acción",
+        "fr": "Après n’importe quelle action",
+        "de": "Nach beliebiger Aktion",
+        "uk": "Після будь-якої дії",
+        "ru": "После любого действия",
+        "hu": "Bármelyik lépés után",
+        "pl": "Po dowolnym działaniu",
+        "vi": "Sau bất kỳ hành động nào"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Map",
+        "Now"
+      ],
+      "sourceLocale": "en",
+      "source": "Now",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "現在",
+        "ko": "현재",
+        "es": "Ahora",
+        "fr": "Maintenant",
+        "de": "Jetzt",
+        "uk": "Зараз",
+        "ru": "Сейчас",
+        "hu": "Most",
+        "pl": "Teraz",
+        "vi": "Hiện tại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Button"
+      ],
+      "sourceLocale": "en",
+      "source": "Run Info",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ラン情報",
+        "ko": "플레이 정보",
+        "es": "Datos de la partida",
+        "fr": "Infos de la partie",
+        "de": "Laufinfos",
+        "uk": "Дані забігу",
+        "ru": "Сведения о забеге",
+        "hu": "Futam adatai",
+        "pl": "Dane rozgrywki",
+        "vi": "Thông tin lượt chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Mods"
+      ],
+      "sourceLocale": "en",
+      "source": "Mods ({N})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "MOD（{N}）",
+        "ko": "모드 ({N})",
+        "es": "Mods ({N})",
+        "fr": "Mods ({N})",
+        "de": "Mods ({N})",
+        "uk": "Моди ({N})",
+        "ru": "Моды ({N})",
+        "hu": "Modok ({N})",
+        "pl": "Mody ({N})",
+        "vi": "Mod ({N})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ModsTitle"
+      ],
+      "sourceLocale": "en",
+      "source": "Mods played with",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "使用した MOD",
+        "ko": "사용한 모드",
+        "es": "Mods usados en la partida",
+        "fr": "Mods utilisés pendant la partie",
+        "de": "In diesem Lauf verwendete Mods",
+        "uk": "Моди, використані в забігу",
+        "ru": "Моды, использованные в забеге",
+        "hu": "A futamban használt modok",
+        "pl": "Mody użyte w rozgrywce",
+        "vi": "Mod dùng trong lượt chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Act"
+      ],
+      "sourceLocale": "en",
+      "source": "Act {N}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "第 {N} 章",
+        "ko": "제{N}장",
+        "es": "Acto {N}",
+        "fr": "Acte {N}",
+        "de": "Akt {N}",
+        "uk": "Акт {N}",
+        "ru": "Акт {N}",
+        "hu": "{N}. szín",
+        "pl": "Akt {N}",
+        "vi": "Chương {N}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "NoHoldings"
+      ],
+      "sourceLocale": "en",
+      "source": "Not recorded for this node.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この地点の記録はありません。",
+        "ko": "이 지점의 기록이 없습니다.",
+        "es": "No hay datos registrados para este nodo.",
+        "fr": "Aucune donnée enregistrée pour ce nœud.",
+        "de": "Für diesen Knoten wurde nichts aufgezeichnet.",
+        "uk": "Даних про цей вузол немає.",
+        "ru": "Для этой точки нет записи.",
+        "hu": "Ehhez a csomóponthoz nincs adat.",
+        "pl": "Brak zapisu dla tego węzła.",
+        "vi": "Không có dữ liệu ghi lại cho điểm này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Back"
+      ],
+      "sourceLocale": "en",
+      "source": "Back",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "戻る",
+        "ko": "뒤로",
+        "es": "Atrás",
+        "fr": "Retour",
+        "de": "Zurück",
+        "uk": "Назад",
+        "ru": "Назад",
+        "hu": "Vissza",
+        "pl": "Wstecz",
+        "vi": "Quay lại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "NotRecorded"
+      ],
+      "sourceLocale": "en",
+      "source": "This act's map was not recorded.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この章のマップは記録されていません。",
+        "ko": "이 장의 지도는 기록되지 않았습니다.",
+        "es": "No se registró el mapa de este acto.",
+        "fr": "La carte de cet acte n’a pas été enregistrée.",
+        "de": "Die Karte dieses Akts wurde nicht aufgezeichnet.",
+        "uk": "Мапу цього акту не записано.",
+        "ru": "Карта этого акта не была записана.",
+        "hu": "A szín térképe nem lett rögzítve.",
+        "pl": "Mapa tego aktu nie została zapisana.",
+        "vi": "Bản đồ chương này chưa được ghi lại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "DrawFailed"
+      ],
+      "sourceLocale": "en",
+      "source": "This act's map could not be drawn.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この章のマップを表示できませんでした。",
+        "ko": "이 장의 지도를 표시할 수 없습니다.",
+        "es": "No se pudo dibujar el mapa de este acto.",
+        "fr": "Impossible d’afficher la carte de cet acte.",
+        "de": "Die Karte dieses Akts konnte nicht angezeigt werden.",
+        "uk": "Не вдалося відобразити мапу цього акту.",
+        "ru": "Не удалось отобразить карту этого акта.",
+        "hu": "A szín térképe nem jeleníthető meg.",
+        "pl": "Nie udało się wyświetlić mapy tego aktu.",
+        "vi": "Không thể vẽ bản đồ chương này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Rest"
+      ],
+      "sourceLocale": "en",
+      "source": "Rest: {Option}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "休憩：{Option}",
+        "ko": "휴식: {Option}",
+        "es": "Descanso: {Option}",
+        "fr": "Repos : {Option}",
+        "de": "Rast: {Option}",
+        "uk": "Відпочинок: {Option}",
+        "ru": "Отдых: {Option}",
+        "hu": "Pihenés: {Option}",
+        "pl": "Odpoczynek: {Option}",
+        "vi": "Nghỉ ngơi: {Option}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Rounds"
+      ],
+      "sourceLocale": "en",
+      "source": "Rounds: {Rounds}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ターン数：{Rounds}",
+        "ko": "턴 수: {Rounds}",
+        "es": "Rondas: {Rounds}",
+        "fr": "Tours : {Rounds}",
+        "de": "Runden: {Rounds}",
+        "uk": "Кількість ходів: {Rounds}",
+        "ru": "Раундов: {Rounds}",
+        "hu": "Körök száma: {Rounds}",
+        "pl": "Liczba tur: {Rounds}",
+        "vi": "Số lượt: {Rounds}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Opponents"
+      ],
+      "sourceLocale": "en",
+      "source": "Opponents: {Opponents}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "対戦相手：{Opponents}",
+        "ko": "상대: {Opponents}",
+        "es": "Oponentes: {Opponents}",
+        "fr": "Adversaires : {Opponents}",
+        "de": "Gegner: {Opponents}",
+        "uk": "Суперники: {Opponents}",
+        "ru": "Противники: {Opponents}",
+        "hu": "Ellenfelek: {Opponents}",
+        "pl": "Przeciwnicy: {Opponents}",
+        "vi": "Đối thủ: {Opponents}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Party"
+      ],
+      "sourceLocale": "en",
+      "source": "Party:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "パーティー：",
+        "ko": "파티:",
+        "es": "Equipo:",
+        "fr": "Équipe :",
+        "de": "Gruppe:",
+        "uk": "Команда:",
+        "ru": "Команда:",
+        "hu": "Csapat:",
+        "pl": "Drużyna:",
+        "vi": "Đội:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "PartyJoined"
+      ],
+      "sourceLocale": "en",
+      "source": "Joined the party:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "パーティーに参加：",
+        "ko": "파티 참가:",
+        "es": "Se unieron al equipo:",
+        "fr": "Membres ayant rejoint l’équipe :",
+        "de": "Der Gruppe beigetreten:",
+        "uk": "Приєдналися до команди:",
+        "ru": "Присоединились к команде:",
+        "hu": "Csatlakoztak a csapathoz:",
+        "pl": "Dołączyli do drużyny:",
+        "vi": "Đã vào đội:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "PartyLeft"
+      ],
+      "sourceLocale": "en",
+      "source": "Left the party:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "パーティーから離脱：",
+        "ko": "파티 이탈:",
+        "es": "Abandonaron el equipo:",
+        "fr": "Membres ayant quitté l’équipe :",
+        "de": "Gruppe verlassen:",
+        "uk": "Вийшли з команди:",
+        "ru": "Покинули команду:",
+        "hu": "Elhagyták a csapatot:",
+        "pl": "Opuścili drużynę:",
+        "vi": "Đã rời đội:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Member"
+      ],
+      "sourceLocale": "en",
+      "source": "{Name} ({Character} {Type})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Name}（{Character} {Type}）",
+        "ko": "{Name} ({Character} {Type})",
+        "es": "{Name} ({Character} {Type})",
+        "fr": "{Name} ({Character} {Type})",
+        "de": "{Name} ({Character} {Type})",
+        "uk": "{Name} ({Character} {Type})",
+        "ru": "{Name} ({Character} {Type})",
+        "hu": "{Name} ({Character} {Type})",
+        "pl": "{Name} ({Character} {Type})",
+        "vi": "{Name} ({Character} {Type})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "MemberNoType"
+      ],
+      "sourceLocale": "en",
+      "source": "{Name} ({Character})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Name}（{Character}）",
+        "ko": "{Name} ({Character})",
+        "es": "{Name} ({Character})",
+        "fr": "{Name} ({Character})",
+        "de": "{Name} ({Character})",
+        "uk": "{Name} ({Character})",
+        "ru": "{Name} ({Character})",
+        "hu": "{Name} ({Character})",
+        "pl": "{Name} ({Character})",
+        "vi": "{Name} ({Character})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "CardReward"
+      ],
+      "sourceLocale": "en",
+      "source": "Card reward: {Cards}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "カード報酬：{Cards}",
+        "ko": "카드 보상: {Cards}",
+        "es": "Recompensa de cartas: {Cards}",
+        "fr": "Cartes en récompense : {Cards}",
+        "de": "Kartenbelohnung: {Cards}",
+        "uk": "Карти в нагороду: {Cards}",
+        "ru": "Карты в награду: {Cards}",
+        "hu": "Kártyajutalom: {Cards}",
+        "pl": "Karty w nagrodę: {Cards}",
+        "vi": "Thẻ thưởng: {Cards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "BossExhibits"
+      ],
+      "sourceLocale": "en",
+      "source": "Boss exhibits: {Exhibits}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "ボス報酬の展示品：{Exhibits}",
+        "ko": "보스 전시품: {Exhibits}",
+        "es": "Exhibiciones del jefe: {Exhibits}",
+        "fr": "Merveilles du boss : {Exhibits}",
+        "de": "Ausstellungsstücke des Bosses: {Exhibits}",
+        "uk": "Експонати за боса: {Exhibits}",
+        "ru": "Экспонаты за босса: {Exhibits}",
+        "hu": "A főellenség kiállított tárgyai: {Exhibits}",
+        "pl": "Eksponaty za bossa: {Exhibits}",
+        "vi": "Chứng vật từ trùm: {Exhibits}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Offered"
+      ],
+      "sourceLocale": "en",
+      "source": "Offered: {Items}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "選択肢：{Items}",
+        "ko": "선택 가능: {Items}",
+        "es": "Opciones ofrecidas: {Items}",
+        "fr": "Choix proposés : {Items}",
+        "de": "Zur Auswahl: {Items}",
+        "uk": "Запропоновано: {Items}",
+        "ru": "На выбор: {Items}",
+        "hu": "Felajánlva: {Items}",
+        "pl": "Do wyboru: {Items}",
+        "vi": "Có thể chọn: {Items}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Combat"
+      ],
+      "sourceLocale": "en",
+      "source": "In combat",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "戦闘中",
+        "ko": "전투 중",
+        "es": "En combate",
+        "fr": "Pendant le combat",
+        "de": "Im Kampf",
+        "uk": "Під час бою",
+        "ru": "В бою",
+        "hu": "Harc közben",
+        "pl": "W walce",
+        "vi": "Trong trận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Rewards"
+      ],
+      "sourceLocale": "en",
+      "source": "Afterwards",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "その後",
+        "ko": "이후",
+        "es": "Después",
+        "fr": "Ensuite",
+        "de": "Danach",
+        "uk": "Після цього",
+        "ru": "Затем",
+        "hu": "Utána",
+        "pl": "Po wszystkim",
+        "vi": "Sau đó"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Max"
+      ],
+      "sourceLocale": "en",
+      "source": "max",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "最大",
+        "ko": "최대",
+        "es": "máx.",
+        "fr": "max.",
+        "de": "max.",
+        "uk": "макс.",
+        "ru": "макс.",
+        "hu": "max.",
+        "pl": "maks.",
+        "vi": "tối đa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "CardsGained"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards gained: {Cards}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "入手したカード：{Cards}",
+        "ko": "획득한 카드: {Cards}",
+        "es": "Cartas obtenidas: {Cards}",
+        "fr": "Cartes obtenues : {Cards}",
+        "de": "Erhaltene Karten: {Cards}",
+        "uk": "Отримані карти: {Cards}",
+        "ru": "Полученные карты: {Cards}",
+        "hu": "Szerzett kártyák: {Cards}",
+        "pl": "Zdobyte karty: {Cards}",
+        "vi": "Thẻ nhận được: {Cards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "CardsUpgraded"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards upgraded: {Cards}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "アップグレードしたカード：{Cards}",
+        "ko": "강화한 카드: {Cards}",
+        "es": "Cartas mejoradas: {Cards}",
+        "fr": "Cartes améliorées : {Cards}",
+        "de": "Verbesserte Karten: {Cards}",
+        "uk": "Покращені карти: {Cards}",
+        "ru": "Улучшенные карты: {Cards}",
+        "hu": "Fejlesztett kártyák: {Cards}",
+        "pl": "Ulepszone karty: {Cards}",
+        "vi": "Thẻ đã nâng cấp: {Cards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "CardsLost"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards removed: {Cards}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "削除したカード：{Cards}",
+        "ko": "제거한 카드: {Cards}",
+        "es": "Cartas retiradas: {Cards}",
+        "fr": "Cartes retirées : {Cards}",
+        "de": "Entfernte Karten: {Cards}",
+        "uk": "Вилучені карти: {Cards}",
+        "ru": "Удалённые карты: {Cards}",
+        "hu": "Eltávolított kártyák: {Cards}",
+        "pl": "Usunięte karty: {Cards}",
+        "vi": "Thẻ đã loại bỏ: {Cards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "CardsSkipped"
+      ],
+      "sourceLocale": "en",
+      "source": "Skipped cards: {Cards}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "見送ったカード：{Cards}",
+        "ko": "건너뛴 카드: {Cards}",
+        "es": "Cartas omitidas: {Cards}",
+        "fr": "Cartes passées : {Cards}",
+        "de": "Übersprungene Karten: {Cards}",
+        "uk": "Пропущені карти: {Cards}",
+        "ru": "Пропущенные карты: {Cards}",
+        "hu": "Kihagyott kártyák: {Cards}",
+        "pl": "Pominięte karty: {Cards}",
+        "vi": "Thẻ đã bỏ qua: {Cards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ExhibitsGained"
+      ],
+      "sourceLocale": "en",
+      "source": "Exhibits gained: {Exhibits}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "入手した展示品：{Exhibits}",
+        "ko": "획득한 전시품: {Exhibits}",
+        "es": "Exhibiciones obtenidas: {Exhibits}",
+        "fr": "Merveilles obtenues : {Exhibits}",
+        "de": "Erhaltene Ausstellungsstücke: {Exhibits}",
+        "uk": "Отримані експонати: {Exhibits}",
+        "ru": "Полученные экспонаты: {Exhibits}",
+        "hu": "Szerzett kiállított tárgyak: {Exhibits}",
+        "pl": "Zdobyte eksponaty: {Exhibits}",
+        "vi": "Chứng vật nhận được: {Exhibits}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ExhibitsLost"
+      ],
+      "sourceLocale": "en",
+      "source": "Exhibits lost: {Exhibits}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "失った展示品：{Exhibits}",
+        "ko": "잃은 전시품: {Exhibits}",
+        "es": "Exhibiciones perdidas: {Exhibits}",
+        "fr": "Merveilles perdues : {Exhibits}",
+        "de": "Verlorene Ausstellungsstücke: {Exhibits}",
+        "uk": "Втрачені експонати: {Exhibits}",
+        "ru": "Потерянные экспонаты: {Exhibits}",
+        "hu": "Elvesztett kiállított tárgyak: {Exhibits}",
+        "pl": "Utracone eksponaty: {Exhibits}",
+        "vi": "Chứng vật đã mất: {Exhibits}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ExhibitsSkipped"
+      ],
+      "sourceLocale": "en",
+      "source": "Skipped exhibits: {Exhibits}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "見送った展示品：{Exhibits}",
+        "ko": "건너뛴 전시품: {Exhibits}",
+        "es": "Exhibiciones omitidas: {Exhibits}",
+        "fr": "Merveilles passées : {Exhibits}",
+        "de": "Übersprungene Ausstellungsstücke: {Exhibits}",
+        "uk": "Пропущені експонати: {Exhibits}",
+        "ru": "Пропущенные экспонаты: {Exhibits}",
+        "hu": "Kihagyott kiállított tárgyak: {Exhibits}",
+        "pl": "Pominięte eksponaty: {Exhibits}",
+        "vi": "Chứng vật đã bỏ qua: {Exhibits}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Counters"
+      ],
+      "sourceLocale": "en",
+      "source": "Counters: {Exhibits}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "カウンター：{Exhibits}",
+        "ko": "카운터: {Exhibits}",
+        "es": "Contadores: {Exhibits}",
+        "fr": "Compteurs : {Exhibits}",
+        "de": "Zähler: {Exhibits}",
+        "uk": "Лічильники: {Exhibits}",
+        "ru": "Счётчики: {Exhibits}",
+        "hu": "Számlálók: {Exhibits}",
+        "pl": "Liczniki: {Exhibits}",
+        "vi": "Bộ đếm: {Exhibits}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Dialog"
+      ],
+      "sourceLocale": "en",
+      "source": "Conversation",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "会話",
+        "ko": "대화",
+        "es": "Conversación",
+        "fr": "Conversation",
+        "de": "Gespräch",
+        "uk": "Розмова",
+        "ru": "Разговор",
+        "hu": "Beszélgetés",
+        "pl": "Rozmowa",
+        "vi": "Hội thoại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Bought"
+      ],
+      "sourceLocale": "en",
+      "source": "Bought",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "購入品",
+        "ko": "구매 품목",
+        "es": "Compras",
+        "fr": "Achats",
+        "de": "Einkäufe",
+        "uk": "Покупки",
+        "ru": "Покупки",
+        "hu": "Vásárlások",
+        "pl": "Zakupy",
+        "vi": "Đã mua"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "BoughtNothing"
+      ],
+      "sourceLocale": "en",
+      "source": "Bought nothing",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "購入なし",
+        "ko": "구매한 것이 없음",
+        "es": "No se compró nada",
+        "fr": "Aucun achat",
+        "de": "Nichts gekauft",
+        "uk": "Нічого не придбано",
+        "ru": "Ничего не куплено",
+        "hu": "Nem történt vásárlás",
+        "pl": "Nic nie kupiono",
+        "vi": "Không mua gì"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "OpenShop"
+      ],
+      "sourceLocale": "en",
+      "source": "Right-click to open the shop",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "右クリックでショップを開く",
+        "ko": "우클릭하여 상점 열기",
+        "es": "Haz clic derecho para abrir la tienda",
+        "fr": "Clic droit pour ouvrir la boutique",
+        "de": "Rechtsklick öffnet den Laden",
+        "uk": "Клацніть правою кнопкою, щоб відкрити крамницю",
+        "ru": "Щёлкните правой кнопкой, чтобы открыть лавку",
+        "hu": "Jobb kattintással megnyithatod a boltot",
+        "pl": "Kliknij prawym przyciskiem, aby otworzyć sklep",
+        "vi": "Nhấp chuột phải để mở cửa hàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ShowHoldings"
+      ],
+      "sourceLocale": "en",
+      "source": "Click to show or hide your status after this node",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "クリックでこの地点通過後の状態を表示・非表示",
+        "ko": "클릭하여 이 지점을 지난 뒤의 상태 표시 또는 숨기기",
+        "es": "Haz clic para mostrar u ocultar tu estado tras este nodo",
+        "fr": "Cliquez pour afficher ou masquer votre état après ce nœud",
+        "de": "Zeigt oder verbirgt per Klick deinen Status nach diesem Knoten",
+        "uk": "Клацніть, щоб показати або приховати ваш стан після цього вузла",
+        "ru": "Щёлкните, чтобы показать или скрыть ваше состояние после этой точки",
+        "hu": "Kattintással megjelenítheted vagy elrejtheted a csomópont utáni állapotodat",
+        "pl": "Kliknij, aby pokazać lub ukryć swój stan po tym węźle",
+        "vi": "Nhấp để hiện hoặc ẩn trạng thái của bạn sau điểm này"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ShowConditions"
+      ],
+      "sourceLocale": "en",
+      "source": "Hold Shift to show the events' conditions and odds",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "Shift を押したままにするとイベントの条件と確率を表示",
+        "ko": "Shift를 길게 눌러 사건의 조건과 확률 표시",
+        "es": "Mantén pulsado Mayús para ver las condiciones y probabilidades de los eventos",
+        "fr": "Maintenez Maj pour afficher les conditions et les probabilités des événements",
+        "de": "Halte Umschalt gedrückt, um die Bedingungen und Wahrscheinlichkeiten der Events anzuzeigen",
+        "uk": "Утримуйте Shift, щоб показати умови та ймовірності подій",
+        "ru": "Удерживайте Shift, чтобы показать условия и вероятности событий",
+        "hu": "Tartsd lenyomva a Shiftet az eseményfeltételek és esélyek megtekintéséhez",
+        "pl": "Przytrzymaj Shift, aby wyświetlić warunki i szanse wydarzeń",
+        "vi": "Giữ Shift để xem điều kiện và xác suất của các sự kiện"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "PossibleEnemies"
+      ],
+      "sourceLocale": "en",
+      "source": "Can be:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "出現候補：",
+        "ko": "등장 후보:",
+        "es": "Posibles encuentros:",
+        "fr": "Rencontres possibles :",
+        "de": "Mögliche Begegnungen:",
+        "uk": "Можливі зустрічі:",
+        "ru": "Возможные встречи:",
+        "hu": "Lehetséges találkozások:",
+        "pl": "Możliwe spotkania:",
+        "vi": "Có thể gặp:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "FirstEvent"
+      ],
+      "sourceLocale": "en",
+      "source": "If it is the act's first event, one of:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この章の最初のイベントなら、次のいずれか：",
+        "ko": "이 장의 첫 사건이라면 다음 중 하나:",
+        "es": "Si es el primer evento del acto, será uno de estos:",
+        "fr": "Si c’est le premier événement de l’acte, ce sera l’un des suivants :",
+        "de": "Falls es das erste Event des Akts ist, kommt eines davon infrage:",
+        "uk": "Якщо це перша подія акту, станеться одна з таких:",
+        "ru": "Если это первое событие акта, произойдёт одно из следующих:",
+        "hu": "Ha ez a szín első eseménye, az alábbiak egyike lesz:",
+        "pl": "Jeśli to pierwsze wydarzenie w akcie, będzie to jedno z poniższych:",
+        "vi": "Nếu đây là sự kiện đầu tiên của chương, có thể là một trong các sự kiện sau:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "PossibleEvents"
+      ],
+      "sourceLocale": "en",
+      "source": "Can be:",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "出現候補：",
+        "ko": "등장 후보:",
+        "es": "Posibles encuentros:",
+        "fr": "Rencontres possibles :",
+        "de": "Mögliche Begegnungen:",
+        "uk": "Можливі зустрічі:",
+        "ru": "Возможные встречи:",
+        "hu": "Lehetséges találkozások:",
+        "pl": "Możliwe spotkania:",
+        "vi": "Có thể gặp:"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "EventsAll"
+      ],
+      "sourceLocale": "en",
+      "source": "In all {N} acts",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "全 {N} 章で出現",
+        "ko": "전체 {N}개 장에서 등장",
+        "es": "En los {N} actos",
+        "fr": "Dans les {N} actes",
+        "de": "In allen {N} Akten",
+        "uk": "В усіх актах ({N})",
+        "ru": "Во всех актах ({N})",
+        "hu": "Az összes színben ({N})",
+        "pl": "We wszystkich aktach ({N})",
+        "vi": "Trong cả {N} chương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "EventsSome"
+      ],
+      "sourceLocale": "en",
+      "source": "In acts {Acts}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "第 {Acts} 章で出現",
+        "ko": "{Acts}장에 등장",
+        "es": "En los actos {Acts}",
+        "fr": "Dans les actes {Acts}",
+        "de": "In den Akten {Acts}",
+        "uk": "В актах {Acts}",
+        "ru": "В актах {Acts}",
+        "hu": "Ezekben a színekben: {Acts}",
+        "pl": "W aktach {Acts}",
+        "vi": "Trong các chương {Acts}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "ActsSeparator"
+      ],
+      "sourceLocale": "en",
+      "source": ", ",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "、",
+        "ko": ", ",
+        "es": ", ",
+        "fr": ", ",
+        "de": ", ",
+        "uk": ", ",
+        "ru": ", ",
+        "hu": ", ",
+        "pl": ", ",
+        "vi": ", "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "EventsOne"
+      ],
+      "sourceLocale": "en",
+      "source": "Only in this act",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "この章のみ",
+        "ko": "이 장에서만 등장",
+        "es": "Solo en este acto",
+        "fr": "Seulement dans cet acte",
+        "de": "Nur in diesem Akt",
+        "uk": "Лише в цьому акті",
+        "ru": "Только в этом акте",
+        "hu": "Csak ebben a színben",
+        "pl": "Tylko w tym akcie",
+        "vi": "Chỉ trong chương này"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Bracket"
+      ],
+      "sourceLocale": "en",
+      "source": "({Text})",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "（{Text}）",
+        "ko": "({Text})",
+        "es": "({Text})",
+        "fr": "({Text})",
+        "de": "({Text})",
+        "uk": "({Text})",
+        "ru": "({Text})",
+        "hu": "({Text})",
+        "pl": "({Text})",
+        "vi": "({Text})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Chance"
+      ],
+      "sourceLocale": "en",
+      "source": "({N}x)",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "（{N} 倍）",
+        "ko": "({N}배)",
+        "es": "(×{N})",
+        "fr": "(×{N})",
+        "de": "(×{N})",
+        "uk": "(×{N})",
+        "ru": "(×{N})",
+        "hu": "({N}×)",
+        "pl": "(×{N})",
+        "vi": "(gấp {N} lần)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "GoldOver"
+      ],
+      "sourceLocale": "en",
+      "source": "over {N} {Gold}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Gold} > {N}",
+        "ko": "{Gold} > {N}",
+        "es": "Más de {N} {Gold}",
+        "fr": "Plus de {N} {Gold}",
+        "de": "Mehr als {N} {Gold}",
+        "uk": "Понад {N} {Gold}",
+        "ru": "Больше {N} {Gold}",
+        "hu": "Több mint {N} {Gold}",
+        "pl": "Ponad {N} {Gold}",
+        "vi": "Hơn {N} {Gold}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "GoldAtLeast"
+      ],
+      "sourceLocale": "en",
+      "source": "≥{N} {Gold}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Gold} ≥ {N}",
+        "ko": "{Gold} ≥ {N}",
+        "es": "≥ {N} {Gold}",
+        "fr": "≥ {N} {Gold}",
+        "de": "≥ {N} {Gold}",
+        "uk": "≥ {N} {Gold}",
+        "ru": "≥ {N} {Gold}",
+        "hu": "≥ {N} {Gold}",
+        "pl": "≥ {N} {Gold}",
+        "vi": "≥ {N} {Gold}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "PowerAtLeast"
+      ],
+      "sourceLocale": "en",
+      "source": "≥{N} {Power}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Power} ≥ {N}",
+        "ko": "{Power} ≥ {N}",
+        "es": "≥ {N} {Power}",
+        "fr": "≥ {N} {Power}",
+        "de": "≥ {N} {Power}",
+        "uk": "≥ {N} {Power}",
+        "ru": "≥ {N} {Power}",
+        "hu": "≥ {N} {Power}",
+        "pl": "≥ {N} {Power}",
+        "vi": "≥ {N} {Power}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Prismriver"
+      ],
+      "sourceLocale": "en",
+      "source": "from 1-5 on, a removable card",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "1-5 以降、削除可能なカードがある",
+        "ko": "1-5부터, 제거할 수 있는 카드가 있어야 함",
+        "es": "Desde 1-5, una carta que se pueda retirar",
+        "fr": "À partir de 1-5, une carte pouvant être retirée",
+        "de": "Ab 1-5, eine entfernbare Karte",
+        "uk": "Від 1-5, карта, яку можна вилучити",
+        "ru": "С 1-5, карта, которую можно удалить",
+        "hu": "1-5-től, eltávolítható kártya",
+        "pl": "Od 1-5, karta możliwa do usunięcia",
+        "vi": "Từ 1-5 trở đi, có thẻ có thể loại bỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Keine"
+      ],
+      "sourceLocale": "en",
+      "source": "≥{N} {Gold}, after 3 events",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Gold} ≥ {N}、3 回のイベント後",
+        "ko": "{Gold} ≥ {N}, 사건 3회 이후",
+        "es": "≥ {N} {Gold}, tras 3 eventos",
+        "fr": "≥ {N} {Gold}, après 3 événements",
+        "de": "≥ {N} {Gold}, nach 3 Events",
+        "uk": "≥ {N} {Gold}, після 3 подій",
+        "ru": "≥ {N} {Gold}, после 3 событий",
+        "hu": "≥ {N} {Gold}, 3 esemény után",
+        "pl": "≥ {N} {Gold}, po 3 wydarzeniach",
+        "vi": "≥ {N} {Gold}, sau 3 sự kiện"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Removable"
+      ],
+      "sourceLocale": "en",
+      "source": "a removable card other than {Misfortune} or {Status}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "削除可能なカードがある（{Misfortune}・{Status} 以外）",
+        "ko": "제거할 수 있는 카드가 있음 ({Misfortune}, {Status} 제외)",
+        "es": "Una carta que se pueda retirar, de tipo distinto a «{Misfortune}» o «{Status}»",
+        "fr": "Une carte pouvant être retirée, hors « {Misfortune} » et « {Status} »",
+        "de": "Eine entfernbare Karte, außer vom Typ „{Misfortune}“ oder „{Status}“",
+        "uk": "Карта, яку можна вилучити, крім типів «{Misfortune}» і «{Status}»",
+        "ru": "Карта, которую можно удалить, кроме типов «{Misfortune}» и «{Status}»",
+        "hu": "Eltávolítható kártya a(z) „{Misfortune}” és „{Status}” típuson kívül",
+        "pl": "Karta możliwa do usunięcia spoza typów „{Misfortune}” i „{Status}”",
+        "vi": "Có thẻ có thể loại bỏ, ngoài loại {Misfortune} và {Status}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Misfortune"
+      ],
+      "sourceLocale": "en",
+      "source": "a removable {Misfortune} card",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "削除可能な{Misfortune}カードがある",
+        "ko": "제거할 수 있는 {Misfortune} 카드가 있음",
+        "es": "Una carta de tipo «{Misfortune}» que se pueda retirar",
+        "fr": "Une carte de type « {Misfortune} » pouvant être retirée",
+        "de": "Eine entfernbare Karte vom Typ „{Misfortune}“",
+        "uk": "Карта типу «{Misfortune}», яку можна вилучити",
+        "ru": "Карта типа «{Misfortune}», которую можно удалить",
+        "hu": "Eltávolítható „{Misfortune}” típusú kártya",
+        "pl": "Karta typu „{Misfortune}” możliwa do usunięcia",
+        "vi": "Có thẻ {Misfortune} có thể loại bỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Upgradable2"
+      ],
+      "sourceLocale": "en",
+      "source": "2+ upgradable cards",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "アップグレード可能なカードが 2 枚以上",
+        "ko": "강화할 수 있는 카드 2장 이상",
+        "es": "2 o más cartas que se puedan mejorar",
+        "fr": "Au moins 2 cartes pouvant être améliorées",
+        "de": "Mindestens 2 verbesserbare Karten",
+        "uk": "Принаймні 2 карти, які можна покращити",
+        "ru": "Не менее 2 карт, которые можно улучшить",
+        "hu": "Legalább 2 fejleszthető kártya",
+        "pl": "Co najmniej 2 karty możliwe do ulepszenia",
+        "vi": "Ít nhất 2 thẻ có thể nâng cấp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Nareko"
+      ],
+      "sourceLocale": "en",
+      "source": "non-basic cards of 2 of {Common}, {Uncommon}, {Rare}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "基本カード以外のカードが {Common}・{Uncommon}・{Rare} のうち 2 種類以上",
+        "ko": "기본 카드가 아닌 카드가 {Common}, {Uncommon}, {Rare} 중 2종 이상",
+        "es": "Cartas no básicas de al menos 2 de estas rarezas: {Common}, {Uncommon}, {Rare}",
+        "fr": "Cartes non basiques d’au moins 2 raretés parmi {Common}, {Uncommon} et {Rare}",
+        "de": "Nichtbasiskarten aus mindestens 2 dieser Seltenheiten: {Common}, {Uncommon}, {Rare}",
+        "uk": "Небазові карти щонайменше 2 рідкісностей із таких: {Common}, {Uncommon}, {Rare}",
+        "ru": "Небазовые карты хотя бы 2 редкостей из следующих: {Common}, {Uncommon}, {Rare}",
+        "hu": "Nem alap kártyák legalább 2 ritkaságból: {Common}, {Uncommon}, {Rare}",
+        "pl": "Karty inne niż podstawowe z co najmniej 2 rzadkości spośród {Common}, {Uncommon}, {Rare}",
+        "vi": "Thẻ ngoài thẻ cơ bản thuộc ít nhất 2 độ hiếm trong số {Common}, {Uncommon}, {Rare}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Nue"
+      ],
+      "sourceLocale": "en",
+      "source": "≥{N} {Power}, ≥10 {MaxLife}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Power} ≥ {N}、{MaxLife} ≥ 10",
+        "ko": "{Power} ≥ {N}, {MaxLife} ≥ 10",
+        "es": "≥ {N} {Power} y ≥ 10 {MaxLife}",
+        "fr": "≥ {N} {Power} et ≥ 10 {MaxLife}",
+        "de": "≥ {N} {Power} und ≥ 10 {MaxLife}",
+        "uk": "≥ {N} {Power} і ≥ 10 {MaxLife}",
+        "ru": "≥ {N} {Power} и ≥ 10 {MaxLife}",
+        "hu": "≥ {N} {Power} és ≥ 10 {MaxLife}",
+        "pl": "≥ {N} {Power} i ≥ 10 {MaxLife}",
+        "vi": "≥ {N} {Power} và ≥ 10 {MaxLife}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Dancers"
+      ],
+      "sourceLocale": "en",
+      "source": "{Life} at least half, ≥10 {MaxLife}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Life} が半分以上、{MaxLife} ≥ 10",
+        "ko": "{Life} 절반 이상, {MaxLife} ≥ 10",
+        "es": "{Life} al menos a la mitad y ≥ 10 {MaxLife}",
+        "fr": "{Life} au moins de moitié et ≥ 10 {MaxLife}",
+        "de": "{Life} mindestens halb voll und ≥ 10 {MaxLife}",
+        "uk": "{Life} принаймні наполовину й ≥ 10 {MaxLife}",
+        "ru": "{Life} не меньше половины и ≥ 10 {MaxLife}",
+        "hu": "{Life} legalább félig, és ≥ 10 {MaxLife}",
+        "pl": "{Life} co najmniej w połowie i ≥ 10 {MaxLife}",
+        "vi": "{Life} còn ít nhất một nửa và ≥ 10 {MaxLife}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Mystia"
+      ],
+      "sourceLocale": "en",
+      "source": "20+ {Life} missing, or {Power} below max",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "{Life} が 20 以上減っているか、{Power} が最大未満",
+        "ko": "{Life}가 20 이상 부족하거나 {Power}가 최대치 미만",
+        "es": "Faltan 20 o más {Life}, o {Power} por debajo del máximo",
+        "fr": "Il manque au moins 20 {Life}, ou {Power} sous le maximum",
+        "de": "Mindestens 20 {Life} fehlen oder {Power} unter dem Maximum",
+        "uk": "Бракує щонайменше 20 {Life} або {Power} нижче максимуму",
+        "ru": "Не хватает хотя бы 20 {Life} или {Power} ниже максимума",
+        "hu": "Legalább 20 {Life} hiányzik, vagy a {Power} nincs maximumon",
+        "pl": "Brakuje co najmniej 20 {Life} lub {Power} poniżej maksimum",
+        "vi": "Thiếu ít nhất 20 {Life} hoặc {Power} chưa đầy"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Eternity"
+      ],
+      "sourceLocale": "en",
+      "source": "an upgradable card, and a removable card other than {Misfortune} or {Status}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "アップグレード可能なカードと、削除可能なカードがある（削除は {Misfortune}・{Status} 以外）",
+        "ko": "강화할 수 있는 카드와 제거할 수 있는 카드가 있음 (제거는 {Misfortune}, {Status} 제외)",
+        "es": "Una carta que se pueda mejorar y una que se pueda retirar, esta última de tipo distinto a «{Misfortune}» o «{Status}»",
+        "fr": "Une carte pouvant être améliorée et une pouvant être retirée, cette dernière hors « {Misfortune} » et « {Status} »",
+        "de": "Eine verbesserbare Karte und eine entfernbare Karte, letztere außer vom Typ „{Misfortune}“ oder „{Status}“",
+        "uk": "Карта, яку можна покращити, і карта, яку можна вилучити, причому друга має бути поза типами «{Misfortune}» і «{Status}»",
+        "ru": "Карта, которую можно улучшить, и карта, которую можно удалить, причём вторая не относится к типам «{Misfortune}» и «{Status}»",
+        "hu": "Egy fejleszthető és egy eltávolítható kártya, az utóbbi a(z) „{Misfortune}” és „{Status}” típuson kívül",
+        "pl": "Karta możliwa do ulepszenia i karta możliwa do usunięcia spoza typów „{Misfortune}” i „{Status}”",
+        "vi": "Có thẻ có thể nâng cấp và thẻ có thể loại bỏ thuộc loại khác {Misfortune} và {Status}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Parsee"
+      ],
+      "sourceLocale": "en",
+      "source": "a losable exhibit",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "失うことのできる展示品がある",
+        "ko": "잃을 수 있는 전시품이 있음",
+        "es": "Una exhibición que se pueda perder",
+        "fr": "Une merveille pouvant être perdue",
+        "de": "Ein Ausstellungsstück, das verloren gehen kann",
+        "uk": "Експонат, який можна втратити",
+        "ru": "Экспонат, который можно потерять",
+        "hu": "Elveszíthető kiállított tárgy",
+        "pl": "Eksponat, który można utracić",
+        "vi": "Có chứng vật có thể mất"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "MpCards"
+      ],
+      "sourceLocale": "en",
+      "source": "multiplayer, with multiplayer cards",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "マルチプレイでマルチプレイ用カードを有効にしている",
+        "ko": "멀티플레이에서 멀티플레이 카드 사용 켜짐",
+        "es": "Partida multijugador con cartas multijugador activadas",
+        "fr": "Partie multijoueur avec les cartes multijoueur activées",
+        "de": "Mehrspielerpartie mit aktivierten Mehrspielerkarten",
+        "uk": "Мережева гра з увімкненими багатокористувацькими картами",
+        "ru": "Сетевая игра с включёнными картами для нескольких игроков",
+        "hu": "Többjátékos mód, bekapcsolt többjátékos kártyákkal",
+        "pl": "Gra wieloosobowa z włączonymi kartami wieloosobowymi",
+        "vi": "Chơi nhiều người và đã bật thẻ nhiều người chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Timeline",
+        "Cond",
+        "Other"
+      ],
+      "sourceLocale": "en",
+      "source": "special condition",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "特殊条件",
+        "ko": "특수 조건",
+        "es": "Condición especial",
+        "fr": "Condition spéciale",
+        "de": "Besondere Bedingung",
+        "uk": "Особлива умова",
+        "ru": "Особое условие",
+        "hu": "Különleges feltétel",
+        "pl": "Warunek specjalny",
+        "vi": "Điều kiện đặc biệt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Stats",
+        "Upgraded"
+      ],
+      "sourceLocale": "en",
+      "source": "Upgraded {N}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "アップグレード済み：{N}",
+        "ko": "강화: {N}",
+        "es": "Mejoradas: {N}",
+        "fr": "Améliorées : {N}",
+        "de": "Verbessert: {N}",
+        "uk": "Покращено: {N}",
+        "ru": "Улучшено: {N}",
+        "hu": "Fejlesztett lapok: {N}",
+        "pl": "Ulepszone: {N}",
+        "vi": "Đã nâng cấp: {N}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Stats",
+        "AverageCost"
+      ],
+      "sourceLocale": "en",
+      "source": "Avg cost {N}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "平均コスト：{N}",
+        "ko": "평균 비용: {N}",
+        "es": "Coste medio: {N}",
+        "fr": "Coût moyen : {N}",
+        "de": "Durchschnittskosten: {N}",
+        "uk": "Середня вартість: {N}",
+        "ru": "Средняя стоимость: {N}",
+        "hu": "Átlagköltség: {N}",
+        "pl": "Średni koszt: {N}",
+        "vi": "Chi phí trung bình: {N}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Stats",
+        "Hint"
+      ],
+      "sourceLocale": "en",
+      "source": "Hover over the card count to see the cards of each type and rarity.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "カード枚数にカーソルを合わせると、種類別・レアリティ別の枚数を確認できます。",
+        "ko": "카드 수에 마우스를 올리면 유형별·희귀도별 카드 수를 확인할 수 있습니다.",
+        "es": "Pasa el cursor sobre el número de cartas para ver cuántas hay de cada tipo y rareza.",
+        "fr": "Survolez le nombre de cartes pour voir leur répartition par type et rareté.",
+        "de": "Bewege den Mauszeiger über die Kartenanzahl, um die Anzahl nach Typ und Seltenheit zu sehen.",
+        "uk": "Наведіть курсор на кількість карт, щоб побачити їхню кількість за типом і рідкісністю.",
+        "ru": "Наведите курсор на число карт, чтобы увидеть, сколько их у каждого типа и редкости.",
+        "hu": "Vidd a kurzort a kártyák száma fölé a típus és ritkaság szerinti darabszámokhoz.",
+        "pl": "Najedź kursorem na liczbę kart, aby zobaczyć ich liczbę według typu i rzadkości.",
+        "vi": "Di chuột lên số lượng thẻ để xem có bao nhiêu thẻ theo từng loại và độ hiếm."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "Button"
+      ],
+      "sourceLocale": "en",
+      "source": "MP Info",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "マルチプレイ情報",
+        "ko": "멀티플레이 정보",
+        "es": "Datos multijugador",
+        "fr": "Infos multijoueur",
+        "de": "Mehrspielerinfos",
+        "uk": "Дані мережевої гри",
+        "ru": "Данные сетевой игры",
+        "hu": "Többjátékos adatok",
+        "pl": "Dane gry wieloosobowej",
+        "vi": "Thông tin nhiều người chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "Player"
+      ],
+      "sourceLocale": "en",
+      "source": "Player",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "プレイヤー",
+        "ko": "플레이어",
+        "es": "Jugador",
+        "fr": "Joueur",
+        "de": "Spieler",
+        "uk": "Гравець",
+        "ru": "Игрок",
+        "hu": "Játékos",
+        "pl": "Gracz",
+        "vi": "Người chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "Dealt"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage dealt",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "与えたダメージ",
+        "ko": "준 피해",
+        "es": "Daño infligido",
+        "fr": "Dégâts infligés",
+        "de": "Verursachter Schaden",
+        "uk": "Завдана шкода",
+        "ru": "Нанесённый урон",
+        "hu": "Okozott sebzés",
+        "pl": "Zadane obrażenia",
+        "vi": "Sát thương gây ra"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "Prevented"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage prevented",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "防いだダメージ",
+        "ko": "막은 피해",
+        "es": "Daño evitado",
+        "fr": "Dégâts empêchés",
+        "de": "Verhinderter Schaden",
+        "uk": "Відвернена шкода",
+        "ru": "Предотвращённый урон",
+        "hu": "Megelőzött sebzés",
+        "pl": "Powstrzymane obrażenia",
+        "vi": "Sát thương đã ngăn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "Healed"
+      ],
+      "sourceLocale": "en",
+      "source": "Healing",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "治療",
+        "ko": "치료",
+        "es": "Curar",
+        "fr": "Soigne",
+        "de": "Heilen",
+        "uk": "Зцілення",
+        "ru": "Исцеление",
+        "hu": "Gyógyít",
+        "pl": "Leczenie",
+        "vi": "Trị Liệu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "Acting"
+      ],
+      "sourceLocale": "en",
+      "source": "Total acting time",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "合計操作時間",
+        "ko": "총 행동 시간",
+        "es": "Tiempo de acción total",
+        "fr": "Temps d’action total",
+        "de": "Gesamte Aktionszeit",
+        "uk": "Загальний час дій",
+        "ru": "Общее время действий",
+        "hu": "Összes cselekvési idő",
+        "pl": "Całkowity czas działania",
+        "vi": "Tổng thời gian hành động"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "DealtTip"
+      ],
+      "sourceLocale": "en",
+      "source": "Life, Block and Barrier enemies lost to this player's doing, none past an enemy's death; a grazed hit deals none. What a modifier added (Firepower, Vulnerable…) counts for whoever applied it, the rest for whoever attacked. When the hit overkills, the attacker's own part is cut first.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "このプレイヤーの働きで敵が失ったライフ、ブロック、バリアの合計です。敵の残りライフを超えた分と、グレイズされた攻撃は加算しません。火力や弱体などで増えた分はその効果を付与したプレイヤーに、残りは攻撃したプレイヤーに加算します。余剰ダメージはまず攻撃したプレイヤーの取り分から差し引きます。",
+        "ko": "이 플레이어로 인해 적이 잃은 체력, 방어, 보호막입니다. 적의 남은 체력을 초과한 피해와 그레이즈로 피한 공격은 집계하지 않습니다. 화력이나 취약 등의 보정으로 늘어난 피해는 효과를 부여한 플레이어에게, 나머지는 공격자에게 집계합니다. 초과 피해는 공격자 자신의 몫에서 먼저 뺍니다.",
+        "es": "Vida, Bloqueo y Barrera que los enemigos pierden por acción de este jugador. Se excluye el exceso sobre la vida restante del enemigo. Un golpe evitado con Evasión no cuenta. El daño adicional de los modificadores (Poder, Vulnerable…) se atribuye a quien los aplicó y el resto a quien atacó. Si sobra daño, se descuenta primero de la parte del atacante.",
+        "fr": "Vie, Bouclier et Barrière perdus par les ennemis du fait de ce joueur. Les dégâts excédant la vie restante de l’ennemi sont exclus. Un coup évité par Esquive ne compte pas. Le surplus dû aux modificateurs (Puissance, Vulnérable…) revient à qui les a appliqués et le reste à qui a attaqué. L’excédent est d’abord déduit de la part de l’attaquant.",
+        "de": "Leben, Block und Barriere, die Gegner durch diesen Spieler verloren haben. Schaden über das verbleibende Leben des Gegners hinaus entfällt. Ein durch Ausweichen vermiedener Treffer zählt nicht. Zusätzlicher Schaden durch Modifikatoren (Feuerkraft, Verwundbar …) zählt für den Verursacher des Modifikators, der Rest für den Angreifer. Überschüssiger Schaden wird zuerst vom Anteil des Angreifers abgezogen.",
+        "uk": "Здоров’я, Блок і Бар’єр, які вороги втратили через дії цього гравця. Шкода понад залишок здоров’я ворога не враховується. Удар, якого уникнули за допомогою Маневру, не зараховується. Приріст від модифікаторів (Сила, Вразливість тощо) зараховується тому, хто їх застосував, решта — тому, хто атакував. Надлишкова шкода спочатку віднімається від частки нападника.",
+        "ru": "Здоровье, Защита и Барьер, которые враги потеряли из-за действий этого игрока. Урон сверх оставшегося здоровья врага не учитывается. Удар, которого избежали с помощью Уворота, не засчитывается. Добавка от модификаторов (Огневая мощь, Уязвимость и т. д.) идёт тому, кто их применил, остальное — атакующему. Избыточный урон сначала вычитается из доли атакующего.",
+        "hu": "Az ellenségek által e játékos miatt elvesztett Élet, Blokkolás és Gát. Az ellenség megmaradt életén felüli sebzés nem számít. A Kitéréssel elkerült találat nem számít. A módosítók (Tűzerő, Sebezhetőség stb.) többletét az kapja, aki alkalmazta őket, a többit a támadó. A felesleges sebzést először a támadó saját részéből vonja le.",
+        "pl": "Życie, Blok i Bariera utracone przez wrogów wskutek działań tego gracza. Obrażenia ponad pozostałe życie wroga nie są wliczane. Trafienie ominięte dzięki Unikowi się nie liczy. Nadwyżkę z modyfikatorów (Moc, Wrażliwy…) przypisuje się osobie nakładającej efekt, a resztę atakującemu. Nadmiar obrażeń odejmuje się najpierw od udziału atakującego.",
+        "vi": "HP, Khiên và Hộ Giáp mà kẻ địch mất do người chơi này gây ra. Phần sát thương vượt quá HP còn lại của kẻ địch không được tính. Đòn tránh được nhờ Né Tránh cũng không tính. Sát thương cộng thêm từ hiệu ứng (Hỏa Lực, Dễ Tổn Hại…) tính cho người áp dụng hiệu ứng, phần còn lại tính cho người tấn công. Sát thương dư được trừ trước vào phần của người tấn công."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "PreventedTip"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage kept off a player: The Block and Barrier this player gave that a hit used up (a partner's first, the oldest first), all of a hit their Graze avoided, and what their modifiers took off a hit (Weak, Firepower Down, damage reductions).",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "プレイヤーへのダメージを防いだ量です。このプレイヤーが付与し、攻撃で消費されたブロックとバリア（仲間の分を先に、付与が古い順に消費）、このプレイヤーのグレイズが回避した攻撃の全ダメージ、そしてこのプレイヤーの効果（脱力、火力ダウン、ダメージ軽減）による減少分を合計します。",
+        "ko": "플레이어가 입을 피해를 막은 양입니다. 이 플레이어가 부여한 방어와 보호막 중 공격으로 소모된 양(동료가 준 것이 먼저 소모되고, 오래된 것부터 소모), 이 플레이어의 그레이즈로 피한 공격의 피해 전부, 그리고 이 플레이어의 효과(허약, 화력 소실, 피해 감소)로 줄어든 피해를 더합니다.",
+        "es": "Daño que no llegó a recibir un jugador. Suma el Bloqueo y la Barrera que este jugador otorgó y que consumió el golpe (primero los de compañeros y después por antigüedad), todo el daño que evitó su Evasión y el daño que redujeron sus modificadores (Débil, Reducción de poder y reducciones de daño).",
+        "fr": "Dégâts qu’un joueur n’a pas subis. Sont comptés le Bouclier et la Barrière accordés par ce joueur et consommés par un coup (d’abord ceux des partenaires, en commençant par les plus anciens), tous les dégâts évités par son Esquive et les dégâts retranchés par ses modificateurs (Faible, Puissance Diminuée, réductions de dégâts).",
+        "de": "Schaden, vor dem ein Spieler geschützt wurde. Gezählt werden von diesem Spieler gewährter Block und Barriere, die ein Treffer verbraucht hat (zuerst von Mitspielern, älteste zuerst), der gesamte durch sein Ausweichen vermiedene Trefferschaden und der durch seine Modifikatoren verhinderte Schaden (Schwach, Feuerkraft Senken, Schadensreduktion).",
+        "uk": "Шкода, якої гравець не зазнав. Враховуються Блок і Бар’єр, які цей гравець надав і які поглинув удар (спочатку від напарників, починаючи з найдавніших), уся шкода від удару, відверненого його Маневром, і шкода, знята його модифікаторами (Слабкість, Втрата Сили, зменшення шкоди).",
+        "ru": "Урон, который не получил игрок. Учитываются данные этим игроком Защита и Барьер, потраченные ударом (сначала от напарников, самые старые первыми), весь урон от удара, которого удалось избежать с помощью его Уворота, и урон, снятый его модификаторами (Слабость, Понижение Огневой мощи, снижение урона).",
+        "hu": "Egy játékostól elhárított sebzés. Beleszámít az e játékos által adott, a találatban felhasznált Blokkolás és Gát (a társaktól kapottak előbb, a legrégebbivel kezdve), a Kitérésével elkerült találat teljes sebzése, valamint amit a módosítói levontak a találatból (Gyenge, Csökkentett Tűzerő, sebzéscsökkentés).",
+        "pl": "Obrażenia, których gracz uniknął. Liczy się Blok i Bariera nadane przez tego gracza i zużyte przy trafieniu (najpierw te od sojuszników, od najstarszych), wszystkie obrażenia trafienia ominiętego dzięki jego Unikowi i obrażenia zredukowane przez jego modyfikatory (Bezsilność, Utrata Mocy, redukcje obrażeń).",
+        "vi": "Sát thương một người chơi không phải nhận. Tính phần Khiên và Hộ Giáp do người chơi này cấp mà đòn đánh đã tiêu hao (ưu tiên phần đồng đội cấp, cũ nhất trước), toàn bộ sát thương của đòn họ tránh được bằng Né Tránh và phần sát thương mà hiệu ứng của họ giảm đi (Suy Nhược, Giảm Hỏa Lực, giảm sát thương)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "HealedTip"
+      ],
+      "sourceLocale": "en",
+      "source": "Life this player's cards, exhibits and statuses healed, on anyone, themselves too. A revive from a partner's Defibrillator is the partner's.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "このプレイヤーのカード、展示品、状態効果で回復したライフです。自分や仲間への回復を含みます。仲間の「蘇生装置」による復活は、その仲間に加算します。",
+        "ko": "이 플레이어의 카드, 전시품, 상태 효과가 회복한 체력입니다. 자신과 다른 모든 대상의 회복이 포함됩니다. 동료의 제세동기로 부활한 경우 그 동료에게 집계합니다.",
+        "es": "Vida que las cartas, exhibiciones y estados de este jugador restauraron a cualquiera, incluido él mismo. La reanimación con el Desfibrilador de un compañero se atribuye a ese compañero.",
+        "fr": "Vie soignée par les cartes, les merveilles et les statuts de ce joueur, sur lui-même ou sur une autre personne. Une réanimation par le Défibrillateur d’un partenaire est attribuée à ce partenaire.",
+        "de": "Leben, das Karten, Ausstellungsstücke und Statuseffekte dieses Spielers bei beliebigen Zielen geheilt haben, auch bei ihm selbst. Eine Wiederbelebung durch den Defibrillator eines Mitspielers zählt für diesen Mitspieler.",
+        "uk": "Здоров’я, яке карти, експонати й стани цього гравця відновили будь-кому, включно з ним самим. Воскресіння за допомогою Дефібрилятора напарника зараховується цьому напарнику.",
+        "ru": "Здоровье, которое карты, экспонаты и статусы этого игрока восстановили кому угодно, включая его самого. Воскрешение Дефибриллятором напарника засчитывается этому напарнику.",
+        "hu": "Az e játékos kártyái, kiállított tárgyai és állapothatásai által bárkin visszaállított Élet, beleértve saját magát is. A társ Defibrillátora általi újraélesztés annak a társnak számít.",
+        "pl": "Życie przywrócone komukolwiek, w tym sobie, przez karty, eksponaty i statusy tego gracza. Wskrzeszenie za pomocą Defibrylatora sojusznika przypisuje się temu sojusznikowi.",
+        "vi": "HP mà thẻ, chứng vật và trạng thái của người chơi này hồi cho bất kỳ ai, kể cả chính họ. Lần hồi sinh bằng Máy Khử Rung Tim của đồng đội được tính cho đồng đội đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "ActingTip"
+      ],
+      "sourceLocale": "en",
+      "source": "Real time from each of this player's turns starting to their ending it, not while downed or watching. Shown as m:ss (h:mm:ss from an hour).",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "このプレイヤーの各ターンが始まってから終了させるまでの実時間です。戦闘不能中や観戦中は数えません。分:秒で表示し、1 時間以上は時:分:秒で表示します。",
+        "ko": "이 플레이어의 각 턴이 시작된 때부터 턴을 끝낼 때까지 실제로 경과한 시간입니다. 쓰러져 있거나 관전 중인 시간은 제외합니다. 분:초로 표시하고, 1시간부터는 시:분:초로 표시합니다.",
+        "es": "Tiempo real desde el inicio de cada turno de este jugador hasta que lo termina. No cuenta el tiempo que pasa caído o como espectador. Se muestra en m:ss y, a partir de una hora, en h:mm:ss.",
+        "fr": "Temps réel du début de chaque tour de ce joueur jusqu’à ce qu’il y mette fin. Le temps passé K.-O. ou à observer est exclu. Affiché en m:ss, puis en h:mm:ss à partir d’une heure.",
+        "de": "Tatsächlich verstrichene Zeit vom Beginn jeder Runde dieses Spielers, bis er sie beendet. Zeit am Boden oder beim Zuschauen zählt nicht. Anzeige als m:ss, ab einer Stunde als h:mm:ss.",
+        "uk": "Реальний час від початку кожного ходу цього гравця до його завершення гравцем. Час у поваленому стані або в режимі спостерігача не враховується. Формат х:сс, а від однієї години — г:хх:сс.",
+        "ru": "Реальное время от начала каждого хода этого игрока до его завершения самим игроком. Время, пока игрок повержен или наблюдает за боем, не учитывается. Формат м:сс, а начиная с часа — ч:мм:сс.",
+        "hu": "Az e játékos egyes köreinek kezdetétől addig eltelt valós idő, amíg be nem fejezi őket. A harcképtelenül vagy nézőként töltött idő nem számít. Egy óráig perc:másodperc, utána óra:perc:másodperc formátumban jelenik meg.",
+        "pl": "Rzeczywisty czas od rozpoczęcia każdej tury tego gracza do jej zakończenia przez niego. Czas spędzony po powaleniu lub na obserwowaniu nie jest wliczany. Format m:ss, od godziny g:mm:ss.",
+        "vi": "Thời gian thực từ lúc bắt đầu mỗi lượt của người chơi này đến khi họ kết thúc lượt. Không tính lúc gục hoặc quan sát. Hiển thị theo dạng phút:giây, từ một giờ trở lên dùng giờ:phút:giây."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "MpInfo",
+        "MarksTip"
+      ],
+      "sourceLocale": "en",
+      "source": "~: Worked out for a partner without this mod, from what LBOLMP shows of them. —: Not known.",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "~：この MOD を入れていない仲間について、LBOLMP が表示する情報から推定。—：不明。",
+        "ko": "~: 이 모드를 사용하지 않는 동료의 수치를 LBOLMP에 표시되는 정보로 추산함. —: 알 수 없음.",
+        "es": "~: Estimación para un compañero sin este mod a partir de lo que muestra LBOLMP. —: Desconocido.",
+        "fr": "~ : Estimation pour un partenaire sans ce mod, d’après les données affichées par LBOLMP. — : Inconnu.",
+        "de": "~: Für einen Mitspieler ohne diesen Mod anhand der LBOLMP-Anzeige geschätzt. —: Unbekannt.",
+        "uk": "~: Оцінка для напарника без цього мода за даними, які показує LBOLMP. —: Невідомо.",
+        "ru": "~: Оценка для напарника без этого мода по данным, которые показывает LBOLMP. —: Неизвестно.",
+        "hu": "~: A modot nem használó társ becsült adata az LBOLMP kijelzése alapján. —: Ismeretlen.",
+        "pl": "~: Wartość oszacowana dla sojusznika bez tego moda na podstawie danych wyświetlanych przez LBOLMP. —: Nieznana.",
+        "vi": "~: Ước tính cho đồng đội không dùng mod này, dựa trên thông tin LBOLMP hiển thị. —: Không rõ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Origin",
+        "Entry"
+      ],
+      "sourceLocale": "en",
+      "source": "From {Source}",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "出典：{Source}",
+        "ko": "출처: {Source}",
+        "es": "Origen: {Source}",
+        "fr": "Origine : {Source}",
+        "de": "Herkunft: {Source}",
+        "uk": "Джерело: {Source}",
+        "ru": "Источник: {Source}",
+        "hu": "Forrás: {Source}",
+        "pl": "Źródło: {Source}",
+        "vi": "Nguồn: {Source}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "lvalonalicein5hours",
+      "resources": [
+        "UiEn.yaml",
+        "UiZhHans.yaml",
+        "UiZhHant.yaml"
+      ],
+      "path": [
+        "Origin",
+        "Vanilla"
+      ],
+      "sourceLocale": "en",
+      "source": "Vanilla",
+      "sourceResource": "UiEn.yaml",
+      "values": {
+        "ja": "基本ゲーム",
+        "ko": "기본 게임",
+        "es": "Juego base",
+        "fr": "Jeu de base",
+        "de": "Grundspiel",
+        "uk": "Основна гра",
+        "ru": "Базовая игра",
+        "hu": "Alapjáték",
+        "pl": "Gra podstawowa",
+        "vi": "Trò chơi gốc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2558 @@
+{
+  "schema": 1,
+  "workshopId": "3845426968",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchSummerPetal",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Midsummer Flowers' Petal",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "盛夏之花的花瓣",
+        "zh-Hant": "盛夏之花的花瓣",
+        "ja": "真夏の花の花びら",
+        "ko": "한여름의 꽃잎",
+        "es": "Pétalo de flor de verano",
+        "fr": "Pétale de Fleur d'Été",
+        "de": "Hochsommerblumenblatt",
+        "uk": "Пелюстка Літніх Квітів",
+        "ru": "Лепесток летних цветов",
+        "hu": "Nyárközepi Virág Szirma",
+        "pl": "Płatek Letnich Kwiatów",
+        "vi": "Cánh Hoa Giữa Hạ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchSummerPetal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nFor the rest of combat, each |Midsummer Flowers| deals {Value1} more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n本场战斗中，每张|盛夏之花|额外造成 {Value1} 点伤害。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n本場戰鬥中，每張|盛夏之花|額外造成 {Value1} 點傷害。",
+        "ja": "{Damage}ダメージを与える。\nこの戦闘中、各|真夏の花|が与えるダメージが{Value1}増加する。",
+        "ko": "피해를 {Damage} 줍니다.\n이 전투 동안 각 |한여름의 꽃|이 주는 피해가 {Value1} 증가합니다.",
+        "es": "Inflige {Damage} de daño.\nPara el resto del combate, cada |Flor de verano| inflige {Value1} de daño adicional.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nPour le reste du combat, chaque |Fleur d'Été| inflige {Value1} dégât{Value1:plural one='' other='s'} supplémentaire{Value1:plural one='' other='s'}.",
+        "de": "Verursache {Damage} Schaden.\nFür den Rest des Kampfes verursachen alle |Hochsommerblumen| {Value1} zusätzlichen Schaden.",
+        "uk": "Завдає {Damage} шкоди.\nДо кінця битви кожні |Літні Квіти| завдають на {Value1} більше шкоди.",
+        "ru": "Наносит {Damage} урона.\nДо конца боя каждые |Летние цветы| наносят на {Value1} больше урона.",
+        "hu": "{Damage} sebzést okoz.\nA csata hátralévő részében minden |Nyárközepi Virág| {Value1} sebzéssel többet okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nDo końca walki każde |Letnie Kwiaty| zadają o {Value1} więcej obrażeń.",
+        "vi": "Gây {Damage} sát thương.\nTrong phần còn lại của trận đấu, mỗi lá |Hoa Giữa Hạ| gây thêm {Value1} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "XiaoemoBook",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Devil's Codex",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "恶魔典籍",
+        "zh-Hant": "惡魔典籍",
+        "ja": "悪魔の典籍",
+        "ko": "악마의 서적",
+        "es": "Códice del demonio",
+        "fr": "Codex du Diable",
+        "de": "Teuflischer Kodex",
+        "uk": "Демонічний Фоліант",
+        "ru": "Книга демонов",
+        "hu": "Ördög Kódexe",
+        "pl": "Kodeks Diabła",
+        "vi": "Biên Ký Của Ác Quỷ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "XiaoemoBook",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand.\nDraw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "选择一张手牌|放逐|。\n抽 {Value1} 张牌。",
+        "zh-Hant": "選擇一張手牌|放逐|。\n抽 {Value1} 張牌。",
+        "ja": "手札を1枚|廃棄|する。\nカードを{Value1}枚引く。",
+        "ko": "손에서 카드 한 장을 골라 |소멸|시킵니다.\n카드를 {Value1}장 뽑습니다.",
+        "es": "|Exilia| una carta de la mano.\nRoba {Value1} carta{Value1:plural one='' other='s'}.",
+        "fr": "|Exilez| une carte de la main.\nPiochez {Value1} carte{Value1:plural one='' other='s'}.",
+        "de": "Sende 1 Karte von deiner Hand ins |Exil|.\nZiehe {Value1:plural one='% Karte' other='% Karten'}.",
+        "uk": "|Знищує| карту в руці.\nДобираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.",
+        "ru": "|Изгоните| карту из руки.\nВозьмите {Value1:plural one='% карту' few='% карты' many='% карт'}.",
+        "hu": "|Száműz| egy kártyát a kézből.\nHúz {Value1} kártyát.",
+        "pl": "|Wygnaj| kartę z ręki.\nDobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.",
+        "vi": "|Trục Xuất| 1 lá bài trên tay.\nBốc {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "HinaAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wheel of Misfortune",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "厄运之轮",
+        "zh-Hant": "厄運之輪",
+        "ja": "ミスフォーチュンズホイール",
+        "ko": "액운의 수레바퀴",
+        "es": "Rueda de la desgracia",
+        "fr": "Roue de l'Infortune",
+        "de": "Unglücksrad",
+        "uk": "Лиховісне Колесо",
+        "ru": "Колесо невезения",
+        "hu": "Szerencsétlenség Kereke",
+        "pl": "Koło Nieszczęścia",
+        "vi": "Bánh Xe Xui Xẻo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "HinaAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1:plural one='% time' other='% times'}.\nFor each |Misfortune| on the |battlefield|, {SelfName} deals damage an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|战场|上每有一张|厄运|，{SelfName}就额外造成一次伤害。",
+        "zh-Hant": "造成 {Damage} 點傷害 {Value1} 次。\n|戰場|上每有一張|厄運|，{SelfName}就額外造成一次傷害。",
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|フィールド|上の|厄災|1枚につき、{SelfName}のダメージ回数が1回増える。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|전장|에 있는 |액운|마다 {SelfName}가 피해를 주는 횟수가 1번 증가합니다.",
+        "es": "Inflige {Damage} de daño {Value1:plural one='% vez' other='% veces'}.\nPor cada |Desgracia| en el |Campo de batalla|, {SelfName} inflige daño una vez más.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.\nPour chaque |Malheur| sur le |Champ de Bataille|, {SelfName} inflige des dégâts une fois de plus.",
+        "de": "Verursache {Value1} Mal {Damage} Schaden.\nFür jedes |Unglück| auf dem |Schlachtfeld| verursacht {SelfName} einmal zusätzlich Schaden.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.\nЗа кожне |Лихо| на |Полі Битви|, {SelfName} завдає шкоди додатковий раз.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' many='% раз'}.\nЗа каждое |Несчастье| на |Поле боя|, {SelfName} наносит урон ещё один раз.",
+        "hu": "{Damage} sebzést okoz {Value1} alkalommal.\nMinden |Szerencsétlenség| után a |Csatatéren|, {SelfName} még egy alkalommal okoz sebzést.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' few='% razy' many='% razy'}.\nZa każde |Nieszczęście| na |Polu Bitwy|, {SelfName} zadaje obrażenia dodatkowy raz.",
+        "vi": "Gây {Damage} sát thương {Value1} lần.\nVới mỗi |Vận Rủi| trên |Chiến Trường|, {SelfName} gây sát thương thêm một lần nữa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "FangxiangAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Poison Raze",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "剧毒抹消",
+        "zh-Hant": "劇毒抹消",
+        "ja": "ポイズンレイズ",
+        "ko": "포이즌 레이즈",
+        "es": "Toxina devastadora",
+        "fr": "Effacement Toxique",
+        "de": "Giftige Zerstörung",
+        "uk": "Руйнівна Токсичність",
+        "ru": "Токсичная стирка",
+        "hu": "Méreg Rombolás",
+        "pl": "Niszcząca Trucizna",
+        "vi": "Đòn Càn Quét Có Độc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "FangxiangAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| to each enemy.\nApply {Value2} |Poison| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "对所有敌人施加 {Value1} 回合|虚弱|。\n对所有敌人施加 {Value2} 层|中毒|。",
+        "zh-Hant": "對所有敵人施加 {Value1} 回合|虛弱|。\n對所有敵人施加 {Value2} 層|中毒|。",
+        "ja": "敵全体に|脱力|{Value1}を与える。\n敵全体に|毒|{Value2}を与える。",
+        "ko": "모든 적에게 |허약|을 {Value1} 부여합니다.\n모든 적에게 |중독|을 {Value2} 부여합니다.",
+        "es": "Aplica {Value1} de |Débil| a cada enemigo.\nAplica {Value2} de |Veneno| a cada enemigo.",
+        "fr": "Appliquez {Value1} |Faible{Value1:plural one='' other='s'}| à chaque ennemi.\nAppliquez {Value2} |Poison{Value2:plural one='' other='s'}| à chaque ennemi.",
+        "de": "Füge allen Feinden {Value1} |Schwach| zu.\nFüge allen Feinden {Value2} |Gift| zu.",
+        "uk": "Завдає {Value1} |Слабкості| усім ворогам.\nЗавдає {Value2} |Отрути| усім ворогам.",
+        "ru": "Накладывает {Value1} |Слабости| на всех врагов.\nНакладывает {Value2} |Яда| на всех врагов.",
+        "hu": "{Value1} |Gyengeséget| tesz minden ellenfélre.\n{Value2} |Mérget| tesz minden ellenfélre.",
+        "pl": "Nałóż {Value1} |Bezsilności| na wszystkich wrogów.\nNałóż {Value2} |Trucizny| na wszystkich wrogów.",
+        "vi": "Yểm {Value1} |Suy Nhược| lên từng kẻ địch.\nYểm {Value2} |Nhiễm Độc| lên từng kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "SmallPanding",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tiny Hitbox",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "小型判定",
+        "zh-Hant": "小型判定",
+        "ja": "当たり判定・小",
+        "ko": "작은 히트박스",
+        "es": "Hitbox pequeña",
+        "fr": "Petite Hitbox",
+        "de": "Kleine Hitbox",
+        "uk": "Крихітний Гітбокс",
+        "ru": "Маленький хитбокс",
+        "hu": "Kis Támadási Felület",
+        "pl": "Mały Hitbox",
+        "vi": "Hitbox Nhỏ Bé"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "SmallPanding",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\nGain {Value2} |Divine Favor|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n获得 {Value2} 点|神恩|。",
+        "zh-Hant": "獲得 {Value1} 層|閃避|。\n獲得 {Value2} 點|神恩|。",
+        "ja": "|グレイズ|{Value1}を得る。\n|神恩|{Value2}を得る。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n|은총|을 {Value2} 얻습니다.",
+        "es": "Gana {Value1} de |Evasión|.\nGana {Value2} de |Gracia divina|.",
+        "fr": "Gagnez {Value1} |Esquive{Value1:plural one='' other='s'}|.\nGagnez {Value2} |Faveur Divine|.",
+        "de": "Erhalte {Value1} |Ausweichen|.\nErhalte {Value2} |Göttliche Gunst|.",
+        "uk": "Отримуєш {Value1} |Маневру|.\nОтримуєш {Value2} |Благодаті|.",
+        "ru": "Даёт {Value1} |Уворота|.\nДаёт {Value2} |Божественной милости|.",
+        "hu": "{Value1} |Kitérést| ad.\n{Value2} |Isteni Szívességet| ad.",
+        "pl": "Zyskaj {Value1} |Uniku|.\nZyskaj {Value2} |Boskiej Przychylności|.",
+        "vi": "Nhận {Value1} |Né Tránh|.\nNhận {Value2} |Phước Lành|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "Fengmozhen4",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Evil-Sealing Circle",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "封魔阵",
+        "zh-Hant": "封魔陣",
+        "ja": "封魔陣",
+        "ko": "봉마진",
+        "es": "Círculo sella-maldad",
+        "fr": "Sceau Anti-démon",
+        "de": "Kreis der Dämonenversiegelung",
+        "uk": "Коло Запечатування Зла",
+        "ru": "Круг, запечатывающий зло",
+        "hu": "Gonosz-Záró Kör",
+        "pl": "Krąg Pieczętujący Zło",
+        "vi": "Phong Ma Trận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "Fengmozhen4",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value1} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害 {Value1} 次。",
+        "ja": "全ての敵に{Damage}ダメージを{Value1}回与える。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo {Value1} veces.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi {Value1} fois.",
+        "de": "Verursache an allen Feinden {Value1} Mal {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди усім ворогам {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона всем врагам {Value1:plural one='% раз' other='% раза'}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom {Value1:plural one='% raz' other='% razy'}.",
+        "vi": "Gây {Damage} sát thương cho mỗi kẻ địch {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Homing Amulet",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "追踪符",
+        "zh-Hant": "追蹤符",
+        "ja": "ホーミングアミュレット",
+        "ko": "호밍 애뮬릿",
+        "es": "Amuleto teledirigido",
+        "fr": "Amulette à Tête Chercheuse",
+        "de": "Zielsuchendes Amulett",
+        "uk": "Амулет Самонаведення",
+        "ru": "Самонаводящийся талисман",
+        "hu": "Követő Amulett",
+        "pl": "Samonaprowadzający Amulet",
+        "vi": "Bùa Truy Tung"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nIf {PlayerName} has |Temporary Firepower|, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n如果{PlayerName}拥有|暂得火力|，获得{Mana}。",
+        "zh-Hant": "造成 {Damage} 點傷害 {Value1} 次。\n如果{PlayerName}擁有|暫得火力|，獲得{Mana}。",
+        "ja": "{Damage}ダメージを{Value1}回与える。\n{PlayerName}が|臨時火力|を持っている場合、{Mana}を得る。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n{PlayerName}가 |일시 화력|을 가지고 있다면 {Mana}를 얻습니다.",
+        "es": "Inflige {Damage} de daño {Value1} veces.\nSi {PlayerName} tiene |Poder temporal|, gana {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.\nSi {PlayerName} a de la |Puissance Temporaire|, gagnez {Mana}.",
+        "de": "Verursache {Value1} Mal {Damage} Schaden.\nErhalte {Mana}, falls {PlayerName} |temporäre Feuerkraft| hat.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.\nЯкщо {PlayerName} має |Тимчасову Силу|, отримуєш {Mana}.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' many='% раз'}.\nЕсли у {PlayerName} есть |Временная Огневая мощь|, даёт {Mana}.",
+        "hu": "{Damage} sebzést okoz {Value1} alkalommal.\nHa {PlayerName} rendelkezik |Ideiglenes Tűzerővel|, {Mana} manát ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' few='% razy' many='% razy'}.\nJeżeli {PlayerName} ma |Tymczasową Moc|, zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương {Value1} lần.\nNếu {PlayerName} có |Hỏa Lực Tạm Thời|, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "CirnoDraw",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy Intellect",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "妖精智慧",
+        "zh-Hant": "妖精智慧",
+        "ja": "知性なる妖精",
+        "ko": "요정의 지혜",
+        "es": "Intelecto de hada",
+        "fr": "Sagesse Féerique",
+        "de": "Feenintellekt",
+        "uk": "Мудра Фея",
+        "ru": "Интеллект феи",
+        "hu": "Tündér Ész",
+        "pl": "Wróżkowy Intelekt",
+        "vi": "Trí Tuệ Tiên Nữ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "CirnoDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "抽 {Value1} 张牌。",
+        "zh-Hant": "抽 {Value1} 張牌。",
+        "ja": "カードを{Value1}枚引く。",
+        "ko": "카드를 {Value1}장 뽑습니다.",
+        "es": "Roba {Value1} carta{Value1:plural one='' other='s'}.",
+        "fr": "Piochez {Value1} carte{Value1:plural one='' other='s'}.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.",
+        "hu": "Húz {Value1} kártyát.",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.",
+        "vi": "Bốc {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "CirnoDraw",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nAdd {Value2} |Midsummer Flowers| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "抽 {Value1} 张牌。\n将 {Value2} 张|盛夏之花|加入手中。",
+        "zh-Hant": "抽 {Value1} 張牌。\n將 {Value2} 張|盛夏之花|加入手中。",
+        "ja": "カードを{Value1}枚引く。\n|真夏の花|を{Value2}枚手札に加える。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|한여름의 꽃|을 {Value2}장 얻습니다.",
+        "es": "Roba {Value1} carta{Value1:plural one='' other='s'}.\nAgrega {Value2} |Flor{Value2:plural one='' other='es'} de verano| a la mano.",
+        "fr": "Piochez {Value1} carte{Value1:plural one='' other='s'}.\nAjoutez {Value2} |Fleur{Value2:plural one='' other='s'} d'Été| à la main.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.\nFüge {Value2} |Hochsommerblumen| deiner Hand hinzu.",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\nДодає {Value2} |Літні Квіти| в руку.",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' many='% карт'}.\nДобавляет {Value2} |Летние цветы| в руку.",
+        "hu": "Húz {Value1} kártyát.\nKézbe tesz {Value2} |Nyárközepi Virágot|.",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nDodaj {Value2} |Letnie Kwiaty| do ręki.",
+        "vi": "Bốc {Value1} lá.\nThêm {Value2} lá |Hoa Giữa Hạ| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "FairyTree",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy's Abode",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "妖精之家",
+        "zh-Hant": "妖精之家",
+        "ja": "妖精の家",
+        "ko": "요정의 집",
+        "es": "Hogar de las hadas",
+        "fr": "Maison de Fées",
+        "de": "Residenz der Feen",
+        "uk": "Господа Фей",
+        "ru": "Обитель фей",
+        "hu": "Tündérlak",
+        "pl": "Siedziba Wróżek",
+        "vi": "Nhà Của Tiên Nữ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "FairyTree",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Teammate|'s |a:Active Skill| or |u:Ultimate Skill| is activated, gain {Value1} |Block|.\nAt the end of {PlayerName}'s turn, gain {Value1} |Block| for each summoned |Teammate| in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "使用|同伴|的|a:主动技能|或|u:终结技|时，获得 {Value1} 点|格挡|。\n{PlayerName}的回合结束时，手中每有一张已召唤的|同伴|牌，获得 {Value1} 点|格挡|。",
+        "zh-Hant": "使用|同伴|的|a:主動技能|或|u:終結技|時，獲得 {Value1} 點|格擋|。\n{PlayerName}的回合結束時，手中每有一張已召喚的|同伴|牌，獲得 {Value1} 點|格擋|。",
+        "ja": "|パートナー|の|a:起動能力|か|u:奥義|を使用する度、{Value1}|ブロック|を得る。\n{PlayerName}のターン終了時、手札にある召喚済みの|パートナー|1枚につき{Value1}|ブロック|を得る。",
+        "ko": "|동료|의 |a:액티브 능력| 혹은 |u:궁극기| 사용 시 |방어|를 {Value1} 얻습니다.\n{PlayerName}의 턴 종료 시 손에 있는 소환된 |동료| 카드 한 장마다 |방어|를 {Value1} 얻습니다.",
+        "es": "Siempre que se active la |a:Habilidad activa| o la |u:Habilidad definitiva| de una |Aliada|, gana {Value1} de |Bloqueo|.\nAl final del turno de {PlayerName}, gana {Value1} de |Bloqueo| por cada |Aliada| convocada en la mano.",
+        "fr": "Chaque fois que la |a:compétence active| ou |u:ultime| d'une |alliée| est activé, gagnez {Value1} |Bouclier{Value1:plural one='' other='s'}|.\nLorsque {PlayerName} finit son tour, gagnez {Value1} |Bouclier{Value1:plural one='' other='s'}| pour chaque carte |alliée| invoquée en main.",
+        "de": "Jedes Mal, wenn die |a:aktive Fähigkeit| oder |u:ultimative Fähigkeit| eines |Partners| aktiviert wird, erhalte {Value1} |Block|.\nErhalte am Ende des Zuges von {PlayerName} {Value1} |Block| für jeden beschworenen |Partner| auf deiner Hand.",
+        "uk": "Щоразу при активації |a:Активного Вміння| чи |u:Ультимативного Вміння| |Напарника|, отримуєш {Value1} |Блоку|.\nНаприкінці ходу {PlayerName}, отримуєш {Value1} |Блоку| за кожного призваного |Напарника| у руці.",
+        "ru": "Когда активируется |a:Активное умение| или |u:Ультимативное умение| |Товарища|, даёт {Value1} |Защиты|.\nВ конце хода {PlayerName} даёт {Value1} |Защиты| за каждого призванного |Товарища| в руке.",
+        "hu": "Mikor egy |Csapattárs| |a:Aktív Készsége| vagy |u:Végső Készsége| kijátszódik, {Value1} |Blokkolást| ad.\n{PlayerName} fordulója végén, {Value1} |Blokkolást| ad minden megidézett |Csapattársért| a kézben.",
+        "pl": "Gdy zostanie aktywowana |a:Zdolność Czynna| lub |u:Ultimate| |Wspólnika|, zyskaj {Value1} |Bloku|.\nNa końcu tury {PlayerName} zyskaj {Value1} |Bloku| za każdego przywołanego |Wspólnika| w ręce.",
+        "vi": "Mỗi khi kích hoạt |a:Kỹ Năng Chủ Động| hoặc |u:Tuyệt Kỹ| của một lá |Đồng Đội|, nhận {Value1} |Khiên|.\nKhi {PlayerName} kết thúc lượt, nhận {Value1} |Khiên| cho mỗi lá |Đồng Đội| đã triệu hồi trên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MixAndShake",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Firework Potion",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "花火药水",
+        "zh-Hant": "花火魔藥",
+        "ja": "花火の調合",
+        "ko": "불꽃놀이 물약",
+        "es": "Poción de fuegos artificiales",
+        "fr": "Potion de Feu d'Artifice",
+        "de": "Feuerwerkstrank",
+        "uk": "Зілля Феєрверків",
+        "ru": "Зелье-фейерверк",
+        "hu": "Tüzijáték Főzet",
+        "pl": "Mikstura Fajerwerków",
+        "vi": "Lọ Thuốc Pháo Hoa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MixAndShake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n{SelfName} deals {Value1} more damage for each |Unstable Potion| on the |battlefield|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|战场|上每有一张|不稳定魔药|，{SelfName}额外造成 {Value1} 点伤害。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n|戰場|上每有一張|不穩定魔藥|，{SelfName}額外造成 {Value1} 點傷害。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n|フィールド|上の|ポーション|1枚につき、{SelfName}のダメージが{Value1}増加する。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|전장|에 있는 |불안정한 물약|마다 {SelfName}의 피해가 {Value1} 증가합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\n{SelfName} inflige {Value1} de daño adicional por cada |Poción inestable| en el |Campo de batalla|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\n{SelfName} inflige {Value1} dégât{Value1:plural one='' other='s'} supplémentaire{Value1:plural one='' other='s'} pour chaque |Potion Instable| sur le |Champ de Bataille|.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\n{SelfName} verursacht für jeden |Instabilen Trank| auf dem |Schlachtfeld| {Value1} zusätzlichen Schaden.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\n{SelfName} завдає на {Value1} більше шкоди за кожну |Нестабільну Мікстуру| на |Полі Битви|.",
+        "ru": "Наносит {Damage} урона всем врагам.\n{SelfName} наносит на {Value1} больше урона за каждое |Нестабильное зелье| на |Поле боя|.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n{SelfName} {Value1} sebzéssel többet okoz minden |Instabil Főzet| után a |Csatatéren|.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\n{SelfName} zadaje o {Value1} więcej obrażeń za każdą |Niestabilną Miksturę| na |Polu Bitwy|.",
+        "vi": "Gây {Damage} sát thương lên từng kẻ địch.\n{SelfName} gây thêm {Value1} sát thương với mỗi |Lọ Thuốc Bất Ổn| trên |Chiến Trường|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "SummerIce",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Summer Ice",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "夏日冰沙",
+        "zh-Hant": "夏日冰沙",
+        "ja": "かき氷",
+        "ko": "여름날의 빙수",
+        "es": "Granizado de verano",
+        "fr": "Smoothie d'Été",
+        "de": "Sommer-Smoothie",
+        "uk": "Морозиво Влітку",
+        "ru": "Летний лёд",
+        "hu": "Nyári Jég",
+        "pl": "Letni Lód",
+        "vi": "Đá Bào Ngày Hè"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "SummerIce",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\nAdd {Value1} |Midsummer Flowers| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "获得{Mana}。\n将 {Value1} 张|盛夏之花|加入手中。",
+        "zh-Hant": "獲得{Mana}。\n將 {Value1} 張|盛夏之花|加入手中。",
+        "ja": "{Mana}を得る。\n|真夏の花|を{Value1}枚手札に加える。",
+        "ko": "{Mana}를 얻습니다.\n|한여름의 꽃|을 {Value1}장 얻습니다.",
+        "es": "Gana {Mana}.\nAgrega {Value1} |Flor{Value1:plural one='' other='es'} de verano| a la mano.",
+        "fr": "Gagnez {Mana}.\nAjoutez {Value1} |Fleur{Value1:plural one='' other='s'} d'Été| à la main.",
+        "de": "Erhalte {Mana}.\nFüge {Value1} |Hochsommerblumen| deiner Hand hinzu.",
+        "uk": "Отримуєш {Mana}.\nДодає {Value1} |Літні Квіти| в руку.",
+        "ru": "Даёт {Mana}.\nДобавляет {Value1} |Летние цветы| в руку.",
+        "hu": "{Mana} manát ad.\nKézbe tesz {Value1} |Nyárközepi Virágot|.",
+        "pl": "Zyskaj {Mana}.\nDodaj {Value1} |Letnie Kwiaty| do ręki.",
+        "vi": "Nhận {Mana}.\nThêm {Value1} lá |Hoa Giữa Hạ| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "GlacialSpike",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tiny Glacier",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "小小冰川",
+        "zh-Hant": "小小冰川",
+        "ja": "タイニーグレイシャー",
+        "ko": "작디작은 빙하",
+        "es": "Pequeño glaciar",
+        "fr": "Rose de Glace",
+        "de": "Kleiner Gletscher",
+        "uk": "Маленький Льодовик",
+        "ru": "Маленький ледник",
+        "hu": "Apró Gleccser",
+        "pl": "Mały Lodowiec",
+        "vi": "Sông Băng Nho Nhỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "GlacialSpike",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply |Cold| on hit.\nGain {Value1} |Frost Armor|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n命中时施加|寒冷|。\n获得 {Value1} 层|寒冰甲|。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n命中時施加|寒冷|。\n獲得 {Value1} 層|寒冰甲|。",
+        "ja": "{Damage}ダメージを与える。\n命中時、|冷気|を与える。\n|フロストアーマー|{Value1}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n명중 시 |빙결|을 가합니다.\n|얼음 갑옷|을 {Value1} 얻습니다.",
+        "es": "Inflige {Damage} de daño.\nAplica |Frío| al golpear.\nGana {Value1} |Armaduras de escarcha|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nAppliquez |Froid| en cas de coup.\nGagnez {Value1} |Armure de Glace|.",
+        "de": "Verursache {Damage} Schaden.\nFüge bei Treffer |Kälte| zu.\nErhalte {Value1} |Eisrüstung|.",
+        "uk": "Завдає {Damage} шкоди.\nПри потраплянні, завдає |Холод|.\nОтримуєш {Value1} |Крижаної Броні|.",
+        "ru": "Наносит {Damage} урона.\nПри попадании накладывает |Холод|.\nДаёт {Value1} |Ледяной брони|.",
+        "hu": "{Damage} sebzést okoz.\n|Hideget| tesz a célpontra találatkor.\n{Value1} |Fagypáncélt| ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż |Chłód| przy trafieniu.\nZyskaj {Value1} |Zbroi z Lodu|.",
+        "vi": "Gây {Damage} sát thương.\nYểm |Lạnh Giá| khi đánh trúng.\nNhận {Value1} |Giáp Băng|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "DoubleMana",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy's Wake Up",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "妖精的起床",
+        "zh-Hant": "妖精的起床",
+        "ja": "妖精の目覚め",
+        "ko": "요정의 기상",
+        "es": "Despertar del hada",
+        "fr": "Réveil de la Fée",
+        "de": "Erwachen der Feen",
+        "uk": "Пробудження Феї",
+        "ru": "Пробуждение феи",
+        "hu": "Tündéri Ébresztő",
+        "pl": "Obudzenie Wróżki",
+        "vi": "Tiên Nữ Rời Giường"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "DoubleMana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Midsummer Flowers| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "将 {Value1} 张|盛夏之花|加入手中。",
+        "zh-Hant": "將 {Value1} 張|盛夏之花|加入手中。",
+        "ja": "|真夏の花|を{Value1}枚手札に加える。",
+        "ko": "|한여름의 꽃|을 {Value1}장 얻습니다.",
+        "es": "Agrega {Value1} |Flor{Value1:plural one='' other='es'} de verano| a la mano.",
+        "fr": "Ajoutez {Value1} |Fleur{Value1:plural one='' other='s'} d'Été| à la main.",
+        "de": "Füge {Value1} |Hochsommerblumen| deiner Hand hinzu.",
+        "uk": "Додає {Value1} |Літні Квіти| в руку.",
+        "ru": "Добавляет {Value1} |Летние Цветы| в руку.",
+        "hu": "Kézbe tesz {Value1} |Nyárközepi Virágot|.",
+        "pl": "Dodaj {Value1} |Letnie Kwiaty| do ręki.",
+        "vi": "Thêm {Value1} lá |Hoa Giữa Hạ| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "DoubleMana",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Midsummer Flowers+| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "将 {Value1} 张|盛夏之花+|加入手中。",
+        "zh-Hant": "將 {Value1} 張|盛夏之花+|加入手中。",
+        "ja": "|真夏の花+|を{Value1}枚手札に加える。",
+        "ko": "|한여름의 꽃+|을 {Value1}장 얻습니다.",
+        "es": "Agrega {Value1} |Flor{Value1:plural one='' other='es'} de verano+| a la mano.",
+        "fr": "Ajoutez {Value1} |Fleur{Value1:plural one='' other='s'} d'Été+| à la main.",
+        "de": "Füge {Value1} |Hochsommerblumen+| deiner Hand hinzu.",
+        "uk": "Додає {Value1} |Літні Квіти+| в руку.",
+        "ru": "Добавляет {Value1} |Летние цветы+| в руку.",
+        "hu": "Kézbe tesz {Value1} |Nyárközepi Virág+| kártyát.",
+        "pl": "Dodaj {Value1} |Letnie Kwiaty+| do ręki.",
+        "vi": "Thêm {Value1} lá |Hoa Giữa Hạ+| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "Tether",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bonds",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "羁绊",
+        "zh-Hant": "羈絆",
+        "ja": "絆",
+        "ko": "에워싸기",
+        "es": "Lazos",
+        "fr": "Liens",
+        "de": "Bindung",
+        "uk": "Єднання",
+        "ru": "Узы дружбы",
+        "hu": "Kötelékek",
+        "pl": "Więzi",
+        "vi": "Kết Nối"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "Tether",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nActivate the |f:Passive Skill| of each summoned |Teammate| in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n手中所有已召唤的|同伴|牌，触发|f:被动技能|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n手中所有已召喚的|同伴|牌，觸發|f:被動技能|。",
+        "ja": "{Block}|ブロック|を得る。\n手札にある召喚済みの|パートナー|の|f:自動能力|を発動する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손에 있는 소환된 모든 |동료| 카드의 |f:패시브 능력|을 발동합니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nTodas las |Aliadas| convocadas en la mano activan su |f:Habilidad pasiva|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nToutes les cartes |alliées| invoquées en main déclenchent leur |f:compétence passive|.",
+        "de": "Erhalte {Block} |Block|.\nAktiviere die |f:passive Fähigkeit| aller beschworenen |Partner| auf deiner Hand.",
+        "uk": "Отримуєш {Block} |Блоку|.\nАктивує |f:Пасивні Вміння| усіх призваних |Напарників| у руці.",
+        "ru": "Даёт {Block} |Защиты|.\nАктивирует |f:Пассивное умение| каждого призванного |Товарища| в руке.",
+        "hu": "{Block} |Blokkolást| ad.\nMinden megidézett |Csapattárs| |f:Passzív Készsége| kijátszódik a kézben.",
+        "pl": "Zyskaj {Block} |Bloku|.\nZaktywuj |f:Bierną Zdolność| wszystkich przywołanych |Wspólników| w ręce.",
+        "vi": "Nhận {Block} |Khiên|.\nKích hoạt |f:Kỹ Năng Bị Động| của mỗi lá |Đồng Đội| đã triệu hồi trên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "LilyFriend",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lily White, Herald of Spring",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "春日降临莉莉白",
+        "zh-Hant": "春日降臨莉莉白",
+        "ja": "春告精、リリーホワイト",
+        "ko": "봄의 강림, 릴리 화이트",
+        "es": "Lily White, Heraldo de la Primavera",
+        "fr": "Lily, Annonciatrice de Printemps",
+        "de": "Lily White, Vorbote des Frühlings",
+        "uk": "Лілі Уайт, Провісниця Весни",
+        "ru": "Лили Уайт, предвестница весны",
+        "hu": "Lily White, Tavasz Hírnöke",
+        "pl": "Lily White, Herold Wiosny",
+        "vi": "Lily White, Sứ Giả Mùa Xuân"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "LilyFriend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Deal {Damage} attack damage to a random enemy {Value1} times.\n{FriendP}Gain {TurnMana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendS}随机对敌人造成 {Damage} 点攻击伤害 {Value1} 次。\n{FriendP}获得{TurnMana}。",
+        "zh-Hant": "{FriendS}隨機對敵人造成 {Damage} 點攻擊傷害 {Value1} 次。\n{FriendP}獲得{TurnMana}。",
+        "ja": "{FriendS}ランダムな敵に{Damage}攻撃ダメージを{Value1}回与える。\n{FriendP}{TurnMana}を得る。",
+        "ko": "{FriendS}무작위 적에게 피해를 {Damage}씩 {Value1}번 줍니다.\n{FriendP}{TurnMana}를 얻습니다.",
+        "es": "{FriendS}Inflige {Damage} de daño a un enemigo aleatorio {Value1} veces.\n{FriendP}Gana {TurnMana}.",
+        "fr": "{FriendS}Infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire {Value1} fois.\n{FriendP}Gagnez {TurnMana}.",
+        "de": "{FriendS}Verursache an einem zufälligen Feind {Value1} Mal {Damage} Angriffsschaden.\n{FriendP}Erhalte {TurnMana}.",
+        "uk": "{FriendS}Завдає {Damage} шкоди випадковому ворогу {Value1:plural one='% раз' few='% рази' many='% разів'}.\n{FriendP}Дає {TurnMana}.",
+        "ru": "{FriendS}Наносит {Damage} урона от атак случайному врагу {Value1:plural one='% раз' other='% раза'}.\n{FriendP}Даёт {TurnMana}.",
+        "hu": "{FriendS}{Damage} támadási sebést okoz egy véletlen ellenfélnek {Value1} alkalommal.\n{FriendP}{TurnMana} manát ad.",
+        "pl": "{FriendS}Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi {Value1:plural one='% raz' other='% razy'}.\n{FriendP}Zyskaj {TurnMana}.",
+        "vi": "{FriendS}Tấn công gây {Damage} sát thương ngẫu nhiên {Value1} lần lên kẻ địch.\n{FriendP}Nhận {TurnMana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "LilyFriend",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Gain {ActiveMana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendA}获得{ActiveMana}。",
+        "zh-Hant": "{FriendA}獲得{ActiveMana}。",
+        "ja": "{FriendA}{ActiveMana}を得る。",
+        "ko": "{FriendA}{ActiveMana}를 얻습니다.",
+        "es": "{FriendA}Gana {ActiveMana}.",
+        "fr": "{FriendA}Gagnez {ActiveMana}.",
+        "de": "{FriendA}Erhalte {ActiveMana}.",
+        "uk": "{FriendA}Отримуєш {ActiveMana}.",
+        "ru": "{FriendA}Даёт {ActiveMana}.",
+        "hu": "{FriendA}{ActiveMana} manát ad.",
+        "pl": "{FriendA}Zyskaj {ActiveMana}.",
+        "vi": "{FriendA}Nhận {ActiveMana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "LilyFriend",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Immediately deal damage {Value2} times. Gain {Value2} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendU}立刻造成 {Value2} 次伤害。获得 {Value2} 点|灵力|。",
+        "zh-Hant": "{FriendU}立刻造成 {Value2} 次傷害。獲得 {Value2} 點|靈力|。",
+        "ja": "{FriendU}直ちにダメージを{Value2}回与える。|霊力|{Value2}を得る。",
+        "ko": "{FriendU}즉시 피해를 {Value2}번 줍니다. |영력|을 {Value2} 얻습니다.",
+        "es": "{FriendU}Inflige daño inmediatamente {Value2} veces. Gana {Value2} de |Espíritu|.",
+        "fr": "{FriendU}Infligez ses dégâts {Value2} fois. Gagnez {Value2} |Esprit{Value2:plural one='' other='s'}|.",
+        "de": "{FriendU}Verursache {Value2} Mal den Schaden sofort. Erhalte {Value2} |Geist|.",
+        "uk": "{FriendU}Негайно завдає шкоди {Value2:plural one='% раз' few='% рази' many='% разів'}. Отримуєш {Value2} |Духу|.",
+        "ru": "{FriendU}Немедленно наносит урон {Value2:plural one='% раз' few='% раза' many='% раз'}. Даёт {Value2} |Духовности|.",
+        "hu": "{FriendU}Azonnal sebzést okoz {Value2} alkalommal. {Value2} |Lelket| ad.",
+        "pl": "{FriendU}Natychmiast zadaj obrażenia {Value2} razy. Zyskaj {Value2} |Uduchowienia|.",
+        "vi": "{FriendU}Gây sát thương ngay lập tức {Value2} lần. Nhận {Value2} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "StarFriend",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Star, Showering Starlight",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "倾泻的星光斯塔",
+        "zh-Hant": "傾瀉的星光斯塔",
+        "ja": "降り注ぐ星の光、スター",
+        "ko": "쏟아지는 별빛, 스타",
+        "es": "Star, Lluvia de Luz Estelar",
+        "fr": "Star, Pluie d'Étoiles Filantes",
+        "de": "Star, Funkelndes Sternenlicht",
+        "uk": "Стар, Проміння Зоряного Світла",
+        "ru": "Стар, душ звёздного света",
+        "hu": "Star, Zuhanó Csillagfény",
+        "pl": "Star, Spływające Światło Gwiazd",
+        "vi": "Star, Ánh Sao Trút Xuống"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "StarFriend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Deal {Damage} attack damage to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendP}对所有敌人造成 {Damage} 点攻击伤害。",
+        "zh-Hant": "{FriendP}對所有敵人造成 {Damage} 點攻擊傷害。",
+        "ja": "{FriendP}敵全体に{Damage}攻撃ダメージを与える。",
+        "ko": "{FriendP}모든 적에게 공격 피해를 {Damage} 줍니다.",
+        "es": "{FriendP}Inflige {Damage} de daño a cada enemigo.",
+        "fr": "{FriendP}Infligez {Damage} dégât{Damage:plural one='' other='s'} à tous les ennemis.",
+        "de": "{FriendP}Verursache an allen Feinden {Damage} Angriffsschaden.",
+        "uk": "{FriendP}Завдає {Damage} шкоди усім ворогам.",
+        "ru": "{FriendP} Наносит {Damage} урона от атак всем врагам.",
+        "hu": "{FriendP}{Damage} támadási sebzést okoz minden ellenfélnek.",
+        "pl": "{FriendP}Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.",
+        "vi": "{FriendP}Tấn công gây {Damage} sát thương cho mỗi kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "StarFriend",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Immediately deal damage {Value1} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendA}立刻造成 {Value1} 次伤害。",
+        "zh-Hant": "{FriendA}立刻造成 {Value1} 次傷害。",
+        "ja": "{FriendA}直ちにダメージを{Value1}回与える。",
+        "ko": "{FriendA}즉시 피해를 {Value1}번 줍니다.",
+        "es": "{FriendA}Inflige daño inmediatamente a cada enemigo {Value1} veces.",
+        "fr": "{FriendA}Infligez ses dégâts {Value1} fois.",
+        "de": "{FriendA}Verursache {Value1} Mal den Schaden sofort.",
+        "uk": "{FriendA}Миттєво завдає шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "{FriendA}Сразу наносит урон {Value1} {Value1:plural one='раз' other='раза'}.",
+        "hu": "{FriendA}Azonnal sebzést okoz {Value1} alkalommal.",
+        "pl": "{FriendA}Natychmiast zadaj obrażenia {Value1} razy.",
+        "vi": "{FriendA}Tấn công ngay lập tức {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "StarFriend",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Whenever any |Teammate| deals damage, apply {Light} |Lock On|. \nImmediately deal damage {Value2} time{Value2:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendU}任意|同伴|造成伤害时，施加 {Light} 层|锁定|。 \n立刻造成 {Value2} 次伤害。",
+        "zh-Hant": "{FriendU}任意|同伴|造成傷害時，施加 {Light} 層|鎖定|。 \n立刻造成 {Value2} 次傷害。",
+        "ja": "{FriendU}|パートナー|がダメージを与える度、|ロックオン|{Light}を与える。 \n直ちにダメージを{Value2}回与える。",
+        "ko": "{FriendU}어느 |동료|든 피해를 줄 시 |록온|을 {Light} 부여합니다. \n즉시 피해를 {Value2}번 줍니다.",
+        "es": "{FriendU}Siempre que cualquier |Aliada| inflige daño, aplica {Light} de |Marcado|. \nInflige daño inmediatamente {Value2} vez{Value2:plural one='' other='es'}.",
+        "fr": "{FriendU}Chaque fois qu'une |alliée| inflige des dégâts, appliquez {Light} |Verrouillé|. \nInfligez immédiatement ses dégâts {Value2} fois.",
+        "de": "{FriendU}Jedes Mal, wenn ein |Partner| Schaden verursacht, füge {Light} |Anvisieren| zu. \nVerursache sofort {Value2} Mal Schaden.",
+        "uk": "{FriendU}Щоразу, коли будь-який |Напарник| завдає шкоди, накладає {Light} |Цілі|. \nНегайно завдає шкоди {Value2:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "{FriendU}Когда любой |Товарищ| наносит урон, накладывает {Light} |Захвата|. \nНемедленно наносит урон {Value2:plural one='% раз' few='% раза' many='% раз'}.",
+        "hu": "{FriendU}Mikor bármely |Csapattárs| sebzést okoz, {Light} |Rögzítést| tesz a célpontra. \nAzonnal sebzést okoz {Value2} alkalommal.",
+        "pl": "{FriendU}Gdy dowolny |Wspólnik| zadaje obrażenia, nałóż {Light} |Namiaru|. \nNatychmiast zadaj obrażenia {Value2:plural one='% raz' few='% razy' many='% razy'}.",
+        "vi": "{FriendU}Mỗi khi bất kỳ |Đồng Đội| nào gây sát thương, yểm {Light} |Bị Nhắm Tới|. \nGây sát thương ngay lập tức {Value2} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MeilingFriend",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Meiling, Neglectful Gatekeeper",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "玩忽职守红美铃",
+        "zh-Hant": "玩忽職守紅美鈴",
+        "ja": "サボリ門番、美鈴",
+        "ko": "근무태만자, 홍 메이링",
+        "es": "Meiling, Guardiana Negligente",
+        "fr": "Meiling, Gardienne Négligente",
+        "de": "Meiling, Nachlässige Torwächterin",
+        "uk": "Мейлінґ, Недбала Охоронниця",
+        "ru": "Мэйлин, небрежная привратница",
+        "hu": "Meiling, Hanyag Kapuőr",
+        "pl": "Meiling, Niedbała Strażniczka",
+        "vi": "Meiling, Người Bỏ Bê Gác Cổng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MeilingFriend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Gain {Graze} |Graze|.\n{FriendP}Add a |Throwing Knife| to the hand. Whenever {PlayerName} receives damage from an enemy's whole attack, it triggers for an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendS}获得 {Graze} 层|闪避|。\n{FriendP}将一张|飞刀|加入手中。当{PlayerName}受到一整轮攻击时额外触发一次。",
+        "zh-Hant": "{FriendS}獲得 {Graze} 層|閃避|。\n{FriendP}將一張|飛刀|加入手中。當{PlayerName}受到一整輪攻擊時額外觸發一次。",
+        "ja": "{FriendS}|グレイズ|{Graze}を得る。\n{FriendP}|投げナイフ|を1枚手札に加える。{PlayerName}が攻撃を受ける度、一度の攻撃行動につき1回この能力を再度発動する。",
+        "ko": "{FriendS}|그레이즈|를 {Graze} 얻습니다.\n{FriendP}|단검|을 한 장 얻습니다. {PlayerName}가 공격을 받을 시 효과가 한 번 더 발동됩니다.",
+        "es": "{FriendS}Gana {Graze} de |Evasión|.\n{FriendP}Agrega un |Cuchillo arrojadizo| a la mano. Cada vez que {PlayerName} recibe daño de un ataque completo de un enemigo, se activa una vez más.",
+        "fr": "{FriendS}Gagnez {Graze} |Esquive{Graze:plural one='' other='s'}|.\n{FriendP}Ajoutez un |Couteau de lancer| à la main. Se déclenche une fois supplémentaire par ennemi qui attaque {PlayerName}.",
+        "de": "{FriendS}Erhalte {Graze} |Ausweichen|.\n{FriendP}Füge |Wurfmesser| deiner Hand hinzu. Jedes Mal, wenn {PlayerName} den gesamten Schaden eines Angriffs erleidet, wiederhole diesen Effekt.",
+        "uk": "{FriendS}Отримуєш {Graze} |Маневру|.\n{FriendP}Додає |Метальний Ніж| в руку. Активується додатково щоразу, як {PlayerName} отримуватиме шкоду від цілої ворожої атаки.",
+        "ru": "{FriendS}Даёт {Graze} |Уворота|.\n{FriendP}Добавляет |Метательный нож| в руку. Каждый раз, когда {PlayerName} получает урон от целой атаки врага, срабатывает ещё один раз.",
+        "hu": "{FriendS}{Graze} |Kitérést| ad.\n{FriendP}Kézbe tesz egy |Dobókést|. Mikor {PlayerName} sebződik egy ellenfél teljes támadásától, még egyszer hat.",
+        "pl": "{FriendS}Zyskaj {Graze} |Uniku|.\n{FriendP}Dodaj |Sztylet do Rzucania| do ręki. Za każdym razem, gdy {PlayerName} otrzymuje obrażenia z całego ataku wroga, aktywuje się to dodatkowy raz.",
+        "vi": "{FriendS}Nhận {Graze} |Né Tránh|.\n{FriendP}Thêm 1 lá |Phóng Dao| lên tay. Mỗi khi {PlayerName} nhận sát thương từ toàn bộ đòn tấn công của kẻ địch, kích hoạt hiệu ứng trên thêm một lần nữa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MeilingFriend",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Gain {Mana} and {Value2} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{FriendU}获得{Mana}和 {Value2} 点|火力|。",
+        "zh-Hant": "{FriendU}獲得{Mana}和 {Value2} 點|火力|。",
+        "ja": "{FriendU}{Mana}と|火力|{Value2}を得る。",
+        "ko": "{FriendU}{Mana}와 |화력|을 {Value2} 얻습니다.",
+        "es": "{FriendU}Gana {Mana} y {Value2} de |Poder|.",
+        "fr": "{FriendU}Gagnez {Mana} et {Value2} |Puissance{Value2:plural one='' other='s'}|.",
+        "de": "{FriendU}Erhalte {Mana} und {Value2} |Feuerkraft|.",
+        "uk": "{FriendU}Отримуєш {Mana} та {Value2} |Сили|.",
+        "ru": "{FriendU}Даёт {Mana} и {Value2} |Огневой мощи|.",
+        "hu": "{FriendU}{Mana} manát és {Value2} |Tűzerőt| ad.",
+        "pl": "{FriendU}Zyskaj {Mana} i {Value2} |Mocy|.",
+        "vi": "{FriendU}Nhận {Mana} và {Value2} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PassionDraw",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lovesickness",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "相思之情",
+        "zh-Hant": "相思之情",
+        "ja": "両思いの恋煩い",
+        "ko": "상사병",
+        "es": "Enfermedad del amor",
+        "fr": "Mal d'Amour",
+        "de": "Liebeskummer",
+        "uk": "Любовна Туга",
+        "ru": "Любовная тоска",
+        "hu": "Epekedés",
+        "pl": "Miłosna Rozłąka",
+        "vi": "Tương Tư"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PassionDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, perform a |Follow-Up Attack|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "{PlayerName}的回合结束时，进行一次|追加攻击|。",
+        "zh-Hant": "{PlayerName}的回合結束時，進行一次|追加攻擊|。",
+        "ja": "{PlayerName}のターン終了時、|追加攻撃|を行う。",
+        "ko": "{PlayerName}의 턴 종료 시 |추가 공격|이 뒤따릅니다.",
+        "es": "Al final del turno de {PlayerName}, realiza un |Ataque continuo|.",
+        "fr": "Lorsque {PlayerName} finit son tour, effectuez une |Attaque Consécutive|.",
+        "de": "Führe am Ende des Zuges von {PlayerName} einen |Folgeangriff| aus.",
+        "uk": "Наприкінці ходу {PlayerName}, виконує |Додаткову Атаку|.",
+        "ru": "В конце хода {PlayerName} разыграйте |Атаку-продолжение|.",
+        "hu": "{PlayerName} fordulója végén, elvégez egy |Rákövető Támadást|.",
+        "pl": "Na końcu tury {PlayerName} wykonaj |Atak Kartą Reakcji|.",
+        "vi": "Khi {PlayerName} kết thúc lượt, thực hiện một lần |Đánh Liên Tiếp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PeaceEndTurn",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Moment of Respite",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "片刻安宁",
+        "zh-Hant": "片刻安寧",
+        "ja": "一時の平穏",
+        "ko": "한 때의 안정",
+        "es": "Momento de descanso",
+        "fr": "Moment de Répit",
+        "de": "Moment der Erholung",
+        "uk": "Мить Перепочинку",
+        "ru": "Момент передышки",
+        "hu": "Pillanatnyi Nyugalom",
+        "pl": "Chwila Wytchnienia",
+        "vi": "Khoảnh Khắc Bình Yên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PeaceEndTurn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enter |Serenity|.\nExit the current |Mental State|.\nEnter |Serenity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "进入|平静|。\n离开当前的|心境|。\n进入|平静|。",
+        "zh-Hant": "進入|平靜|。\n離開當前的|心境|。\n進入|平靜|。",
+        "ja": "|平静|に入る。\n現在の|心境|を解除する。\n|平静|に入る。",
+        "ko": "|평온|에 들어섭니다.\n현재 |마음가짐|에서 벗어납니다.\n|평온|에 들어섭니다.",
+        "es": "Entra en el estado |Serenidad|.\nSale del |Estado mental| actual.\nEntra en el estado |Serenidad|.",
+        "fr": "Entrez en état |Calme|.\nQuittez l'|État Mental| actuel.\nEntrez en état |Calme|.",
+        "de": "Betrete |Gelassenheit|.\nVerlasse deinen |mentalen Zustand|.\nBetrete |Gelassenheit|.",
+        "uk": "Активує |Спокій|.\nПолишаєш свій |Душевний Стан|.\nАктивує |Спокій|.",
+        "ru": "Войти в |Покой|.\nВыйти из текущего |Состояния разума|.\nВойти в |Покой|.",
+        "hu": "|Derűbe| lép.\nKilép a jelenlegi |Elmeállapotból|.\n|Derűbe| lép.",
+        "pl": "Wejdź w stan |Uspokojenia|.\nWyjdź z aktualnego |Stanu Umysłu|.\nWejdź w stan |Uspokojenia|.",
+        "vi": "Tiến vào |Bình Thản|.\nRời khỏi |Tâm Trạng| hiện tại.\nTiến vào |Bình Thản|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "TheChariot",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tarot: The Chariot",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "塔罗牌：战车",
+        "zh-Hant": "塔羅牌：戰車",
+        "ja": "戦車のタロット",
+        "ko": "VII. 전차",
+        "es": "Tarot: El carruaje",
+        "fr": "Tarot : Le Chariot",
+        "de": "Tarot: Der Wagen",
+        "uk": "Таро: Колісниця",
+        "ru": "Таро: Колесница",
+        "hu": "Tarot: A Szekér",
+        "pl": "Tarot: Powóz",
+        "vi": "Tarot: The Chariot"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "TheChariot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}.\nEnter |Passion|, then perform a |Follow-Up Attack|.\nExit the current |Mental State|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "|占卜| {Scry}。\n进入|热情|，然后进行一次|追加攻击|。\n离开当前的|心境|。",
+        "zh-Hant": "|占卜| {Scry}。\n進入|熱情|，然後進行一次|追加攻擊|。\n離開當前的|心境|。",
+        "ja": "|占術|{Scry}。\n|熱情|に入り、その後|追加攻撃|を行う。\n現在の|心境|を解除する。",
+        "ko": "|예지| {Scry}.\n|열정|에 들어선 뒤 |추가 공격|이 뒤따릅니다.\n현재 |마음가짐|에서 벗어납니다.",
+        "es": "|Explora| {Scry}.\nEntra en el estado |Pasión| y luego realiza un |Ataque continuo|.\nSale del |Estado mental| actual.",
+        "fr": "|Sonde| {Scry}.\nEntrez en état |Passion|, puis effectuez une |Attaque Consécutive|.\nQuittez l'|État Mental| actuel.",
+        "de": "|Hellsicht| {Scry}.\nBetrete |Leidenschaft|, dann führe einen |Folgeangriff| aus.\nVerlasse deinen |mentalen Zustand|.",
+        "uk": "|Прогноз| {Scry}.\nАктивує |Пристрасть|, потім виконує |Додаткову Атаку|.\nПолишаєш свій |Душевний Стан|.",
+        "ru": "|Предскажите| {Scry:plural one='% карту' few='% карты' many='% карт'}.\nВойти в |Страсть|, затем разыграйте |Атаку-продолжение|.\nВыйти из текущего |Состояния разума|.",
+        "hu": "|Jósol| {Scry} kártyát.\n|Szenvedélybe| lép, majd elvégez egy |Rákövető Támadást|.\nKilép a jelenlegi |Elmeállapotból|.",
+        "pl": "|Przewidź| {Scry}.\nWejdź w stan |Pasji|, a następnie wykonaj |Atak Kartą Reakcji|.\nWyjdź z aktualnego |Stanu Umysłu|.",
+        "vi": "|Tiên Đoán| {Scry}.\nTiến vào |Nhiệt Tình|, sau đó thực hiện một lần |Đánh Liên Tiếp|.\nRời khỏi |Tâm Trạng| hiện tại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PassionAttackToDraw",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cage of Rose",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "蔷薇囚笼",
+        "zh-Hant": "薔薇囚籠",
+        "ja": "ローズケージ",
+        "ko": "로즈 케이지",
+        "es": "Jaula de rosas",
+        "fr": "Cage de Roses",
+        "de": "Rosenkäfig",
+        "uk": "Трояндові Ґрати",
+        "ru": "Розовая клетка",
+        "hu": "Rózsaketrec",
+        "pl": "Klatka z Róż",
+        "vi": "Lồng Giam Hoa Hồng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PassionAttackToDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nPerform a |Follow-Up Attack|.\nShuffle {SelfName} into the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n进行一次|追加攻击|。\n将{SelfName}洗入抽牌堆。",
+        "zh-Hant": "造成 {Damage} 點傷害 {Value1} 次。\n進行一次|追加攻擊|。\n將{SelfName}洗入抽牌堆。",
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|追加攻撃|を行う。\n{SelfName}を山札に戻す。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|추가 공격|이 뒤따릅니다.\n{SelfName}을(를) 뽑을 카드 더미에 섞어넣습니다.",
+        "es": "Inflige {Damage} de daño {Value1} veces.\nRealiza un |Ataque continuo|.\nBaraja {SelfName} en la pila de robo.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.\nEffectuez une |Attaque Consécutive|.\nMélangez {SelfName} dans la pioche.",
+        "de": "Verursache {Value1} Mal {Damage} Schaden.\nFühre einen |Folgeangriff| aus.\nMische {SelfName} zurück in deinen Ziehstapel.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.\nВиконує |Додаткову Атаку|.\nЗамішує {SelfName} до стосу добору.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' many='% раз'}.\nРазыграйте |Атаку-продолжение|.\nЗамешайте {SelfName} в стопку добора.",
+        "hu": "{Damage} sebzést okoz {Value1} alkalommal.\nElvégez egy |Rákövető Támadást|.\n{SelfName} visszakeveredik a húzó halomba.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' few='% razy' many='% razy'}.\nWykonaj |Atak Kartą Reakcji|.\nWtasuj {SelfName} w stos doboru.",
+        "vi": "Gây {Damage} sát thương {Value1} lần.\nThực hiện một lần |Đánh Liên Tiếp|.\nXáo trộn {SelfName} vào Chồng Bài Bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MultiFollower",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dance of the Heart",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "心的舞步",
+        "zh-Hant": "心的舞步",
+        "ja": "ハートステップ",
+        "ko": "하트의 무도",
+        "es": "Danza del corazón",
+        "fr": "Danse du Cœur",
+        "de": "Tanz des Herzens",
+        "uk": "Танець Серця",
+        "ru": "Танец сердца",
+        "hu": "Szív Tánca",
+        "pl": "Taniec Serca",
+        "vi": "Điệu Nhảy Của Trái Tim"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "MultiFollower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAt the start of combat and when shuffling, {SelfName} is placed at the bottom of the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n战斗开始和洗牌时，{SelfName}会被置于抽牌堆底。",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n戰鬥開始和洗牌時，{SelfName}會被置於抽牌堆底。",
+        "ja": "{Block}|ブロック|を得る。\n戦闘開始時と山札をシャッフルする時、{SelfName}は山札の一番下に置かれる。",
+        "ko": "|방어|를 {Block} 얻습니다.\n전투 시작 시와 섞을 때 {SelfName}은(는) 뽑을 카드 더미의 맨 아래에 놓입니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nAl comienzo del combate y al barajar, {SelfName} se coloca en la parte inferior de la pila de robo.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nAu début du combat et lors du mélange, {SelfName} est placé en bas de la pioche.",
+        "de": "Erhalte {Block} |Block|.\nLege zu Beginn des Kampfes oder wenn der Ziehstapel neu gemischt wird {SelfName} unten in deinen Ziehstapel.",
+        "uk": "Отримуєш {Block} |Блоку|.\nНа початку битви та при тасуванні {SelfName} кладеться на низ стосу добору.",
+        "ru": "Даёт {Block} |Защиты|.\nВ начале битвы и при перетасовке {SelfName} кладётся в низ стопки добора.",
+        "hu": "{Block} |Blokkolást| ad.\nA csata elején és keveréskor {SelfName} a húzó halom aljára kerül.",
+        "pl": "Zyskaj {Block} |Bloku|.\nNa początku walki i podczas tasowania {SelfName} jest umieszczana na spodzie stosu doboru.",
+        "vi": "Nhận {Block} |Khiên|.\nKhi bắt đầu trận đấu và khi xáo trộn, {SelfName} được đặt ở dưới cùng Chồng Bài Bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PerfectCrime",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Perfect Crime",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "完美作案",
+        "zh-Hant": "完美作案",
+        "ja": "完全犯罪",
+        "ko": "완전범죄",
+        "es": "Crimen perfecto",
+        "fr": "Crime Parfait",
+        "de": "Perfektes Verbrechen",
+        "uk": "Ідеальний Злочин",
+        "ru": "Идеальное преступление",
+        "hu": "Tökéletes Bűntett",
+        "pl": "Przestępstwo Doskonałe",
+        "vi": "Tội Ác Hoàn Hảo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "PerfectCrime",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Steal target's |Block|, |Barrier|, |Graze|, |Optical Camouflage|, |Flawless|, and up to {Value1} |Firepower| and |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "窃取目标的|格挡|、|护盾|、|闪避|、|光学迷彩|、|天衣无缝|；窃取目标的|火力|、|灵力|，至多 {Value1} 点。",
+        "zh-Hant": "竊取目標的|格擋|、|護盾|、|閃避|、|光學迷彩|、|天衣無縫|；竊取目標的|火力|、|靈力|，至多 {Value1} 點。",
+        "ja": "対象の|ブロック|、|バリア|、|グレイズ|、|光学迷彩|、|天衣無縫|を奪う。対象の|火力|と|霊力|を最大で{Value1}奪う。",
+        "ko": "대상의 |방어|, |보호막|, |그레이즈|, |광학미채|, |천의무봉|을 빼앗습니다. 대상의 |화력|과 |영력|을 최대 {Value1}만큼 빼앗습니다.",
+        "es": "Roba del objetivo |Bloqueo|, |Barrera|, |Evasión|, |Camuflaje óptico|, |Perfección| y hasta {Value1} de |Poder| y |Espíritu|.",
+        "fr": "Volez à la cible son |Bouclier|, sa |Barrière|, son |Esquive|, son |Camouflage Optique|, sa |Perfection| et jusqu'à {Value1} de |Puissance| et d'|Esprit|.",
+        "de": "Stehle dem Ziel |Block|, |Barriere|, |Ausweichen|, |Optische Tarnung|, |Makellos|, sowie bis zu {Value1} |Feuerkraft| und |Geist|.",
+        "uk": "Краде у своєї цілі |Блок|, |Бар'єр|, |Маневр|, |Оптичний Камуфляж|, |Бездоганність| та до {Value1} |Сили| й |Духу|.",
+        "ru": "Украсть |Защиту|, |Барьер|, |Уворот|, |Оптический камуфляж|, |Безупречность| и вплоть до {Value1} |Огневой мощи| и |Духовности| цели.",
+        "hu": "Ellopja a célpont |Blokkolását|, |Gátját|, |Kitérését|, |Optikai Álcáját|, |Hibátlanságát| és legfeljebb {Value1} |Tűzerőt| és |Lelket|.",
+        "pl": "Ukradnij celowi |Blok|, |Barierę|, |Unik|, |Kamuflaż Optyczny|, |Nieskazitelny Jedwab| oraz maksymalnie {Value1} |Mocy| i |Uduchowienia|.",
+        "vi": "Đánh cắp |Khiên|, |Hộ Giáp|, |Né Tránh|, |Ngụy Trang Quang Học|, |Không Tì Vết|, và lên đến {Value1} |Hỏa Lực| và |Linh Lực| từ kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchTemperance",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tarot: Temperance",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "塔罗牌：节制",
+        "zh-Hant": "塔羅牌：節制",
+        "ja": "節制のタロット",
+        "ko": "XIV. 절제",
+        "es": "Tarot: La templanza",
+        "fr": "Tarot : La Tempérance",
+        "de": "Tarot: Die Mäßigkeit",
+        "uk": "Таро: Помірність",
+        "ru": "Таро: Умеренность",
+        "hu": "Tarot: A Mértékletesség",
+        "pl": "Tarot: Umiarkowanie",
+        "vi": "Tarot: Temperance"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchTemperance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}.\nGain {Value1} |Barrier| for each card sent to the discard pile this way, |Status| and |Misfortune| cards are |Exiled| instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "|占卜| {Scry}。\n每有一张牌以此方式被送入弃牌堆，获得 {Value1} 点|护盾|；|状态|牌和|厄运|牌会被|放逐|。",
+        "zh-Hant": "|占卜| {Scry}。\n每有一張牌以此方式被送入棄牌堆，獲得 {Value1} 點|護盾|；|狀態|牌和|厄運|牌會被|放逐|。",
+        "ja": "|占術|{Scry}。\nこの方法で捨て札に送られたカード1枚につき|バリア|{Value1}を得る。|状態異常|と|厄災|は代わりに|廃棄|される。",
+        "ko": "|예지| {Scry}.\n이 효과로 버린 카드 더미로 보내진 카드 한 장마다 |보호막|을 {Value1} 얻습니다. |상태|와 |액운| 카드는 대신 |소멸|됩니다.",
+        "es": "|Explora| {Scry}.\nGana {Value1} de |Barrera| por cada carta enviada a la pila de descarte de esta forma. Las cartas de |Estado| y |Desgracia| son |Exiliadas| en su lugar.",
+        "fr": "|Sonde| {Scry}.\nGagnez {Value1} |Barrière{Value1:plural one='' other='s'}| pour chaque carte envoyée dans la pile de défausse de cette façon. Les cartes |Statut| et |Malheur| sont |Exilées| à la place.",
+        "de": "|Hellsicht| {Scry}.\nErhalte {Value1} |Barriere| für jede Karte, die auf diese Weise auf den Ablagestapel gelegt wird. |Status|- und |Unglück|-Karten werden stattdessen ins |Exil| gesendet.",
+        "uk": "|Прогноз| {Scry}.\nОтримуєш {Value1} |Бар'єру| за кожну карту, що таким чином потрапила до стосу скиду. Карти |Статусу| та |Лиха| натомість |Знищуються|.",
+        "ru": "|Предскажите| {Scry:plural one='% карту' few='% карты' many='% карт'}.\nДаёт {Value1} |Барьера| за каждую карту, отправленную таким образом в стопку сброса. Карты |Статуса| и |Несчастья| вместо этого |Изгоняются|.",
+        "hu": "|Jósol| {Scry} kártyát.\n{Value1} |Gátat| ad minden így a dobó halomba került kártyáért. A |Státusz| és |Szerencsétlenség| kártyák ehelyett |Száműztetnek|.",
+        "pl": "|Przewidź| {Scry}.\nZyskaj {Value1} |Bariery| za każdą kartę odrzuconą w ten sposób. Karty |Statusu| i |Nieszczęścia| zostają zamiast tego |Wygnane|.",
+        "vi": "|Tiên Đoán| {Scry}.\nNhận {Value1} |Hộ Giáp| cho mỗi lá bài bị chuyển vào Chồng Bài Bỏ theo cách này. Các lá |Trạng Thái| và |Vận Rủi| sẽ bị |Trục Xuất| thay thế."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchTemperance",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}.\nGain {Value1} |Barrier| for each card sent to the discard pile this way, |Status| and |Misfortune| cards are |Exiled| instead.\nEnter |Serenity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "|占卜| {Scry}。\n每有一张牌以此方式被送入弃牌堆，获得 {Value1} 点|护盾|；|状态|牌和|厄运|牌会被|放逐|。\n进入|平静|。",
+        "zh-Hant": "|占卜| {Scry}。\n每有一張牌以此方式被送入棄牌堆，獲得 {Value1} 點|護盾|；|狀態|牌和|厄運|牌會被|放逐|。\n進入|平靜|。",
+        "ja": "|占術|{Scry}。\nこの方法で捨て札に送られたカード1枚につき|バリア|{Value1}を得る。|状態異常|と|厄災|は代わりに|廃棄|される。\n|平静|に入る。",
+        "ko": "|예지| {Scry}.\n이 효과로 버린 카드 더미로 보내진 카드 한 장마다 |보호막|을 {Value1} 얻습니다. |상태|와 |액운| 카드는 대신 |소멸|됩니다.\n|평온|에 들어섭니다.",
+        "es": "|Explora| {Scry}.\nGana {Value1} de |Barrera| por cada carta enviada a la pila de descarte de esta forma. Las cartas de |Estado| y |Desgracia| son |Exiliadas| en su lugar.\nEntra en el estado |Serenidad|.",
+        "fr": "|Sonde| {Scry}.\nGagnez {Value1} |Barrière{Value1:plural one='' other='s'}| pour chaque carte envoyée dans la pile de défausse de cette façon. Les cartes |Statut| et |Malheur| sont |Exilées| à la place.\nEntrez en état |Calme|.",
+        "de": "|Hellsicht| {Scry}.\nErhalte {Value1} |Barriere| für jede Karte, die auf diese Weise auf den Ablagestapel gelegt wird. |Status|- und |Unglück|-Karten werden stattdessen ins |Exil| gesendet.\nBetrete |Gelassenheit|.",
+        "uk": "|Прогноз| {Scry}.\nОтримуєш {Value1} |Бар'єру| за кожну карту, що таким чином потрапила до стосу скиду. Карти |Статусу| та |Лиха| натомість |Знищуються|.\nАктивує |Спокій|.",
+        "ru": "|Предскажите| {Scry:plural one='% карту' few='% карты' many='% карт'}.\nДаёт {Value1} |Барьера| за каждую карту, отправленную таким образом в стопку сброса. Карты |Статуса| и |Несчастья| вместо этого |Изгоняются|.\nВойти в |Покой|.",
+        "hu": "|Jósol| {Scry} kártyát.\n{Value1} |Gátat| ad minden így a dobó halomba került kártyáért. A |Státusz| és |Szerencsétlenség| kártyák ehelyett |Száműztetnek|.\n|Derűbe| lép.",
+        "pl": "|Przewidź| {Scry}.\nZyskaj {Value1} |Bariery| za każdą kartę odrzuconą w ten sposób. Karty |Statusu| i |Nieszczęścia| zostają zamiast tego |Wygnane|.\nWejdź w stan |Uspokojenia|.",
+        "vi": "|Tiên Đoán| {Scry}.\nNhận {Value1} |Hộ Giáp| cho mỗi lá bài bị chuyển vào Chồng Bài Bỏ theo cách này. Các lá |Trạng Thái| và |Vận Rủi| sẽ bị |Trục Xuất| thay thế.\nTiến vào |Bình Thản|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchTheHangedMan",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tarot: The Hanged Man",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "塔罗牌：倒吊人",
+        "zh-Hant": "塔羅牌：倒吊人",
+        "ja": "吊るされた男のタロット",
+        "ko": "XII. 매달린 사람",
+        "es": "Tarot: El colgado",
+        "fr": "Tarot : Le Pendu",
+        "de": "Tarot: Der Gehängte",
+        "uk": "Таро: Повішений",
+        "ru": "Таро: Повешенный",
+        "hu": "Tarot: Az Akasztott Ember",
+        "pl": "Tarot: Wisielec",
+        "vi": "Tarot: The Hanged Man"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchTheHangedMan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}.\nPerform a |Follow-Up Attack|.\nSwap the draw and the discard pile.\nPerform a |Follow-Up Attack|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "|占卜| {Scry}。\n进行一次|追加攻击|。\n对调抽牌堆和弃牌堆。\n进行一次|追加攻击|。",
+        "zh-Hant": "|占卜| {Scry}。\n進行一次|追加攻擊|。\n對調抽牌堆和棄牌堆。\n進行一次|追加攻擊|。",
+        "ja": "|占術|{Scry}。\n|追加攻撃|を行う。\n捨て札と山札にあるカードを入れ替える。\n|追加攻撃|を行う。",
+        "ko": "|예지| {Scry}.\n|추가 공격|이 뒤따릅니다.\n뽑을 카드 더미와 버린 카드 더미를 서로 바꿉니다.\n|추가 공격|이 뒤따릅니다.",
+        "es": "|Explora| {Scry}.\nRealiza un |Ataque continuo|.\nIntercambia las pilas de robar y de descarte.\nRealiza un |Ataque continuo|.",
+        "fr": "|Sonde| {Scry}.\nEffectuez une |Attaque Consécutive|.\nÉchangez les piles de pioche et de défausse.\nEffectuez une |Attaque Consécutive|.",
+        "de": "|Hellsicht| {Scry}.\nFühre einen |Folgeangriff| aus.\nTausche deinen Ziehstapel mit dem Ablagestapel.\nFühre einen |Folgeangriff| aus.",
+        "uk": "|Прогноз| {Scry}.\nВиконує |Додаткову Атаку|.\nМіняє місцями стоси добору та скиду.\nВиконує |Додаткову Атаку|.",
+        "ru": "|Предскажите| {Scry:plural one='% карту' few='% карты' many='% карт'}.\nРазыграйте |Атаку-продолжение|.\nПоменяйте местами стопку сброса и стопку добора.\nРазыграйте |Атаку-продолжение|.",
+        "hu": "|Jósol| {Scry} kártyát.\nElvégez egy |Rákövető Támadást|.\nMegcseréli a dobó és húzó halmokat.\nElvégez egy |Rákövető Támadást|.",
+        "pl": "|Przewidź| {Scry}.\nWykonaj |Atak Kartą Reakcji|.\nZamień stosy doboru i odrzuconych miejscami.\nWykonaj |Atak Kartą Reakcji|.",
+        "vi": "|Tiên Đoán| {Scry}.\nThực hiện một lần |Đánh Liên Tiếp|.\nChuyển mọi lá nằm trong Chồng Bài Bốc vào Chồng Bài Bỏ và ngược lại.\nThực hiện một lần |Đánh Liên Tiếp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchWheelOfFortune",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tarot: Wheel of Fortune",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "塔罗牌：命运之轮",
+        "zh-Hant": "塔羅牌：命運之輪",
+        "ja": "運命の輪のタロット",
+        "ko": "X. 운명의 수레바퀴",
+        "es": "Tarot: La rueda de la fortuna",
+        "fr": "Tarot : La Roue de Fortune",
+        "de": "Tarot: Das Rad des Schicksals",
+        "uk": "Таро: Колесо Фортуни",
+        "ru": "Таро: Колесо Фортуны",
+        "hu": "Tarot: A Szerencse Kereke",
+        "pl": "Tarot: Koło Fortuny",
+        "vi": "Tarot: Wheel of Fortune"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchWheelOfFortune",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}. \nGain {Mana}.\nDiscard each card in the hand, then draw {Value1} cards. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "|占卜| {Scry}。\n获得{Mana}。\n弃掉所有手牌，然后抽 {Value1} 张牌。",
+        "zh-Hant": "|占卜| {Scry}。\n獲得{Mana}。\n棄掉所有手牌，然後抽 {Value1} 張牌。",
+        "ja": "|占術|{Scry}。\n{Mana}を得る。\n手札をすべて捨て、その後カードを{Value1}枚引く。",
+        "ko": "|예지| {Scry}. \n{Mana}를 얻습니다.\n손의 모든 카드를 버린 뒤 카드를 {Value1}장 뽑습니다.",
+        "es": "|Explora| {Scry}. \nGana {Mana}.\nDescarta cada carta de la mano y luego roba {Value1} cartas.",
+        "fr": "|Sonde| {Scry}. \nGagnez {Mana}.\nDéfaussez-vous de chaque carte de la main, puis piochez {Value1} cartes.",
+        "de": "|Hellsicht| {Scry}. \nErhalte {Mana}.\nWirf deine gesamte Hand ab und ziehe dann {Value1} Karten.",
+        "uk": "|Прогноз| {Scry}. \nОтримуєш {Mana}.\nСкидає усі карти в руці, потім добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.",
+        "ru": "|Предскажите| {Scry:plural one='% карту' few='% карты' many='% карт'}. \nДаёт {Mana}.\nСбросьте все карты с руки, затем возьмите {Value1:plural one='% карту' few='% карты' many='% карт'}.",
+        "hu": "|Jósol| {Scry} kártyát. \n{Mana} manát ad.\nEldob minden kártyát a kézben, majd húz {Value1} kártyát.",
+        "pl": "|Przewidź| {Scry}. \nZyskaj {Mana}.\nOdrzuć wszystkie karty w ręce, a następnie dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.",
+        "vi": "|Tiên Đoán| {Scry}. \nNhận {Mana}.\nBỏ đi từng lá trên tay, sau đó bốc {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "VampireShoot1",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Devil's Shot",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "使魔的射击",
+        "zh-Hant": "使魔的射擊",
+        "ja": "吸血ショット",
+        "ko": "악마의 사격",
+        "es": "Disparo del demonio",
+        "fr": "Tir de Démon",
+        "de": "Teufelsschuss",
+        "uk": "Диявольський Постріл",
+        "ru": "Выстрел вампира",
+        "hu": "Ördög Lövése",
+        "pl": "Diabelski Strzał",
+        "vi": "Sứ Ma Đạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "VampireShoot1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nGain {Value1} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。 \n获得 {Value1} 点|暂得火力|。",
+        "zh-Hant": "造成 {Damage} 點傷害。 \n獲得 {Value1} 點|暫得火力|。",
+        "ja": "{Damage}ダメージを与える。 \n|臨時火力|{Value1}を得る。",
+        "ko": "피해를 {Damage} 줍니다. \n|일시 화력|을 {Value1} 얻습니다.",
+        "es": "Inflige {Damage} de daño. \nGana {Value1} de |Poder temporal|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}. \nGagnez {Value1} |Puissance Temporaire|.",
+        "de": "Verursache {Damage} Schaden. \nErhalte {Value1} |temporäre Feuerkraft|.",
+        "uk": "Завдає {Damage} шкоди. \nОтримуєш {Value1} |Тимчасової Сили|.",
+        "ru": "Наносит {Damage} урона. \nДаёт {Value1} |Временной Огневой мощи|.",
+        "hu": "{Damage} sebzést okoz. \n{Value1} |Ideiglenes Tűzerőt| ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. \nZyskaj {Value1} |Tymczasowej Mocy|.",
+        "vi": "Gây {Damage} sát thương. \nNhận {Value1} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "VampireShoot2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Devil's Rain",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "使魔的红雨",
+        "zh-Hant": "使魔的紅雨",
+        "ja": "吸血レイン",
+        "ko": "악마의 강우",
+        "es": "Lluvia del demonio",
+        "fr": "Pluie du Démon",
+        "de": "Teufelsregen",
+        "uk": "Диявольський Дощ",
+        "ru": "Выпад вампира",
+        "hu": "Ördögzápor",
+        "pl": "Diabelski Deszcz",
+        "vi": "Sứ Ma Mưa Đỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "VampireShoot2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nGain {Value1} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。 \n获得 {Value1} 点|暂得火力|。",
+        "zh-Hant": "造成 {Damage} 點傷害。 \n獲得 {Value1} 點|暫得火力|。",
+        "ja": "{Damage}ダメージを与える。 \n|臨時火力|{Value1}を得る。",
+        "ko": "피해를 {Damage} 줍니다. \n|일시 화력|을 {Value1} 얻습니다.",
+        "es": "Inflige {Damage} de daño. \nGana {Value1} de |Poder temporal|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}. \nGagnez {Value1} |Puissance Temporaire|.",
+        "de": "Verursache {Damage} Schaden. \nErhalte {Value1} |temporäre Feuerkraft|.",
+        "uk": "Завдає {Damage} шкоди. \nОтримуєш {Value1} |Тимчасової Сили|.",
+        "ru": "Наносит {Damage} урона. \nДаёт {Value1} |Временной Огневой мощи|.",
+        "hu": "{Damage} sebzést okoz. \n{Value1} |Ideiglenes Tűzerőt| ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. \nZyskaj {Value1} |Tymczasowej Mocy|.",
+        "vi": "Gây {Damage} sát thương. \nNhận {Value1} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "FanzhuanChongdong",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reversed Hunger",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "反转冲动",
+        "zh-Hant": "反轉衝動",
+        "ja": "反転衝動",
+        "ko": "역전된 충동",
+        "es": "Hambre inversa",
+        "fr": "Faim Inversée",
+        "de": "Umgekehrter Hunger",
+        "uk": "Голод Навиворіт",
+        "ru": "Обратный импульс",
+        "hu": "Fordított Étvágy",
+        "pl": "Wampirzy Głód",
+        "vi": "Sức Mạnh Phản Phệ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchWildExorcismDance",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wild Exorcism Dance",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "退魔符乱舞",
+        "zh-Hant": "退魔符亂舞",
+        "ja": "退魔符乱舞",
+        "ko": "퇴마부난무",
+        "es": "Danza de exorcismo salvaje",
+        "fr": "Danse d'Exorcisme Sauvage",
+        "de": "Wilder Exorzismustanz",
+        "uk": "Чарівний Танець Екзорцизму",
+        "ru": "Бурный танец экзорцизма",
+        "hu": "Vad Kiűző Tánc",
+        "pl": "Dziki Taniec Egzorcyzmu",
+        "vi": "Vũ Điệu Bùa Trừ Tà"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchWildExorcismDance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nGain {Block} |Block| {Value1} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n获得 {Block} 点|格挡| {Value1} 次。",
+        "zh-Hant": "造成 {Damage} 點傷害 {Value1} 次。\n獲得 {Block} 點|格擋| {Value1} 次。",
+        "ja": "{Damage}ダメージを{Value1}回与える。\n{Block}|ブロック|を{Value1}回得る。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|방어|를 {Block}씩 {Value1}번 얻습니다.",
+        "es": "Inflige {Damage} de daño {Value1} veces.\nGana {Block} de |Bloqueo| {Value1} veces.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.\nGagnez {Block} |Bouclier{Block:plural one='' other='s'}| {Value1} fois.",
+        "de": "Verursache {Value1} Mal {Damage} Schaden.\nErhalte {Value1} Mal {Block} |Block|.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.\nОтримуєш {Block} |Блоку| {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' many='% раз'}.\nДаёт {Block} |Защиты| {Value1:plural one='% раз' few='% раза' many='% раз'}.",
+        "hu": "{Damage} sebzést okoz {Value1} alkalommal.\n{Block} |Blokkolást| ad {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' few='% razy' many='% razy'}.\nZyskaj {Block} |Bloku| {Value1:plural one='% raz' few='% razy' many='% razy'}.",
+        "vi": "Gây {Damage} sát thương {Value1} lần.\nNhận {Block} |Khiên| {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchGreatFairyWar",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Great Fairy War",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "妖精大战争",
+        "zh-Hant": "妖精大戰爭",
+        "ja": "妖精大戦争",
+        "ko": "요정대전쟁",
+        "es": "Gran guerra de hadas",
+        "fr": "Guerre des Fées",
+        "de": "Großer Feenkrieg",
+        "uk": "Велика Війна Фей",
+        "ru": "Великая война фей",
+        "hu": "Nagy Tündérháború",
+        "pl": "Wielka Wojna Wróżek",
+        "vi": "Tiên Nữ Đại Chiến Tranh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BalancePatch",
+      "resources": [
+        "CardsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchGreatFairyWar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf there is a summoned |Teammate| in the hand, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n如果手中有已召唤的|同伴|牌，获得{Mana}。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n如果手中有已召喚的|同伴|牌，獲得{Mana}。",
+        "ja": "{Damage}ダメージを与える。\n手札に召喚済みの|パートナー|がいる場合、{Mana}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n손에 소환된 |동료| 카드가 있다면 {Mana}를 얻습니다.",
+        "es": "Inflige {Damage} de daño.\nSi hay una |Aliada| convocada en la mano, gana {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nS'il y a une carte |alliée| invoquée en main, gagnez {Mana}.",
+        "de": "Verursache {Damage} Schaden.\nErhalte {Mana}, falls sich ein beschworener |Partner| auf deiner Hand befindet.",
+        "uk": "Завдає {Damage} шкоди.\nЯкщо в руці є призваний |Напарник|, отримуєш {Mana}.",
+        "ru": "Наносит {Damage} урона.\nЕсли в руке есть призванный |Товарищ|, даёт {Mana}.",
+        "hu": "{Damage} sebzést okoz.\nHa van megidézett |Csapattárs| a kézben, {Mana} manát ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nJeżeli w ręce jest przywołany |Wspólnik|, zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương.\nNếu có một lá |Đồng Đội| đã triệu hồi trên tay, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SpareThrowingKnives",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spare Throwing Knives",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "备用的飞刀",
+        "zh-Hant": "備用的飛刀",
+        "ja": "予備のナイフ",
+        "ko": "여분의 단검",
+        "es": "Cuchillos arrojadizos de repuesto",
+        "fr": "Couteaux à Lancer de Rechange",
+        "de": "Ersatzwurfmesser",
+        "uk": "Запасні Метальні Ножі",
+        "ru": "Запасные метательные ножи",
+        "hu": "Pót Dobókések",
+        "pl": "Zapasowe Sztylety do Rzucania",
+        "vi": "Dao Hầu Gái dự phòng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SpareThrowingKnives",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Sakuya| are added to the card pool.\nAt the start of the player's first turn each combat, add a |Spare Throwing Knife| to the draw pile.\nUp to {Value1} times per turn, when the draw pile is shuffled, add a |Spare Throwing Knife| to the draw pile.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{Mana}，|咲夜|的专属卡牌会加入牌池。\n每场战斗中，玩家的第一个回合开始时，将一张|备用的飞刀|洗入抽牌堆。\n每回合最多 {Value1} 次，洗牌时，将一张|备用的飞刀|洗入抽牌堆。",
+        "zh-Hant": "提供基礎法力{Mana}，|咲夜|的專屬卡牌會加入牌池。\n每場戰鬥中，玩家的第一個回合開始時，將一張|備用的飛刀|洗入抽牌堆。\n每回合最多 {Value1} 次，洗牌時，將一張|備用的飛刀|洗入抽牌堆。",
+        "ja": "マナ基盤に{Mana}を加え、|咲夜|専用のカードが出現するようになる。\n各戦闘の最初のターン開始時、|予備のナイフ|を1枚山札に加える。\n1ターンに{Value1}回まで、山札をシャッフルする度、|予備のナイフ|を1枚山札に加える。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |사쿠야|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투의 첫 번째 턴 시작 시 |여분의 단검|을 한 장 뽑을 카드 더미에 섞어넣습니다.\n한 턴에 최대 {Value1}번, 뽑을 카드 더미를 섞을 때 |여분의 단검|을 한 장 뽑을 카드 더미에 섞어넣습니다.",
+        "es": "Agrega {Mana} al maná base. Cartas exclusivas de |Sakuya| se agregan al grupo de cartas.\nAl comienzo del primer turno del jugador en cada combate, agrega un |Cuchillo arrojadizo de repuesto| a la pila de robo.\nHasta {Value1} veces por turno, cuando se baraja la pila de robo, agrega un |Cuchillo arrojadizo de repuesto| a la pila de robo.",
+        "fr": "Ajoute {Mana} à la base de mana. Les cartes exclusives à |Sakuya| sont ajoutées aux cartes disponibles.\nAu début du premier tour du joueur à chaque combat, ajoutez un |Couteau à Lancer de Rechange| à la pioche.\nJusqu'à {Value1} fois par tour, lorsque la pioche est mélangée, ajoutez un |Couteau à Lancer de Rechange| à la pioche.",
+        "de": "Fügt {Mana} der Manabasis hinzu. |Sakuyas| exklusive Karten werden dem Kartenpool hinzugefügt.\nFüge zu Beginn deines ersten Zuges in jedem Kampf ein |Ersatzwurfmesser| deinem Ziehstapel hinzu.\nFüge bis zu {Value1} Mal pro Zug, wenn der Ziehstapel gemischt wird, ein |Ersatzwurfmesser| deinem Ziehstapel hinzu.",
+        "uk": "Додає {Mana} до загальної мани. Карти унікальні для |Сакуї| потрапляють до вибору карт.\nНа початку першого ходу гравця в кожній битві, додає |Запасний Метальний Ніж| до стосу добору.\nДо {Value1} разів за хід, при тасуванні стосу добору, додає |Запасний Метальний Ніж| до стосу добору.",
+        "ru": "Добавляет {Mana} к базовой мане. Позволяет вам находить эксклюзивные карты |Сакуи|.\nВ начале первого хода игрока в каждой битве добавляет |Запасной метательный нож| в стопку добора.\nНе более {Value1:plural one='% раза' few='% раз' many='% раз'} за ход, при перетасовке стопки добора добавляет |Запасной метательный нож| в стопку добора.",
+        "hu": "{Mana} manát tesz a manabázisba. |Sakuya| egyedi kártyái bekerülnek a pakliba.\nA játékos első fordulója elején minden csatában, egy |Pót Dobókést| tesz a húzó halomba.\nFordulónként legfeljebb {Value1} alkalommal, mikor a húzó halom megkeveredik, egy |Pót Dobókést| tesz a húzó halomba.",
+        "pl": "Dodaje {Mana} do bazy many. Karty unikalne dla |Sakuyi| są dodane do puli kart.\nNa początku pierwszej tury gracza w każdej walce, dodaj |Zapasowy Sztylet do Rzucania| do stosu doboru.\nDo {Value1} razy na turę, gdy stos doboru zostanie przetasowany, dodaj |Zapasowy Sztylet do Rzucania| do stosu doboru.",
+        "vi": "Thêm {Mana} vào kho mana. Các lá bài độc quyền của |Sakuya| được thêm vào nguồn thẻ.\nVào lượt đầu tiên của người chơi trong mỗi trận đấu, thêm 1 lá |Phóng Dao dự phòng| vào Chồng Bài Bốc.\nTối đa {Value1} lần mỗi lượt, khi xáo trộn Chồng Bài Bốc, thêm 1 lá |Phóng Dao dự phòng| vào Chồng Bài Bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "CirnoG",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy's Green Branch",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "茂盛的绿枝",
+        "zh-Hant": "茂盛的綠枝",
+        "ja": "緑豊かな枝",
+        "ko": "무성한 나뭇가지",
+        "es": "Rama verde de hada",
+        "fr": "Branche Verte Luxuriante",
+        "de": "Grüner Feenzweig",
+        "uk": "Зелена Гілка Фей",
+        "ru": "Зелёная ветвь феи",
+        "hu": "Tündér Zöld Ága",
+        "pl": "Bujne Zielone Gałęzie",
+        "vi": "Cành Xanh đầy Sức Sống"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "CirnoG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Cirno| are added to the card pool.\nWhenever a |Teammate| is summoned by being played, add {Value1} |Midsummer Flower's Petal| to the hand.  ",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{BaseMana}，|琪露诺|的专属卡牌会加入牌池。\n主动打出而召唤一名|同伴|时，将 {Value1} 张|盛夏之花的花瓣|加入手中。",
+        "zh-Hant": "提供基礎法力{BaseMana}，|琪露諾|的專屬卡牌會加入牌池。\n主動打出而召喚一名|同伴|時，將 {Value1} 張|盛夏之花的花瓣|加入手中。",
+        "ja": "マナ基盤に{BaseMana}を加え、|チルノ|専用のカードが出現するようになる。\n|パートナー|を召喚する度、|真夏の花の花びら|を{Value1}枚手札に加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |치르노|의 전용 카드가 카드 풀에 추가됩니다.\n|동료|를 소환할 시 |한여름의 꽃잎|을 {Value1}장 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base. Cartas exclusivas de |Cirno| se agregan al grupo de cartas.\nSiempre que una |Aliada| es convocada al ser jugada, agrega {Value1} |Pétalo de flor de verano| a la mano.",
+        "fr": "Ajoute {BaseMana} à la base de mana. Les cartes exclusives à |Cirno| sont ajoutées aux cartes disponibles.\nChaque fois qu'une |Alliée| est invoquée en étant jouée, ajoutez {Value1} |Pétale de Fleur d'Été| à la main.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu. |Cirnos| exklusive Karten werden dem Kartenpool hinzugefügt.\nJedes Mal, wenn ein |Partner| durch das Spielen einer Partnerkarte beschworen wird, füge {Value1} |Hochsommerblumenblatt| deiner Hand hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани. Карти унікальні для |Чірно| потрапляють до вибору карт.\nПри розіграші |Напарника| з руки, додає {Value1} |Пелюстку Літніх Квітів| в руку.",
+        "ru": "Добавляет {BaseMana} к базовой мане. Позволяет вам находить эксклюзивные карты |Чирно|.\nКогда |Товарищ| призывается розыгрышем карты, добавляет {Value1} |Лепесток летних цветов| в руку.",
+        "hu": "{BaseMana} manát tesz a manabázisba. |Cirno| egyedi kártyái bekerülnek a pakliba.\nMikor egy |Csapattárs| megidéződik kijátszás által, kézbe tesz {Value1} |Nyárközepi Virág Szirma| kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many. Karty unikalne dla |Cirno| są dodane do puli kart.\nGdy |Wspólnik| zostanie przyzwany przez zagranie, dodaj do ręki {Value1} |Płatek Letnich Kwiatów|.",
+        "vi": "Thêm {BaseMana} vào kho mana. Các lá bài độc quyền của |Cirno| được thêm vào nguồn thẻ.\nMỗi khi một lá |Đồng Đội| được triệu hồi bằng cách được chơi, thêm {Value1} lá |Cánh Hoa Giữa Hạ| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "LeakyLaddle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Leaky Ladle",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "漏水的勺子",
+        "zh-Hant": "漏水的勺子",
+        "ja": "底抜け柄杓",
+        "ko": "새는 국자",
+        "es": "Cucharón agujereado",
+        "fr": "Louche qui Fuit",
+        "de": "Undichte Schöpfkelle",
+        "uk": "Дірявий Черпак",
+        "ru": "Дырявый ковш",
+        "hu": "Lyukas Fakanál",
+        "pl": "Cieknący Czerpak",
+        "vi": "Cái Muôi bị rò rỉ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "LeakyLaddle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Once per turn, when {Value1} skill cards are played in a turn, draw {Value2} cards.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "每回合一次，在一回合内打出 {Value1} 张技能牌时，抽 {Value2} 张牌。",
+        "zh-Hant": "每回合一次，在一回合內打出 {Value1} 張技能牌時，抽 {Value2} 張牌。",
+        "ja": "1ターンに1回、1ターン中にスキルカードを{Value1}枚プレイした時、カードを{Value2}枚引く。",
+        "ko": "한 턴에 한 번, 한 턴에 스킬 카드를 {Value1}장 사용할 시 카드를 {Value2}장 뽑습니다.",
+        "es": "Una vez por turno, cuando se juegan {Value1} cartas técnicas en un turno, roba {Value2} cartas.",
+        "fr": "Une fois par tour, lorsque {Value1} carte{Value1:plural one='' other='s'} de talent {Value1:plural one='est jouée' other='sont jouées'} dans un tour, piochez {Value2} carte{Value2:plural one='' other='s'}.",
+        "de": "Einmal pro Zug: Wenn {Value1} Fähigkeitskarte{Value1:plural one='' other='n'} in einem Zug gespielt {Value1:plural one='wird' other='werden'}, ziehe {Value2:plural one='% Karte' other='% Karten'}.",
+        "uk": "Один раз за хід, коли за один хід зіграно {Value1:plural one='% карту' few='% карти' many='% карт'} Умінь, добираєш {Value2:plural one='% карту' few='% карти' many='% карт'}.",
+        "ru": "Раз в ход, когда за один ход вы разыгрываете {Value1:plural one='% карту' few='% карты' many='% карт'} умений, возьмите {Value2:plural one='% карту' few='% карты' many='% карт'}.",
+        "hu": "Fordulónként egyszer, mikor {Value1} készség kártya kijátszódik egy fordulóban, húz {Value2} kártyát.",
+        "pl": "Raz na turę, gdy w jednej turze {Value1:plural one='zostanie zagrana % karta' few='zostaną zagrane % karty' many='zostanie zagranych % kart'} Biegłości, dobierz {Value2:plural one='% kartę' few='% karty' many='% kart'}.",
+        "vi": "Một lần mỗi lượt, khi {Value1} lá Kỹ Năng được chơi trong cùng một lượt, bốc {Value2} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SilverPocketWatch",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Silver Pocket Watch",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "银质怀表",
+        "zh-Hant": "銀質懷錶",
+        "ja": "銀の懐中時計",
+        "ko": "은제 회중시계",
+        "es": "Reloj de bolsillo de plata",
+        "fr": "Montre de Poche en Argent",
+        "de": "Silberne Taschenuhr",
+        "uk": "Срібний Дзиґарик",
+        "ru": "Серебряные карманные часы",
+        "hu": "Ezüst Zsebóra",
+        "pl": "Srebrny Kieszonkowy Zegarek",
+        "vi": "Đồng hồ bạc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SilverPocketWatch",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Once per turn, when {Value1} cards are played in a turn, gain {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "每回合一次，在一回合内打出 {Value1} 张牌时，获得{Mana}。",
+        "zh-Hant": "每回合一次，在一回合內打出 {Value1} 張牌時，獲得{Mana}。",
+        "ja": "1ターンに1回、1ターン中にカードを{Value1}枚プレイした時、{Mana}を得る。",
+        "ko": "한 턴에 한 번, 한 턴에 카드를 {Value1}장 사용할 시 {Mana}를 얻습니다.",
+        "es": "Una vez por turno, cuando se juegan {Value1} cartas en un turno, gana {Mana}.",
+        "fr": "Une fois par tour, lorsque {Value1} carte{Value1:plural one='' other='s'} {Value1:plural one='est jouée' other='sont jouées'} dans un tour, gagnez {Mana}.",
+        "de": "Einmal pro Zug: Wenn {Value1} Karte{Value1:plural one='' other='n'} in einem Zug gespielt {Value1:plural one='wird' other='werden'}, erhalte {Mana}.",
+        "uk": "Один раз за хід, коли за один хід зіграно {Value1:plural one='% карту' few='% карти' many='% карт'}, отримуєш {Mana}.",
+        "ru": "Раз в ход, когда за один ход вы разыгрываете {Value1:plural one='% карту' few='% карты' many='% карт'}, даёт {Mana}.",
+        "hu": "Fordulónként egyszer, mikor {Value1} kártya kijátszódik egy fordulóban, {Mana} manát ad.",
+        "pl": "Raz na turę, gdy w jednej turze {Value1:plural one='zostanie zagrana % karta' few='zostaną zagrane % karty' many='zostanie zagranych % kart'}, zyskaj {Mana}.",
+        "vi": "Một lần mỗi lượt, khi {Value1} lá bài được chơi trong cùng một lượt, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "LabApparatus",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lab Apparatus",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "实验器材",
+        "zh-Hant": "實驗器材",
+        "ja": "実験器具",
+        "ko": "실험기구",
+        "es": "Aparato de laboratorio",
+        "fr": "Appareil de Laboratoire",
+        "de": "Laborausrüstung",
+        "uk": "Лабораторні Мензурки",
+        "ru": "Лабораторные приборы",
+        "hu": "Laborberendezés",
+        "pl": "Przyrządy Laboratoryjne",
+        "vi": "Dụng cụ thí nghiệm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BalancePatch",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "LabApparatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Once per turn, when the draw pile is shuffled, gain {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "每回合一次，洗牌时，获得{Mana}。",
+        "zh-Hant": "每回合一次，洗牌時，獲得{Mana}。",
+        "ja": "1ターンに1回、山札をシャッフルした時、{Mana}を得る。",
+        "ko": "한 턴에 한 번, 뽑을 카드 더미를 섞을 때 {Mana}를 얻습니다.",
+        "es": "Una vez por turno, cuando se baraja la pila de robo, gana {Mana}.",
+        "fr": "Une fois par tour, lorsque la pioche est mélangée, gagnez {Mana}.",
+        "de": "Einmal pro Zug: Erhalte {Mana}, wenn der Ziehstapel neu gemischt wird.",
+        "uk": "Один раз за хід, при тасуванні стосу добору, отримуєш {Mana}.",
+        "ru": "Раз в ход, при перетасовке стопки добора даёт {Mana}.",
+        "hu": "Fordulónként egyszer, mikor a húzó halom megkeveredik, {Mana} manát ad.",
+        "pl": "Raz na turę, gdy stos doboru zostanie przetasowany, zyskaj {Mana}.",
+        "vi": "Một lần mỗi lượt, khi xáo trộn Chồng Bài Bốc, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchFairyTreeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy's Abode",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "妖精之家",
+        "zh-Hant": "妖精之家",
+        "ja": "妖精の家",
+        "ko": "요정의 집",
+        "es": "Hogar de las hadas",
+        "fr": "Maison de Fées",
+        "de": "Residenz der Feen",
+        "uk": "Господа Фей",
+        "ru": "Обитель фей",
+        "hu": "Tündérlak",
+        "pl": "Wielkie Drzewo Wróżek",
+        "vi": "Nhà Của Tiên Nữ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchFairyTreeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Teammate|'s |a:Active Skill| or |u:Ultimate Skill| is activated, gain {Level} |Block|.\nAt the end of {OwnerName}'s turn, gain {Level} |Block| for each summoned |Teammate| in the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "使用|同伴|的|a:主动技能|或|u:终结技|时，获得 {Level} 点|格挡|。\n{OwnerName}的回合结束时，手中每有一张已召唤的|同伴|牌，获得 {Level} 点|格挡|。",
+        "zh-Hant": "使用|同伴|的|a:主動技能|或|u:終結技|時，獲得 {Level} 點|格擋|。\n{OwnerName}的回合結束時，手中每有一張已召喚的|同伴|牌，獲得 {Level} 點|格擋|。",
+        "ja": "|パートナー|の|a:起動能力|か|u:奥義|を使用する度、{Level}|ブロック|を得る。\n{OwnerName}のターン終了時、手札にある召喚済みの|パートナー|1枚につき{Level}|ブロック|を得る。",
+        "ko": "|동료|의 |a:액티브 능력| 혹은 |u:궁극기| 사용 시 |방어|를 {Level} 얻습니다.\n{OwnerName}의 턴 종료 시 손에 있는 소환된 |동료| 카드 한 장마다 |방어|를 {Level} 얻습니다.",
+        "es": "Siempre que se active la |a:Habilidad activa| o la |u:Habilidad definitiva| de una |Aliada|, gana {Level} de |Bloqueo|.\nAl final del turno de {OwnerName}, gana {Level} de |Bloqueo| por cada |Aliada| convocada en la mano.",
+        "fr": "Chaque fois que la |a:compétence active| ou |u:ultime| d'une |alliée| est activé, gagnez {Level} |Bouclier{Level:plural one='' other='s'}|.\nLorsque {OwnerName} finit son tour, gagnez {Level} |Bouclier{Level:plural one='' other='s'}| pour chaque carte |alliée| invoquée en main.",
+        "de": "Jedes Mal, wenn die |a:aktive Fähigkeit| oder |u:ultimative Fähigkeit| eines |Partners| aktiviert wird, erhalte {Level} |Block|.\nErhalte am Ende des Zuges von {OwnerName} {Level} |Block| für jeden beschworenen |Partner| auf deiner Hand.",
+        "uk": "Щоразу при активації |a:Активного Вміння| чи |u:Ультимативного Вміння| |Напарника|, отримуєш {Level} |Блоку|.\nНаприкінці ходу {OwnerName}, отримуєш {Level} |Блоку| за кожного призваного |Напарника| у руці.",
+        "ru": "Когда активируется |a:Активное умение| или |u:Ультимативное умение| |Товарища|, даёт {Level} |Защиты|.\nВ конце хода {OwnerName} даёт {Level} |Защиты| за каждого призванного |Товарища| в руке.",
+        "hu": "Mikor egy |Csapattárs| |a:Aktív Készsége| vagy |u:Végső Készsége| kijátszódik, {Level} |Blokkolást| ad.\n{OwnerName} fordulója végén, {Level} |Blokkolást| ad minden megidézett |Csapattársért| a kézben.",
+        "pl": "Gdy zostanie aktywowana |a:Zdolność Czynna| lub |u:Ultimate| |Wspólnika|, zyskaj {Level} |Bloku|.\nNa końcu tury {OwnerName} zyskaj {Level} |Bloku| za każdego przywołanego |Wspólnika| w ręce.",
+        "vi": "Mỗi khi kích hoạt |a:Kỹ Năng Chủ Động| hoặc |u:Tuyệt Kỹ| của một lá |Đồng Đội|, nhận {Level} |Khiên|.\nKhi {OwnerName} kết thúc lượt, nhận {Level} |Khiên| cho mỗi lá |Đồng Đội| đã triệu hồi trên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchLawOfMortalitySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Law of Mortality",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "生者必灭",
+        "zh-Hant": "生者必滅",
+        "ja": "生者必滅",
+        "ko": "생자필멸",
+        "es": "Ley de la mortalidad",
+        "fr": "Loi de la Mortalité",
+        "de": "Gesetz der Sterblichkeit",
+        "uk": "Закон Смертності",
+        "ru": "Закон смертности",
+        "hu": "Halandóság Törvénye",
+        "pl": "Prawo Śmiertelności",
+        "vi": "Sinh Giả Tất Diệt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchLawOfMortalitySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, take {Level} damage. {OwnerName} can't gain life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合结束时，受到 {Level} 点伤害。{OwnerName}无法恢复生命。",
+        "zh-Hant": "{OwnerName}的回合結束時，受到 {Level} 點傷害。{OwnerName}無法恢復生命。",
+        "ja": "{OwnerName}のターン終了時、{Level}ダメージを受ける。{OwnerName}はライフを回復できない。",
+        "ko": "{OwnerName}의 턴 종료 시 피해를 {Level} 받습니다. {OwnerName}는 체력을 회복하지 못합니다.",
+        "es": "Al final del turno de {OwnerName}, recibe {Level} de daño. {OwnerName} no puede recuperar vida.",
+        "fr": "À la fin de son tour, {OwnerName} subit {Level} dégât{Level:plural one='' other='s'}. {OwnerName} ne peut pas gagner de points de vie.",
+        "de": "{OwnerName} erleidet am Ende des Zuges {Level} Schaden. {OwnerName} kann kein Leben erhalten.",
+        "uk": "{OwnerName} отримуватиме {Level} шкоди наприкінці свого ходу. {OwnerName} не може відновлювати здоров'я.",
+        "ru": "В конце хода {OwnerName} получает {Level} урона. {OwnerName} не может восстанавливать здоровье.",
+        "hu": "{OwnerName} a fordulója végén, {Level} sebzést szenved. {OwnerName} nem kaphat életerőt.",
+        "pl": "Na końcu tury {OwnerName} otrzymuje {Level:plural one='% punkt' few='% punkty' many='% punktów'} obrażeń. {OwnerName} nie może się uzdrawiać.",
+        "vi": "{OwnerName} nhận {Level} sát thương khi kết thúc lượt của bản thân. {OwnerName} không thể hồi phục HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchLovesicknessSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lovesickness",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "相思之情",
+        "zh-Hant": "相思之情",
+        "ja": "恋煩い",
+        "ko": "상사병",
+        "es": "Enfermedad del amor",
+        "fr": "Mal d'Amour",
+        "de": "Liebeskummer",
+        "uk": "Любовна Туга",
+        "ru": "Любовная тоска",
+        "hu": "Epekedés",
+        "pl": "Miłosna Rozłąka",
+        "vi": "Tương Tư"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "BalancePatchLovesicknessSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, perform a |Follow-Up Attack| {Level} time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合结束时，进行 {Level} 次|追加攻击|。",
+        "zh-Hant": "{OwnerName}的回合結束時，進行 {Level} 次|追加攻擊|。",
+        "ja": "{OwnerName}のターン終了時、|追加攻撃|を{Level}回行う。",
+        "ko": "{OwnerName}의 턴 종료 시 |추가 공격|이 {Level}번 뒤따릅니다.",
+        "es": "Al final del turno de {OwnerName}, realiza un |Ataque continuo| {Level} vez{Level:plural one='' other='es'}.",
+        "fr": "À la fin du tour de {OwnerName}, effectuez {Level} fois une |Attaque Consécutive|.",
+        "de": "{OwnerName} führt am Ende des Zuges {Level} Mal einen |Folgeangriff| aus.",
+        "uk": "Наприкінці ходу {OwnerName}, виконує |Додаткову Атаку| {Level:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "В конце хода {OwnerName} выполняет |Атаку-продолжение| {Level:plural one='% раз' few='% раза' many='% раз'}.",
+        "hu": "{OwnerName} fordulója végén, {Level} alkalommal elvégez egy |Rákövető Támadást|.",
+        "pl": "Na końcu tury {OwnerName} wykonaj |Atak Kartą Reakcji| {Level:plural one='% raz' few='% razy' many='% razy'}.",
+        "vi": "Khi {OwnerName} kết thúc lượt, thực hiện |Đánh Liên Tiếp| {Level} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "Poison",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Poison",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "中毒",
+        "zh-Hant": "中毒",
+        "ja": "毒",
+        "ko": "중독",
+        "es": "Veneno",
+        "fr": "Poison",
+        "de": "Gift",
+        "uk": "Отрута",
+        "ru": "Яд",
+        "hu": "Méreg",
+        "pl": "Trucizna",
+        "vi": "Nhiễm Độc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "Poison",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, they take {Level} damage (if they are a player) or lose {Level} life (if they are an enemy), then lose 1 |Poison|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合开始时，若为玩家则受到 {Level} 点伤害，若为敌人则失去 {Level} 点生命，然后降低一层|中毒|。",
+        "zh-Hant": "{OwnerName}的回合開始時，若為玩家則受到 {Level} 點傷害，若為敵人則失去 {Level} 點生命，然後降低一層|中毒|。",
+        "ja": "{OwnerName}のターン開始時、プレイヤーなら{Level}ダメージを受け、敵なら{Level}点のライフを失い、その後|毒|の値を 1 減らす。",
+        "ko": "{OwnerName}의 턴 시작 시 플레이어는 피해를 {Level} 받고, 적은 체력을 {Level} 잃습니다. 그 후 |중독| 스택이 1 감소합니다.",
+        "es": "Al comienzo del turno de {OwnerName}, recibe {Level} de daño (si es jugador) o pierde {Level} de vida (si es enemigo), y luego pierde 1 carga de |Veneno|.",
+        "fr": "Au début de son tour, {OwnerName} subit {Level} dégât{Level:plural one='' other='s'} (s'il s'agit d'un joueur) ou perd {Level} points de vie (s'il s'agit d'un ennemi), puis perd 1 |Poison|.",
+        "de": "{OwnerName} erleidet zu Beginn des Zuges {Level} Schaden (falls Spieler) oder verliert {Level} Leben (falls Feind), danach reduziere |Gift| um 1.",
+        "uk": "{OwnerName} отримуватиме {Level} шкоди (якщо це гравець) або втрачатиме {Level} здоров'я (якщо це ворог) на початку свого ходу, після чого спаде 1 |Отрути|.",
+        "ru": "В начале своего хода {OwnerName} получает {Level} урона (если это игрок) или теряет {Level} здоровья (если это враг), а |Яд| снижается на 1.",
+        "hu": "{OwnerName} fordulója elején, {Level} sebzést szenved (ha játékos) vagy elveszt {Level} életerőt (ha ellenfél), majd 1 |Mérget|.",
+        "pl": "Na początku tury {OwnerName} otrzymuje {Level:plural one='% punkt' few='% punkty' many='% punktów'} obrażeń (jeśli jest graczem) lub traci {Level:plural one='% punkt' few='% punkty' many='% punktów'} życia (jeśli jest wrogiem), po czym traci 1 |Trucizny|.",
+        "vi": "Khi bắt đầu lượt của mình, {OwnerName} nhận {Level} sát thương (nếu là người chơi) hoặc mất {Level} HP (nếu là kẻ địch), và giảm 1 |Nhiễm Độc|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BalancePatch",
+      "resources": [
+        "StatusEffectsEn.yaml"
+      ],
+      "path": [
+        "Poison",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, they take damage (player) or lose life (enemies), then lose 1 |Poison|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hans": "{OwnerName}的回合开始时，玩家受到伤害、敌人失去生命，然后降低一层|中毒|。",
+        "zh-Hant": "{OwnerName}的回合開始時，玩家受到傷害、敵人失去生命，然後降低一層|中毒|。",
+        "ja": "{OwnerName}のターン開始時、プレイヤーはダメージを受け、敵はライフを失い、|毒|の値を 1 減らす。",
+        "ko": "{OwnerName}의 턴 시작 시 플레이어는 피해를 받고, 적은 체력을 잃습니다. 그 후 |중독| 스택이 1 감소합니다.",
+        "es": "Al comienzo del turno de {OwnerName}, recibe daño (jugador) o pierde vida (enemigos), y luego pierde 1 carga de |Veneno|.",
+        "fr": "Au début de son tour, {OwnerName} subit des dégâts (joueur) ou perd de la vie (ennemis), puis perd 1 |Poison|.",
+        "de": "{OwnerName} erleidet zu Beginn des Zuges Schaden (Spieler) oder verliert Leben (Feinde), danach reduziere |Gift| um 1.",
+        "uk": "{OwnerName} отримуватиме шкоду (гравець) або втрачатиме здоров'я (вороги) на початку свого ходу, після чого спадатиме 1 |Отрути|.",
+        "ru": "В начале своего хода {OwnerName} получает урон (игрок) или теряет здоровье (враги), а |Яд| снижается на 1.",
+        "hu": "{OwnerName} fordulója elején, sebzést szenved (játékos) vagy életerőt veszt (ellenfelek), majd 1 |Mérget|.",
+        "pl": "Na początku tury {OwnerName} otrzymuje obrażenia (gracz) lub traci życie (wrogowie), po czym traci 1 |Trucizny|.",
+        "vi": "Khi bắt đầu lượt của mình, {OwnerName} nhận sát thương (người chơi) hoặc mất HP (kẻ địch), và giảm 1 |Nhiễm Độc|."
+      }
+    }
+  ]
+}

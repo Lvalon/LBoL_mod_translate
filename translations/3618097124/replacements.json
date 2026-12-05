@@ -1,0 +1,2583 @@
+{
+  "schema": 1,
+  "workshopId": "3618097124",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticEmbrace",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, draw {Value1} card{Value1:plural one='' other='s'}. It |temporarily costs| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, 카드를 {Value1}장 뽑습니다. 그 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, 카드를 {Value1}장 뽑습니다. |일시적으로| 비용이 {Mana}입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "ManiaBossSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} can't play defense cards {Duration:plural one='until end of turn' other='for the next % turns'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}는 방어 카드를 사용할 수 없게 됩니다. {Duration}턴 지속됩니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}는 {Duration}턴동안 방어 카드를 사용할 수 없습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "GracefulFairyDodging",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Chaotic Danmaku Dodging|\nGain {Value1} |Graze|.\nDraw {Value2} card{Value2:plural one='' other='s'}.\nGain {Value3} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |혼돈의 탄막 회피|로 변신합니다.\n|그레이즈|를 {Value1} 얻습니다.\n카드를 {Value2}장 뽑습니다.\n|반사|를 {Value3} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |혼돈의 탄막 회피|로 변경됩니다.\n|그레이즈|를 {Value1} 얻습니다.\n카드를 {Value2}장 뽑습니다.\n|반사|를 {Value3} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "StatueOfLunacy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Tranform into |Fireworks of Lunacy|.\nGain {Block} |Block| and {Value1} |Reflection|.\nDiscard up to {Value2} card{Value2:plural one='' other='s'}. Gain {Block} |Block| and {Value1} |Reflection| for each card discarded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |광기의 불꽃놀이|로 변신합니다.\n|방어|를 {Block}, |반사|를 {Value1} 얻습니다.\n손에서 카드를 최대 {Value2}장까지 골라 버립니다. 버린 카드 1장마다 |방어|를 {Block}, |반사|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |광기의 불꽃놀이|로 변신합니다.\n방어를 {Block} 얻고 |반사|를 {Value1} 얻습니다.\n카드를 최대 {Value2}장 버립니다. 카드 1장당 방어를 {Block}, |반사|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DreamWorldFairy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}|Lunacy|: Transform into |Lunatic Dream World Fairy|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}|광기|: |광기의 꿈 세계의 요정|으로 변신합니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}|광기|: |광기의 꿈의 세계 요정|으로 변경됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "GoddessDivineProtection",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|\nGain {Value1} |Amulet|.\n|Block| is not lost at the start of your next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|부적|을 {Value1} 얻습니다.\n|방어|가 다음 턴이 되어도 사라지지 않습니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.\n|부적|을 {Value1} 얻습니다.\n방어가 다음 턴이 되도 사라지지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AsteroidLanding",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value2} card{Value2:plural one='' other='s'} from hand.\nDeal {Damage} damage.\nGain {Value1} |Vulnerable|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드를 최대 {Value2}장까지 골라 |소멸|시킵니다.\n피해를 {Damage} 줍니다.\n|취약|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "손에서 카드를 최대 {Value2}장 |소멸|시킵니다.\n피해를 {Damage} 줍니다.\n|취약|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "BusySchedule",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {NewBlock} |Block|.\n|Block| gained increases by {Value1} per card played this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {NewBlock} 얻습니다.\n이번 턴에 사용한 카드 1장마다 얻는 |방어|가 {Value1} 증가합니다."
+      },
+      "authorText": {
+        "ko": "방어를 {NewBlock} 얻습니다.\n이번 턴 동안 사용한 카드마다 얻는 방어가 {Value1} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Mutation",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|, {Value3} |Weak| and {Value4} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block}, |허약|을 {Value3}, |그레이즈|를 {Value4} 얻습니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻고 |허약| {Value3}, |그레이즈| {Value4}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DreamsOfPlaytime",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Dream World Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|꿈 세계의 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|꿈 세계의 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "LunaticEmbraceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, draw {Level} card{Level:plural one='' other='s'}. {Level:plural one='It' other='They'} |temporarily cost{Level:plural one='s' other=''}| {Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 카드를 {Level}장 뽑습니다. 그 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시 카드를 {Level}장 뽑습니다. 해당 카드{Level}는 |일시적으로| 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SunflowerFairy",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{FriendP}방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticDreamWorldFairy",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}|Dream| cards equal to half of the number of cards in the draw pile.\nIf there are more than {Value2} |Dream Card{Value2:plural one='' other='s'}|, add a |Nightmare| to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}뽑을 카드 더미에 있는 카드 수의 절반만큼 |꿈결|시킵니다.\n|꿈결 카드|가 {Value2}장을 넘으면 |악몽|을 한 장 버린 카드 더미에 섞어넣습니다."
+      },
+      "authorText": {
+        "ko": "{FriendA}뽑을 카드 더미에 있는 카드 수의 절반을 |꿈결|시킵니다.\n|꿈결| 카드가 {Value2}장 이상이라면 |악몽| 1장을 버린 카드 더미에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DreamWorldFairy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}|Lunacy|: Transform into |Lunatic Dream World Fairy+|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}|광기|: |광기의 꿈 세계의 요정+|으로 변신합니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}|광기|: |광기의 꿈의 세계 요정+|으로 변경됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HecatiaMoon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}|Moon Body|\n{FriendP} |Exile| up to {Value1} card{Value2:plural one='' other='s'} from the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}|달의 육체|\n{FriendP} 손에서 카드를 최대 {Value1}장{Value2:plural one='' other=''}까지 골라 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}|달의 육체|\n{FriendP} 손에서 카드를 최대 {Value1}장 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FlameWall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TorchPureFlameSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Torch's Pure Flame",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "횃불의 순수한 불꽃"
+      },
+      "authorText": {
+        "ko": "순수한 횃불의 불꽃"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsCalling",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Mania|.\nGain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광란|을 {Value1} 줍니다.\n|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광란|을 {Value1} 줍니다.\n방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsLunacy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Hell Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 지옥 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 지옥 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "UndyingFlame",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Vulnerable|.\nPut {Value2} random attack card{Value2:plural one='' other='s'} from the draw pile into hand, {Value2:plural one='it' other='they'} |temporarily cost{Value2:plural one='s' other=''}| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|취약|을 {Value1} 줍니다.\n뽑을 카드 더미에서 무작위 공격 카드 {Value2}장을 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|취약|을 {Value1} 줍니다.\n뽑을 카드 더미에서 무작위 공격 카드를 {Value2}장 손에 넣고, 해당 카드는 |일시적으로| 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "LockOnTouchSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until {PlayerName}'s next turn, apply {Count} |Lock On| to the first enemy that attacks {PlayerName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |록온|을 {Count} 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |록온|을 {Count} 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "PurifyNextTurnSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Purify Next Turn",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "다음 턴 순화"
+      },
+      "authorText": {
+        "ko": "소독 완료"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "GreaterFairyEnergyBSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add an |Occult| to the discard pile. It has |Replenish|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시 |괴이|를 한 장 버린 카드 더미에 섞어넣습니다. 그 카드는 |보충|을 갖습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, |괴이|를 버린 카드 더미에 1장 추가합니다. 해당 카드는 |보충|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TorchPureFlameSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals damage, apply X |Poison| and X |Lock On|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 피해를 줄 때마다 |중독|과 |록온|을 각각 X 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 피해를 줄 때마다, |중독| X 및 |록온|을 X 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "GreaterFairyEnergyPSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add {Level} |Rainbow{Level:plural one='' other='s'}| to the discard pile. {Level:plural one='It has' other='They have'} |Replenish|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시 |채홍|을 {Level}장 버린 카드 더미에 섞어넣습니다. 그 카드는 |보충|을 갖습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, |채홍|을 {Level}장 버린 카드 더미에 추가합니다. 해당 카드는 |보충|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "StarAndStripe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value1} time{Value1:plural one='' other='s'}.\nIf this card is |Exiled|, lose {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다.\n이 카드가 |소멸|되면 체력을 {Value2} 잃습니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다. 이 카드가 |소멸|되면 체력을 {Value2} 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Clownpiece",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "BlackFairyBoss",
+        "Move",
+        3
+      ],
+      "sourceLocale": "en",
+      "source": "Sickly Residue",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "병든 잔재"
+      },
+      "authorText": {
+        "ko": "눈부신 햇빛"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "UnderFloorboards",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of {Value1} Reimu cards to add to the hand. It |temporarily costs| {Mana}.\nAdd a |Yin-Yang Orb| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "레이무 카드 {Value1}장 중 하나를 골라 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다.\n|음양옥|을 한 장 얻습니다."
+      },
+      "authorText": {
+        "ko": "레이무 카드 {Value1}장 중 1장을 선택하여 손에 추가합니다. 해당 카드는 |일시적으로| 비용이 {Mana}입니다.\n|음양옥|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Mutation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Deal {Damage} damage {Value2} time{Value2:plural one='' other='s'} and gain {Value1} |Lock On|, or gain {Block} |Block|, {Value3} |Weak| and {Value4} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|선택|: 피해를 {Damage}씩 {Value2}번 주고 |록온|을 {Value1} 얻거나, |방어|를 {Block}, |허약|을 {Value3}, |그레이즈|를 {Value4} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|선택|: 피해를 {Damage}씩 {Value2}번 주고 |록온| {Value1}을 얻거나,\n방어를 {Block} 얻고 |허약| {Value3}, |그레이즈| {Value4}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WhatDoesntKillYou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} is afflicted with a debuff, draw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 부정적 효과를 받을 때마다 카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 디버프를 받을 때마다 카드를 {Value1}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ButterflyBackup",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Black Butterfl{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|흑호접+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |광기의 지원군+|으로 변경됩니다.\n|흑호접+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FireworksOfLunacy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life. Deal {Damage} damage twice.\nDiscard up to {Value2} card{Value2:plural one='' other='s'}. Deal damage an aditional time for each card discarded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "체력을 {Value1} 잃습니다. 피해를 {Damage}씩 두 번 줍니다.\n손에서 카드를 최대 {Value2}장까지 골라 버립니다. 버린 카드 1장마다 피해를 한 번 더 줍니다."
+      },
+      "authorText": {
+        "ko": "체력을 {Value1} 잃습니다. 피해를 {Damage}씩 두 번 줍니다.\n카드를 최대 {Value2}장 버립니다. 카드 1장당 피해를 한 번 더 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "GracefulFairyDodging",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Chaotic Danmaku Dodging+|\nGain {Value1} |Graze|.\nDraw {Value2} card{Value2:plural one='' other='s'}.\nGain {Value3} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |혼돈의 탄막 회피+|로 변신합니다.\n|그레이즈|를 {Value1} 얻습니다.\n카드를 {Value2}장 뽑습니다.\n|반사|를 {Value3} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |혼돈의 탄막 회피+|로 변경됩니다.\n|그레이즈|를 {Value1} 얻습니다.\n카드를 {Value2}장 뽑습니다.\n|반사|를 {Value3} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticHellFairy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Deal {Damage} damage to a random enemy {Value1} time{Value2:plural one='' other='s'} |r:OR| Deal {Damage2} damage to a random enemy {UpgradedValue} time{UpgradedValue:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}무작위 적에게 피해를 {Damage}씩 {Value1}번{Value2:plural one='' other=''} 줍니다. |r:또는| 무작위 적에게 피해를 {Damage2}씩 {UpgradedValue}번 줍니다."
+      },
+      "authorText": {
+        "ko": "{FriendP}무작위 적에게 피해를 {Damage}씩 {Value2}번 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Clownpiece",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "TorchOfMania",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Clownpiece| are added to the card pool.\nWhenever an enemy gains a debuff for the first time each turn, gain {Value1} |Temporary Firepower|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |클라운피스|의 전용 카드가 카드 풀에 추가됩니다.\n매 턴 적이 처음으로 부정적 효과를 받을 때마다 |일시 화력|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{BaseMana}를 마나 기반에 추가합니다. |클라운피스| 전용 카드가 카드 풀에 추가됩니다.\n매 턴마다 적이 처음으로 디버프를 받을 때마다 |일시 화력|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ButterflyBackup",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Black Butterfl{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|흑호접|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |광기의 지원군|으로 변경됩니다.\n|흑호접|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "EnterTheColosseum",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Temporary Firepower| and {Value3} |Lock On|.\nApply {Value1} |Mania| and {Value4} |Lock On|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|일시 화력|을 {Value2}, |록온|을 {Value3} 얻습니다.\n|광란|을 {Value1}, |록온|을 {Value4} 줍니다."
+      },
+      "authorText": {
+        "ko": "|일시 화력| {Value2}, |록온| {Value3}을 얻습니다.\n|광란| {Value1} 및 |록온| {Value4}를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "LockOnTouchSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Until {PlayerName}'s next turn, apply X |Lock On| to the first enemy that attacks {PlayerName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |록온|을 X 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |록온|을 X 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "StatueOfLunacy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Tranform into |Fireworks of Lunacy+|.\nGain {Shield} |Barrier| and {Value1} |Reflection|.\nDiscard up to {Value2} card{Value2:plural one='' other='s'}. Gain {Shield} |Barrier| and {Value1} |Reflection| for each card discarded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |광기의 불꽃놀이+|로 변신합니다.\n|보호막|을 {Shield}, |반사|를 {Value1} 얻습니다.\n손에서 카드를 최대 {Value2}장까지 골라 버립니다. 버린 카드 1장마다 |보호막|을 {Shield}, |반사|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |광기의 불꽃놀이+|로 변신합니다.\n|보호막|을 {Shield} 얻고 |반사|를 {Value1} 얻습니다.\n카드를 최대 {Value2}장 버립니다. 카드 1장당 |보호막|을 {Shield}, |반사|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Adaptation",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Value3} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block}, |허약|을 {Value3} 얻습니다."
+      },
+      "authorText": {
+        "ko": "방어 {Block}, |허약| {Value3}을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "PoisonTouchSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Until {PlayerName}'s next turn, apply X |Poison| to the first enemy that attacks {PlayerName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |중독|을 X 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |중독|을 X 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "PoisonTouchSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until {PlayerName}'s next turn, apply {Count} |Poison| to the first enemy that attacks {PlayerName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |중독|을 {Count} 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴까지, {PlayerName}를 처음 공격한 적에게 |중독|을 {Count} 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticBlackButterfly",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Deal {Damage} damage to a random enemy |r:OR| All enemies lose {LifeLoss} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}무작위 적에게 피해를 {Damage} 줍니다. |r:또는| 모든 적이 체력을 {LifeLoss} 잃습니다."
+      },
+      "authorText": {
+        "ko": "{FriendP}무작위 적에게 피해를 {Damage} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SenseAggression",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nIf an enemy intends to attack, gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n적이 공격하고자 한다면 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다. 적이 공격하고자 한다면 방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticDreamWorldFairy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}|Dream| {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}|꿈결| {Value1}."
+      },
+      "authorText": {
+        "ko": "{FriendP}|꿈결| {Value1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "NightmaresOfLunacy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Dream World Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 꿈 세계의 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 꿈 세계의 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticTorchIgnition",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Lunatic Torch|.\nGain {Value2} |Firepower|.\nAll enemies gain {Value3} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 횃불|을 얻습니다.\n|화력|을 {Value2} 얻습니다.\n모든 적이 |화력|을 {Value3} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광기의 횃불|을 얻습니다.\n|화력|을 {Value2} 얻습니다.\n모든 적들이 |화력|을 {Value3} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DreamWorldFairy",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Return up to {Value2} |Dream Card{Value2:plural one='' other='s'}| from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendU}버린 카드 더미에서 |꿈결 카드|를 최대 {Value2}개까지 골라 다시 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "{FriendU}버린 카드 더미에서 |꿈결| 카드를 최대 {Value2}장 손에 되돌립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "GreaterFairyEnergyPSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add a |Rainbow| to the discard pile. It has |Replenish|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시 |채홍|을 한 장 버린 카드 더미에 섞어넣습니다. 그 카드는 |보충|을 갖습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, |채홍|을 버린 카드 더미에 1장 추가합니다. 해당 카드는 |보충|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "Clownpiece",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "ClownpieceUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies. |Accurate|.\nTrigger the |f:Passive Skill| of each summoned |Teammate| in hand.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다. |명중|.\n손에 있는 모든 소환된 |동료|의 |f:패시브 능력|을 발동시킵니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다. |명중|.\n손에 있는 소환된 |동료|의 |f:패시브 능력|을 발동시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "PurifyNextTurnSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, |Purify| X.\nRemove this effect at the end of next turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴 시작 시 |순화| X.\n다음 턴 종료 시 이 효과가 사라집니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴 시작 시 |순화| X.\n다음 턴 종료 시 이 효과는 제거됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MoonOfLunacy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Moon Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 달 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 달 요정|을 {Value1}장 손에 추가. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HecatiaMoon",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}|Exile| {Value5} to {Value2} cards from hand. If there are more than {Value3} cards in exile, deal {newDmg} damage {Value4} times to each enemy. This damage increases by {Value6} per card in exile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendU}손에서 카드를 {Value5}장에서 {Value2}장까지 골라 |소멸|시킵니다. 소멸된 카드가 {Value3}장을 넘으면, 모든 적에게 피해를 {newDmg}씩 {Value4}번 줍니다. 이 피해는 소멸된 카드 1장마다 {Value6} 증가합니다."
+      },
+      "authorText": {
+        "ko": "{FriendU}손에서 카드를 {Value2}장까지 |소멸|시킵니다. |소멸|된 카드가 {Value3}장 이상이면, 모든 적에게 피해를 {newDmg}씩 {Value4}회 줍니다. 이 피해는 |소멸|된 카드마다 {Value6} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunarSupport",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Moon of Lunacy+|.\nAdd {Value1} |Moon Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |광기의 달+|로 변신합니다.\n|달 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |광기의 달+|로 변신합니다.\n|달 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HitAndRun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf an enemy intends to attack, gain {Value1} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n적이 공격하고자 한다면 |그레이즈|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. 적이 공격을하려한다면 |그레이즈|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "Clownpiece",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "WhiteFairyBoss",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Eager Fairy",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "의욕 넘치는 요정"
+      },
+      "authorText": {
+        "ko": "쉬운 요정"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunarSupport",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Moon of Lunacy|.\nAdd {Value1} |Moon Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |광기의 달|로 변신합니다.\n|달 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |광기의 달|로 변신합니다.\n|달 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "NaturesDefense",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Solar Phalanx+|.\nAdd {Value1} |Sunflower Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |태양의 전열+|로 변신합니다.\n|해바라기 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |태양의 전열+|로 변신합니다.\n|해바라기 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "NightmaresOfLunacy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Dream World Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 꿈 세계의 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 꿈 세계의 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsNature",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Hell's Lunacy+|.\nAdd {Value1} |Hell Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |지옥의 광기+|로 변신합니다.\n|지옥 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |지옥의 광기+|로 변신합니다.\n|지옥 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Racetrack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard {Value1} cards.\nDraw {Value2} cards, they |temporarily cost| {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 {Value1}장을 골라 버립니다.\n카드를 {Value2}장 뽑습니다. 그 카드들의 코스트가 |일시적으로| {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 버립니다.\n카드를 {Value2}장 뽑고, 해당 카드들의 비용이 |일시적으로| {Mana} 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MindBreak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Mania| and {Value2} |Temporary Firepower down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|광란|을 {Value1}, |일시 화력 저하|를 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. |광란| {Value1} 및 |일시 화력 저하| {Value2}를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ContinuousWarfare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Lock On|.\nGain {Value2} |Firepower|.\nIf an enemy intends to attack, shuffle a {SelfName} into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|록온|을 {Value1} 줍니다.\n|화력|을 {Value2} 얻습니다.\n적이 공격하고자 한다면 {SelfName}을 한 장 버린 카드 더미에 섞어넣습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. |록온|을 {Value1} 줍니다. |화력|을 {Value2} 얻습니다. 적이 공격하고자 한다면 {SelfName}을 버린 카드 더미에 섞어넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ChaoticDanmakuDodging",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Frail| and {Value1} |Vulnerable|.\nGain {Value2} |Graze|.\nDraw {Value3} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|연약|과 |취약|을 각각 {Value1} 얻습니다.\n|그레이즈|를 {Value2} 얻습니다.\n카드를 {Value3}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "|연약| {Value1} 및 |취약| {Value1}을 얻습니다.\n|그레이즈|를 {Value2} 얻고 카드를 {Value3}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DreamsOfPlaytime",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Dream World Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|꿈 세계의 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|꿈 세계의 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AFairysPurity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile up to {Value1} card{Value1:plural one='' other='s'} from the hand.\nGain {Value2} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드를 최대 {Value1}장까지 골라 소멸시킵니다.\n|부적|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "손에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n|부적|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsInferno",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} {Value1:plural one='|Flame|' other='|Flames|'} to hand.\nDraw {Value2} card{Value2:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Value1:plural one='|화염|' other='|화염|'}을 {Value1}장 얻습니다.\n카드를 {Value2}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "|화염|을 {Value1}장 손에 추가합니다.\n카드를 {Value2}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "InnerStrength",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nFor each of the following effects {PlayerName} has, gain {Value2} additional |Firepower|:\n|Weak|, |Vulnerable|, |Lock On|, |Purify|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|화력|을 {Value1} 얻습니다.\n{PlayerName}에게 아래 상태가 있다면, 상태 하나마다 |화력|을 추가로 {Value2} 얻습니다:\n|허약|, |취약|, |록온|, |순화|."
+      },
+      "authorText": {
+        "ko": "|화력|을 {Value1} 얻습니다.\n아래 상태 중 하나라도 있다면 그마다 |화력|을 추가로 {Value2} 얻습니다:\n|허약|, |취약|, |록온|, |순화|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "WhatDoesntKillYouSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "What Doesn't Kill You",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "나를 죽이지 못하는 고통은"
+      },
+      "authorText": {
+        "ko": "날 죽이지 못하는 고통은"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MixedMadness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Lunatic Torch|.\nIf |Lunatic Torch| is active, draw {Value3} card{Value3:plural one='' other='s'}.\nApply {Value2} |Mania|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 횃불|을 얻습니다.\n|광기의 횃불|이 활성화되어 있다면 카드를 {Value3}장 뽑습니다.\n|광란|을 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ko": "|광기의 횃불|을 얻습니다.\n|광기의 횃불|이 활성화되어 있다면 카드를 {Value3}장 뽑습니다.\n|광란| {Value2} 부여."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PurestFairyEssence",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Purify|.\nGain {Block} |Block|.\nUntil the start of next turn, apply {Value2} |Poison| and {Value3} |Lock On| to the next enemy that attacks {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|순화|를 {Value1} 얻습니다.\n|방어|를 {Block} 얻습니다.\n다음 턴 시작 전까지, {PlayerName}를 처음 공격한 적에게 |중독|을 {Value2}, |록온|을 {Value3} 줍니다."
+      },
+      "authorText": {
+        "ko": "|순화|를 {Value1} 얻습니다.\n방어를 {Block} 얻습니다.\n다음 턴 시작 전까지, 자신을 공격한 첫 적에게 |중독| {Value2} 및 |록온| {Value3}을 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsLunacy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Hell Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 지옥 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 지옥 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Adaptation",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Lock On| and {Value2} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|록온|을 {Value1}, |그레이즈|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|록온| {Value1}, |그레이즈| {Value2}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "GreaterFairyEnergyBSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add {Level} |Occult{Level:plural one='' other='s'}| to the discard pile. {Level:plural one='It has' other='They have'} |Replenish|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시 |괴이|를 {Level}장 버린 카드 더미에 섞어넣습니다. 그 카드는 |보충|을 갖습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, {Level} |괴이| 카드를 {Level}장 버린 카드 더미에 추가합니다. 해당 카드는 |보충|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "NaturesDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Solar Phalanx|.\nAdd {Value1} |Sunflower Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |태양의 전열|로 변신합니다.\n|해바라기 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |태양의 전열|로 변신합니다.\n|해바라기 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SanityIsOverrated",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Mania| to each enemy.\nGain {Value3} |Graze| and {Value2} |Static Charge|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |광란|을 {Value1} 줍니다.\n|그레이즈|를 {Value3}, |정전기|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 |광란|을 {Value1} 줍니다. |그레이즈| {Value3}과 |정전기| {Value2}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MonsterClown",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Weak|, |Vulnerable|, |Lock On|, |Poison|, |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|허약|, |취약|, |록온|, |중독|, |일시 화력 저하|를 각각 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n|허약|, |취약|, |록온|, |중독|, |일시 화력 저하|를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "GreaterFairyEnergy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, add a |Rainbow| to the discard pile. It has |Replenish|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "턴 종료 시 |채홍|을 한 장 버린 카드 더미에 섞어넣습니다. 그 카드는 |보충|을 갖습니다."
+      },
+      "authorText": {
+        "ko": "턴 종료 시 |채홍| 1장을 버린 카드 더미에 추가합니다. 이 카드는 |보충|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunarShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticBlackButterfly",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Trigger the effect of both |f:Passive Skills|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}|f:패시브 능력| 두 가지를 모두 발동합니다."
+      },
+      "authorText": {
+        "ko": "{FriendA}모든 적에게 피해를 {activeDmg} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "GreaterFairyEnergy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, add an |Occult| to the discard pile. It has |Replenish|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "턴 종료 시 |괴이|를 한 장 버린 카드 더미에 섞어넣습니다. 그 카드는 |보충|을 갖습니다."
+      },
+      "authorText": {
+        "ko": "턴 종료 시 |괴이| 1장을 버린 카드 더미에 추가합니다. 이 카드는 |보충|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MoonOfLunacy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Moon Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 달 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 달 요정+|을 {Value1}장 손에 추가. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "PurifyNextTurnSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, |Purify| {Level}.\nRemove this effect at the end of next turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴 시작 시 |순화| {Level}.\n다음 턴 종료 시 이 효과가 사라집니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴 시작 시 |순화| {Level}.\n다음 턴 종료 시 이 효과는 제거됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Mockery",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Lock On|.\nDraw {Value2} cards. They |temporarily cost| {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|록온|을 {Value1} 얻습니다.\n카드를 {Value2}장 뽑습니다. 그 카드들의 코스트가 |일시적으로| {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "|록온|을 {Value1} 얻습니다.\n카드를 {Value2}장 뽑습니다. 이 카드들의 비용이 |일시적으로| {Mana}만큼 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "UnderFloorboards",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of {Value1} Reimu cards to add to the hand. It |temporarily costs| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "레이무 카드 {Value1}장 중 하나를 골라 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경됩니다."
+      },
+      "authorText": {
+        "ko": "레이무 카드 {Value1}장 중 1장을 선택하여 손에 추가합니다. 해당 카드는 |일시적으로| 비용이 {Mana}입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticSunflowerFairy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{FriendP}방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TorchPureFlameSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals damage, apply {Level} |Poison| and {Level} |Lock On|",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 피해를 줄 때마다 |중독|과 |록온|을 각각 {Level} 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 피해를 줄 때마다, |중독| {Level} 및 |록온|을 {Level} 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TerrorizeSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, lose {Value1} life.\nInflict {Value2} |Vulnerable| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 체력을 {Value1} 잃고,\n모든 적에게 |취약|을 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시 체력을 {Value1} 잃고,\n모든 적에게 |취약|을 {Value2} 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TerrorizeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, lose {Value1} life.\nInflict {Value2} |Vulnerable| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시 체력을 {Value1} 잃고,\n모든 적에게 |취약|을 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시 체력을 {Value1} 잃고,\n모든 적에게 |취약|을 {Value2} 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HiddenApollo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| your hand.\nFor each card exiled, draw that many cards next turn and gain that much |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에 있는 카드를 모두 |소멸|시킵니다.\n소멸시킨 카드 1장마다 다음 턴에 카드를 1장 뽑고 |일시 화력|을 1 얻습니다."
+      },
+      "authorText": {
+        "ko": "손에 있는 카드를 |소멸|시킵니다.\n|소멸|한 카드 수만큼 다음 턴에 카드를 뽑고 |일시 화력|을 그 수만큼 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ResidualImpurity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply |Poison| equal to the unblocked amount of damage dealt.\nWhen afflicted with a debuff, return {SelfName} from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n막히지 않은 피해량만큼 |중독|을 줍니다.\n부정적 효과를 받을 때, 버린 카드 더미에 있는 {SelfName}을 손으로 되돌립니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n막히지 않은 피해량만큼 |중독|을 줍니다.\n디버프를 받을 때, 버린 카드 더미에서 {SelfName}을 손으로 되돌립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsInferno",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} {Value1:plural one='|Flame|' other='|Flames|'} to hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Value1:plural one='|화염|' other='|화염|'}을 {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ko": "|화염|을 {Value1}장 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Bloodlust",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value3} |Vulnerable|.\nGain {Value4} |Vulnerable|.\nDraw {Value1} card{Value1:plural one='' other='s'}.\nIf an enemy intends to attack, gain {Value2} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "적에게 |취약|을 {Value3} 줍니다.\n|취약|을 {Value4} 얻습니다.\n카드를 {Value1}장 뽑습니다.\n적이 공격하고자 한다면 |일시 화력|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|취약|을 {Value3} 주고, 자신에게 |취약| {Value4}를 줍니다.\n카드를 {Value1}장 뽑습니다.\n적이 공격하고자 한다면 |일시 화력|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ForgottenMaid",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} of {Value2} teammates to add to hand {Value3} times.\nChosen teammates enter hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Value2}명의 동료 중 {Value1}명을 골라 손으로 가져오는 일을 {Value3}번 합니다.\n고른 동료는 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "{Value2}명의 동료 중 {Value1}명을 {Value3}번 손에 추가합니다.\n추가된 동료는 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AFairysPurity",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile up to {Value1} card{Value1:plural one='' other='s'} from the hand, draw and discard pile.\nGain {Value2} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손, 뽑을 카드 더미, 버린 카드 더미에서 카드를 최대 {Value1}장까지 골라 소멸시킵니다.\n|부적|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "손, 뽑을 카드 더미, 버린 카드 더미에서 카드를 최대 {Value1}장 |소멸|시킵니다.\n|부적|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticSupport",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Black Butterfl{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 흑호접|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 흑호접|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Terrorize",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life and apply {Value2} |Vulnerable| to each enemy.\nAt the start of {PlayerName}'s turn, repeat this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "체력을 {Value1} 잃고 모든 적에게 |취약|을 {Value2} 줍니다.\n{PlayerName}의 턴 시작 시 이 효과를 반복합니다."
+      },
+      "authorText": {
+        "ko": "체력을 {Value1} 잃고 모든 적에게 |취약| {Value2}를 줍니다. {PlayerName}의 턴 시작 시 이 효과를 반복합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LunaticSupport",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Black Butterfl{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 흑호접+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 흑호접+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Clownpiece",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "TorchOfLunacy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Clownpiece| are added to the card pool.\nAt the start of {PlayerName}'s first turn each combat, add a |Lunatic Torch Ignition| to the hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |클라운피스|의 전용 카드가 카드 풀에 추가됩니다.\n전투마다 {PlayerName}의 첫 턴 시작 시 |광기의 횃불 점화|를 손에 추가합니다."
+      },
+      "authorText": {
+        "ko": "{BaseMana}를 마나 기반에 추가합니다. |클라운피스| 전용 카드가 카드 풀에 추가됩니다.\n전투마다 {PlayerName}의 첫 턴 시작 시 |광기의 횃불 점화|를 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HakureiMartialArts",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf {PlayerName} has |Temporary Firepower|, gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}가 |일시 화력|을 가지고 있다면 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. {PlayerName}가 |일시 화력|을 가지고 있다면 방어를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "WhatDoesntKillYouSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} is aflicted with a debuff, draw {Level} card{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 부정적 효과를 받을 때마다 카드를 {Level}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 디버프를 받을 때마다 카드를 {Level}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Mutation",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} time{Value2:plural one='' other='s'} and gain {Value1} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value2}번 주고 |록온|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}씩 {Value2}번 주고 |록온| {Value1}을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SolarPhalanx",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Sunflower Fair{Value1:plural one='y' other='ies'}+| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 해바라기 요정+|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 해바라기 요정+|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DreamWorldFairy",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}|Dream| {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}|꿈결| {Value1}."
+      },
+      "authorText": {
+        "ko": "{FriendP}|꿈결| {Value1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HellsNature",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Hell's Lunacy|.\nAdd {Value1} |Hell Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |지옥의 광기|로 변경됩니다.\n|지옥 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |지옥의 광기|로 변경됩니다.\n|지옥 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FireworksOfLunacy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life. Deal {Damage} damage twice.\nDiscard up to {Value2} card{Value2:plural one='' other='s'}. Deal damage an aditional time for each card discarded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "체력을 {Value1} 잃습니다. 피해를 {Damage}씩 두 번 줍니다.\n손에서 카드를 최대 {Value2}장까지 골라 버립니다. 버린 카드 1장마다 피해를 한 번 더 줍니다."
+      },
+      "authorText": {
+        "ko": "체력을 {Value1} 잃습니다. 피해를 {Damage}씩 두 번 줍니다.\n카드를 최대 {Value2}장 버립니다. 버린 카드 1장당 피해를 한 번 더 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PureLifeforce",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} card{Value1:plural one='' other='s'} in hand.\n{Value1:plural one='It costs' other='They cost'} {Mana} for the rest of combat, then {Value1:plural one='is' other='are'} discarded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드를 {Value1}장 고릅니다.\n그 카드는 전투가 끝날 때까지 코스트가 {Mana}로 변경되며, 이후 버려집니다."
+      },
+      "authorText": {
+        "ko": "손에 있는 카드를 {Value1}장 선택합니다. 해당 카드는 전투가 끝날 때까지 비용이 {Mana}가 되고 이후 버려집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Clownpiece",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "WhatDoesntKillYouSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} is aflicted with a debuff, draw X cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}가 부정적 효과를 받을 때마다 카드를 X장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 디버프를 받을 때마다 카드를 X장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SolarPhalanx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Lunatic Sunflower Fair{Value1:plural one='y' other='ies'}| to the hand. {Value1:plural one='It enters' other='They enter'} the hand summoned.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기의 해바라기 요정|을 {Value1}장 얻습니다. 소환된 상태로 손에 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|광기의 해바라기 요정|을 {Value1}장 손에 추가합니다. 소환된 상태로 손에 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Adaptation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Lunacy|: Transform into |Mutation|.\n|Choose|: Gain {Value1} |Lock On| and {Value2} |Graze|, or gain {Block} |Block| and {Value3} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|광기|: |변이|로 변신합니다.\n|선택|: |록온|을 {Value1}, |그레이즈|를 {Value2} 얻거나, |방어|를 {Block}, |허약|을 {Value3} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|광기|: |변이+|로 변경됩니다.\n|선택|: |록온| {Value1}, |그레이즈| {Value2}를 얻거나 또는 방어 {Block}, |허약| {Value3}을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "IntimidatingFlame",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nApply {Value1} |Weak| to self and apply {Value2} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n자신에게 |허약|을 {Value1} 주고, 모든 적에게 |일시 화력 저하|를 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.\n자신에게 |허약|을 {Value1} 주고, 모든 적에게 |일시 화력 저하|를 {Value2} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Clownpiece",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MonsterClown",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} times.\nApply {Value1} |Weak|, |Vulnerable|, |Lock On|, |Poison|, |Temporary Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|허약|, |취약|, |록온|, |중독|, |일시 화력 저하|를 각각 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|허약|, |취약|, |록온|, |중독|, |일시 화력 저하|를 {Value1} 줍니다."
+      }
+    }
+  ]
+}

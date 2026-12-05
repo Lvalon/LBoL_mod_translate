@@ -1,0 +1,2651 @@
+{
+  "schema": 1,
+  "workshopId": "3603666520",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "FixedSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Cost increases temporarily when played. Returns to hand when discarded or moved to draw pile.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打出后费用临时增加。被弃置或移至抽牌堆时，会重新进入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "打出后费用临时增加 {Mana}，被弃置和移至抽牌堆时，会重新进入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilitySc",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lower the cost of cards entering your hand by {Mana}.\nThis effect is disabled for the rest of the turn if the current card type matches the previous one.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当有牌进入手中，其费用降低{Mana}。\n如果当前牌的类型与上一张相同，则本回合剩余时间内此效果失效。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当有牌进入手中，降低{Mana}。当打出的牌类型与上一张相同，本回合失效。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsMoonChasmSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Total cost of the top card in the discard pile. 0 if empty.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "弃牌堆顶牌的总费用，弃牌堆为空时为0。"
+      },
+      "authorText": {
+        "zh-Hans": "弃牌牌堆顶牌的总费用，弃牌堆为空时为0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsLsyl",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} layers of |Dodge|.\nFor every {Value2} |Moonchasm|, add 1 upgraded |False Moon| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n每有 {Value2} 点|月渊值|，向抽牌堆添加一张升级后的|虚假之月|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|闪避|，每 {Value2} 点|月渊值|，向抽牌堆添加一张升级后的|虚假之月|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedHws",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add 1 upgraded |Shangqing Seal| to both the draw and discard piles.\nThey have |Exile| and |Null|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "向抽牌堆和弃牌堆各添加一张升级后的|上清印|。\n它们具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "向抽牌堆，和弃牌堆各添加一张升级后的|上清印|，它们拥有|放逐|、|虚无|。。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedSqy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nChoose 1 card from your hand to exile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n选择一张手牌放逐。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌，选择一张手牌|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsZhxs",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first card played each turn with cost {Mana} is played twice.\nTakes effect next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合打出的第一张费用为 {Mana} 的牌会打出两次。\n下回合开始生效。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}每回合打出的第一张费用为 {Mana} 的牌会打出两次。\n下回合开始生效。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedLty",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly reduce the cost of all |Fixed| cards by {Value1} points.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "所有|固定|牌的费用随机降低 {Value1} 点。"
+      },
+      "authorText": {
+        "zh-Hans": "所有|固定|牌费用随机降低 {Value1} 点。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityWound",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Take {Value1} damage when {SelfName} leaves the hand zone.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{SelfName}离开手牌区时，受到 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "{SelfName}离开手牌区时，受到 {Value1} 伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionRaySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Thunder| → |Fire|: Apply 1 turn of |Vulnerable|.\n|Thunder| → |Water|: Damage dealt is 0.25×.\n|Thunder| → |Wind|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Thunder| → |Ice|: Apply 1 turn of |Special Fragile|.\n|Thunder| → |Rock|: Gain 3 |Shield|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|雷元素|→|火元素|：施加1回合|易伤|。\n|雷元素|→|水元素|：造成伤害为0.25倍。\n|雷元素|→|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|雷元素|→|冰元素|：施加1回合|专用脆弱|。\n|雷元素|→|岩元素|：自身获得3点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|雷元素|->|火元素|：施加1回合|易伤|。\n|雷元素|->|水元素|：造成伤害为0.25倍。\n|雷元素|->|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|雷元素|->|冰元素|：施加1回合|专用脆弱|。\n|雷元素|->|岩元素|：自身获得3点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedHcy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\nIf played and total cost ≥ {Value1}, gain additional mana equal to cost, then exile {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Mana}。\n如果打出时总费用不低于 {Value1}，则额外获得等同于该费用的法力，然后放逐{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Mana}。\n如果打出时，费用总和不少于 {Value1},额外获得打出时的费用，|放逐|{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYsth",
+        "UpgradedExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly change {PlayerName}'s |Element|, gain {Mana3}, draw 1 card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "随机转变{PlayerName}的|元素|，获得 {Mana3}，抽一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "随机转变{PlayerName}|元素|，获得 {Mana3}，抽一张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityScarSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |Wound| of value equal to layers, then remove.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合开始时，向手中添加一张数值等于层数的|伤口|，然后移除该状态。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合开始时，向手中添加一张伤害为层数的|伤口|，然后移除该状态。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityKcSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During {PlayerName}'s turn, all cards in hand are temporarily reduced to {Mana} cost.\nDraw 1 card each time you play a card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合内，手中所有牌的费用暂时调整为 {Mana}。\n每打出一张牌，抽一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合结束前，手中的牌费用调整为 {Mana}，每打出一张牌，抽一张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsDwxt",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All ability cards with total cost ≥ {Value1} have their cost set to {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，总费用不低于 {Value1} 的能力牌费用调整为 {Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "本场战斗中，总费用不少于 {Value1} 费的能力卡能力牌费用调整为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionWindSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Wind| → |Fire|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Wind| → |Water|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Wind| → |Thunder|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Wind| → |Ice|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|风元素|→|火元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|风元素|→|水元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|风元素|→|雷元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|风元素|→|冰元素|：对全体目标追加造成未被格挡的0.25倍的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "|风元素|->|火元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|风元素|->|水元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|风元素|->|雷元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|风元素|->|冰元素|：对全体目标追加造成未被格挡的0.25倍的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsFzt",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All status cards in battle have their cost set to {Mana}.\nRemove |Prohibited| and replace with |Exile|.\nGain {AddMana} when playing a status card.\nAt the end of {PlayerName}'s turn, add 1 |Glare| to the draw pile.\nImmediately add 1 |Glare| to hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗中所有状态牌的费用调整为 {Mana}。\n移除|禁止|，改为|放逐|。\n打出状态牌后获得 {AddMana}。\n{PlayerName}回合结束时，向抽牌堆添加一张|眩光|。\n立刻向手牌中添加一张|眩光|。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗中所有状态卡调整为 {Mana}，移除|禁止|改为|放逐|。\n打出状态卡后获得 {AddMana}。\n{PlayerName}回合结束后，向抽到堆添加一张|眩光|。\n立刻向手牌中添加一张|眩光|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsHhy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Bring up to {Value1} cards from exile back to hand.\n{SelfName} leaves combat after being played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从放逐区选择至多 {Value1} 张牌放回手牌。\n{SelfName}打出后移出战斗。"
+      },
+      "authorText": {
+        "zh-Hans": "从放逐区选择至多 {Value1} 张牌进入手牌。\n{SelfName}打出后移出战斗"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsTyyb",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add 1 |p:completely random| card to your hand.\nIt has |Exile|, |Null|, is temporarily reshaped to {Mana}, and has a maximum cost of |Corona|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将一张|p:完全随机|的牌加入手中。\n它具有|放逐|和|虚无|，暂塑为 {Mana}，且费用最高为|日冕值|。"
+      },
+      "authorText": {
+        "zh-Hans": "将一张|p:完全随机|的牌加入手中，具有|放逐|，|虚无|，|暂塑|为 {Mana}，随机的牌费用最高为|日冕值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "FixedSgdhSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fixed| effect changes to temporarily increase cost by {Mana} each time it's played.\nEach time you play a |Fixed| card, add 1 random card to hand, reshaped to {ShowMana}, with |Exile| and |Null|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|固定|效果改变为每次打出时费用临时增加 {Mana}。\n每次打出|固定|牌时，向手中添加一张随机牌，暂塑为 {ShowMana}，并具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "|固定|效果改变为每次打出时费用临时增加 {Mana}。\n每次打出|固定|牌时，向手中添加一张随机牌，暂塑为 {ShowMana}，拥有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLds",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to your current base |Block| value to all enemies whenever you play a defense card.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出防御牌时，对所有敌人造成等同于当前基础|格挡|值的伤害。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的防御卡时，对全部敌人造成单段基础|格挡|值的伤害。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsJszq",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all negative effects.\nGain {Value1} |Amulet| and |Protection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "移除所有负面效果。\n获得 {Value1} 层|护身符|和|庇护|。"
+      },
+      "authorText": {
+        "zh-Hans": "移除所有负面效果，获得 {Value1} |护身符| 和 |庇护|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLdgSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain half the damage of each attack card played as |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出攻击牌时，获得其单段伤害一半的|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的攻击卡时，可以获得单段攻击值一半的|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryYuxiang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "While in hand, whenever you play a |Mimic card|, {SelfName}'s values increase by {Value1} this combat.\nAt the end of your turn, gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在手中时，每打出一张|拟态牌|，{SelfName}的数值在本场战斗中增加 {Value1}。\n回合结束时，获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "在手中时，打出|拟态牌|后，{SelfName}的数值在本次战斗中增加 {Value1}。\n回合结束获得 {Block} |格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryJinglian",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card in hand.\nRemove its Any and Colorless cost.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择一张手牌。\n移除其任意色和无色费用。"
+      },
+      "authorText": {
+        "zh-Hans": "选择一张手牌，移除其任意和无色费用。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionFragilSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce |Block| and |Shield| by 30%, lasting {Duration} turns.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "使|格挡|和|护盾|降低 30%，持续 {Duration} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "获得|格挡|和|护盾|降低30%,持续一定回合数"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityKc",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Automatically play upon entering hand.\nDuring {PlayerName}'s turn, all cards in hand are temporarily reduced to {Mana} cost.\nDraw 1 card each time you play a card.\nEnd turn after playing {Value1} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "进入手中时自动打出。\n{PlayerName}的回合内，手中所有牌的费用暂时调整为 {Mana}。\n每打出一张牌，抽一张牌。\n打出 {Value1} 张牌后结束回合。"
+      },
+      "authorText": {
+        "zh-Hans": "|进入手中时|自动打出，{PlayerName}回合结束前，手中的牌费用调整为 {Mana}，每打出一张牌，抽一张牌\n打出 {Value1} 张牌后结束回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityScSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lower the cost of incoming cards by {Mana}. Disabled for the rest of the turn if the current card type matches the previous one.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当有牌进入手中，其费用降低 {Mana}。如果当前牌的类型与上一张相同，则本回合剩余时间内此效果失效。"
+      },
+      "authorText": {
+        "zh-Hans": "每当有牌进入手中，降低 {Mana}。当打出的牌类型与上一张相同，本回合失效。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsXkzw",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Available types: Ability, Misfortune, Item, Status, Companion.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "可选类型：能力牌、厄运牌、道具牌、状态牌、同伴牌。"
+      },
+      "authorText": {
+        "zh-Hans": "可选类型：能力，厄运，道具，状态，同伴。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityJy2Se",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 layer of |Charged| when playing a non-skill card of the same type as the previous one.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出与上一张类型相同的非技能牌时，获得 1 层|充能|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出非技能牌且与上一张类型相同，获得一层|充能|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityYy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Flaw|.\nAfter playing a card, if |Flaw| is present, remove it and gain |Unmatched|.\nIf |Unmatched| is present, remove it and gain |Flaw|.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得|破绽|。\n打出牌后，如果存在|破绽|，将其移除并获得|无双|。\n如果存在|无双|，将其移除并获得|破绽|。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "获得|破绽|。\n打出牌后，如果存在|破绽|，移除|破绽|并获得|无双|。\n如果存在|无双|，移除|无双|并获得|破绽|。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsTxzq",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} points of |Shield| and {Block} points of |Block|.\nDouble |Block| and |Shield|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Shield} 点|护盾|和 {Block} 点|格挡|。\n使|格挡|和|护盾|翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Shield} 点|护盾|和 {Block} 点|格挡|，使|格挡|和|护盾|翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsTyyb",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Show {Value1} |p:completely random| cards, choose one to add to your hand.\nIt has |Exile|, |Null|, is temporarily reshaped to {Mana}, and has a maximum cost of |Corona|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "展示 {Value1} 张|p:完全随机|的牌，选择其中一张加入手中。\n它具有|放逐|和|虚无|，暂塑为 {Mana}，且费用最高为|日冕值|。"
+      },
+      "authorText": {
+        "zh-Hans": "展示 {Value1} 张|p:完全随机|的牌，选择其中一张加入手中，具有|放逐|，|虚无|，|暂塑|为 {Mana}，随机的牌费用最高为|日冕值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsExhibit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Grants base {Mana} mana.\nAfter you play {Value1} cards, add a matching summonable card to your hand.\nCards from the Mystical Summons exhibit pack are added to the pool.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力 {Mana}。\n每打出 {Value1} 张牌后，将符合召唤配方的卡牌加入手中。\n神秘召唤展品包卡牌会加入牌池。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力 {Mana}。\n每当{PlayerName}打出 {Value1} 张牌后，将符合召唤配方的卡牌加入手中。\n神秘召唤展品包卡牌会加入牌池。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionWaterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Water| → |Fire|: Damage dealt is 2×.\n|Water| → |Wind|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Water| → |Thunder|: Damage dealt is 0.25×.\n|Water| → |Ice|: Apply |Cold|.\n|Water| → |Rock|: Gain 3 |Shield|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|水元素|→|火元素|：造成伤害为2倍。\n|水元素|→|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|水元素|→|雷元素|：造成伤害为0.25倍。\n|水元素|→|冰元素|：施加|寒冷|。\n|水元素|→|岩元素|：自身获得3点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|水元素|->|火元素|：造成伤害为2倍。\n|水元素|->|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|水元素|->|雷元素|：造成伤害为0.25倍。\n|水元素|->|冰元素|：施加|寒冷|。\n|水元素|->|岩元素|：自身获得3点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsGfyt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Block} points of |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Block} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityJySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 layer of |Spirit Fragment| when playing a non-skill card of the same type as the previous one.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出与上一张类型相同的非技能牌时，获得 1 层|神游碎片|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出非技能牌且与上一张类型相同，获得一层|神游碎片|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsHypf",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 card from the draw pile and discard pile, place it on top.\nGain |Shimmer| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从抽牌堆和弃牌堆中选择一张牌，将其置于抽牌堆顶。\n获得|闪耀| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "从抽牌堆和弃牌堆选择一张牌放在抽牌堆顶，并获得|闪耀| {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYsth",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Gain {Mana}; randomly change {PlayerName}'s |Element|, gain {Mana3}, draw 1 card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抉择|：获得 {Mana}；随机转变{PlayerName}的|元素|，获得 {Mana3}，抽一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|抉择|:获得 {Mana};随机转变{PlayerName}|元素|，获得 {Mana3}，抽一张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionFireSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fire| → |Water|: Damage dealt is 1.5×.\n|Fire| → |Wind|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Fire| → |Thunder|: Apply 1 turn of |Vulnerable|.\n|Fire| → |Ice|: Damage dealt is 2×.\n|Fire| → |Rock|: Gain 3 |Shield|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|火元素|→|水元素|：造成伤害为1.5倍。\n|火元素|→|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|火元素|→|雷元素|：施加1回合|易伤|。\n|火元素|→|冰元素|：造成伤害为2倍。\n|火元素|→|岩元素|：自身获得3点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|火元素|->|水元素|：造成伤害为1.5倍。\n|火元素|->|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|火元素|->|雷元素|：施加1回合|易伤|。\n|火元素|->|冰元素|：造成伤害为2倍。\n|火元素|->|岩元素|：自身获得3点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityBq",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When taking damage on an odd-numbered turn, instead gain an equivalent amount of |Scar|.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在奇数回合受到伤害时，改为获得等量的|伤痕|。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "奇数回合时减少生命时，改为获得等量的|伤痕|。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYsht",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} points of |Block|.\nIf {PlayerName} has |Rock Element|, gain half of that amount as |Shield|; otherwise, transform into |Rock Element|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果{PlayerName}具有|岩元素|，则额外获得其一半数值的|护盾|；否则转变为|岩元素|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果{PlayerName}存在|岩元素|，再获得一半|护盾|;反之转变为|岩元素|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionXlSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, remove your |Element|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合结束时，移除自身|元素|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合结束时时，移除自身|元素|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityFlawSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage taken by {PlayerName} is doubled.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}受到的伤害翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}受到的的伤害翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsLxy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nFor each point of |Moonchasm|, add 1 |Astrology| card to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n每有 1 点|月渊值|，向手中添加一张|占星|。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌，每点|月渊值|向手中添加一张|占星|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsHhj",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nThen deal half that damage again |Corona| times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n然后再造成|日冕值|次伤害，每次为该伤害的一半。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。再造成|日冕值|次一半的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityFlawSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage taken by {PlayerName} is doubled.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}受到的伤害翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}受到的的伤害翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYsswSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Level} |Grace| and 1 layer of |Charged| when changing |Element|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当|元素|变化时，获得 {Level} 点|神恩|和 1 层|充能|。"
+      },
+      "authorText": {
+        "zh-Hans": "元素变动时，获得 {Level} 点|神恩|和一层|充能|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedHws",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add 1 upgraded |Shangqing Seal| to the draw pile, discard pile, and hand.\nThey have |Exile| and |Null|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "向抽牌堆、弃牌堆和手牌各添加一张升级后的|上清印|。\n它们具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "向抽牌堆，弃牌堆和手中各添加一张升级后的|上清印|，它们拥有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsAlwaysBrightSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Increases card cost while in draw or discard pile. Reduces cost upon entering hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "位于抽牌堆和弃牌堆时，卡牌费用增加；进入手中时，费用降低。"
+      },
+      "authorText": {
+        "zh-Hans": "位于抽牌堆和弃牌堆时，卡牌费用额外，进入手中时，费用降低。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsTxzq",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} points of |Shield|.\nDouble |Block| and |Shield|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n使|格挡|和|护盾|翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Shield} 点|护盾|，使|格挡|和|护盾|翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsJjscSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove |Prohibited| from all misfortune and status cards in battle, replacing with |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "移除战斗中所有厄运牌和状态牌的|禁止|，改为|放逐|。"
+      },
+      "authorText": {
+        "zh-Hans": "移除战斗中所有厄运和状态牌的禁止，改为放逐。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "EnchantShexingSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Its cost becomes 0-3 and can be paid with any mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抽取时|：费用变为 0-3，可使用任意法力支付。"
+      },
+      "authorText": {
+        "zh-Hans": "|抽到时|：费用变为 0-3，可以使用任意法力支付。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsHqmr",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Next attack deals {Value1} times damage.\nNext damage taken becomes {Value1} times damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "下次攻击造成 {Value1} 倍伤害。\n下次受到的伤害变为 {Value1} 倍。"
+      },
+      "authorText": {
+        "zh-Hans": "下次攻击造成 {Value1} 倍伤害，下次受伤改为受到 {Value1} 倍伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionWjddSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Level} |Block| when changing |Element|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当|元素|变化时，获得 {Level} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "元素变动时，获得 {Level} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryZangsong",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile all cards in hand without |Mimic|.\nDraw 1 card for each.\nAdd {Value1} |Purity| to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "放逐手中所有不具有|拟态|的牌。\n每放逐一张，抽一张牌。\n将 {Value1} 张|纯粹|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "放逐手中所有不具有|拟态|的牌，每放逐一张抽 1 张牌。\n将 {Value1} 张|纯粹|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYsth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Gain {Mana}; randomly change {PlayerName}'s |Element|, gain {Mana2}, draw 1 card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抉择|：获得 {Mana}；随机转变{PlayerName}的|元素|，获得 {Mana2}，抽一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|抉择|:获得 {Mana};随机转变{PlayerName}|元素|，获得 {Mana2}，抽一张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLdg",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain half the base damage of each attack card played as |Block|, with a minimum of {Value2} points.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出攻击牌时，获得其单段基础伤害一半的|格挡|，最少获得 {Value2} 点。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的攻击卡时，可以获得单段基础攻击值一半的|格挡|，最低获得 {Value2}点。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityWsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains |Block| or |Shield|, remove |Block| and deal damage equal to its value to a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}获得|格挡|或|护盾|时，移除该|格挡|，并对随机敌人造成等同于其数值的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}获得|格挡|或|护盾|时，移除|格挡|，对随机敌人造成等量的|精准|伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsHy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} points of |Block|.\nFor each point of |Moonchasm|, increase |Block| by {Value1}%, and gain {Value2}% additional |Block| as |Shield|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n每有 1 点|月渊值|，使|格挡|提升 {Value1}%，并额外获得相当于 {Value2}% |格挡|的|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。每点|月渊值|使|格挡|提升 {Value1}%，获得 {Value2}%格挡值点的护盾"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsLsyl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} layers of |Dodge|.\nFor every {Value2} |Moonchasm|, add 1 |False Moon| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n每有 {Value2} 点|月渊值|，向抽牌堆添加一张|虚假之月|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|闪避|，每 {Value2} 点|月渊值|，向抽牌堆添加一张|虚假之月|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsHbhd",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} layers of |Frozen Armor|.\nGain {Value2} layers of |Ice Matrix|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|寒冰甲|。\n获得 {Value2} 层|冰冻矩阵|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|寒冰甲|，{Value2} 层|冰冻矩阵|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryZangsong",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile all cards in hand without |Mimic|.\nDraw 1 card for each.\nAdd {Value1} |Purity| to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "放逐手中所有不具有|拟态|的牌。\n每放逐一张，抽一张牌。\n将 {Value1} 张|纯粹|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "放逐手中所有不具有|拟态|的牌，每放逐一张抽 1 张牌。\n将 {Value1} 张|纯粹|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsHypf",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 card from the draw pile and place it on top.\nGain |Shimmer| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从抽牌堆中选择一张牌，将其置于抽牌堆顶。\n获得|闪耀| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "从抽牌堆选择一张牌放在抽牌堆顶，并获得|闪耀| {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsZhxs",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "The first card played each turn with cost {Mana} is played twice.\nTakes effect immediately.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合打出的第一张费用为 {Mana} 的牌会打出两次。\n立刻生效。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}每回合打出的第一张费用为 {Mana} 的牌会打出两次。\n立刻生效。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsHy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} points of |Block|.\nFor each point of |Moonchasm|, increase |Block| by {Value1}%.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n每有 1 点|月渊值|，使|格挡|提升 {Value1}%。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。每点|月渊值|使格挡提升 {Value1}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityJy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 layer of |Spirit Fragment| and 1 layer of |Charged| whenever you play a non-skill card of the same type as the previous one.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出与上一张类型相同的非技能牌时，获得 1 层|神游碎片|和 1 层|充能|。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出非技能牌且与上一张类型相同，获得一层|神游碎片|和|充能|。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "EnchantYujianSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Scry 1, then draw 1 card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抽取时|：占卜 1，然后抽 1 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|抽到时|：占卜 1，然后抽 1 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedFdz",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply {Value1} |Poison|.\n|Growth|: Damage dealt and |Poison| applied increase by the total cost of the card when played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 层|中毒|。\n|成长|：造成的伤害和施加的|中毒|层数增加，数值等于打出时该牌的总费用。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 点|中毒|。\n|成长|：造成的伤害和施加的|中毒|增加打出时总费用点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionJls",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Value1} instances of {Damage} damage.\nIf {PlayerName} changed elements this turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Value1} 次 {Damage} 点伤害。\n如果{PlayerName}本回合转变过元素，获得 {Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Value1} 次  {Damage} 点伤害。\n如果{PlayerName}本回合转变过元素，获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsFzt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All status cards in battle have their cost set to {Mana}.\nRemove |Prohibited| and replace with |Exile|.\nGain {AddMana} when playing a status card.\nAt the end of {PlayerName}'s turn, add 1 |Glare| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗中所有状态牌的费用调整为 {Mana}。\n移除|禁止|，改为|放逐|。\n打出状态牌后获得 {AddMana}。\n{PlayerName}回合结束时，向抽牌堆添加一张|眩光|。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗中所有状态卡调整为 {Mana}，移除|禁止|改为|放逐|。\n打出状态卡后获得 {AddMana}。\n{PlayerName}回合结束后，向抽到堆添加一张|眩光|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityYySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After playing a card, if |Flaw| is present, remove it and gain |Unmatched|.\nIf |Unmatched| is present, remove it and gain |Flaw|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打出牌后，如果存在|破绽|，将其移除并获得|无双|。\n如果存在|无双|，将其移除并获得|破绽|。"
+      },
+      "authorText": {
+        "zh-Hans": "打出牌后，如果存在|破绽|，移除|破绽|并获得|无双|。\n如果存在|无双|，移除|无双|并获得|破绽|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "EnchantShexingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Its cost becomes 0-3 and can be paid with any mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抽取时|：费用变为 0-3，可使用任意法力支付。"
+      },
+      "authorText": {
+        "zh-Hans": "|抽到时|：费用变为 0-3，可以使用任意法力支付。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsFztSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All status cards in battle have their cost set to {Mana}.\nRemove |Prohibited| and replace with |Exile|.\nGain {AddMana} when playing a status card.\nAt the end of {PlayerName}'s turn, add 1 |Glare| to the draw pile.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗中所有状态牌的费用调整为 {Mana}。\n移除|禁止|，改为|放逐|。\n打出状态牌后获得 {AddMana}。\n{PlayerName}回合结束时，向抽牌堆添加一张|眩光|。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗中所有状态卡调整为 {Mana}，移除|禁止|改为|放逐|。\n打出状态卡后获得 {AddMana}。\n{PlayerName}回合结束后，向抽到堆添加一张|眩光|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityPjSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Count} random cards from this pack (cannot stack), reshaped to {Mana}, with |Exile| and |Null|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合开始时，获得 {Count} 张随机的本包卡牌（不能叠加），暂塑为 {Mana}，并具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合开始时，获得 {Count} 张随机本包卡牌（不能叠加），它们暂塑为 {Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsYzzf",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Everbright| {Value1} at the start of combat.\nChoose 1 card from the draw or discard pile, increase its cost by {Mana} for the remainder of this battle.\nIt can be used an extra time each time it's played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "进入战斗时获得|永亮| {Value1}。\n从抽牌堆或弃牌堆中选择一张牌，使其费用在本场战斗中增加 {Mana}。\n它每次打出时可以额外使用一次。"
+      },
+      "authorText": {
+        "zh-Hans": "进入战斗时获得|永亮| {Value1}，从抽牌堆和弃牌堆中选择一张牌，使它的费用本场战斗中增加 {Mana}，每次打出时可以额外使用一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsXkzw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Treat one card of a selected type as being played once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抉择|：选择一种类型，视为打出了一次该类型的牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|抉择|：从 {Value2} 种类型中选择一种视为打出一次该类型的牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityKc",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "During {PlayerName}'s turn, all cards in hand are temporarily reduced to {Mana} cost.\nDraw 1 card each time you play a card.\nEnd turn after playing {Value1} cards.\nWhile in hand, if another card is played, exile {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合内，手中所有牌的费用暂时调整为 {Mana}。\n每打出一张牌，抽一张牌。\n打出 {Value1} 张牌后结束回合。\n在手中时，打出其他牌后，放逐{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合结束前，手中的牌费用调整为 {Mana}，每打出一张牌，抽一张牌\n打出 {Value1} 张牌后结束回合。\n在手中时，打出其他牌后，放逐{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityBqSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "On odd-numbered turns, instead of losing life when damaged, gain equivalent |Scar|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在奇数回合受到伤害时，改为获得等量的|伤痕|。"
+      },
+      "authorText": {
+        "zh-Hans": "奇数回合时减少生命时，改为获得等量的|伤痕|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsLt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly exile {Value1} cards from the discard pile, draw pile, and hand in that order each turn.\nThe number of cards exiled doubles each turn.\nOnce all cards are exiled, deal {Value2} times the number of exiled cards in |Precision| damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合按弃牌堆、抽牌堆、手牌的顺序随机放逐 {Value1} 张牌。\n每回合放逐的数量翻倍。\n当所有牌都被放逐后，造成相当于放逐牌数 {Value2} 倍的|精准|伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "按照弃牌堆，抽牌堆，手牌的优先级随机|放逐| {Value1} 张牌。\n每回合开始时，放逐的数量翻倍。\n当所有牌都被放逐后，造成本卡放逐牌数 {Value2} 倍的|精准|伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionFragilSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce |Block| and |Shield| by 30%, lasting {Duration} turns.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "使|格挡|和|护盾|降低 30%，持续 {Duration} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "获得|格挡|和|护盾|降低30%,持续 {Duration} 回合数。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionHbjjSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During this turn, take {Level} less damage from |Water| and |Ice| units.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合内，受到来自|水元素|和|冰元素|单位的伤害减少 {Level} 点。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}本回合内，受到来自|水元素|和|冰元素|单位的伤害时，减少 {Level} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsSjcw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 random non-rare card from this pack and add it to your hand, reshaped to {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从本包的随机非稀有牌中选择一张加入手中，其费用调整为 {Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "从本包 {Value1} 张随机的非稀有牌中选择一张加入手中，费用调整为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityZhSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, discard any number of cards from hand. Gain that many |Preparation| tokens.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合开始时，选择任意张手牌丢弃，获得等量的|备战|。"
+      },
+      "authorText": {
+        "zh-Hans": "在{PlayerName}的回合内，选择任意张手牌丢弃，获得弃牌数量的|备战|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsYh",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile up to |Moonchasm| cards from hand, draw pile, and discard pile (maximum {Value1}).\nGain |Protection| equal to the number of cards exiled.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中放逐至多|月渊值|张牌（最多 {Value1} 张）。\n获得与放逐牌数相同的|庇护|。"
+      },
+      "authorText": {
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中选择最多|月渊值|张牌|放逐|，最多 {Value1} 张，获得放逐牌数的|庇护|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLds",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to your current base |Block| value to a random enemy whenever you play a defense card.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出防御牌时，对随机敌人造成等同于当前基础|格挡|值的伤害。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的防御卡时，对随机敌人造成单段基础|格挡|值的伤害。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLdg",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain half the base damage of each attack card played as |Block|.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出攻击牌时，获得其单段基础伤害一半的|格挡|。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的攻击卡时，可以获得单段基础攻击值一半的|格挡|。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "EnchantYujianSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Scry 1, then draw 1 card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抽取时|：占卜 1，然后抽 1 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|抽到时|：占卜 1，然后抽 1 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryJianglinSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, add a |Mimic Body| if you have none, otherwise upgrade |Mimic cards| in hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "回合开始时，若手中没有拟态牌，则添加一张|拟态体|，否则升级手中的|拟态牌|。"
+      },
+      "authorText": {
+        "zh-Hans": "回合开始时，若手中没有|拟态牌|则添加一张|拟态体|，否则升级手中所有|拟态牌|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityJy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 layer of |Spirit Fragment| whenever you play a non-skill card of the same type as the previous one.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出与上一张类型相同的非技能牌时，获得 1 层|神游碎片|。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出非技能牌且与上一张类型相同，获得一层|神游碎片|。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsDjzj",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 random item card from {Value1} and add it to your hand.\nIt is marked as a |Copy| with 1 use remaining.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从 {Value1} 张随机的道具牌中选择一张加入手中。\n它被标记为|复制品|，剩余使用次数为 1。"
+      },
+      "authorText": {
+        "zh-Hans": "从 {Value1} 张随机的道具牌中选择一张加入手牌，它被标记为|复制品|，使用次数为一。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionXl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, remove {PlayerName}'s |Element|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合结束时，移除{PlayerName}的|元素|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合结束时，移除{PlayerName}|元素|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityPj",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Value2} random cards from this pack (cannot stack).\nThey are temporarily reshaped to {Mana}, with |Exile| and |Null|.\nLasts for {Value1} turns.\nGain |Grace Lock|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合开始时，获得 {Value2} 张随机的本包卡牌（不能叠加）。\n它们暂塑为 {Mana}，并具有|放逐|和|虚无|。\n持续 {Value1} 回合。\n获得|能力锁|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合开始时，获得 {Value2} 张随机本包卡牌（不能叠加），它们暂塑为 {Mana}，具有|放逐|、|虚无|。\n持续 {Value1} 回合。\n获得|能力锁|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYsth",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly change {PlayerName}'s |Element|, gain {Mana2}, draw 1 card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "随机转变{PlayerName}的|元素|，获得 {Mana2}，抽一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "随机转变{PlayerName}|元素|，获得 {Mana2}，抽一张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "EnchantZhunengSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Automatically play it without consuming mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抽取时|：自动打出，不消耗法力。"
+      },
+      "authorText": {
+        "zh-Hans": "|抽到时|：自动打出，不消耗法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityWs",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains |Block| or |Shield|, remove the |Block| and deal damage equal to its value to a random enemy.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}获得|格挡|或|护盾|时，移除该|格挡|，并对随机敌人造成等同于其数值的伤害。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}获得|格挡|或|护盾|时，移除|格挡|，对随机敌人造成等量的|精准|伤害。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLdsSingleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to your |Block| value to a random enemy when playing a defense card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出防御牌时，对随机敌人造成等同于|格挡|值的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的防御卡时，对随机敌人造成|格挡|值的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryJinglian",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card in hand.\nRemove its Any and Colorless cost.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择一张手牌。\n移除其任意色和无色费用。"
+      },
+      "authorText": {
+        "zh-Hans": "选择一张手牌，移除其任意和无色费用。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedSqy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nChoose 1 card from your hand to exile.\nIf the exiled card has |Fixed|, choose 1 card from hand to add |Fixed|, then exile {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n选择一张手牌放逐。\n如果放逐的牌具有|固定|，则选择一张手牌并为其添加|固定|，然后放逐{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌，选择一张手牌|放逐|。\n如果放逐的牌存在固定，选择手中一张牌添加|固定|，放逐{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsZhxsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Level} cards played each turn with cost {Mana} are played twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合打出的前 {Level} 张费用为 {Mana} 的牌会打出两次。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}每回合打出的前 {Level} 张费用为 {Mana} 的牌会打出两次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsHhj",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nThen deal half that damage again |Corona| + 1 times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n然后再造成|日冕值| + 1 次伤害，每次为该伤害的一半。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。再造成|日冕值| + 1次一半的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FixedTqmf",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nWhile in hand: For each |Fixed| card played, increase draw count by 1 (up to {Value2}).\nWhen {SelfName} is played with cards of identical color, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n在手中时：每打出一张|固定|牌，抽牌数增加 1（最多增加 {Value2}）。\n当{SelfName}打出时费用颜色均相同，获得 {Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌。\n|在手中时|：每打出一次|固定|牌，抽牌数增加 1 张，最多增加 {Value2} 张。\n当{SelfName}打出费用颜色均相同时，获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionYssy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nWhile in hand: Each time {PlayerName} changes |Element|, increase this battle's draw count by {Value2}.\nAfter playing {SelfName}, decrease draw count by {Value2}, minimum {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n在手中时：{PlayerName}每次转变|元素|，本场战斗的抽牌数增加 {Value2}。\n打出{SelfName}后，抽牌数减少 {Value2}，最低为 {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌。\n|在手中时：|{PlayerName}每次转变|元素|，本次战斗抽牌数增加 {Value2}，打出{SelfName}后减少 {Value2}，最低为 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityYy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Unmatched|.\nAfter playing a card, if |Flaw| is present, remove it and gain |Unmatched|.\nIf |Unmatched| is present, remove it and gain |Flaw|.\nLasts for {Value1} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得|无双|。\n打出牌后，如果存在|破绽|，将其移除并获得|无双|。\n如果存在|无双|，将其移除并获得|破绽|。\n持续 {Value1} 回合。"
+      },
+      "authorText": {
+        "zh-Hans": "获得|无双|。\n打出牌后，如果存在|破绽|，移除|破绽|并获得|无双|。\n如果存在|无双|，移除|无双|并获得|破绽|。\n持续 {Value1} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsTysd",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain |Corona| points of {Mana}, up to {Value1} total.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得|日冕值|点{Mana}，最多 {Value1} 点。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。获得|日冕值|点{Mana}，最多 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MimicryYuxiang",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "While in hand, whenever you play a |Mimic card|, {SelfName}'s values increase by {Value1} this combat.\nAt the end of your turn, gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在手中时，每打出一张|拟态牌|，{SelfName}的数值在本场战斗中增加 {Value1}。\n回合结束时，获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "在手中时，打出|拟态牌|后，{SelfName}的数值在本次战斗中增加 {Value1}。\n回合结束获得 {Block} |格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TwinsTyby",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nThen deal half that damage again |Corona| times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n然后再造成|日冕值|次伤害，每次为该伤害的一半。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，再造成|日冕值|次一半的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionRockSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Rock| → |Fire|: Gain 3 |Shield|.\n|Rock| → |Water|: Gain 3 |Shield|.\n|Rock| → |Thunder|: Gain 3 |Shield|.\n|Rock| → |Ice|: Gain 3 |Shield|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|岩元素|→|火元素|：自身获得3点|护盾|。\n|岩元素|→|水元素|：自身获得3点|护盾|。\n|岩元素|→|雷元素|：自身获得3点|护盾|。\n|岩元素|→|冰元素|：自身获得3点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|岩元素|->|火元素|：自身获得3点|护盾|。\n|岩元素|->|水元素|：自身获得3点|护盾|。\n|岩元素|->|雷元素|：自身获得3点|护盾|。\n|岩元素|->|冰元素|：自身获得3点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsLtSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, exile {Level} cards.\nNext turn, double the number exiled.\nWhen all cards are exiled, deal {Level} times the number of exiled cards in |Precision| damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}回合开始时，放逐 {Level} 张牌。\n下回合放逐的数量翻倍。\n当所有牌都被放逐后，造成相当于放逐牌数 {Level} 倍的|精准|伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}回合开始时，|放逐| {Level} 张牌，下回合开始时放逐数量翻倍。\n当所有牌都被放逐后，造成本卡放逐牌数 {Level} 倍的|精准|伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SpecialAbilityLdsAllSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to your |Block| value to all enemies when playing a defense card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出防御牌时，对所有敌人造成等同于|格挡|值的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "每当打出的防御卡时，对全体敌人造成|格挡|值的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsJszq",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all negative effects.\nGain {Value1} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "移除所有负面效果。\n获得 {Value1} 层|护身符|。"
+      },
+      "authorText": {
+        "zh-Hans": "移除所有负面效果，获得 {Value1} |护身符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MysticalSummonsDwxt2Se",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All ability cards with total cost ≥ {Level} have their cost set to {Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，总费用不低于 {Level} 的能力牌费用调整为 {Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "本场战斗中，总费用不少于 {Level} 费的能力卡能力牌费用调整为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "EnchantZhunengSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Automatically play it without consuming mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抽取时|：自动打出，不消耗法力。"
+      },
+      "authorText": {
+        "zh-Hans": "|抽到时|：自动打出，不消耗法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MimicrySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards with this keyword are |Mimic cards|. A |Mimic card| becoming another card is a transform.\nThe keyword is kept before and after transforming.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "拥有此关键字的牌称为|拟态牌|。|拟态牌|变成其他牌称为转变。\n转变前后始终保留此关键字。"
+      },
+      "authorText": {
+        "zh-Hans": "拥有此关键字的牌称为|拟态牌|。|拟态牌|变成其他牌称为转变。转变前后始终保留此关键字。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ExtraPacketMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "ElementalReactionIceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Ice| → |Fire|: Damage dealt is 1.5×.\n|Ice| → |Water|: Apply |Cold|.\n|Ice| → |Wind|: Additional damage equal to 0.25× the unblocked portion of damage to all targets.\n|Ice| → |Thunder|: Apply 1 turn of |Special Fragile|.\n|Ice| → |Rock|: Gain 3 |Shield|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|冰元素|→|火元素|：造成伤害为1.5倍。\n|冰元素|→|水元素|：施加|寒冷|。\n|冰元素|→|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|冰元素|→|雷元素|：施加1回合|专用脆弱|。\n|冰元素|→|岩元素|：自身获得3点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|冰元素|->|火元素|：造成伤害为1.5倍。\n|冰元素|->|水元素|：施加|寒冷|。\n|冰元素|->|风元素|：对全体目标追加造成未被格挡的0.25倍的伤害。\n|冰元素|->|雷元素|：施加1回合|专用脆弱|。\n|冰元素|->|岩元素|：自身获得3点|护盾|。"
+      }
+    }
+  ]
+}

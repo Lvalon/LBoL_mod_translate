@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "workshopId": "3789368935",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Jiangshen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} adds a card during this combat, |Upgrade| it.\nAdd {Value1:plural one='% |Yin-Yang Orb|' other='% |Yin-Yang Orbs|'} to the hand.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，{PlayerName}每次获得卡牌时，将其|升级|。\n将 {Value1:plural one='% 张|阴阳玉|' other='% 张|阴阳玉|'} 加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "本场战斗中，所有临时获得的卡牌都会|升级|。\n将 {Value1} 张|阴阳玉|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "DoubleJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf {PlayerName} has |Barrier|, deal that much damage {Value1} times instead.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n如果{PlayerName}拥有|护盾|，改为造成 {Value1} 次与其数值相同的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n如果{PlayerName}拥有|护盾|，造成 {Value1} 次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Deal {Damage} damage {Value1} time{Value1:plural one='' other='s'}.\nGain {Mana} at the start of {PlayerName}'s next turn.\"",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对目标造成 {Damage} 点伤害 {Value1} 次。\n{PlayerName}下回合开始时获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "对目标造成 {Damage} 点伤害 {Value1} 次。\n下回合开始时获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "ReimuFreeAttackSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The next few cards played cost {Mana} to play.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "接下来几张牌费用为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "下 {Level} 张牌费用为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShuihuoCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Block} |Block|.\n|When Retained|: Increase {SelfName}'s damage and |Block| by {Value1} until the end of combat.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n|被保留时|：{SelfName}的伤害和|格挡|提高 {Value1} 点，直到战斗结束。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n|被保留时|：伤害和|格挡|提高 {Value1} 点，直到战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HuashanDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Static Charge| until {PlayerName}'s next turn.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 点|带电|，持续到{PlayerName}下回合开始。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n在这回合内，获得 {Value1} 点|带电|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HuanxiangBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, gain {Value1} |Block|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当一张牌被|放逐|时，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当一张牌被|放逐|时，{PlayerName}获得 {Value1} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "YinyangXueyin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value2} life.\nAdd a |Yin-Yang Orb| to the hand.\nAfter {PlayerName} plays a |Yin-Yang Orb card|, gain {Value1} |Temporary Firepower| and |Temporary Spirit|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value2} 点生命。\n将一张|阴阳玉|加入手中。\n{PlayerName}打出|阴阳玉牌|后，获得 {Value1} 点|暂得火力|和|暂得灵力|。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value2} 点生命。\n将一张|阴阳玉|加入手中。\n打出|阴阳玉牌|后获得 {Value1} 点|暂得火力|和|暂得灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuHuashan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next combat, |Exile| this card and gain {Value1} |Firepower|.\nOnly the first copy takes effect each combat.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "下一场战斗开始时，|放逐|此牌，获得 {Value1} 点|火力|。\n每场战斗中，只有第一张生效。"
+      },
+      "authorText": {
+        "zh-Hans": "下一场战斗开始时，放逐此牌，获得{Value1}点|火力|。\n每场战斗中，只有第一张{SelfName}生效。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SenluoJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nAt the start of {PlayerName}'s next turn, lose all |Barrier| and deal {Value1} times that much damage to each enemy.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n下回合开始时，{PlayerName}失去全部|护盾|，并对所有敌人造成所失护盾值 {Value1} 倍的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n下回合开始时，失去全部|护盾|，对所有敌人造成{Value1}倍于|护盾|值的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ChengDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAt the start of {PlayerName}'s next turn, gain {Block} |Block|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n{PlayerName}下回合开始时，获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n下回合开始时获得 {Block} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "QinggeManwu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards and |Upgrade| them until the end of combat.\nGain {Value2} |Barrier| for each already |Upgraded| card drawn this way.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌，|升级|它们直到本场战斗结束。\n每抽到一张已|升级|的牌，获得 {Value2} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌，|升级|它们直到本场战斗结束。\n如果抽到的牌已|升级|，改为获得 {Value2} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, deal {Value1} damage to each enemy.\nThis also happens when a |Misfortune| or Status card is drawn.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，对所有敌人造成 {Value1} 点伤害。\n每抽到一张|厄运|或状态牌时亦如此。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，对所有敌人造成 {Value1} 点伤害。\n每抽到一张 |厄运| 或状态牌时亦如此。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShensheRichang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nConvert {PlayerName}'s |Block| into |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "恢复 {Value1} 点生命。\n将{PlayerName}的所有|格挡|转换为等量的|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "恢复 {Value1} 点生命。\n将所有|格挡|转换为等量的|护盾|。"
+      }
+    }
+  ]
+}

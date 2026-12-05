@@ -1,0 +1,3226 @@
+{
+  "schema": 1,
+  "workshopId": "3789368935",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MengzhiYuzha",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Talisman of Dreams",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "夢之御札",
+        "ja": "夢の御札",
+        "ko": "몽환의 부적",
+        "es": "Talismán de los sueños",
+        "fr": "Talisman des Rêves",
+        "de": "Talisman der Träume",
+        "uk": "Талісман Мрій",
+        "ru": "Талисман снов",
+        "hu": "Álmok Talizmánja",
+        "pl": "Talizman Snów",
+        "vi": "Ảo Mộng Phù"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MengzhiYuzha",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd {Value1} |Persuasion Needle{Value1:plural one='' other='s'}| to the hand.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n將{Value1}張|封魔針|加入手中。",
+        "ja": "{Damage}ダメージを与える。\n|封魔針|を{Value1}枚手札に加える。",
+        "ko": "피해를 {Damage} 줍니다.\n|봉마침|을 {Value1}장 손에 넣습니다.",
+        "es": "Inflige {Damage} de daño.\nAgrega {Value1} |Aguja{Value1:plural one='' other='s'} persuasiva{Value1:plural one='' other='s'}| a la mano.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nAjoutez {Value1} |Aiguille{Value1:plural one='' other='s'} de Persuasion| à la main.",
+        "de": "Verursache {Damage} Schaden.\nFüge {Value1} |Überzeugungsnadel{Value1:plural one='' other='n'}| deiner Hand hinzu.",
+        "uk": "Завдає {Damage} шкоди.\nДодає в руку {Value1} |{Value1:plural one='Ритуальну Голку' few='Ритуальні Голки' many='Ритуальних Голок'}|.",
+        "ru": "Наносит {Damage} урона.\nДобавляет в руку {Value1} |{Value1:plural one='Усмиряющую иглу' few='Усмиряющие иглы' other='Усмиряющих игл'}|.",
+        "hu": "{Damage} sebzést okoz.\nKézbe ad {Value1} |Meggyőző Tűt|.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nDodaj do ręki {Value1} |{Value1:plural one='Igłę Perswazji' few='Igły Perswazji' many='Igieł Perswazji'}|.",
+        "vi": "Gây {Damage} sát thương.\nThêm {Value1} lá |Kim Châm Thuyết Phục| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Fengmozhen4",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Demon-Sealing Formation",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "封魔陣",
+        "ja": "封魔陣",
+        "ko": "봉마진",
+        "es": "Círculo sella-maldad",
+        "fr": "Sceau Anti-démon",
+        "de": "Kreis der Dämonenversiegelung",
+        "uk": "Коло Запечатування Зла",
+        "ru": "Круг, запечатывающий зло",
+        "hu": "Gonosz-Záró Kör",
+        "pl": "Krąg Pieczętujący Zło",
+        "vi": "Phong Ma Trận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Fengmozhen4",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemies. \nApply {Value1} |Temporary Firepower Down|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n施加 {Value1} 層|暫失火力|。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n|臨時火力ダウン|{Value1}を与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|일시 화력 저하|를 {Value1} 부여합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\nAplica {Value1} de |Reducción temporal de poder|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nAppliquez {Value1} |Diminution Temporaire de Puissance|.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\nWende {Value1} |Temporär Feuerkraft Senken| an.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладає {Value1} |Тимчасової Втрати Сили|.",
+        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает {Value1} |Временного понижения Огневой мощи|.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n{Value1} |Ideiglenes Csökkentett Tűzerőt| alkalmaz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value1} |Tymczasowej Utraty Mocy|.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây {Value1} |Tạm Giảm Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TuimofuLuanwu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wild Exorcism Dance",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "退魔符亂舞",
+        "ja": "退魔符乱舞",
+        "ko": "퇴마부난무",
+        "es": "Danza de exorcismo salvaje",
+        "fr": "Danse d'Exorcisme Sauvage",
+        "de": "Wilder Exorzismustanz",
+        "uk": "Чарівний Танець Екзорцизму",
+        "ru": "Бурный танец экзорцизма",
+        "hu": "Vad Kiűző Tánc",
+        "pl": "Dziki Taniec Egzorcyzmu",
+        "vi": "Vũ Điệu Bùa Trừ Tà"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TuimofuLuanwu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} time{Value1:plural one='' other='s'}.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "隨機對敵人造成 {Damage} 點傷害 {Value1} 次。",
+        "ja": "ランダムな敵に{Damage}ダメージを{Value1}回与える。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Inflige {Damage} de daño a un enemigo aleatorio {Value1:plural one='% vez' other='% veces'}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire {Value1} fois.",
+        "de": "Verursache an einem zufälligen Feind {Value1} Mal {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди випадковому ворогу {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона случайному врагу {Value1:plural one='% раз' few='% раза' other='% раз'}.",
+        "hu": "{Damage} sebzést okoz egy véletlenszerű ellenfélnek {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi {Value1:plural one='% raz' other='% razy'}.",
+        "vi": "Gây {Damage} sát thương cho một kẻ địch ngẫu nhiên {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "YinyangCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Yin-Yang Orb",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "陰陽玉",
+        "ja": "陰陽玉",
+        "ko": "음양옥",
+        "es": "Orbe yin-yang",
+        "fr": "Orbe Yin-Yang",
+        "de": "Yin-Yang-Kugel",
+        "uk": "Сфера Їнь-Ян",
+        "ru": "Сфера Инь-Ян",
+        "hu": "Jin-Jang Gömb",
+        "pl": "Kula Yin-Yang",
+        "vi": "Âm Dương Ngọc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "YinyangCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Shield} |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n獲得 {Shield} 點|護盾|。",
+        "ja": "{Damage}ダメージを与える。\n{Shield}|バリア|を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n|보호막|을 {Shield} 얻습니다.",
+        "es": "Inflige {Damage} de daño.\nGana {Shield} de |Barrera|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nGagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.",
+        "de": "Verursache {Damage} Schaden.\nErhalte {Shield} |Barriere|.",
+        "uk": "Завдає {Damage} шкоди.\nОтримуєш {Shield} |Бар'єру|.",
+        "ru": "Наносит {Damage} урона.\nДаёт {Shield} |Барьера|.",
+        "hu": "{Damage} sebzést okoz.\n{Shield} |Gátat| ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZyskaj {Shield} |Bariery|.",
+        "vi": "Gây {Damage} sát thương.\nNhận {Shield} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShuihuoCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Orb of Water and Fire",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "水火玉",
+        "ja": "水火玉",
+        "ko": "화수옥",
+        "es": "Orbe de agua y fuego",
+        "fr": "Orbe de Feu et Eau",
+        "de": "Kugel des Feuers und Wassers",
+        "uk": "Сфера Води та Вогню",
+        "ru": "Сфера воды и пламени",
+        "hu": "Tűz és Víz Gömbje",
+        "pl": "Kula Ognia i Wody",
+        "vi": "Thủy Hỏa Ngọc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShuihuoCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Block} |Block|.\n|When Retained|: Increase {SelfName}'s damage and |Block| by {Value1} until the end of combat.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n獲得 {Block} 點|格擋|。\n|被保留時|：{SelfName}的傷害與|格擋|增加 {Value1} 點，直到戰鬥結束。",
+        "ja": "{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n{SelfName}を|保留|するたび、戦闘終了までダメージと|ブロック|が{Value1}増加する。",
+        "ko": "피해를 {Damage} 줍니다.\n|방어|를 {Block} 얻습니다.\n|보존될 시|: 이번 전투에서 {SelfName}의 피해와 |방어|가 각각 {Value1} 증가합니다.",
+        "es": "Inflige {Damage} de daño.\nGana {Block} de |Bloqueo|.\n|Cuando se retiene|: Aumenta el daño y |Bloqueo| de {SelfName} por {Value1} hasta el final del combate.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nGagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\n|Lorsque retenue| : augmentez de {Value1} les dégâts et le |Bouclier| de {SelfName} jusqu’à la fin du combat.",
+        "de": "Verursache {Damage} Schaden.\nErhalte {Block} |Block|.\n|Wenn Beibehalten|: Erhöhe den Schaden und den |Block| von {SelfName} bis zum Ende des Kampfes um {Value1}.",
+        "uk": "Завдає {Damage} шкоди.\nОтримує {Block} |Блоку|.\n|Коли Залишається|: шкода й |Блок| карти {SelfName} зростають на {Value1} до кінця битви.",
+        "ru": "Наносит {Damage} урона.\nДаёт {Block} |Защиты|.\n|Когда оставляется|: урон и |Защита| от карты {SelfName} увеличиваются на {Value1} до конца боя.",
+        "hu": "{Damage} sebzést okoz.\n{Block} |Blokkolást| ad.\n|Mikor Visszatartódik|: Növeli {SelfName} sebzését és |Blokkolását| {Value1} ponttal a csata végéig.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZyskaj {Block} |Bloku|.\n|Gdy przetrzymana|: zwiększ obrażenia i |Blok| karty {SelfName} o {Value1} do końca walki.",
+        "vi": "Gây {Damage} sát thương.\nNhận {Block} |Khiên|\n|Mỗi khi Bảo Lưu|: Tăng sát thương và |Khiên| của {SelfName} thêm {Value1} cho đến hết trận đấu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "FengleiCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Orb of Wind and Thunder",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "風雷玉",
+        "ja": "風雷玉",
+        "ko": "풍뢰옥",
+        "es": "Orbe de viento y trueno",
+        "fr": "Orbe de Tonnerre et Vent",
+        "de": "Kugel des Windes und Donners",
+        "uk": "Сфера Вітру й Грому",
+        "ru": "Сфера грома и ветра",
+        "hu": "Szél és Vihar Gömbje",
+        "pl": "Kula Wiatru i Burzy",
+        "vi": "Phong Lôi Ngọc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "FengleiCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value1} time{Value1:plural one='' other='s'}.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害 {Value1} 次。",
+        "ja": "敵全体に{Damage}ダメージを{Value1}回与える。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo {Value1} {Value1:plural one='vez' other='veces'}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois à tous les ennemis.",
+        "de": "Verursache an allen Feinden {Value1} Mal {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди усім ворогам {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона всем врагам {Value1:plural one='% раз' few='% раза' other='% раз'}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom {Value1:plural one='% raz' other='% razy'}.",
+        "vi": "Gây {Damage} sát thương cho mỗi kẻ địch {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShanyuCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Orb of Mountain and Rain",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "山雨玉",
+        "ja": "山雨玉",
+        "ko": "산우옥",
+        "es": "Orbe de montaña y lluvia",
+        "fr": "Orbe de Pluie et Montagne",
+        "de": "Kugel des Berges und Regens",
+        "uk": "Сфера Гір та Дощу",
+        "ru": "Сфера дождя и гор",
+        "hu": "Hegy és Eső Gömbje.",
+        "pl": "Kula Gór i Deszczu",
+        "vi": "Sơn Vũ Ngọc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShanyuCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Shield} |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n獲得 {Shield} 點|護盾|。",
+        "ja": "{Block}|ブロック|を得る。\n{Shield}|バリア|を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|보호막|을 {Shield} 얻습니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nGana {Shield} de |Barrera|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nGagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.",
+        "de": "Erhalte {Block} |Block|.\nErhalte {Shield} |Barriere|.",
+        "uk": "Отримуєш {Block} |Блоку|.\nОтримуєш {Shield} |Бар'єру|.",
+        "ru": "Даёт {Block} |Защиты|.\nДаёт {Shield} |Барьера|.",
+        "hu": "{Block} |Blokkolást| ad.\n{Shield} |Gátat| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.\nZyskaj {Shield} |Bariery|.",
+        "vi": "Nhận {Block} |Khiên|.\nNhận {Shield} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuWeiyan",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "True Majesty",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "真正的威嚴",
+        "ja": "真のカリスマ",
+        "ko": "진정한 위압감",
+        "es": "Majestuosidad verdadera",
+        "fr": "Vraie Majesté",
+        "de": "Wahre Erhabenheit",
+        "uk": "Справжня Величність",
+        "ru": "Истинное величие",
+        "hu": "Igaz Fenség",
+        "pl": "Prawdziwa Majestatyczność",
+        "vi": "Chân Chính Uy Nghiêm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuWeiyan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| and |Locked On| to each enemy.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人施加 {Value1} 層|虛弱|和|鎖定|。",
+        "ja": "敵全体に|脱力|と|ロックオン|を{Value1}ずつ与える。",
+        "ko": "모든 적에게 |허약|과 |록온|을 각각 {Value1} 부여합니다.",
+        "es": "Aplica {Value1} de |Débil| y {Value1} de |Marcado| a cada enemigo.",
+        "fr": "Appliquez {Value1} |Faible| et {Value1} |Verrouillé| à tous les ennemis.",
+        "de": "Wende auf alle Feinde je {Value1} |Schwach| und |Anvisieren| an.",
+        "uk": "Накладає по {Value1} |Слабкості| та |Цілі| на всіх ворогів.",
+        "ru": "Накладывает на всех врагов по {Value1} |Слабости| и |Захвата|.",
+        "hu": "Minden ellenfélre {Value1} |Gyengét| és {Value1} |Rögzítést| alkalmaz.",
+        "pl": "Nałóż po {Value1} |Bezsilności| i |Namiaru| na wszystkich wrogów.",
+        "vi": "Gây {Value1} |Suy Nhược| và {Value1} |Bị Nhắm Tới| lên mỗi kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuWeiyan",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| and |Locked On| to each enemy.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人施加 {Value1} 層|虛弱|和|鎖定|。",
+        "ja": "敵全体に|脱力|と|ロックオン|を{Value1}ずつ与える。",
+        "ko": "모든 적에게 |허약|과 |록온|을 각각 {Value1} 부여합니다.",
+        "es": "Aplica {Value1} de |Débil| y {Value1} de |Marcado| a cada enemigo.",
+        "fr": "Appliquez {Value1} |Faible| et {Value1} |Verrouillé| à tous les ennemis.",
+        "de": "Wende auf alle Feinde je {Value1} |Schwach| und |Anvisieren| an.",
+        "uk": "Накладає по {Value1} |Слабкості| та |Цілі| на всіх ворогів.",
+        "ru": "Накладывает на всех врагов по {Value1} |Слабости| и |Захвата|.",
+        "hu": "Minden ellenfélre {Value1} |Gyengét| és {Value1} |Rögzítést| alkalmaz.",
+        "pl": "Nałóż po {Value1} |Bezsilności| i |Namiaru| na wszystkich wrogów.",
+        "vi": "Gây {Value1} |Suy Nhược| và {Value1} |Bị Nhắm Tới| lên mỗi kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Homing Amulet",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "追蹤符",
+        "ja": "ホーミングアミュレット",
+        "ko": "호밍 애뮬릿",
+        "es": "Amuleto teledirigido",
+        "fr": "Amulette à Tête Chercheuse",
+        "de": "Zielsuchendes Amulett",
+        "uk": "Амулет Самонаведення",
+        "ru": "Самонаводящийся талисман",
+        "hu": "Követő Amulett",
+        "pl": "Samonaprowadzający Amulet",
+        "vi": "Bùa Truy Tung"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Deal {Damage} damage {Value1} time{Value1:plural one='' other='s'}.\nGain {Mana} at the start of {PlayerName}'s next turn.\"",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對目標造成 {Damage} 點傷害 {Value1} 次。\n{PlayerName}的下個回合開始時，獲得{Mana}。",
+        "ja": "対象に{Damage}ダメージを{Value1}回与える。\n{PlayerName}の次のターン開始時、{Mana}を得る。",
+        "ko": "대상에게 피해를 {Damage}씩 {Value1}번 줍니다.\n{PlayerName}의 다음 턴 시작 시 {Mana}를 얻습니다.",
+        "es": "Inflige {Damage} de daño al objetivo {Value1} {Value1:plural one='vez' other='veces'}.\nGana {Mana} al comienzo del próximo turno de {PlayerName}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à la cible {Value1} fois.\nAu début du prochain tour de {PlayerName}, gagnez {Mana}.",
+        "de": "Verursache beim Ziel {Value1} Mal {Damage} Schaden.\nErhalte zu Beginn des nächsten Zuges von {PlayerName} {Mana}.",
+        "uk": "Завдає цілі {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.\nДає {Mana} на початку наступного ходу {PlayerName}.",
+        "ru": "Наносит цели {Damage} урона {Value1:plural one='% раз' few='% раза' other='% раз'}.\nВ начале следующего хода {PlayerName} даёт {Mana}.",
+        "hu": "{Damage} sebzést okoz a célpontnak {Value1} alkalommal.\n{PlayerName} következő fordulója elején {Mana} manát ad.",
+        "pl": "Zadaj wskazanemu wrogowi {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'}.\nNa początku następnej tury {PlayerName} zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương lên mục tiêu {Value1} lần.\nVào đầu lượt tiếp theo của {PlayerName}, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "FengyinYaomo",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dragon-Slaying Circle",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "龍殺陣",
+        "ja": "龍殺陣",
+        "ko": "용살진",
+        "es": "Círculo mata-dragones",
+        "fr": "Massacre du Dragon",
+        "de": "Kreis des Drachentöters",
+        "uk": "Коло Винищення Драконів",
+        "ru": "Истребитель драконов",
+        "hu": "Sárkányölő Kör",
+        "pl": "Krąg Zgładzający Smoki",
+        "vi": "Sát Long Trận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "FengyinYaomo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Weak| and |Vulnerable|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n施加 {Value1} 回合的|虛弱|及|易傷|。",
+        "ja": "{Damage}ダメージを与える。\n|脱力|{Value1}を与える。\n|弱体|{Value1}を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n|허약|과 |취약|을 {Value1} 부여합니다.",
+        "es": "Inflige {Damage} de daño.\nAplica {Value1} de |Débil| y |Vulnerable|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nAppliquez {Value1} |Faible{Value1:plural one='' other='s'}| et |Vulnérable{Value1:plural one='' other='s'}|.",
+        "de": "Verursache {Damage} Schaden.\nFüge {Value1} |Schwach| und |Verwundbar| zu.",
+        "uk": "Завдає {Damage} шкоди.\nЗавдає {Value1} |Слабкості| та |Вразливості|.",
+        "ru": "Наносит {Damage} урона.\nНакладывает {Value1} |Слабости| и |Уязвимости|.",
+        "hu": "{Damage} sebzést okoz.\n{Value1} |Gyengeséget| és |Sebezhetőséget| tesz a célpontra.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż {Value1} |Bezsilności| i |Wrażliwości|.",
+        "vi": "Gây {Damage} sát thương.\nYểm {Value1} |Suy Nhược| và |Dễ Tổn Hại|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuHeavyAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fist of the Hakurei",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "博麗神拳",
+        "ja": "博麗神拳",
+        "ko": "하쿠레이 신권",
+        "es": "Puño de los Hakurei",
+        "fr": "Poing Hakurei",
+        "de": "Hakureis Faust",
+        "uk": "Кулак Хакурей",
+        "ru": "Кулак Хакурэй",
+        "hu": "Hakurei Ökle",
+        "pl": "Pięść Hakurei",
+        "vi": "Bác Lệ Thần Quyền"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuHeavyAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Firepower| increases {SelfName}'s damage {Value1}\n|Exile| a card from the hand. Add a |Copy| of {SelfName} to the hand.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n|火力|對{SelfName}效果提升為 {Value1} 倍。\n|放逐|一張手牌，將一張{SelfName}的|複製|加入手中。",
+        "ja": "{Damage}ダメージを与える。\n{SelfName}への|火力|の効果が{Value1}倍になる。\n手札1枚を|廃棄|し、{SelfName}の|複製|を1枚手札に加える。",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}에 적용되는 |화력| 효과가 {Value1}배가 됩니다.\n손의 카드 한 장을 |소멸|시키고 {SelfName}의 |복사본| 한 장을 손에 넣습니다.",
+        "es": "Inflige {Damage} de daño.\nEl |Poder| tiene un efecto {Value1} veces mayor sobre {SelfName}.\n|Exilia| una carta de la mano. Agrega una |Copia| de {SelfName} a la mano.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nLa |Puissance| a un effet {Value1} fois plus important sur {SelfName}.\n|Exilez| une carte de votre main. Ajoutez une |Copie| de {SelfName} à votre main.",
+        "de": "Verursache {Damage} Schaden.\n|Feuerkraft| wirkt bei {SelfName} {Value1}-fach.\nSchicke eine Handkarte ins |Exil|. Füge eine |Kopie| von {SelfName} deiner Hand hinzu.",
+        "uk": "Завдає {Damage} шкоди.\n|Сила| впливає на шкоду карти {SelfName} з множником {Value1}.\n|Знищує| карту з руки й додає в руку |Копію| карти {SelfName}.",
+        "ru": "Наносит {Damage} урона.\n|Огневая мощь| влияет на урон карты {SelfName} с множителем {Value1}.\n|Изгоняет| карту из руки и добавляет в руку |Копию| карты {SelfName}.",
+        "hu": "{Damage} sebzést okoz.\nA |Tűzerő| hatása {Value1}-szeres {SelfName} sebzésére.\n|Száműz| egy kártyát a kézből, és kézbe adja {SelfName} egy |Másolatát|.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nWpływ |Mocy| na obrażenia karty {SelfName} jest {Value1}-krotny.\n|Wygnaj| kartę z ręki. Dodaj do ręki |Kopię| karty {SelfName}.",
+        "vi": "Gây {Damage} sát thương.\n|Hỏa Lực| ảnh hưởng lên sát thương của {SelfName} gấp {Value1} lần.\n|Trục Xuất| một lá bài trên tay. Thêm một |Bản Sao| của {SelfName} lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReverseJiejie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reverse Boundary",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "逆轉結界",
+        "ja": "逆転結界",
+        "ko": "역전결계",
+        "es": "Límite inverso",
+        "fr": "Limite Inversée",
+        "de": "Umgekehrte Grenze",
+        "uk": "Зворотний Рубіж",
+        "ru": "Обратный барьер",
+        "hu": "Fordított Határ",
+        "pl": "Odwrotna Bariera",
+        "vi": "Nghịch Chuyển Kết Giới"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReverseJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses a buff, gain {Value1} |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "當{PlayerName}失去一個正面效果時，獲得 {Value1} 點|護盾|。",
+        "ja": "{PlayerName}がバフを失うたび、{Value1}|バリア|を得る。",
+        "ko": "{PlayerName}가 이로운 효과를 잃을 때마다 |보호막|을 {Value1} 얻습니다.",
+        "es": "Cuando {PlayerName} pierde un efecto positivo, gana {Value1} de |Barrera|.",
+        "fr": "Chaque fois que {PlayerName} perd un bonus, gagnez {Value1} |Barrière{Value1:plural one='' other='s'}|.",
+        "de": "Jedes Mal, wenn {PlayerName} einen positiven Effekt verliert, erhalte {Value1} |Barriere|.",
+        "uk": "Отримуєш {Value1} |Бар'єру|, щоразу як {PlayerName} втрачає позитивний ефект.",
+        "ru": "Когда {PlayerName} теряет положительный эффект, даёт {Value1} |Барьера|.",
+        "hu": "Amikor {PlayerName} elveszt egy erősítést, kap {Value1} |Gátat|.",
+        "pl": "Gdy {PlayerName} straci wzmocnienie, zyskaj {Value1} |Bariery|.",
+        "vi": "Mỗi khi {PlayerName} mất một hiệu ứng có lợi, nhận {Value1} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShensheRichang",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Slice of Life",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "神社日常",
+        "ja": "神社の日常",
+        "ko": "신사의 일상",
+        "es": "Vida cotidiana",
+        "fr": "Tranche de Vie",
+        "de": "Ausschnitt aus dem Alltag",
+        "uk": "Повсякденне Життя",
+        "ru": "Мелочи жизни",
+        "hu": "Életkép",
+        "pl": "Życie Codzienne",
+        "vi": "Thần Xã Thường Ngày"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShensheRichang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nConvert {PlayerName}'s |Block| into |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "恢復 {Value1} 點生命。\n將{PlayerName}的所有|格擋|轉換為等量的|護盾|。",
+        "ja": "ライフを{Value1}回復する。\n{PlayerName}の|ブロック|を0まで減らし、減らした分を|バリア|に加える。",
+        "ko": "체력을 {Value1} 회복합니다.\n{PlayerName}가 가진 모든 |방어|를 같은 양의 |보호막|으로 바꿉니다.",
+        "es": "Cura {Value1} de vida.\nConvierte todo el |Bloqueo| de {PlayerName} en |Barrera|.",
+        "fr": "Gagnez {Value1} point{Value1:plural one='' other='s'} de vie.\nConvertissez tous les |Boucliers| détenus par {PlayerName} en |Barrières|.",
+        "de": "Heile {Value1} Leben.\nWandle {PlayerName}s |Block| in |Barriere| um.",
+        "uk": "Відновлюєш {Value1} здоров'я.\nПеретворює весь |Блок|, який має {PlayerName}, на рівну кількість |Бар'єру|.",
+        "ru": "Восстанавливает {Value1} здоровья.\nПреобразует всю |Защиту|, которую имеет {PlayerName}, в такое же количество |Барьера|.",
+        "hu": "{Value1} életerőt ad.\nÁtalakítja {PlayerName} |Blokkolását| |Gáttá|.",
+        "pl": "Ulecz {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nZamień cały |Blok| posiadany przez {PlayerName} w tyle samo |Bariery|.",
+        "vi": "Hồi {Value1} HP.\nChuyển toàn bộ |Khiên| của {PlayerName} thành lượng |Hộ Giáp| tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "JiejieAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Barrier Slam",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "結界猛擊",
+        "ja": "結界猛撃",
+        "ko": "결계 타격",
+        "es": "Golpe de barrera",
+        "fr": "Coup de Barrière",
+        "de": "Barrierenschlag",
+        "uk": "Стусан Бар'єром",
+        "ru": "Удар барьером",
+        "hu": "Gátcsapás",
+        "pl": "Cios Barierą",
+        "vi": "Kết Giới Mãnh Kích"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "JiejieAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {PlayerName}'s |Barrier|. ({ShieldDamage})",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n額外造成相當於{PlayerName}|護盾|值 ({ShieldDamage}) 的傷害。",
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}の|バリア|に等しい追加ダメージを与える。 ({ShieldDamage})",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |보호막|만큼 피해를 추가로 줍니다. ({ShieldDamage})",
+        "es": "Inflige {Damage} de daño.\nInflige daño adicional igual a la |Barrera| de {PlayerName}. ({ShieldDamage})",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n{PlayerName} inflige des dégâts supplémentaires égaux à sa |Barrière|. ({ShieldDamage})",
+        "de": "Verursache {Damage} Schaden.\nVerursache zusätzlichen Schaden in Höhe von {PlayerName}s |Barriere|. ({ShieldDamage})",
+        "uk": "Завдає {Damage} шкоди.\nЗавдає додаткової шкоди в розмірі |Бар'єру|, який має {PlayerName}. ({ShieldDamage})",
+        "ru": "Наносит {Damage} урона.\nНаносит дополнительный урон, равный количеству |Барьера| у {PlayerName}. ({ShieldDamage})",
+        "hu": "{Damage} sebzést okoz.\n{PlayerName} |Gátjával| megegyező bonusz sebzést is okoz. ({ShieldDamage})",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZadaj dodatkowe obrażenia równe ilości |Bariery| posiadanej przez {PlayerName}. ({ShieldDamage})",
+        "vi": "Gây {Damage} sát thương.\nGây thêm sát thương tương với lượng |Hộ Giáp| của {PlayerName}. ({ShieldDamage})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "JiejieAttack",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {PlayerName}'s |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n額外造成相當於{PlayerName}|護盾|值的傷害。",
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}の|バリア|に等しい追加ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |보호막|만큼 피해를 추가로 줍니다.",
+        "es": "Inflige {Damage} de daño.\nInflige daño adicional igual a la |Barrera| de {PlayerName}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n{PlayerName} inflige des dégâts supplémentaires égaux à sa |Barrière|.",
+        "de": "Verursache {Damage} Schaden.\nVerursache zusätzlichen Schaden in Höhe von {PlayerName}s |Barriere|.",
+        "uk": "Завдає {Damage} шкоди.\nЗавдає додаткової шкоди в розмірі |Бар'єру|, який має {PlayerName}.",
+        "ru": "Наносит {Damage} урона.\nНаносит дополнительный урон, равный количеству |Барьера| у {PlayerName}.",
+        "hu": "{Damage} sebzést okoz.\n{PlayerName} |Gátjával| megegyező bonusz sebzést is okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZadaj dodatkowe obrażenia równe ilości |Bariery| posiadanej przez {PlayerName}.",
+        "vi": "Gây {Damage} sát thương.\nGây thêm sát thương tương với lượng |Hộ Giáp| của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HuanxiangBlock",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Edge of Fantasy",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "幻想邊境",
+        "ja": "幻想辺境",
+        "ko": "환상의 테두리",
+        "es": "Frontera de la fantasía",
+        "fr": "Bord de la Fantaisie",
+        "de": "Am Rande der Fantasie",
+        "uk": "Межа Фантазії",
+        "ru": "Грань Фантазии",
+        "hu": "Képzelet Pereme",
+        "pl": "Na Skraju Fantazji",
+        "vi": "Bên Rìa Ảo Tưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HuanxiangBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, gain {Value1} |Block|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "每當一張牌被|放逐|時，獲得 {Value1} 點|格擋|。",
+        "ja": "カードを|廃棄|するたび、{Value1}|ブロック|を得る。",
+        "ko": "카드가 |소멸|될 때마다 |방어|를 {Value1} 얻습니다.",
+        "es": "Cada vez que una carta es |Exiliada|, gana {Value1} de |Bloqueo|.",
+        "fr": "À chaque fois qu'une carte est |Exilée|, gagnez {Value1} |Bouclier{Value1:plural one='' other='s'}|.",
+        "de": "Jedes Mal, wenn eine Karte ins |Exil| gesendet wird, erhalte {Value1} |Block|.",
+        "uk": "Щоразу як |Знищується| карта, отримуєш {Value1} |Блоку|.",
+        "ru": "Когда карта |изгоняется|, даёт {Value1} |Защиты|.",
+        "hu": "Amikor egy kártya |Száműztetik|, {Value1} |Blokkolást| ad.",
+        "pl": "Gdy karta zostanie |Wygnana|, zyskaj {Value1} |Bloku|.",
+        "vi": "Mỗi khi một lá bài bị |Trục Xuất|, nhận {Value1} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MingzhuAntou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nChoose 1 of {Value1} |Rainbow Jade Yin-Yang Orbs| to add to the hand.\nFor each |Yin-Yang Orb card| on the |battlefield|, {SelfName} costs {Mana} less to play.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n從 {Value1} 張|虹龍陰陽玉|中選擇一張加入手中。\n|戰場|中每存在一張|陰陽玉牌|，{SelfName}費用降低{Mana}。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n{Value1}枚の|虹龍陰陽玉|から1枚を選び、手札に加える。\n|フィールド|に存在する|陰陽玉カード|1枚につき{SelfName}のコストを{Mana}減少。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n무작위 |홍룡음양옥| {Value1}장 중 하나를 골라 손으로 가져옵니다.\n|전장|에 존재하는 |음양옥 카드|의 개수마다 {SelfName}의 코스트가 {Mana}씩 감소합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\nElige 1 de {Value1} |Orbes Yin-Yang del Arcoíris| para agregarlo a la mano.\nPor cada |Carta de Orbe Yin-Yang| en el |Campo de batalla|, {SelfName} cuesta {Mana} maná menos para jugar.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nChoisissez un parmi {Value1} |Orbes Yin-Yang Arc-en-ciel| et ajoutez-le à votre main.\nPour chaque |Orbe Yin-Yang| sur le |Champ de Bataille|, le coût de {SelfName} sera réduit de {Mana}.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\nWähle 1 von {Value1} |Yin-Yang-Regenbogenkugeln| aus und füge sie deiner Hand hinzu.\nFür jede |Yin-Yang-Kugel| auf dem |Schlachtfeld| kostet {SelfName} {Mana} weniger.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nВибери 1 з {Value1} |Різнобарвних Сфер Їнь-Ян| аби додати в руку.\nЗа кожну карту |Сфер Їнь-Ян| на |Полі Битви| {SelfName} коштує на {Mana} мани менше.",
+        "ru": "Наносит {Damage} урона всем врагам.\nВыберите одну |Сферу Инь-Ян из радужного нефрита| из {Value1} и добавьте её в руку.\nЗа каждую |карту Сферы Инь-Ян| на |поле боя| стоимость {SelfName} понижается на {Mana}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\nVálassz 1-et {Value1} |Szivárvány Jáde Jin-Jang Gömb| közül és vedd a kézbe.\nMinden |Jin-Jang kártyáért| a |harcmezőn|, {SelfName} {Mana} manával kevesebbe kerül.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nWybierz 1 z {Value1} |Kul Yin-Yang Tęczowego Jadeitu| aby dodać ją do ręki.\nZa każdą |kartę Kuli Yin-Yang| na |Polu Bitwy|, {SelfName} kosztuje o {Mana} mniej.",
+        "vi": "Gây {Damage} sát thương cho mỗi kẻ địch.\nChọn 1 trong {Value1} |Hồng Long Âm Dương Ngọc| để thêm lên tay.\nVới mỗi lá nhóm |Âm Dương Ngọc| trên |Chiến Trường|, {SelfName} tốn ít đi {Mana} để chơi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MingzhuAntou",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nChoose 1 of {Value1} |Rainbow Jade Yin-Yang Orbs| to add to the hand. Do this twice.\nFor each |Yin-Yang Orb card| on the |battlefield|, {SelfName} costs {Mana} less to play.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n從 {Value1} 張|虹龍陰陽玉|中選擇一張加入手中，執行兩次。\n|戰場|中每存在一張|陰陽玉牌|，{SelfName}費用降低{Mana}。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n{Value1}枚の|虹龍陰陽玉|から1枚を選び、手札に加える。これを2回行う。\n|フィールド|に存在する|陰陽玉カード|1枚につき{SelfName}のコストを{Mana}減少。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n무작위 |홍룡음양옥| {Value1}장 중 하나를 골라 손으로 가져옵니다. 이 행동을 두 번 반복합니다.\n|전장|에 존재하는 |음양옥 카드|의 개수마다 {SelfName}의 코스트가 {Mana}씩 감소합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\nElige 1 de {Value1} |Orbes Yin-Yang del Arcoíris| para agregarlo a la mano. Haz esto dos veces.\nPor cada |Carta de Orbe Yin-Yang| en el |Campo de batalla|, {SelfName} cuesta {Mana} maná menos para jugar.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nChoisissez un parmi {Value1} |Orbes Yin-Yang Arc-en-ciel| et ajoutez-le à votre main. Faites cela deux fois.\nPour chaque |Orbe Yin-Yang| sur le |Champ de Bataille|, le coût de {SelfName} sera réduit de {Mana}.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\nWähle 1 von {Value1} |Yin-Yang-Regenbogenkugeln| aus und füge sie deiner Hand hinzu. Führe dies zweimal aus.\nFür jede |Yin-Yang-Kugel| auf dem |Schlachtfeld| kostet {SelfName} {Mana} weniger.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nВибери 1 з {Value1} |Різнобарвних Сфер Їнь-Ян| аби додати в руку. Зроби це двічі.\nЗа кожну карту |Сфер Їнь-Ян| на |Полі Битви| {SelfName} коштує на {Mana} мани менше.",
+        "ru": "Наносит {Damage} урона всем врагам.\nВыберите одну |Сферу Инь-Ян из радужного нефрита| из {Value1} и добавьте её в руку. Сделайте это дважды.\nЗа каждую |карту Сферы Инь-Ян| на |поле боя| стоимость {SelfName} понижается на {Mana}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\nVálassz 1-et {Value1} |Szivárvány Jáde Jin-Jang Gömb| közül és vedd a kézbe. Ezt kétszer hajtja végre.\nA |Csatatér| minden egyes |Jin-Jang Gömb kártyája| után {SelfName} {Mana} manával kevesebbe kerül.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nWybierz 1 z {Value1} |Kul Yin-Yang Tęczowego Jadeitu| aby dodać ją do ręki. Zrób to dwukrotnie.\nZa każdą |kartę Kuli Yin-Yang| na |Polu Bitwy|, {SelfName} kosztuje o {Mana} mniej.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nChọn 1 trong {Value1} |Hồng Long Âm Dương Ngọc| để thêm lên tay. Thực hiện việc này hai lần.\nVới mỗi lá nhóm |Âm Dương Ngọc| trên |Chiến Trường|, {SelfName} tốn ít đi {Mana} để chơi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MingzhuAntou",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|d:Debut: Add a Radiance to the hand.|\nChoose 1 of {Value1} |Rainbow Jade Yin-Yang Orbs| to add to the hand.\nFor each |Yin-Yang Orb card| on the |battlefield|, {SelfName} costs {Mana} less to play.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n|d:初見：將一張光芒加入手中。|\n從 {Value1} 張|虹龍陰陽玉|中選擇一張加入手中。\n|戰場|中每存在一張|陰陽玉牌|，{SelfName}費用降低{Mana}。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n|d:初見：光明を1枚手札に加える。|\n{Value1}枚の|虹龍陰陽玉|から1枚を選び、手札に加える。\n|フィールド|に存在する|陰陽玉カード|1枚につき{SelfName}のコストを{Mana}減少。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|d:선보임: 광휘를 한 장 얻습니다.|\n무작위 |홍룡음양옥| {Value1}장 중 하나를 골라 손으로 가져옵니다.\n|전장|에 존재하는 |음양옥 카드|의 개수마다 {SelfName}의 코스트가 {Mana}씩 감소합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\n|d:Debut: Agrega un Resplandor a la mano.|\nElige 1 de {Value1} |Orbes Yin-Yang del Arcoíris| para agregarlo a la mano.\nPor cada |Carta de Orbe Yin-Yang| en el |Campo de batalla|, {SelfName} cuesta {Mana} maná menos para jugar.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\n|d:Début : Ajoutez un Éclat à la main.|\nChoisissez un parmi {Value1} |Orbes Yin-Yang Arc-en-ciel| et ajoutez-le à votre main.\nPour chaque |Orbe Yin-Yang| sur le |Champ de Bataille|, le coût de {SelfName} sera réduit de {Mana}.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\n|d:Debüt: Füge Lichtstrahlen deiner Hand hinzu.|\nWähle 1 von {Value1} |Yin-Yang-Regenbogenkugeln| aus und füge sie deiner Hand hinzu.\nFür jede |Yin-Yang-Kugel| auf dem |Schlachtfeld| kostet {SelfName} {Mana} weniger.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\n|d:Дебют: Додає Сяйво в руку.|\nВибери 1 з {Value1} |Різнобарвних Сфер Їнь-Ян| аби додати в руку.\nЗа кожну карту |Сфер Їнь-Ян| на |Полі Битви| {SelfName} коштує на {Mana} мани менше.",
+        "ru": "Наносит {Damage} урона всем врагам.\n|d:Дебют: Добавляет Сияние в руку.|\nВыберите одну |Сферу Инь-Ян из радужного нефрита| из {Value1} и добавьте её в руку.\nЗа каждую |карту Сферы Инь-Ян| на |поле боя| стоимость {SelfName} понижается на {Mana}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n|d:Kezdet: Kézbe tesz egy Ragyogást|.\nVálassz 1-et {Value1} |Szivárvány Jáde Jin-Jang Gömb| közül és vedd a kézbe.\nMinden |Jin-Jang kártyáért| a |harcmezőn|, {SelfName} {Mana} manával kevesebbe kerül.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\n|d:Debiut: Dodaj Światłość do ręki.|\nWybierz 1 z {Value1} |Kul Yin-Yang Tęczowego Jadeitu| aby dodać ją do ręki.\nZa każdą |kartę Kuli Yin-Yang| na |Polu Bitwy|, {SelfName} kosztuje o {Mana} mniej.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\n|d:Ra Mắt: Thêm 1 lá Quang Mang lên tay.|\nChọn 1 trong {Value1} |Hồng Long Âm Dương Ngọc| để thêm lên tay.\nVới mỗi lá nhóm |Âm Dương Ngọc| trên |Chiến Trường|, {SelfName} tốn ít đi {Mana} để chơi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MingzhuAntou",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|d:Debut: Add a Radiance to the hand.|\nChoose 1 of {Value1} |Rainbow Jade Yin-Yang Orbs| to add to the hand. Do this twice.\nFor each |Yin-Yang Orb card| on the |battlefield|, {SelfName} costs {Mana} less to play.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n|d:初見：將一張光芒加入手中。|\n從 {Value1} 張|虹龍陰陽玉|中選擇一張加入手中，執行兩次。\n|戰場|中每存在一張|陰陽玉牌|，{SelfName}費用降低{Mana}。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n|d:初見：光明を1枚手札に加える。|\n{Value1}枚の|虹龍陰陽玉|から1枚を選び、手札に加える。これを2回行う。\n|フィールド|に存在する|陰陽玉カード|1枚につき{SelfName}のコストを{Mana}減少。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|d:선보임: 광휘를 한 장 얻습니다.|\n무작위 |홍룡음양옥| {Value1}장 중 하나를 골라 손으로 가져옵니다. 이 행동을 두 번 반복합니다.\n|전장|에 존재하는 |음양옥 카드|의 개수마다 {SelfName}의 코스트가 {Mana}씩 감소합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\n|d:Debut: Agrega un Resplandor a la mano.|\nElige 1 de {Value1} |Orbes Yin-Yang del Arcoíris| para agregarlo a la mano. Haz esto dos veces.\nPor cada |Carta de Orbe Yin-Yang| en el |Campo de batalla|, {SelfName} cuesta {Mana} maná menos para jugar.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\n|d:Début : Ajoutez un Éclat à la main.|\nChoisissez un parmi {Value1} |Orbes Yin-Yang Arc-en-ciel| et ajoutez-le à votre main. Faites cela deux fois.\nPour chaque |Orbe Yin-Yang| sur le |Champ de Bataille|, le coût de {SelfName} sera réduit de {Mana}.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\n|d:Debüt: Füge Lichtstrahlen deiner Hand hinzu.|\nWähle 1 von {Value1} |Yin-Yang-Regenbogenkugeln| aus und füge sie deiner Hand hinzu. Führe dies zweimal aus.\nFür jede |Yin-Yang-Kugel| auf dem |Schlachtfeld| kostet {SelfName} {Mana} weniger.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\n|d:Дебют: Додає Сяйво в руку.|\nВибери 1 з {Value1} |Різнобарвних Сфер Їнь-Ян| аби додати в руку. Зроби це двічі.\nЗа кожну карту |Сфер Їнь-Ян| на |Полі Битви| {SelfName} коштує на {Mana} мани менше.",
+        "ru": "Наносит {Damage} урона всем врагам.\n|d:Дебют: Добавляет Сияние в руку.|\nВыберите одну |Сферу Инь-Ян из радужного нефрита| из {Value1} и добавьте её в руку. Сделайте это дважды.\nЗа каждую |карту Сферы Инь-Ян| на |поле боя| стоимость {SelfName} понижается на {Mana}.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n|d:Kezdet: Kézbe tesz egy Ragyogást.|\nVálassz 1-et {Value1} |Szivárvány Jáde Jin-Jang Gömb| közül és vedd a kézbe. Ezt kétszer hajtja végre.\nA |Csatatér| minden egyes |Jin-Jang Gömb kártyája| után {SelfName} {Mana} manával kevesebbe kerül.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\n|d:Debiut: Dodaj Światłość do ręki.|\nWybierz 1 z {Value1} |Kul Yin-Yang Tęczowego Jadeitu| aby dodać ją do ręki. Zrób to dwukrotnie.\nZa każdą |kartę Kuli Yin-Yang| na |Polu Bitwy|, {SelfName} kosztuje o {Mana} mniej.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\n|d:Ra Mắt: Thêm 1 lá Quang Mang lên tay.|\nChọn 1 trong {Value1} |Hồng Long Âm Dương Ngọc| để thêm lên tay. Thực hiện việc này hai lần.\nVới mỗi lá nhóm |Âm Dương Ngọc| trên |Chiến Trường|, {SelfName} tốn ít đi {Mana} để chơi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MingzhuAntou",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Secret Orbs",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "明珠暗投",
+        "ja": "明珠暗投",
+        "ko": "명주암투",
+        "es": "Orbes secretos",
+        "fr": "Frontière Secrète",
+        "de": "Geheime Kugeln",
+        "uk": "Межа Секрету Сфер",
+        "ru": "Скрытая жемчужина",
+        "hu": "Titkos Gömbök.",
+        "pl": "Sekretna Granica",
+        "vi": "Bí Mật Đúc Ngọc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "YinyangXueyin",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Yin-Yang Rune",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "陰陽血印",
+        "ja": "陰陽血印",
+        "ko": "음양혈인",
+        "es": "Runa yin-yang",
+        "fr": "Rune Yin-Yang",
+        "de": "Yin-Yang-Rune",
+        "uk": "Руна Їнь-Ян",
+        "ru": "Руна Инь-Ян",
+        "hu": "Jin-Jang Rúna",
+        "pl": "Runa Yin-Yang",
+        "vi": "Âm Dương Huyết Ấn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "YinyangXueyin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value2} life.\nAdd a |Yin-Yang Orb| to the hand.\nAfter {PlayerName} plays a |Yin-Yang Orb card|, gain {Value1} |Temporary Firepower| and |Temporary Spirit|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "失去 {Value2} 點生命。\n將一張|陰陽玉|加入手中。\n{PlayerName}打出|陰陽玉牌|後，獲得 {Value1} 點|暫得火力|和|暫得靈力|。",
+        "ja": "ライフを{Value2}失う。\n|陰陽玉|を1枚手札に加える。\n{PlayerName}が|陰陽玉カード|を使用するたび、|臨時火力|と|臨時霊力|を{Value1}ずつ得る。",
+        "ko": "체력을 {Value2} 잃습니다.\n|음양옥|을 한 장 손에 넣습니다.\n{PlayerName}가 |음양옥 카드|를 사용할 때마다 |일시 화력|과 |일시 영력|을 각각 {Value1} 얻습니다.",
+        "es": "Pierde {Value2} de vida.\nAgrega un |Orbe yin-yang| a la mano.\nDespués de que {PlayerName} juegue una |Carta de orbe yin-yang|, gana {Value1} de |Poder temporal| y |Espíritu temporal|.",
+        "fr": "Perdez {Value2} point{Value2:plural one='' other='s'} de vie.\nAjoutez un |Orbe Yin-Yang| à votre main.\nChaque fois que {PlayerName} joue un |Orbe Yin-Yang|, gagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}| et {Value1} |Esprit{Value1:plural one=' temporaire' other='s temporaires'}|.",
+        "de": "Verliere {Value2} Leben.\nFüge deiner Hand eine |Yin-Yang-Kugel| hinzu.\nImmer wenn {PlayerName} eine |Yin-Yang-Kugelkarte| spielt, erhalte je {Value1} |temporäre Feuerkraft| und |temporären Geist|.",
+        "uk": "Втрачає {Value2} здоров’я.\nДодає |Сферу Їнь-Ян| в руку.\nЩоразу після того, як {PlayerName} розігрує |карту Сфери Їнь-Ян|, отримує по {Value1} |Тимчасової Сили| й |Тимчасового Духу|.",
+        "ru": "Отнимает {Value2} здоровья.\nДобавляет |Сферу Инь-ян| в руку.\nДаёт {Value1} |Временной Огневой мощи| и {Value1} |Временной духовности|, когда {PlayerName} разыгрывает карту-|Сферу Инь-Ян|.",
+        "hu": "Elvesz {Value2} életerőt.\nKézbe rak egy |Jin-Jang Gömböt|.\nMiután {PlayerName} kijátszik egy |Jin-Jang Gömb kártyát|, kap {Value1} |Ideiglenes Tűzerőt| és |Ideiglenes Lelket|.",
+        "pl": "Strać {Value2:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nDodaj |Kulę Yin-Yang| do ręki.\nGdy {PlayerName} zagra |kartę Kuli Yin-Yang|, zyskaj {Value1} |Tymczasowej Mocy| i |Tymczasowego Uduchowienia|.",
+        "vi": "Mất {Value2} HP.\nThêm một lá |Âm Dương Ngọc| lên tay.\nMỗi khi lá nhóm |Âm Dương Ngọc| được chơi, {PlayerName} nhận được {Value1} |Hỏa Lực Tạm Thời| và |Linh Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuFreeAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fleeting Fantasy",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "幻想一重",
+        "ja": "幻想一重",
+        "ko": "환상일중",
+        "es": "Fantasía fugaz",
+        "fr": "Fantasme Récurrent",
+        "de": "Flüchtige Fantasie",
+        "uk": "Швидкоплинна Фантазія",
+        "ru": "Мимолётная Фантазия",
+        "hu": "Múló Mámor",
+        "pl": "Chwilowa Fantazja",
+        "vi": "Ảo Tưởng Nhất Trùng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuFreeAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nThe next {Value1} card{Value1:plural one='' other='s'} played cost{Value1:plural one='s' other=''} {Mana} to play.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n下 {Value1} 張牌費用為{Mana}。",
+        "ja": "{Block}|ブロック|を得る。\n次に使用する{Value1}枚のカードのコストは{Mana}になる。",
+        "ko": "|방어|를 {Block} 얻습니다.\n다음에 사용하는 카드 {Value1}장의 코스트가 {Mana}가 됩니다.",
+        "es": "Gana {Block} de |Bloqueo|.\n{Value1:plural one='La próxima carta jugada cuesta' other='Las próximas % cartas jugadas cuestan'} {Mana}.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nCoût des {Value1} prochaines cartes jouées : {Mana}.",
+        "de": "Erhalte {Block} |Block|.\n{Value1:plural one='Die nächste ausgespielte Karte kostet' other='Die nächsten % ausgespielten Karten kosten'} {Mana}.",
+        "uk": "Отримує {Block} |Блоку|.\nВартість наступних зіграних карт ({Value1}): {Mana}.",
+        "ru": "Даёт {Block} |Защиты|.\nСтоимость следующих разыгранных карт ({Value1} шт.): {Mana}.",
+        "hu": "{Block} |Blokkolást| ad.\nA következő {Value1} kijátszott kártya költsége {Mana}.",
+        "pl": "Zyskaj {Block} |Bloku|.\nKoszt kolejnych zagranych kart ({Value1}): {Mana}.",
+        "vi": "Nhận {Block} |Khiên|\n{Value1} lá bài tiếp theo được chơi có chi phí là {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "EvilTuiZhi",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Evil Exterminate",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "妖邪退治",
+        "ja": "悪霊退散",
+        "ko": "악령 퇴치",
+        "es": "Exterminar el mal",
+        "fr": "Exterminer le Mal",
+        "de": "Austreibung des Bösen",
+        "uk": "Винищення Зла",
+        "ru": "Истребление зла",
+        "hu": "Gonosz Írtás",
+        "pl": "Eksterminacja Zła",
+        "vi": "Diệt Trừ Yêu Ma"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "EvilTuiZhi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Value1} attack card{Value1:plural one='' other='s'} will be played twice.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "下 {Value1} 張攻擊牌會打出兩次。",
+        "ja": "次に使用する攻撃カード{Value1}枚はそれぞれ2回使用される。",
+        "ko": "다음에 사용하는 공격 카드 {Value1}장이 각각 두 번 사용됩니다.",
+        "es": "Juega dos veces cada una de las próximas {Value1} cartas de ataque.",
+        "fr": "Chacune des {Value1} prochaines cartes d’attaque est jouée deux fois.",
+        "de": "Die nächsten {Value1} Angriffskarten werden je zweimal gespielt.",
+        "uk": "Кожну з наступних карт атаки ({Value1}) буде зіграно двічі.",
+        "ru": "Следующие карты атаки ({Value1} шт.) разыгрываются по два раза.",
+        "hu": "A következő {Value1} támadáskártya mindegyike kétszer kerül kijátszásra.",
+        "pl": "Każda z następnych kart Ataku ({Value1}) zostanie zagrana dwukrotnie.",
+        "vi": "Mỗi lá Tấn Công trong {Value1} lá Tấn Công tiếp theo sẽ được chơi hai lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TaijiLiangyi",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Birth of Yin-Yang",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "太極生兩儀",
+        "ja": "太極から両儀に",
+        "ko": "음양의 탄생",
+        "es": "El nacimiento del yin-yang",
+        "fr": "Naissance du Yin-Yang",
+        "de": "Die Geburt des Yin-Yang",
+        "uk": "Становлення Їнь-Ян",
+        "ru": "Рождение Инь-Ян",
+        "hu": "Jin-Jang Születése",
+        "pl": "Narodziny Kuli Yin-Yang",
+        "vi": "Thái Cực Sinh Lưỡng Nghi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TaijiLiangyi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |Yin-Yang Orb| to the hand.\nAll |Yin-Yang Orbs| cost 1 less.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，將一張|陰陽玉|加入手中。\n所有|陰陽玉|費用降低1。",
+        "ja": "{PlayerName}のターン開始時、|陰陽玉|を1枚手札に加える。\nすべての|陰陽玉|のコストが1減る。",
+        "ko": "{PlayerName}의 턴 시작 시 |음양옥|을 한 장 손에 넣습니다.\n모든 |음양옥|의 코스트가 1 감소합니다.",
+        "es": "Al comienzo del turno de {PlayerName}, agrega un |Orbe yin-yang| a la mano.\nTodos los |Orbes yin-yang| cuestan 1 menos.",
+        "fr": "Au début du tour de {PlayerName}, ajoutez un |Orbe Yin-Yang| à votre main.\nTous les |Orbes Yin-Yang| coûtent 1 de moins.",
+        "de": "Füge deiner Hand zu Beginn des Zuges von {PlayerName} eine |Yin-Yang-Kugel| hinzu.\nAlle |Yin-Yang-Kugeln| kosten 1 weniger.",
+        "uk": "На початку ходу {PlayerName} додає |Сферу Їнь-Ян| в руку.\nУсі |Сфери Їнь-Ян| коштують на 1 менше.",
+        "ru": "В начале хода {PlayerName} добавляет |Сферу Инь-Ян| в руку.\nВсе |Сферы Инь-Ян| стоят на 1 меньше.",
+        "hu": "{PlayerName} fordulója elején egy |Jin-Jang Gömböt| ad a kézbe.\nMinden |Jin-Jang Gömb| 1-gyel kevesebbe kerül.",
+        "pl": "Na początku tury {PlayerName} dodaj |Kulę Yin-Yang| do ręki.\nWszystkie |Kule Yin-Yang| kosztują o 1 mniej.",
+        "vi": "Vào đầu lượt của {PlayerName}, thêm một lá |Âm Dương Ngọc| lên tay.\nTất cả các lá |Âm Dương Ngọc| tốn ít đi 1."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TaijiLiangyi",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |Yin-Yang Orb| to the hand.\nAll |Yin-Yang Orbs| cost 1 less.\nImmediately add a |Yin-Yang Orb| to the hand.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，將一張|陰陽玉|加入手中。\n所有|陰陽玉|費用降低1。\n立刻將一張|陰陽玉|加入手中。",
+        "ja": "{PlayerName}のターン開始時、|陰陽玉|を1枚手札に加える。\nすべての|陰陽玉|のコストが1減る。\n即座に|陰陽玉|を1枚手札に加える。",
+        "ko": "{PlayerName}의 턴 시작 시 |음양옥|을 한 장 손에 넣습니다.\n모든 |음양옥|의 코스트가 1 감소합니다.\n즉시 |음양옥|을 한 장 손에 넣습니다.",
+        "es": "Al comienzo del turno de {PlayerName}, agrega un |Orbe yin-yang| a la mano.\nTodos los |Orbes yin-yang| cuestan 1 menos.\nAgrega inmediatamente un |Orbe yin-yang| a la mano.",
+        "fr": "Au début du tour de {PlayerName}, ajoutez un |Orbe Yin-Yang| à votre main.\nTous les |Orbes Yin-Yang| coûtent 1 de moins.\nAjoutez immédiatement un |Orbe Yin-Yang| à votre main.",
+        "de": "Füge deiner Hand zu Beginn des Zuges von {PlayerName} eine |Yin-Yang-Kugel| hinzu.\nAlle |Yin-Yang-Kugeln| kosten 1 weniger.\nFüge deiner Hand sofort eine |Yin-Yang-Kugel| hinzu.",
+        "uk": "На початку ходу {PlayerName} додає |Сферу Їнь-Ян| в руку.\nУсі |Сфери Їнь-Ян| коштують на 1 менше.\nОдразу додає |Сферу Їнь-Ян| в руку.",
+        "ru": "В начале хода {PlayerName} добавляет |Сферу Инь-Ян| в руку.\nВсе |Сферы Инь-Ян| стоят на 1 меньше.\nСразу добавляет |Сферу Инь-Ян| в руку.",
+        "hu": "{PlayerName} fordulója elején egy |Jin-Jang Gömböt| ad a kézbe.\nMinden |Jin-Jang Gömb| 1-gyel kevesebbe kerül.\nAzonnal a kézbe ad egy |Jin-Jang Gömböt|.",
+        "pl": "Na początku tury {PlayerName} dodaj |Kulę Yin-Yang| do ręki.\nWszystkie |Kule Yin-Yang| kosztują o 1 mniej.\nNatychmiast dodaj |Kulę Yin-Yang| do ręki.",
+        "vi": "Vào đầu lượt của {PlayerName}, thêm một lá |Âm Dương Ngọc| lên tay.\nTất cả các lá |Âm Dương Ngọc| tốn ít đi 1.\nThêm ngay một lá |Âm Dương Ngọc| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Jiangshen",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Faithful Meditation",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "降神修行",
+        "ja": "神降ろしの修行",
+        "ko": "신내림 수행",
+        "es": "Meditación fiel",
+        "fr": "Méditation Entraînée",
+        "de": "Spirituelle Meditation",
+        "uk": "Практика Медитації",
+        "ru": "Медитация веры",
+        "hu": "Hittelt Meditáció",
+        "pl": "Wierna Medytacja",
+        "vi": "Tu Luyện Giáng Thần"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "Jiangshen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} adds a card during this combat, |Upgrade| it.\nAdd {Value1:plural one='% |Yin-Yang Orb|' other='% |Yin-Yang Orbs|'} to the hand.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "本場戰鬥中，{PlayerName}每次加入卡牌時，都會|升級|該牌。\n將{Value1:plural other='% 張|陰陽玉|'}加入手中。",
+        "ja": "この戦闘中、{PlayerName}がカードを追加するたび、そのカードを|アップグレード|する。\n{Value1:plural other='|陰陽玉|を%枚'}手札に加える。",
+        "ko": "이번 전투에서 {PlayerName}가 카드를 추가할 때마다 그 카드를 |강화|합니다.\n{Value1:plural other='|음양옥|을 %장'} 손에 넣습니다.",
+        "es": "Siempre que {PlayerName} agrega una carta durante este combate, se |Mejora|.\nAgrega {Value1:plural one='% |Orbe Yin-Yang|' other='% |Orbes Yin-Yang|'} a la mano.",
+        "fr": "Chaque fois que {PlayerName} ajoute une carte pendant ce combat, |Améliorez|-la.\nAjoutez {Value1:plural one='% |Orbe Yin-Yang|' other='% |Orbes Yin-Yang|'} à la main.",
+        "de": "Immer wenn {PlayerName} in diesem Kampf eine Karte hinzufügt, |verbessere| sie.\nFüge {Value1:plural one='% |Yin-Yang-Kugel|' other='% |Yin-Yang-Kugeln|'} deiner Hand hinzu.",
+        "uk": "Щоразу коли {PlayerName} тимчасово додаватиме собі карту у цій битві, вона |Покращується|.\nДодає {Value1:plural one='% |Сферу Їнь-Ян|' few='% |Сфери Їнь-Ян|' many='% |Сфер Їнь-Ян|'} в руку.",
+        "ru": "Когда {PlayerName} создаёт карту в бою, эта карта |Улучшается|.\nДобавляет {Value1:plural one='% |Сферу Инь-Ян|' other='% |Сфер Инь-ян|'} в руку.",
+        "hu": "Valahányszor {PlayerName} kártyát ad hozzá ebben a csatában, |fejleszti| azt.\nKézbe ad {Value1:plural other='% |Jin-Jang Gömböt|'}.",
+        "pl": "Gdy {PlayerName} doda kartę podczas walki, |Ulepsz| ją.\nDodaj {Value1:plural one='% |Kulę Yin-Yang|' few='% |Kule Yin-Yang|' many='% |Kul Yin-Yang|'} do ręki.",
+        "vi": "Trong trận đấu này, mỗi khi {PlayerName} thêm một lá bài, |Nâng Cấp| lá bài đó.\nThêm {Value1:plural other='% lá |Âm Dương Ngọc|'} lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "BoliDajiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For the rest of this combat, {PlayerName}'s |Block| is converted into |Barrier|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "本場戰鬥中，{PlayerName}的|格擋|均會轉化為等量的|護盾|。",
+        "ja": "この戦闘中、{PlayerName}の|ブロック|を得る効果はすべて|バリア|を得る効果になる。",
+        "ko": "이번 전투에서 {PlayerName}가 얻는 |방어|는 같은 양의 |보호막|으로 바뀝니다.",
+        "es": "Para el resto de este combate, el |Bloqueo| de {PlayerName} se convierte en |Barrera|.",
+        "fr": "Chaque fois que {PlayerName} a du |Bouclier|, convertissez-le en |Barrière|.",
+        "de": "Wandle bis zum Ende des Kampfes {PlayerName}s |Block| in dieselbe Menge |Barriere| um.",
+        "uk": "До кінця битви, увесь |Блок|, що отримує {PlayerName}, конвертується у |Бар'єр|.",
+        "ru": "Когда {PlayerName} получает |Защиту|, вместо этого она получает столько же |Барьера|.",
+        "hu": "A csata végéig, {PlayerName} |Blokkolása| |Gáttá| alakul át.",
+        "pl": "Gdy {PlayerName} ma |Blok|, zamień go na |Barierę|.",
+        "vi": "Cho đến hết trận đấu, |Khiên| của {PlayerName} được chuyển hóa thành lượng |Hộ Giáp| tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "BoliDajiejie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Great Hakurei Barrier",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "博麗大結界",
+        "ja": "博麗大結界",
+        "ko": "하쿠레이 대결계",
+        "es": "Gran barrera Hakurei",
+        "fr": "Grande Barrière Hakurei",
+        "de": "Große Hakurei-Barriere",
+        "uk": "Великий Бар'єр Хакурей",
+        "ru": "Великий барьер Хакурэй",
+        "hu": "A Nagy Hakurei Gát",
+        "pl": "Wielka Bariera Hakurei",
+        "vi": "Bác Lệ Đại Kết Giới"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "DoubleLianhuadie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dichromatic Lotus Butterfly",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "二色蓮花蝶",
+        "ja": "二色蓮花蝶",
+        "ko": "이색연화접",
+        "es": "Mariposa de loto dicromática",
+        "fr": "Papillon Lotus Dichromatique",
+        "de": "Zweifarbiger Lotusschmetterling",
+        "uk": "Двоколірний Метелик Лотоса",
+        "ru": "Двухцветная бабочка лотоса",
+        "hu": "Kétszínű Lótusz Pillangó",
+        "pl": "Dwubarwny Motyl Lotosu",
+        "vi": "Nhị Sắc Liên Hoa Điệp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "DoubleLianhuadie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains |Block| or |Barrier|, deal {Value1} damage to a random enemy.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}獲得|格擋|或|護盾|時，對一名隨機的敵人造成 {Value1} 點傷害。",
+        "ja": "{PlayerName}が|ブロック|か|バリア|を得るたび、ランダムな敵に{Value1}ダメージを与える。",
+        "ko": "{PlayerName}가 |방어|나 |보호막|을 얻을 때마다 무작위 적에게 피해를 {Value1} 줍니다.",
+        "es": "Siempre que {PlayerName} gana |Bloqueo| o |Barrera|, inflige {Value1} de daño a un enemigo aleatorio.",
+        "fr": "Chaque fois que {PlayerName} gagne |Bouclier| ou |Barrière|, infligez {Value1} dégât{Value1:plural one='' other='s'} à un ennemi aléatoire.",
+        "de": "Jedes Mal, wenn {PlayerName} |Block| oder |Barriere| erhält, verursache an einem zufälligen Feind {Value1} Schaden.",
+        "uk": "Щоразу, як {PlayerName} отримує |Блок| або |Бар'єр|, вона завдає {Value1} шкоди випадковому ворогу.",
+        "ru": "Наносит {Value1} урона случайному врагу, когда {PlayerName} получает |Защиту| или |Барьер|.",
+        "hu": "Amikor {PlayerName} |Blokkolást| vagy |Gátat| kap, {Value1} sebzést okoz egy véletlen ellenfélnek.",
+        "pl": "Gdy {PlayerName} zyskuje |Blok| lub |Barierę|, zadaj {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi.",
+        "vi": "Mỗi khi {PlayerName} nhận |Khiên| hoặc |Hộ Giáp|, gây {Value1} sát thương lên một kẻ địch ngẫu nhiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuHuashan",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Accepting Instruction",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "接受指教",
+        "ja": "指導を受ける",
+        "ko": "수업",
+        "es": "Recibir orientación",
+        "fr": "Recevoir des Conseils",
+        "de": "Ratschläge erhalten",
+        "uk": "Цінні Вказівки",
+        "ru": "Наставление",
+        "hu": "Útmutatás-kérés",
+        "pl": "Otrzymanie Wskazówki",
+        "vi": "Tiếp Thu Chỉ Bảo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuHuashan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next combat, |Exile| this card and gain {Value1} |Firepower|.\nOnly the first copy takes effect each combat.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "下一場戰鬥開始時，|放逐|此牌並獲得 {Value1} 點|火力|。\n每場戰鬥中，只有第一張同名牌生效。",
+        "ja": "次の戦闘開始時、このカードを|廃棄|し、|火力|{Value1}を得る。\n各戦闘で最初の1枚だけが発動する。",
+        "ko": "다음 전투 시작 시 이 카드를 |소멸|시키고 |화력|을 {Value1} 얻습니다.\n전투마다 첫 번째 같은 카드만 효과가 발동합니다.",
+        "es": "Al comienzo del próximo combate, |Exilia| esta carta y gana {Value1} de |Poder|.\nEn cada combate, solo se activa el primer ejemplar.",
+        "fr": "Au début du prochain combat, |Exilez| cette carte et gagnez {Value1} |Puissance|.\nSeul le premier exemplaire prend effet lors de chaque combat.",
+        "de": "Schicke diese Karte zu Beginn des nächsten Kampfes ins |Exil| und erhalte {Value1} |Feuerkraft|.\nPro Kampf wird nur das erste Exemplar ausgelöst.",
+        "uk": "На початку наступної битви |знищує| цю карту й отримує {Value1} |Сили|.\nУ кожній битві спрацьовує лише перший примірник.",
+        "ru": "В начале следующего боя |изгоняет| эту карту и даёт {Value1} |Огневой мощи|.\nВ каждом бою срабатывает только первый экземпляр.",
+        "hu": "A következő csata elején |száműzi| ezt a kártyát és {Value1} |Tűzerőt| ad.\nCsata közben csak az első példány lép működésbe.",
+        "pl": "Na początku następnej walki |Wygnaj| tę kartę i zyskaj {Value1} |Mocy|.\nW każdej walce działa tylko pierwszy egzemplarz.",
+        "vi": "Vào đầu trận đấu tiếp theo, |Trục Xuất| lá bài này và nhận {Value1} |Hỏa Lực|.\nMỗi trận đấu chỉ lá đầu tiên có cùng tên mới phát huy hiệu ứng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuSakura",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blossoming Fantasy Seal",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "夢想櫻花封印",
+        "ja": "夢想桜花封印",
+        "ko": "몽상앵화봉인",
+        "es": "Sello de fantasía floreciente",
+        "fr": "Sceau Fantaisiste en Fleurs",
+        "de": "Blühendes Traumsiegel",
+        "uk": "Квітуча Печать Фантазії",
+        "ru": "Печать цветущей сакуры",
+        "hu": "Rügyező Képzelet Pecsét",
+        "pl": "Pieczęć Kwitnącej Wiśni",
+        "vi": "Mộng Tưởng Anh Đào Phong Ấn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ReimuSakura",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nGain {Value1} life.\n|Growth|: Costs {Mana} less until end of combat.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n恢復 {Value1} 點生命。\n|成長|：費用降低{Mana}，直到戰鬥結束。",
+        "ja": "敵全体に{Damage}ダメージを与える。\nライフを{Value1}回復する。\n|成長|：この戦闘中、コストを{Mana}減らす。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n체력을 {Value1} 회복합니다.\n|성장|: 이 카드의 코스트가 이번 전투동안 {Mana} 감소합니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\nCura {Value1} de vida.\n|Crecimiento|: Cuesta {Mana} maná menos hasta el final del combate.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nGagnez {Value1} point{Value1:plural one='' other='s'} de vie.\n|Croissance| : coûte {Mana} de moins jusqu'à la fin du combat.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\nHeile {Value1} Leben.\n|Wachstum|: Kostet bis zum Ende des Kampfes {Mana} weniger.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nВідновлює {Value1} здоров'я.\n|Зростання|: Коштуватиме {Mana} менше до кінця битви.",
+        "ru": "Наносит {Damage} урона всем врагам.\nВосполняет {Value1} здоровья.\n|Рост|: Понижает стоимость этой карты на {Mana} до конца боя.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\nKap {Value1} életet.\n|Növekedés|: {Mana} manával kevesebbe kerül a csata végéig.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nOdzyskaj {Value1} zdrowia.\n|Rozwój|: Kosztuje o {Mana} mniej do końca walki.",
+        "vi": "Gây {Damage} sát thương cho mỗi kẻ địch.\nHồi {Value1} HP.\n|Sinh Trưởng|: Lá bài này tốn ít đi {Mana} cho đến hết trận đấu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SenluoJiejie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Aggregate Border",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "森羅結界",
+        "ja": "森羅結界",
+        "ko": "삼라결계",
+        "es": "Frontera agregada",
+        "fr": "Agrégat de Bordure",
+        "de": "Zusammenführung der Grenzen",
+        "uk": "Сукупний Бар'єр",
+        "ru": "Агрегатный барьер",
+        "hu": "Összesített határ",
+        "pl": "Zagreguj Granicę",
+        "vi": "Kết Giới Siêu Nhiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SenluoJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nAt the start of {PlayerName}'s next turn, lose all |Barrier| and deal {Value1} times that much damage to each enemy.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Shield} 點|護盾|。\n{PlayerName}的下個回合開始時，失去全部|護盾|，並對所有敵人造成相當於失去數值 {Value1} 倍的傷害。",
+        "ja": "{Shield}|バリア|を得る。\n{PlayerName}の次のターン開始時、全ての|バリア|を失い、失った値の{Value1}倍のダメージを敵全体に与える。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n{PlayerName}의 다음 턴 시작 시 |보호막|을 모두 잃고, 잃은 양의 {Value1}배만큼 모든 적에게 피해를 줍니다.",
+        "es": "Gana {Shield} de |Barrera|.\nAl comienzo del próximo turno de {PlayerName}, pierde toda su |Barrera| e inflige a cada enemigo un daño igual a {Value1} veces la cantidad perdida.",
+        "fr": "Gagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.\nAu début du prochain tour de {PlayerName}, perdez toute la |Barrière| et infligez à chaque ennemi {Value1} fois la quantité perdue en dégâts.",
+        "de": "Erhalte {Shield} |Barriere|.\nVerliere zu Beginn des nächsten Zuges von {PlayerName} sämtliche |Barriere| und verursache an allen Feinden Schaden in Höhe des {Value1}-Fachen der verlorenen Menge.",
+        "uk": "Отримуєш {Shield} |Бар'єру|.\nНа початку наступного ходу {PlayerName} втрачає весь |Бар'єр| і завдає всім ворогам шкоди в розмірі втраченої кількості, помноженої на {Value1}.",
+        "ru": "Даёт {Shield} |Барьера|.\nВ начале следующего хода {PlayerName} теряет весь |Барьер| и наносит всем врагам урон в размере потерянного значения, умноженного на {Value1}.",
+        "hu": "{Shield} |Gátat| ad.\n{PlayerName} következő fordulója elején elveszíti az összes |Gátat|, és az elvesztett mennyiség {Value1}-szeresét sebzi minden ellenfélen.",
+        "pl": "Zyskaj {Shield} |Bariery|.\nNa początku następnej tury {PlayerName} traci całą |Barierę| i zadaje wszystkim wrogom obrażenia równe utraconej ilości pomnożonej przez {Value1}.",
+        "vi": "Nhận {Shield} |Hộ Giáp|.\nVào đầu lượt tiếp theo, {PlayerName} mất hết |Hộ Giáp| và gây sát thương lên mỗi kẻ địch bằng {Value1} lần lượng đã mất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "DoubleJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf {PlayerName} has |Barrier|, deal that much damage {Value1} times instead.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n如果{PlayerName}擁有|護盾|，造成 {Value1} 次傷害。",
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}が|バリア|を持っている場合、ダメージを{Value1}回与える。",
+        "ko": "피해를 {Damage} 줍니다.\n만약 {PlayerName}가 |보호막|을 갖고 있다면,\n피해를 {Damage}씩 {Value1}번 줍니다.",
+        "es": "Inflige {Damage} de daño.\nSi {PlayerName} tiene |Barrera|, inflige {Value1} veces ese daño en su lugar.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nSi {PlayerName} possède de la |Barrière|, infligez ces dégâts {Value1} fois.",
+        "de": "Verursache {Damage} Schaden.\nVerursache den Schaden stattdessen {Value1} Mal, falls {PlayerName} |Barriere| besitzt.",
+        "uk": "Завдає {Damage} шкоди.\nЯкщо {PlayerName} має |Бар'єр|, завдає тієї ж кількості шкоди {Value1:plural one='% раз' few='% рази' many='% разів'} натомість.",
+        "ru": "Наносит {Damage} урона.\nЕсли у {PlayerName} есть |Барьер|, наносит этот урон {Value1:plural one='% раз' few='% раза' other='% раз'}.",
+        "hu": "{Damage} sebzést okoz.\nHa {PlayerName} rendelkezik |Gáttal|, ennyi sebzést {Value1} alkalommal okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nJeśli {PlayerName} ma |Barierę|, zamiast tego zadaj tyle obrażeń {Value1:plural one='% raz' few='% razy' many='% razy'}.",
+        "vi": "Gây {Damage} sát thương.\nNếu {PlayerName} có |Hộ Giáp|, gây lượng sát thương đó {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "DoubleJiejie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Duplex Barrier",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "二重結界",
+        "ja": "二重結界",
+        "ko": "이중결계",
+        "es": "Barrera dúplex",
+        "fr": "Barrière Duplex",
+        "de": "Doppelbarriere",
+        "uk": "Подвійний Бар'єр",
+        "ru": "Двухуровневый барьер",
+        "hu": "Kétszeres Gát",
+        "pl": "Podwójna Bariera",
+        "vi": "Nhị Trùng Kết Giới"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShengtianKick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Put {Value1:plural one='% random attack card' other='% random attack cards'} from the draw pile into the hand.\nGain {Value2} |Temporary Firepower|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "將抽牌堆中隨機的 {Value1} 張攻擊牌移入手中。\n獲得 {Value2} 點|暫得火力|。",
+        "ja": "山札からランダムな攻撃カードを{Value1}枚手札に加える。\n|臨時火力|{Value2}を得る。",
+        "ko": "뽑을 카드 더미에서 무작위 공격 카드 {Value1}장을 손으로 가져옵니다.\n|일시 화력|을 {Value2} 얻습니다.",
+        "es": "Pon {Value1} {Value1:plural one='carta de ataque aleatoria' other='cartas de ataque aleatorias'} de la pila de robo en la mano.\nGana {Value2} de |Poder temporal|.",
+        "fr": "Ajoutez à votre main {Value1} carte{Value1:plural one='' other='s'} d’attaque au hasard depuis la pioche.\nGagnez {Value2} |Puissance{Value2:plural one=' temporaire' other='s temporaires'}|.",
+        "de": "Nimm {Value1:plural one='% zufällige Angriffskarte' other='% zufällige Angriffskarten'} vom Nachziehstapel auf die Hand.\nErhalte {Value2} |temporäre Feuerkraft|.",
+        "uk": "Переміщує в руку {Value1:plural one='% випадкову карту атаки' few='% випадкові карти атаки' many='% випадкових карт атаки'} зі стосу добору.\nОтримуєш {Value2} |Тимчасової Сили|.",
+        "ru": "Перемещает в руку {Value1:plural one='% случайную карту атаки' few='% случайные карты атаки' other='% случайных карт атаки'} из стопки добора.\nДаёт {Value2} |Временной Огневой мощи|.",
+        "hu": "A húzópakliból {Value1} véletlen támadáskártyát tesz a kézbe.\n{Value2} |Ideiglenes Tűzerőt| ad.",
+        "pl": "Przenieś ze stosu dobierania do ręki {Value1:plural one='% losową kartę Ataku' few='% losowe karty Ataku' many='% losowych kart Ataku'}.\nZyskaj {Value2} |Tymczasowej Mocy|.",
+        "vi": "Đưa {Value1} lá Tấn Công ngẫu nhiên từ chồng bài bốc lên tay.\nNhận {Value2} |Hỏa Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ZhujiThreeGod",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1:plural one='% card' other='% cards'}.\nGain {Value2} |Temporary Firepower| for each attack card, {Value2} |Temporary Spirit| for each defense card, and 1 |Grace| for each other card drawn this way.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "抽 {Value1} 張牌。\n抽到攻擊牌獲得 {Value2} 點|暫得火力|，防禦牌獲得 {Value2} 點|暫得靈力|，其餘獲得1點|神恩|。",
+        "ja": "カードを{Value1}枚引く。\nこの効果で引いた攻撃カード1枚につき|臨時火力|{Value2}、防御カード1枚につき|臨時霊力|{Value2}、その他のカード1枚につき|神恩|1を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이렇게 뽑은 공격 카드 한 장당 |일시 화력|을 {Value2}, 방어 카드 한 장당 |일시 영력|을 {Value2}, 그 외의 카드 한 장당 |은총|을 1 얻습니다.",
+        "es": "Roba {Value1:plural one='% carta' other='% cartas'}.\nPor cada carta robada así, gana {Value2} de |Poder temporal| si es de ataque, {Value2} de |Espíritu temporal| si es de defensa o 1 de |Gracia divina| si es de otro tipo.",
+        "fr": "Piochez {Value1:plural one='% carte' other='% cartes'}.\nPour chaque carte piochée ainsi, gagnez {Value2} |Puissance temporaire| si c’est une attaque, {Value2} |Esprit temporaire| si c’est une défense, ou 1 |Faveur divine| sinon.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.\nErhalte für jede so gezogene Angriffskarte {Value2} |temporäre Feuerkraft|, für jede Abwehrkarte {Value2} |temporären Geist| und für jede andere Karte 1 |Göttliche Gunst|.",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\nЗа кожну добрану так карту атаки отримує {Value2} |Тимчасової Сили|, за кожну карту захисту — {Value2} |Тимчасового Духу|, а за кожну іншу карту — 1 |Благодаті|.",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\nЗа каждую взятую так карту атаки даёт {Value2} |Временной Огневой мощи|, за каждую карту защиты — {Value2} |Временной Духовности|, а за каждую другую карту — 1 |Божественной милости|.",
+        "hu": "Húz {Value1} kártyát.\nMinden így húzott támadáskártyáért {Value2} |Ideiglenes Tűzerőt|, védelemkártyáért {Value2} |Ideiglenes Lelket|, minden más kártyáért pedig 1 |Isteni Szívességet| ad.",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nZa każdą dobraną w ten sposób kartę Ataku zyskaj {Value2} |Tymczasowej Mocy|, za każdą kartę Obrony {Value2} |Tymczasowego Uduchowienia|, a za każdą inną kartę 1 |Boskiej Przychylności|.",
+        "vi": "Bốc {Value1} lá.\nVới mỗi lá được bốc theo cách này, nhận {Value2} |Hỏa Lực Tạm Thời| nếu là lá Tấn Công, {Value2} |Linh Lực Tạm Thời| nếu là lá Phòng Thủ, hoặc 1 |Phước Lành| nếu là lá loại khác."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ZhujiThreeGod",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1:plural one='% card' other='% cards'}.\nGain {Value2} |Temporary Firepower| for each attack card, {Value2} |Temporary Spirit| for each defense card, and 2 |Grace| for each other card drawn this way.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "抽 {Value1} 張牌。\n抽到攻擊牌獲得 {Value2} 點|暫得火力|，防禦牌獲得 {Value2} 點|暫得靈力|，其餘獲得2點|神恩|。",
+        "ja": "カードを{Value1}枚引く。\nこの効果で引いた攻撃カード1枚につき|臨時火力|{Value2}、防御カード1枚につき|臨時霊力|{Value2}、その他のカード1枚につき|神恩|2を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이렇게 뽑은 공격 카드 한 장당 |일시 화력|을 {Value2}, 방어 카드 한 장당 |일시 영력|을 {Value2}, 그 외의 카드 한 장당 |은총|을 2 얻습니다.",
+        "es": "Roba {Value1:plural one='% carta' other='% cartas'}.\nPor cada carta robada así, gana {Value2} de |Poder temporal| si es de ataque, {Value2} de |Espíritu temporal| si es de defensa o 2 de |Gracia divina| si es de otro tipo.",
+        "fr": "Piochez {Value1:plural one='% carte' other='% cartes'}.\nPour chaque carte piochée ainsi, gagnez {Value2} |Puissance temporaire| si c’est une attaque, {Value2} |Esprit temporaire| si c’est une défense, ou 2 |Faveur divine| sinon.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}.\nErhalte für jede so gezogene Angriffskarte {Value2} |temporäre Feuerkraft|, für jede Abwehrkarte {Value2} |temporären Geist| und für jede andere Karte 2 |Göttliche Gunst|.",
+        "uk": "Добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\nЗа кожну добрану так карту атаки отримує {Value2} |Тимчасової Сили|, за кожну карту захисту — {Value2} |Тимчасового Духу|, а за кожну іншу карту — 2 |Благодаті|.",
+        "ru": "Возьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\nЗа каждую взятую так карту атаки даёт {Value2} |Временной Огневой мощи|, за каждую карту защиты — {Value2} |Временной Духовности|, а за каждую другую карту — 2 |Божественной милости|.",
+        "hu": "Húz {Value1} kártyát.\nMinden így húzott támadáskártyáért {Value2} |Ideiglenes Tűzerőt|, védelemkártyáért {Value2} |Ideiglenes Lelket|, minden más kártyáért pedig 2 |Isteni Szívességet| ad.",
+        "pl": "Dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nZa każdą dobraną w ten sposób kartę Ataku zyskaj {Value2} |Tymczasowej Mocy|, za każdą kartę Obrony {Value2} |Tymczasowego Uduchowienia|, a za każdą inną kartę 2 |Boskiej Przychylności|.",
+        "vi": "Bốc {Value1} lá.\nVới mỗi lá được bốc theo cách này, nhận {Value2} |Hỏa Lực Tạm Thời| nếu là lá Tấn Công, {Value2} |Linh Lực Tạm Thời| nếu là lá Phòng Thủ, hoặc 2 |Phước Lành| nếu là lá loại khác."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ZhujiThreeGod",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Three Gods of Sumiyoshi",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "住吉三神",
+        "ja": "住吉三神",
+        "ko": "스미요시 삼신",
+        "es": "Tres dioses del Sumiyoshi",
+        "fr": "Trois Dieux de Sumiyoshi",
+        "de": "Die drei Götter von Sumiyoshi",
+        "uk": "Трійця Сумійоші",
+        "ru": "Призыв Сумиёси",
+        "hu": "Sumiyoshi Három Istene",
+        "pl": "Trzej Bogowie Sumiyoshi",
+        "vi": "Ba Vị Thần Sumiyoshi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "FreeFly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}。",
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。",
+        "ko": "{PlayerName}의 턴 시작 시 {Mana}를 얻습니다.",
+        "es": "Al comienzo de cada turno de {PlayerName}, gana {Mana}.",
+        "fr": "Lorsque {PlayerName} débute son tour, gagnez {Mana}.",
+        "de": "{PlayerName} erhält zu Beginn ihres Zuges {Mana}.",
+        "uk": "{PlayerName} отримуватиме {Mana} на початку свого ходу.",
+        "ru": "В начале хода {PlayerName} получает {Mana}.",
+        "hu": "{PlayerName} a fordulója kezdetén, kap {Mana} manát.",
+        "pl": "Na początku tury {PlayerName} zyskaj {Mana}.",
+        "vi": "Vào đầu lượt của {PlayerName}, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "FreeFly",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Freefly",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "自由飛行",
+        "ja": "自由自在",
+        "ko": "자유 비행",
+        "es": "Vuelo libre",
+        "fr": "Vol Libre",
+        "de": "Freiflug",
+        "uk": "Вільний Політ",
+        "ru": "Свободный полёт",
+        "hu": "Szabadröpte",
+        "pl": "Swobodny Lot",
+        "vi": "Tự Do Bay Lượn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ChunseXiaojing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain{Mana}.\n|Time Limit|{Value2}.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得{Mana}。\n|時間有限|{Value2}。",
+        "ja": "{Mana}を得る。\n|時間制限|{Value2}。",
+        "ko": "{Mana}를 얻습니다.\n|시간 제한|{Value2}.",
+        "es": "Gana {Mana}.\n|Límite de tiempo|{Value2}.",
+        "fr": "Gagnez {Mana}.\n|Limite de Temps|{Value2}.",
+        "de": "Erhalte {Mana}.\n|Zeitlimit|{Value2}.",
+        "uk": "Отримуєш {Mana}.\n|Часовий Ліміт|{Value2}.",
+        "ru": "Даёт {Mana}.\n|Ограничение времени|{Value2}.",
+        "hu": "{Mana} manát ad.\n|Időkorlát|{Value2}.",
+        "pl": "Zyskaj {Mana}.\n|Limit Czasowy|{Value2}.",
+        "vi": "Nhận {Mana}.\n|Giới Hạn Thời Gian|{Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ChunseXiaojing",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spring-Colored Path",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "春色小徑",
+        "ja": "春色小径",
+        "ko": "봄빛 오솔길",
+        "es": "Senda de color primaveral",
+        "fr": "Sentier Printanier",
+        "de": "Frühlingsweg",
+        "uk": "Весняна Стежина",
+        "ru": "Тропа весенних цветов",
+        "hu": "Tavasznak Színezett Út",
+        "pl": "Ścieżka Koloru Wiosny",
+        "vi": "Đường Mòn Sắc Xuân"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "NazrinBaota",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pagoda's Glare",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "寶塔的眩光",
+        "ja": "宝塔の威光",
+        "ko": "보탑의 빛",
+        "es": "Resplandor de la pagoda",
+        "fr": "Éclat de la Pagode",
+        "de": "Grelles Licht der Pagode",
+        "uk": "Відблиски Пагоди",
+        "ru": "Яркий свет пагоды",
+        "hu": "Pagoda Ragyogása",
+        "pl": "Wzrok Pagody",
+        "vi": "Huyễn Quang Bảo Tháp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "NazrinBaota",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Upgrade| {Value1} random card{Value1:plural one='' other='s'} in the hand. Prioritizes attack cards.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n|升級| {Value1} 張隨機的手牌，攻擊牌優先。",
+        "ja": "敵全体に{Damage}ダメージを与える。\n手札のランダムな{Value1}枚のカードをこの戦闘中|アップグレード|する。（攻撃カードが優先的に選ばれる。）",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n손에 있는 무작위 카드 {Value1}장을 |강화|합니다.\n강화되는 카드는 공격 카드가 우선시됩니다.",
+        "es": "Inflige {Damage} de daño a cada enemigo.\n|Mejora| {Value1} {Value1:plural one='carta aleatoria' other='cartas aleatorias'} de la mano. Prioriza las cartas de ataque.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\n|Améliorez| {Value1} carte{Value1:plural one=' aléatoire' other='s aléatoires'} dans la main. Priorité aux cartes d'attaque.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.\n|Verbessere| bis zum Ende des Kampfes {Value1} zufällige Karte{Value1:plural one='' other='n'} auf deiner Hand. Priorisiert Angriffskarten.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.\n|Покращує| {Value1:plural one='% випадкову карту' few='% випадкові карти' many='% випадкових карт'} в руці. Має в пріоритеті карти атаки.",
+        "ru": "Наносит {Damage} урона всем врагам.\n|Улучшает| {Value1} случайные карты. Приоритет отдаётся картам Атаки.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n|Felfejleszt| {Value1} véletlen kártyát a kézből. Előnyben részesíti a támadás kártyákat.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\n|Ulepsz| {Value1:plural one='% losową kartę' few='% losowe karty' many='% losowych kart'} w ręce. Priorytetyzuje karty Ataku.",
+        "vi": "Gây {Damage} sát thương cho mỗi kẻ địch.\n|Nâng Cấp| {Value1} lá ngẫu nhiên trên tay, ưu tiên các lá Tấn Công."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShenziUpgradeAll",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Apotheosis",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "得道升仙",
+        "ja": "聖人化",
+        "ko": "득도",
+        "es": "Apoteosis",
+        "fr": "Apothéose",
+        "de": "Apotheose",
+        "uk": "Апофеоз",
+        "ru": "Апофеоз",
+        "hu": "Apoteózis",
+        "pl": "Apoteoza",
+        "vi": "Đắc Đạo Thành Tiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShenziUpgradeAll",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Upgrade| all cards until the end of combat.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "|升級|所有牌，直到本場戰鬥結束。",
+        "ja": "全てのカードを戦闘終了時まで|アップグレード|する。",
+        "ko": "모든 카드를 이번 전투동안 |강화|합니다.",
+        "es": "|Mejora| todas las cartas hasta el final del combate.",
+        "fr": "|Améliorez| toutes les cartes jusqu'à la fin du combat.",
+        "de": "|Verbessere| bis zum Ende des Kampfes alle Karten.",
+        "uk": "|Покращує| усі карти до кінця битви.",
+        "ru": "|Улучшает| все карты до конца битвы.",
+        "hu": "|Felfejleszti| az összes kártyát a csata végéig.",
+        "pl": "|Ulepsz| wszystkie karty na czas walki.",
+        "vi": "|Nâng Cấp| tất cả các lá bài hiện có cho đến hết trận đấu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Phoenix Wings Rise",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "鳳翼天翔",
+        "ja": "鳳翼天翔",
+        "ko": "봉익천상",
+        "es": "Alas llameantes del fénix",
+        "fr": "Ailes de Phénix",
+        "de": "Aufsteigende Phönixschwingen",
+        "uk": "Здіймуться Крила Фенікса",
+        "ru": "Взмах крыла феникса",
+        "hu": "Főnixszárnyak Emelkedése",
+        "pl": "Latający Feniks",
+        "vi": "Phụng Dực Thiên Tường"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nDeal {Damage} damage {Value2} time{Value2:plural one='' other='s'}.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "失去 {Value1} 點生命。\n對目標造成 {Damage} 點傷害 {Value2} 次。",
+        "ja": "ライフを{Value1}失う。\n{Damage}ダメージを{Value2}回与える。",
+        "ko": "체력을 {Value1} 잃습니다.\n피해를 {Damage}씩 {Value2}번 줍니다.",
+        "es": "Pierde {Value1} de vida.\nInflige {Damage} de daño {Value2} {Value2:plural one='vez' other='veces'}.",
+        "fr": "Perdez {Value1} point{Value1:plural one='' other='s'} de vie.\nInfligez {Damage} dégât{Damage:plural one='' other='s'} à la cible {Value2} fois.",
+        "de": "Verliere {Value1} Leben.\nVerursache {Value2} Mal {Damage} Schaden.",
+        "uk": "Втрачаєш {Value1} здоров'я.\nЗавдає {Damage} шкоди {Value2:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Отнимает {Value1} здоровья.\nНаносит {Damage} урона {Value2} {Value2:plural one='раз' other='раза'}.",
+        "hu": "Elveszt {Value1} életerőt.\n{Damage} sebzést okoz {Value2} alkalommal.",
+        "pl": "Strać {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value2:plural one='% raz' few='% razy' many='% razy'}.",
+        "vi": "Mất {Value1} HP.\nGây {Damage} sát thương {Value2} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SuikaBigball",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Oni Spirit Bomb",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "元鬼玉",
+        "ja": "元鬼玉",
+        "ko": "원귀옥",
+        "es": "Bomba de energía oni",
+        "fr": "Bombe Spirituelle Oni",
+        "de": "Oni-Geisterbombe",
+        "uk": "Горюча Бомба Оні",
+        "ru": "Духовная бомба они",
+        "hu": "Oni Lélekbomba",
+        "pl": "Kula Życia Oni",
+        "vi": "Nguyên Quỷ Ngọc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SuikaBigball",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Then, deal {HalfDamage} damage to each other enemy.\nLose {Value1} |Firepower|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害，對其他敵人造成一半 ({HalfDamage}) 的傷害。\n失去 {Value1}點 |火力|。",
+        "ja": "{Damage}ダメージを与える。他の敵にその半分（{HalfDamage}ダメージ）を与える。\n|火力|{Value1}を失う。",
+        "ko": "대상에 피해를 {Damage} 주고, 나머지 적에게 피해를 {HalfDamage} 줍니다.\n|화력|을 {Value1} 잃습니다.",
+        "es": "Inflige {Damage} de daño. Luego, inflige {HalfDamage} de daño a los demás enemigos.\nPierde {Value1} de |Poder|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}. Ensuite, infligez {HalfDamage} dégât{HalfDamage:plural one='' other='s'} à tous les autres ennemis.\nPerdez {Value1} |Puissance{Value1:plural one='' other='s'}|.",
+        "de": "Verursache {Damage} Schaden. Verursache an allen anderen Feinden {HalfDamage} Schaden.\nVerliere {Value1} |Feuerkraft|.",
+        "uk": "Завдає {Damage} шкоди. Після чого завдає {HalfDamage} шкоди іншим ворогам.\nВтрачаєш {Value1} |Сили|.",
+        "ru": "Наносит {Damage} урона. Затем наносит {HalfDamage} урона остальным врагам.\nОтнимает {Value1} |Огневой мощи|.",
+        "hu": "{Damage} sebzést okoz. Utána, {HalfDamage} sebzést okoz minden másik ellenfélnek.\nElvesz {Value1} |Tűzerőt|.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. Następnie zadaj {HalfDamage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim pozostałym wrogom.\nStrać {Value1} |Mocy|.",
+        "vi": "Gây {Damage} sát thương, sau đó gây {HalfDamage} lên các kẻ địch còn lại.\nGiảm {Value1} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SuikaBigball",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Then, deal half that much damage to each other enemy.\nLose {Value1} |Firepower|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害，對其他敵人造成一半的傷害。\n失去 {Value1} 點|火力|。",
+        "ja": "{Damage}ダメージを与える。他の敵にその半分のダメージを与える。\n|火力|{Value1}を失う。",
+        "ko": "대상에 피해를 {Damage} 주고, 나머지 적에게 피해를 절반만큼 줍니다.\n|화력|을 {Value1} 잃습니다.",
+        "es": "Inflige {Damage} de daño. Luego, inflige la mitad de ese daño a los demás enemigos.\nPierde {Value1} de |Poder|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}. Ensuite, infligez la moitié de ces dégâts à tous les autres ennemis.\nPerdez {Value1} |Puissance{Value1:plural one='' other='s'}|.",
+        "de": "Verursache {Damage} Schaden. Verursache an allen anderen Feinden die Hälfte des Schadens.\nVerliere {Value1} |Feuerkraft|.",
+        "uk": "Завдає {Damage} шкоди. Після чого завдає половину тієї шкоди іншим ворогам.\nВтрачаєш {Value1} |Сили|.",
+        "ru": "Наносит {Damage} урона. Затем наносит половину от нанесённого урона остальным врагам.\nОтнимает {Value1} |Огневой мощи|.",
+        "hu": "{Damage} sebzést okoz. Utána, feleannyit sebezést okoz minden másik ellenfélnek.\nElvesz {Value1} |Tűzerőt|.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. Następnie zadaj połowę tylu obrażeń wszystkim pozostałym wrogom.\nStrać {Value1} |Mocy|.",
+        "vi": "Gây {Damage} sát thương, sau đó gây nửa lượng sát thương trên lên các kẻ địch còn lại.\nGiảm {Value1} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongFire",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Indiscriminate Ignition",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "無差別起火符",
+        "ja": "無差別発火の符",
+        "ko": "무차별 발화의 부적",
+        "es": "Ignición indiscriminada",
+        "fr": "Allumage sans Distinction",
+        "de": "Willkürliche Entzündung",
+        "uk": "Безладні Займання",
+        "ru": "Спонтанное воспламенение",
+        "hu": "Elszabadult Pokol",
+        "pl": "Masowy Zapłon",
+        "vi": "Bùa Lửa Không Phân Biệt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, deal {Value1} damage to each enemy.\nThis also happens when a |Misfortune| or Status card is drawn.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合結束時，對所有敵人造成 {Value1} 點傷害。\n每抽到一張|厄運|或狀態牌時亦如此。",
+        "ja": "{PlayerName}のターン終了時、敵全体に{Value1}ダメージを与える。\n|厄災|か状態異常カードを引いた時も同様。",
+        "ko": "{PlayerName}의 턴 종료 시 모든 적에게 피해를 {Value1} 줍니다.\n|액운| 카드나 상태 카드를 뽑을 때도 이 효과가 발동합니다.",
+        "es": "Al final de cada turno de {PlayerName}, inflige {Value1} de daño a cada enemigo.\nEsto también sucede cuando se roba una |Desgracia| o una carta de Estado.",
+        "fr": "Lorsque {PlayerName} finit son tour et chaque fois qu'une carte |Malheur| ou Statut est piochée, inflige {Value1} dégât{Value1:plural one='' other='s'} à chaque ennemi.",
+        "de": "Verursache am Ende des Zuges von {PlayerName} an allen Feinden {Value1} Schaden.\nAktiviere diesen Effekt auch, nachdem eine Statuskarte oder ein |Unglück| gezogen wurde.",
+        "uk": "Наприкінці ходу {PlayerName} завдає {Value1} шкоди всім ворогам.\nЕфект також спрацьовує, коли ви берете карту |Лиха| або Стану.",
+        "ru": "В конце хода {PlayerName} наносит {Value1} урона всем врагам.\nЭффект также срабатывает, когда вытягивается карта |Несчастья| или статуса.",
+        "hu": "{PlayerName} fordulója végén, {Value1} sebzést okoz minden ellenfélnek.\nEz akkor is megtörténik, mikor egy |Szerencsérlenség| vagy Státusz kártya kihúzódik.",
+        "pl": "Na końcu tury {PlayerName} zadaj {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nEfekt działa też po dobraniu karty |Nieszczęścia| lub Stanu.",
+        "vi": "Khi {PlayerName} kết thúc lượt, gây {Value1} sát thương lên từng kẻ địch.\nCũng gây sát thương khi một lá |Vận Rủi| hoặc Trạng Thái được bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "RemiliaBat",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bat Incarnation",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "化身蝙蝠",
+        "ja": "蝙蝠変化",
+        "ko": "박쥐의 화신",
+        "es": "Encarnación del murciélago",
+        "fr": "Changé en Chauve-souris",
+        "de": "Fledermausverwandlung",
+        "uk": "Втілення Кажана",
+        "ru": "Воплощение летучей мыши",
+        "hu": "Denevér Megtestesülése",
+        "pl": "Inkarnacja Nietoperza",
+        "vi": "Hóa Thân Thành Dơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "RemiliaBat",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower|.\nGain {Value2} |Graze|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} 點|暫得火力|。\n獲得 {Value2} 層|閃避|。",
+        "ja": "|臨時火力|{Value1}を得る。\n|グレイズ|{Value2}を得る。",
+        "ko": "|일시 화력|을 {Value1} 얻습니다.\n|그레이즈|를 {Value2} 얻습니다.",
+        "es": "Gana {Value1} de |Poder temporal|.\nGana {Value2} de |Evasión|.",
+        "fr": "Gagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}|.\nGagnez {Value2} |Esquive{Value2:plural one='' other='s'}|.",
+        "de": "Erhalte {Value1} |temporäre Feuerkraft|.\nErhalte {Value2} |Ausweichen|.",
+        "uk": "Отримуєш {Value1} |Тимчасової Сили|.\nОтримуєш {Value2} |Маневру|.",
+        "ru": "Даёт {Value1} |Временной Огневой мощи|.\nДаёт {Value2} |Уворота|.",
+        "hu": "{Value1} |Ideiglenes Tűzerőt| ad.\n{Value2} |Kitérést| ad.",
+        "pl": "Zyskaj {Value1} |Tymczasowej Mocy|.\nZyskaj {Value2} |Uniku|.",
+        "vi": "Nhận {Value1} |Hỏa Lực Tạm Thời|.\nNhận {Value2} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongPower",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Immortal Flame",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "不死的烈焰",
+        "ja": "不死の炎",
+        "ko": "불사의 불꽃",
+        "es": "La llama inmortal",
+        "fr": "Flamme Immortelle",
+        "de": "Die unsterbliche Flamme",
+        "uk": "Невмируще Полум'я",
+        "ru": "Бессмертное пламя",
+        "hu": "Az Örök Láng",
+        "pl": "Nieśmiertelny Ogień",
+        "vi": "Ngọn Diễm Hỏa Bất Tử"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeihongPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Value1} |Firepower|.\nAt the end of combat, if {PlayerName}'s life is less than half, gain {Value2} life.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，獲得 {Value1} 點|火力|。\n戰鬥結束時，如果{PlayerName}的生命值低於一半，恢復 {Value2} 點生命。",
+        "ja": "{PlayerName}のターン開始時、|火力|{Value1}を得る。\n戦闘終了時、{PlayerName}のライフが半分未満なら、ライフを{Value2}回復する。",
+        "ko": "{PlayerName}의 턴 시작 시 |화력|을 {Value1} 얻습니다.\n전투 종료 시 {PlayerName}의 체력이 절반 미만이면 체력을 {Value2} 회복합니다.",
+        "es": "Al comienzo del turno de {PlayerName}, gana {Value1} de |Poder|.\nAl final del combate, si {PlayerName} tiene menos de la mitad de su vida, cura {Value2} de vida.",
+        "fr": "Au début du tour de {PlayerName}, gagnez {Value1} |Puissance|.\nÀ la fin du combat, si {PlayerName} a moins de la moitié de sa vie, récupérez {Value2} points de vie.",
+        "de": "{PlayerName} erhält zu Beginn des Zuges {Value1} |Feuerkraft|.\nHeile am Ende des Kampfes {Value2} Leben, falls das Leben von {PlayerName} weniger als die Hälfte beträgt.",
+        "uk": "На початку ходу {PlayerName} отримує {Value1} |Сили|.\nНаприкінці битви, якщо в {PlayerName} менше половини здоров’я, відновлює {Value2} здоров’я.",
+        "ru": "В начале хода {PlayerName} получает {Value1} |Огневой мощи|.\nВ конце боя, если у {PlayerName} меньше половины здоровья, восстанавливает {Value2} здоровья.",
+        "hu": "{PlayerName} fordulója elején {Value1} |Tűzerőt| ad.\nA csata végén, ha {PlayerName} élete a fele alatt van, gyógyít {Value2} életet.",
+        "pl": "Na początku tury {PlayerName} zyskaj {Value1} |Mocy|.\nNa końcu walki, jeśli {PlayerName} ma mniej niż połowę zdrowia, odzyskaj {Value2} zdrowia.",
+        "vi": "Vào đầu lượt của {PlayerName}, nhận {Value1} |Hỏa Lực|.\nKhi trận đấu kết thúc, nếu HP của {PlayerName} còn ít hơn một nửa, hồi {Value2} HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ChengDefense",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tianxian's Rumbling",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "天仙鳴動",
+        "ja": "天仙鳴動",
+        "ko": "천선명동",
+        "es": "Estruendo de tianxian",
+        "fr": "Grondement de Tianxian",
+        "de": "Grollen des Tianxians",
+        "uk": "Гуркіт Тянь-Шань",
+        "ru": "Гул Тяньсяна",
+        "hu": "Tianxian Dübörgése",
+        "pl": "Grzmienie Tianxiana",
+        "vi": "Tiên Thiên Gầm Rống"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ChengDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAt the start of {PlayerName}'s next turn, gain {Block} |Block|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n{PlayerName}的下個回合開始時，獲得 {Block} 點|格擋|。",
+        "ja": "{Block}|ブロック|を得る。\n次の{PlayerName}のターン開始時に{Block}|ブロック|を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 다음 턴 시작 시 |방어|를 {Block} 얻습니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nAl comienzo del próximo turno de {PlayerName}, gana {Block} de |Bloqueo|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nLorsque {PlayerName} débute son prochain tour, gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.",
+        "de": "Erhalte {Block} |Block|.\n{PlayerName} erhält zu Beginn des nächsten Zuges {Block} |Block|.",
+        "uk": "Отримуєш {Block} |Блоку|.\n{PlayerName} отримає {Block} |Блоку| на початку наступного ходу.",
+        "ru": "Даёт {Block} |Защиты|.\nВ начале следующего хода {PlayerName} даёт ещё {Block} |Защиты|.",
+        "hu": "{Block} |Blokkolást| ad.\n{PlayerName} következő fordulója elején, {Block} |Blokkolást| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.\nNa początku następnej tury {PlayerName} zyskaj {Block} |Bloku|.",
+        "vi": "Nhận {Block} |Khiên|.\nVào đầu lượt tiếp theo của {PlayerName}, nhận {Block} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SanaeStar",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Star Falling",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "星落",
+        "ja": "星落とし",
+        "ko": "쏟아지는 별",
+        "es": "Estrella fugaz",
+        "fr": "Chute d'Étoiles",
+        "de": "Fallender Stern",
+        "uk": "Зорепад",
+        "ru": "Падение звезды",
+        "hu": "Csillageső",
+        "pl": "Spadająca Gwiazda",
+        "vi": "Sao Rơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "SanaeStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain <sprite=\"ManaSprite\" name=\"P\"> for each attack card in the hand.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "手牌中每有一張攻擊牌，獲得 <sprite=\"ManaSprite\" name=\"P\">。",
+        "ja": "手札の攻撃カード1枚につき、<sprite=\"ManaSprite\" name=\"P\">を得る。",
+        "ko": "손에 있는 공격 카드 한 장당 <sprite=\"ManaSprite\" name=\"P\">를 얻습니다.",
+        "es": "Gana <sprite=\"ManaSprite\" name=\"P\"> por cada carta de Ataque en la mano.",
+        "fr": "Gagnez <sprite=\"ManaSprite\" name=\"P\"> pour chaque carte d’Attaque en main.",
+        "de": "Erhalte für jede Angriffskarte auf der Hand <sprite=\"ManaSprite\" name=\"P\">.",
+        "uk": "Отримує <sprite=\"ManaSprite\" name=\"P\"> за кожну карту атаки в руці.",
+        "ru": "Даёт <sprite=\"ManaSprite\" name=\"P\"> за каждую карту атаки в руке.",
+        "hu": "A kézben lévő minden Támadás kártya után <sprite=\"ManaSprite\" name=\"P\"> manát ad.",
+        "pl": "Zyskaj <sprite=\"ManaSprite\" name=\"P\"> za każdą kartę Ataku w ręce.",
+        "vi": "Nhận <sprite=\"ManaSprite\" name=\"P\"> cho mỗi lá Tấn Công trên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HappyNewYear",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "New Year Visit",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "新年參拜",
+        "ja": "初詣",
+        "ko": "새해 참배",
+        "es": "Visita de año nuevo",
+        "fr": "Visite du Nouvel An",
+        "de": "Neujahrsbesuch",
+        "uk": "Новорічні Відвідини",
+        "ru": "Новогодний визит",
+        "hu": "Újévi Látogatás",
+        "pl": "Wizyta Noworoczna",
+        "vi": "Đi Lễ Đầu Năm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HappyNewYear",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of 3 random attack or defense cards to add to the hand. \nGain {Value1} |Firepower| if an attack card is chosen, or {Value1} |Spirit| if a defense card is chosen.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "從三張隨機的攻擊或防禦牌裏選擇一張加入手中。\n如果選擇了攻擊牌，獲得 {Value1} 點|火力|；否則獲得 {Value1} 點|靈力|。",
+        "ja": "3枚のランダムな攻撃または防御カードから1枚を手札に加える。\n攻撃カードの場合|火力|{Value1}を得る。\n防御カードの場合|霊力|{Value1}を得る。",
+        "ko": "무작위 공격 혹은 방어 카드 세 장 중 하나를 골라 손으로 가져옵니다.\n공격 카드를 고를 시 |화력|을 {Value1}, 방어 카드를 고를 시 |영력|을 {Value1} 얻습니다.",
+        "es": "Elige 1 de 3 cartas de ataque o defensa aleatorias para agregarla a la mano.\nGana {Value1} de |Poder| si se elige una carta de ataque, o {Value1} de |Espíritu| si se elige una carta de defensa.",
+        "fr": "Choisissez une parmi 3 cartes d'attaque ou de défense aléatoires à ajouter à la main.\nGagnez {Value1} |Puissance{Value1:plural one='' other='s'}| si une carte d'attaque est choisie, ou {Value1} |Esprit{Value1:plural one='' other='s'}| si une carte de défense est choisie.",
+        "de": "Wähle 1 von 3 zufälligen Angriffs- oder Abwehrkarten aus und füge sie deiner Hand hinzu. \nErhalte {Value1} |Feuerkraft|, falls eine Angriffskarte gewählt wurde. Erhalte ansonsten {Value1} |Geist|.",
+        "uk": "Обери 1 з 3 випадкових карт атаки чи захисту аби додати в руку.\nОтримуєш {Value1} |Сили| при виборі карти атаки, або ж {Value1} |Духу| при виборі карти захисту.",
+        "ru": "Выберите 1 из 3 случайных карт атаки или защиты и возьмите её в руку.\nЕсли выбрана карта атаки, даёт {Value1} |Огневой мощи|. Если выбрана карта защиты, даёт {Value1} |Духовности|.",
+        "hu": "Válassz 1 kártyát 3 véletlen támadás vagy védelem kártya közül és vedd a kézbe.\nHa egy támadás kártyát választottál, {Value1} |Tűzerőt| ad, vagy {Value1} |Lelket|, ha egy védelem kártyát.",
+        "pl": "Wybierz jedną z trzech losowych kart Ataku lub Obrony, aby dodać do ręki.\nZyskaj {Value1} |Mocy| jeżeli wybrano kartę Ataku lub {Value1} |Uduchowienia| jeżeli wybrano kartę Obrony.",
+        "vi": "Chọn 1 từ 3 lá gồm lá Tấn Công hoặc lá Phòng Thủ để thêm lên tay.\nNhận {Value1} |Hỏa Lực| nếu chọn lá Tấn Công hoặc {Value1} |Linh Lực| nếu chọn lá Phòng Thủ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HuashanDefense",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Servant Lightning Strike",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "務光雷擊",
+        "ja": "務光の雷弾",
+        "ko": "무코의 뇌탄",
+        "es": "Relámpago de Mukou",
+        "fr": "Coup de Foudre du Mukou",
+        "de": "Blitzeinschlag des Leibdieners",
+        "uk": "Блискавковий Удар Підданого",
+        "ru": "Удар молнии слуги",
+        "hu": "Cseléd Villámcsapás",
+        "pl": "Uderzenie Pioruna Oddanej",
+        "vi": "Mukou Lôi Lích"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "HuashanDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Static Charge| until {PlayerName}'s next turn.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n獲得 {Value1} 點|帶電|，直到{PlayerName}的下個回合。",
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}の次のターンまで、|帯電|{Value1}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 다음 턴 시작까지 |정전기|를 {Value1} 얻습니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nGana {Value1} de |Carga estática| hasta el próximo turno de {PlayerName}.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nGagnez {Value1} |Charge{Value1:plural one=' Statique' other='s Statiques'}| jusqu’au prochain tour de {PlayerName}.",
+        "de": "Erhalte {Block} |Block|.\nErhalte bis zum nächsten Zug von {PlayerName} {Value1} |Statische Aufladung{Value1:plural one='' other='en'}|.",
+        "uk": "Отримує {Block} |Блоку|.\nОтримує {Value1} |Статичного Струму| до початку наступного ходу {PlayerName}.",
+        "ru": "Даёт {Block} |Защиты|.\nДаёт {Value1} |Временного статического разряда| до следующего хода {PlayerName}.",
+        "hu": "{Block} |Blokkolást| ad.\nValamint {Value1} |Statikus Töltést| {PlayerName} következő fordulójáig.",
+        "pl": "Zyskaj {Block} |Bloku|.\nZyskaj {Value1} |Ładunku Statycznego| do następnej tury {PlayerName}.",
+        "vi": "Nhận {Block} |Khiên|\nNhận {Value1} |Tích Điện| cho đến lượt tiếp theo của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeilingBlock",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crimson Energy Release",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "紅寸勁",
+        "ja": "紅内勁",
+        "ko": "홍촌경",
+        "es": "Liberación de energía carmesí",
+        "fr": "Libération d'Énergie",
+        "de": "Energie freisetzen",
+        "uk": "Багряна Енергія",
+        "ru": "Высвобождение алой энергии",
+        "hu": "Bíbor Energiafelszabadulás",
+        "pl": "Karmazynowa Energia",
+        "vi": "Hồng Thốn Kình"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "MeilingBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Shield} |Barrier|.\n{SelfName} is also affected by |Firepower|.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|及 {Shield} 點|護盾|。\n{SelfName}亦受|火力|加成。",
+        "ja": "{Block}|ブロック|を得る。\n{Shield}|バリア|を得る。\n{SelfName}の効果は|火力|によって増加する。",
+        "ko": "|방어|를 {Block}, |보호막|을 {Shield} 얻습니다.\n{SelfName}은 |화력|에 영향을 받습니다.",
+        "es": "Gana {Block} de |Bloqueo| y {Shield} de |Barrera|.\n{SelfName} es también afectado por la bonificación del |Poder|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}| et {Shield} |Barrière{Shield:plural one='' other='s'}|.\n{SelfName} est affectée par la |Puissance|.",
+        "de": "Erhalte {Block} |Block| und {Shield} |Barriere|.\n{SelfName} wird durch |Feuerkraft| beeinflusst.",
+        "uk": "Отримуєш {Block} |Блоку| та {Shield} |Бар'єру|.\n{SelfName} посилює свій ефект від |Сили|.",
+        "ru": "Даёт {Block} |Защиты| и {Shield} |Барьера|.\nНа {SelfName} влияет |Огневая мощь|.",
+        "hu": "{Block} |Blokkolást| és {Shield} |Gátat| ad.\n|Tűzerő| hatására {SelfName} erősödik.",
+        "pl": "Zyskaj {Block} |Bloku| i {Shield} |Bariery|.\n{SelfName} również korzysta z |Mocy|.",
+        "vi": "Nhận {Block} |Khiên| và {Shield} |Hộ Giáp|.\n{SelfName} cũng nhận ảnh hưởng cả từ |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TianziMana",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Celestial Flight",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "天人飛翔",
+        "ja": "天人飛翔",
+        "ko": "천인의 비상",
+        "es": "Vuelo celestial",
+        "fr": "Vol Céleste",
+        "de": "Himmlischer Flug",
+        "uk": "Божественний Політ",
+        "ru": "Полёт небожителя",
+        "hu": "Égi Röpte",
+        "pl": "Niebiański Lot",
+        "vi": "Thiên Nhân Phi Hành"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "TianziMana",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得{Mana}。",
+        "ja": "{Mana}を得る。",
+        "ko": "{Mana}를 얻습니다.",
+        "es": "Gana {Mana}.",
+        "fr": "Gagnez {Mana}.",
+        "de": "Erhalte {Mana}.",
+        "uk": "Отримуєш {Mana}.",
+        "ru": "Даёт {Mana}.",
+        "hu": "{Mana} manát ad.",
+        "pl": "Zyskaj {Mana}.",
+        "vi": "Nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "LeiguAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bass of Taiko",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "低音的雷鼓",
+        "ja": "重低音バスドラム",
+        "ko": "저음역 드럼",
+        "es": "Taiko de trueno pesado",
+        "fr": "Basse de Taiko",
+        "de": "Taiko-Trommel",
+        "uk": "Басс Тайко",
+        "ru": "Бас тайко",
+        "hu": "Nagy Lábdob",
+        "pl": "Basy Taiko",
+        "vi": "Trầm Âm Taiko"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "LeiguAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever {PlayerName} plays a card that has the same color as the lastcard played this turn, draw 1 card.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "本回合，打出的卡牌與上一張顏色有交集時，{PlayerName}抽一張牌。",
+        "ja": "このターン、直前に使用したカードと共通の色を持つカードを使用するたび、{PlayerName}はカードを1枚引く。",
+        "ko": "이번 턴에 직전에 사용한 카드와 공통 색이 있는 카드를 사용할 때마다 {PlayerName}가 카드를 한 장 뽑습니다.",
+        "es": "Este turno, cada vez que {PlayerName} juegue una carta que comparta un color con la carta anterior jugada este turno, roba 1 carta.",
+        "fr": "Ce tour-ci, chaque fois que {PlayerName} joue une carte ayant une couleur en commun avec la dernière carte jouée ce tour-ci, piochez une carte.",
+        "de": "Immer wenn {PlayerName} in diesem Zug eine Karte spielt, die eine Farbe mit der zuvor in diesem Zug gespielten Karte teilt, ziehe eine Karte.",
+        "uk": "Цього ходу щоразу, коли {PlayerName} розігрує карту зі спільним кольором із попередньою картою, зіграною цього ходу, добирає одну карту.",
+        "ru": "В этом ходу, когда {PlayerName} разыгрывает карту, у которой есть общий цвет с предыдущей картой, разыгранной в этом ходу, она берёт одну карту.",
+        "hu": "Ebben a fordulóban, ha {PlayerName} olyan kártyát játszik ki, amelynek van közös színe az ebben a fordulóban előzőleg kijátszott kártyával, húz egy kártyát.",
+        "pl": "W tej turze, gdy {PlayerName} zagra kartę, która ma co najmniej jeden kolor wspólny z poprzednią kartą zagraną w tej turze, dobierz jedną kartę.",
+        "vi": "Trong lượt này, mỗi khi {PlayerName} chơi một lá có màu chung với lá chơi ngay trước đó trong lượt này, bốc một lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "QinggeManwu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards and |Upgrade| them until the end of combat.\nGain {Value2} |Barrier| for each already |Upgraded| card drawn this way.",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "抽 {Value1} 張牌，|升級|它們直到本場戰鬥結束。\n如果抽到的牌已|升級|，改為獲得 {Value2} 點|護盾|。",
+        "ja": "カードを{Value1}枚引き、引いたカードをこの戦闘が終了するまでの間|アップグレード|する。\n対象のカードが既に|アップグレード|済みである場合、代わりに{Value2}|バリア|を得る。",
+        "ko": "카드를 {Value1}장 뽑고, 이번 전투 동안 해당 카드를 |강화|합니다.\n|강화|된 카드를 뽑을 시 |보호막|을 {Value2} 얻습니다.",
+        "es": "Roba {Value1} cartas y se |Mejoran| hasta el final del combate.\nGana {Value2} de |Barrera| por cada carta |Mejorada| que haya sido robada de esta manera.",
+        "fr": "Piochez {Value1} carte{Value1:plural one='' other='s'} et |Améliorez|-{Value1:plural one='la' other='les'} jusqu'à la fin du combat.\nGagnez {Value2} |Barrière{Value2:plural one='' other='s'}| pour chaque carte déjà |améliorée| piochée de cette façon.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'} und |verbessere| sie bis zum Ende des Kampfes.\nErhalte {Value2} |Barriere| für jede bereits |verbesserte| Karte, die durch diesen Effekt gezogen wurde.",
+        "uk": "Добирає {Value1:plural one='% карту' few='% карти' many='% карт'} та |Покращує| їх до кінця битви.\nОтримуєш {Value2} |Бар'єру| за кожну вже |Покращену| карту добрану.",
+        "ru": "Возьмите {Value1} карты и |Улучшите| их до конца боя.\nПолучите {Value2} |Барьера| за каждую вытянутую уже |Улучшенную| карту.",
+        "hu": "Húz és |Felfejleszt| {Value1} kártyát a csata végéig.\n{Value2} |Gátat| ad minden már |Fejlesztett| kártyáért amit ezzel felhúz.",
+        "pl": "Dobierz {Value1:plural one='% kartę' other='% karty'} i |Ulepsz| je na czas walki.\nZyskaj {Value2} |Bariery| za każdą w ten sposób dobraną |Ulepszoną| kartę.",
+        "vi": "Bốc {Value1} lá và |Nâng Cấp| {Value1:plural one='nó' other='chúng'} cho đến hết trận đấu.\nNhận {Value2} |Hộ Giáp| cho mỗi lá bài đã |Nâng Cấp| được bốc bằng cách này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "QinggeManwu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Maiden's Waltz",
+      "sourceResource": "BetterReimu.Resources.CardsEn.yaml",
+      "values": {
+        "zh-Hant": "清歌曼舞",
+        "ja": "長袖善舞",
+        "ko": "청아한 너울춤",
+        "es": "Vals de la doncella",
+        "fr": "Valse de Jeune Fille",
+        "de": "Walzer der Maid",
+        "uk": "Вальс Жриці",
+        "ru": "Вальс жрицы",
+        "hu": "Leánykeringő",
+        "pl": "Walc Kapłanki",
+        "vi": "Thanh Dịu Ca Múa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.CardsEn.yaml",
+        "BetterReimu.Resources.CardsZh.yaml"
+      ],
+      "path": [
+        "ShengtianKick",
+        "Name"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "升天脚",
+      "sourceResource": "BetterReimu.Resources.CardsZh.yaml",
+      "values": {
+        "en": "Ascension Kick",
+        "zh-Hant": "升天腳",
+        "ja": "昇天脚",
+        "ko": "승천각",
+        "es": "Patada ascendente",
+        "fr": "Coup de Pied Ascensionnel",
+        "de": "Aufsteigender Tritt",
+        "uk": "Копняк Піднесення",
+        "ru": "Восходящий удар ногой",
+        "hu": "Felemelkedő Rúgás",
+        "pl": "Kopniak z Przewrotem",
+        "vi": "Thăng Thiên Cước"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.ExhibitEn.yaml",
+        "BetterReimu.Resources.ExhibitZh.yaml"
+      ],
+      "path": [
+        "StoneSwordExhibit",
+        "Name"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "石中剑",
+      "sourceResource": "BetterReimu.Resources.ExhibitZh.yaml",
+      "values": {
+        "zh-Hant": "石中劍",
+        "ja": "石の中の剣",
+        "ko": "바위에 꽂힌 검",
+        "es": "Espada en la piedra",
+        "fr": "L’Épée dans la Pierre",
+        "de": "Schwert im Stein",
+        "uk": "Меч у Камені",
+        "ru": "Меч в камне",
+        "hu": "Kőbe Zárt Kard",
+        "pl": "Miecz w Kamieniu",
+        "vi": "Kiếm Trong Đá"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.ExhibitEn.yaml",
+        "BetterReimu.Resources.ExhibitZh.yaml"
+      ],
+      "path": [
+        "StoneSwordExhibit",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "计数：{Counter}。卡槽：{EmbeddedCount}/{MaxSlots}。\n击败|精英|后|计数|+1，击败|Boss|后|卡槽|+1\n左键将|总费用|不超过|计数|的能力卡嵌入。\n嵌入的卡会在战斗开始时自动打出。",
+      "sourceResource": "BetterReimu.Resources.ExhibitZh.yaml",
+      "values": {
+        "zh-Hant": "計數：{Counter}。卡槽：{EmbeddedCount}/{MaxSlots}。\n擊敗|精英|後|計數|+1，擊敗|Boss|後|卡槽|+1\n左鍵將|總費用|不超過|計數|的能力卡嵌入。\n嵌入的卡會在戰鬥開始時自動打出。",
+        "ja": "カウント：{Counter}。スロット：{EmbeddedCount}/{MaxSlots}。\n|エリート|を倒すと|カウント|が1増え、|ボス|を倒すと|スロット|が1増える。\n左クリックで能力カードを装着する。装着するカードの|合計コスト|は|カウント|以下。\n装着したカードは戦闘開始時に自動で使用される。",
+        "ko": "카운트: {Counter}. 슬롯: {EmbeddedCount}/{MaxSlots}.\n|엘리트|를 쓰러뜨리면 |카운트|가 1 증가하고, |보스|를 쓰러뜨리면 |슬롯|이 1 늘어납니다.\n왼쪽 클릭으로 능력 카드를 장착합니다. 장착한 카드의 |총 코스트|는 |카운트| 이하여야 합니다.\n장착된 카드는 전투 시작 시 자동으로 사용됩니다.",
+        "es": "Contador: {Counter}. Ranuras: {EmbeddedCount}/{MaxSlots}.\nDerrota a un |Élite| para aumentar el |Contador| en 1 y a un |Jefe| para aumentar las |Ranuras| en 1.\nHaz clic izquierdo para insertar una carta de habilidad. El |coste total| de las cartas insertadas no puede superar el |Contador|.\nLas cartas insertadas se juegan automáticamente al comienzo del combate.",
+        "fr": "Compteur : {Counter}. Emplacements : {EmbeddedCount}/{MaxSlots}.\nVaincre une |Élite| augmente le |Compteur| de 1. Vaincre un |Boss| ajoute 1 |Emplacement|.\nCliquez avec le bouton gauche pour sertir une carte de capacité. Le |coût total| des cartes serties ne peut pas dépasser le |Compteur|.\nLes cartes serties sont jouées automatiquement au début du combat.",
+        "de": "Zähler: {Counter}. Plätze: {EmbeddedCount}/{MaxSlots}.\nBesiege einen |Elitegegner|, um den |Zähler| um 1 zu erhöhen, und einen |Boss|, um 1 |Platz| hinzuzugewinnen.\nLinksklicke, um eine Fähigkeitskarte einzusetzen. Die |Gesamtkosten| der eingesetzten Karten dürfen den |Zähler| nicht überschreiten.\nEingesetzte Karten werden zu Kampfbeginn automatisch gespielt.",
+        "uk": "Лічильник: {Counter}. Комірки: {EmbeddedCount}/{MaxSlots}.\nПеремога над |Елітою| збільшує |Лічильник| на 1, а перемога над |Босом| додає 1 |Комірку|.\nКлацни лівою кнопкою миші, щоб вставити карту здібності. |Сумарна вартість| вставлених карт не може перевищувати значення |Лічильника|.\nВставлені карти розігруються автоматично на початку битви.",
+        "ru": "Счётчик: {Counter}. Ячейки: {EmbeddedCount}/{MaxSlots}.\nПобеда над |Элитой| увеличивает |Счётчик| на 1, а победа над |Боссом| добавляет 1 |Ячейку|.\nЩёлкните левой кнопкой мыши, чтобы вставить карту способности. |Суммарная стоимость| вставленных карт не может превышать значение |Счётчика|.\nВставленные карты разыгрываются автоматически в начале боя.",
+        "hu": "Számláló: {Counter}. Helyek: {EmbeddedCount}/{MaxSlots}.\nEgy |Elit| legyőzése 1-gyel növeli a |Számlálót|, egy |Főellenség| legyőzése 1 |Helyet| ad.\nBal kattintással illessz be egy képességkártyát. A beillesztett kártyák |teljes költsége| nem haladhatja meg a |Számláló| értékét.\nA beillesztett kártyák a csata kezdetén automatikusan kijátszásra kerülnek.",
+        "pl": "Licznik: {Counter}. Miejsca: {EmbeddedCount}/{MaxSlots}.\nPokonanie |Elity| zwiększa |Licznik| o 1, a pokonanie |Bossa| dodaje 1 |Miejsce|.\nKliknij lewym przyciskiem, aby osadzić kartę Zdolności. |Łączny koszt| osadzonych kart nie może przekraczać wartości |Licznika|.\nOsadzone karty są zagrywane automatycznie na początku walki.",
+        "vi": "Bộ đếm: {Counter}. Ô: {EmbeddedCount}/{MaxSlots}.\nĐánh bại |Tinh Anh| để tăng |Bộ đếm| thêm 1, đánh bại |Trùm| để tăng số |Ô| thêm 1.\nNhấn chuột trái để gắn một lá Năng Lực. |Tổng chi phí| các lá đã gắn không được vượt quá |Bộ đếm|.\nCác lá được gắn sẽ tự động được chơi khi trận đấu bắt đầu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "ReimuFreeAttackSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level} card{Level:plural one='' other='s'} played cost{Level:plural one='s' other=''} {Mana} to play.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "下 {Level} 張牌費用為{Mana}。",
+        "ja": "次に使用する{Level}枚のカードのコストは{Mana}になる。",
+        "ko": "다음에 사용하는 카드 {Level}장의 코스트가 {Mana}가 됩니다.",
+        "es": "{Level:plural one='La próxima carta jugada cuesta' other='Las próximas % cartas jugadas cuestan'} {Mana}.",
+        "fr": "Coût des {Level} prochaines cartes jouées : {Mana}.",
+        "de": "{Level:plural one='Die nächste ausgespielte Karte kostet' other='Die nächsten % ausgespielten Karten kosten'} {Mana}.",
+        "uk": "Вартість наступних зіграних карт ({Level}): {Mana}.",
+        "ru": "Стоимость следующих разыгранных карт ({Level} шт.): {Mana}.",
+        "hu": "A következő {Level} kijátszott kártya költsége {Mana}.",
+        "pl": "Koszt kolejnych zagranych kart ({Level}): {Mana}.",
+        "vi": "{Level} lá bài tiếp theo được chơi có chi phí là {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "ReimuFreeAttackSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fleeting Fantasy",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "幻想一重",
+        "ja": "幻想一重",
+        "ko": "환상일중",
+        "es": "Fantasía fugaz",
+        "fr": "Fantasme Récurrent",
+        "de": "Flüchtige Fantasie",
+        "uk": "Швидкоплинна Фантазія",
+        "ru": "Мимолётная Фантазия",
+        "hu": "Múló Mámor",
+        "pl": "Chwilowa Fantazja",
+        "vi": "Ảo Tưởng Nhất Trùng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "ReimuFreeAttackSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The next few cards played cost {Mana} to play.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "接下來打出的數張牌費用為{Mana}。",
+        "ja": "次に使用する数枚のカードのコストは{Mana}になる。",
+        "ko": "다음에 사용하는 몇 장의 카드의 코스트가 {Mana}가 됩니다.",
+        "es": "Las próximas cartas jugadas cuestan {Mana}.",
+        "fr": "Les prochaines cartes jouées coûtent {Mana}.",
+        "de": "Die nächsten ausgespielten Karten kosten {Mana}.",
+        "uk": "Кілька наступних зіграних карт коштують {Mana}.",
+        "ru": "Несколько следующих разыгранных карт стоят {Mana}.",
+        "hu": "A következő néhány kijátszott kártya költsége {Mana}.",
+        "pl": "Kilka następnych zagranych kart kosztuje {Mana}.",
+        "vi": "Vài lá bài tiếp theo được chơi có chi phí là {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Birth of Yin-Yang",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "太極生兩儀",
+        "ja": "太極から両儀に",
+        "ko": "음양의 탄생",
+        "es": "El nacimiento del yin-yang",
+        "fr": "Naissance du Yin-Yang",
+        "de": "Die Geburt des Yin-Yang",
+        "uk": "Становлення Їнь-Ян",
+        "ru": "Рождение Инь-Ян",
+        "hu": "Jin-Jang Születése",
+        "pl": "Narodziny Kuli Yin-Yang",
+        "vi": "Thái Cực Sinh Lưỡng Nghi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |Yin-Yang Orb| to the hand. Yin-Yang Orbs cost 1 less.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，將一張|陰陽玉|加入手中。陰陽玉費用降低1。",
+        "ja": "{PlayerName}のターン開始時、|陰陽玉|を1枚手札に加える。\nすべての陰陽玉のコストが1減る。",
+        "ko": "{PlayerName}의 턴 시작 시 |음양옥|을 한 장 손에 넣습니다.\n모든 음양옥의 코스트가 1 감소합니다.",
+        "es": "Al comienzo del turno de {PlayerName}, agrega un |Orbe yin-yang| a la mano.\nTodos los Orbes yin-yang cuestan 1 menos.",
+        "fr": "Au début du tour de {PlayerName}, ajoutez un |Orbe Yin-Yang| à votre main.\nTous les Orbes Yin-Yang coûtent 1 de moins.",
+        "de": "Füge deiner Hand zu Beginn des Zuges von {PlayerName} eine |Yin-Yang-Kugel| hinzu.\nAlle Yin-Yang-Kugeln kosten 1 weniger.",
+        "uk": "На початку ходу {PlayerName} додає |Сферу Їнь-Ян| в руку.\nУсі Сфери Їнь-Ян коштують на 1 менше.",
+        "ru": "В начале хода {PlayerName} добавляет |Сферу Инь-Ян| в руку.\nВсе Сферы Инь-Ян стоят на 1 меньше.",
+        "hu": "{PlayerName} fordulója elején egy |Jin-Jang Gömböt| ad a kézbe.\nMinden Jin-Jang Gömb 1-gyel kevesebbe kerül.",
+        "pl": "Na początku tury {PlayerName} dodaj |Kulę Yin-Yang| do ręki.\nWszystkie Kule Yin-Yang kosztują o 1 mniej.",
+        "vi": "Vào đầu lượt của {PlayerName}, thêm một lá |Âm Dương Ngọc| lên tay.\nTất cả các lá Âm Dương Ngọc tốn ít đi 1."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |Yin-Yang Orb| to the hand. Yin-Yang Orbs cost 1 less.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，將一張|陰陽玉|加入手中。陰陽玉費用降低1。",
+        "ja": "{PlayerName}のターン開始時、|陰陽玉|を1枚手札に加える。\nすべての陰陽玉のコストが1減る。",
+        "ko": "{PlayerName}의 턴 시작 시 |음양옥|을 한 장 손에 넣습니다.\n모든 음양옥의 코스트가 1 감소합니다.",
+        "es": "Al comienzo del turno de {PlayerName}, agrega un |Orbe yin-yang| a la mano.\nTodos los Orbes yin-yang cuestan 1 menos.",
+        "fr": "Au début du tour de {PlayerName}, ajoutez un |Orbe Yin-Yang| à votre main.\nTous les Orbes Yin-Yang coûtent 1 de moins.",
+        "de": "Füge deiner Hand zu Beginn des Zuges von {PlayerName} eine |Yin-Yang-Kugel| hinzu.\nAlle Yin-Yang-Kugeln kosten 1 weniger.",
+        "uk": "На початку ходу {PlayerName} додає |Сферу Їнь-Ян| в руку.\nУсі Сфери Їнь-Ян коштують на 1 менше.",
+        "ru": "В начале хода {PlayerName} добавляет |Сферу Инь-Ян| в руку.\nВсе Сферы Инь-Ян стоят на 1 меньше.",
+        "hu": "{PlayerName} fordulója elején egy |Jin-Jang Gömböt| ad a kézbe.\nMinden Jin-Jang Gömb 1-gyel kevesebbe kerül.",
+        "pl": "Na początku tury {PlayerName} dodaj |Kulę Yin-Yang| do ręki.\nWszystkie Kule Yin-Yang kosztują o 1 mniej.",
+        "vi": "Vào đầu lượt của {PlayerName}, thêm một lá |Âm Dương Ngọc| lên tay.\nTất cả các lá Âm Dương Ngọc tốn ít đi 1."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "LeiguAttackSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bass of Taiko",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "低音的雷鼓",
+        "ja": "重低音バスドラム",
+        "ko": "저음역 드럼",
+        "es": "Taiko de trueno pesado",
+        "fr": "Basse de Taiko",
+        "de": "Taiko-Trommel",
+        "uk": "Басс Тайко",
+        "ru": "Бас тайко",
+        "hu": "Nagy Lábdob",
+        "pl": "Basy Taiko",
+        "vi": "Trầm Âm Taiko"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "LeiguAttackSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When you play a card that shares a color with the last card played, draw a card.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "打出與上一張牌顏色相同的牌時，抽一張牌。",
+        "ja": "直前に使用したカードと共通の色を持つカードを使用するたび、カードを1枚引く。",
+        "ko": "직전에 사용한 카드와 공통 색이 있는 카드를 사용할 때마다 카드를 한 장 뽑습니다.",
+        "es": "Cada vez que juegues una carta que comparta un color con la carta anterior, roba una carta.",
+        "fr": "Chaque fois que vous jouez une carte ayant une couleur en commun avec la dernière carte jouée, piochez une carte.",
+        "de": "Ziehe eine Karte, immer wenn du eine Karte spielst, die eine Farbe mit der zuvor gespielten Karte teilt.",
+        "uk": "Щоразу, коли розігруєш карту зі спільним кольором із попередньою зіграною картою, добираєш одну карту.",
+        "ru": "Когда разыгрывается карта, у которой есть общий цвет с предыдущей разыгранной картой, берёт одну карту.",
+        "hu": "Húz egy kártyát, ha a kijátszott kártyának van közös színe az előzőleg kijátszott kártyával.",
+        "pl": "Gdy zagrasz kartę o kolorze wspólnym z poprzednią zagraną kartą, dobierz jedną kartę.",
+        "vi": "Mỗi khi chơi một lá có màu chung với lá chơi ngay trước đó, bốc một lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "BetterReimu",
+      "resources": [
+        "BetterReimu.Resources.StatusEffectsEn.yaml",
+        "BetterReimu.Resources.StatusEffectsZh.yaml"
+      ],
+      "path": [
+        "LeiguAttackSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Same-color draw.",
+      "sourceResource": "BetterReimu.Resources.StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "同色抽牌。",
+        "ja": "色が共通なら1枚引く。",
+        "ko": "공통 색이 있으면 한 장 뽑습니다.",
+        "es": "Roba una carta si coincide un color.",
+        "fr": "Piochez une carte si une couleur est commune.",
+        "de": "Ziehe eine Karte bei übereinstimmender Farbe.",
+        "uk": "Добір карти за спільний колір.",
+        "ru": "Берёт карту за совпадение цвета.",
+        "hu": "Közös szín esetén húz egy lapot.",
+        "pl": "Dobierz kartę za wspólny kolor.",
+        "vi": "Bốc một lá khi trùng màu."
+      }
+    }
+  ]
+}

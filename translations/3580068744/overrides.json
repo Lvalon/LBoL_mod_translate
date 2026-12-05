@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "workshopId": "3580068744",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "RandomCharacter",
+      "resources": [
+        "UnitModelEn.yaml"
+      ],
+      "path": [
+        "RandomCharacterPlayerUnit",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Random",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hans": "随机",
+        "zh-Hant": "隨機",
+        "ja": "ランダム",
+        "ko": "무작위",
+        "es": "Aleatorio",
+        "fr": "Aléatoire",
+        "de": "Zufällig",
+        "uk": "Навмання",
+        "ru": "Случайно",
+        "hu": "Véletlenszerű",
+        "pl": "Losowo",
+        "vi": "Ngẫu nhiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "RandomCharacter",
+      "resources": [
+        "UnitModelEn.yaml"
+      ],
+      "path": [
+        "RandomCharacterPlayerUnit",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Random",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hans": "随机",
+        "zh-Hant": "隨機",
+        "ja": "ランダム",
+        "ko": "무작위",
+        "es": "Aleatorio",
+        "fr": "Aléatoire",
+        "de": "Zufällig",
+        "uk": "Навмання",
+        "ru": "Случайно",
+        "hu": "Véletlenszerű",
+        "pl": "Losowo",
+        "vi": "Ngẫu nhiên"
+      }
+    }
+  ]
+}

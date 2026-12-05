@@ -1,0 +1,556 @@
+{
+  "schema": 1,
+  "workshopId": "3580044822",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetIntoTheVoid",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Into The Void",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "虚空へ"
+      },
+      "authorText": {
+        "ja": "虚空へ消え"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "ForgetYourName",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, replace each mana in the mana base with {Mana}. Cards of all colors are added to the card pool. Card rewards have one more option. Only Neutral cards \ncan appear.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ゲーム開始時、マナ基盤のマナをすべて{Mana}に置き換える。全ての色のカードがカードプールに追加される。カード報酬の選択肢が1つ増加する。\n共通カードのみ出現する。",
+        "ko": "게임 시작 시 마나 풀의 각 마나를 {Mana}로 바꿉니다. 모든 색의 카드가 카드 풀에 추가됩니다. 카드 보상의 선택지가 하나 늘어납니다.\n중립 카드만 등장합니다."
+      },
+      "authorText": {
+        "ja": "ゲーム開始時、マナ基盤にある全てのマナを{Mana}に置き換える。全ての色のカードがカードプールに追加される。カード報酬の選択肢が1つ増加する。カード報酬には共通カードだけが出現する。",
+        "ko": "게임 시작시, 마나풀의 각 마나를 {Mana}로 바꿉니다. 모든 색의 카드가 카드풀에 추가됩니다. 카드 보상의 선택지가 하나 추가됩니다. 중립 카드만 등장합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetWorldOfHurt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the |Sewing Machine|. At the start of combat, gain {Value1} Spirit. \nThis Spirit gain decreases after every boss fight. At the start of the Player's turn, gain Vulnerable and apply Vulnerable to each enemy.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ゲーム開始時、|ミシン|を得る。戦闘開始時、霊力{Value1}を得る。\nこの霊力はボス戦を終えるたびに減少する。プレイヤーのターン開始時、弱体を得て、敵全体に弱体を与える。",
+        "ko": "게임 시작 시 |미싱기|를 얻습니다. 전투 시작 시 영력을 {Value1} 얻습니다.\n이 영력은 보스 전투를 마칠 때마다 감소합니다. 플레이어의 턴 시작 시 취약을 얻고 모든 적에게 취약을 줍니다."
+      },
+      "authorText": {
+        "ja": "ゲーム開始時、|ミシン|を得る。戦闘開始時、霊力{Value1}を得る。得られる霊力はボス戦を終わらせるたびに減少する。\nプレイヤーのターン開始時、プレイヤーと全ての敵は弱体を得る。",
+        "ko": "게임 시작시, |재봉틀|을 얻습니다. 전투 시작시, 영력을 {Value1} 얻습니다. 이 영력은 매 보스 전투시 마다 감소합니다. 플레이어의 턴 시작시, 취약을 얻고 모든 적에게 취약을 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "OnlyRareJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Only Rare Cards can appear in card rewards, shops, events and during combat.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カード報酬、ショップ、イベント、戦闘中に出現するカードはレアカードのみになる。"
+      },
+      "authorText": {
+        "ja": "カード報酬及び戦闘中に抽選されるカードの候補にはレアカードのみが出現する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "SmallDeckJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you add a card to your Library when you have {Value1} or more cards in your Library, remove cards than can be removed from your Library until {Value1} remain. Cards are removed in the order they where added to the Library.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキに{Value1}枚以上のカードがある状態でカードを加えるたび、デッキが{Value1}枚になるまで削除可能なカードを削除する。カードはデッキに加えられた順に削除される。"
+      },
+      "authorText": {
+        "ja": "デッキにカードが{Value1}枚以上ある状態でデッキにカードを加える時、デッキのカードが{Value1}以下になるように削除可能なカードを削除する。カードはデッキに先に加えられた順に削除されていく。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGapActivities",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crafting at Campfires",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모닥불 제작"
+      },
+      "authorText": {
+        "ko": "모닥불 피워놓고"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "OnlyRareJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Burden of the Mighty",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "強者の重荷",
+        "ko": "강자의 짐"
+      },
+      "authorText": {
+        "ja": "強者の重担",
+        "ko": "강자의 고통"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllExtraTurns",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the |Lunar Fan|. The Player and the enemies take two turns in a row.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "게임 시작 시 |달의 부채|를 얻습니다. 플레이어와 적은 각각 두 턴 연속으로 행동합니다."
+      },
+      "authorText": {
+        "ko": "게임 시작시, |달의 부채|를 획득합니다. 플레이어와 적들은 두턴씩 행동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetChromaShift",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Chroma Shift",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "색상 변이"
+      },
+      "authorText": {
+        "ko": "백색편이"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "AllUpgradedJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Adored by All",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모두에게 사랑받는"
+      },
+      "authorText": {
+        "ko": "사랑했나봐"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllShinies",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shining exhibits that don't add mana to the mana base are removed from the pool. After each boss fight, gain all offered shining exhibits without gaining any base mana, instead add {Mana} to the mana base.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤にマナを加えない光耀展示品は出現しない。各ボス戦後、提示された光耀展示品をすべて獲得する。それらのマナはマナ基盤に加わらず、代わりにマナ基盤に{Mana}を加える。",
+        "ko": "마나 풀에 마나를 추가하지 않는 환상 등급 전시품은 등장하지 않습니다. 보스 전투가 끝날 때마다 제시된 환상 등급 전시품을 모두 얻지만, 기본 마나는 추가되지 않고 대신 마나 풀에 {Mana}가 추가됩니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤にマナを加えない光耀展示品は出現しない。ボス戦後、選択肢として提示された光耀展示品を全て獲得するが、マナ基盤には{Mana}だけが追加される。",
+        "ko": "마나풀에 마나를 추가하지 않는 환상급 전시품이 게임에서 나오지 않습니다. 보스와 전투 종료시 마다, 선택지의 모든 환상급 전시품을 마나를 추가하지 않고 얻는 대신 {Mana}가 마나풀에 추가됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetPurchasePower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the |Membership Card| and the |Portal Gun|. Card rewards \nhave two less options.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ゲーム開始時、|会員証|と|ポータルガン|を得る。\nカード報酬の選択肢が2つ減少する。",
+        "ko": "게임 시작 시 |회원증|과 |포탈 건|을 얻습니다.\n카드 보상의 선택지가 2개 줄어듭니다."
+      },
+      "authorText": {
+        "ja": "ゲーム開始時、|会員証|と|ポータルガン|を得る。カード報酬の選択肢が2つ減少する。",
+        "ko": "게임 시작시, |회원증|과 |포탈건|을 얻습니다. 카드 보상의 선택지가 2개 줄어듭니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllExtraTurns",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Space Time Hole",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "시공의 구멍"
+      },
+      "authorText": {
+        "ko": "웜홀"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetIntoTheVoid",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All non-basic cards cost one random mana less and gain exile.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "基本以外のすべてのカードはコストがランダムなマナ1つ分減り、廃棄を得る。",
+        "ko": "기본 카드 이외의 모든 카드의 코스트가 무작위 마나 1만큼 감소하고 소멸을 얻습니다."
+      },
+      "authorText": {
+        "ja": "基本でないカードは全てコストがランダムに1つ減り、|廃棄|を持つ。",
+        "ko": "기본 등급 이외의 카드의 비용이 무작위 마나 1 만큼 감소하고 |소멸|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "AllUpgradedJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards that get added to your library are upgraded. Non-shining exhibits that \nupgrade cards are removed from the pool. At the start of each combat, all enemies \ngain {Value1} Firepower and {Value2} Lingering Regrets.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキに加えられるカードはすべてアップグレードされる。\nカードをアップグレードする非光耀展示品は出現しない。\n各戦闘開始時、すべての敵は火力{Value1}と浮き世への未練{Value2}を得る。",
+        "ko": "덱에 추가되는 모든 카드가 강화됩니다.\n카드를 강화하는 환상 등급 이외의 전시품은 등장하지 않습니다.\n매 전투 시작 시 모든 적이 화력을 {Value1}, 속세의 미련을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "デッキに加えられる全てのカードはアップグレードされる。カードをアップグレードする非光耀展示品は出現しない。\n戦闘開始時、全ての敵は火力{Value1}と浮き世への未練{Value2}を得る。",
+        "ko": "덱에 추가되는 모든 카드가 강화됩니다. 카드를 강화하는 비-환상급 전시품이 게임에서 나오지 않습니다. 매 전투 시작시, 모든 적들은 화력 {Value1} 과 속세의 미련 {Value2} 을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetCardLimit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Knockout in Five Steps",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "다섯 걸음 안에 끝낸다"
+      },
+      "authorText": {
+        "ko": "5초안에 끝낸다"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetChromaShift",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain a random character shining exhibit of a different color than the mana color in your mana base without increasing your base mana. All mana in your mana base of your less abundant mana color and all basic block cards become the color of the new exhibit.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ゲーム開始時、マナ基盤にない色のランダムなキャラクター専用光耀展示品を1つ得る（マナ基盤は増えない）。マナ基盤のうち数が少ない方の色のマナと、すべての基本防御カードが新しい展示品の色になる。",
+        "ko": "게임 시작 시, 기본 마나를 늘리지 않고 마나 풀에 없는 색의 무작위 캐릭터 환상 등급 전시품을 얻습니다. 마나 풀에서 더 적은 쪽 색의 마나와 모든 기본 방어 카드가 새 전시품의 색으로 바뀝니다."
+      },
+      "authorText": {
+        "ja": "ゲーム開始時、あなたのマナ基盤にない色のランダムなキャラ専用光耀展示品を1つ得る(マナ基盤にマナは追加されない)。あなたのマナ基盤に含まれる少ない方の色のマナと、その色の基本防御カードは全て新しい展示品の色になる。",
+        "ko": "게임 시작시, 마나풀을 늘리지 않고 대신 내 마나색 이외의 무작위 캐릭터의 환상급 전시품을 얻습니다. 마나풀의 적은 쪽 색의 마나와 모든 기본 방어 카드가 새 전시품의 색으로 바뀝니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetDefenseBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Turtle Up",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "웅크린 거북"
+      },
+      "authorText": {
+        "ko": "거북거북 마법"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetCardLimit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, gain {Mana} for each shining exhibit you have. Only {Value1} cards can be played each turn.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "턴 시작 시 가지고 있는 환상 등급 전시품 하나당 {Mana}를 얻습니다. 매 턴 카드를 {Value1}장만 사용할 수 있습니다."
+      },
+      "authorText": {
+        "ko": "턴 시작시, 가지고 있는 환상급 전시품 마다 {Mana}를 얻습니다. 매 턴마다 카드를 {Value1}장만 사용할 수 있습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGapActivities",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain {Value1} random exhibits that unlock options at a gap. Upgrading cards at a shop or non-basic cards at a gap costs {Value2}<sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ゲーム開始時、スキマで選択肢を解放するランダムな展示品を{Value1}つ得る。ショップでのカードのアップグレード、およびスキマでの基本以外のカードのアップグレードには{Value2}<sprite=\"Point\" name=\"Gold\">かかる。",
+        "ko": "게임 시작 시, 스키마에서 선택지를 해금하는 무작위 전시품을 {Value1}개 얻습니다. 상점에서 카드를 강화하거나 스키마에서 기본 카드 이외의 카드를 강화하는 데 {Value2}<sprite=\"Point\" name=\"Gold\">가 듭니다."
+      },
+      "authorText": {
+        "ja": "ゲーム開始時、スキマでの選択肢を増やす展示品をランダムに{Value1}つ得る。ショップでのアップグレードやスキマでの基本でないカードのアップグレードは<sprite=\"Point\"\\ name=\"Gold\">{Value2}を消費する。",
+        "ko": "게임 시작시, 스키마의 옵션을 추가하는 전시품을 {Value1}개 얻습니다. 상점의 카드 강화 비용과 스키마의 기본카드 이외의 카드 비용이 <sprite=\"Point\"\\ name=\"Gold\">{Value2} 이 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "SellItAllJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you gain an Exhibit that can be sold, lose that Exhibit and gain <sprite=\"Point\" name=\"Gold\"> equal to its sell value. Exhibits in the shop have a {Value1}% chance to be shining exhibits.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "売却可能な展示品を得るたび、その展示品を失い、その売値に等しい<sprite=\"Point\" name=\"Gold\">を得る。ショップの展示品は{Value1}%の確率で光耀展示品になる。",
+        "ko": "판매할 수 있는 전시품을 얻을 때마다, 그 전시품을 잃고 판매 가격만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다. 상점의 전시품이 {Value1}% 확률로 환상 등급 전시품이 됩니다."
+      },
+      "authorText": {
+        "ja": "売れる展示品を入手するたび、それを失いそれの売価に等しい<sprite=\"Point\"\\ name=\"Gold\">を得る。ショップでは{Value1}%の確率で光耀展示品が販売される。",
+        "ko": "팔 수 있는 전시품을 얻을 때 마다, 그 전시품을 잃고 <sprite=\"Point\"\\ name=\"Gold\">을 판매 비용만큼 얻습니다. 상점의 전시품이 {Value1}% 확률로 환상급 전시품이 나옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGetTreasureHuner",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shining exhibit rewards after each boss are replaced with Kaguya's treasures. They do not add mana to the mana base.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ボス戦後の光耀展示品報酬が輝夜の秘宝に置き換わる。それらはマナ基盤にマナを加えない。",
+        "ko": "보스 전투 후의 환상 등급 전시품 보상이 카구야의 보물로 대체됩니다. 이 보물들은 마나 풀에 마나를 추가하지 않습니다."
+      },
+      "authorText": {
+        "ja": "各ボス戦後の光耀展示品報酬は輝夜の秘宝に置き換えられる。宝物はマナベースにマナを追加しない。",
+        "ko": "보스 전투 보상의 환상급 전시품이 카구야의 보물로 대체됩니다. 이 카구야의 보물들은 마나를 주지 않습니다."
+      }
+    }
+  ]
+}

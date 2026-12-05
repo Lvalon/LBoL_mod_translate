@@ -1,0 +1,3129 @@
+{
+  "schema": 1,
+  "workshopId": "3586443172",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterExquisiteBlood",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card with |Tribute| is played, gain {Value1} |Sacrifice|.\nGain {Value1} |Sacrifice|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|忠誠|を持つカードを使用するたび、|カリスマ|{Value1}を得る。\n|カリスマ|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "|忠誠|カードをプレイするたび、|カリスマ|{Value1}を得る。  \n|カリスマ|{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterEmptyCoffin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Sacrifice|.\nIf the current mana total is equal or higher than the mana base total, add a |Demon Lord Arrow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|カリスマ|{Value1}を得る。\n現在のマナの総数がマナ基盤のマナの総数以上の場合、|デーモンロードアロー|を1枚手札に加える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|희생|을 {Value1} 얻습니다.\n현재 마나 총량이 기본 마나 총량 이상이라면, 손에 |데몬 로드 애로우|를 한 장 얻습니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 点|献祭|。\n如果当前法力总点数不低于基础法力总点数，将一张|猩红之箭|加入手中。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|カリスマ|{Value1}を得る。\n現在のマナの総数がマナ基盤のマナの総数より多い場合、|デーモンロードアロー|を|e:1|枚手札に加える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|희생|을 {Value1} 얻습니다.\n현재 마나가 기본 마나보다 많다면, |데몬 로드 애로우|를 한 장 얻습니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 点|献祭|。\nIf the current mana total is equal or higher than the mana base total, add a |Demon Lord Arrow| to the hand."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterHeartBreak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|Fate {FateValue1}|: Apply {Value1} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|運命{FateValue1}|：敵全体に|臨時火力ダウン|{Value1}を与える。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|命运 {FateValue1}|：对所有敌人施加 {Value1} 点|暂失火力|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|運命{FateValue1}|:敵全体に|臨時火力ダウン|{Value1}を与える。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|命运 {FateValue1}|：对所有敌人施加 {Value1} 层|暂失火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDominusAnger",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Overflow|: Gain {Mana} and {Value1} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|充填|：{Mana}と|臨時火力|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|充填|:{Mana}と|臨時火力|{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDarkRitual",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add an |Occult| to the hand.\n|Fate {FateValue1}|: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|怪奇|を1枚手札に加える。\n|運命{FateValue1}|：{Mana}を得る。",
+        "zh-Hans": "将一张|灵异|加入手中。\n|命运 {FateValue1}|：获得 {Mana}。"
+      },
+      "authorText": {
+        "ja": "|怪奇|を1枚手札に加える。\n|運命{FateValue1}|:{Mana}を得る。",
+        "zh-Hans": "将一张|秘术|加入手中。\n|命运 {FateValue1}|：获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterCradleFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Demon Lord Cradle",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：夜之庇护"
+      },
+      "authorText": {
+        "zh-Hans": "永恒安息"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRitualOfTheNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time a non-|Status|, non-|Misfortune| card is added during combat each turn, add an additional |Copy| to the hand. It |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、戦闘中に|状態異常|でも|厄災|でもないカードが初めて加えられた時、追加でその|複製|を1枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "턴마다 전투 중 |상태|나 |액운|이 아닌 카드가 처음 추가될 때, 그 카드의 |복사본|을 손에 추가로 한 장 얻습니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |소멸|과 |휘발성|을 갖습니다.",
+        "zh-Hans": "每回合战斗中首次加入一张非|状态|、非|厄运|的牌时，额外将一张其|复制品|加入手中。它|暂塑|为 {Mana}，具有|放逐|、|虚无|。"
+      },
+      "authorText": {
+        "ja": "各ターンの最初に一時的に加えられたカードのコピーを1枚手札に加える。  \nそれは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "턴마다 처음으로 |상태|나 |액운|이 아닌 카드가 전투 중 생성될 때마다, 추가로 |복사본|을 얻습니다. 그 카드는 |일시적으로| 비용이 {Mana}가 되며 |소멸|과 |휘발성|을 얻습니다.",
+        "zh-Hans": "{SelfName}每回合首次加入一张非|状态|、非|厄运|的牌时，额外添加一张|复制|到手牌。它|暂塑|为 {Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterFlameFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Flame",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：火焰"
+      },
+      "authorText": {
+        "zh-Hans": "红朗姆"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterEternallyYoung",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nWhenever a card is added this turn, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\nこのターン、カードが加えられるたび、{Value1}|バリア|を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n이번 턴 동안 카드가 추가될 때마다, |보호막|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\nこのターン中にカードが一時的に加えられるたび、{Value1}|バリア|を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n이번 턴 동안 카드가 생성될 때마다, |보호막|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelJa.yaml",
+        "UnitModelKo.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMod",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Remilia Scarlet",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "レミリア・スカーレット"
+      },
+      "authorText": {
+        "ja": "レミリア"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRedRum",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Tipsy| to the hand.\n|Fate {FateValue1}|: Add a |Rainbow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ちょい飲み|を1枚手札に加える。\n|運命{FateValue1}|：|幻虹|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "|ちょい飲み|を1枚手札に加える。\n|運命{FateValue1}|:|幻虹|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBloodyTears",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} cards from the hand.\nGain {Value2} |Sacrifice| for each card |Exiled| this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを最大{Value1}枚|廃棄|する。\nこの方法で|廃棄|したカード1枚につき|カリスマ|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "手札のカードを最大{Value1}枚|廃棄|する。  \nこの方法で|廃棄|したカード1枚につき|カリスマ|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDrawFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Draw",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：抽牌"
+      },
+      "authorText": {
+        "zh-Hans": "晨星"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterArrowFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Demon Lord Arrow",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：猩红之箭"
+      },
+      "authorText": {
+        "zh-Hans": "假面舞会"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterEternallyYoungSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is added this turn, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン、カードが加えられるたび、{Level}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "このターン中にカードが一時的に加えられるたび、{Level}|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletDevil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains a buff, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}获得一个正面效果时，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}获得一个增益时，获得 {Value1} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSakuyaFriend",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Take an Extra turn after this one.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}このターンの後、追加ターンを得る。"
+      },
+      "authorText": {
+        "ja": "{FriendU}追加ターンを得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBombardNightSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Bombard Night| deals {Level} more damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ボンバードナイト|のダメージが{Level}増加する。",
+        "ko": "|야부「밤바드 나이트」|의 피해가 {Level} 증가합니다."
+      },
+      "authorText": {
+        "ja": "|n:ボンバードナイト|のダメージを{Level}増加。",
+        "ko": "|야부「밤바드 나이트」|가 피해를 {Level} 더 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBarrierFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Barrier",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：护盾"
+      },
+      "authorText": {
+        "zh-Hans": "悲伤咏叹调"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterVampireSweep",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Fate {FateValue1}|: Apply {Value1} |Weak| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|運命{FateValue1}|：敵全体に|脱力|{Value1}を与える。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|命运 {FateValue1}|：对所有敌人施加 {Value1} 回合|虚弱|。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|運命{FateValue1}|:敵全体に|脱力|{Value1}を与える。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|命运 {FateValue1}|：对所有敌人施加 {Value1} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterTributeKeywordSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Repeat the effect for each card played this turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンに使用したカード1枚につき、効果を繰り返す。"
+      },
+      "authorText": {
+        "ja": "ターン終了時までにプレイされたカード1枚ごとに効果を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRedMistOverGensokyo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses a buff, gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}失去一个正面效果时，获得 {Value1} 点|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}失去一个增益时，获得 {Value1} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMiserableFate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nIf {Value2} card{Value2:plural one='' other='s'} have been played this turn, gain {Value3} |Sacrifice|.\n({Countdown:plural one='% card' other='% cards'} left.)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこのターンにカードが{Value2}枚使用されている場合、|カリスマ|{Value3}を得る。\n（残り{Countdown}枚。）",
+        "zh-Hans": "抽 {Value1} 张牌。\n如果本回合已打出 {Value2} 张牌，获得 {Value3} 点|献祭|。\n（剩余 {Countdown} 张）"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのターンにカードが{Value2}枚プレイされている場合、|カリスマ|{Value3}を得る。\n（残り{Countdown}枚。）",
+        "zh-Hans": "抽 {Value1} 张牌。\n如果本回合已打出 {Value2} 张牌，获得 {Value3} 点|献祭|。\n（剩余{Countdown:plural one='%张牌' other='%张牌'}。）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterTravelDemon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains a buff, deal {Value1} damage to the enemy with the least life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}获得一个正面效果时，对生命值最低的敌人造成 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}获得一个增益时，对生命值最低的敌人造成 {Value1} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBombardNightSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bombard Night",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ボンバードナイト"
+      },
+      "authorText": {
+        "ja": "夜の爆撃"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterWeakFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Weak",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：虚弱"
+      },
+      "authorText": {
+        "zh-Hans": "吸血鬼扫荡"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterExquisiteBloodSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Tribute| card is played, gain {Level} |Sacrifice|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|忠誠|カードを使用するたび、|カリスマ|{Level}を得る。"
+      },
+      "authorText": {
+        "ja": "|忠誠|カードをプレイするたび、|カリスマ|{Level}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterQueenOfMidnightSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Level} time{Level:plural one='' other='s'} a |Fate| effect is gained each turn, gain it an additional time.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、最初の{Level}回|運命|効果を得る時、それをもう1回得る。"
+      },
+      "authorText": {
+        "ja": "各ターンに得る最初の{Level}回の|運命|バフは、二回得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterLordOfShadow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\n|Fate {FateValue1}|: Gain {Value1} |Amulet|.\n|Fate {FateValue2}|: Add a |Demon Lord Arrow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|運命{FateValue1}|：|加護|{Value1}を得る。\n|運命{FateValue2}|：|デーモンロードアロー|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|運命{FateValue1}|:|加護|{Value1}を得る。\n|運命{FateValue2}|:|デーモンロードアロー|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterClocktower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}.\n|Fate {FateValue1}|: Add a |Demon Lord Arrow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n|運命{FateValue1}|：|デーモンロードアロー|を1枚手札に加える。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}。\n|命运 {FateValue1}|：将一张|猩红之箭|加入手中。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n|運命{FateValue1}|:|デーモンロードアロー|を1枚手札に加える。",
+        "zh-Hans": "将一张|猩红之箭|加入手中。\n|命运 {FateValue1}|：将一张|猩红之箭|加入手中，它|暂塑|为 {ManaZero}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterYoungDemonLord",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf {Value1} cards have been played this turn, gain {Mana}.\n({Countdown:plural one='% card' other='% cards'} left.)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこのターンにカードを{Value1}枚使用していた場合、{Mana}を得る。\n（残り{Countdown}枚。）",
+        "zh-Hans": "造成 {Damage} 点伤害。\n如果本回合已打出 {Value1} 张牌，获得 {Mana}。\n（剩余 {Countdown} 张）"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこのターンにカードを{Value1}枚プレイしていた場合、{Mana}を得る。\n（残り{Countdown}枚。）",
+        "zh-Hans": "造成 {Damage} 点伤害。\n如果本回合已打出 {Value1} 张牌，获得 {Mana}。\n（剩余{Countdown:plural one='%张牌' other='%张牌'}。）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMilleniumVampire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Whenever {Value1} Mana is spent|: Deal {Value2} attack damage to each enemy.\nTrigger {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|マナを{Value1}点支払うたび|：敵全体に{Value2}ダメージを与える。\n{SelfName}の効果を1回発動する。",
+        "ko": "|마나를 {Value1} 사용할 때마다|: 모든 적에게 공격 피해를 {Value2} 줍니다.\n{SelfName}를 발동합니다.",
+        "zh-Hans": "|每支付 {Value1} 点法力|：对所有敌人造成 {Value2} 点攻击伤害。\n触发{SelfName}。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、マナを{Value1}点プレイする度、敵全体に{Value2}ダメージを与える。\n使用時に{SelfName}のダメージを与える効果を1回発動する。",
+        "ko": "|마나를 {Value1} 사용할 때 마다|: 모든 적에게 피해를 {Value2} 줍니다.\n{SelfName}를 발동합니다.",
+        "zh-Hans": "|命运 {Value1}|：对所有敌人造成 {Value2} 点攻击伤害。\n再次触发{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMilleniumVampireSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Whenever {Limit} Mana is consumed|: Deal {Damage} attack damage to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|マナを{Limit}消費するたび|：敵全体に{Damage}攻撃ダメージを与える。",
+        "zh-Hans": "|每当消耗 {Limit} 点法力|：对所有敌人造成 {Damage} 点攻击伤害。"
+      },
+      "authorText": {
+        "ja": "マナを{Limit}点プレイする度、敵全体に{Damage}ダメージを与える。",
+        "zh-Hans": "|每当消耗 {Limit}|：对所有敌人造成 {Damage} 点攻击伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBombardNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {FateValue1}|: Deal {Value1} attack damage to the enemy with the most life. For the rest of combat, each {SelfName} deals {Value2} more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|運命{FateValue1}|：ライフが最も多い敵に{Value1}ダメージを与える。この戦闘中、全ての{SelfName}のダメージが{Value2}増加する。",
+        "ko": "|운명 {FateValue1}|: 체력이 가장 많은 적에게 공격 피해를 {Value1} 줍니다. 이번 전투 동안 모든 {SelfName}의 피해가 {Value2} 증가합니다.",
+        "zh-Hans": "|命运 {FateValue1}|：对生命值最高的敌人造成 {Value1} 点攻击伤害。在本场战斗的剩余时间内，每张{SelfName}造成 {Value2} 点额外伤害。"
+      },
+      "authorText": {
+        "ja": "|運命{FateValue1}|:最もライフの多い敵に{Value1}ダメージを与え、この戦闘中、全ての{SelfName}のダメージが{Value2}増加する。",
+        "ko": "|운명 {FateValue1}|: 체력이 가장 많은 적에게 피해를 {Value1} 줍니다. 이번 전투 동안 모든 {SelfName}의 피해가 {Value2} 증가합니다.",
+        "zh-Hans": "|命运 {FateValue1}|：对生命值最高的敌人造成 {Value1} 点攻击伤害。在本场战斗的剩余时间内，{SelfName}基础伤害提升5点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterVampirishNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nGain {Value2} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "恢复 {Value1} 点生命。\n获得 {Value2} 点|暂得火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 点生命值。\n获得 {Value2} 点|暂得火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterHolyDiver",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Can only be played if {Value1} cards have been played this turn. End {PlayerName}'s' turn. Then, take an Extra turn. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンにカードを{Value1}枚使用している時のみ使用できる。{PlayerName}はターンを終了し、追加ターンを得る。",
+        "ko": "이번 턴에 카드를 {Value1}장 사용했을 때만 사용할 수 있습니다. {PlayerName}의 턴을 종료하고, 추가 턴을 진행합니다."
+      },
+      "authorText": {
+        "ja": "このターンに{Value1}枚のカードがプレイされている場合のみ{SelfName}の効果が適用される。\n{PlayerName}はこのターンを終了し、追加ターンを得る。",
+        "ko": "이번 턴에 {Value1}장의 카드를 사용했을때만 사용할 수 있습니다. 지금 턴을 종료하고, 내 턴을 한 차례 더 진행합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBloodyMary",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value2} |Sacrifice|.\n|Fate {FateValue1}|: Apply {Value1} |Vulnerable| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|カリスマ|{Value2}を得る。\n|運命{FateValue1}|：敵全体に|弱体|{Value1}を与える。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value2} 点|献祭|。\n|命运 {FateValue1}|：对所有敌人施加 {Value1} 回合|易伤|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|カリスマ|{Value2}を得る。\n|運命{FateValue1}|:敵全体に|弱体|{Value1}を与える。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value2} 点|献祭|。\n|命运 {FateValue1}|：对所有敌人施加 {Value1} 层|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterGreatHallSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Great Hall of the Devil Mansion",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "홍마관의 대연회장"
+      },
+      "authorText": {
+        "ko": "악마관의 대연회장"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMistForm",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mist Form",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "雾化形态"
+      },
+      "authorText": {
+        "zh-Hans": "Mist Form"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterWardFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Ward",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：庇护"
+      },
+      "authorText": {
+        "zh-Hans": "吸血鬼护符"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMod",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Attack b",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃b",
+        "ko": "공격 b",
+        "zh-Hans": "攻击b"
+      },
+      "authorText": {
+        "ja": "Attack b",
+        "ko": "Attack b",
+        "zh-Hans": "Attack b"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletMeister",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Temporary Firepower|.\n|Tribute|: Gain {Value2} additional |Block| and |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|臨時火力|{Value1}を得る。\n|忠誠|：追加で|ブロック|と|臨時火力|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|臨時火力|{Value1}を得る。\n|忠誠|:|ブロック|と|臨時火力|をそれぞれ{Value2}ずつ増加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMod",
+        "Move",
+        2
+      ],
+      "sourceLocale": "en",
+      "source": "Attack c",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃c",
+        "ko": "공격 c",
+        "zh-Hans": "攻击c"
+      },
+      "authorText": {
+        "ja": "Attack c",
+        "ko": "Attack c",
+        "zh-Hans": "Attack c"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRedMistOverGensokyoSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses a buff, gain {Level} |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}失去一个正面效果时，获得 {Level} 点|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}失去一个增益时，获得 {Level} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterHeartBreakFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Apply {Level} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|命运 {Count}|：对所有敌人施加 {Level} 层|暂失火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "|命运 {Count}|：对所有敌人施加 {Level} 层|临时火力下降|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterExhibitU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Remilia| are added to the card pool.\nAt the start of the player's first turn each combat, gain {ManaRed}.\nWhenever {Value1} cards are played, gain {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|レミリア|専用のカードが出現するようになる。\n各戦闘の最初のターンの開始時、{ManaRed}を得る。\nカードを{Value1}枚使用する度、{Mana}を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |레밀리아|의 전용 카드가 카드 풀에 추가됩니다.\n전투마다 첫 턴 시작 시, {ManaRed}를 얻습니다.\n카드를 {Value1}장 사용할 때마다 {Mana}를 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}，|蕾米莉亚|的专属卡牌会加入牌池。\n每场战斗的第一回合开始时，获得{ManaRed}。\n每打出 {Value1} 张牌，获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|レミリア|専用のカードが出現するようになる。\n戦闘開始時、{ManaRed}を得る。\nカードを{Value1}枚プレイするたび、{Mana}を得る。",
+        "ko": "마나 기반에 {Mana}를 추가합니다. |레밀리아| 전용 카드가 카드 풀에 추가됩니다.\n전투마다 {PlayerName}의 첫 턴 시작 시, {ManaRed}를 얻습니다.\n카드를 {Value1}장 사용할 때마다, {Mana}를 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}。|蕾米莉亚| 的专属卡牌会加入牌池。\n在玩家每场战斗的第一个回合开始时，获得 {ManaRed}。\n每当使用 {Value1} 张卡牌时，获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMasquerade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {FateValue1}|: Add a |Demon Lord Arrow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|運命{FateValue1}|：|デーモンロードアロー|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "|運命{FateValue1}|:|デーモンロードアロー|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterHolyDiver",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Can only be played if {Value1} cards have been played this turn. End {PlayerName}'s' turn. Then, take an Extra turn.\n({Countdown:plural one='% card' other='% cards'} left.)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンにカードを{Value1}枚使用している時のみ使用できる。{PlayerName}はターンを終了し、追加ターンを得る。\n（残り{Countdown}枚。）",
+        "ko": "이번 턴에 카드를 {Value1}장 사용했을 때만 사용할 수 있습니다. {PlayerName}의 턴을 종료하고, 추가 턴을 진행합니다.\n({Countdown}장 남음.)",
+        "zh-Hans": "只能在本回合已打出 {Value1} 张牌后打出。结束{PlayerName}的回合。然后，获得一个额外回合。\n（剩余 {Countdown} 张）"
+      },
+      "authorText": {
+        "ja": "このターンに{Value1}枚のカードがプレイされている場合のみ{SelfName}の効果が適用される。\n{PlayerName}はこのターンを終了し、追加ターンを得る。\n(残り{Countdown}枚。)",
+        "ko": "이번 턴에 {Value1}장의 카드를 사용했을때만 사용할 수 있습니다. 지금 턴을 종료하고, 내 턴을 한 차례 더 진행합니다.\n({Countdown}장 남음.)",
+        "zh-Hans": "只能在本回合已打出 {Value1} 张牌后打出。结束{PlayerName}的回合。然后，获得一个额外回合。\n（剩余{Countdown:plural one='%张牌' other='%张牌'}。）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterTravelDemonSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains a buff, deal {Level} damage to the enemy with the least life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}获得一个正面效果时，对生命值最低的敌人造成 {Level} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}获得一个增益时，对生命值最低的敌人造成 {Level} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSpectacleOfDestiny",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is added during this combat, gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中、カードが加えられるたび、|火力|{Value1}を得る。",
+        "ko": "이번 전투 동안 카드가 추가될 때마다, |화력|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードが一時的に加えられるたび、|火力|{Value1}を得る。",
+        "ko": "이번 전투 중 카드가 생성될 때마다, |화력|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMod",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Test",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "テスト",
+        "ko": "테스트",
+        "zh-Hans": "测试"
+      },
+      "authorText": {
+        "ja": "Test",
+        "ko": "Test",
+        "zh-Hans": "Test"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterCertainKill",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Deal {Value1} damage to the enemy with the least life.\n|While in hand|: Whenever {Threshold} cards are played, increase {SelfName} damage by {Value3} this combat. ({Value2} cards left.)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|保留効果|：ライフが最も少ない敵に{Value1}ダメージを与える。\n|手札効果|：カードが{Threshold}枚使用されるたび、この戦闘中、{SelfName}のダメージが{Value3}増加。（残り{Value2}枚。）",
+        "ko": "|턴 종료 시|: 체력이 가장 낮은 적에게 피해를 {Value1} 줍니다.\n|손에 있을 경우|: 카드를 {Threshold}장 사용할 때마다, 이번 전투 동안 {SelfName}의 피해량이 {Value3} 증가합니다. ({Value2}장 남음.)",
+        "zh-Hans": "|回合结束时|：对生命值最低的敌人造成 {Value1} 点伤害。\n|手牌中|：每打出 {Threshold} 张牌，本场战斗中{SelfName}的伤害提高 {Value3} 点。（剩余 {Value2} 张）"
+      },
+      "authorText": {
+        "ja": "|保留効果|:ライフが最も少ない敵に{Value1}ダメージを与える。\n|手札効果|:カードが{Threshold}枚プレイされるたび、この戦闘中、{SelfName}のダメージが{Value3}増加。（残り{Value2}枚。）",
+        "ko": "|턴 종료 시|: 체력이 가장 낮은 적에게 피해를 {Value1} 줍니다.\n|손에 있을 때|: {Threshold}장의 카드를 사용할 때마다, 이번 전투 동안 {SelfName}의 피해량이 {Value3} 증가합니다. ({Value2}장 남음.)",
+        "zh-Hans": "|回合结束时|：对生命值最低的敌人造成 {Value1} 点伤害。\n|手牌中|：每当打出 {Threshold} 张牌，本场战斗中增加 {SelfName} 的伤害 {Value3} 点。（剩余 {Value2} 张牌。）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRitualOfTheNightSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Level} time{Level:plural one='' other='s'} a non-|Status|, non-|Misfortune| card is added during combat each turn, add an additional |Copy| to the hand. It |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、戦闘中に|状態異常|でも|厄災|でもないカードが加えられた最初の{Level}回、追加でその|複製|を1枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "턴마다 처음 {Level}번, 전투 중 |상태| 또는 |액운|이 아닌 카드가 추가될 때 손에 |복사본|을 한 장 추가로 얻습니다. 그 카드는 |일시적으로| 코스트가 {Mana}가 되며 |소멸|과 |휘발성|을 갖습니다.",
+        "zh-Hans": "每回合前 {Level} 次在战斗中有非|状态|、非|厄运|的牌加入时，额外将一张|复制品|加入手牌。它|暂塑|为 {Mana}，并具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "ja": "各ターンの最初の{Level}回に一時的に加えられたカードのコピーを1枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\n|状態異常|と|災厄|は対象にならない。",
+        "ko": "턴마다 처음 {Level}번, |상태| 또는 |액운|이 아닌 카드가 전투 중 추가될 때마다,\n손에 추가로 |복사본|을 얻습니다. 그 카드는 |일시적으로| 비용이 {Mana}가 되며 |소멸|과 |휘발성|을 얻습니다.",
+        "zh-Hans": "每回合战斗中前 {Level} 次加入一张非|状态|、非|诅咒|的牌时，额外添加一张|复制|到手牌。它|暂塑|为 {Mana}，并具有|放逐|和|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterLockOnFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Lock On",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：锁定"
+      },
+      "authorText": {
+        "zh-Hans": "绯红蝙蝠"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBadLadyScramble",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} |Damage| to each enemy.\n|Fate {FateValue1}|: Gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}|ダメージ|を与える。\n|運命{FateValue1}|：|火力|{Value1}を得る。",
+        "ko": "모든 적에게 |피해|를 {Damage} 줍니다.\n|운명 {FateValue1}|: |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点|伤害|。\n|命运 {FateValue1}|：获得 {Value1} 点|火力|。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}|ダメージ|を与える。\n|運命{FateValue1}|:|火力|{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|운명 {FateValue1}|: |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点|伤害|。\n|命运 {FateValue1}|：获得 {Value1} 层|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSpectacleOfDestinySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is added during combat, gain {Level} |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘中にカードが加えられるたび、|火力|{Level}を得る。"
+      },
+      "authorText": {
+        "ja": "カードが一時的に加えられるたび、|火力|{Level}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Remilia| are added to the card pool.\nWhenever an enemy is defeated, {PlayerName} gains {Mana}.\nAt the end of combat, gain {Value1} life.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|レミリア|専用のカードが出現するようになる。\n敵を1体倒す度、{PlayerName}は{Mana}を得る。\n戦闘終了時、ライフを{Value1}回復する。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |레밀리아|의 전용 카드가 카드 풀에 추가됩니다.\n적이 쓰러질 때마다 {PlayerName}가 {Mana}를 얻습니다.\n전투 종료 시 체력을 {Value1} 회복합니다.",
+        "zh-Hans": "提供基础法力{Mana}，|蕾米莉亚|的专属卡牌会加入牌池。\n每当一名敌人被击败，{PlayerName}获得{Mana}。\n战斗结束时，恢复 {Value1} 点生命。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|レミリア|専用のカードが出現するようになる。\n敵を倒すと、{Mana}を得る。\n戦闘終了時、ライフを{Value1}回復する。",
+        "ko": "마나 기반에 {Mana}를 추가합니다. |레밀리아| 전용 카드가 카드 풀에 추가됩니다.\n적이 쓰러질 때마다, {PlayerName}가 {Mana}를 얻습니다.\n전투 종료 시, 체력을 {Value1} 회복합니다.",
+        "zh-Hans": "提供基础法力{Mana}。|蕾米莉亚| 的专属卡牌会加入牌池。\n每当一名敌人被击败时，{PlayerName} 获得 {Mana}。\n在战斗结束时，获得 {Value1} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterAmuletFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Amulet",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：护身符"
+      },
+      "authorText": {
+        "zh-Hans": "暗影领主"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSliceOfBread",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat and when {SelfName} enters the hand|: |Exile| {SelfName}, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時と{SelfName}が手札に加わった時|：{SelfName}を|廃棄|し、{Mana}を得る。",
+        "zh-Hans": "|战斗开始时和{SelfName}进入手中时|：|放逐|{SelfName}，获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|戦闘開始時|:{SelfName}を|廃棄|し、{Mana}を得る。\n|手札に加わった時|:{SelfName}を|廃棄|し、{Mana}を得る。",
+        "zh-Hans": "|战斗开始时|和|进入手中时|：|放逐| {SelfName}，获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletFate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {FateValue1}|: Take an Extra turn after this one. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|運命{FateValue1}|：このターンの後、追加ターンを得る。"
+      },
+      "authorText": {
+        "ja": "|運命{FateValue1}|:追加ターンを得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRainbowFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Add an |Rainbow| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|命运 {Count}|：将一张|幻虹|加入手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|命运 {Count}|：将一张|秘术|加入手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMiserableFate",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\nIf {Value2} card{Value2:plural one='' other='s'} have been played this turn, gain {Value3} |Sacrifice|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこのターンにカードが{Value2}枚使用されている場合、|カリスマ|{Value3}を得る。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのターンにカードが{Value2}枚プレイされている場合、|カリスマ|{Value3}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterCradleFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Add a |Demon Lord Cradle| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|命运 {Count}|：将一张|夜之庇护|加入手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|命运 {Count}|：将一张|夜之庇护|加入手牌，它|暂塑|为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterCertainKill",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Certain Kill",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "필살"
+      },
+      "authorText": {
+        "ko": "필살「하트 브레이크」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterTricksterDevilSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next |Skill| or |Defense| {Level} card{Level:plural one='' other='s'} is played twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の|スキル|または|防御|カード{Level}枚は二回使用される。",
+        "zh-Hans": "下 {Level} 张|技能|或|防御|牌会打出两次。"
+      },
+      "authorText": {
+        "ja": "次のスキルカード{Level}枚または防御カード{Level}枚は二回使用される。",
+        "zh-Hans": "下 {Level} 张|技能|或|防御|{Level:plural one='牌' other='牌'}|会被打出两次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterQueenOfMidnight",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "The first {Value1} times a |Fate| effect is gained each turn, gain it an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、最初の{Value1}回|運命|効果を得た時、それをもう1回得る。"
+      },
+      "authorText": {
+        "ja": "各ターンに得る最初の{Value1}回の|運命|バフは、二回得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMod",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Attack a",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃a",
+        "ko": "공격 a",
+        "zh-Hans": "攻击a"
+      },
+      "authorText": {
+        "ja": "Attack a",
+        "ko": "Attack a",
+        "zh-Hans": "Attack a"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDemonLordCradle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Tribute|: Gain {Value2} additional |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|忠誠|：追加で{Value2}|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|忠誠|:{Value2}|ブロック|増加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMorningStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Fate {FateValue1}|: Draw {Value1} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|運命{FateValue1}|：カードを{Value1}枚引く。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|運命{FateValue1}|:カードを{Value1}枚引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterEntrance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} of |Clocktower|, |Underground| or |Great Hall of the Devil Mansion|, add it to the hand. It |temporarily costs| {Mana}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|紅魔館時計台|、|紅魔館地下|、|紅魔館ロビー|から{Value1}枚を選び、手札に加える。それは|臨時コスト|{Mana}となる。",
+        "ko": "|홍마관의 시계탑|, |홍마관의 지하|, |홍마관의 대연회장| 중 {Value1}장을 골라 손으로 가져옵니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖습니다."
+      },
+      "authorText": {
+        "ja": "|紅魔館時計台|、|紅魔館地下|、|紅魔館ロビー|から{Value1}枚を選び、|臨時コスト|{Mana}にして手札に加える。  ",
+        "ko": "|시계탑|, |지하|, |대연회장| 중 {Value1}개를 선택하여 손에 얻습니다. 해당 카드는 |일시적으로| 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterVampireWard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Fate {FateValue1}|: Gain {Value1} |Ward|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|運命{FateValue1}|：|庇護|{Value1}を得る。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|命运 {FateValue1}|：获得 {Value1} 层|庇护|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|運命{FateValue1}|:|庇護|{Value1}を得る。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|命运 {FateValue1}|：获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletMoonSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Level} |Barrier| for each card played that turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在{PlayerName}的回合结束时，该回合每打出一张牌，获得 {Level} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "在{PlayerName}的回合结束时，获得 {Level} 点|护盾|，基于该回合打出的牌数。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterWelcomeToMyCastle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of {Value1} random |Fate| cards to add to the hand. It |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚のランダムな|運命|カードから1枚を選び、手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "무작위 |운명| 카드 {Value1}장 중 하나를 골라 손으로 가져옵니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |소멸|과 |휘발성|을 갖습니다."
+      },
+      "authorText": {
+        "ja": "{Value1}枚のランダムな|運命|カードから1枚を選び、手札に加える。  \nそれは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "무작위 |운명| 카드 {Value1}장 중 1장을 선택해 손에 얻습니다. 해당 카드는 |일시적으로| 비용이 {Mana}가 되고 |소멸|과 |휘발성|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBombardNightFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Deal {Damage} attack damage to the enemy with the most life. For the rest of combat, each |Bombard Night| deals {Bonus} more damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|運命{Count}|:ライフが最も多い敵に{Damage}攻撃ダメージを与える。この戦闘中、全ての|ボンバードナイト|のダメージが{Bonus}増加する。",
+        "ko": "|운명 {Count}|: 체력이 가장 많은 적에게 공격 피해를 {Damage} 줍니다. 이번 전투 동안 모든 |야부「밤바드 나이트」|의 피해가 {Bonus} 증가합니다."
+      },
+      "authorText": {
+        "ja": "|運命{Count}|:最もライフの多い敵に{Damage}ダメージを与え、この戦闘中、全ての{SelfName}のダメージが{Bonus}増加する。",
+        "ko": "|운명 {Count}|: 체력이 가장 높은 적에게 피해를 {Damage} 줍니다.\n이번 전투 동안 모든 |야부「밤바드 나이트」|의 피해가 {Bonus} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletMeister",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nGain {Value1} |Temporary Firepower|.\n|Tribute|: Gain {Value2} additional |Barrier| and |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|臨時火力|{Value1}を得る。\n|忠誠|：追加で|バリア|と|臨時火力|を{Value2}得る。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|臨時火力|{Value1}を得る。\n|忠誠|:|バリア|と|臨時火力|をそれぞれ{Value2}ずつ増加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterTricksterDevil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next |Skill| or |Defense| card is played twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次に使用する|スキル|または|防御|カード1枚は二回使用される。"
+      },
+      "authorText": {
+        "ja": "次のスキルカード1枚または防御カード1枚は二回使用される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterHeartBreakFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Temporary Firepower Down",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：暂失火力"
+      },
+      "authorText": {
+        "zh-Hans": "心碎"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSuperhumanBloodyKnife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Value1} |Temporary Firepower|.\nTransform {SelfName} into |Demon's Dinner Fork|. It has |Replenish|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|臨時火力|{Value1}を得る。\n{SelfName}を|デモンズディナーフォーク|に変化させる。それは|補充|を持つ。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|臨時火力|{Value1}を得る。\nこの戦闘中、{SelfName}を|悪魔のディナーフォーク|に変化させる。それは|補充|を持つ。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletFateFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Take an Extra turn after this one. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|運命{Count}|:このターンの後、追加ターンを得る。"
+      },
+      "authorText": {
+        "ja": "|運命{Count}|:追加ターンを得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterTheImpaler",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Demon Lord Arrow| to the hand.\n|For each {Mana} spent|: Gain {Value2} |Sacrifice|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|デーモンロードアロー|を1枚手札に加える。\n|{Mana}につき|：|カリスマ|{Value2}を得る。",
+        "ko": "손에 |데몬 로드 애로우|를 한 장 얻습니다.\n|사용한 {Mana}마다|: |희생|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|デーモンロードアロー|を1枚手札に加える。\n|{Mana}につき|:|カリスマ|{Value2}を得る。",
+        "ko": "손에 |데몬 로드 애로우|를 한 장 얻습니다.\n|{Mana}를 소비할 때마다|: |희생|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBloodyMagicSquare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nRemove all debuffs from {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 모든 부정적 효과를 제거합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n移除{PlayerName}身上的所有负面状态。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 모든 디버프를 제거합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n移除{PlayerName}身上的所有减益。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterAllTheWorldInNightmare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Fate {FateValue1}|: Add a |Rainbow| to the hand.\n{SelfName} costs {Mana} less for each buff on {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|運命{FateValue1}|：|幻虹|を1枚手札に加える。\n{PlayerName}が持つバフ1つにつき、{SelfName}のコストが{Mana}減少する。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|운명 {FateValue1}|: 손에 |채홍|을 한 장 얻습니다.\n{PlayerName}가 가진 버프마다 {SelfName}의 코스트가 {Mana}씩 감소합니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|命运 {FateValue1}|：将一张|幻虹|加入手中。\n{PlayerName}身上每存在一个正面效果，{SelfName}费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|運命{FateValue1}|:|幻虹|を1枚手札に加える。\n{PlayerName}が持つバフ1つにつき、{SelfName}のコストが{Mana}減少する。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|운명 {FateValue1}|: 손에 |채홍|를 한 장 얻습니다.\n{PlayerName}가 가진 버프마다 {SelfName}의 비용이 {Mana}만큼 감소합니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|命运 {FateValue1}|：将一张|幻虹|加入手中。\n{PlayerName}身上的每存在一种增益效果，{SelfName}费用减少 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBloodyTears",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} cards from the hand, draw pile and discard pile.\nGain {Value2} |Sacrifice| for each card |Exiled| this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札、山札、捨て札から最大{Value1}枚のカードを|廃棄|する。\nこの方法で|廃棄|したカード1枚につき|カリスマ|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "手札、山札、捨て札から最大{Value1}枚のカードを|廃棄|する。  \nこの方法で|廃棄|したカード1枚につき|カリスマ|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterArrowFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Add a |Demon Lord Arrow| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|命运 {Count}|：将一张|猩红之箭|加入手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|命运 {Count}|：将一张|猩红之箭|加入手牌，它|暂塑|为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterCeilingFear",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal {Value1} additional damage for each buff lost this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこの戦闘中に失ったバフ1つにつき、追加で{Value1}ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n이번 전투 동안 잃은 버프마다 피해를 {Value1} 추가로 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n本场战斗中每失去过一个正面效果，额外造成 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}がバフを失うたび、この戦闘中このカードのダメージが{Value1}増加。",
+        "ko": "피해를 {Damage} 줍니다.\n이번 전투 동안 {PlayerName}가 버프를 잃을 때마다, 추가로 피해를 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n本场战斗中每失去一个增益，造成 {Value1} 点额外伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUltU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd a |Demon Lord Arrow| to the hand. It |temporarily costs| {Mana}.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|デーモンロードアロー|を1枚手札に加える。それは|臨時コスト|{Mana}となる。\n|精密|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。|精密。|\n|デーモンロードアロー|を1枚手札に加え、コストを{Mana}減らす。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBloodyMagicSquare",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nRemove all debuffs from {PlayerName}.\nGain {Value1} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 모든 부정적 효과를 제거합니다.\n|부적|을 {Value1} 얻습니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n移除{PlayerName}身上的所有负面状态。\n获得 {Value1} 层|护身符|。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 모든 디버프를 제거합니다.\n|부적|을 {Value1} 얻습니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n移除{PlayerName}身上的所有减益。\n获得 {Value1} 层|护身符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDemonDinnerFork",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Value1} |Sacrifice|.\nTransform {SelfName} into |Superhuman Bloody Knife|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|カリスマ|{Value1}を得る。\n{SelfName}を|超人ブラッディナイフ|に変化させる。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|カリスマ|{Value1}を得る。\nこの戦闘の間、{SelfName}を|超人ブラッディナイフ|に変化させる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSealedEvil",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sealed Evil",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "封印された悪"
+      },
+      "authorText": {
+        "ja": "逮捕完了"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterAmuletFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Gain {Level} |Amulet|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|命运 {Count}|：获得 {Level} 层|护身符|。"
+      },
+      "authorText": {
+        "zh-Hans": "|命运 {Count}|：获得 {Level} 点|护符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterVampireClaw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nIf {Value2} cards have been played this turn, {SelfName} costs {ForceCost} to play.\n({Countdown:plural one='% card' other='% cards'} left.)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこのターンにカードを{Value2}枚使用していた場合、{SelfName}のコストは{ForceCost}になる。\n（残り{Countdown}枚。）",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n이번 턴에 {Value2}장의 카드를 사용했다면, {SelfName}의 코스트가 {ForceCost}가 됩니다.\n({Countdown}장 남음.)",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n如果本回合已打出 {Value2} 张牌，{SelfName}费用为 {ForceCost}。\n（剩余 {Countdown} 张）"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこのターンにカードを{Value2}枚プレイしていた場合、{SelfName}のコストは{PlayerName}のターン終了時まで{ForceCost}になる。\n（あと{Countdown}枚。）",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n이번 턴에 {Value2}장의 카드를 사용했다면, {SelfName}의 비용이 {ForceCost}가 됩니다.\n({Countdown}장 남음)",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。  \n如果本回合已打出 {Value2} 张牌，{SelfName}费用为 {ForceCost}。\n（剩余{Countdown:plural one='%张牌' other='%张牌'}。）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterCertainKill",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Deal {Value1} damage to the enemy with the least life.\n|While in hand|: Whenever {Threshold} cards are played, increase {SelfName} damage by {Value3} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|保留効果|：ライフが最も少ない敵に{Value1}ダメージを与える。\n|手札効果|：カードが{Threshold}枚使用されるたび、この戦闘中、{SelfName}のダメージが{Value3}増加。",
+        "ko": "|턴 종료 시|: 체력이 가장 낮은 적에게 피해를 {Value1} 줍니다.\n|손에 있을 경우|: 카드를 {Threshold}장 사용할 때마다, 이번 전투 동안 {SelfName}의 피해량이 {Value3} 증가합니다.",
+        "zh-Hans": "|回合结束时|：对生命值最低的敌人造成 {Value1} 点伤害。\n|手牌中|：每打出 {Threshold} 张牌，本场战斗中{SelfName}的伤害提高 {Value3} 点。"
+      },
+      "authorText": {
+        "ja": "|保留効果|:ライフが最も少ない敵に{Value1}ダメージを与える。\n|手札効果|:カードが{Threshold}枚プレイされるたび、この戦闘中、{SelfName}のダメージが{Value3}増加。",
+        "ko": "|턴 종료 시|: 체력이 가장 낮은 적에게 피해를 {Value1} 줍니다.\n|손에 있을 때|: {Threshold}장의 카드를 사용할 때마다, 이번 전투 동안 {SelfName}의 피해량이 {Value3} 증가합니다.",
+        "zh-Hans": "|回合结束时|：对生命值最低的敌人造成 {Value1} 点伤害。\n|手牌中|：每当打出 {Threshold} 张牌，本场战斗中增加 {SelfName} 的伤害 {Value3} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterFateKeywordSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After X more cards are played, activate this effect.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "さらにカードをX枚使用した後、この効果を発動する。",
+        "ko": "카드를 X장 더 사용하면 이 효과가 발동합니다.",
+        "zh-Hans": "再打出 X 张牌后，激活此效果。"
+      },
+      "authorText": {
+        "ja": "X枚のカードがプレイされたときに効果を発動するバフを得る。",
+        "ko": "|운명| 카드를 사용하고난 뒤 X장의 카드를 사용했을 때 효과를 발동합니다.",
+        "zh-Hans": "当打出 X 张牌时，激活效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterClownishCalendula",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nWhenever a card is played, that enemy takes {Value1} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nカードが使用されるたび、その敵に{Value1}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nカードがプレイされるたび、その敵に{Value1}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterQueenOfMidnight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time a |Fate| effect is gained each turn, gain it an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、最初に|運命|効果を得た時、それをもう1回得る。"
+      },
+      "authorText": {
+        "ja": "各ターンに得る最初の|n:1|回の|運命|バフは、二回得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUnderground",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}.\n|Fate {FateValue1}|: Apply {Value2} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n|運命{FateValue1}|：敵全体に|臨時火力ダウン|{Value2}を与える。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Mana}。\n|命运 {FateValue1}|：对所有敌人施加 {Value2} 点|暂失火力|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n|運命{FateValue1}|:敵全体に|臨時火力ダウン|{Value2}を与える。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Mana}。\n|命运 {FateValue1}|：对所有敌人施加 {Value2} 层|暂失火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSealedEvil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When {Value2} cards are played while {SelfName} is in hand|: |Exile| {SelfName}, gain {Mana} and add a |Demon Lord Arrow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{SelfName}が手札にある間にカードが{Value2}枚使用された時|：{SelfName}を|廃棄|し、{Mana}を得て、|デーモンロードアロー|を1枚手札に加える。",
+        "ko": "|{SelfName}이 손에 있는 동안 카드를 {Value2}장 사용 시|: {SelfName}을 |소멸|시키고, {Mana}를 얻으며 손에 |데몬 로드 애로우|를 한 장 얻습니다.",
+        "zh-Hans": "|{SelfName}在手牌中时打出 {Value2} 张牌|：|放逐|{SelfName}，获得{Mana}，并将一张|猩红之箭|加入手中。"
+      },
+      "authorText": {
+        "ja": "|手札効果|:{Value2}枚のカードをプレイした後、{SelfName}を|廃棄|し、{Mana}を得て、|デーモンロードアロー|を1枚手札に加える。",
+        "ko": "|손에 {SelfName}이 있을 때 {Value2}장의 카드를 사용시|: {SelfName}을 |소멸|시키고, {Mana}를 얻으며 손에 |데몬 로드 애로우|를 추가합니다.",
+        "zh-Hans": "|当{Value2}张牌被打出时|：|放逐| {SelfName}，获得 {Mana}并将一张|猩红之箭|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletBat",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Fate {FateValue1}|: Apply {Value2} |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n|運命{FateValue1}|：敵全体に|ロックオン|{Value2}を与える。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n|운명 {FateValue1}|: 모든 적에게 |록온|을 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ja": "|グレイズ|{Value1}を得る。\n|運命{FateValue1}|:敵全体に|ロックオン|{Value2}を与える。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n|운명 {FateValue1}|: 모든 적에게 |록온|을을 {Value2} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUpgradeFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Upgrade",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：升级"
+      },
+      "authorText": {
+        "zh-Hans": "血腥玛丽"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDarkRitualFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Dark Ritual",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：黑暗仪式"
+      },
+      "authorText": {
+        "zh-Hans": "黑暗仪式"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRainbowFateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: Rainbow",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "命运：幻虹"
+      },
+      "authorText": {
+        "zh-Hans": "全世界陷入噩梦"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletMoon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Barrier| for each card played that turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、そのターンに使用したカード1枚につき{Value1}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、そのターンにプレイしたカード1枚につき{Value1}|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterRedRum",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Tipsy| to the hand.\n|Fate {FateValue1}|: Add a |Flame| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ちょい飲み|を1枚手札に加える。\n|運命{FateValue1}|：|火焔|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "|ちょい飲み|を1枚手札に加える。\n|運命{FateValue1}|:|火焔|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterEternalRest",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Shield} |Barrier|.\n|Fate {FateValue1}|: |Upgrade| {Value1} random cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{Shield}|バリア|を得る。\n|運命{FateValue1}|：手札のランダムなカード{Value1}枚を|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{Shield}|バリア|を得る。\n|運命{FateValue1}|:手札のランダムな{Value1}枚のカードをこの戦闘中|アップグレード|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterVampireKiss",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nGain |Barrier| equal to the amount of unblocked damage dealt this way. \n|Firepower| increases {SelfName}'s damage {Value1} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこのダメージで減らした敵のライフの値に等しい|バリア|を得る。\n{SelfName}は|火力|の効果を{Value1}倍受ける。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n造成未被阻挡的伤害时，获得等量的|护盾|。\n|火力|对{SelfName}的伤害加成为 {Value1} 倍。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこのダメージで減らした敵のライフの値に等しい|バリア|を得る。\n|火力|から受ける効果{Value1}倍。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n造成未被阻挡的伤害时，获得等量的|护盾|。\n|火力|增加{SelfName}的伤害 {Value1} 倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterWardFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: Gain {Level} |Ward|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|命运 {Count}|：获得 {Level} 层|庇护|。"
+      },
+      "authorText": {
+        "zh-Hans": "|命运 {Count}|：获得 {Level} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDemonLordArrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|Tribute|: Deal {Value2} additional damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|忠誠|：追加で{Value2}ダメージを与える。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|祭品|：额外造成 {Value2} 点伤害。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|忠誠|:{Value2}ダメージ増加。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|祭品|：造成 {Value2} 点额外伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterAriaOfSorrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}.\n|Fate {FateValue1}|: Gain {Value2} |Barrier|. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|運命{FateValue1}|：{Value2}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|運命{FateValue1}|:{Value2}|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterBloodsuckingUniverse",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy. Gain {Block} |Block|.\n|Tribute|: Deal and gain {Value2} additional damage and |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。{Block}|ブロック|を得る。\n|忠誠|：追加で{Value2}ダメージを与え、{Value2}|ブロック|を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다. |방어|를 {Block} 얻습니다.\n|제물|: 추가로 피해를 {Value2} 주고, |방어|를 {Value2} 더 얻습니다."
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n|忠誠|:ダメージと|ブロック|をそれぞれ{Value2}ずつ増加。",
+        "ko": "모든 적에게 피해를 {Damage} 주고, |방어|를 {Block} 얻습니다.\n|제물|: 추가로 피해를 {Value2} 주고, |방어|를 {Value2} 더 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUpgradeFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fate {Count}|: |Upgrade| {Level} random cards in the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|運命{Count}|:手札のランダムなカード{Level}枚を|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "|運命{Count}|:手札のランダムな{Level}枚のカードをこの戦闘中|アップグレード|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterSacrificeSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The next time a |Tribute| effect is activated, |Sacrifice| is removed and each level counts as 1 card played this turn.\nWhenever a |Fate| effect is gained, Lose {FateThreshold} |Sacrifice|, gain that effect an additional time.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次に|忠誠|効果が発動する時、|カリスマ|は解除され、1レベルにつきこのターンに使用したカード1枚として数える。\n|運命|効果を得るたび、|カリスマ|を{FateThreshold}失い、その効果をもう1回得る。",
+        "ko": "다음에 |제물| 효과가 발동할 때, |희생|이 사라지며 1당 이번 턴에 사용한 카드 1장으로 계산됩니다.\n|운명| 효과를 얻을 때마다, |희생|을 {FateThreshold} 잃고 그 효과를 한 번 더 얻습니다.",
+        "zh-Hans": "下次激活|祭品|效果时，移除|献祭|，每层视为本回合打出了1张牌。\n每当获得|命运|效果时，失去 {FateThreshold} 层|献祭|，并额外获得一次该效果。"
+      },
+      "authorText": {
+        "ja": "各レベルがこのターンにプレイされたカード枚数として追加で|忠誠|カードにカウントされる。|忠誠|カードを使用した場合、|カリスマ|は全て解除される。\n|運命|効果を得た時に|カリスマ|を{FateThreshold}以上得ている場合、|カリスマ|を{FateThreshold}失い、その|運命|効果をもう1回得る。",
+        "ko": "다음에 |제물| 효과가 발동할 때, |희생|만큼 추가로 |제물|효과가 발동합니다. 그 후 |희생|은 사라집니다.\n|운명| 효과가 발동할 때, |희생|을 {FateThreshold} 소모해 그 효과를 추가로 발동합니다.",
+        "zh-Hans": "下次激活|祭品|效果时，|献祭|被移除，每层算作本回合打出1张牌。\nWhenever a |Fate| effect is activated, Lose {FateThreshold} |Sacrifice|, gain that effect an additional time."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Mana}.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n{Mana}を得る。\n|精密|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。|精密|。\n{Mana}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterDominusAnger",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|d:Overflow: Gain {Mana} and {Value1} Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|d:충원: {Mana}를 얻고 일시 화력을 {Value1} 얻습니다.|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|d:充盈：获得{Mana}和 {Value1} 点暂得火力。|"
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|d:충원: {Mana}를 얻고 |일시 화력|을 {Value1} 얻습니다.|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|d:充盈: 获得 {Mana}和 {Value1} 点|暂得火力||。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterMod",
+        "Move",
+        3
+      ],
+      "sourceLocale": "en",
+      "source": "Attack d",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃d",
+        "ko": "공격 d",
+        "zh-Hans": "攻击d"
+      },
+      "authorText": {
+        "ja": "Attack d",
+        "ko": "Attack d",
+        "zh-Hans": "Attack d"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterScarletDevilSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains a buff, gain {Level} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}获得一个正面效果时，获得 {Level} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}获得一个增益时，获得 {Level} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUltU",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Bloody Laser of Seventeen Articles",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ブラッディ十七条のレーザー"
+      },
+      "authorText": {
+        "ja": "スカーレットシュート"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterVampireClaw",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nIf {Value2} cards have been played this turn, {SelfName} costs {ForceCost} to play.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこのターンにカードを{Value2}枚使用していた場合、{SelfName}のコストは{ForceCost}になる。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n이번 턴에 {Value2}장의 카드를 사용했다면, {SelfName}의 코스트가 {ForceCost}가 됩니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこのターンにカードを{Value2}枚プレイしていた場合、{SelfName}のコストは{PlayerName}のターン終了時まで{ForceCost}になる。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n이번 턴에 {Value2}장의 카드를 사용했다면, {SelfName}의 비용이 {ForceCost}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterYoungDemonLord",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf {Value1} cards have been played this turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこのターンにカードを{Value1}枚使用していた場合、{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこのターンにカードを{Value1}枚プレイしていた場合、{Mana}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterClownishCalendulaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is played, take {Level} damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが使用されるたび、{Level}ダメージを受ける。"
+      },
+      "authorText": {
+        "ja": "カードがプレイされるたび、{OwnerName}は{Level}ダメージを受ける。"
+      }
+    }
+  ]
+}

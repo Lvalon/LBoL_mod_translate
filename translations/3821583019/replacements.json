@@ -1,0 +1,1448 @@
+{
+  "schema": 1,
+  "workshopId": "3821583019",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "AlexstraszaLife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore life to half of {PlayerName}'s maximum life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将{PlayerName}的生命恢复至最大生命值的一半。"
+      },
+      "authorText": {
+        "zh-Hans": "恢复{PlayerName}生命至最大生命值的一半。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:Decision_001"
+      ],
+      "sourceLocale": "en",
+      "source": "You pick a card from the pack.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你从卡包中挑选了一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "你从卡包中挑选了一张牌加入的你的套牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BeckonerofEvil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Give |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "使|克苏恩|的攻击次数增加 {Value1} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "使|克苏恩|攻击次数增加 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YseraNightmare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower| and |Temporary Spirit|.\nGain {Mana}.\nAt the start of {PlayerName}'s next turn, lose {Value2} life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 点|暂得火力|和|暂得灵力|。\n获得{Mana}。\n{PlayerName}的下个回合开始时，失去 {Value2} 点生命。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 点|暂得火力|和|暂得灵力|。\n获得{Mana}。\n下回合开始时，失去 {Value2} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Doomcaller",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Give |C'Thun| {Value1} more attack times.\nIf |C'Thun| has |Exiled|, return it to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "使|克苏恩|的攻击次数增加 {Value1} 次。\n如果|克苏恩|已被|放逐|，将其移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "使|克苏恩|攻击次数增加 {Value1}。\n如果|克苏恩|在|放逐|区，将其移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YseraSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, |Dream| {Level}.\nWhenever {PlayerName} |Dreams|, put {Level} |g:Ysera's Dreamcard| to the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，|入梦| {Level} 。\n每次|入梦|时，将 {Level} 张|g:伊瑟拉的梦境牌|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，|入梦| {Level}。\n每次|入梦|时，将 {Level} 张|g:伊瑟拉的梦境牌|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CthunSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|C'Thun| attack {Level} more times.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|克苏恩|额外攻击 {Level} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "|克苏恩|的攻击次数增加 {Level}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Baku",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: If your deck contains only odd-Cost cards, |Exile| {SelfName}, |Upgrade| all cards until the end of combat.\nRemove {Value1} even-Cost cards from the library.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|战斗开始时|：如果你的牌库中只有费用为奇数的牌，|放逐|{SelfName}，并|升级|所有牌，直到本场战斗结束。\n从牌库中移除 {Value1} 张费用为偶数的牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|战斗开始时|：如果你的牌库里只有法力值消耗为奇数的牌，放逐{SelfName}，|升级|所有牌，直到本场战斗结束。\n从牌库中移除 {Value1} 张法力值消耗为偶数的牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Cthun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} times.\nAdd |C'Thun|'s servants to pool.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。\n将|克苏恩|的随从加入牌池。"
+      },
+      "authorText": {
+        "zh-Hans": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。\n|克苏恩|的随从会加入牌池。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nozdormu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Grant all cards in the hand, draw pile, and discard pile |cost| {Mana}.\n{PlayerName} only have 15 seconds to take turn.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将手牌、抽牌堆和弃牌堆中的所有牌|重塑|为{Mana}。\n{PlayerName}的回合只有 15 秒。"
+      },
+      "authorText": {
+        "zh-Hans": "将手牌、抽牌堆和弃牌堆中所有牌|重塑|为{Mana}。\n{PlayerName}的回合只有 {Value1} 秒。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Yshaarj",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, choose {Value1} card from the draw pile and put it into the hand. |Ratain| it this turn, |Cost|{Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，选择抽牌堆中的 {Value1} 张牌移入手牌。本回合|保留|它，并|重塑|为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，从抽牌堆选择 {Value1} 张牌移入手牌，|保留|它一回合，|重塑|为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BrannBronzebeard",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Get another starting Exhibit. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendU}获得另一个初始展品。|一次性|"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendU} 获得另一个初始光耀展品。|一次性|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeklor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nIf |C'Thun| has at least {Value2} attack times, add |Twin Emperor Vek'nilash| to hand. This effect only trigger once each battle.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n如果|克苏恩|的攻击次数至少为 {Value2} 次，将|维克尼拉斯大帝|加入手牌。该效果每场战斗只会触发一次。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌。\n如果|克苏恩|攻击次数至少有 {Value2} 次，将|维克尼拉斯大帝|加入手中。这个效果每场战斗仅触发一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Malygos",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Put {Value1} random skill cards from the draw pile to the hand. Grant them |Echo| and |Temporarily costs| {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将抽牌堆中随机 {Value1} 张技能牌移入手牌，使它们获得|回响|，并|暂塑|为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "将抽牌堆中的随机 {Value1} 张技能牌移入手中，赋予它们|回响|，|暂塑|为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwilightGeomancer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Give |C'Thun| {Value1} more attack times.\nGive |C'Thun| |Retain|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "使|克苏恩|的攻击次数增加 {Value1} 次。\n使|克苏恩|获得|保留|。"
+      },
+      "authorText": {
+        "zh-Hans": "使|克苏恩|攻击次数增加 {Value1}。\n赋予|克苏恩||保留|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Octosari",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nFor each undrawn card, lose {Value2} life, deal {Damage} to each enemy.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n每有一张未能抽到的牌，失去 {Value2} 点生命，并对所有敌人造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌。\n每有一张未能抽取的牌，失去 {Value2} 点生命，对所有敌人造成 {Damage} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkeyExhibit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is added to the library, |Upgrade| it.\nWhenever the Player adds a card during combat, |Upgrade| it.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当有牌加入牌库时，将其|升级|。\n每当玩家在战斗中加入一张牌时，将其|升级|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当一张牌被加入牌库时，将其升级。\n所有在战斗中临时获得的卡牌都会升级。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BrannBronzebeard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Gain {Block} Block.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendP}获得 {Block} 点格挡。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendP} 获得 {Value1} 点格挡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "RenoJackson",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Draw {Value1} card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendP}抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendP} 抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YoggSaron",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Play a random skill card as |Follow-Up| for each skill card you've played this battle.(Total {Count} cards)",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，你每打出过一张技能牌，就随机将一张技能牌作为|追击|打出。（总计 {Count} 张）"
+      },
+      "authorText": {
+        "zh-Hans": "在本场战斗中，你每打出过一张技能牌，便随机追加打出一张技能牌。（总计 {Count} 张）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "SirFinley",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Gain {Value2} <sprite=\"Point\" name=\"Power\">.\n{PlayerName}'s Spell Card will have both Spell Card effect. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendU}获得 {Value2} <sprite=\"Point\" name=\"Power\">。\n{PlayerName}的符卡将同时具有两种符卡的效果。|一次性|"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendU} 获得 {Value2} <sprite=\"Point\" name=\"Power\">。\n{PlayerName}的符卡将具有两种符卡的效果。|一次性|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "NozdormuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} only have 15 seconds to take turn.\n{Count} seconds Left!",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合只有 15 秒。\n还剩 {Count} 秒！"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合只有 {Level} 秒。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:opt_rest"
+      ],
+      "sourceLocale": "en",
+      "source": "[Take a seat] Restore {0} life.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "【休憩】恢复 {0} 点生命。"
+      },
+      "authorText": {
+        "zh-Hans": "【休憩】 恢复 {0} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EliseStarseeker",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Gain{Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendP}获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendP} 获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Alexstrasza",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore life to half of {PlayerName}'s maximum life, or set enemy's life to half of its maximum life.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将{PlayerName}的生命恢复至最大生命值的一半，或将敌人的生命值设定为其最大生命值的一半。"
+      },
+      "authorText": {
+        "zh-Hans": "恢复{PlayerName}生命至最大生命值的一半，或将敌人的生命值设定为其最大生命值的一半。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:opt_pay"
+      ],
+      "sourceLocale": "en",
+      "source": "[Open card pack] Pay {0} <sprite=\"Point\" name=\"Gold\">. Select one of cards to get.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "【开包】支付 {0} 点<sprite=\"Point\" name=\"Gold\">，从卡包中选择一张牌获得。"
+      },
+      "authorText": {
+        "zh-Hans": "【开包】 支付 {0} 点<sprite=\"Point\" name=\"Gold\">, 从一包卡包中选择并获得一张卡牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "YoggSaron",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Play a random skill card as |Follow-Up| for each different skill card you've played this battle.(Total {Count} cards)",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，你每打出过一种不同的技能牌，就随机将一张技能牌作为|追击|打出。（总计 {Count} 张）"
+      },
+      "authorText": {
+        "zh-Hans": "在本场战斗中，你每打出过一张不同的技能牌，便随机追加打出一张技能牌。（总计 {Count} 张）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "YshaarjSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, put random {Level} card from the draw pile into the hand. |Ratain| it this turn, |Cost|{Mana}.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，随机将抽牌堆中的 {Level} 张牌移入手牌。本回合|保留|它，并|重塑|为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，从抽牌堆将 {Level} 张随机的牌移入手牌，|保留|它一回合，|重塑|为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "LanternOfPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower| and |Spirit|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 点|火力|和|灵力|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 点|火力|和|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "BladeofCthun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage, With each |C'Thun|'s attack time, increase damage by {Value1}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，|克苏恩|的攻击次数每有一次，伤害提高 {Value1} 点。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，|克苏恩|的攻击次数每有一次，伤害提高 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nzoth",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Return any cards from |Exile| to the hand, gain |Shield| equal to twice the sum of the total costs of cards returned.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从|放逐|区中选择任意张牌移回手中，获得等同于这些牌费用总和两倍的|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "从|放逐|区选择任意张牌移回手中，获得等同于它们基础费用之和的两倍的|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:card_pack_Classic"
+      ],
+      "sourceLocale": "en",
+      "source": "Classic",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "经典"
+      },
+      "authorText": {
+        "zh-Hans": "怀旧"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GoldenMonkeyMap",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shuffle {Value1} Golden Monkey to discard pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将 {Value1} 张黄金猿洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "将 {Value1} 张黄金猿洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "FirstCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On| , |Vulnerable| , |Weak| , |Temp Firepower Down| , |Law of Mortality| to the enemy.\nIf the target is |Flawless|, double the effect.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对敌人施加 {Value1} 层|锁定|、|易伤|、|虚弱|、|暂失火力|、|生者必灭|。\n如果目标具有|天衣无缝|，效果翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "施加 {Value1} 层 |锁定|、|易伤|、|虚弱|、|暂失火力|、|生者必灭|。\n如果目标具有 |天衣无缝|，效果翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DeathWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Exile| all other cards in the hand, deal that damage one additional time for each card |Exiled|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|放逐|手牌中所有其他牌，每有一张牌被|放逐|，额外造成一次该伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|放逐|所有其他手牌，每|放逐|一张牌，额外造成一次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:opt_nomoney"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invalid] Insufficient <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "【无效】<sprite=\"Point\" name=\"Gold\">不足"
+      },
+      "authorText": {
+        "zh-Hans": "【无效】 <sprite=\"Point\" name=\"Gold\">不足"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:card_pack_tLoE"
+      ],
+      "sourceLocale": "en",
+      "source": "The League of Explorers",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "探险者协会"
+      },
+      "authorText": {
+        "zh-Hans": "探险家协会"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "CrookandFlail",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName}'s Spell Card will have both Spell Card effect.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的符卡将同时具有两种符卡的效果。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的符卡将具有两种符卡的效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "KlaxxiAmberWeaver",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIf |C'Thun| has at least {Value2} attack times, gain  {Value1} life. This effect only trigger once each battle.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果|克苏恩|的攻击次数至少为 {Value2} 次，恢复 {Value1} 点生命。该效果每场战斗只会触发一次。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果你的|克苏恩|攻击次数至少有 {Value2} 次，恢复 {Value1} 点生命。这个效果每场战斗仅触发一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EliseStarseeker",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} Shuffle {Value1} 'Map to the Golden Monkey' to discard pile. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendU}将 {Value1} 张黄金猿藏宝图洗入弃牌堆。|一次性|"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendU} 将 {Value1} 张黄金猿藏宝图洗入弃牌堆。|一次性|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GreatZephrys",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If your library has no duplicates, wish for the |p:perfect| card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果牌库中没有重复的牌，则可以许愿获得一张|p:完美|的牌。"
+      },
+      "authorText": {
+        "zh-Hans": "如果你的牌库里没有相同的牌，则可以许愿获得一张|p:完美|的卡牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "MirrorOfDoom",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add |p:completely random| card to your hand until it's full. They |temporarily costs|{Mana},and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将|p:完全随机|的牌加入手牌，直到手牌已满。它们|暂塑|为{Mana}，并具有|放逐|和|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "用|p:完全随机|的卡牌加入手中，直到手牌上限。它们|暂塑|为{Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwilightElder",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, give |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，使|克苏恩|的攻击次数增加 {Value1} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，使|克苏恩|攻击次数增加 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "SirFinley",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Random |Upgrade| {Value1} card in hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendP}随机|升级| {Value1} 张手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendP} 随机升级 {Value1} 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Nzoth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return any cards from |Exile| to the hand, gain |Block| equal to twice the sum of the total costs of cards returned.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从|放逐|区中选择任意张牌移回手中，获得等同于这些牌费用总和两倍的|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "从|放逐|区选择任意张牌移回手中，获得等同于它们基础费用之和的两倍的|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TimepieceOfHorror",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Yshaarj",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, put random {Value1} card from the draw pile into the hand. |Ratain| it this turn, |Cost|{Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，随机将抽牌堆中的 {Value1} 张牌移入手牌。本回合|保留|它，并|重塑|为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，从抽牌堆将 {Value1} 张随机的牌移入手牌，|保留|它一回合，|重塑|为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DiscipleofCthun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGive |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n使|克苏恩|的攻击次数增加 {Value1} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n使|克苏恩|攻击次数增加 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CrazedWorshipperSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "In this turn, when {PlayerName} damaged, give |C'Thun| {Level} more attack times.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合中，每当{PlayerName}受到伤害，使|克苏恩|的攻击次数增加 {Level} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "本回合内，{PlayerName}每受到一次攻击，使|克苏恩|攻击次数增加 {Level}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EmeraldDrake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "随机对敌人造成 {Damage} 点伤害 {Value1} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "KlaxxiAmberWeaver",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|d:If C'Thun has at least {Value2} attack times, gain  {Value1} life. (Has triggered)|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|d:如果克苏恩的攻击次数至少为 {Value2} 次，恢复 {Value1} 点生命。（已触发）|"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|d:如果你的克苏恩攻击次数至少有 {Value2} 次，恢复 {Value1} 点生命。（已触发）|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Dream",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} |Dream Cards| from the discard pile and return them to the hand. Grant them |Retain|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从弃牌堆中选择至多 {Value1} 张|梦境牌|移回手中，赋予它们|保留|。"
+      },
+      "authorText": {
+        "zh-Hans": "从弃牌堆的|梦境牌|中选择至多 {Value1} 张移回手中，赋予|保留|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GennGreymane",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: If your deck contains only even-Cost cards, |Exile| {SelfName}, all cards |cost| {Value2} random mana less until the end of combat.\nRemove {Value1} odd-Cost cards from the library.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|战斗开始时|：如果你的牌库中只有费用为偶数的牌，|放逐|{SelfName}，所有牌|重塑|，费用降低 {Value2} 点随机法力，直到本场战斗结束。\n从牌库中移除 {Value1} 张费用为奇数的牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|战斗开始时|：如果你的牌库里只有法力值消耗为偶数的牌，放逐{SelfName}，所有牌|降低| {Value2} 点随机的费用，直到本场战斗结束。\n从牌库中移除 {Value1} 张法力值消耗为奇数的牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Raffam",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} |Discover| {Value2} powerful Artifact, and add it to {PlayerName}'s library. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendU}|发现| {Value2} 张强大的神器牌，并将其加入{PlayerName}的牌库。|一次性|"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendU} |发现| {Value2} 张强大的神器牌，并将其加入{PlayerName}的牌库。|一次性|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "Raffam",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP} Apply {Value1} |Vulnerable| or |Weak| to all enemies.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendP}对所有敌人施加 {Value1} 层|易伤|或|虚弱|。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendP} 对所有敌人随机施加 {Value1} 层|易伤|或|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "LaughingSister",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Ward|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 层|庇护|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 层|庇护|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "CrazedWorshipper",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIn this turn, when {PlayerName} damaged, give |C'Thun| {Value1} more attack times.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合中，每当{PlayerName}受到伤害，使|克苏恩|的攻击次数增加 {Value1} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合内，{PlayerName}每受到一次攻击，使|克苏恩|攻击次数增加 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hearthstone",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "HearthStoneEn.yaml",
+        "HearthStoneZhHans.yaml"
+      ],
+      "path": [
+        "line:Decision_002"
+      ],
+      "sourceLocale": "en",
+      "source": "You have a sound sleep near the hearth.",
+      "sourceResource": "HearthStoneEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你在火炉旁睡得很香。"
+      },
+      "authorText": {
+        "zh-Hans": "你在火炉旁睡着了。（获得炉石未实装）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GreatZephrys",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "If your library has no duplicates, wish for the |p:perfect| card and upgrade it.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果牌库中没有重复的牌，则可以许愿获得一张|p:完美|的牌，并将其升级。"
+      },
+      "authorText": {
+        "zh-Hans": "如果你的牌库里没有相同的牌，则可以许愿获得一张|p:完美|的卡牌，并将其升级。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "HearthStoneJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick a card from random Hearth Stone card pack.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从随机的炉石卡包中选择一张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "游戏开始时，从随机的炉石卡包中选择一张加入牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "CthunCallSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {PlayerName}'s turn, give |C'Thun| {Level} more attack times.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，使|克苏恩|的攻击次数增加 {Level} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合结束时，使|克苏恩|的攻击次数增加 {Level}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "RenoJackson",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} If your draw pile, hand and discard pile has no duplicates, fully heal player. |Vanish|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendU}如果抽牌堆、手牌和弃牌堆中没有重复的牌，恢复全部生命。|一次性|"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendU} 如果{PlayerName}的抽牌堆、手牌和弃牌堆中没有相同的卡牌，恢复所有生命。|一次性|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SideloaderTemplate1",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "TwinEmperorVeklor",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\n|d:If C'Thun has at least {Value2} attack times, add Twin Emperor Vek'nilash to hand. (Has triggered)|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌。\n|d:如果克苏恩的攻击次数至少为 {Value2} 次，将维克尼拉斯大帝加入手牌。（已触发）|"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌。\n|d:如果克苏恩攻击次数至少有 {Value2} 次，将维克尼拉斯大帝加入手中。（已触发）|"
+      }
+    }
+  ]
+}

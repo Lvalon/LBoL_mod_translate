@@ -1,0 +1,1108 @@
+{
+  "schema": 1,
+  "workshopId": "3616749071",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "BinaryJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Binary",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "兩者擇一",
+        "ja": "二者択一",
+        "ko": "양자택일",
+        "es": "Elección binaria",
+        "fr": "Choix binaire",
+        "de": "Entweder oder",
+        "uk": "Вибір із двох",
+        "ru": "Выбор из двух",
+        "hu": "Választás kettőből",
+        "pl": "Wybór z dwóch",
+        "vi": "Một trong hai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "BinaryJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Card rewards contain only 2 cards.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "卡牌獎勵只有2張牌。",
+        "ja": "カード報酬の候補が2枚になる。",
+        "ko": "카드 보상으로 제시되는 카드가 2장뿐입니다.",
+        "es": "Las recompensas de cartas solo ofrecen 2 cartas.",
+        "fr": "Les récompenses de cartes ne proposent que 2 cartes.",
+        "de": "Kartenbelohnungen bieten nur 2 Karten zur Auswahl.",
+        "uk": "Нагорода у вигляді карт пропонує на вибір лише 2 карти.",
+        "ru": "В карточных наградах на выбор предлагаются только 2 карты.",
+        "hu": "A kártyajutalom csak 2 kártyát kínál.",
+        "pl": "W nagrodach karcianych do wyboru są tylko 2 karty.",
+        "vi": "Phần thưởng bài chỉ có 2 lá để chọn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "CertainFutureJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Certain Future",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "前路已定",
+        "ja": "決められた未来",
+        "ko": "정해진 미래",
+        "es": "Futuro decidido",
+        "fr": "Avenir tout tracé",
+        "de": "Vorbestimmte Zukunft",
+        "uk": "Визначене майбутнє",
+        "ru": "Предрешённое будущее",
+        "hu": "Előre eldöntött jövő",
+        "pl": "Przesądzona przyszłość",
+        "vi": "Tương lai định sẵn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "CertainFutureJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The map contain only one path.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "地圖上只有一條道路。",
+        "ja": "マップのルートが1本だけになる。",
+        "ko": "지도에 경로가 하나만 존재합니다.",
+        "es": "En el mapa solo hay un camino.",
+        "fr": "Le plan ne comporte qu'un seul itinéraire.",
+        "de": "Auf der Landkarte gibt es nur einen Weg.",
+        "uk": "На мапі є лише один шлях.",
+        "ru": "На карте только один путь.",
+        "hu": "A térképen csak egy útvonal van.",
+        "pl": "Na mapie jest tylko jedna ścieżka.",
+        "vi": "Trên bản đồ chỉ có một đường đi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ChimeraJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Chimera",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "奇美拉",
+        "ja": "キメラ",
+        "ko": "키메라",
+        "es": "Quimera",
+        "fr": "Chimère",
+        "de": "Chimäre",
+        "uk": "Химера",
+        "ru": "Химера",
+        "hu": "Kiméra",
+        "pl": "Chimera",
+        "vi": "Quái thú Chimera"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ChimeraJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Your starting deck is a fusion of 4 characters.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "你的初始牌組是所有角色的混合。",
+        "ja": "初期デッキは全キャラクターのカードを混ぜたものになる。",
+        "ko": "모든 캐릭터의 카드가 섞인 덱으로 시작합니다.",
+        "es": "Tu biblioteca inicial combina cartas de todos los personajes.",
+        "fr": "Votre bibliothèque de départ mélange des cartes de tous les personnages.",
+        "de": "Deine Startbibliothek enthält eine Mischung aus Karten aller Charaktere.",
+        "uk": "Ваша початкова бібліотека містить суміш карт усіх персонажів.",
+        "ru": "Ваша стартовая колода состоит из смеси карт всех персонажей.",
+        "hu": "A kezdő könyvtáradban az összes karakter lapjai keverednek.",
+        "pl": "Twoja początkowa biblioteka zawiera mieszankę kart wszystkich postaci.",
+        "vi": "Bộ bài khởi đầu kết hợp các lá bài của mọi nhân vật."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ColossusJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Colossus",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "巨大化",
+        "ja": "巨大化",
+        "ko": "거대화",
+        "es": "Coloso",
+        "fr": "Colosse",
+        "de": "Koloss",
+        "uk": "Колос",
+        "ru": "Колосс",
+        "hu": "Kolosszus",
+        "pl": "Kolos",
+        "vi": "Khổng lồ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ColossusJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies now have more HP.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "敵人現在擁有更多生命值。",
+        "ja": "敵のライフが増える。",
+        "ko": "적의 체력이 증가합니다.",
+        "es": "Los enemigos tienen más vida.",
+        "fr": "Les ennemis ont plus de PV.",
+        "de": "Feinde haben mehr Leben.",
+        "uk": "Вороги мають більше здоров’я.",
+        "ru": "У врагов больше здоровья.",
+        "hu": "Az ellenségeknek több életerejük van.",
+        "pl": "Wrogowie mają więcej życia.",
+        "vi": "Kẻ địch có nhiều HP hơn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ControlledChaosJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Controlled Chaos",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "亂中有序",
+        "ja": "制御された混沌",
+        "ko": "통제된 혼돈",
+        "es": "Caos controlado",
+        "fr": "Chaos maîtrisé",
+        "de": "Kontrolliertes Chaos",
+        "uk": "Керований хаос",
+        "ru": "Управляемый хаос",
+        "hu": "Irányított káosz",
+        "pl": "Kontrolowany chaos",
+        "vi": "Hỗn loạn có kiểm soát"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ControlledChaosJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start with A Brief History of Time. At the start of your turn, add 10 random cards to the bottom of your draw pile.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "初始擁有時間簡史。在你的回合開始時，加入10張隨機牌至抽牌堆底部。",
+        "ja": "展示品「「時間略史」」を所持してゲームを開始する。自分のターン開始時、ランダムなカード10枚を山札の底に加える。",
+        "ko": "전시품 “시간의 역사”를 갖고 시작합니다. 내 턴 시작 시 무작위 카드 10장을 뽑을 카드 더미의 맨 밑에 추가합니다.",
+        "es": "Empiezas con la exhibición «Una breve historia del tiempo». Al comienzo de tu turno, añade 10 cartas al azar al fondo de la pila de robo.",
+        "fr": "Vous commencez avec la merveille « Brève Histoire du Temps ». Au début de votre tour, ajoutez 10 cartes aléatoires en bas de votre pioche.",
+        "de": "Du beginnst mit dem Ausstellungsstück „Eine kurze Geschichte der Zeit“. Lege zu Beginn deines Zuges 10 zufällige Karten unten in deinen Ziehstapel.",
+        "uk": "Ви починаєте гру з експонатом «Коротка Історія Часу». На початку свого ходу покладіть 10 випадкових карт на низ стосу добору.",
+        "ru": "Вы начинаете игру с экспонатом «Краткая история мира». В начале вашего хода положите 10 случайных карт на дно стопки добора.",
+        "hu": "A „Az Idő Rövid Történelme” nevű kiállítási tárggyal kezdesz. A fordulód elején tegyél 10 véletlenszerű kártyát a húzó halom aljára.",
+        "pl": "Zaczynasz z eksponatem „Historia Czasu w Skrócie”. Na początku swojej tury umieść 10 losowych kart na spodzie stosu doboru.",
+        "vi": "Bắt đầu với Chứng Vật “Lược sử thời gian”. Vào đầu lượt của bạn, thêm 10 lá bài ngẫu nhiên vào đáy Chồng Bài Bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "CursedRunJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cursed Run",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "詛咒局",
+        "ja": "呪われた旅路",
+        "ko": "저주받은 여정",
+        "es": "Partida maldita",
+        "fr": "Partie maudite",
+        "de": "Verfluchter Durchlauf",
+        "uk": "Проклята мандрівка",
+        "ru": "Проклятый поход",
+        "hu": "Átkozott futam",
+        "pl": "Przeklęta wyprawa",
+        "vi": "Chuyến đi bị nguyền rủa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "CursedRunJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you defeat a Boss or pick an exhibit from Supply event, obtain a Misfortune.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "每打敗一個Boss或在補給事件中獲取一個展品都會獲得一張厄運。",
+        "ja": "ボスを倒すか、補給で展示品を入手するたびに、厄災カードを1枚得る。",
+        "ko": "보스를 쓰러뜨리거나 보급에서 전시품을 얻을 때마다 액운 카드 1장을 얻습니다.",
+        "es": "Cada vez que derrotes a un jefe o elijas una exhibición en el Suministro de Reisen, obtienes una carta de Desgracia.",
+        "fr": "Chaque fois que vous battez un boss ou choisissez une merveille lors du Soutien de Reisen, vous obtenez une carte Malheur.",
+        "de": "Immer wenn du einen Boss besiegst oder bei Reisens Nachschub ein Ausstellungsstück auswählst, erhältst du eine Unglückskarte.",
+        "uk": "Щоразу, коли ви перемагаєте боса або обираєте експонат під час Доставки Рейсен, отримуєте карту Лиха.",
+        "ru": "Каждый раз, когда вы побеждаете босса или выбираете экспонат в событии «Снабжение Рэйсэн», вы получаете карту Несчастья.",
+        "hu": "Valahányszor legyőzöl egy főellenséget vagy kiállítási tárgyat választasz Reisen segélyénél, kapsz egy Szerencsétlenség-kártyát.",
+        "pl": "Za każdym razem, gdy pokonasz bossa lub wybierzesz eksponat z Dostawy Reisen, otrzymasz kartę Nieszczęścia.",
+        "vi": "Mỗi khi hạ một Trùm hoặc chọn một Chứng Vật từ Tiếp viện của Reisen, nhận 1 lá Vận Rủi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "DeadlyEventsJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Deadly Events",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "致命事件",
+        "ja": "危険なイベント",
+        "ko": "치명적인 사건",
+        "es": "Eventos mortales",
+        "fr": "Événements mortels",
+        "de": "Tödliche Ereignisse",
+        "uk": "Смертельні події",
+        "ru": "Смертельные события",
+        "hu": "Halálos események",
+        "pl": "Zabójcze wydarzenia",
+        "vi": "Sự kiện chết chóc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "DeadlyEventsJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adventure rooms can contain Enemies and Elites.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "事件房間可能會出現敵人和精英。",
+        "ja": "イベントのマスに通常の敵やエリートが出現することがある。",
+        "ko": "사건 칸에 일반 적이나 정예 적이 등장할 수 있습니다.",
+        "es": "En las casillas de evento pueden aparecer enemigos normales o de élite.",
+        "fr": "Les cases Événement peuvent abriter des ennemis ordinaires ou des élites.",
+        "de": "Auf Event-Feldern können normale Feinde und Elitegegner auftauchen.",
+        "uk": "У клітинках подій можуть з’явитися звичайні та елітні вороги.",
+        "ru": "На клетках событий могут встретиться обычные и элитные враги.",
+        "hu": "Az eseménymezőkön közönséges vagy elit ellenségek is felbukkanhatnak.",
+        "pl": "Na polach wydarzeń mogą pojawić się zwykli lub elitarni wrogowie.",
+        "vi": "Các ô Sự kiện có thể xuất hiện địch thường hoặc địch tinh nhuệ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "DoubleBossJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Double Boss",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "雙重Boss",
+        "ja": "ダブルボス",
+        "ko": "이중 보스",
+        "es": "Doble jefe",
+        "fr": "Double boss",
+        "de": "Doppelboss",
+        "uk": "Подвійний бос",
+        "ru": "Двойной босс",
+        "hu": "Kettős főellenség",
+        "pl": "Podwójny boss",
+        "vi": "Hai Trùm liên tiếp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "DoubleBossJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Fight 2 bosses at the end of Act 3.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "第三幕終點需要連續與兩個不同的Boss戰鬥。",
+        "ja": "第3章の最後に、異なるボス2体と連続で戦う。",
+        "ko": "3장 끝에서 서로 다른 보스 둘과 연달아 싸웁니다.",
+        "es": "Al final del acto 3, te enfrentas a 2 jefes distintos seguidos.",
+        "fr": "À la fin de l'acte 3, affrontez 2 boss différents à la suite.",
+        "de": "Am Ende von Akt 3 kämpfst du nacheinander gegen 2 verschiedene Bosse.",
+        "uk": "Наприкінці третього акту ви б’єтеся з 2 різними босами поспіль.",
+        "ru": "В конце 3-го акта сразитесь с 2 разными боссами подряд.",
+        "hu": "A 3. Szín végén egymás után 2 különböző főellenséggel harcolsz.",
+        "pl": "Na końcu trzeciego aktu walczysz kolejno z 2 różnymi bossami.",
+        "vi": "Cuối Chương 3, chiến đấu liên tiếp với 2 Trùm khác nhau."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "FlightJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Flight",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "飛行",
+        "ja": "飛行",
+        "ko": "비행",
+        "es": "Vuelo",
+        "fr": "Envol",
+        "de": "Flug",
+        "uk": "Політ",
+        "ru": "Полёт",
+        "hu": "Repülés",
+        "pl": "Lot",
+        "vi": "Bay lượn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "FlightJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "You may ignore paths when choosing the next room to travel to.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "在選擇每一層房間時可以無視路線。",
+        "ja": "次に進むマスを選ぶとき、ルートを無視できる。",
+        "ko": "다음 칸을 고를 때 경로를 무시할 수 있습니다.",
+        "es": "Puedes ignorar los caminos al elegir la siguiente casilla.",
+        "fr": "Vous pouvez ignorer les chemins lorsque vous choisissez votre prochaine case.",
+        "de": "Bei der Wahl des nächsten Felds kannst du die Wege ignorieren.",
+        "uk": "Ви можете ігнорувати шляхи, обираючи наступну клітинку.",
+        "ru": "При выборе следующей клетки можно игнорировать пути.",
+        "hu": "A következő mező kiválasztásakor figyelmen kívül hagyhatod az útvonalakat.",
+        "pl": "Wybierając następne pole, możesz zignorować ścieżki.",
+        "vi": "Khi chọn ô tiếp theo, bạn có thể bỏ qua đường nối giữa các ô."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "HeirloomJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Heirloom",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "傳家寶",
+        "ja": "家宝",
+        "ko": "가보",
+        "es": "Reliquia familiar",
+        "fr": "Héritage familial",
+        "de": "Erbstück",
+        "uk": "Родинна реліквія",
+        "ru": "Семейная реликвия",
+        "hu": "Családi ereklye",
+        "pl": "Rodzinna pamiątka",
+        "vi": "Báu vật gia truyền"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "HeirloomJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start with 1 Rare exhibit.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "開始時獲得一件隨機稀有展品。",
+        "ja": "ランダムなレアの展示品を1個所持してゲームを開始する。",
+        "ko": "무작위 희귀 등급 전시품 1개를 갖고 시작합니다.",
+        "es": "Empiezas con 1 exhibición rara al azar.",
+        "fr": "Vous commencez avec 1 merveille rare choisie au hasard.",
+        "de": "Du beginnst mit 1 zufälligen seltenen Ausstellungsstück.",
+        "uk": "Ви починаєте гру з 1 випадковим рідкісним експонатом.",
+        "ru": "Вы начинаете игру с 1 случайным редким экспонатом.",
+        "hu": "1 véletlenszerű ritka kiállítási tárggyal kezdesz.",
+        "pl": "Zaczynasz z 1 losowym rzadkim eksponatem.",
+        "vi": "Bắt đầu với 1 Chứng Vật Hiếm ngẫu nhiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "LethalityJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lethality",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "死鬥",
+        "ja": "死闘",
+        "ko": "사투",
+        "es": "Letalidad",
+        "fr": "Létalité",
+        "de": "Tödlichkeit",
+        "uk": "Смертоносність",
+        "ru": "Смертоносность",
+        "hu": "Életre-halálra",
+        "pl": "Śmiertelna walka",
+        "vi": "Tử chiến"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "LethalityJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All enemies start each combat with +3 Firepower.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "所有敵人在戰鬥開始時獲得+3火力。",
+        "ja": "戦闘開始時、すべての敵が火力を3得る。",
+        "ko": "전투 시작 시 모든 적이 화력을 3 얻습니다.",
+        "es": "Al comienzo de cada combate, todos los enemigos ganan 3 de Poder.",
+        "fr": "Au début de chaque combat, tous les ennemis gagnent 3 points de Puissance.",
+        "de": "Zu Beginn jedes Kampfes erhalten alle Feinde 3 Feuerkraft.",
+        "uk": "На початку кожної битви всі вороги отримують 3 Сили.",
+        "ru": "В начале каждой битвы все враги получают 3 ед. Огневой мощи.",
+        "hu": "Minden csata elején az összes ellenség 3 Tűzerőt kap.",
+        "pl": "Na początku każdej walki wszyscy wrogowie zyskują 3 pkt. Mocy.",
+        "vi": "Khi bắt đầu mỗi trận đấu, mọi kẻ địch nhận 3 Hỏa Lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "MidasJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Midas",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "點金手",
+        "ja": "ミダス",
+        "ko": "미다스",
+        "es": "Midas",
+        "fr": "Midas",
+        "de": "Midas",
+        "uk": "Мідас",
+        "ru": "Мидас",
+        "hu": "Midász",
+        "pl": "Midas",
+        "vi": "Vua Midas"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "MidasJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "You cannot upgrade cards at Gaps.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "你不能在隙間升級卡牌。",
+        "ja": "スキマでカードをアップグレードできない。",
+        "ko": "스키마에서 카드를 강화할 수 없습니다.",
+        "es": "No puedes mejorar cartas en las brechas.",
+        "fr": "Vous ne pouvez pas améliorer de cartes dans les inter-dimensions.",
+        "de": "In Spalten kannst du keine Karten aufwerten.",
+        "uk": "У лакунах не можна поліпшувати карти.",
+        "ru": "В разрывах нельзя улучшать карты.",
+        "hu": "A Réseknél nem fejleszthetsz kártyákat.",
+        "pl": "Nie możesz ulepszać kart w Wyrwach.",
+        "vi": "Bạn không thể nâng cấp lá bài tại Phòng khe nứt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "MyTrueFormJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "My True Form",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "完美形態",
+        "ja": "真の姿",
+        "ko": "진정한 모습",
+        "es": "Mi verdadera forma",
+        "fr": "Ma véritable forme",
+        "de": "Meine wahre Gestalt",
+        "uk": "Моя справжня подоба",
+        "ru": "Моя истинная форма",
+        "hu": "Igazi alakomban",
+        "pl": "Moja prawdziwa postać",
+        "vi": "Hình dạng thật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "MyTrueFormJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start with a copy of The Immortal Flame, The Falling Moon Rabbit, The Reclusive Sage, Tale of the Bamboo Cutter, True Full Moon, and Filthless World.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "初始擁有不死的烈焰、天降的月兔、賢者的歸隱、竹取的物語、真實的滿月、無穢的世界各一張。",
+        "ja": "「不死の炎」、「兎は地に落ちた」、「賢者の帰依」、「竹取物語」、「真実の満月」、「穢れ無き世界」を1枚ずつ所持してゲームを開始する。",
+        "ko": "다음 카드들을 1장씩 갖고 시작합니다. “불사의 불꽃”, “내려온 달토끼”, “은퇴한 현자”, “타케토리모노가타리”, “진정한 보름달”, “더러움 없는 세계”.",
+        "es": "Empiezas con 1 copia de cada una de estas cartas: «La llama inmortal», «La caída del conejo lunar», «La sabia recluida», «Cuento del cortador de bambú», «Verdadera luna llena» y «Mundo impuro».",
+        "fr": "Vous commencez avec un exemplaire de chacune de ces cartes : « Flamme Immortelle », « Chute du Lapin Lunaire », « Le sage Reclus », « Conte du Coupeur de Bambou », « Vraie Pleine Lune » et « Monde sans Souillure ».",
+        "de": "Du beginnst mit je einem Exemplar dieser Karten: „Die unsterbliche Flamme“, „Der fallende Mondhase“, „Der zurückgezogene Weise“, „Legende des Bambussammler“, „Wahrer Vollmond“ und „Unbefleckte Welt“.",
+        "uk": "Ви починаєте гру з однією копією кожної з цих карт: «Невмируще Полум'я», «Падіння Місячного Кролика», «Відлюдний Мудрець», «Такеторі Моноґатарі», «Справжній Повний Місяць» та «Очищений Світ».",
+        "ru": "Вы начинаете игру с одним экземпляром каждой из этих карт: «Бессмертное пламя», «Падающий лунный кролик», «Отчуждённый мудрец», «Повесть о старике Такэтори», «Истинное полнолуние» и «Мир без скверны».",
+        "hu": "A következő kártyák mindegyikéből 1 példánnyal kezdesz: „Az Örök Láng”, „A Holdnyúl Esése”, „A Bezárkózott Bölcs”, „Bambuszvágó Története”, „Igazi Telihold” és „Tiszta Világ”.",
+        "pl": "Zaczynasz z jednym egzemplarzem każdej z tych kart: „Nieśmiertelny Ogień”, „Spadający Królik Księżyca”, „Pustelniczy Mędrzec”, „Bajka Zbieracza Bambusu”, „Prawdziwa Pełnia Księżyca” i „Nieskazitelny Świat”.",
+        "vi": "Bắt đầu với 1 bản của mỗi lá bài sau: “Ngọn Diễm Hỏa Bất Tử”, “Thỏ Ngọc Rơi Xuống Trần”, “Hiền Giả Quy Ẩn”, “Cổ Tích Về Ông Lão Đốn Tre”, “Trăng Thật Đã Tròn” và “Thế Giới Vô Uế”."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "NightTerrorsJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Night Terrors",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "暗夜驚魂",
+        "ja": "夜驚",
+        "ko": "야경증",
+        "es": "Terrores nocturnos",
+        "fr": "Terreurs nocturnes",
+        "de": "Nachtschreck",
+        "uk": "Нічні жахи",
+        "ru": "Ночные ужасы",
+        "hu": "Éjszakai rémület",
+        "pl": "Lęki nocne",
+        "vi": "Kinh hoàng trong đêm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "NightTerrorsJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Drinking at gaps costs 5 max HP.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "在隙間飲茶會失去5點最大生命值。",
+        "ja": "スキマで一服すると最大ライフを5失う。",
+        "ko": "스키마에서 차를 마시면 최대 체력을 5 잃습니다.",
+        "es": "Beber té en una brecha te cuesta 5 de vida máxima.",
+        "fr": "Boire du thé dans une inter-dimension coûte 5 PV max.",
+        "de": "Wenn du in einer Spalte Tee trinkst, sinkt dein maximales Leben um 5 Punkte.",
+        "uk": "Чаювання в лакуні коштує 5 одиниць максимального здоров’я.",
+        "ru": "Чайная пауза в разрыве стоит 5 ед. максимального здоровья.",
+        "hu": "Ha teát iszol egy Résben, 5 maximális életerőt veszítesz.",
+        "pl": "Wypicie herbaty w Wyrwie kosztuje 5 pkt. maksymalnego życia.",
+        "vi": "Uống Trà tại Phòng khe nứt khiến bạn mất 5 HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "OneHitWonderJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "One Hit Wonder",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "一血傳奇",
+        "ja": "ライフ1の伝説",
+        "ko": "체력 1의 전설",
+        "es": "Al filo de la derrota",
+        "fr": "Un seul PV",
+        "de": "Ein Leben für den Ruhm",
+        "uk": "Одне очко життя",
+        "ru": "На одном здоровье",
+        "hu": "Egy életen múlik",
+        "pl": "O włos od porażki",
+        "vi": "Huyền thoại 1 HP"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "OneHitWonderJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start the game with 1 max HP.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "初始最大生命值為1點。",
+        "ja": "最大ライフ1でゲームを開始する。",
+        "ko": "최대 체력 1로 게임을 시작합니다.",
+        "es": "Empiezas la partida con 1 de vida máxima.",
+        "fr": "Vous commencez la partie avec 1 PV max.",
+        "de": "Dein maximales Leben beträgt zu Beginn des Durchlaufs 1 Punkt.",
+        "uk": "Ви починаєте гру з 1 одиницею максимального здоров’я.",
+        "ru": "Вы начинаете игру с 1 ед. максимального здоровья.",
+        "hu": "A játékot 1 maximális életerővel kezded.",
+        "pl": "Zaczynasz grę z 1 pkt. maksymalnego życia.",
+        "vi": "Bắt đầu trò chơi với 1 HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "RestlessJourneyJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Restless Journey",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "不寧旅途",
+        "ja": "安らぎなき旅",
+        "ko": "쉴 수 없는 여정",
+        "es": "Viaje sin descanso",
+        "fr": "Voyage sans répit",
+        "de": "Rastlose Reise",
+        "uk": "Неспокійна мандрівка",
+        "ru": "Беспокойное путешествие",
+        "hu": "Nyughatatlan utazás",
+        "pl": "Podróż bez wytchnienia",
+        "vi": "Hành trình không ngơi nghỉ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "RestlessJourneyJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The Player no longer heals to full health when entering new acts.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "進入新階段時玩家不會再回復所有的生命值。",
+        "ja": "次の章に進んでもライフが全回復しない。",
+        "ko": "다음 장으로 넘어가도 체력이 전부 회복되지 않습니다.",
+        "es": "Ya no recuperas toda la vida al pasar a un nuevo acto.",
+        "fr": "Vous ne récupérez plus tous vos PV en passant à un nouvel acte.",
+        "de": "Beim Wechsel in einen neuen Akt wird dein Leben nicht mehr vollständig aufgefüllt.",
+        "uk": "З переходом до нового акту ваше здоров’я більше не відновлюється повністю.",
+        "ru": "При переходе в новый акт здоровье больше не восстанавливается полностью.",
+        "hu": "Új Színbe lépve már nem töltődik vissza teljesen az életerőd.",
+        "pl": "Po przejściu do nowego aktu życie nie odnawia się już do pełna.",
+        "vi": "HP không còn được hồi đầy khi sang Chương mới."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "StarterDeckJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Starter Deck",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "初始牌組",
+        "ja": "スターターデッキ",
+        "ko": "시작 덱",
+        "es": "Biblioteca inicial",
+        "fr": "Bibliothèque de départ",
+        "de": "Startbibliothek",
+        "uk": "Початкова бібліотека",
+        "ru": "Стартовая колода",
+        "hu": "Kezdő könyvtár",
+        "pl": "Początkowa biblioteka",
+        "vi": "Bộ bài khởi đầu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "StarterDeckJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies no longer drop cards.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "敵人不再掉落卡牌。",
+        "ja": "敵がカードをドロップしなくなる。",
+        "ko": "적이 더 이상 카드 보상을 떨어뜨리지 않습니다.",
+        "es": "Los enemigos ya no dan cartas como recompensa.",
+        "fr": "Les ennemis ne donnent plus de cartes en récompense.",
+        "de": "Feinde lassen keine Karten mehr als Belohnung fallen.",
+        "uk": "Вороги більше не дають карт як винагороду.",
+        "ru": "Враги больше не дают карт в награду.",
+        "hu": "Az ellenségek után többé nem kapsz kártyajutalmat.",
+        "pl": "Wrogowie nie dają już kart w nagrodę.",
+        "vi": "Kẻ địch không còn rơi bài thưởng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "TerminalJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Terminal",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "身患絕症",
+        "ja": "不治の病",
+        "ko": "불치병",
+        "es": "Enfermedad terminal",
+        "fr": "Maladie incurable",
+        "de": "Unheilbar",
+        "uk": "Невиліковна хвороба",
+        "ru": "Неизлечимая болезнь",
+        "hu": "Gyógyíthatatlan kór",
+        "pl": "Nieuleczalna choroba",
+        "vi": "Bệnh nan y"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "TerminalJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you enter a new room, lose 1 max HP.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "你每進入一個新房間都會失去1點最大生命值。",
+        "ja": "新しいマスに入るたびに、最大ライフを1失う。",
+        "ko": "새로운 칸에 들어갈 때마다 최대 체력을 1 잃습니다.",
+        "es": "Cada vez que entras en una casilla nueva, pierdes 1 de vida máxima.",
+        "fr": "Chaque fois que vous entrez dans une nouvelle case, vous perdez 1 PV max.",
+        "de": "Jedes Mal, wenn du ein neues Feld betrittst, sinkt dein maximales Leben um 1 Punkt.",
+        "uk": "Щоразу, коли ви заходите на нову клітинку, втрачаєте 1 одиницю максимального здоров’я.",
+        "ru": "При входе на каждую новую клетку вы теряете 1 ед. максимального здоровья.",
+        "hu": "Minden új mezőre lépéskor 1 maximális életerőt veszítesz.",
+        "pl": "Po wejściu na każde nowe pole tracisz 1 pkt. maksymalnego życia.",
+        "vi": "Mỗi lần vào một ô mới, mất 1 HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "UncertainFutureJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Uncertain Future",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "不定未來",
+        "ja": "不確かな未来",
+        "ko": "불확실한 미래",
+        "es": "Futuro incierto",
+        "fr": "Avenir incertain",
+        "de": "Ungewisse Zukunft",
+        "uk": "Невизначене майбутнє",
+        "ru": "Неопределённое будущее",
+        "hu": "Bizonytalan jövő",
+        "pl": "Niepewna przyszłość",
+        "vi": "Tương lai bất định"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "UncertainFutureJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The map now only shows ? rooms.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {
+        "zh-Hant": "地圖上只會顯示？房間。",
+        "ja": "マップには「？」のマスしか表示されなくなる。",
+        "ko": "지도에 ? 칸만 표시됩니다.",
+        "es": "El mapa solo muestra casillas con «?».",
+        "fr": "Le plan n'affiche plus que des cases « ? ».",
+        "de": "Die Landkarte zeigt nur noch Felder mit „?“.",
+        "uk": "На мапі видно лише клітинки зі знаком «?».",
+        "ru": "На карте теперь видны только клетки со знаком «?».",
+        "hu": "A térképen már csak ? jellel jelölt mezők látszanak.",
+        "pl": "Mapa pokazuje teraz tylko pola oznaczone znakiem „?”.",
+        "vi": "Trên bản đồ giờ chỉ hiện các ô có dấu «?»."
+      }
+    }
+  ]
+}

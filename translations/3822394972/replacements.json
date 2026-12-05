@@ -1,0 +1,1938 @@
+{
+  "schema": 1,
+  "workshopId": "3822394972",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeProbeBeingAttackedDeployed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} is attacked, draw {Value1} cards and shuffle {Value2} |Zealot Charge| into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{PlayerName}受到攻击时，抽 {Value1} 张牌，并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}遭到攻击时,抽 {Value1} 张牌并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExhibitUnboundFanatic",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of turns 3, 6, and 9, deal {DamageValue} |Accurate| damage to the enemy with the least life.\nExcess damage splashes onto other enemies.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "第 3、6、9 回合开始时，对生命值最低的敌人造成 {DamageValue} 点|精准|伤害。\n溢出的伤害会溅射到其他敌人身上。"
+      },
+      "authorText": {
+        "zh-Hans": "第 3、6、9 回合开始时，对生命值最低的敌人造成 {DamageValue} 点|精准|伤害，\n溢出的伤害将会溅射到其它敌人身上。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShadowFuryDeployed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} |Grazes| an attack, deal {Damage} damage to a random enemy {AttackCount} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{PlayerName}|闪避|攻击时，随机对敌人造成 {Damage} 点伤害 {AttackCount} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}闪避攻击时，随机对敌人造成 {Damage} 点伤害 {AttackCount} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeStalker",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Gain {Block} |Block|.\n|For each <sprite=\"ManaSprite\" name=\"U\"> spent|: this card deals {PreBlueDamageChange} more damage and gains {PreBlueBlockChange} less |Block|.\n|For each <sprite=\"ManaSprite\" name=\"W\"> spent|: this card deals {PreWhiteDamageChange} less damage and gains {PreWhiteBlockChange} more |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Block} 点|格挡|。\n|每支付<sprite=\"ManaSprite\" name=\"U\">|：这张牌造成的伤害增加 {PreBlueDamageChange} 点，获得的|格挡|减少 {PreBlueBlockChange} 点。\n|每支付<sprite=\"ManaSprite\" name=\"W\">|：这张牌造成的伤害减少 {PreWhiteDamageChange} 点，获得的|格挡|增加 {PreWhiteBlockChange} 点。"
+      },
+      "authorText": {
+        "zh-Hans": "造成{Damage}点伤害。获得{Block}点|格挡|。\n|每支付<sprite=\"ManaSprite\" name=\"U\">|:这张牌造成的伤害增加{PreBlueDamageChange}点，格挡减少{PreBlueBlockChange}点。\n|每支付<sprite=\"ManaSprite\" name=\"W\">|:这张牌造成的伤害减少{PreWhiteDamageChange}点，格挡增加{PreWhiteBlockChange}点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeFeedback",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Deploy|: when an enemy applies a positive effect, remove it and make them lose life equal to {Value2} times the total stacks and duration of that effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|部署|：当敌人施加正面效果时，移除该效果，并使其失去生命，数值为该效果层数与持续时间之和的 {Value2} 倍。"
+      },
+      "authorText": {
+        "zh-Hans": "|部署|: 当敌人施加正面效果时,移除效果并使其失去“{Value2}倍施加效果层数和持续时间之和”的生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExhibitGuide",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the first turn, put {Value1} |Zealot Charge| into the discard pile.\nFor every {Value2} |Protoss Warrior| cards you |Exile|, gain {Value3} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "第 1 回合结束时，将 {Value1} 张|狂热者冲锋|置入弃牌堆。\n每|放逐| {Value2} 张|星灵战士|牌，获得 {Value3} <sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "zh-Hans": "|第 1 回合结束时|：将 {Value1} 张|狂热者冲锋|置入弃牌堆。\n每放逐 {Value2} 张|星灵战士|，获得 {Value3} <sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{ActiveCostIcon} Draw {Value1} cards, then power {Value2} random cards in your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{ActiveCostIcon} 抽 {Value1} 张牌，然后随机为手牌中的 {Value2} 张牌供能。"
+      },
+      "authorText": {
+        "zh-Hans": "{ActiveCostIcon} 抽 {Value1} 张牌，随机|供能| {Value2} 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeXelnagaArtifact",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. |Upgrade| all cards in the hand.\nIf you have an Artifact Fragment in your library, Exhibits and Status Effects, instead |Upgrade| all cards, gain {Mana} and draw {Value1} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，|升级|所有手牌。\n如果你的牌库、展品栏和状态栏中都有神器碎片，则改为|升级|所有牌，获得{Mana}，并抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，升级所有手牌。\n如果你套牌里、展品栏和状态栏里都有神器碎片，改为升级所有牌，并且获得 {Mana}， 抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeProbeBeingAttackedDeployed",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} is attacked, put {Value1} |Zealot Charge| into the hand and shuffle {Value2} |Zealot Charge| into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{PlayerName}受到攻击时，将 {Value1} 张|狂热者冲锋|置入手牌，并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}遭到攻击时,将 {Value1} 张|狂热者冲锋|置入手牌并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeSeekProphecy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}, then you discover a |Xel'Naga Artifact Fragment|.\nIf you have an Artifact Fragment in your library, Exhibits and Status Effects, gain {Value1} |Firepower| and {Value1} |Spirit| at the end of the turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|占卜| {Scry} ，然后你会发现|萨尔那加神器碎片|。\n如果你的牌库、展品栏和状态栏中都有神器碎片，回合结束时，获得 {Value1} 点|火力|和 {Value1} 点|灵力|。"
+      },
+      "authorText": {
+        "zh-Hans": "|占卜| {Scry}，然后你会发现|萨尔那加神器碎片|。\n如果你套牌里、展品栏和状态栏里都有神器碎片，回合结束时，获得 {Value1} 点|火力|和 {Value1} 点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeInitialExhibitW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Shield Capacity| {Value1}\nAt the start of combat, |Complete Recharge|.\nAdds {Mana} to the mana base. Cards unique to |Probe| are added to the card pool.\nOnce per combat, when {PlayerName} plays an |X Cost| card, gain {GainMana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|护盾容量| {Value1}\n战斗开始时，|完全回充|。\n提供基础法力{Mana}，|探机|的专属卡牌会加入牌池。\n每场战斗一次，当{PlayerName}使用|费用 X|的牌时，获得{GainMana}。"
+      },
+      "authorText": {
+        "zh-Hans": "|护盾容量| {Value1}\n战斗开始时，完全回充护盾。\n提供基础法力{Mana}。|探机|的专属卡牌会加入卡池。\n每场战斗一次，当{PlayerName}使用X费牌时，获得{GainMana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent} When this card powers a |Probe Building Card|, that card gains 1 additional |Unity|.\n{PassiveCostIcon} |At the start of each turn|: power 1 random card in your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{Indent}这张牌为|探机建筑牌|供能时，使其额外获得 1 点|支援度|。\n{PassiveCostIcon} |回合开始时|：随机为 1 张手牌供能。"
+      },
+      "authorText": {
+        "zh-Hans": "{Indent}这张牌为探机建筑牌|供能|时，使其额外获得 1 点|支援度|。\n{PassiveCostIcon} |回合开始时|：随机|供能| 1 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon} Power all cards in your hand, draw pile and discard pile, then draw 3 cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{UltimateCostIcon} 为手牌、抽牌堆和弃牌堆中的所有牌供能，然后抽 3 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{UltimateCostIcon} |供能|所有手中、抽牌堆和弃牌堆的牌。抽 3 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeMinerals",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When discarded|: gain {Money}<sprite=\"Point\" name=\"Gold\">.\n({Count} uses left)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|被丢弃时|：获得{Money}<sprite=\"Point\" name=\"Gold\">。\n（还剩 {Count} 次）"
+      },
+      "authorText": {
+        "zh-Hans": "|当此牌被主动弃掉时|:获得{Money}<sprite=\"Point\" name=\"Gold\">。\n（还剩{Count}次）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeMothership",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{ActiveCostIcon} Gain {Value1} |Graze| and {Value2} |Optical Camouflage|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{ActiveCostIcon} 获得 {Value1} 层|闪避|和 {Value2} 层|光学迷彩|。"
+      },
+      "authorText": {
+        "zh-Hans": "{ActiveCostIcon}获得 {Value1} 层闪避和 {Value2} 层光学迷彩。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeHallucination",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{PassiveCostIcon}Whenever {PlayerName} is attacked, there is a 70% chance this card blocks the damage; after blocking, there is a 30% chance to remove this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PassiveCostIcon}每当{PlayerName}受到攻击，这张牌有 70% 的概率挡下该次伤害；挡下后，有 30% 的概率移除这张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{PassiveCostIcon}每当{PlayerName}被攻击，有 70% 概率幻象会帮你挡住伤害；挡住伤害后，有 30% 概率移除此卡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExpand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, gain {initMana} random mana.\n|For each additional <sprite=\"ManaSprite\" name=\"2\"> spent|: at the start of the turn, gain 1 additional random mana.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "回合开始时，获得 {initMana} 点随机法力。\n|每额外支付<sprite=\"ManaSprite\" name=\"2\">|：回合开始时，额外获得 1 点随机法力。"
+      },
+      "authorText": {
+        "zh-Hans": "回合开始时，获得 {initMana} 点随机法力。\n|每额外支付<sprite=\"ManaSprite\" name=\"2\">|: 回合开始时，额外获得1点随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeInitialExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Shield Capacity| {Value1}\nAt the start of combat, |Complete Recharge|.\nAdds {Mana} to the mana base. Cards unique to |Probe| are added to the card pool.\nWhenever {PlayerName} plays a |Teammate| card, deal {Value2} damage to a random target.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|护盾容量| {Value1}\n战斗开始时，|完全回充|。\n提供基础法力{Mana}，|探机|的专属卡牌会加入牌池。\n每当{PlayerName}使用|同伴|牌时，对随机目标造成 {Value2} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "|护盾容量| {Value1}\n战斗开始时，完全回充护盾。\n提供基础法力{Mana}。|探机|的专属卡牌会加入卡池。\n每当{PlayerName}使用|同伴牌|时，对随机目标造成{Value2}点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExhibitBrokenBKey",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "On odd-numbered turns, {PlayerName} gains {Value1} |Temporary Firepower|.\nOn even-numbered turns, {PlayerName} gains {Value1} |Temporary Spirit|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在奇数回合，{PlayerName}获得 {Value1} 点|暂得火力|。\n在偶数回合，{PlayerName}获得 {Value1} 点|暂得灵力|。"
+      },
+      "authorText": {
+        "zh-Hans": "在奇数回合，{PlayerName}获得 {Value1} 点|暂得火力|。\n在偶数数回合，{PlayerName}获得 {Value1} 点|暂得灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeProbeBeingAttacked",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Deploy|: when {PlayerName} is attacked, put {Value1} |Zealot Charge| into the hand and shuffle {Value2} |Zealot Charge| into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|部署|：当{PlayerName}受到攻击时，将 {Value1} 张|狂热者冲锋|置入手牌，并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "|部署|: 当{PlayerName}遭到攻击时,将 {Value1} 张|狂热者冲锋|置入手牌并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeHardenedShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Shield Recharge| {Block}. Until the start of the next turn, if you have |Barrier|, you never lose more than {Value1} |Barrier| from each hit.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|护盾回充| {Block} 。直到下回合开始，如果你拥有|护盾|，则每次受到攻击时，你失去的|护盾|不会超过 {Value1} 点。"
+      },
+      "authorText": {
+        "zh-Hans": "|护盾回充| {Block} \n直到下回合开始，如果你拥有护盾，则你每次失去护盾值不超过 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeArchitecture",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a summoned |Pylon| to your hand.\nFor this battle, your |Pylon| passive becomes: power all cards in your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将一张已召唤的|水晶塔|加入手牌。\n本场战斗中，你的|水晶塔|被动效果改为：为所有手牌供能。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 1 张已召唤的|水晶塔|。\n本场战斗中，你的|水晶塔|被动效果改为：为所有手牌|供能|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeEmpowerMe",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| all attack, Status and Misfortune cards in the draw pile and discard pile. For each card |Exiled|, heal {Value1} life and gain {Value2} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|放逐|抽牌堆和弃牌堆中的所有攻击牌、状态牌和厄运牌。每有一张牌被|放逐|，恢复 {Value1} 点生命，获得 {Value2} 点|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "放逐抽牌堆和弃牌堆中所有攻击牌、状态牌和厄运牌。每放逐一张牌，回复 {Value1} 点生命值，获得 {Value2} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent} When this card powers a |Probe Building Card|, that card gains 1 additional |Unity|.\n{PassiveCostIcon} |At the start of each turn|: power 1 random card in your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{Indent}这张牌为|探机建筑牌|供能时，使其额外获得 1 点|支援度|。\n{PassiveCostIcon} |回合开始时|：随机为 1 张手牌供能。"
+      },
+      "authorText": {
+        "zh-Hans": "{Indent}这张牌为探机建筑牌|供能|时，使其额外获得 1 点|支援度|。\n{PassiveCostIcon} |回合开始时|：随机|供能| 1 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeHallucination",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PassiveCostIcon}Whenever {PlayerName} is attacked, there is a 50% chance this card blocks the damage; after blocking, there is a 50% chance to remove this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PassiveCostIcon}每当{PlayerName}受到攻击，这张牌有 50% 的概率挡下该次伤害；挡下后，有 50% 的概率移除这张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{PassiveCostIcon}每当{PlayerName}被攻击，有 50% 概率幻象会帮你挡住伤害；挡住伤害后，有 50% 概率移除此卡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShieldCharge",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得{Block}点|护盾|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeGatewaySupport",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Shuffle a |Zealot Charge| into the discard pile. If this card used up all your mana, draw 2 cards.\n|For each <sprite=\"ManaSprite\" name=\"1\"> spent|: shuffle a |Zealot Charge| into the discard pile.\n|For each <sprite=\"ManaSprite\" name=\"2\"> spent|: put a |Stalker| into the hand and shuffle a |Zealot Charge| into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将 1 张|狂热者冲锋|洗入弃牌堆。如果这张牌耗尽了你的所有法力，抽 2 张牌。\n|每支付<sprite=\"ManaSprite\" name=\"1\">|：将 1 张|狂热者冲锋|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"2\">|：将 1 张|追猎者|置入手牌，并将 1 张|狂热者冲锋|洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "将1张|狂热者冲锋|洗入弃牌堆。如果这张卡耗光了你的法力，抽2张牌。\n|每支付<sprite=\"ManaSprite\" name=\"1\">|:将1张|狂热者冲锋|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"2\">|:将1张|追猎者|置入手牌，将1张|狂热者冲锋|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"7\">|:将1张|高阶圣堂武士|置入手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShadeProjection",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Teammate| card in the hand. Add {CardCount} copies of it to the hand that |temporarily cost| {Mana} and have 1 |Unity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择手牌中的一张|同伴|牌，将 {CardCount} 张它的复制加入手牌，这些复制|暂塑|为{Mana}，并具有 1 点|支援度|。"
+      },
+      "authorText": {
+        "zh-Hans": "选择手牌中一张|同伴|牌，将其{CardCount}张|暂塑|为{Mana}、支援度为1的复制置入手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeFeedbackDeployed",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "When an enemy applies a positive effect, remove it and make them lose life equal to {Value2} times the total stacks and duration of that effect, then end the deployment and discard |Feedback|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当敌人施加正面效果时，移除该效果，并使其失去生命，数值为该效果层数与持续时间之和的 {Value2} 倍，随后取消部署并弃掉|能量反馈|。"
+      },
+      "authorText": {
+        "zh-Hans": "当敌人施加正面效果时,移除效果并使其失去“{Value2}倍施加效果层数和持续时间之和”的生命值,随后取消部署并弃掉|能量反馈|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeSuperChrono",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "For this battle, |Teammate| card passive effects trigger 2 extra times (|Unity| cost unchanged).\nEach |Teammate| card discards itself after triggering its passive effect.\nYou can no longer play summoned |Teammate| cards.\nWhenever you draw a |Teammate| card, draw 1 more card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，所有|同伴|牌的被动效果额外触发 2 次（消耗的|支援度|不变）。\n|同伴|牌触发被动效果后会弃掉自身。\n你无法再打出已召唤的|同伴|牌。\n每当你抽到|同伴|牌时，再抽 1 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "本场战斗中，所有|同伴|牌的被动效果额外触发 2 次（消耗的|支援度|不变）。\n|同伴|牌触发完被动效果会后弃掉自身。\n你无法再打出已召唤的|同伴|牌。\n每当你抽到|同伴|牌时，再抽 1 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShadowFury",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When this card is deployed, deal {Damage} damage to a random enemy {AttackCount} times, gain {Graze} |Graze| and immediately end your turn.\n|Deploy|: whenever {PlayerName} |Grazes| an attack, deal {Damage} damage to a random enemy {AttackCount} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "这张牌部署时，随机对敌人造成 {Damage} 点伤害 {AttackCount} 次，获得 {Graze} 层|闪避|，并立刻结束你的回合。\n|部署|：每当{PlayerName}|闪避|攻击时，随机对敌人造成 {Damage} 点伤害 {AttackCount} 次。"
+      },
+      "authorText": {
+        "zh-Hans": "这张牌部署时，随机对敌人造成 {Damage} 点伤害 {AttackCount} 次，获得{Graze}层|闪避|并立刻结束你的回合。\n|部署|: 每当{PlayerName}闪避攻击时，随机对敌人造成 {Damage} 点伤害 {AttackCount} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeAttackB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Powered|: this card's cost becomes {ForceCost}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|已供能|：这张牌的费用变为{ForceCost}。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|已供能|：消耗变为{ForceCost}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeTempest",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to the enemy with the most life.\nAt the end of the turn, if this card is in the hand, draw pile or discard pile, it is played once automatically.\nCan be used up to {MaxCount} times. ({Count} uses left)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对生命值最高的敌人造成 {Damage} 点伤害。\n回合结束时，如果这张牌在手牌、抽牌堆或弃牌堆中，则自动打出一次。\n最多可使用 {MaxCount} 次。（还剩 {Count} 次）"
+      },
+      "authorText": {
+        "zh-Hans": "对生命值最高的敌人造成 {Damage} 点伤害。\n回合结束时，若此牌在手牌、抽牌堆或弃牌堆，则自动打出一次。\n最多使用{MaxCount}次。(还剩{Count}次)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeColossus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy. For each card in the Exile zone, this deals 2 more damage.\n|For each <sprite=\"ManaSprite\" name=\"1\"> spent|: deal damage one additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。放逐区每有一张牌，伤害提高 2 点。\n|每支付<sprite=\"ManaSprite\" name=\"1\">|：额外造成 1 次伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。放逐区每有一张牌，伤害提高2点.\n|每支付<sprite=\"ManaSprite\" name=\"1\">|:额外造成1次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeEnergyRecharge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw a card. Choose a card in your hand that can be |Powered| and power it. If it is a |Teammate| card, it gains {Value1} additional |Unity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 1 张牌。选择手牌中一张可被|供能|的牌，为其供能；若它是|同伴|牌，额外获得 {Value1} 点|支援度|。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 1 张牌。选择手牌中一张可被|供能|的牌，为其|供能|；若它是|同伴|牌，额外获得 {Value1} 点|支援度|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeBlockB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得{Block}点格挡"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePhoenix",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When {SelfName} enters the draw pile|: deal {Damage} damage to a random enemy, then move this card to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|进入抽牌堆时|：对随机敌人造成 {Damage} 点伤害，然后将{SelfName}移入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "|进入抽牌堆时|：对一个随机敌人造成 {Damage} 点伤害，并移动到弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeGoldenArmadaSupport",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Put a |Carrier| into the hand. |d:Debut: gain <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">.|\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: shuffle 2 |Phoenix| into the discard pile.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put a |Tempest| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"9\"> spent|: put the ultimate weapon |Mothership| into the hand, then |Exile| |Golden Armada Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将|航母|置入手牌。|d:初见：获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">。|\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 2 张|凤凰战机|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|风暴战舰|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"9\">|：将终极兵器|母舰|置入手牌，随后|放逐||黄金舰队支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "将|航母|置入手牌。|d:初见：获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">。\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将2张|凤凰战机|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|风暴战舰|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"9\">| 将终极兵器|母舰|置入手牌，随后放逐|黄金舰队支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{ActiveCostIcon} Draw {Value1} cards, then power {Value2} random cards in your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{ActiveCostIcon} 抽 {Value1} 张牌，然后随机为手牌中的 {Value2} 张牌供能。"
+      },
+      "authorText": {
+        "zh-Hans": "{ActiveCostIcon} 抽 {Value1} 张牌，随机|供能| {Value2} 张手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeStasisWardDeployed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} takes damage, gain {Value1} |Flawless|, then |Exile| {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{PlayerName}受到伤害时，获得 {Value1} 层|天衣无缝|，然后|放逐|{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}受到伤害时,获得{Value1}层|天衣无缝|，然后|放逐|{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeGoldenArmadaSupport",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Put a |Carrier| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: shuffle 2 |Phoenix| into the discard pile.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put a |Tempest| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"9\"> spent|: put the ultimate weapon |Mothership| into the hand, then |Exile| |Golden Armada Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将|航母|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 2 张|凤凰战机|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|风暴战舰|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"9\">|：将终极兵器|母舰|置入手牌，随后|放逐||黄金舰队支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "将|航母|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将2张|凤凰战机|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|风暴战舰|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"9\">| 将终极兵器|母舰|置入手牌，随后放逐|黄金舰队支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeRoboticsSupport",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|d:Debut: put an Observer into the hand. Also put a Dragoon into the hand.|\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: put a |Dragoon| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put an |Immortal| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"8\"> spent|: put the mighty war machine |Colossus| into the hand, then |Exile| |Robotics Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|d:初见：将侦测器置入手牌，并额外将 1 张龙骑士置入手牌。|\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 1 张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">|：将强大的战争兵器|巨像|置入手牌，随后|放逐||机械支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "|d:初见 :将侦测器置入手牌。额外将1张龙骑士置入手牌。|\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将1张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">| 将强大的战争兵器|巨像|置入手牌，随后放逐|机械支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeProbeBeingAttacked",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Deploy|: when {PlayerName} is attacked, draw {Value1} cards and shuffle {Value2} |Zealot Charge| into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|部署|：当{PlayerName}受到攻击时，抽 {Value1} 张牌，并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "|部署|: 当{PlayerName}遭到攻击时,抽 {Value1} 张牌并将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeBlockW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得{Block}点格挡"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExhibitXelnagaArtifact",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your first turn, gain {Value1} |Optical Camouflage|.\nIf you have an Artifact Fragment in your library, Exhibits, and Status Effects, gain {Value1} |Optical Camouflage| at the start of each turn instead.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "第一回合开始时，获得 {Value1} 层|光学迷彩|。\n如果你的牌库、展品栏和状态栏中都有神器碎片，则改为每个回合开始时都获得 {Value1} 层|光学迷彩|。"
+      },
+      "authorText": {
+        "zh-Hans": "第一回合开始时，获得 {Value1} 层|光学迷彩|。\n如果你套牌里、展品栏和状态栏里都有神器碎片，则每个回合开始时都获得 {Value1} 层|光学迷彩|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeMothership",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{ActiveCost2Icon} Gain an extra turn, ending the current turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{ActiveCost2Icon} 结束当前回合，然后进行一个额外的回合。"
+      },
+      "authorText": {
+        "zh-Hans": "{ActiveCost2Icon}获得一个额外回合，结束当前回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShieldOvercharge",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "If you have Shield Capacity, |Complete Recharge|; otherwise gain {Shield} |Barrier|. Then gain {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果拥有护盾容量，则|完全回充|；否则获得 {Shield} 点|护盾|。然后获得 {Shield} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "如果拥有|护盾容量|，则|完全回充|；否则获得 {Shield} 点|护盾|。然后获得 {Shield} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeGou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enter |Burst|. Draw {DrawCount} cards and gain {Mana}.\n{PlayerName} can't draw cards next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "进入|爆发|。抽 {DrawCount} 张牌，获得{Mana}。\n下回合{PlayerName}无法抽牌。"
+      },
+      "authorText": {
+        "zh-Hans": "进入|热情|。抽 {DrawCount} 张牌,获得{Mana}。\n下回合{PlayerName}无法抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeEmpowerMe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| all attack cards in the draw pile and discard pile. For each card |Exiled|, heal {Value1} life and gain {Value2} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|放逐|抽牌堆和弃牌堆中的所有攻击牌。每有一张牌被|放逐|，恢复 {Value1} 点生命，获得 {Value2} 点|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "放逐抽牌堆和弃牌堆中所有攻击牌。每放逐一张牌，回复 {Value1} 点生命值，获得 {Value2} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeGoldenArmadaSupport",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Put a |Carrier| into the hand. |Debut|: gain <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">.\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: shuffle 2 |Phoenix| into the discard pile.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put a |Tempest| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"9\"> spent|: put the ultimate weapon |Mothership| into the hand, then |Exile| |Golden Armada Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将|航母|置入手牌。|初见|：获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">。\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 2 张|凤凰战机|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|风暴战舰|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"9\">|：将终极兵器|母舰|置入手牌，随后|放逐||黄金舰队支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "将|航母|置入手牌。|初见|：获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">。\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将2张|凤凰战机|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|风暴战舰|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"9\">| 将终极兵器|母舰|置入手牌，随后放逐|黄金舰队支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeWarpGateUpgrade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When you play a |Synergy| card, it costs {Mana} more.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当你使用具有|每支付|的牌时，其费用增加{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "你使用|每支付|卡牌时，额外支付{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeDragoon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Block} 点格挡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExhibitKaldalis",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Zealot Charge| deals {Value1} more damage.\nAt the start of combat, shuffle {Value2} |Zealot Charge| into the discard pile.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|狂热者冲锋|造成的伤害提高 {Value1} 点。\n战斗开始时，将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "|狂热者冲锋|造成的伤害提高 {Value1} 点。\n战斗开始时：将 {Value2} 张|狂热者冲锋|洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeNexus",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent} When |Powered|: power 1 random card in your hand.\n{PassiveCostIcon} Put 1 random |Probe Building Card| from the draw pile or discard pile into the hand; |Powered|: it gains {Value1} |Unity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{Indent}被|供能|时：随机为 1 张手牌供能。\n{PassiveCostIcon}将抽牌堆或弃牌堆中随机 1 张|探机建筑牌|置入手牌；|已供能|：使其获得 {Value1} 点|支援度|。"
+      },
+      "authorText": {
+        "zh-Hans": "{Indent}被|供能|时：随机|供能| 1 张手牌。\n{PassiveCostIcon}将抽牌堆或弃牌堆中随机 1 张|探机建筑牌|置入手牌；|已供能|：使这张牌获得 {Value1} 点|支援度|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "\"This war leaves no room for civilians!\"\nDeal {Damage} damage. Fill the hand with |Zealot Charge|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "“这场战争已经没有平民可言！”\n造成 {Damage} 点伤害。用|狂热者冲锋|填满手牌。\n|精准|"
+      },
+      "authorText": {
+        "zh-Hans": "“这场战争已经没有平民可言！”\n造成{Damage}点伤害.用|狂热者冲锋|填满手牌。\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeFeedbackDeployed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When an enemy applies a positive effect, remove it and make them lose life equal to {Value1} times the total stacks and duration of that effect, then end the deployment and discard |Feedback|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当敌人施加正面效果时，移除该效果，并使其失去生命，数值为该效果层数与持续时间之和的 {Value1} 倍，随后取消部署并弃掉|能量反馈|。"
+      },
+      "authorText": {
+        "zh-Hans": " 当敌人施加正面效果时,移除效果并使其失去“{Value1}倍施加效果层数和持续时间之和”的生命值,随后取消部署并弃掉|能量反馈|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeGatewaySupport",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shuffle a |Zealot Charge| into the discard pile. If this card used up all your mana, draw 2 cards.\n|For each <sprite=\"ManaSprite\" name=\"1\"> spent|: shuffle a |Zealot Charge| into the discard pile.\n|For each <sprite=\"ManaSprite\" name=\"2\"> spent|: put a |Stalker| into the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将 1 张|狂热者冲锋|洗入弃牌堆。如果这张牌耗尽了你的所有法力，抽 2 张牌。\n|每支付<sprite=\"ManaSprite\" name=\"1\">|：将 1 张|狂热者冲锋|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"2\">|：将 1 张|追猎者|置入手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "将1张|狂热者冲锋|洗入弃牌堆。如果这张卡耗光了你的法力，抽2张牌。\n|每支付<sprite=\"ManaSprite\" name=\"1\">|:将1张|狂热者冲锋|洗入弃牌堆。\n|每支付<sprite=\"ManaSprite\" name=\"2\">|:将1张|追猎者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"7\">|:将1张|高阶圣堂武士|置入手牌，然后消耗|传送门支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeEnergyRecharge",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw a card. Choose a card in your hand that can be |Powered| and power it. If it is a |Teammate| card, it gains {Value1} additional |Unity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 1 张牌。选择手牌中一张可被|供能|的牌，为其供能；若它是|同伴|牌，额外获得 {Value1} 点|支援度|。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 1 张牌。选择手牌中一张可被|供能|的牌，为其|供能|；若它是|同伴|牌，额外获得 {Value1} 点|支援度|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeArchitecture",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a summoned |Pylon| to your hand.\nFor this battle, your |Pylon| passive becomes: power all cards in your hand.\nThen choose 1 Common |Probe Building Card| and add it to your hand, making it |temporarily cost| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将一张已召唤的|水晶塔|加入手牌。\n本场战斗中，你的|水晶塔|被动效果改为：为所有手牌供能。\n然后从普通|探机建筑牌|中选择一张加入手牌，并使其|暂塑|为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 1 张已召唤的|水晶塔|。\n本场战斗中，你的|水晶塔|被动效果改为：为所有手牌|供能|。\n从普通|探机建筑牌|中选择一张置入手牌，并使其暂塑为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeStasisWard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Deploy|: when {PlayerName} takes damage, gain {Value1} |Flawless|, then |Exile| {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|部署|：当{PlayerName}受到伤害时，获得 {Value1} 层|天衣无缝|，然后|放逐|{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "|部署|:当{PlayerName}受到伤害时,获得{Value1}层|天衣无缝|，然后|放逐|{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeRoboticsSupport",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Debut|: put an |Observer| into the hand. Also put a |Dragoon| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: put a |Dragoon| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put an |Immortal| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"8\"> spent|: put the mighty war machine |Colossus| into the hand, then |Exile| |Robotics Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|初见|：将|侦测器|置入手牌，并额外将 1 张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 1 张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">|：将强大的战争兵器|巨像|置入手牌，随后|放逐||机械支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "|初见|： 将|侦测器|置入手牌。额外将1张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将1张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">| 将强大的战争兵器|巨像|置入手牌，随后放逐|机械支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeVoidRay",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply {Value2} stacks of Locked-On.\nEach time this hits an already Locked-On target, this card deals +{Value1} damage for the rest of this battle. This stacks.\n|At the start of your turn|: if this card is in the draw pile or discard pile, return it to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害，并施加 {Value2} 层锁定。\n每次命中已被锁定的目标，本场战斗中这张牌的伤害增加 {Value1} 点（可叠加）。\n|回合开始时|：如果这张牌在抽牌堆或弃牌堆中，将其移回手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value2} 层|锁定|。\n每次命中已被|锁定|的目标后，本场战斗中这张牌造成的伤害增加 {Value1} 点（可叠加）。\n|回合开始时|：若这张牌在抽牌堆或弃牌堆，将其移回手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "ArchitectureDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent} When this card powers a |Probe Building Card|, that card gains 1 additional |Unity|.\n{PassiveCostIcon} |At the start of each turn|: power all cards in your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{Indent}这张牌为|探机建筑牌|供能时，使其额外获得 1 点|支援度|。\n{PassiveCostIcon} |回合开始时|：为所有手牌供能。"
+      },
+      "authorText": {
+        "zh-Hans": "{Indent}这张牌为探机建筑牌|供能|时，使其额外获得 1 点|支援度|。\n{PassiveCostIcon} |回合开始时|：|供能|所有手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeRoboticsSupport",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|d:Debut: put an Observer into the hand.|\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: put a |Dragoon| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put an |Immortal| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"8\"> spent|: put the mighty war machine |Colossus| into the hand, then |Exile| |Robotics Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|d:初见：将侦测器置入手牌。|\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 1 张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">|：将强大的战争兵器|巨像|置入手牌，随后|放逐||机械支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "|d:初见 :将侦测器置入手牌。|\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将1张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">| 将强大的战争兵器|巨像|置入手牌，随后放逐|机械支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeBlink",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\nIf you have no |Block|, |Graze| or |Barrier|, this card costs {NoBlockMana}.\nWhen your |Barrier| is depleted, move this card from your draw pile or discard pile into your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n如果你没有|格挡|、|闪避|或|护盾|，这张牌的费用为{NoBlockMana}。\n当你的|护盾|被耗尽时，将这张牌从抽牌堆或弃牌堆移入手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n如果你没有|格挡|、|闪避|或|护盾|,则此卡消耗为 {NoBlockMana}\n当你的|护盾|被耗尽时，将此牌从抽牌堆或弃牌堆移入手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeIRobot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all |Vulnerable| and |Weak|. Gain {Level} |Defense Matrix| and |Household Appliance|.\n*(Household Appliance: you are immune to |Weak| and |Vulnerable|.)*",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "移除所有|易伤|与|虚弱|，获得 {Level} 层|防御矩阵|和|家用电器|。\n*（家用电器：你免疫|虚弱|和|易伤|。）*"
+      },
+      "authorText": {
+        "zh-Hans": "移除所有|易伤|与|虚弱|，获得 {Level} 层 |防御矩阵|和|家用电器|。\n*(家用电器:你不会被|虚弱|和|易伤|)*"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeExhibitLostSpanner",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} is immune to |Purify| and deals {Value1}% more damage to |Drones| and |Kappas|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}免疫|纯化|，对|无人机|和|河童|造成的伤害提高{Value1}%。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName} 免疫|纯化|，对|无人机|和|河童|伤害提高 {Value1}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeImmortal",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Shield Recharge| {Shield}. Deal {Damage} damage. Deal double damage to targets that have |Block| or |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|护盾回充| {Shield} 。造成 {Damage} 点伤害，对具有|格挡|或|护盾|的目标造成双倍伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "|护盾回充| {Shield}\n造成 {Damage} 点伤害，对具有格挡或护盾的目标造成双倍伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeObserver",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}, draw 1 card.\n|While in hand|: |At the start of the turn|: |Scry| {Value1}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|占卜| {Scry} ，抽 1 张牌。\n|手牌中|：|回合开始时|：|占卜| {Value1} "
+      },
+      "authorText": {
+        "zh-Hans": "|占卜| {Scry},抽 1 张牌。 \n|在手中|:|回合开始时|:|占卜| {Value1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShieldOvercharge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If you have Shield Capacity, |Complete Recharge|; otherwise gain {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果拥有护盾容量，则|完全回充|；否则获得 {Shield} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "如果拥有|护盾容量|，则|完全回充|；否则获得 {Shield} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeRevengeProtocol",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Protoss Warrior| card is exiled, gain {Value1} |Temporary Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当一张|星灵战士|牌被放逐时，获得 {Value1} 点|暂得火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当你放逐一张|星灵战士|牌，获得 {Value1} 点|暂得火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeCarrier",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: |While in hand|: for each Interceptor on this card, deal 8 damage to a random target.\n|At the start of the turn|: if this card is in the draw pile or discard pile, return it to the hand.\n|At the end of combat|: if this card wasn't |Exiled|, refund all the money spent on it.\n(This card currently has {Interceptor} Interceptors)\n|For each <sprite=\"ManaSprite\" name=\"1\"> spent|: pay {PreGoldCost} <sprite=\"Point\" name=\"Gold\"> to equip an Interceptor on this card.\nNo money, no Interceptors!",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|回合结束时|：|手牌中|：这张牌上每有一架拦截机，对随机目标造成 8 点伤害。\n|回合开始时|：如果这张牌在抽牌堆或弃牌堆中，将其移回手牌。\n|战斗结束时|：如果这张牌没有被|放逐|，返还花费在这张牌上的所有金钱。\n（这张牌目前有 {Interceptor} 架拦截机）\n|每支付<sprite=\"ManaSprite\" name=\"1\">|：花费 {PreGoldCost} <sprite=\"Point\" name=\"Gold\">，为这张牌装备一架拦截机。\n没钱，就没有拦截机！"
+      },
+      "authorText": {
+        "zh-Hans": "|回合结束时|: |在手中|: 这张牌上每有一架拦截机，对随机目标造成8点伤害。\n|回合开始时|: 如果这张牌在抽牌堆或弃牌堆，则会返回手牌。\n|战斗结束时|: 若此卡没被放逐，则返还所有在这张卡上的金钱花费。\n(这张卡现在有 {Interceptor} 架拦截机)\n|每支付<sprite=\"ManaSprite\" name=\"1\">|: 花费 {PreGoldCost} <sprite=\"Point\" name=\"Gold\">,为这张卡装备一个拦截机。\n没钱可造不出拦截机！"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeHighTemplar",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon} Remove each enemy's positive effect with the most stacks; for each stack removed, it loses {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{UltimateCostIcon} 移除每个敌人层数最高的正面效果，每移除 1 层，使其失去 {Value2} 点生命。"
+      },
+      "authorText": {
+        "zh-Hans": "{UltimateCostIcon}移除每个敌人层数最高的正面效果，每移除 1 层，使其失去 {Value2} 点生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePlasmaSurge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For each mana spent, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每使用 1 点法力，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "每使用1点法力，获得 {Value1} 点格挡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeRoboticsSupport",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Debut|: put an |Observer| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"3\"> spent|: put a |Dragoon| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"> spent|: put an |Immortal| into the hand.\n|For each <sprite=\"ManaSprite\" name=\"8\"> spent|: put the mighty war machine |Colossus| into the hand, then |Exile| |Robotics Support|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|初见|：将|侦测器|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"3\">|：将 1 张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">|：将 1 张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">|：将强大的战争兵器|巨像|置入手牌，随后|放逐||机械支援|。"
+      },
+      "authorText": {
+        "zh-Hans": "|初见|: 将|侦测器|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"3\">| 将1张|龙骑士|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"W\">| 将1张|不朽者|置入手牌。\n|每支付<sprite=\"ManaSprite\" name=\"8\">| 将强大的战争兵器|巨像|置入手牌，随后放逐|机械支援|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeShieldCharge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得{Block}点|格挡|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeMothership",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon} Summon a black hole and send ordinary enemies to another dimension (?). Deal 200 |Accurate| damage to Bosses.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{UltimateCostIcon} 召唤一个黑洞，送普通敌人去二次元（？）。对 Boss 造成 200 点|精准|伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "{UltimateCostIcon}召唤一个黑洞，送普通敌人去二次元(?)。对Boss造成200点精准伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Launch the author out to guide the Solar Bombardment!\"\nAdd a |Zealot Charge| to the hand.\nDeal {Damage} damage to a random target {Value1} times.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "“将作者发射出去引导太阳轰炸！”\n将一张|狂热者冲锋|置入手牌。\n对随机目标造成 {Damage} 点伤害 {Value1} 次。\n|精准|"
+      },
+      "authorText": {
+        "zh-Hans": "“将作者发射出去引导太阳轰炸！”\n将一张|狂热者冲锋|置入手牌。\n对随机目标造成{Damage}点伤害{Value1}次。\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeXelnagaArcane",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"U\"> spent|: draw {Value1} cards.\n|For each <sprite=\"ManaSprite\" name=\"G\"> spent|: gain {Mana}.\nIf this card costs at least {NeedManaCost} mana, for the rest of combat your hand size is {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|每支付<sprite=\"ManaSprite\" name=\"U\">|：抽 {Value1} 张牌。\n|每支付<sprite=\"ManaSprite\" name=\"G\">|：获得{Mana}。\n如果这张牌的费用至少为 {NeedManaCost} 点法力，本场战斗剩余时间内，手牌上限变为 {Value2} 张。"
+      },
+      "authorText": {
+        "zh-Hans": "|每支付<sprite=\"ManaSprite\" name=\"U\">| 抽 {Value1} 张牌。\n|每支付<sprite=\"ManaSprite\" name=\"G\">| 获得 {Mana} 。\n这张牌花费了不少于 {NeedManaCost} 点法力值时，这场战斗，手牌上限为 {Value2} 张。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePylon",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon} Power all cards in your hand, draw pile and discard pile, then draw 3 cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{UltimateCostIcon} 为手牌、抽牌堆和弃牌堆中的所有牌供能，然后抽 3 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{UltimateCostIcon} |供能|所有手中、抽牌堆和弃牌堆的牌。抽 3 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeWhirlwind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDiscard up to {DiscardCountMax} cards. For each card discarded, deal {Damage} damage to a random target.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n选择至多 {DiscardCountMax} 张手牌丢弃，每丢弃一张牌，对随机目标造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成{Damage}点伤害。\n置多弃{DiscardCountMax}张牌,每弃一张牌对随机目标造成{Damage}点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeNexus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{Indent} When |Powered|: power 1 random card in your hand.\n{PassiveCostIcon} Put 1 random |Probe Building Card| from the draw pile into the hand; |Powered|: it gains {Value1} |Unity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{Indent}被|供能|时：随机为 1 张手牌供能。\n{PassiveCostIcon}将抽牌堆中随机 1 张|探机建筑牌|置入手牌；|已供能|：使其获得 {Value1} 点|支援度|。"
+      },
+      "authorText": {
+        "zh-Hans": "{Indent}被|供能|时：随机|供能| 1 张手牌。\n{PassiveCostIcon}将抽牌堆中随机 1 张|探机建筑牌|置入手牌；|已供能|：使其获得 {Value1} 点|支援度|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbeFeedback",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Deploy|: when an enemy applies a positive effect, remove it and make them lose life equal to {Value1} times the total stacks and duration of that effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|部署|：当敌人施加正面效果时，移除该效果，并使其失去生命，数值为该效果层数与持续时间之和的 {Value1} 倍。"
+      },
+      "authorText": {
+        "zh-Hans": "|部署|: 当敌人施加正面效果时,移除效果并使其失去“{Value1}倍施加效果层数和持续时间之和”的生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "ProbeMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ProbePincer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Put {Count} |Zealot Charge| into the discard pile, then shuffle {Count} |Zealot Charge| into the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。将 {Count} 张|狂热者冲锋|置入弃牌堆，再将 {Count} 张|狂热者冲锋|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。将 {Count} 张|狂热者冲锋|置入弃牌堆，再将 {Count} 张洗入抽牌堆。"
+      }
+    }
+  ]
+}

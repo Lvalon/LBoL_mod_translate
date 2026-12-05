@@ -1,0 +1,1776 @@
+{
+  "schema": 1,
+  "workshopId": "3590450555",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC16",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|を与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "At the end of this turn, apply |Lock On| equal to the amount of lost life to each enemy.",
+        "zh-Hans": "本回合结束时，对所有敌人施加等同于已损失生命值的|锁定|。"
+      },
+      "authorText": {
+        "en": "At the end of this turn, apply |Lock On| equal to the amount of lost life to each enemy. ",
+        "zh-Hans": "本回合结束时，对所有敌人造成相当于已损失生命值的|锁定|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockU",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブロック|を {Block} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} |格挡|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}全ての敵に悪疫をかけ、次のターン終了時に倒す。影響を与えた敵1体につき、ライフを {Value7} 失い、最大ライフを20失う。（最大ライフが不足する場合、 {PlayerName} は敗北する。）",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{UltimateCostIcon}Inflict plague on each enemy, defeating them at the end of the next turn. For each enemy affected, lose {Value7} life and 20 max life. (If max life is insufficient, {PlayerName} loses the game.)",
+        "ko": "{UltimateCostIcon}모든 적에게 역병을 걸어, 다음 턴 종료 시 쓰러트립니다. 영향을 받은 적 1체마다 체력을 {Value7} 잃고 최대 체력을 20 잃습니다. (최대 체력이 부족하면 {PlayerName}는 패배합니다.)",
+        "zh-Hans": "{UltimateCostIcon}使所有敌人染上瘟疫，并在下一回合结束时将其击败。每影响一名敌人，失去 {Value7} 点生命和 20 点最大生命。（最大生命不足时，{PlayerName}失败。）"
+      },
+      "authorText": {
+        "en": "{UltimateCostIcon}Inflict plague on each enemy, defeating them at the end of the next turn. For each enemy affected, lose {Value7} life and 20 max life ({PlayerName} loses the game if max life in insufficient).",
+        "ko": "{UltimateCostIcon}모든 적에게 역병을 부여하여, 적의 턴 종료 시 처치합니다. 각 적마다 체력을 {Value7} 잃고 최대 체력 20을 잃습니다. (최대 체력이 부족하면 {PlayerName} 는 패배합니다.)",
+        "zh-Hans": "{UltimateCostIcon}令所有敌人染上绝症并在下一回合结束时死亡,每影响到一个敌人，失去 {Value7} 生命值和 20 最大生命值(最大生命值不足时，游戏失败） "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC17",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|を失い、同額のダメージを受ける。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the |Exile| area.\nAt the end of each turn, lose |Firepower| equal to the total number of cards in the |Exile| area and take that much damage.",
+        "ko": "턴 시작 시, |소멸| 구역의 카드 수만큼 |화력|과 |영력|을 얻습니다.\n턴 종료 시, |소멸| 구역의 카드 수만큼 |화력|을 잃고 같은 수치의 피해를 받습니다.",
+        "zh-Hans": "每个回合开始时，获得等同于|放逐|区卡牌总数的|火力|和|灵力|。\n每个回合结束时，失去等同于|放逐|区卡牌总数的|火力|，并受到等量的伤害。"
+      },
+      "authorText": {
+        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area. \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area and take that much damage as well. ",
+        "ko": "턴 시작 시, 소멸된 카드 수만큼 |화력|과 |영력|을 얻습니다.  \n턴 종료 시, 소멸된 카드 수만큼 |화력|을 잃고 그만큼 피해를 받습니다.",
+        "zh-Hans": "每个回合开始时，获得相当于放逐区卡牌数量总和的|火力|和|灵力|\n每个回合结束时，失去相当于放逐区卡牌数量总和的|火力|，并受到等额的伤害"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} を失い、<sprite=\"Point\" name=\"Power\">を {Value8} と|天衣無縫|を49ターン得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{UltimateCostIcon}Lose {Value7} <sprite=\"Point\" name=\"Gold\">, gain {Value8} <sprite=\"Point\" name=\"Power\"> and |Flawless| for 49 turns.",
+        "ko": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\">를 {Value7} 잃고, <sprite=\"Point\" name=\"Power\">를 {Value8} 얻으며 |천의무봉|을 49턴 얻습니다.",
+        "zh-Hans": "{UltimateCostIcon}失去 {Value7} 点<sprite=\"Point\" name=\"Gold\">，获得 {Value8} 点<sprite=\"Point\" name=\"Power\">以及 49 回合|天衣无缝|。"
+      },
+      "authorText": {
+        "en": "{UltimateCostIcon}Lose {Value7} Gold, gain {Value8} Power and 49 |Flawless|.",
+        "ko": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} 를 잃고, <sprite=\"Point\" name=\"Power\"> {Value8} 을 얻으며 |천의무봉|을 49 얻습니다.",
+        "zh-Hans": "{UltimateCostIcon}失去 {Value7} 金币，获得 {Value8} 点P和 49 回合天衣无缝."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC9",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「全宇宙人の緋想天」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "\"Sky of Scarlet Perception of All Cosmic Beings\"",
+        "ko": "「전 우주인의 비상천」"
+      },
+      "authorText": {
+        "en": "Sky of Scarlet Perception of All Space People",
+        "ko": "전 스페이스 피플의 비상천"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|脱力|を {Value4} ターンと|臨時火力ダウン|を {Value5} 与える。戦場の敵1体につき|霊力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{ActiveCostIcon}Apply |Weak| for {Value4} turns and {Value5} |Temporary Firepower Down| to each enemy. For each enemy on the battlefield, gain {Value6} |Spirit|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |허약|을 {Value4}턴, |일시 화력 저하|를 {Value5} 줍니다. 전장의 적 1체마다 |영력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合|虚弱|和 {Value5} 点|暂失火力|。场上每有一名敌人，获得 {Value6} 点|灵力|。"
+      },
+      "authorText": {
+        "en": "{ActiveCostIcon}Apply {Value4} |Weak| and {Value5} |Temporary Firepower Down| to each enemy. For each enemy on the battlefield, gain {Value6} |Spirit|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |허약| {Value4} 와 |일시 화력 저하| {Value5} 를 줍니다. 각 적마다 |영력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合虚弱和 {Value5} 点暂失火力，场上每有一个敌人自身获得 {Value6} 点灵力."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|弱体|を {Value4} ターン与え、各敵の|霊力|を {Value5} 減少させる。戦場の敵1体につき|火力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{ActiveCostIcon}Apply |Vulnerable| for {Value4} turns to each enemy and reduce each enemy's |Spirit| by {Value5}. For each enemy on the battlefield, gain {Value6} |Firepower|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |취약|을 {Value4}턴 주고, 각 적의 |영력|을 {Value5} 감소시킵니다. 전장의 적 1체마다 |화력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合|易伤|，并使每名敌人的|灵力|减少 {Value5} 点。场上每有一名敌人，获得 {Value6} 点|火力|。"
+      },
+      "authorText": {
+        "en": "{ActiveCostIcon}Apply {Value4} |Vulnerable| and {Value5} |Spirit Down| to each enemy. For each enemy on the battlefield, gain {Value6} |Firepower|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |취약| {Value4} 와 |영력 소실| {Value5} 를 줍니다. 각 적 마다 |화력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合易伤并减少每个敌人 {Value5} 点灵力，场上每有一个敌人获得 {Value6} 点火力."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBuffs",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|火力|、|霊力|、|神恩|を {Value1} 得る。\n全ての敵に|火力|と|霊力|を {Value2} 与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain {Value1} |Firepower|, |Spirit| and |Divine Favor|.\nApply {Value2} |Firepower| and |Spirit| to each enemy.",
+        "ko": "|화력|, |영력|, |은총|을 {Value1} 얻습니다.\n모든 적에게 |화력|과 |영력|을 {Value2} 줍니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|、|灵力|和|神恩|。\n对所有敌人施加 {Value2} 点|火力|和|灵力|。"
+      },
+      "authorText": {
+        "en": "Gain {Value1} |Firepower|, |Spirit| and |Divine Favor|. \nEach enemy gains {Value2} |Firepower| and |Spirit|. ",
+        "ko": "|화력|, |영력|, |은총|을 {Value1} 얻습니다.  \n모든 적에게 |화력|과 |영력|을 {Value2} 줍니다.",
+        "zh-Hans": "获得 {Value1} |火力| 、 |灵力| 、 |神恩| 。\n所有敌人获得 {Value2} |火力| 、 |灵力| 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。\n{PassiveCostIcon}{PlayerName} のターン終了時、<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{Indent}Lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName}의 턴 종료 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "{Indent}失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。\n{PassiveCostIcon}{PlayerName}的回合结束时，失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。"
+      },
+      "authorText": {
+        "en": "{Indent}Lose {Value2} Gold, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} Gold, gain {Shield} |Barrier|.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 종료 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "{Indent}失去 {Value2} 金币，获得 {Shield} 护盾.\n{PassiveCostIcon}回合结束时，失去 {Value2} 金币，获得 {Shield} 护盾."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterHeal",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "戦闘終了時、ライフを {Value1} 得る。\nターン終了時、ライフ獲得量を {Value2} 減らす。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "At the end of combat, gain {Value1} life.\nAt the end of the turn, reduce this life gain by {Value2}.",
+        "ko": "전투 종료 시 체력을 {Value1} 회복합니다.\n턴 종료 시, 이 체력 회복량을 {Value2} 줄입니다.",
+        "zh-Hans": "战斗结束时，恢复 {Value1} 点生命。\n回合结束时，该恢复量减少 {Value2} 点。"
+      },
+      "authorText": {
+        "en": "At the end of combat, gain {Value1} life. \nAt the end of the turn, reduce the life gain by {Value2}. ",
+        "ko": "전투 종료 시 체력을 {Value1} 얻습니다.  \n턴 종료 시, 이 체력 획득량을 {Value2} 줄입니다.",
+        "zh-Hans": "战斗结束时，获得 {Value1} 生命值\n每当回合结束时，回复的生命值减少 {Value2}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC8",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|臨時火力ダウン|を {Value1} と|チャージ|を4得る。\n{PlayerName} の次のターン開始時、|チャージ|を4得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain {Value1} |Temporary Firepower Down| and 4 |Charge|.\nAt the start of {PlayerName}'s next turn, gain 4 |Charge|.",
+        "ko": "|일시 화력 저하| {Value1}과 |충전| 4를 얻습니다.  \n{PlayerName}의 다음 턴 시작 시, |충전| 4를 얻습니다.",
+        "zh-Hans": "获得 {Value1} 点|暂失火力|和 4 层|充能|。\n{PlayerName}的下个回合开始时，获得 4 层|充能|。"
+      },
+      "authorText": {
+        "en": "Gain {Value1} |Temporary Firepower Down| and 4 |Charge|. \nAt the start of {PlayerName}'s next turn, gain 4 |Charge|. ",
+        "ko": "|일시 화력 저하| {Value1} 과 |충전| 4를 얻습니다.  \n{PlayerName} 의 다음 턴 시작 시, |충전| 4를 얻습니다.",
+        "zh-Hans": "获得 {Value1} |暂失火力| 和 4 层充能\n下个回合开始时，获得4层充能"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC13",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} の次のターン開始時、|起床！|を {Value1} 枚手札に加える。 {PlayerName} のターンを終了する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "At the start of {PlayerName}'s next turn, add {Value1} |Wake Up!| to the hand. End {PlayerName}'s turn.",
+        "ko": "{PlayerName}의 다음 턴 시작 시, |일어나!| {Value1}장을 손에 추가합니다. {PlayerName}의 턴을 종료합니다.",
+        "zh-Hans": "{PlayerName}的下个回合开始时，将 {Value1} 张|起床！|加入手中。结束{PlayerName}的回合。"
+      },
+      "authorText": {
+        "en": "At the start of {PlayerName}'s next turn, add {Value1} |Wake Up!| to the hand. End {PlayerName}'s turn. ",
+        "ko": "{PlayerName} 의 다음 턴 시작 시, |일어나!| {Value1} 장을 손에 추가합니다.  \n{PlayerName} 의 턴을 종료합니다.",
+        "zh-Hans": "下回合开始时，将 {Value1} 张 |起床！| 加入手中，结束玩家的回合."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterDraw",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} のターン開始時、ランダムにドローする代わりに、ドロー数と同じ枚数のカードを|山札|から選んで手札に加える。\n|山札|にカードがない場合、残りのカードを|捨て札|と|廃棄場|から選ぶ。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "At the start of {PlayerName}'s turn, instead of drawing cards at random, choose cards from the |draw pile| equal in number to the cards that would be drawn and add them to the hand.\nIf the |draw pile| is empty, choose the remaining cards from the |discard pile| and the |Exile| area.",
+        "ko": "{PlayerName}의 턴 시작 시, 카드를 무작위로 뽑는 대신 뽑을 카드 수와 같은 수의 카드를 |뽑을 카드 더미|에서 골라 손으로 가져옵니다.\n|뽑을 카드 더미|에 카드가 없으면, 남은 카드는 |버린 카드 더미|와 |소멸| 구역에서 고릅니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，不再随机抽牌，而是从|抽牌堆|中选择与抽牌数相同数量的牌加入手中。\n如果|抽牌堆|中没有牌，则从|弃牌堆|和|放逐|区中选择剩余的牌。"
+      },
+      "authorText": {
+        "en": "At the start of {PlayerName}'s turn, {PlayerName} will not draw cards. Instead, choose the same number of cards from the draw pile. \nIf the draw pile is empty, choose the remaining cards from the discard pile and the exile area. ",
+        "ko": "{PlayerName} 의 턴 시작 시 카드를 뽑지 않고, 대신 뽑을 카드 더미에서 같은 수만큼 직접 고릅니다.  \n뽑을 카드 더미가 비어있다면, 버린 카드 더미와 소멸된 카드에서 남은 카드를 고릅니다.",
+        "zh-Hans": "回合开始时，不再随机抽卡，而是从 |抽牌堆| 内选择相当于该次抽卡数量的卡牌\n如果 |抽牌堆| 内没有卡，则剩余卡牌从 |弃牌堆| 和 |放逐区| 选择"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PassiveCostIcon}  ターン終了時、|帯電|を {Value1} 得る。（1ターン継続）",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{PassiveCostIcon}  At the end of the turn, gain {Value1} |Static Charge| (lasts 1 turn).",
+        "ko": "{PassiveCostIcon}  턴 종료 시, |정전기|를 {Value1} 얻습니다. (1턴 지속)",
+        "zh-Hans": "{PassiveCostIcon}  回合结束时，获得 {Value1} 层|带电|（持续 1 回合）。"
+      },
+      "authorText": {
+        "en": "{PassiveCostIcon}  At the end of {PlayerName}'s turn, gain {Value1} |Static Charge| for 1 turn.",
+        "ko": "{PassiveCostIcon}  {PlayerName} 의 다음 턴 까지 |정전기|를 {Value1} 얻습니다.",
+        "zh-Hans": "{PassiveCostIcon}  回合结束时，获得 {Value1} 层带电，持续 1 回合."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|天衣無縫|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|天衣无缝|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层 |天衣无缝|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze2",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "強行突破",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "강행 돌파",
+        "zh-Hans": "强行突破"
+      },
+      "authorText": {
+        "ko": "돌격 앞으로",
+        "zh-Hans": "硬上"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockB",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブロック|を {Block} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} |格挡|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultiAttack",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Damage} ダメージを {Value1} 回与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 씩 {Value1} 번 줍니다.",
+        "zh-Hans": "造成 {Damage} 伤害 {Value1} 次"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}  |天衣無縫|を {Value4} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{UltimateCostIcon}  获得 {Value4} 层|天衣无缝|。"
+      },
+      "authorText": {
+        "zh-Hans": "{UltimateCostIcon}  获得 {Value4} 层天衣无缝."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC15",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「時の回響の剣」-動",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "\"Sword of Echoing Time\" - Dynamic"
+      },
+      "authorText": {
+        "en": "“Sword of Echoing Time - Dynamic\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC14",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|火力ダウン|、|脱力|、|臨時火力ダウン|を {Value1} 得る。\n|霊力|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain {Value1} |Firepower Down|, |Weak| and |Temporary Firepower Down|.\nGain {Value2} |Spirit|.",
+        "ko": "|화력 소실|, |허약|, |일시 화력 저하|를 {Value1} 얻습니다.\n|영력|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 层|失去火力|、|虚弱|、|暂失火力|。\n获得 {Value2} 点|灵力|。"
+      },
+      "authorText": {
+        "en": "Gain {Value1} |Firepower Down|, |Weak| and |Temporary Firepower Down|. \nGain {Value2} |Spirit|. ",
+        "ko": "|화력 소실| {Value1}, |허약| {Value1}, |일시 화력 저하| {Value1} 을 얻습니다.  \n|영력|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} |失去火力| 、 |虚弱| 、 |暂失火力| 。\n获得 {Value2} |灵力| 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC15",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} の次のターン開始前、ブロックされなかったダメージを与えた時、その数値分の|タイムパルス|を得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Before the start of {PlayerName}'s next turn, whenever {PlayerName} deals unblocked damage, gain |Time Pulse| equal to that amount.",
+        "ko": "{PlayerName}의 다음 턴 시작 전까지, {PlayerName}가 막히지 않은 공격 피해를 줄 때마다 그만큼 |시간 펄스|를 얻습니다.",
+        "zh-Hans": "{PlayerName}的下个回合开始前，每当造成未被阻挡的伤害，获得等量的|时域冲击|。"
+      },
+      "authorText": {
+        "en": "Before the start of {PlayerName}'s next turn, whenever {PlayerName} deals unblocked attack damage, gain that much |Time Pulse|. ",
+        "ko": "{PlayerName} 의 다음 턴 시작 전까지, {PlayerName} 가 막히지 않은 공격 피해를 줄 때마다 그만큼 |시간 펄스|를 얻습니다.",
+        "zh-Hans": "下一个回合开始前，造成未被阻挡的伤害时，获得等量的|时域冲击|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUnplayable",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">を得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s lost life.",
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴 종료 시, 잃은 체력의 1/{Value2}만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.",
+        "zh-Hans": "|手牌中|：{PlayerName}的回合结束时，获得相当于已损失生命值 1/{Value2} 的<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s missing life. ",
+        "ko": "|손패에 있는 동안|: {PlayerName} 의 턴 종료 시, 잃은 체력의 1/{Value2} 만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.",
+        "zh-Hans": "|在手中时|: {PlayerName} 的回合结束时，获得相当于 {Value2} 分之一的已损失生命值的<sprite=\"Point\" name=\"Power\">"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC9",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブロック|を {Block} 得る。\n|成長|：|ブロック|の増加量を2にし、増加量を倍にする。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n|成长|：|格挡|增加 2，然后使增加量翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} |格挡|\n|成长|：|格挡|效果增加2，每使用一次增加的效果翻倍一次（乘方计算）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAccurateAttack",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "対象に {Damage} ダメージを与え、他の全ての敵に {Value1} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对目标造成 {Damage} 点伤害，对其他所有敌人造成 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 伤害，并对其他敌人造成 {Value1} 伤害（一半伤害）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter3",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブルーポイント|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|포인트|를 {Value1} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 点|蓝点|。"
+      },
+      "authorText": {
+        "ko": "이번 전투로 얻는 점수가 {Value1} 증가합니다.",
+        "zh-Hans": "获得 {Value1} |蓝点|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAttackW",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Damage} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 伤害"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockAndBarrier",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "幼き心の有頂天",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "동심의 유정천"
+      },
+      "authorText": {
+        "ko": "아이의 마음을 통해 본 유정천"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGainMana",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Mana} を得て、|オーバードラフト| {Value1}。\n |消耗品【{DeckCounter}】|",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain {Mana}, |Overdraft| {Value1}.\n |Limited【{DeckCounter}】|",
+        "ko": "{Mana}를 얻고, |가불| {Value1}.\n |사용 제한 [{DeckCounter}]|",
+        "zh-Hans": "获得{Mana}，|透支| {Value1}。\n|消耗品【{DeckCounter}】|"
+      },
+      "authorText": {
+        "en": "Gain {Mana}, |Overdraft| {Value1}. \n |Limited 【{DeckCounter}】|",
+        "ko": "{Mana} 를 얻고, |가불| {Value1}.  \n|사용 제한 【{DeckCounter}】|",
+        "zh-Hans": "获得 {Mana} ， |透支| {Value1}\n |消耗品【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze2",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|霊力ダウン|、|脆弱化|、|弱体|を {Value1} 得る。\n|火力|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain {Value1} |Spirit Down|, |Frail| and |Vulnerable|.\nGain {Value2} |Firepower|.",
+        "ko": "|영력 소실|, |연약|, |취약|을 {Value1} 얻습니다.\n|화력|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 层|失去灵力|、|脆弱|、|易伤|。\n获得 {Value2} 点|火力|。"
+      },
+      "authorText": {
+        "en": "Gain {Value1} |Spirit Down|, |Frail| and |Vulnerable|. \nGain {Value2} |Firepower|. ",
+        "ko": "|영력 저하|, |연약|, |취약|을 {Value1} 얻습니다.  \n|화력|을 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} |失去灵力| 、 |脆弱| 、 |易伤| 。\n获得 {Value2} |火力| 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC18",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージを全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "|When drawn|: Set {PlayerName}'s life to {Value1} and gain 50% life steal until the end of the turn. Deal {Damage} damage to each enemy, and deal additional damage equal to {PlayerName}'s max life to each enemy.\nIgnores the effects of |Optical Camouflage|.\n|Expel|: Fully heal.",
+        "ko": "|카드를 뽑을 시|: {PlayerName}의 체력을 {Value1}(으)로 만들고, 턴 종료까지 50% 생명력 흡수를 얻습니다. 모든 적에게 피해를 {Damage} 주고, {PlayerName}의 최대 체력만큼 모든 적에게 추가 피해를 줍니다.\n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
+        "zh-Hans": "|抽取时|：将{PlayerName}的生命值设为 {Value1}，并获得50%吸血，持续到回合结束。对所有敌人造成 {Damage} 点伤害，并额外对所有敌人造成等同于{PlayerName}最大生命值的伤害。\n无视|光学迷彩|的效果。\n|退治|：回复全部生命值。"
+      },
+      "authorText": {
+        "en": "|When drawn|: Set {PlayerName}'s life to {Value1}, gain 50% life steal until the end of the turn. Deal {Damage} to each enemy, deal extra damage equal to {PlayerName}'s max life to each enemy. \nIgnores the effects of |Optical Camouflage|. \n|Expel|: Heal all life. ",
+        "ko": "|뽑았을 때|: {PlayerName} 의 체력을 {Value1} 로 설정하고, 턴 종료까지 생명력 흡수 50%를 얻습니다.  \n모든 적에게 피해를 {Damage} 주고, {PlayerName} 의 최대 체력만큼 추가 피해를 줍니다.  \n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
+        "zh-Hans": "抽到时，生命值变为 {Value1} ，获得 50% 吸血效果，持续至本回合结束，对所有敌人造成 {Damage} 伤害，\n额外对所有敌人造成相当于主角最大生命值的伤害.\n无视 |光学迷彩| 的效果\n如果|退治|任何目标，则回复所有生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterLoseHp",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ライフ|を {Value1} 失う。\n|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Lose {Value1} |life|.\nGain {Shield} |Barrier|.",
+        "ko": "|체력|을 {Value1} 잃습니다.\n|보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "失去 {Value1} 点|生命|。\n获得 {Shield} 点|护盾|。"
+      },
+      "authorText": {
+        "en": "Lose {Value1} life. \nGain {Shield} |Barrier|.",
+        "ko": "체력을 {Value1} 잃습니다.  \n|보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "失去 {Value1} |生命|.\n获得 {Shield} |护盾|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}  |グレイズ|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{ActiveCostIcon}  获得 {Value2} 层|闪避|。"
+      },
+      "authorText": {
+        "zh-Hans": "{ActiveCostIcon}  获得 {Value2} 层闪避."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。\n{PassiveCostIcon}{PlayerName} のターン開始時、<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{Indent}Gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName}의 턴 시작 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.",
+        "zh-Hans": "{Indent}获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。\n{PassiveCostIcon}{PlayerName}的回合开始时，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。"
+      },
+      "authorText": {
+        "en": "{Indent}Gain {Value2} Gold, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} Gold, lose {Value31} life.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 시작 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.",
+        "zh-Hans": "{Indent}获得 {Value2} 金币，失去 {Value31} 点生命值.\n{PassiveCostIcon}回合开始时，获得 {Value2} 金币，失去 {Value31} 点生命值."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenshiConsider",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "以下の3つの効果から1つをランダムに得る：\n|グレイズ|を {Value1} 得る。\n|ブロック|を {Block} 得る。\n|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain 1 of the following 3 effects at random:\nGain {Value1} |Graze|.\nGain {Block} |Block|.\nGain {Shield} |Barrier|.",
+        "ko": "다음 3가지 효과 중 하나를 무작위로 얻습니다:\n|그레이즈|를 {Value1} 얻습니다.\n|방어|를 {Block} 얻습니다.\n|보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "从以下 3 种效果中随机获得 1 种：\n获得 {Value1} 层|闪避|。\n获得 {Block} 点|格挡|。\n获得 {Shield} 点|护盾|。"
+      },
+      "authorText": {
+        "en": "Gain 1 of the 3 following effects at random: \nGain {Value1} |Graze|.\nGain {Block} |Block|.\nGain {Shield} |Barrier|.",
+        "ko": "무작위로 다음 3가지 효과 중 하나를 얻습니다:  \n|그레이즈|를 {Value1} 얻습니다.  \n|방어|를 {Block} 얻습니다.  \n|보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "从以下3种效果中随机获得1种\n获得 {Value1} |闪避|.\n获得 {Block} |格挡|.\n获得 {Shield} |护盾|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} を失い、<sprite=\"Point\" name=\"Power\">を {Value8} と|天衣無縫|を49ターン得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{UltimateCostIcon}Lose {Value7} <sprite=\"Point\" name=\"Gold\">, gain {Value8} <sprite=\"Point\" name=\"Power\"> and |Flawless| for 49 turns.",
+        "ko": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\">를 {Value7} 잃고, <sprite=\"Point\" name=\"Power\">를 {Value8} 얻으며 |천의무봉|을 49턴 얻습니다.",
+        "zh-Hans": "{UltimateCostIcon}失去 {Value7} 点<sprite=\"Point\" name=\"Gold\">，获得 {Value8} 点<sprite=\"Point\" name=\"Power\">以及 49 回合|天衣无缝|。"
+      },
+      "authorText": {
+        "en": "{UltimateCostIcon}Lose {Value7} Gold, gain {Value8} Power and 49 |Flawless|.",
+        "ko": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} 를 잃고, <sprite=\"Point\" name=\"Power\"> {Value8} 을 얻으며 |천의무봉|을 49 얻습니다.",
+        "zh-Hans": "{UltimateCostIcon}失去 {Value7} 金币，获得 {Value8} 点P和 49 回合天衣无缝."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExtraTurn",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「大気圏は我が手中にあり」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "\"The Atmosphere Is in My Hands\"",
+        "ko": "「대기권은 내 손안에 있다」"
+      },
+      "authorText": {
+        "en": "All the Atmosphere is Within My Reach!*",
+        "ko": "*대기권은 내 손 안에 있노라*"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAttackR",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Damage} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 伤害"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockAndBarrier",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} が敗北する状況でライフを全回復する。発動後、次々のターン開始時に {PlayerName} は敗北する。\n戦闘中1回のみ発動し、展示品：紺珠の薬（所持している場合）の使用後にのみ発動する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "When {PlayerName} would be defeated, heal to full life. After this triggers, {PlayerName} is defeated at the start of the turn after next.\nTriggers only once per combat, and only after Exhibit: Ultramarine Orb Elixir (if owned) has been used.",
+        "ko": "{PlayerName}가 패배할 상황에서 체력을 전부 회복합니다. 발동 후, 다다음 턴 시작 시 {PlayerName}는 패배합니다.\n전투당 한 번만 발동하며, 전시품: 감주의 약(소지 중인 경우)을 사용한 후에만 발동합니다.",
+        "zh-Hans": "当{PlayerName}即将被击败时，回复至满生命。触发后，{PlayerName}会在下下个回合开始时被击败。\n每场战斗仅触发一次，且仅在展品：绀珠之药（若持有）使用之后才会触发。"
+      },
+      "authorText": {
+        "en": "When {PlayerName} would be defeated, heal to full. After triggering, {PlayerName} loses the game at the start of the turn after the next turn. \nWill only take effect once per combat and after Exhibit: Ultramarine Orb Elixir (if in possession) has been used. ",
+        "ko": "{PlayerName} 가 패배할 상황에서 체력을 전부 회복합니다. 발동 후, 다다음 턴 시작 시 {PlayerName} 는 패배합니다.  \n전투당 한 번만 발동하며, |전시품: 감주의 약| 사용 이후에만 효과가 발생합니다.",
+        "zh-Hans": "当受到致命伤害时，回复至满血并在两个回合后的回合开始时死亡\n每场战斗只会生效一次，而且会在展品：绀珠药（如果有）使用之后才能触发"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。\n{PassiveCostIcon}{PlayerName} のターン終了時、<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{Indent}Lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName}의 턴 종료 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "{Indent}失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。\n{PassiveCostIcon}{PlayerName}的回合结束时，失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。"
+      },
+      "authorText": {
+        "en": "{Indent}Lose {Value2} Gold, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} Gold, gain {Shield} |Barrier|.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 종료 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.",
+        "zh-Hans": "{Indent}失去 {Value2} 金币，获得 {Shield} 护盾.\n{PassiveCostIcon}回合结束时，失去 {Value2} 金币，获得 {Shield} 护盾."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC6",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン終了まで、カードをプレイする度、あらゆる来源のダメージが1回倍増される。7枚目のカードをプレイした後、 {PlayerName} のターンを終了する。\n全ての敵に|火力|と|霊力|を99与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Until the end of this turn, whenever a card is played, damage from all sources is doubled once. After the 7th card is played, end {PlayerName}'s turn.\nApply 99 |Firepower| and |Spirit| to each enemy.",
+        "ko": "이번 턴 종료까지 카드를 사용할 때마다 모든 출처의 피해가 한 번 두 배가 됩니다. 7번째 카드를 사용한 뒤 {PlayerName}의 턴을 종료합니다.\n모든 적에게 |화력|과 |영력|을 99 줍니다.",
+        "zh-Hans": "直到本回合结束，每打出一张牌，所有来源的伤害翻倍一次。打出第 7 张牌后，结束{PlayerName}的回合。\n对所有敌人施加 99 点|火力|和|灵力|。"
+      },
+      "authorText": {
+        "en": "Before the end of this turn, whenever a card is played, damage dealt from all sources is doubled once. {PlayerName}'s turn ends after the 7th card is played. \nEach enemy gains 99 |Firepower| and |Spirit|. ",
+        "ko": "이번 턴 종료 전까지 카드를 사용할 때 마다, 가하는 피해량이 두 배씩 증가합니다. {PlayerName} 의 턴은 7번째 카드 사용 후 종료됩니다.  \n모든 적은 |화력|과 |영력|을 99 얻습니다.",
+        "zh-Hans": "本回合结束前，每打出一张牌，造成的任何来源的伤害翻倍一次。打出第7张牌之后结束回合.\n所有敌人获得99|火力|和|灵力|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PassiveCostIcon}  ターン終了時、|帯電|を {Value1} 得る。（1ターン継続）",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{PassiveCostIcon}  At the end of the turn, gain {Value1} |Static Charge| (lasts 1 turn).",
+        "ko": "{PassiveCostIcon}  턴 종료 시, |정전기|를 {Value1} 얻습니다. (1턴 지속)",
+        "zh-Hans": "{PassiveCostIcon}  回合结束时，获得 {Value1} 层|带电|（持续 1 回合）。"
+      },
+      "authorText": {
+        "en": "{PassiveCostIcon}  At the end of {PlayerName}'s turn, gain {Value1} |Static Charge| for 1 turn.",
+        "ko": "{PassiveCostIcon}  {PlayerName} 의 다음 턴 까지 |정전기|를 {Value1} 얻습니다.",
+        "zh-Hans": "{PassiveCostIcon}  回合结束时，获得 {Value1} 层带电，持续一回合."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC10",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン中、攻撃カードをプレイする度、 {PlayerName} の次のターン開始時に|臨時火力|を {Value1} と|臨時霊力|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이번 턴 동안 공격 카드를 사용할 때마다, {PlayerName}의 다음 턴 시작 시 |일시 화력| {Value1}과 |일시 영력| {Value1}을 얻습니다.",
+        "zh-Hans": "本回合中，每打出一张攻击牌，{PlayerName}的下个回合开始时获得 {Value1} 点|暂得火力|和 {Value1} 点|暂得灵力|。"
+      },
+      "authorText": {
+        "ko": "이번 턴 동안 공격 카드를 사용할 때마다, {PlayerName} 의 다음 턴 시작 시 |일시 화력| {Value1} 과 |일시 영력| {Value1} 을 얻습니다.",
+        "zh-Hans": "本回合内每打出一张攻击牌，下一个回合开始时获得 {Value1} |暂得火力| 和 |暂得灵力|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultiAttack",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "衝撃",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "충격"
+      },
+      "authorText": {
+        "ko": "충격의 퍼스트 불릿"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC7",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|支払ったマナの色1種類につき|: 全ての敵に {Damage} ダメージを与え、|ブロック|を {Block} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "|For each color of mana spent|: Deal {Damage} damage to each enemy and gain {Block} |Block|.",
+        "ko": "|지불한 마나의 색상 1종류마다|: 모든 적에게 피해를 {Damage} 주고, |방어|를 {Block} 얻습니다.",
+        "zh-Hans": "|每支付一种颜色的法力|：对所有敌人造成 {Damage} 点伤害，获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "en": "|For each mana of a different color spent|: Deal {Damage} damage to each enemy, gain {Block} |Block|. ",
+        "ko": "|서로 다른 색상의 마나를 지불할 시|: 모든 적에게 피해를 {Damage} 주고, |방어|를 {Block} 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 伤害，获得 {Block} |格挡|\n每支付一点不同颜色的法力额外触发一次"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "疫病神・女苑",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "죠온, 역병신"
+      },
+      "authorText": {
+        "ko": "죠온, 재액신"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC16",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「時の回響の剣」-静",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "\"Sword of Echoing Time\" - Static"
+      },
+      "authorText": {
+        "en": "Sword of Echoing Time - Static"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}  |グレイズ|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{ActiveCostIcon}  获得 {Value2} 层|闪避|。"
+      },
+      "authorText": {
+        "zh-Hans": "{ActiveCostIcon}  获得 {Value2} 层闪避."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|脱力|を {Value4} ターンと|臨時火力ダウン|を {Value5} 与える。戦場の敵1体につき|霊力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{ActiveCostIcon}Apply |Weak| for {Value4} turns and {Value5} |Temporary Firepower Down| to each enemy. For each enemy on the battlefield, gain {Value6} |Spirit|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |허약|을 {Value4}턴, |일시 화력 저하|를 {Value5} 줍니다. 전장의 적 1체마다 |영력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合|虚弱|和 {Value5} 点|暂失火力|。场上每有一名敌人，获得 {Value6} 点|灵力|。"
+      },
+      "authorText": {
+        "en": "{ActiveCostIcon}Apply {Value4} |Weak| and {Value5} |Temporary Firepower Down| to each enemy. For each enemy on the battlefield, gain {Value6} |Spirit|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |허약| {Value4} 와 |일시 화력 저하| {Value5} 를 줍니다. 각 적마다 |영력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合虚弱和 {Value5} 点暂失火力，场上每有一个敌人自身获得 {Value6} 点灵力."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}  |天衣無縫|を {Value4} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{UltimateCostIcon}  获得 {Value4} 层|天衣无缝|。"
+      },
+      "authorText": {
+        "zh-Hans": "{UltimateCostIcon}  获得 {Value4} 层天衣无缝."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultipleKeywords",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "ダメージを受けた時、ライフを {Value1} 回復する。\n戦闘中、最初の桃子！のみ有効。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Whenever damage is taken, heal {Value1} life.\nOnly the first Peach! takes effect each combat.",
+        "ko": "피해를 받을 때마다 체력을 {Value1} 회복합니다.\n전투당 첫 번째 복숭아!만 발동합니다.",
+        "zh-Hans": "受到伤害时，恢复 {Value1} 点生命。\n每场战斗仅第一张桃子！生效。"
+      },
+      "authorText": {
+        "en": "Whenever {PlayerName} takes damage, gain {Value1} life. \nOnly the first Peach! will take effect each combat. ",
+        "ko": "{PlayerName} 가 피해를 받을 때마다 체력을 {Value1} 회복합니다.  \n전투당 첫 번째 복숭아!만 발동합니다.",
+        "zh-Hans": "受到伤害时，回复 {Value1} 生命值，\n每场战斗中，只有第一个桃子有效"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}全ての敵に悪疫をかけ、次のターン終了時に倒す。影響を与えた敵1体につき、ライフを {Value7} 失う。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{UltimateCostIcon}모든 적에게 역병을 걸어, 다음 턴 종료 시 쓰러트립니다. 영향을 받은 적 1체마다 체력을 {Value7} 잃습니다.",
+        "zh-Hans": "{UltimateCostIcon}使所有敌人染上瘟疫，并在下一回合结束时将其击败。每影响一名敌人，失去 {Value7} 点生命。"
+      },
+      "authorText": {
+        "ko": "{UltimateCostIcon}모든 적에게 역병을 부여하여, 적의 턴 종료 시 처치합니다. 각 적마다 체력을 {Value7} 잃습니다.",
+        "zh-Hans": "{UltimateCostIcon}令所有敌人染上绝症并在下一回合结束时死亡,每影响到一个敌人，失去 {Value7} 生命值"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC5",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "敵に {Damage} ダメージを与える。\n|退治|時：他の全ての敵に3倍のダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Deal {Damage} damage to an enemy.\n|Expel|: Deal 3 times as much damage to each other enemy.",
+        "ko": "적에게 피해를 {Damage} 줍니다.\n|퇴치|: 다른 모든 적에게 피해를 3배로 줍니다.",
+        "zh-Hans": "对敌人造成 {Damage} 点伤害。\n|退治|时：对其他所有敌人造成 3 倍伤害。"
+      },
+      "authorText": {
+        "en": "Deal {Damage} damage. \n|Expel|: Deal 3 times as much damage to each other enemy. ",
+        "ko": "피해를 {Damage} 줍니다.  \n|퇴치|: 다른 모든 적에게 피해를 3배 줍니다.",
+        "zh-Hans": "对敌人造成 {Damage} 伤害\n|退治|时：对其他敌人造成3倍伤害."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC12",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "以下の状態からランダムに1つを敵に与える：\n|溺水|を {Value1}。\n|毒|を {Value2}。\n|ロックオン|を {Value3}。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Apply 1 of the following effects to an enemy at random:\n{Value1} |Drowning|.\n{Value2} |Poison|.\n{Value3} |Lock On|.",
+        "ko": "무작위로 다음 효과 중 하나를 적에게 줍니다:\n|침수| {Value1}.\n|중독| {Value2}.\n|록온| {Value3}.",
+        "zh-Hans": "从以下状态中随机选择 1 种施加给敌人：\n{Value1} 层|溺水|。\n{Value2} 层|中毒|。\n{Value3} 层|锁定|。"
+      },
+      "authorText": {
+        "en": "Apply one of the following effects at random: \n{Value1} |Drowning|. \n{Value2} |Poison|. \n{Value3} |Lock On|. ",
+        "ko": "무작위로 다음 효과 중 하나를 줍니다:  \n|침수| {Value1}.  \n|중독| {Value2}.  \n|록온| {Value3}.",
+        "zh-Hans": "从以下3种状态中随机选择1种施加给敌人\n{Value1} 层 |溺水|.\n{Value2} 层 |中毒|.\n{Value3} 层 |锁定|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC11",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "防御カードをプレイする度、|ブロック|を {Value1} と|バリア|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어 카드를 사용할 때마다, |방어| {Value1}과 |보호막| {Value1}을 얻습니다.",
+        "zh-Hans": "每打出一张防御牌，获得 {Value1} 点|格挡|和 {Value1} 点|护盾|。"
+      },
+      "authorText": {
+        "ko": "방어 카드를 사용할 때마다, |방어| {Value1}, |보호막| {Value1} 을 얻습니다.",
+        "zh-Hans": "每打出一张防御牌，获得 {Value1} |格挡| 和 |护盾|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterXCost",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|マナを1点消費する度|:ライフを {Value1} 失い、<sprite=\"Point\" name=\"Gold\">を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "|For each mana spent|: Lose {Value1} life, gain {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "ko": "|마나를 1점 지불할 때마다|: 체력을 {Value1} 잃고, <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻습니다.",
+        "zh-Hans": "|每花费 1 点法力|：失去 {Value1} 点生命，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "en": "|For each mana spent|: Lose {Value1} life, gain {Value2} <sprite=\"Point\" name=\"Gold\">. ",
+        "ko": "|<sprite=\"\"ManaSprite\"\" name=\"\"1\"\">를 지불할 시|: 체력을 {Value1} 잃고, <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻습니다.",
+        "zh-Hans": "|每花费任意法力|: 失去 {Value1} 生命值，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExtraTurn",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} のターンを終了し、追加ターンを開始する。\nターン開始時、 {Value1} 枚のランダムなレアカードから1枚を選んで手札に加える。そのカードは|廃棄|と|虚無|を持つ。この効果は重複しない。\n|時間制限| {Mana}",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "End {PlayerName}'s turn, then take an extra turn.\nAt the start of the turn, choose 1 of {Value1} random Rare cards to add to the hand. It has |Exile| and |Ethereal|. This effect does not stack.\n|Time Limit| {Mana}",
+        "ko": "{PlayerName}의 턴을 종료하고, 내 턴을 한 차례 더 진행합니다.\n턴 시작 시, 무작위 희귀 카드 {Value1}장 중 1장을 골라 손으로 가져옵니다. 해당 카드는 |소멸|과 |휘발성|을 가집니다. 이 효과는 중첩되지 않습니다.\n|시간 제한| {Mana}",
+        "zh-Hans": "结束{PlayerName}的回合，进行一个额外的回合。\n回合开始时，从 {Value1} 张随机稀有牌中选择 1 张加入手中，它具有|放逐|、|虚无|。此效果不可叠加。\n|时间有限| {Mana}"
+      },
+      "authorText": {
+        "en": "End {PlayerName}'s turn. Then, take an extra turn.  \nAt the start of {PlayerName}'s turn, choose 1 of {Value1} random Rare cards to add to the hand. It has |Exile| and |Ethereal|. This effect does not stack. \n|Time Limit| {Mana}",
+        "ko": "{PlayerName} 의 턴을 종료하고, 내 턴을 한 차례 더 진행합니다.\n{PlayerName} 의 턴 시작 시, 무작위 희귀 카드 {Value1} 장 중 1장을 손에 추가합니다. 해당 카드는 |소멸|과 |휘발성|을 지닙니다. 이 효과는 중첩되지 않습니다.  \n|시간 제한| {Mana}",
+        "zh-Hans": "结束 {PlayerName} 的回合，开始一个额外回合\n每个回合开始时，从 {Value1} 张随机稀有牌中选择一张加入手中，具有 |放逐| 、 |虚无| 。这个效果不可叠加\n|时间有限| {Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenshiConsider7",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "ランダムなバフを {Value1} 個得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Gain {Value1} random buffs.",
+        "ko": "무작위 버프를 {Value1}개 얻습니다.",
+        "zh-Hans": "随机获得 {Value1} 个正面效果。"
+      },
+      "authorText": {
+        "en": "Gain {Value1} random buffs. ",
+        "ko": "무작위 버프를 {Value1} 개 얻습니다.",
+        "zh-Hans": "随机获得 {Value1} 个正面状态"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|弱体|を {Value4} ターン与え、各敵の|霊力|を {Value5} 減少させる。戦場の敵1体につき|火力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{ActiveCostIcon}Apply |Vulnerable| for {Value4} turns to each enemy and reduce each enemy's |Spirit| by {Value5}. For each enemy on the battlefield, gain {Value6} |Firepower|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |취약|을 {Value4}턴 주고, 각 적의 |영력|을 {Value5} 감소시킵니다. 전장의 적 1체마다 |화력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合|易伤|，并使每名敌人的|灵力|减少 {Value5} 点。场上每有一名敌人，获得 {Value6} 点|火力|。"
+      },
+      "authorText": {
+        "en": "{ActiveCostIcon}Apply {Value4} |Vulnerable| and {Value5} |Spirit Down| to each enemy. For each enemy on the battlefield, gain {Value6} |Firepower|.",
+        "ko": "{ActiveCostIcon}모든 적에게 |취약| {Value4} 와 |영력 소실| {Value5} 를 줍니다. 각 적마다 |화력|을 {Value6} 얻습니다.",
+        "zh-Hans": "{ActiveCostIcon}对所有敌人施加 {Value4} 回合易伤并减少每个敌人 {Value5} 点灵力，场上每有一个敌人获得 {Value6} 点火力."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterDebuff",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "全ての敵に|脱力|を {Value1} 与える。\n全ての敵に|弱体|を {Value1} 与える。\n全ての敵に|臨時火力ダウン|を {Value2} 与える。\n全ての敵に|火力ダウン|を2与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Apply {Value1} |Weak| to each enemy.\nApply {Value1} |Vulnerable| to each enemy.\nApply {Value2} |Temporary Firepower Down| to each enemy.\nApply 2 |Firepower Down| to each enemy.",
+        "ko": "모든 적에게 |허약|을 {Value1} 줍니다.\n모든 적에게 |취약|을 {Value1} 줍니다.\n모든 적에게 |일시 화력 저하|를 {Value2} 줍니다.\n모든 적에게 |화력 소실|을 2 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|虚弱|。\n对所有敌人施加 {Value1} 层|易伤|。\n对所有敌人施加 {Value2} 点|暂失火力|。\n对所有敌人施加 2 点|失去火力|。"
+      },
+      "authorText": {
+        "en": "Apply {Value1} |Weak| to each enemy. \nApply {Value1} |Vulnerable| to each enemy. \nApply {Value2} |Temporary Firepower Down| to each enemy. \nApply 2 |Firepower Down| to each enemy. ",
+        "ko": "모든 적에게 |허약|을 {Value1} 줍니다.  \n모든 적에게 |취약|을 {Value1} 줍니다.  \n모든 적에게 |일시 화력 저하|를 {Value2} 줍니다.  \n모든 적에게 |화력 저하|를 2 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} |虚弱|.\n对所有敌人施加 {Value1} |易伤|.\n所有敌人获得 {Value2} |暂失火力|.\n所有敌人失去 2点|火力|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterToken",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "マナを倍にする。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Double your current mana.",
+        "zh-Hans": "使现有法力翻倍。"
+      },
+      "authorText": {
+        "en": "Double existing mana. ",
+        "zh-Hans": "翻倍法力."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。\n{PassiveCostIcon}{PlayerName} のターン開始時、<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "{Indent}Gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName}의 턴 시작 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.",
+        "zh-Hans": "{Indent}获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。\n{PassiveCostIcon}{PlayerName}的回合开始时，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。"
+      },
+      "authorText": {
+        "en": "{Indent}Gain {Value2} Gold, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} Gold, lose {Value31} life.",
+        "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 시작 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.",
+        "zh-Hans": "{Indent}获得 {Value2} 金币，失去 {Value31} 点生命值.\n{PassiveCostIcon}回合开始时，获得 {Value2} 金币，失去 {Value31} 点生命值."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAoeAttack",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "全ての敵に {Damage} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "Deal {Damage} damage to each enemy.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "en": "Deal {Damage} damage to each enemy. ",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4104 @@
+{
+  "schema": 1,
+  "workshopId": "3835593957",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAshSanctuarySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until start of next turn, whenever you |Resurrect|, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の自分のターン開始時まで、自分が|リザレクション|するたび{Level}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "次の自分のターン開始時まで、自分が|リザレクション|するたび {Level} |バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUltR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "[Accuracy] Deal {Damage} damage {Value1} times to all enemies (+1 time per Resurrection this combat, max 5 / Current: {TotalHits}).\nThen die immediately. If resurrected, draw {Value2} cards and gain {Mana}.\n",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【精密】敵全体に{Damage}ダメージを{Value1}回与える（この戦闘中にリザレクションした回数1回につき+1回、最大5回／現在：{TotalHits}回）。\nその後、自分は即座に死亡する。リザレクションした場合、カードを{Value2}枚引き、{Mana}を得る。\n",
+        "ko": "【명중】적 전체에게 피해를 {Damage}씩 {Value1}회 줍니다(이 전투 중 리저렉션한 횟수 1회당 +1회, 최대 5회 / 현재: {TotalHits}회).\n그 후, 자신은 즉시 사망합니다. 리저렉션한 경우, 카드를 {Value2}장 뽑고 {Mana}를 얻습니다.\n",
+        "zh-Hans": "【精准】对所有敌人造成 {Value1} 次 {Damage} 点伤害（本场战斗中每复活过 1 次便 +1 次，最多 5 次／当前：{TotalHits} 次）。\n随后，自己立即死亡。若成功复活，抽 {Value2} 张牌并获得 {Mana}。\n",
+        "zh-Hant": "【精準】對所有敵人造成 {Value1} 次 {Damage} 點傷害（本場戰鬥中每復活過 1 次便 +1 次，最多 5 次／當前：{TotalHits} 次）。\n隨後，自己立即死亡。若成功復活，抽 {Value2} 張牌並獲得 {Mana}。\n"
+      },
+      "authorText": {
+        "ja": "|精密|敵全体に {Damage} ダメージを {Value1} 回与える（この戦闘中に蘇生した回数 1 回につき +1 回、最大 5 回／現在：{TotalHits} 回）。\nその後、自分は即座に死亡する。蘇生した場合、カードを {Value2} 枚引き、{Mana} を得る。\n",
+        "ko": "|정밀|적 전체에게 피해를 {Damage}씩 {Value1}회 줍니다(이 전투 중 소생한 횟수 1회당 +1회, 최대 5회 / 현재: {TotalHits}회).\n그 후, 자신은 즉시 사망합니다. 소생한 경우, 카드를 {Value2}장 뽑고 {Mana}를 얻습니다.\n",
+        "zh-Hans": "|精准|对所有敌人造成 {Value1} 次 {Damage} 点伤害（本场战斗中每复活过 1 次便 +1 次，最多 5 次／当前：{TotalHits} 次）。\n随后，自己立即死亡。若成功复活，抽 {Value2} 张牌并获得 {Mana}。\n",
+        "zh-Hant": "|精準|對所有敵人造成 {Value1} 次 {Damage} 點傷害（本場戰鬥中每復活過 1 次便 +1 次，最多 5 次／當前：{TotalHits} 次）。\n隨後，自己立即死亡。若成功復活，抽 {Value2} 張牌並獲得 {Mana}。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKeineGuardian",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Add 1 chosen card from your draw pile to your hand. If you have Resurrected this battle, it costs 0 this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}山札から好きなカードを1枚手札に加える。リザレクション済みなら、そのカードのコストはこのターン0になる。",
+        "ko": "{FriendA}뽑을 카드 더미에서 원하는 카드를 1장 손에 넣습니다. 리저렉션했다면, 그 카드의 비용은 이번 턴 동안 0이 됩니다.",
+        "zh-Hans": "{FriendA}从抽牌堆任选 1 张牌加入手中。若已复活过，该牌本回合费用变为 0。",
+        "zh-Hant": "{FriendA}從抽牌堆任選 1 張牌加入手中。若已復活過，該牌本回合費用變為 0。"
+      },
+      "authorText": {
+        "ja": "{FriendA}山札から好きなカードを 1 枚手札に加える。|リザレクション|済みなら、そのカードのコストはこのターン 0 になる。",
+        "ko": "{FriendA}뽑을 카드 더미에서 원하는 카드를 1장 손에 넣습니다. |리저렉션|했다면, 그 카드의 비용은 이번 턴 동안 0이 됩니다.",
+        "zh-Hans": "{FriendA}从抽牌堆任选 1 张牌加入手牌。若已|复活|过，该牌本回合费用变为 0。",
+        "zh-Hant": "{FriendA}從抽牌堆任選 1 張牌加入手牌。若已|復活|過，該牌本回合費用變為 0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouFullMoonHistoryEater",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Heal HP lost this turn (max {Value1}) and gain [Barrier] equal to the HP healed. Draw {Value2} cards.\n(Excludes self-inflicted death / Current heal & Barrier: {HealPreview})\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンに失ったライフ（最大{Value1}）を回復し、回復した量に等しいバリアを得る。カードを{Value2}枚引く。\n（自死による減少は含まない／現在の回復・バリア量：{HealPreview}）\n",
+        "ko": "이번 턴에 잃은 체력(최대 {Value1})을 회복하고, 회복한 양만큼 보호막을 얻습니다. 카드를 {Value2}장 뽑습니다.\n(자살로 인한 감소는 포함하지 않음 / 현재 회복 및 보호막량: {HealPreview})\n",
+        "zh-Hans": "恢复本回合失去的生命（最多 {Value1} 点），并获得等同于恢复量的护盾。抽 {Value2} 张牌。\n（不包含自杀减少的生命／当前恢复与护盾量：{HealPreview}）\n",
+        "zh-Hant": "恢復本回合失去的生命（最多 {Value1} 點），並獲得等同於恢復量的護盾。抽 {Value2} 張牌。\n（不包含自殺減少的生命／當前恢復與護盾量：{HealPreview}）\n"
+      },
+      "authorText": {
+        "ja": "このターンに失ったライフ（最大 {Value1}）を回復し、回復した量に等しい|バリア|を得る。カードを {Value2} 枚引く。\n（自死による減少は含まない／現在の回復・バリア量：{HealPreview}）\n",
+        "ko": "이번 턴에 잃은 체력(최대 {Value1})을 회복하고, 회복한 양만큼 |보호막|을 얻습니다. 카드를 {Value2}장 뽑습니다.\n(자살로 인한 감소는 포함하지 않음 / 현재 회복 및 보호막량: {HealPreview})\n",
+        "zh-Hans": "恢复本回合失去的生命（最多 {Value1} 点），并获得等同于恢复量的|护盾|。抽 {Value2} 张牌。\n（不包含自杀减少的生命／当前恢复与护盾量：{HealPreview}）\n",
+        "zh-Hant": "恢復本回合失去的生命（最多 {Value1} 點），並獲得等同於恢復量的|護盾|。抽 {Value2} 張牌。\n（不包含自殺減少的生命／當前恢復與護盾量：{HealPreview}）\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUndyingGrudgeFireSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you lose HP, gain {Level} Temp Firepower. While at or below half Max HP, increase attack damage by {BonusPercent}%.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを失うたび臨時火力{Level}を得る。ライフが最大ライフの半分以下の間、すべての攻撃ダメージが{BonusPercent}%増加する。",
+        "ko": "체력을 잃을 때마다 일시 화력을 {Level} 얻습니다. 체력이 최대 체력의 절반 이하인 동안, 모든 공격 피해가 {BonusPercent}% 증가합니다.",
+        "zh-Hans": "每当你失去生命时获得 {Level} 点暂得火力。当你的生命不高于最大生命值的一半时，所有攻击伤害提高 {BonusPercent}%。",
+        "zh-Hant": "每當你失去生命時獲得 {Level} 點暫得火力。當你的生命不高於最大生命值的一半時，所有攻擊傷害提高 {BonusPercent}%。"
+      },
+      "authorText": {
+        "ja": "ライフを失うたび |臨時火力| {Level} を得る。ライフが最大ライフの半分以下の間、すべての攻撃ダメージが {BonusPercent}% 増加する。",
+        "ko": "체력을 잃을 때마다 |임시 화력|을 {Level} 얻습니다. 체력이 최대 체력의 절반 이하인 동안, 모든 공격 피해가 {BonusPercent}% 증가합니다.",
+        "zh-Hans": "每当你失去生命时获得 {Level} 点|暂得火力|。当你的生命不高于最大生命的一半时，所有攻击伤害提高 {BonusPercent}%。",
+        "zh-Hant": "每當你失去生命時獲得 {Level} 點|暫得火力|。當你的生命不高於最大生命的一半時，所有攻擊傷害提高 {BonusPercent}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouCherishTimeInDeathSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect on your turn, reduce cost of {Level} cards in hand to 0 this turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中にリザレクションするたび、手札のカード{Level}枚のコストがこのターン0になる。",
+        "ko": "자신의 턴 중에 리저렉션할 때마다, 손에 있는 카드 {Level}장의 비용이 이번 턴 동안 0이 됩니다.",
+        "zh-Hans": "在你的回合中每当你复活时，使手牌中 {Level} 张牌本回合的费用变为 0。",
+        "zh-Hant": "在你的回合中每當你復活時，使手牌中 {Level} 張牌本回合的費用變為 0。"
+      },
+      "authorText": {
+        "ja": "自分のターン中に|リザレクション|するたび、手札のカード {Level} 枚のコストがこのターン 0 になる。",
+        "ko": "자신의 턴 중에 |리저렉션|할 때마다, 손에 있는 카드 {Level}장의 비용이 이번 턴 동안 0이 됩니다.",
+        "zh-Hans": "在你的回合中每当你|复活|时，使手牌中 {Level} 张牌本回合的费用变为 0。",
+        "zh-Hant": "在你的回合中每當你|復活|時，使手牌中 {Level} 張牌本回合的費用變為 0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBurningGrudgeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect, gain {Level} Firepower and {Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクションするたび、火力{Level}と{Mana}を得る。",
+        "ko": "리저렉션할 때마다, 화력 {Level}과 {Mana}를 얻습니다.",
+        "zh-Hans": "每当你复活时，获得 {Level} 点火力与 {Mana}。",
+        "zh-Hant": "每當你復活時，獲得 {Level} 點火力與 {Mana}。"
+      },
+      "authorText": {
+        "ja": "|リザレクション|するたび、|火力| {Level} と {Mana} を得る。",
+        "ko": "|리저렉션|할 때마다, |화력| {Level}과 {Mana}를 얻습니다.",
+        "zh-Hans": "每当你|复活|时，获得 {Level} 点|火力|与 {Mana}。",
+        "zh-Hant": "每當你|復活|時，獲得 {Level} 點|火力|與 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouMillenniumBambooSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is Exiled, gain {BlockGain} Block and apply {BurnGain} [Burn] to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが廃棄されるたび、{BlockGain}ブロックを得て、敵全体に火傷{BurnGain}を与える。",
+        "ko": "카드가 소멸될 때마다, 방어를 {BlockGain} 얻고 적 전체에게 화상을 {BurnGain} 부여합니다.",
+        "zh-Hans": "每当有卡牌被放逐时，获得 {BlockGain} 点格挡，并对所有敌人施加 {BurnGain} 层烧伤。",
+        "zh-Hant": "每當有卡牌被放逐時，獲得 {BlockGain} 點格擋，並對所有敵人施加 {BurnGain} 層燒傷。"
+      },
+      "authorText": {
+        "ja": "カードが|廃棄|されるたび、{BlockGain} |ブロック|を得て、敵全体に |火傷| {BurnGain} を与える。",
+        "ko": "카드가 |소멸|될 때마다, |방어|를 {BlockGain} 얻고 적 전체에게 |화상|을 {BurnGain} 부여합니다.",
+        "zh-Hans": "每当有卡牌被|放逐|时，获得 {BlockGain} 点|格挡|，并对所有敌人施加 {BurnGain} 层|烧伤|。",
+        "zh-Hant": "每當有卡牌被|放逐|時，獲得 {BlockGain} 點|格擋|，並對所有敵人施加 {BurnGain} 層|燒傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouStGermainAdvice",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block and draw {Value1} card.\nIf any enemy intends to attack, gain [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得て、カードを{Value1}枚引く。\n攻撃を予定している敵がいる場合、不死鳥の衣1を得る。\n",
+        "ko": "방어를 {Block} 얻고, 카드를 {Value1}장 뽑습니다.\n공격을 예정하고 있는 적이 있다면, 불사조의 옷을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡，抽 {Value1} 张牌。\n若有敌人意图进行攻击，获得 1 层不死鸟之衣。\n",
+        "zh-Hant": "獲得 {Block} 點格擋，抽 {Value1} 張牌。\n若有敵人意圖進行攻擊，獲得 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得て、カードを {Value1} 枚引く。\n攻撃を予定している敵がいる場合、|不死鳥の衣| 1 を得る。\n",
+        "ko": "|방어|를 {Block} 얻고, 카드를 {Value1}장 뽑습니다.\n공격을 예정하고 있는 적이 있다면, |불사조의 옷|을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|，抽 {Value1} 张牌。\n若有敌人意图进行攻击，获得 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|，抽 {Value1} 張牌。\n若有敵人意圖進行攻擊，獲得 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouRekindleFromAsh",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return 1 attack card from discard to hand and gain [Temp Firepower {Value1}].\nWhen you Resurrect, return this card from discard to hand (once per turn).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札から攻撃カードを1枚手札に加え、臨時火力{Value1}を得る。\n自分がリザレクションした時、このカードが捨て札にあるなら手札に戻る（1ターンに1回）。\n",
+        "ko": "버린 카드 더미에서 공격 카드를 1장 손에 넣고, 일시 화력을 {Value1} 얻습니다.\n자신이 리저렉션했을 때, 이 카드가 버린 카드 더미에 있다면 손으로 돌아옵니다(1턴에 1회).\n",
+        "zh-Hans": "从弃牌堆将 1 张攻击牌加入手中，并获得 {Value1} 点暂得火力。\n当你复活时，若此牌在弃牌堆中则回到手牌（每回合限1次）。\n",
+        "zh-Hant": "從棄牌堆將 1 張攻擊牌加入手中，並獲得 {Value1} 點暫得火力。\n當你復活時，若此牌在棄牌堆中則回到手牌（每回合限1次）。\n"
+      },
+      "authorText": {
+        "ja": "捨て札から攻撃カードを 1 枚手札に加え、|臨時火力| {Value1} を得る。\n自分が|リザレクション|した時、このカードが捨て札にあるなら手札に戻る（1ターンに1回）。\n",
+        "ko": "버린 카드 더미에서 공격 카드를 1장 손에 넣고, |임시 화력|을 {Value1} 얻습니다.\n자신이 |리저렉션|했을 때, 이 카드가 버린 카드 더미에 있다면 손으로 돌아옵니다(1턴에 1회).\n",
+        "zh-Hans": "从弃牌堆将 1 张攻击牌加入手牌，并获得 {Value1} 点|暂得火力|。\n当你|复活|时，若此牌在弃牌堆中则回到手牌（每回合限1次）。\n",
+        "zh-Hant": "從棄牌堆將 1 張攻擊牌加入手牌，並獲得 {Value1} 點|暫得火力|。\n當你|復活|時，若此牌在棄牌堆中則回到手牌（每回合限1次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouCherishTimeInDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect during your turn, reduce cost of {Value1} cards in hand to 0 for this turn.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中にリザレクションするたび、手札のカード{Value1}枚のコストがこのターン0になる。\n",
+        "ko": "자신의 턴 중에 리저렉션할 때마다, 손에 있는 카드 {Value1}장의 비용이 이번 턴 동안 0이 됩니다.\n",
+        "zh-Hans": "在你的回合中每当你复活时，使手牌中 {Value1} 张牌本回合的费用变为 0。\n",
+        "zh-Hant": "在你的回合中每當你復活時，使手牌中 {Value1} 張牌本回合的費用變為 0。\n"
+      },
+      "authorText": {
+        "ja": "自分のターン中に|リザレクション|するたび、手札のカード {Value1} 枚のコストがこのターン 0 になる。\n",
+        "ko": "자신의 턴 중에 |리저렉션|할 때마다, 손에 있는 카드 {Value1}장의 비용이 이번 턴 동안 0이 됩니다.\n",
+        "zh-Hans": "在你的回合中每当你|复活|时，使手牌中 {Value1} 张牌本回合的费用变为 0。\n",
+        "zh-Hant": "在你的回合中每當你|復活|時，使手牌中 {Value1} 張牌本回合的費用變為 0。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouWhiteFlameRitual",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all debuffs and apply [Weak {Value1}] to all enemies.\nIf you have [Phoenix Mantle], gain {W} and draw {Value2} cards.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のデバフをすべて解除し、敵全体に脱力{Value1}を与える。\n不死鳥の衣を持っている場合、{W}を得てカードを{Value2}枚引く。\n",
+        "ko": "자신의 부정적 효과를 모두 해제하고, 적 전체에게 허약를 {Value1} 부여합니다.\n불사조의 옷을 가지고 있다면, {W}를 얻고 카드를 {Value2}장 뽑습니다.\n",
+        "zh-Hans": "解除自身所有负面状态，并对所有敌人施加 {Value1} 回合虚弱。\n若你拥有不死鸟之衣，获得 {W} 并抽 {Value2} 张牌。\n",
+        "zh-Hant": "解除自身所有負面狀態，並對所有敵人施加 {Value1} 回合虛弱。\n若你擁有不死鳥之衣，獲得 {W} 並抽 {Value2} 張牌。\n"
+      },
+      "authorText": {
+        "ja": "自分のデバフをすべて解除し、敵全体に |脱力| {Value1} を与える。\n|不死鳥の衣|を持っている場合、{W} を得てカードを {Value2} 枚引く。\n",
+        "ko": "자신의 디버프를 모두 해제하고, 적 전체에게 |약화|를 {Value1} 부여합니다.\n|불사조의 옷|을 가지고 있다면, {W}를 얻고 카드를 {Value2}장 뽑습니다.\n",
+        "zh-Hans": "解除自身所有负面效果，并对所有敌人施加 {Value1} 层|虚弱|。\n若你拥有|不死鸟之衣|，获得 {W} 并抽 {Value2} 张牌。\n",
+        "zh-Hant": "解除自身所有負面效果，並對所有敵人施加 {Value1} 層|虛弱|。\n若你擁有|不死鳥之衣|，獲得 {W} 並抽 {Value2} 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBurningGrudge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect, gain [Firepower {Value1}] and {R}.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分がリザレクションするたび、火力{Value1}と{R}を得る。\n",
+        "ko": "자신이 리저렉션할 때마다, 화력 {Value1}과 {R}를 얻습니다.\n",
+        "zh-Hans": "每当你复活时，获得 {Value1} 点火力与 {R}。\n",
+        "zh-Hant": "每當你復活時，獲得 {Value1} 點火力與 {R}。\n"
+      },
+      "authorText": {
+        "ja": "自分が|リザレクション|するたび、|火力| {Value1} と {R} を得る。\n",
+        "ko": "자신이 |리저렉션|할 때마다, |화력| {Value1}과 {R}를 얻습니다.\n",
+        "zh-Hans": "每当你|复活|时，获得 {Value1} 点|火力|与 {R}。\n",
+        "zh-Hant": "每當你|復活|時，獲得 {Value1} 點|火力|與 {R}。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouDefendW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n",
+        "ko": "방어를 {Block} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouIgnitionTalismanSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Next attack card costs 3 HP and inflicts [Burn] on hit enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にプレイする攻撃カードはライフを3失い、命中した敵に火傷を与える。",
+        "ko": "다음에 사용하는 공격 카드는 체력을 3 잃고, 명중한 적에게 화상을 부여합니다.",
+        "zh-Hans": "打出的下一张攻击牌会失去 3 点生命，并对命中的敌人施加烧伤。",
+        "zh-Hant": "打出的下一張攻擊牌會失去 3 點生命，並對命中的敵人施加燒傷。"
+      },
+      "authorText": {
+        "ja": "次にプレイする攻撃カードはライフを 3 失い、命中した敵に|火傷|を与える。",
+        "ko": "다음에 사용하는 공격 카드는 체력을 3 잃고, 명중한 적에게 |화상|을 부여합니다.",
+        "zh-Hans": "打出的下一张攻击牌会失去 3 点生命，并对命中的敌人施加|烧伤|。",
+        "zh-Hant": "打出的下一張攻擊牌會失去 3 點生命，並對命中的敵人施加|燒傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouRedWhiteBarrage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage 2 times and inflict {Value1} [Burn] on each hit (targets another enemy on kill).\nThen immediately trigger [Burn] on the hit enemies {Value2} time(s).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを2回与え、命中するたびに火傷{Value1}を与える（対象撃破時は別の敵へ）。\nその後、命中した敵の火傷を即座に{Value2}回発動させる。\n",
+        "ko": "피해를 {Damage}씩 2회 주고, 명중할 때마다 화상을 {Value1} 부여합니다(대상 격파 시 다른 적에게).\n그 후, 명중한 적의 화상을 즉시 {Value2}회 발동시킵니다.\n",
+        "zh-Hans": "造成 2 次 {Damage} 点伤害，每次命中施加 {Value1} 层烧伤（击败目标时转向其他敌人）。\n随后，使命中的敌人的烧伤立即发动 {Value2} 次。\n",
+        "zh-Hant": "造成 2 次 {Damage} 點傷害，每次命中施加 {Value1} 層燒傷（擊敗目標時轉向其他敵人）。\n隨後，使命中的敵人的燒傷立即發動 {Value2} 次。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを 2 回与え、命中するたびに |火傷| {Value1} を与える（対象撃破時は別の敵へ）。\nその後、命中した敵の|火傷|を即座に {Value2} 回発動させる。\n",
+        "ko": "피해를 {Damage}씩 2회 주고, 명중할 때마다 |화상|을 {Value1} 부여합니다(대상 격파 시 다른 적에게).\n그 후, 명중한 적의 |화상|을 즉시 {Value2}회 발동시킵니다.\n",
+        "zh-Hans": "造成 2 次 {Damage} 点伤害，每次命中施加 {Value1} 层|烧伤|（击败目标时转向其他敌人）。\n随后，使命中的敌人的|烧伤|立即发动 {Value2} 次。\n",
+        "zh-Hant": "造成 2 次 {Damage} 點傷害，每次命中施加 {Value1} 層|燒傷|（擊敗目標時轉向其他敵人）。\n隨後，使命中的敵人的|燒傷|立即發動 {Value2} 次。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHeatShield",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain [Graze {Value1}] and [Phoenix Mantle 1], and draw 1 card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "グレイズ{Value1}と不死鳥の衣1を得て、カードを1枚引く。\n",
+        "ko": "그레이즈 {Value1}과 불사조의 옷 1을 얻고, 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "获得 {Value1} 层闪避与 1 层不死鸟之衣，抽 1 张牌。\n",
+        "zh-Hant": "獲得 {Value1} 層閃避與 1 層不死鳥之衣，抽 1 張牌。\n"
+      },
+      "authorText": {
+        "ja": "|グレイズ| {Value1} と |不死鳥の衣| 1 を得て、カードを 1 枚引く。\n",
+        "ko": "|그레이즈| {Value1}과 |불사조의 옷| 1을 얻고, 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "获得 {Value1} 层|擦弹|与 1 层|不死鸟之衣|，抽 1 张牌。\n",
+        "zh-Hant": "獲得 {Value1} 層|擦彈|與 1 層|不死鳥之衣|，抽 1 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEndlessKillingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During your turn, whenever you play an Attack card, lose {SelfLoss} HP, make all enemies lose {Level} HP, and draw {DrawCount} card(s) (up to 3 times per turn).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中、攻撃カードをプレイするたびライフを{SelfLoss}失い、敵全体のライフを{Level}失わせてカードを{DrawCount}枚引く（1ターン3回まで）。"
+      },
+      "authorText": {
+        "ja": "自分のターン中、攻撃カードをプレイするたびライフを {SelfLoss} 失い、敵全体のライフを {Level} 失わせてカードを {DrawCount} 枚引く（1ターン3回まで）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiWhiteAshSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Increases [Burn] inflicted on enemies (up to 2 times per enemy each turn).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵に火傷を与えるたび、その量を増加させる（各敵1ターン2回まで）。",
+        "ko": "적에게 화상을 부여할 때마다 그 수치를 증가시킵니다(각 적마다 1턴에 2회까지).",
+        "zh-Hans": "每当你对敌人施加烧伤时使其层数增加（每名敌人每回合最多2次）。",
+        "zh-Hant": "每當你對敵人施加燒傷時使其層數增加（每名敵人每回合最多2次）。"
+      },
+      "authorText": {
+        "ja": "敵に|火傷|を与えるたび、その量を増加させる（各敵1ターン2回まで）。",
+        "ko": "적에게 |화상|을 부여할 때마다 그 수치를 증가시킵니다(각 적마다 1턴에 2회까지).",
+        "zh-Hans": "每当你对敌人施加|烧伤|时使其层数增加（每名敌人每回合最多2次）。",
+        "zh-Hant": "每當你對敵人施加|燒傷|時使其層數增加（每名敵人每回合最多2次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouChaseToEndOfWorld",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 4 HP.\nInflict {Value1} |Burn| on the target and deal {Damage} damage (+1 per |Burn| on the target / Current: {TotalDamage}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを4失う。\n対象に|火傷|{Value1}を与え、{Damage}ダメージを与える（対象の|火傷|1につき +1／現在：{TotalDamage}）。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 4 失う。\n対象に |火傷| {Value1} を与え、{Damage} ダメージを与える（対象の|火傷| 1 につき +1／現在：{TotalDamage}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouRekindleFromAsh",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Return 1 card from discard to hand and gain [Temp Firepower {Value1}].\nWhen you Resurrect, return this card from discard to hand (once per turn).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札からカードを1枚手札に加え、臨時火力{Value1}を得る。\n自分がリザレクションした時、このカードが捨て札にあるなら手札に戻る（1ターンに1回）。\n",
+        "ko": "버린 카드 더미에서 카드를 1장 손에 넣고, 일시 화력을 {Value1} 얻습니다.\n자신이 리저렉션했을 때, 이 카드가 버린 카드 더미에 있다면 손으로 돌아옵니다(1턴에 1회).\n",
+        "zh-Hans": "从弃牌堆将 1 张牌加入手中，并获得 {Value1} 点暂得火力。\n当你复活时，若此牌在弃牌堆中则回到手牌（每回合限1次）。\n",
+        "zh-Hant": "從棄牌堆將 1 張牌加入手中，並獲得 {Value1} 點暫得火力。\n當你復活時，若此牌在棄牌堆中則回到手牌（每回合限1次）。\n"
+      },
+      "authorText": {
+        "ja": "捨て札からカードを 1 枚手札に加え、|臨時火力| {Value1} を得る。\n自分が|リザレクション|した時、このカードが捨て札にあるなら手札に戻る（1ターンに1回）。\n",
+        "ko": "버린 카드 더미에서 카드를 1장 손에 넣고, |임시 화력|을 {Value1} 얻습니다.\n자신이 |리저렉션|했을 때, 이 카드가 버린 카드 더미에 있다면 손으로 돌아옵니다(1턴에 1회).\n",
+        "zh-Hans": "从弃牌堆将 1 张牌加入手牌，并获得 {Value1} 点|暂得火力|。\n当你|复活|时，若此牌在弃牌堆中则回到手牌（每回合限1次）。\n",
+        "zh-Hant": "從棄牌堆將 1 張牌加入手牌，並獲得 {Value1} 點|暫得火力|。\n當你|復活|時，若此牌在棄牌堆中則回到手牌（每回合限1次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBurnSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of turn, loses HP equal to [Burn], then halves [Burn] (rounded down).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、火傷の数値に等しいライフを失い、その後火傷が半分（切り捨て）になる。",
+        "ko": "턴 시작 시, 화상 수치만큼 체력을 잃고, 그 후 화상이 절반(소수점 버림)이 됩니다.",
+        "zh-Hans": "回合开始时，失去等同于烧伤层数的生命，随后烧伤层数减半（向下取整）。",
+        "zh-Hant": "回合開始時，失去等同於燒傷層數的生命，隨後燒傷層數減半（向下取整）。"
+      },
+      "authorText": {
+        "ja": "ターン開始時、|火傷|の数値に等しいライフを失い、その後|火傷|が半分（切り捨て）になる。",
+        "ko": "턴 시작 시, |화상| 수치만큼 체력을 잃고, 그 후 |화상|이 절반(소수점 버림)이 됩니다.",
+        "zh-Hans": "回合开始时，失去等同于|烧伤|层数的生命，随后|烧伤|层数减半（向下取整）。",
+        "zh-Hant": "回合開始時，失去等同於|燒傷|層數的生命，隨後|燒傷|層數減半（向下取整）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouGrudgeHellfire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 5 HP.\nDeal {Damage} damage, and apply [Locked On {Value1}] and [Vulnerable {Value2}].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを5失う。\n{Damage}ダメージを与え、ロックオン{Value1}と弱体{Value2}を与える。\n",
+        "ko": "체력을 5 잃습니다.\n피해를 {Damage} 주고, 록온을 {Value1}, 취약을 {Value2} 부여합니다.\n",
+        "zh-Hans": "失去 5 点生命。\n造成 {Damage} 点伤害，施加 {Value1} 层锁定与 {Value2} 回合易伤。\n",
+        "zh-Hant": "失去 5 點生命。\n造成 {Damage} 點傷害，施加 {Value1} 層鎖定與 {Value2} 回合易傷。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 5 失う。\n{Damage} ダメージを与え、|ロックオン| {Value1} と |弱体| {Value2} を与える。\n",
+        "ko": "체력을 5 잃습니다.\n피해를 {Damage} 주고, |록온| {Value1}과 |취약| {Value2}를 부여합니다.\n",
+        "zh-Hans": "失去 5 点生命。\n造成 {Damage} 点伤害，施加 {Value1} 层|锁定|与 {Value2} 层|易伤|。\n",
+        "zh-Hant": "失去 5 點生命。\n造成 {Damage} 點傷害，施加 {Value1} 層|鎖定|與 {Value2} 層|易傷|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouFeatherShot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and inflict {Value1} |Burn|.\nGain |Phoenix Mantle| 1.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、|火傷|{Value1}を与える。\n|不死鳥の衣|1を得る。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与え、|火傷| {Value1} を与える。\n|不死鳥の衣| 1 を得る。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalAshCycle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain [Phoenix Mantle 1].\nWhen Phoenix Mantle expires at start of turn, inflict {Value2} [Burn] on all enemies and draw {Value1} cards.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "不死鳥の衣1を得る。\nターン開始時に不死鳥の衣が消える時、敵全体に火傷{Value2}を与え、カードを{Value1}枚引く。\n",
+        "ko": "불사조의 옷을 1 얻습니다.\n턴 시작 시에 불사조의 옷이 사라질 때, 적 전체에게 화상을 {Value2} 부여하고 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "获得 1 层不死鸟之衣。\n回合开始时不死鸟之衣消失时，对所有敌人施加 {Value2} 层烧伤，并抽 {Value1} 张牌。\n",
+        "zh-Hant": "獲得 1 層不死鳥之衣。\n回合開始時不死鳥之衣消失時，對所有敵人施加 {Value2} 層燒傷，並抽 {Value1} 張牌。\n"
+      },
+      "authorText": {
+        "ja": "|不死鳥の衣| 1 を得る。\nターン開始時に|不死鳥の衣|が消える時、敵全体に |火傷| {Value2} を与え、カードを {Value1} 枚引く。\n",
+        "ko": "|불사조의 옷|을 1 얻습니다.\n턴 시작 시에 |불사조의 옷|이 사라질 때, 적 전체에게 |화상|을 {Value2} 부여하고 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "获得 1 层|不死鸟之衣|。\n回合开始时|不死鸟之衣|消失时，对所有敌人施加 {Value2} 层|烧伤|，并抽 {Value1} 张牌。\n",
+        "zh-Hant": "獲得 1 層|不死鳥之衣|。\n回合開始時|不死鳥之衣|消失時，對所有敵人施加 {Value2} 層|燒傷|，並抽 {Value1} 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBambooSignpost",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana} and {Block} Block. Draw {Value1} {Value1:plural one=card other=cards}.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}と{Block}ブロックを得て、カードを{Value1}枚引く。\n",
+        "ko": "{Mana}와 방어 {Block}을 얻고, 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "获得 {Mana} 与 {Block} 点格挡，抽 {Value1} 张牌。\n",
+        "zh-Hant": "獲得 {Mana} 與 {Block} 點格擋，抽 {Value1} 張牌。\n"
+      },
+      "authorText": {
+        "ja": "{Mana}と {Block} |ブロック|を得て、カードを {Value1} 枚引く。\n",
+        "ko": "{Mana}와 |방어| {Block}을 얻고, 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "获得 {Mana} 与 {Block} 点|格挡|，抽 {Value1} 张牌。\n",
+        "zh-Hant": "獲得 {Mana} 與 {Block} 點|格擋|，抽 {Value1} 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAshSanctuary",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block and |Phoenix Mantle| 1.\nUntil the start of your next turn, whenever you |Resurrect|, gain {Value1} |Barrier|.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックと|不死鳥の衣|1を得る。\n次の自分のターン開始時まで、自分が|リザレクション|するたび{Value1}|バリア|を得る。\n",
+        "ko": "방어 {Block}과 |불사조의 옷| 1을 얻습니다.\n다음 자신의 턴 시작 시까지, 자신이 |리저렉션|할 때마다 |보호막|을 {Value1} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡与 1 层|不死鸟之衣|。\n直到你的下个回合开始为止，每当你|复活|时获得 {Value1} 点|护盾|。\n",
+        "zh-Hant": "獲得 {Block} 點格擋與 1 層|不死鳥之衣|。\n直到你的下個回合開始為止，每當你|復活|時獲得 {Value1} 點|護盾|。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|と |不死鳥の衣| 1 を得る。\n次の自分のターン開始時まで、自分が|リザレクション|するたび {Value1} |バリア|を得る。\n",
+        "ko": "|방어| {Block}과 |불사조의 옷| 1을 얻습니다.\n다음 자신의 턴 시작 시까지, 자신이 |리저렉션|할 때마다 |보호막|을 {Value1} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|与 1 层|不死鸟之衣|。\n直到你的下个回合开始为止，每当你|复活|时获得 {Value1} 点|护盾|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|與 1 層|不死鳥之衣|。\n直到你的下個回合開始為止，每當你|復活|時獲得 {Value1} 點|護盾|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixFlap",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Costs 1 less per Resurrection this battle.\nDeal {Damage} damage to all enemies and gain {Block} Block.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中のリザレクション回数1回につきコストが1減る。\n敵全体に{Damage}ダメージを与え、{Block}ブロックを得る。\n",
+        "ko": "이 전투 중의 리저렉션 횟수 1회당 비용이 1 감소합니다.\n적 전체에게 피해를 {Damage} 주고, 방어를 {Block} 얻습니다.\n",
+        "zh-Hans": "本场战斗中每复活过 1 次，费用便减少 1。\n对所有敌人造成 {Damage} 点伤害，获得 {Block} 点格挡。\n",
+        "zh-Hant": "本場戰鬥中每復活過 1 次，費用便減少 1。\n對所有敵人造成 {Damage} 點傷害，獲得 {Block} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "この戦闘中の|リザレクション|回数 1 回につきコストが 1 減る。\n敵全体に {Damage} ダメージを与え、{Block} |ブロック|を得る。\n",
+        "ko": "이 전투 중의 |리저렉션| 횟수 1회당 비용이 1 감소합니다.\n적 전체에게 피해를 {Damage} 주고, |방어|를 {Block} 얻습니다.\n",
+        "zh-Hans": "本场战斗中每|复活|过 1 次，费用便减少 1。\n对所有敌人造成 {Damage} 点伤害，获得 {Block} 点|格挡|。\n",
+        "zh-Hant": "本場戰鬥中每|復活|過 1 次，費用便減少 1。\n對所有敵人造成 {Damage} 點傷害，獲得 {Block} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouWhiteAshFlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nDeal {Damage} damage (+1 per {Value1} current Block and Barrier / Current: {TotalDamage}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n{Damage}ダメージを与える（現在のブロック・バリアの合計{Value1}につき +1／現在：{TotalDamage}）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n피해를 {Damage} 줍니다(현재 방어와 보호막의 합계 {Value1}당 +1 / 현재: {TotalDamage}).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n造成 {Damage} 点伤害（当前格挡与护盾总和每有 {Value1} 点便 +1／当前：{TotalDamage}）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n造成 {Damage} 點傷害（當前格擋與護盾總和每有 {Value1} 點便 +1／當前：{TotalDamage}）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n{Damage} ダメージを与える（現在の|ブロック|・|バリア|の合計 {Value1} につき +1／現在：{TotalDamage}）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n피해를 {Damage} 줍니다(현재 |방어|와 |보호막|의 합계 {Value1}당 +1 / 현재: {TotalDamage}).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n造成 {Damage} 点伤害（当前|格挡|与|护盾|总和每有 {Value1} 点便 +1／当前：{TotalDamage}）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n造成 {Damage} 點傷害（當前|格擋|與|護盾|總和每有 {Value1} 點便 +1／當前：{TotalDamage}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nUntil your next turn, inflicts {Value1} [Burn] to enemies that attack you (once per enemy).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n次の自分のターン開始時まで、自分を攻撃した敵に火傷{Value1}を与える（各敵1回まで）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n다음 자신의 턴 시작 시까지, 자신을 공격한 적에게 화상을 {Value1} 부여합니다(각 적마다 1회까지).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n直到你的下个回合开始为止，对攻击你的敌人施加 {Value1} 层烧伤（每名敌人最多1次）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n直到你的下個回合開始為止，對攻擊你的敵人施加 {Value1} 層燒傷（每名敵人最多1次）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n次の自分のターン開始時まで、自分を攻撃した敵に |火傷| {Value1} を与える（各敵1回まで）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n다음 자신의 턴 시작 시까지, 자신을 공격한 적에게 |화상|을 {Value1} 부여합니다(각 적마다 1회까지).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n直到你的下个回合开始为止，对攻击你的敌人施加 {Value1} 层|烧伤|（每名敌人最多1次）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n直到你的下個回合開始為止，對攻擊你的敵人施加 {Value1} 層|燒傷|（每名敵人最多1次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouXuFuDimension",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nWhenever you lose HP or Resurrect, gain {W} and card draw at start of next turn (max 3 times).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n次のターン開始時まで、ライフを失うかリザレクションするたび、次ターン開始時に{W}とドローを得る（最大3回）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n다음 턴 시작 시까지, 체력을 잃거나 리저렉션할 때마다 다음 턴 시작 시에 {W}와 카드 뽑기를 얻습니다(최대 3회).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n直到下个回合开始为止，每当你失去生命或复活时，在下回合开始时获得 {W} 与抽牌（最多3次）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n直到下個回合開始為止，每當你失去生命或復活時，在下回合開始時獲得 {W} 與抽牌（最多3次）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n次のターン開始時まで、ライフを失うか|リザレクション|するたび、次ターン開始時に {W} とドローを得る（最大3回）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n다음 턴 시작 시까지, 체력을 잃거나 |리저렉션|할 때마다 다음 턴 시작 시에 {W}와 카드 뽑기를 얻습니다(최대 3회).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n直到下个回合开始为止，每当你失去生命或|复活|时，在下回合开始时获得 {W} 与抽牌（最多3次）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n直到下個回合開始為止，每當你失去生命或|復活|時，在下回合開始時獲得 {W} 與抽牌（最多3次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouIgnitionTalismanSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Next attack card costs 3 HP and inflicts {Level} [Burn] on hit enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にプレイする攻撃カードはライフを3失い、命中した敵に火傷{Level}を与える。",
+        "ko": "다음에 사용하는 공격 카드는 체력을 3 잃고, 명중한 적에게 화상을 {Level} 부여합니다.",
+        "zh-Hans": "打出的下一张攻击牌会失去 3 点生命，并对命中的敌人施加 {Level} 层烧伤。",
+        "zh-Hant": "打出的下一張攻擊牌會失去 3 點生命，並對命中的敵人施加 {Level} 層燒傷。"
+      },
+      "authorText": {
+        "ja": "次にプレイする攻撃カードはライフを 3 失い、命中した敵に |火傷| {Level} を与える。",
+        "ko": "다음에 사용하는 공격 카드는 체력을 3 잃고, 명중한 적에게 |화상|을 {Level} 부여합니다.",
+        "zh-Hans": "打出的下一张攻击牌会失去 3 点生命，并对命中的敌人施加 {Level} 层|烧伤|。",
+        "zh-Hant": "打出的下一張攻擊牌會失去 3 點生命，並對命中的敵人施加 {Level} 層|燒傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalAshCycleSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When Phoenix Mantle expires at turn start, inflict {BurnAmount} |Burn| on all enemies and draw {Level} cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時に不死鳥の衣が消える時、敵全体に|火傷|{BurnAmount}を与え、カードを{Level}枚引く。",
+        "ko": "턴 시작 시에 불사조의 옷이 사라질 때, 적 전체에게 |화상|을 {BurnAmount} 부여하고 카드를 {Level}장 뽑습니다.",
+        "zh-Hans": "回合开始时不死鸟之衣消失时，对所有敌人施加 {BurnAmount} 层|烧伤|并抽 {Level} 张牌。",
+        "zh-Hant": "回合開始時不死鳥之衣消失時，對所有敵人施加 {BurnAmount} 層|燒傷|並抽 {Level} 張牌。"
+      },
+      "authorText": {
+        "ja": "ターン開始時に|不死鳥の衣|が消える時、敵全体に |火傷| {BurnAmount} を与え、カードを {Level} 枚引く。",
+        "ko": "턴 시작 시에 |불사조의 옷|이 사라질 때, 적 전체에게 |화상|을 {BurnAmount} 부여하고 카드를 {Level}장 뽑습니다.",
+        "zh-Hans": "回合开始时|不死鸟之衣|消失时，对所有敌人施加 {BurnAmount} 层|烧伤|并抽 {Level} 张牌。",
+        "zh-Hant": "回合開始時|不死鳥之衣|消失時，對所有敵人施加 {BurnAmount} 層|燒傷|並抽 {Level} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAttackW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与える。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixCombo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard up to {Value1} cards in hand.\nDeal {Damage} damage (2 + number of cards Discarded) times (targets another enemy on kill).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を{Value1}枚まで選び捨てる。\n{Damage}ダメージを（2＋捨てた枚数）回与える（対象撃破時は別の敵へ）。\n",
+        "ko": "손에서 카드를 최대 {Value1}장 선택해 버립니다.\n피해를 {Damage}씩 (2 + 버린 장수)회 줍니다(대상 격파 시 다른 적에게).\n"
+      },
+      "authorText": {
+        "ja": "手札を {Value1} 枚まで選び捨てる。\n{Damage} ダメージを（2 ＋ 捨てた枚数）回与える（対象撃破時は別の敵へ）。\n",
+        "ko": "손패를 최대 {Value1}장 선택해 버립니다.\n피해를 {Damage}씩 (2 + 버린 장수)회 줍니다(대상 격파 시 다른 적에게).\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouMillenniumBamboo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is Exiled, gain {Value1} Block and inflict {Value2} [Burn] to all enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが廃棄されるたび、{Value1}ブロックを得て、敵全体に火傷{Value2}を与える。\n",
+        "ko": "카드가 소멸될 때마다, 방어를 {Value1} 얻고 적 전체에게 화상을 {Value2} 부여합니다.\n",
+        "zh-Hans": "每当有卡牌被放逐时，获得 {Value1} 点格挡，并对所有敌人施加 {Value2} 层烧伤。\n",
+        "zh-Hant": "每當有卡牌被放逐時，獲得 {Value1} 點格擋，並對所有敵人施加 {Value2} 層燒傷。\n"
+      },
+      "authorText": {
+        "ja": "カードが|廃棄|されるたび、{Value1} |ブロック|を得て、敵全体に |火傷| {Value2} を与える。\n",
+        "ko": "카드가 |소멸|될 때마다, |방어|를 {Value1} 얻고 적 전체에게 |화상|을 {Value2} 부여합니다.\n",
+        "zh-Hans": "每当有卡牌被|放逐|时，获得 {Value1} 点|格挡|，并对所有敌人施加 {Value2} 层|烧伤|。\n",
+        "zh-Hant": "每當有卡牌被|放逐|時，獲得 {Value1} 點|格擋|，並對所有敵人施加 {Value2} 層|燒傷|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBloodAshRitual",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose HP until your current HP is 1.\nGain Block equal to HP lost, gain {R} per 6 HP lost, and gain 1 |Temp Firepower| per 3 HP lost.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "現在のライフが1になるまでライフを失う。\n失ったライフに等しいブロックを得て、失ったライフ6につき{R}を、3につき|臨時火力|1を得る。\n",
+        "ko": "현재 체력이 1이 될 때까지 체력을 잃습니다.\n잃은 체력만큼 방어를 얻고, 잃은 체력 6당 {R}를, 3당 |일시 화력|을 1 얻습니다.\n",
+        "zh-Hans": "失去生命直至当前生命变为 1。\n获得等同于所失去生命的格挡，每失去 6 点生命获得 {R}，每失去 3 点生命获得 1 点|暂得火力|。\n",
+        "zh-Hant": "失去生命直至當前生命變為 1。\n獲得等同於所失去生命的格擋，每失去 6 點生命獲得 {R}，每失去 3 點生命獲得 1 點|暫得火力|。\n"
+      },
+      "authorText": {
+        "ja": "現在のライフが 1 になるまでライフを失う。\n失ったライフに等しい|ブロック|を得て、失ったライフ 6 につき {R} を、3 につき |臨時火力| 1 を得る。\n",
+        "ko": "현재 체력이 1이 될 때까지 체력을 잃습니다.\n잃은 체력만큼 |방어|를 얻고, 잃은 체력 6당 {R}를, 3당 |임시 화력| 1을 얻습니다.\n",
+        "zh-Hans": "失去生命直至当前生命变为 1。\n获得等同于所失去生命的|格挡|，每失去 6 点生命获得 {R}，每失去 3 点生命获得 1 点|暂得火力|。\n",
+        "zh-Hant": "失去生命直至當前生命變為 1。\n獲得等同於所失去生命的|格擋|，每失去 6 點生命獲得 {R}，每失去 3 點生命獲得 1 點|暫得火力|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiWhiteAsh",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you inflict [Burn] on an enemy, increase the amount by +{Value1} (up to 2 times per enemy each turn).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分が敵に火傷を与えるたび、その量を +{Value1}増加させる（各敵1ターンに2回まで）。\n",
+        "ko": "자신이 적에게 화상을 부여할 때마다, 그 수치를 +{Value1} 증가시킵니다(각 적마다 1턴에 2회까지).\n",
+        "zh-Hans": "每当你对敌人施加烧伤时，使其层数 +{Value1}（每名敌人每回合最多2次）。\n",
+        "zh-Hant": "每當你對敵人施加燒傷時，使其層數 +{Value1}（每名敵人每回合最多2次）。\n"
+      },
+      "authorText": {
+        "ja": "自分が敵に|火傷|を与えるたび、その量を +{Value1} 増加させる（各敵1ターンに2回まで）。\n",
+        "ko": "자신이 적에게 |화상|을 부여할 때마다, 그 수치를 +{Value1} 증가시킵니다(각 적마다 1턴에 2회까지).\n",
+        "zh-Hans": "每当你对敌人施加|烧伤|时，使其层数 +{Value1}（每名敌人每回合最多2次）。\n",
+        "zh-Hant": "每當你對敵人施加|燒傷|時，使其層數 +{Value1}（每名敵人每回合最多2次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAshSanctuary",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nUntil the start of your next turn, whenever you |Resurrect|, gain {Value1} |Barrier|.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n次の自分のターン開始時まで、自分が|リザレクション|するたび、{Value1}|バリア|を得る。\n",
+        "ko": "방어를 {Block} 얻습니다.\n다음 자신의 턴 시작 시까지, 자신이 |리저렉션|할 때마다 |보호막|을 {Value1} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n直到你的下个回合开始为止，每当你|复活|时，获得 {Value1} 点|护盾|。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n直到你的下個回合開始為止，每當你|復活|時，獲得 {Value1} 點|護盾|。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n次の自分のターン開始時まで、自分が|リザレクション|するたび {Value1} |バリア|を得る。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n다음 자신의 턴 시작 시까지, 자신이 |리저렉션|할 때마다 |보호막|을 {Value1} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n直到你的下个回合开始为止，每当你|复活|时获得 {Value1} 点|护盾|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n直到你的下個回合開始為止，每當你|復活|時獲得 {Value1} 點|護盾|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHiddenHistory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block. At the start of your next turn, gain {Value1} Block and [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。次の自分のターン開始時に{Value1}ブロックと不死鳥の衣1を得る。\n",
+        "ko": "방어를 {Block} 얻습니다. 다음 자신의 턴 시작 시에 방어 {Value1}과 불사조의 옷 1을 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡。在你的下个回合开始时获得 {Value1} 点格挡与 1 层不死鸟之衣。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。在你的下個回合開始時獲得 {Value1} 點格擋與 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。次の自分のターン開始時に {Value1} |ブロック|と |不死鳥の衣| 1 を得る。\n",
+        "ko": "|방어|를 {Block} 얻습니다. 다음 자신의 턴 시작 시에 |방어| {Value1}과 |불사조의 옷| 1을 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。在你的下个回合开始时获得 {Value1} 点|格挡|与 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。在你的下個回合開始時獲得 {Value1} 點|格擋|與 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixTailSpell",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} [Barrier] and [Resurrection 1], and draw 1 card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}バリアとリザレクション1を得て、カードを1枚引く。\n",
+        "ko": "보호막 {Shield}와 리저렉션 1을 얻고, 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "获得 {Shield} 点护盾与 1 层复活，抽 1 张牌。\n",
+        "zh-Hant": "獲得 {Shield} 點護盾與 1 層復活，抽 1 張牌。\n"
+      },
+      "authorText": {
+        "ja": "{Shield} |バリア|と |リザレクション| 1 を得て、カードを 1 枚引く。\n",
+        "ko": "|보호막| {Shield}와 |리저렉션| 1을 얻고, 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "获得 {Shield} 点|护盾|与 1 层|复活|，抽 1 张牌。\n",
+        "zh-Hant": "獲得 {Shield} 點|護盾|與 1 層|復活|，抽 1 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBambooGuideSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of your turn, lose {HpLoss} HP, draw {Level} cards, and gain {Mana} (does not trigger if it would kill you without a way to revive).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、ライフを{HpLoss}失い、カードを{Level}枚引き、{Mana}を得る（ライフが足りず蘇生手段もない場合は発動しない）。",
+        "ko": "자신의 턴 시작 시, 체력을 {HpLoss} 잃고 카드를 {Level}장 뽑으며 {Mana}를 얻습니다(체력이 부족하고 리저렉션 수단도 없는 경우에는 발동하지 않습니다)."
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、ライフを {HpLoss} 失い、カードを {Level} 枚引き、{Mana} を得る（ライフが足りず蘇生手段もない場合は発動しない）。",
+        "ko": "자신의 턴 시작 시, 체력을 {HpLoss} 잃고 카드를 {Level}장 뽑으며 {Mana}를 얻습니다(체력이 부족하고 소생 수단도 없는 경우에는 발동하지 않습니다)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouOfferingAsh",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile 1 card in hand.\nGain {Block} Block and draw {Value1} {Value1:plural one=card other=cards}.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を1枚選び廃棄する。\n{Block}ブロックを得て、カードを{Value1}枚引く。\n",
+        "ko": "손에서 카드를 1장 선택해 소멸시킵니다.\n방어를 {Block} 얻고, 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "选择 1 张手牌放逐。\n获得 {Block} 点格挡，抽 {Value1} 张牌。\n",
+        "zh-Hant": "選擇 1 張手牌放逐。\n獲得 {Block} 點格擋，抽 {Value1} 張牌。\n"
+      },
+      "authorText": {
+        "ja": "手札を 1 枚選び|廃棄|する。\n{Block} |ブロック|を得て、カードを {Value1} 枚引く。\n",
+        "ko": "손패를 1장 선택해 |소멸|시킵니다.\n|방어|를 {Block} 얻고, 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "选择 1 张手牌|放逐|。\n获得 {Block} 点|格挡|，抽 {Value1} 张牌。\n",
+        "zh-Hant": "選擇 1 張手牌|放逐|。\n獲得 {Block} 點|格擋|，抽 {Value1} 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalAshCycleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When Phoenix Mantle expires at turn start, inflict {BurnAmount} |Burn| on all enemies and draw {Level} cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時に不死鳥の衣が消える時、敵全体に|火傷|{BurnAmount}を与え、カードを{Level}枚引く。",
+        "ko": "턴 시작 시에 불사조의 옷이 사라질 때, 적 전체에게 |화상|을 {BurnAmount} 부여하고 카드를 {Level}장 뽑습니다.",
+        "zh-Hans": "回合开始时不死鸟之衣消失时，对所有敌人施加 {BurnAmount} 层|烧伤|并抽 {Level} 张牌。",
+        "zh-Hant": "回合開始時不死鳥之衣消失時，對所有敵人施加 {BurnAmount} 層|燒傷|並抽 {Level} 張牌。"
+      },
+      "authorText": {
+        "ja": "ターン開始時に|不死鳥の衣|が消える時、敵全体に |火傷| {BurnAmount} を与え、カードを {Level} 枚引く。",
+        "ko": "턴 시작 시에 |불사조의 옷|이 사라질 때, 적 전체에게 |화상|을 {BurnAmount} 부여하고 카드를 {Level}장 뽑습니다.",
+        "zh-Hans": "回合开始时|不死鸟之衣|消失时，对所有敌人施加 {BurnAmount} 层|烧伤|并抽 {Level} 张牌。",
+        "zh-Hant": "回合開始時|不死鳥之衣|消失時，對所有敵人施加 {BurnAmount} 層|燒傷|並抽 {Level} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBurnSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of turn, loses {Level} HP, then halves [Burn] (rounded down).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、{Level}のライフを失い、その後火傷が半分（切り捨て）になる。",
+        "ko": "턴 시작 시, 체력을 {Level} 잃고, 그 후 화상이 절반(소수점 버림)이 됩니다.",
+        "zh-Hans": "回合开始时，失去 {Level} 点生命，随后烧伤层数减半（向下取整）。",
+        "zh-Hant": "回合開始時，失去 {Level} 點生命，隨後燒傷層數減半（向下取整）。"
+      },
+      "authorText": {
+        "ja": "ターン開始時、{Level} のライフを失い、その後|火傷|が半分（切り捨て）になる。",
+        "ko": "턴 시작 시, 체력을 {Level} 잃고, 그 후 |화상|이 절반(소수점 버림)이 됩니다.",
+        "zh-Hans": "回合开始时，失去 {Level} 点生命，随后|烧伤|层数减半（向下取整）。",
+        "zh-Hant": "回合開始時，失去 {Level} 點生命，隨後|燒傷|層數減半（向下取整）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUndyingWall",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nThen, gain additional Block equal to your current Block and Barrier (up to +{Value1}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\nその後、現在のブロック・バリアの合計に等しいブロックを追加で得る（上限+{Value1}）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n그 후, 현재 방어와 보호막의 합계만큼 방어를 추가로 얻습니다(상한 +{Value1}).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n随后，额外获得等同于当前格挡与护盾总和的格挡（最多 +{Value1}）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n隨後，額外獲得等同於當前格擋與護盾總和的格擋（最多 +{Value1}）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\nその後、現在の|ブロック|・|バリア|の合計に等しい|ブロック|を追加で得る（上限+{Value1}）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n그 후, 현재 |방어|와 |보호막|의 합계만큼 |방어|를 추가로 얻습니다(상한 +{Value1}).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n随后，额外获得等同于当前|格挡|与|护盾|总和的|格挡|（最多 +{Value1}）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n隨後，額外獲得等同於當前|格擋|與|護盾|總和的|格擋|（最多 +{Value1}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouSupernova",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For each 1 mana paid (up to fatal HP loss / Current: {CurrentX} time(s)): Lose 4 HP and deal {Damage} damage to all enemies.\nAfter all attacks, if triggered 3 or more times, you die (does not die a second time if already resurrected during attacks). If you Resurrect from this card, gain {R}{R}.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "支払ったマナ1点につき1回（死ぬ時点まで／現在：{CurrentX}回）、「ライフを4失い、敵全体に{Damage}ダメージ」を繰り返す。\nすべての攻撃後、3回以上発動していたなら自分は死亡する（攻撃中に蘇生済みの場合は追加で死亡しない）。このカードでリザレクションした場合、{R}{R}を得る。\n",
+        "ko": "지불한 마나 1점당 1회(죽는 시점까지 / 현재: {CurrentX}회), 「체력을 4 잃고, 적 전체에게 피해를 {Damage} 준다」를 반복합니다.\n모든 공격 후, 3회 이상 발동했다면 자신은 사망합니다(공격 중에 이미 리저렉션한 경우에는 추가로 사망하지 않습니다). 이 카드로 리저렉션한 경우, {R}{R}를 얻습니다.\n",
+        "zh-Hans": "每支付 1 点法力发动 1 次（直至死亡为止／当前：{CurrentX} 次），重复「失去 4 点生命，对所有敌人造成 {Damage} 点伤害」。\n所有攻击后，若发动了 3 次以上则自己死亡（若在攻击途中已复活过则不会再次死亡）。若通过此牌触发了复活，获得 {R}{R}。\n",
+        "zh-Hant": "每支付 1 點法力發動 1 次（直至死亡為止／當前：{CurrentX} 次），重複「失去 4 點生命，對所有敵人造成 {Damage} 點傷害」。\n所有攻擊後，若發動了 3 次以上則自己死亡（若在攻擊途中已復活過則不會再次死亡）。若通過此牌觸發了復活，獲得 {R}{R}。\n"
+      },
+      "authorText": {
+        "ja": "支払ったマナ 1 点につき 1 回（死ぬ時点まで／現在：{CurrentX} 回）、「ライフを 4 失い、敵全体に {Damage} ダメージ」を繰り返す。\nすべての攻撃後、3 回以上発動していたなら自分は死亡する（攻撃中に蘇生済みの場合は追加で死亡しない）。このカードで|リザレクション|した場合、{R}{R} を得る。\n",
+        "ko": "지불한 마나 1점당 1회(죽는 시점까지 / 현재: {CurrentX}회), 「체력을 4 잃고, 적 전체에게 피해를 {Damage} 준다」를 반복합니다.\n모든 공격 후, 3회 이상 발동했다면 자신은 사망합니다(공격 중에 이미 소생한 경우에는 추가로 사망하지 않습니다). 이 카드로 |리저렉션|한 경우, {R}{R}를 얻습니다.\n",
+        "zh-Hans": "每支付 1 点法力发动 1 次（直至死亡为止／当前：{CurrentX} 次），重复「失去 4 点生命，对所有敌人造成 {Damage} 点伤害」。\n所有攻击后，若发动了 3 次以上则自己死亡（若在攻击途中已复活过则不会再次死亡）。若通过此牌触发了|复活|，获得 {R}{R}。\n",
+        "zh-Hant": "每支付 1 點法力發動 1 次（直至死亡為止／當前：{CurrentX} 次），重複「失去 4 點生命，對所有敵人造成 {Damage} 點傷害」。\n所有攻擊後，若發動了 3 次以上則自己死亡（若在攻擊途中已復活過則不會再次死亡）。若通過此牌觸發了|復活|，獲得 {R}{R}。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHollowWuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During your turn, whenever you lose HP, deal {Level} damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中、自分がライフを失うたび、敵全体に{Level}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "自分のターン中、自分がライフを失うたび、敵全体に {Level} ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAgelessMemory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Look at the top {Value1} cards of your draw pile. Put {Value2} of them into your hand and discard the rest.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札の上から{Value1}枚を見る。そのうち{Value2}枚を手札に加え、残りを捨て札に置く。\n",
+        "zh-Hans": "检视抽牌堆顶的 {Value1} 张牌。将其中 {Value2} 张加入手中，其余放入弃牌堆。\n",
+        "zh-Hant": "檢視抽牌堆頂的 {Value1} 張牌。將其中 {Value2} 張加入手中，其餘放入棄牌堆。\n"
+      },
+      "authorText": {
+        "ja": "山札の上から {Value1} 枚を見る。そのうち {Value2} 枚を手札に加え、残りを捨て札に置く。\n",
+        "zh-Hans": "检视抽牌堆顶的 {Value1} 张牌。将其中 {Value2} 张加入手牌，其余放入弃牌堆。\n",
+        "zh-Hant": "檢視抽牌堆頂的 {Value1} 張牌。將其中 {Value2} 張加入手牌，其餘放入棄牌堆。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalWhiteWings",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block and |Resurrection| 1.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得て、|リザレクション|1を得る。\n",
+        "ko": "방어를 {Block} 얻고, |리저렉션|을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡与 1 层|复活|。\n",
+        "zh-Hant": "獲得 {Block} 點格擋與 1 層|復活|。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得て、|リザレクション| 1 を得る。\n",
+        "ko": "|방어|를 {Block} 얻고, |리저렉션|을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|，获得 1 层|复活|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|，獲得 1 層|復活|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixMantleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lasts until start of next player turn (max 1; excess converts to 4 Block each). When dying, consumed before Resurrection to fully restore HP to Max (20) (counts as Resurrection).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の自分のターン開始時まで持続（最大1まで。超過分は1につき4ブロックに変換）。死亡した時、リザレクションより優先して1消費され、ライフが最大（20）まで全快する（この効果による蘇生もリザレクションとして扱われる）。",
+        "ko": "다음 자신의 턴 시작 시까지 지속(최대 1까지. 초과분은 1당 4 방어로 변환). 사망했을 때, 리저렉션보다 우선하여 1 소모되고 체력을 최대치(20)까지 완전히 회복합니다(이 효과에 의한 리저렉션도 리저렉션으로 취급됩니다).",
+        "zh-Hans": "持续至你的下个回合开始时（上限 1 层，超出部分每 1 层转化为 4 点格挡）。死亡时优先于复活消耗 1 层，并将生命完全恢复至上限（20）（以此效果复活也视为触发复活）。",
+        "zh-Hant": "持續至你的下個回合開始時（上限 1 層，超出部分每 1 層轉化為 4 點格擋）。死亡時優先於復活消耗 1 層，並將生命完全恢復至上限（20）（以此效果復活也視為觸發復活）。"
+      },
+      "authorText": {
+        "ja": "次の自分のターン開始時まで持続（最大 1 まで。超過分は 1 につき 4 |ブロック|に変換）。死亡した時、|リザレクション|より優先して 1 消費され、ライフが最大（20）まで全快する（この効果による蘇生も|リザレクション|として扱われる）。",
+        "ko": "다음 자신의 턴 시작 시까지 지속(최대 1까지. 초과분은 1당 4 |방어|로 변환). 사망했을 때, |리저렉션|보다 우선하여 1 소모되고 체력을 최대치(20)까지 완전히 회복합니다(이 효과에 의한 소생도 |리저렉션|으로 취급됩니다).",
+        "zh-Hans": "持续至你的下个回合开始时（上限 1 层，超出部分每 1 层转化为 4 点|格挡|）。死亡时优先于|复活|消耗 1 层，并将生命完全恢复至上限（20）（以此效果苏生也视为触发|复活|）。",
+        "zh-Hant": "持續至你的下個回合開始時（上限 1 層，超出部分每 1 層轉化為 4 點|格擋|）。死亡時優先於|復活|消耗 1 層，並將生命完全恢復至上限（20）（以此效果甦生也視為觸發|復活|）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiDoll",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nWhenever you gain |Block|, |Barrier|, or |Phoenix Feather Mantle|, deal {Value1} damage to all enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n自分が|ブロック|・|バリア|・|不死鳥の衣|のいずれかを得るたび、敵全体に{Value1}ダメージを与える。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n自分が|ブロック|・|バリア|・|不死鳥の衣|のいずれかを得るたび、敵全体に {Value1} ダメージを与える。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPurgingJudgment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nDeal damage to all enemies equal to half your current Block and Barrier (Current: {TotalDamage}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n敵全体に現在のブロック・バリアの合計の半分に等しいダメージを与える（現在：{TotalDamage}）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n적 전체에게 현재 방어와 보호막의 합계의 절반만큼 피해를 줍니다(현재: {TotalDamage}).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n对所有敌人造成等同于当前格挡与护盾总和一半的伤害（当前：{TotalDamage}）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n對所有敵人造成等同於當前格擋與護盾總和一半的傷害（當前：{TotalDamage}）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n敵全体に現在の|ブロック|・|バリア|の合計の半分に等しいダメージを与える（現在：{TotalDamage}）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n적 전체에게 현재 |방어|와 |보호막|의 합계의 절반만큼 피해를 줍니다(현재: {TotalDamage}).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n对所有敌人造成等同于当前|格挡|与|护盾|总和一半的伤害（当前：{TotalDamage}）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n對所有敵人造成等同於當前|格擋|與|護盾|總和一半的傷害（當前：{TotalDamage}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBlazingMirage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 4 HP.\nGain {Block} Block (+{Value1} per time you lost HP this turn / Current: {TotalBlock}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを4失う。\n{Block}ブロックを得る（このターンライフを失った回数1回につき +{Value1}／現在：{TotalBlock}）。\n",
+        "ko": "체력을 4 잃습니다.\n방어를 {Block} 얻습니다(이번 턴에 체력을 잃은 횟수 1회당 +{Value1} / 현재: {TotalBlock}).\n",
+        "zh-Hans": "失去 4 点生命。\n获得 {Block} 点格挡（本回合每失去过 1 次生命便 +{Value1}／当前：{TotalBlock}）。\n",
+        "zh-Hant": "失去 4 點生命。\n獲得 {Block} 點格擋（本回合每失去過 1 次生命便 +{Value1}／當前：{TotalBlock}）。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 4 失う。\n{Block} |ブロック|を得る（このターンライフを失った回数 1 回につき +{Value1}／現在：{TotalBlock}）。\n",
+        "ko": "체력을 4 잃습니다.\n|방어|를 {Block} 얻습니다(이번 턴에 체력을 잃은 횟수 1회당 +{Value1} / 현재: {TotalBlock}).\n",
+        "zh-Hans": "失去 4 点生命。\n获得 {Block} 点|格挡|（本回合每失去过 1 次生命便 +{Value1}／当前：{TotalBlock}）。\n",
+        "zh-Hant": "失去 4 點生命。\n獲得 {Block} 點|格擋|（本回合每失去過 1 次生命便 +{Value1}／當前：{TotalBlock}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalReincarnationSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect, gain Philosophy Mana and draw cards equal to Resurrection count this turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクションするたび、このターンのリザレクションした回数に等しい数の彩色マナとカードドローを得る。",
+        "ko": "리저렉션할 때마다, 이번 턴의 리저렉션 횟수와 같은 수의 무지갯빛 마나와 카드 뽑기를 얻습니다.",
+        "zh-Hans": "每当你复活时，获得等同于本回合复活次数的彩色法术力与抽牌。",
+        "zh-Hant": "每當你復活時，獲得等同於本回合復活次數的彩色法力 與抽牌。"
+      },
+      "authorText": {
+        "ja": "|リザレクション|するたび、このターンの蘇生回数に等しい数の虹マナ {P} とカードドローを得る。",
+        "ko": "|리저렉션|할 때마다, 이번 턴의 소생 횟수와 같은 수의 무지개 마나 {P}와 카드 뽑기를 얻습니다.",
+        "zh-Hans": "每当你|复活|时，获得等同于本回合复活次数的彩色法力 {P} 与抽牌。",
+        "zh-Hant": "每當你|復活|時，獲得等同於本回合復活次數的彩色法力 {P} 與抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKaguyaRivalry",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Attacks Mokou, killing her. If she Resurrects, her rage at Kaguya boils over: gain [Firepower {Value1}] and {Mana}, deal {Damage} damage to all enemies, and draw {UltDraw} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}妹紅を攻撃し死亡させる。リザレクションした場合、輝夜への怒りでボルテージが上がり、火力{Value1}と{Mana}を得て、敵全体に{Damage}ダメージを与えカードを{UltDraw}枚引く。",
+        "ko": "{FriendU}모코우를 공격하여 사망시킵니다. 리저렉션한 경우, 카구야에 대한 분노로 열기가 치솟아 화력 {Value1}과 {Mana}를 얻고, 적 전체에게 피해를 {Damage} 주며 카드를 {UltDraw}장 뽑습니다.",
+        "zh-Hans": "{FriendU}攻击妹红使其死亡。若成功复活，对辉夜的怒火使气势暴涨，获得 {Value1} 点火力与 {Mana}，对所有敌人造成 {Damage} 点伤害并抽 {UltDraw} 张牌。",
+        "zh-Hant": "{FriendU}攻擊妹紅使其死亡。若成功復活，對輝夜的怒火使氣勢暴漲，獲得 {Value1} 點火力與 {Mana}，對所有敵人造成 {Damage} 點傷害並抽 {UltDraw} 張牌。"
+      },
+      "authorText": {
+        "ja": "{FriendU}妹紅を攻撃し死亡させる。蘇生した場合、輝夜への怒りでボルテージが上がり、|火力| {Value1} と{Mana}を得て、敵全体に {Damage} ダメージを与えカードを {UltDraw} 枚引く。",
+        "ko": "{FriendU}모코우를 공격하여 사망시킵니다. 소생한 경우, 카구야에 대한 분노로 열기가 치솟아 |화력| {Value1}과 {Mana}를 얻고, 적 전체에게 피해를 {Damage} 주며 카드를 {UltDraw}장 뽑습니다.",
+        "zh-Hans": "{FriendU}攻击妹红使其死亡。若成功复活，对辉夜的怒火使气势暴涨，获得 {Value1} 点|火力|与 {Mana}，对所有敌人造成 {Damage} 点伤害并抽 {UltDraw} 张牌。",
+        "zh-Hant": "{FriendU}攻擊妹紅使其死亡。若成功復活，對輝夜的怒火使氣勢暴漲，獲得 {Value1} 點|火力|與 {Mana}，對所有敵人造成 {Damage} 點傷害並抽 {UltDraw} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEndlessKilling",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During your turn, whenever you play an Attack card, lose {Value2} HP, all enemies lose {Value1} HP, and draw 1 card (up to 3 times per turn).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中、自分が攻撃カードをプレイするたび、自分はライフを{Value2}失い、敵全体のライフを{Value1}失わせてカードを1枚引く（1ターン3回まで）。\n"
+      },
+      "authorText": {
+        "ja": "自分のターン中、自分が攻撃カードをプレイするたび、自分はライフを {Value2} 失い、敵全体のライフを {Value1} 失わせてカードを 1 枚引く（1ターン3回まで）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBurningGrudgeSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect, gain {Level} Firepower and {Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクションするたび、火力{Level}と{Mana}を得る。",
+        "ko": "리저렉션할 때마다, 화력 {Level}과 {Mana}를 얻습니다.",
+        "zh-Hans": "每当你复活时，获得 {Level} 点火力与 {Mana}。",
+        "zh-Hant": "每當你復活時，獲得 {Level} 點火力與 {Mana}。"
+      },
+      "authorText": {
+        "ja": "|リザレクション|するたび、|火力| {Level} と {Mana} を得る。",
+        "ko": "|리저렉션|할 때마다, |화력| {Level}과 {Mana}를 얻습니다.",
+        "zh-Hans": "每当你|复活|时，获得 {Level} 点|火力|与 {Mana}。",
+        "zh-Hant": "每當你|復活|時，獲得 {Level} 點|火力|與 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouIwakasaCurse",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply |Temp Firepower Down| {Value1}.\nIf you have |Resurrection| or |Phoenix Mantle|, gain {Block} Block.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、|臨時火力ダウン|{Value1}を与える。\n|リザレクション|または|不死鳥の衣|を持っている場合、{Block}ブロックを得る。\n",
+        "ko": "피해를 {Damage} 주고, |일시 화력 저하|를 {Value1} 부여합니다.\n|리저렉션| 또는 |불사조의 옷|을 가지고 있다면, 방어를 {Block} 얻습니다.\n",
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 点|暂失火力|。\n若你拥有|复活|或|不死鸟之衣|，获得 {Block} 点格挡。\n",
+        "zh-Hant": "造成 {Damage} 點傷害，施加 {Value1} 點|暫失火力|。\n若你擁有|復活|或|不死鳥之衣|，獲得 {Block} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与え、|一時火力低下| {Value1} を与える。\n|リザレクション|または|不死鳥の衣|を持っている場合、{Block} |ブロック|を得る。\n",
+        "ko": "피해를 {Damage} 주고, |임시 화력 감소|를 {Value1} 부여합니다.\n|리저렉션| 또는 |불사조의 옷|을 가지고 있다면, |방어|를 {Block} 얻습니다.\n",
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 层|暂失火力|。\n若你拥有|复活|或|不死鸟之衣|，获得 {Block} 点|格挡|。\n",
+        "zh-Hant": "造成 {Damage} 點傷害，施加 {Value1} 層|暫失火力|。\n若你擁有|復活|或|不死鳥之衣|，獲得 {Block} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPossessedByPhoenixSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of turn, gain {StackCount} Phoenix Mantle. Whenever you Resurrect, deal {Level} damage to all enemies and draw {StackCount} cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、不死鳥の衣{StackCount}を得る。リザレクションするたび敵全体に{Level}ダメージを与えカードを{StackCount}枚引く。",
+        "ko": "자신의 턴 시작 시, 불사조의 옷을 {StackCount} 얻습니다. 리저렉션할 때마다 적 전체에게 피해를 {Level} 주고 카드를 {StackCount}장 뽑습니다.",
+        "zh-Hans": "在你的回合开始时，获得 {StackCount} 层不死鸟之衣。每当你复活时对所有敌人造成 {Level} 点伤害并抽 {StackCount} 张牌。",
+        "zh-Hant": "在你的回合開始時，獲得 {StackCount} 層不死鳥之衣。每當你復活時對所有敵人造成 {Level} 點傷害並抽 {StackCount} 張牌。"
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、|不死鳥の衣| {StackCount} を得る。|リザレクション|するたび敵全体に {Level} ダメージを与えカードを {StackCount} 枚引く。",
+        "ko": "자신의 턴 시작 시, |불사조의 옷|을 {StackCount} 얻습니다. |리저렉션|할 때마다 적 전체에게 피해를 {Level} 주고 카드를 {StackCount}장 뽑습니다.",
+        "zh-Hans": "在你的回合开始时，获得 {StackCount} 层|不死鸟之衣|。每当你|复活|时对所有敌人造成 {Level} 点伤害并抽 {StackCount} 张牌。",
+        "zh-Hant": "在你的回合開始時，獲得 {StackCount} 層|不死鳥之衣|。每當你|復活|時對所有敵人造成 {Level} 點傷害並抽 {StackCount} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouyokuTenshou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and inflict {Value1} |Burn| to all enemies.\nIf you have |Resurrection|, draw {Value2} cards.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与え、|火傷|{Value1}を与える。\n|リザレクション|がある場合、カードを{Value2}枚引く。\n"
+      },
+      "authorText": {
+        "ja": "敵全体に {Damage} ダメージを与え、|火傷| {Value1} を与える。\n|リザレクション|がある場合、カードを {Value2} 枚引く。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouRecklessSacrifice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 4 HP. Deal {Damage} damage.\nChoose up to {Value1} card(s) other than Life-Spurning \"Immortal's Reckless Sacrifice\" from your discard pile and put them into your hand.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを4失う。{Damage}ダメージを与える。\n捨て札から惜命「不死身の捨て身」以外のカードを{Value1}枚まで選び手札に加える。\n",
+        "zh-Hans": "失去 4 点生命。造成 {Damage} 点伤害。\n从弃牌堆中选择至多 {Value1} 张除惜命「不死身的舍身」以外的牌加入手中。\n",
+        "zh-Hant": "失去 4 點生命。造成 {Damage} 點傷害。\n從棄牌堆中選擇至多 {Value1} 張除惜命「不死身的捨身」以外的牌加入手中。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 4 失う。{Damage} ダメージを与える。\n捨て札から惜命「不死身の捨て身」以外のカードを {Value1} 枚まで選び手札に加える。\n",
+        "zh-Hans": "失去 4 点生命。造成 {Damage} 点伤害。\n从弃牌堆中选择至多 {Value1} 张除惜命「不死身的舍身」以外的牌加入手牌。\n",
+        "zh-Hant": "失去 4 點生命。造成 {Damage} 點傷害。\n從棄牌堆中選擇至多 {Value1} 張除惜命「不死身的捨身」以外的牌加入手牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouSelfIgnition",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Die immediately.\nIf you Resurrect, draw {Value1} cards (if you already lost HP this turn, also gain {Mana}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分は即座に死亡する。\nリザレクションした場合、カードを{Value1}枚引く（このターンすでに自分がライフを失っていた場合、さらに{Mana}を得る）。\n",
+        "ko": "자신은 즉시 사망합니다.\n리저렉션한 경우, 카드를 {Value1}장 뽑습니다(이번 턴에 이미 자신이 체력을 잃었다면, 추가로 {Mana}를 얻습니다).\n",
+        "zh-Hans": "自己立即死亡。\n若复活，抽 {Value1} 张牌（若本回合你已失去过生命，额外获得 {Mana}）。\n",
+        "zh-Hant": "自己立即死亡。\n若復活，抽 {Value1} 張牌（若本回合你已失去過生命，額外獲得 {Mana}）。\n"
+      },
+      "authorText": {
+        "ja": "自分は即座に死亡する。\n蘇生した場合、カードを {Value1} 枚引く（このターンすでに自分がライフを失っていた場合、さらに{Mana}を得る）。\n",
+        "ko": "자신은 즉시 사망합니다.\n소생한 경우, 카드를 {Value1}장 뽑습니다(이번 턴에 이미 자신이 체력을 잃었다면, 추가로 {Mana}를 얻습니다).\n",
+        "zh-Hans": "自己立即死亡。\n若成功复活，抽 {Value1} 张牌（若本回合你已失去过生命，额外获得 {Mana}）。\n",
+        "zh-Hant": "自己立即死亡。\n若成功復活，抽 {Value1} 張牌（若本回合你已失去過生命，額外獲得 {Mana}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKamikazeKick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 5 HP.\nDeal {Damage} damage and apply {Value1} [Vulnerable].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを5失う。\n{Damage}ダメージを与え、弱体{Value1}を与える。\n",
+        "ko": "체력을 5 잃습니다.\n피해를 {Damage} 주고, 취약을 {Value1} 부여합니다.\n",
+        "zh-Hans": "失去 5 点生命。\n造成 {Damage} 点伤害，施加 {Value1} 回合易伤。\n",
+        "zh-Hant": "失去 5 點生命。\n造成 {Damage} 點傷害，施加 {Value1} 回合易傷。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 5 失う。\n{Damage} ダメージを与え、|弱体| {Value1} を与える。\n",
+        "ko": "체력을 5 잃습니다.\n피해를 {Damage} 주고, |취약|을 {Value1} 부여합니다.\n",
+        "zh-Hans": "失去 5 点生命。\n造成 {Damage} 点伤害，施加 {Value1} 层|易伤|。\n",
+        "zh-Hant": "失去 5 點生命。\n造成 {Damage} 點傷害，施加 {Value1} 層|易傷|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKarmaOfFireSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Next attack card is played twice, then you die.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にプレイする攻撃カードは2回発動し、その後死亡する。",
+        "ko": "다음에 사용하는 공격 카드는 2회 발동하며, 그 후 사망합니다.",
+        "zh-Hans": "打出的下一张攻击牌会生效 2 次，随后死亡。",
+        "zh-Hant": "打出的下一張攻擊牌會生效 2 次，隨後死亡。"
+      },
+      "authorText": {
+        "ja": "次にプレイする攻撃カードは 2 回連続で発動し（対象撃破時は別の敵へ）、解決後に死亡する。",
+        "ko": "다음에 사용하는 공격 카드는 2회 연속으로 발동하며(대상 격파 시 다른 적에게), 해결 후에 사망합니다.",
+        "zh-Hans": "打出的下一张攻击牌会连续发动 2 次（击败目标时转向其他敌人），并在结算后死亡。",
+        "zh-Hant": "打出的下一張攻擊牌會連續發動 2 次（擊敗目標時轉向其他敵人），並在結算後死亡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouMetsuzaiTemple",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply {Value1} [Vulnerable].\nThen die immediately. If resurrected, deal {Value2} damage to all enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、弱体{Value1}を与える。\nその後、自分は即座に死亡する。リザレクションした場合、敵全体に{Value2}ダメージを与える。\n",
+        "ko": "피해를 {Damage} 주고, 취약을 {Value1} 부여합니다.\n그 후, 자신은 즉시 사망합니다. 리저렉션한 경우, 적 전체에게 피해를 {Value2} 줍니다.\n",
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 回合易伤。\n随后，自己立即死亡。若复活，对所有敌人造成 {Value2} 点伤害。\n",
+        "zh-Hant": "造成 {Damage} 點傷害，施加 {Value1} 回合易傷。\n隨後，自己立即死亡。若復活，對所有敵人造成 {Value2} 點傷害。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与え、|弱体| {Value1} を与える。\nその後、自分は即座に死亡する。蘇生した場合、敵全体に {Value2} ダメージを与える。\n",
+        "ko": "피해를 {Damage} 주고, |취약|을 {Value1} 부여합니다.\n그 후, 자신은 즉시 사망합니다. 소생한 경우, 적 전체에게 피해를 {Value2} 줍니다.\n",
+        "zh-Hans": "造成 {Damage} 点伤害，施加 {Value1} 层|易伤|。\n随后，自己立即死亡。若成功复活，对所有敌人造成 {Value2} 点伤害。\n",
+        "zh-Hant": "造成 {Damage} 點傷害，施加 {Value1} 層|易傷|。\n隨後，自己立即死亡。若成功復活，對所有敵人造成 {Value2} 點傷害。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHeatShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain [Graze {Value1}] and [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "グレイズ{Value1}と不死鳥の衣1を得る。\n",
+        "ko": "그레이즈 {Value1}과 불사조의 옷 1을 얻습니다.\n",
+        "zh-Hans": "获得 {Value1} 层闪避与 1 层不死鸟之衣。\n",
+        "zh-Hant": "獲得 {Value1} 層閃避與 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "|グレイズ| {Value1} と |不死鳥の衣| 1 を得る。\n",
+        "ko": "|그레이즈| {Value1}과 |불사조의 옷| 1을 얻습니다.\n",
+        "zh-Hans": "获得 {Value1} 层|擦弹|与 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "獲得 {Value1} 層|擦彈|與 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouIgnitionTalisman",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 3 HP. Draw 2 cards.\nNext attack card loses 3 HP and inflicts {Value1} [Burn] on hit enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを3失う。カードを2枚引く。\n次にプレイする攻撃カードはライフを3失い、命中した敵に火傷{Value1}を与える。\n",
+        "ko": "체력을 3 잃습니다. 카드를 2장 뽑습니다.\n다음에 사용하는 공격 카드는 체력을 3 잃고, 명중한 적에게 화상을 {Value1} 부여합니다.\n",
+        "zh-Hans": "失去 3 点生命。抽 2 张牌。\n打出的下一张攻击牌会失去 3 点生命，并对命中的敌人施加 {Value1} 层烧伤。\n",
+        "zh-Hant": "失去 3 點生命。抽 2 張牌。\n打出的下一張攻擊牌會失去 3 點生命，並對命中的敵人施加 {Value1} 層燒傷。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 3 失う。カードを 2 枚引く。\n次にプレイする攻撃カードはライフを 3 失い、命中した敵に |火傷| {Value1} を与える。\n",
+        "ko": "체력을 3 잃습니다. 카드를 2장 뽑습니다.\n다음에 사용하는 공격 카드는 체력을 3 잃고, 명중한 적에게 |화상|을 {Value1} 부여합니다.\n",
+        "zh-Hans": "失去 3 点生命。抽 2 张牌。\n打出的下一张攻击牌会失去 3 点生命，并对命中的敌人施加 {Value1} 层|烧伤|。\n",
+        "zh-Hant": "失去 3 點生命。抽 2 張牌。\n打出的下一張攻擊牌會失去 3 點生命，並對命中的敵人施加 {Value1} 層|燒傷|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouXuFuDimensionSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you lose HP or Resurrect, gain White Mana and draw at start of next turn (up to 3 times).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを失うかリザレクションするたび、次の自分のターン開始時に白マナとドローを得る（最大3回）。",
+        "ko": "체력을 잃거나 리저렉션할 때마다, 다음 자신의 턴 시작 시에 하얀색 마나와 카드 뽑기를 얻습니다(최대 3회).",
+        "zh-Hans": "每当你失去生命或复活时，在下个自己的回合开始时获得白色法术力与抽牌（最多3次）。",
+        "zh-Hant": "每當你失去生命或復活時，在下個自己的回合開始時獲得白色法力與抽牌（最多3次）。"
+      },
+      "authorText": {
+        "ja": "ライフを失うか|リザレクション|するたび、次の自分のターン開始時に白マナとドローを得る（最大3回）。",
+        "ko": "체력을 잃거나 |리저렉션|할 때마다, 다음 자신의 턴 시작 시에 백마나와 카드 뽑기를 얻습니다(최대 3회).",
+        "zh-Hans": "每当你失去生命或|复活|时，在下个自己的回合开始时获得白法力与抽牌（最多3次）。",
+        "zh-Hant": "每當你失去生命或|復活|時，在下個自己的回合開始時獲得白法力與抽牌（最多3次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUrashimaTurtle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana} and {Block} Block.\nDraw {Value1} cards and Retain up to 1 card at end of turn.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得て、{Block}ブロックを得る。\nカードを{Value1}枚引き、ターン終了時に手札を1枚まで保留できる。\n",
+        "ko": "{Mana}를 얻고, 방어를 {Block} 얻습니다.\n카드를 {Value1}장 뽑고, 턴 종료 시에 손에서 카드를 최대 1장 보존할 수 있습니다.\n",
+        "zh-Hans": "获得 {Mana}，获得 {Block} 点格挡。\n抽 {Value1} 张牌，回合结束时可保留至多 1 张手牌。\n",
+        "zh-Hant": "獲得 {Mana}，獲得 {Block} 點格擋。\n抽 {Value1} 張牌，回合結束時可保留至多 1 張手牌。\n"
+      },
+      "authorText": {
+        "ja": "{Mana} を得て、{Block} |ブロック|を得る。\nカードを {Value1} 枚引き、ターン終了時に手札を 1 枚まで|保留|できる。\n",
+        "ko": "{Mana}를 얻고, |방어|를 {Block} 얻습니다.\n카드를 {Value1}장 뽑고, 턴 종료 시에 손패를 최대 1장 |보존|할 수 있습니다.\n",
+        "zh-Hans": "获得 {Mana}，获得 {Block} 点|格挡|。\n抽 {Value1} 张牌，回合结束时可|保留|至多 1 张手牌。\n",
+        "zh-Hant": "獲得 {Mana}，獲得 {Block} 點|格擋|。\n抽 {Value1} 張牌，回合結束時可|保留|至多 1 張手牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBlazingFlurry",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 3 HP.\nDeal {Damage} damage {Value1} times and inflict 1 [Burn] on each hit (targets another enemy on kill; +1 time if at or below half Max HP or already lost HP this turn / Current: {TotalHits} times).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを3失う。\n{Damage}ダメージを{Value1}回与え、命中するたびに火傷1を与える（対象撃破時は別の敵へ。自分のライフが最大ライフの半分以下、またはこのターンすでにライフを失っていた場合 +1回／現在：{TotalHits}回）。\n",
+        "ko": "체력을 3 잃습니다.\n피해를 {Damage}씩 {Value1}회 주고, 명중할 때마다 화상을 1 부여합니다(대상 격파 시 다른 적에게. 자신의 체력이 최대 체력의 절반 이하이거나 이번 턴에 이미 체력을 잃었다면 +1회 / 현재: {TotalHits}회).\n",
+        "zh-Hans": "失去 3 点生命。\n造成 {Value1} 次 {Damage} 点伤害，每次命中施加 1 层烧伤（击败目标时转向其他敌人。若当前生命不高于最大生命的一半，或本回合已失去过生命则 +1 次／当前：{TotalHits} 次）。\n",
+        "zh-Hant": "失去 3 點生命。\n造成 {Value1} 次 {Damage} 點傷害，每次命中施加 1 層燒傷（擊敗目標時轉向其他敵人。若當前生命不高於最大生命的一半，或本回合已失去過生命則 +1 次／當前：{TotalHits} 次）。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 3 失う。\n{Damage} ダメージを {Value1} 回与え、命中するたびに |火傷| 1 を与える（対象撃破時は別の敵へ。自分のライフが最大ライフの半分以下、またはこのターンすでにライフを失っていた場合 +1 回／現在：{TotalHits} 回）。\n",
+        "ko": "체력을 3 잃습니다.\n피해를 {Damage}씩 {Value1}회 주고, 명중할 때마다 |화상|을 1 부여합니다(대상 격파 시 다른 적에게. 자신의 체력이 최대 체력의 절반 이하이거나 이번 턴에 이미 체력을 잃었다면 +1회 / 현재: {TotalHits}회).\n",
+        "zh-Hans": "失去 3 点生命。\n造成 {Value1} 次 {Damage} 点伤害，每次命中施加 1 层|烧伤|（击败目标时转向其他敌人。若当前生命不高于最大生命的一半，或本回合已失去过生命则 +1 次／当前：{TotalHits} 次）。\n",
+        "zh-Hant": "失去 3 點生命。\n造成 {Value1} 次 {Damage} 點傷害，每次命中施加 1 層|燒傷|（擊敗目標時轉向其他敵人。若當前生命不高於最大生命的一半，或本回合已失去過生命則 +1 次／當前：{TotalHits} 次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBurnKnuckle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 3 HP.\nDeal {Damage} damage. If you lost HP this turn, gain {R}.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを3失う。\n{Damage}ダメージを与える。このターンすでに自分がライフを失っていた場合、{R}を得る。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 3 失う。\n{Damage} ダメージを与える。このターンすでに自分がライフを失っていた場合、{R} を得る。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHollowWuSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "During your turn, whenever you lose HP, deal {Level} damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中、自分がライフを失うたび、敵全体に{Level}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "自分のターン中、自分がライフを失うたび、敵全体に {Level} ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBambooGuide",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When played and at the start of your turn, lose 2 HP, draw 1 card, and gain {R} (the turn-start effect does not trigger if it would kill you without a way to revive).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "プレイ時および自分のターン開始時、ライフを2失い、カードを1枚引き、{R}を得る（ターン開始時は、ライフが足りず蘇生手段もない場合は発動しない）。\n"
+      },
+      "authorText": {
+        "ja": "プレイ時および自分のターン開始時、ライフを 2 失い、カードを 1 枚引き、{R} を得る（ターン開始時は、ライフが足りず蘇生手段もない場合は発動しない）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHollowWu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During your turn, whenever you lose HP, deal {Value1} damage to all enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中、自分がライフを失うたび、敵全体に{Value1}ダメージを与える。\n"
+      },
+      "authorText": {
+        "ja": "自分のターン中、自分がライフを失うたび、敵全体に {Value1} ダメージを与える。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouCherishTimeInDeathSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect on your turn, reduce cost of {Level} cards in hand to 0 this turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中にリザレクションするたび、手札のカード{Level}枚のコストがこのターン0になる。",
+        "ko": "자신의 턴 중에 리저렉션할 때마다, 손에 있는 카드 {Level}장의 비용이 이번 턴 동안 0이 됩니다.",
+        "zh-Hans": "在你的回合中每当你复活时，使手牌中 {Level} 张牌本回合的费用变为 0。",
+        "zh-Hant": "在你的回合中每當你復活時，使手牌中 {Level} 張牌本回合的費用變為 0。"
+      },
+      "authorText": {
+        "ja": "自分のターン中に|リザレクション|するたび、手札のカード {Level} 枚のコストがこのターン 0 になる。",
+        "ko": "자신의 턴 중에 |리저렉션|할 때마다, 손에 있는 카드 {Level}장의 비용이 이번 턴 동안 0이 됩니다.",
+        "zh-Hans": "在你的回合中每当你|复活|时，使手牌中 {Level} 张牌本回合的费用变为 0。",
+        "zh-Hant": "在你的回合中每當你|復活|時，使手牌中 {Level} 張牌本回合的費用變為 0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouImmortalHourglass",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain [Phoenix Mantle 1].\nReturn {Value1} cards from Exile to hand (cannot choose Immortal's Hourglass).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "不死鳥の衣1を得る。\n廃棄したカードの中から{Value1}枚を手札に戻す（不死者の灰時計は選べない）。\n",
+        "ko": "불사조의 옷을 1 얻습니다.\n소멸한 카드 중 {Value1}장을 손으로 가져옵니다(불사자의 재시계는 선택할 수 없습니다).\n",
+        "zh-Hans": "获得 1 层不死鸟之衣。\n将放逐的牌中的 {Value1} 张移回手中（不可选择不死者的灰时计）。\n",
+        "zh-Hant": "獲得 1 層不死鳥之衣。\n將放逐的牌中的 {Value1} 張移回手中（不可選擇不死者的灰時計）。\n"
+      },
+      "authorText": {
+        "ja": "|不死鳥の衣| 1 を得る。\n|廃棄|場にあるカードを {Value1} 枚手札に加える（不死者の灰時計は選べない）。\n",
+        "ko": "|불사조의 옷|을 1 얻습니다.\n|소멸| 더미에 있는 카드를 {Value1}장 손에 넣습니다(불사자의 재시계는 선택할 수 없습니다).\n",
+        "zh-Hans": "获得 1 层|不死鸟之衣|。\n将|放逐|区中的 {Value1} 张牌加入手牌（不可选择不死者的灰时计）。\n",
+        "zh-Hant": "獲得 1 層|不死鳥之衣|。\n將|放逐|區中的 {Value1} 張牌加入手牌（不可選擇不死者的灰時計）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "MokouExhibitW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At battle start, gain |Resurrection| {Value1}.\nAt the start of turn 1, inflict {Value2} |Burn| to all enemies. Whenever you |Resurrect|, inflict {Value3} |Burn| to all enemies.\n[Unchanging Body] Mokou's Max HP is fixed at 20 and cannot change (when gaining Max HP, gain 5 Gold per 1 Max HP instead; when losing Max HP, lose current HP instead. If HP drops to 0 outside of combat, revive with 10 HP once per event. At the end of each battle, heal to full HP).\n",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘開始時、|リザレクション|{Value1}を得る。\n1ターン目の開始時、敵全体に|火傷|{Value2}を与える。自分が|リザレクション|するたび、敵全体に|火傷|{Value3}を与える。\n【不変の身体】妹紅の最大ライフは20で固定され変動しない（最大ライフが増える時は1につき資金力5を得て、減る時は代わりにライフを失う。戦闘外でライフが0になった時、各イベントにつき1回だけライフ10で復活する。戦闘終了時、ライフが全回復する）。\n",
+        "ko": "전투 시작 시, |리저렉션|을 {Value1} 얻습니다.\n1턴째 시작 시, 적 전체에게 |화상|을 {Value2} 부여합니다. 자신이 |리저렉션|할 때마다, 적 전체에게 |화상|을 {Value3} 부여합니다.\n【불변의 신체】모코우의 최대 체력은 20으로 고정되어 변동하지 않습니다(최대 체력이 증가할 때는 1당 돈을 5 얻고, 감소할 때는 대신 체력을 잃으며, 비전투 중에 체력이 0이 되면 각 이벤트당 1회만 체력 10으로 부활합니다. 전투 종료 시, 체력을 전부 회복합니다).\n",
+        "zh-Hans": "战斗开始时，获得 {Value1} 层|复活|。\n第 1 回合开始时，对所有敌人施加 {Value2} 层|烧伤|。每当你|复活|时，对所有敌人施加 {Value3} 层|烧伤|。\n【不灭之躯】妹红的最大生命值固定为 20 且不会变动（最大生命值增加时每 1 点转化为 5 金钱，最大生命值减少时改为失去等量生命；非战斗中生命降至 0 时，每次事件限 1 次以 10 点生命复活。战斗结束时，完全回复生命）。\n",
+        "zh-Hant": "戰鬥開始時，獲得 {Value1} 層|復活|。\n第 1 回合開始時，對所有敵人施加 {Value2} 層|燒傷|。每當你|復活|時，對所有敵人施加 {Value3} 層|燒傷|。\n【不滅之軀】妹紅的最大生命值固定為 20 且不會變動（最大生命值增加時每 1 點轉化為 5 金錢，最大生命值減少時改為失去等量生命；非戰鬥中生命降至 0 時，每次事件限 1 次以 10 點生命復活。戰鬥結束時，完全回復生命）。\n"
+      },
+      "authorText": {
+        "ja": "戦闘開始時、|リザレクション| {Value1} を得る。\n1 ターン目の開始時、敵全体に |火傷| {Value2} を与える。自分が|リザレクション|するたび、敵全体に |火傷| {Value3} を与える。\n【不変の身体】妹紅の最大ライフは 20 で固定され変動しない（最大ライフが増える時は 1 につき 5 金を得て、減る時は代わりにライフを失う。戦闘外でライフが 0 になった時、各イベントにつき 1 回だけライフ 10 で復活する。戦闘終了時、ライフが全回復する）。\n",
+        "ko": "전투 시작 시, |리저렉션|을 {Value1} 얻습니다.\n1턴째 시작 시, 적 전체에게 |화상|을 {Value2} 부여합니다. 자신이 |리저렉션|할 때마다, 적 전체에게 |화상|을 {Value3} 부여합니다.\n【불변의 신체】모코우의 최대 체력은 20으로 고정되어 변동하지 않습니다(최대 체력이 증가할 때는 1당 5 골드를 얻고, 감소할 때는 대신 체력을 잃으며, 비전투 중에 체력이 0이 되면 각 이벤트당 1회만 체력 10으로 부활합니다. 전투 종료 시, 체력을 전부 회복합니다).\n",
+        "zh-Hans": "战斗开始时，获得 {Value1} 层|复活|。\n第 1 回合开始时，对所有敌人施加 {Value2} 层|烧伤|。每当你|复活|时，对所有敌人施加 {Value3} 层|烧伤|。\n【不灭之躯】妹红的最大生命固定为 20 且不会变动（最大生命增加时每 1 点转化为 5 金币，最大生命减少时改为失去等量生命；非战斗中生命降至 0 时，每次事件限 1 次以 10 点生命复活。战斗结束时，完全回复生命）。\n",
+        "zh-Hant": "戰鬥開始時，獲得 {Value1} 層|復活|。\n第 1 回合開始時，對所有敵人施加 {Value2} 層|燒傷|。每當你|復活|時，對所有敵人施加 {Value3} 層|燒傷|。\n【不滅之軀】妹紅的最大生命固定為 20 且不會變動（最大生命增加時每 1 點轉化為 5 金幣，最大生命減少時改為失去等量生命；非戰鬥中生命降至 0 時，每次事件限 1 次以 10 點生命復活。戰鬥結束時，完全回復生命）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouXuFuDimension",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block and draw 1 card.\nWhenever you lose HP or Resurrect, gain {W} and card draw at start of next turn (max 3 times).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得て、カードを1枚引く。\n次のターン開始時まで、ライフを失うかリザレクションするたび、次ターン開始時に{W}とドローを得る（最大3回）。\n",
+        "ko": "방어를 {Block} 얻고, 카드를 1장 뽑습니다.\n다음 턴 시작 시까지, 체력을 잃거나 리저렉션할 때마다 다음 턴 시작 시에 {W}와 카드 뽑기를 얻습니다(최대 3회).\n",
+        "zh-Hans": "获得 {Block} 点格挡，抽 1 张牌。\n直到下个回合开始为止，每当你失去生命或复活时，在下回合开始时获得 {W} 与抽牌（最多3次）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋，抽 1 張牌。\n直到下個回合開始為止，每當你失去生命或復活時，在下回合開始時獲得 {W} 與抽牌（最多3次）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得て、カードを 1 枚引く。\n次のターン開始時まで、ライフを失うか|リザレクション|するたび、次ターン開始時に {W} とドローを得る（最大3回）。\n",
+        "ko": "|방어|를 {Block} 얻고, 카드를 1장 뽑습니다.\n다음 턴 시작 시까지, 체력을 잃거나 |리저렉션|할 때마다 다음 턴 시작 시에 {W}와 카드 뽑기를 얻습니다(최대 3회).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|，抽 1 张牌。\n直到下个回合开始为止，每当你失去生命或|复活|时，在下回合开始时获得 {W} 与抽牌（最多3次）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|，抽 1 張牌。\n直到下個回合開始為止，每當你失去生命或|復活|時，在下回合開始時獲得 {W} 與抽牌（最多3次）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouWingStrike",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf you have Block, [Barrier], or [Phoenix Mantle], gain {W} and draw 1 card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n自分がブロック・バリア・不死鳥の衣のいずれかを持っている場合、{W}を得てカードを1枚引く。\n",
+        "ko": "피해를 {Damage} 줍니다.\n자신이 방어, 보호막, 불사조의 옷 중 하나라도 가지고 있다면, {W}를 얻고 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "造成 {Damage} 点伤害。\n若你拥有格挡、护盾或不死鸟之衣，获得 {W} 并抽 1 张牌。\n",
+        "zh-Hant": "造成 {Damage} 點傷害。\n若你擁有格擋、護盾或不死鳥之衣，獲得 {W} 並抽 1 張牌。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与える。\n自分が|ブロック|・|バリア|・|不死鳥の衣|のいずれかを持っている場合、{W} を得てカードを 1 枚引く。\n",
+        "ko": "피해를 {Damage} 줍니다.\n자신이 |방어|, |보호막|, |불사조의 옷| 중 하나라도 가지고 있다면, {W}를 얻고 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "造成 {Damage} 点伤害。\n若你拥有|格挡|、|护盾|或|不死鸟之衣|，获得 {W} 并抽 1 张牌。\n",
+        "zh-Hant": "造成 {Damage} 點傷害。\n若你擁有|格擋|、|護盾|或|不死鳥之衣|，獲得 {W} 並抽 1 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUndyingWall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nThen, gain additional Block equal to half your current Block and Barrier (up to +{Value1}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\nその後、現在のブロック・バリアの合計の半分に等しいブロックを追加で得る（上限+{Value1}）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n그 후, 현재 방어와 보호막의 합계의 절반만큼 방어를 추가로 얻습니다(상한 +{Value1}).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n随后，额外获得等同于当前格挡与护盾总和一半的格挡（最多 +{Value1}）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n隨後，額外獲得等同於當前格擋與護盾總和一半的格擋（最多 +{Value1}）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\nその後、現在の|ブロック|・|バリア|の合計の半分に等しい|ブロック|を追加で得る（上限+{Value1}）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n그 후, 현재 |방어|와 |보호막|의 합계의 절반만큼 |방어|를 추가로 얻습니다(상한 +{Value1}).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n随后，额外获得等同于当前|格挡|与|护盾|总和一半的|格挡|（最多 +{Value1}）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n隨後，額外獲得等同於當前|格擋|與|護盾|總和一半的|格擋|（最多 +{Value1}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPossessedByPhoenixSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of turn, gain {StackCount} Phoenix Mantle. Whenever you Resurrect, deal {Level} damage to all enemies and draw {StackCount} cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、不死鳥の衣{StackCount}を得る。リザレクションするたび敵全体に{Level}ダメージを与えカードを{StackCount}枚引く。",
+        "ko": "자신의 턴 시작 시, 불사조의 옷을 {StackCount} 얻습니다. 리저렉션할 때마다 적 전체에게 피해를 {Level} 주고 카드를 {StackCount}장 뽑습니다.",
+        "zh-Hans": "在你的回合开始时，获得 {StackCount} 层不死鸟之衣。每当你复活时对所有敌人造成 {Level} 点伤害并抽 {StackCount} 张牌。",
+        "zh-Hant": "在你的回合開始時，獲得 {StackCount} 層不死鳥之衣。每當你復活時對所有敵人造成 {Level} 點傷害並抽 {StackCount} 張牌。"
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、|不死鳥の衣| {StackCount} を得る。|リザレクション|するたび敵全体に {Level} ダメージを与えカードを {StackCount} 枚引く。",
+        "ko": "자신의 턴 시작 시, |불사조의 옷|을 {StackCount} 얻습니다. |리저렉션|할 때마다 적 전체에게 피해를 {Level} 주고 카드를 {StackCount}장 뽑습니다.",
+        "zh-Hans": "在你的回合开始时，获得 {StackCount} 层|不死鸟之衣|。每当你|复活|时对所有敌人造成 {Level} 点伤害并抽 {StackCount} 张牌。",
+        "zh-Hant": "在你的回合開始時，獲得 {StackCount} 層|不死鳥之衣|。每當你|復活|時對所有敵人造成 {Level} 點傷害並抽 {StackCount} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouDefendR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n",
+        "ko": "방어를 {Block} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalReincarnationSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect, gain Philosophy Mana and draw cards equal to Resurrection count this turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクションするたび、このターンのリザレクションした回数に等しい数の彩色マナとカードドローを得る。",
+        "ko": "리저렉션할 때마다, 이번 턴의 리저렉션 횟수와 같은 수의 무지갯빛 마나와 카드 뽑기를 얻습니다.",
+        "zh-Hans": "每当你复活时，获得等同于本回合复活次数的彩色法术力与抽牌。",
+        "zh-Hant": "每當你復活時，獲得等同於本回合復活次數的彩色法力 與抽牌。"
+      },
+      "authorText": {
+        "ja": "|リザレクション|するたび、このターンの蘇生回数に等しい数の虹マナ {P} とカードドローを得る。",
+        "ko": "|리저렉션|할 때마다, 이번 턴의 소생 횟수와 같은 수의 무지개 마나 {P}와 카드 뽑기를 얻습니다.",
+        "zh-Hans": "每当你|复活|时，获得等同于本回合复活次数的彩色法力 {P} 与抽牌。",
+        "zh-Hant": "每當你|復活|時，獲得等同於本回合復活次數的彩色法力 {P} 與抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouImmortalWard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nInflict {Value1} |Burn| to all enemies, then gain additional Block equal to half the total |Burn| on all enemies (up to +{Value2}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n敵全体に|火傷|{Value1}を与え、敵全体の|火傷|の合計の半分に等しいブロックを追加で得る（上限+{Value2}）。\n",
+        "ko": "방어를 {Block} 얻습니다.\n적 전체에게 |화상|을 {Value1} 부여하고, 적 전체의 |화상| 합계의 절반만큼 방어를 추가로 얻습니다(상한 +{Value2}).\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n对所有敌人施加 {Value1} 层|烧伤|，并额外获得等同于所有敌人|烧伤|总和一半的格挡（最多 +{Value2}）。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n對所有敵人施加 {Value1} 層|燒傷|，並額外獲得等同於所有敵人|燒傷|總和一半的格擋（最多 +{Value2}）。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n敵全体に |火傷| {Value1} を与え、敵全体の|火傷|の合計の半分に等しい|ブロック|を追加で得る（上限+{Value2}）。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n적 전체에게 |화상|을 {Value1} 부여하고, 적 전체의 |화상| 합계의 절반만큼 |방어|를 추가로 얻습니다(상한 +{Value2}).\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n对所有敌人施加 {Value1} 层|烧伤|，并额外获得等同于所有敌人|烧伤|总和一半的|格挡|（最多 +{Value2}）。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n對所有敵人施加 {Value1} 層|燒傷|，並額外獲得等同於所有敵人|燒傷|總和一半的|格擋|（最多 +{Value2}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixWingSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Until your next turn, inflicts [Burn] to enemies that attack you (once per enemy).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の自分のターン開始時まで、自分を攻撃した敵に火傷を与える（各敵1回まで）。",
+        "ko": "다음 자신의 턴 시작 시까지, 자신을 공격한 적에게 화상을 부여합니다(각 적마다 1회까지).",
+        "zh-Hans": "直到你的下个回合开始为止，对攻击你的敌人施加烧伤（每名敌人最多1次）。",
+        "zh-Hant": "直到你的下個回合開始為止，對攻擊你的敵人施加燒傷（每名敵人最多1次）。"
+      },
+      "authorText": {
+        "ja": "次の自分のターン開始時まで、自分を攻撃した敵に|火傷|を与える（各敵1回まで）。",
+        "ko": "다음 자신의 턴 시작 시까지, 자신을 공격한 적에게 |화상|을 부여합니다(각 적마다 1회까지).",
+        "zh-Hans": "直到你的下个回合开始为止，对攻击你的敌人施加|烧伤|（每名敌人最多1次）。",
+        "zh-Hant": "直到你的下個回合開始為止，對攻擊你的敵人施加|燒傷|（每名敵人最多1次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiWhiteAshSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you inflict [Burn] on an enemy, increase the amount by +{Level} (up to 2 times per enemy each turn).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分が敵に火傷を与えるたび、その量を+{Level}増加させる（各敵1ターンに2回まで）。",
+        "ko": "자신이 적에게 화상을 부여할 때마다, 그 수치를 +{Level} 증가시킵니다(각 적마다 1턴에 2회까지).",
+        "zh-Hans": "每当你对敌人施加烧伤时，使其层数 +{Level}（每名敌人每回合最多触发 2 次）。",
+        "zh-Hant": "每當你對敵人施加燒傷時，使其層數 +{Level}（每名敵人每回合最多觸發 2 次）。"
+      },
+      "authorText": {
+        "ja": "自分が敵に|火傷|を与えるたび、その量を +{Level} 増加させる（各敵1ターンに2回まで）。",
+        "ko": "자신이 적에게 |화상|을 부여할 때마다, 그 수치를 +{Level} 증가시킵니다(각 적마다 1턴에 2회까지).",
+        "zh-Hans": "每当你对敌人施加|烧伤|时，使其层数 +{Level}（每名敌人每回合最多触发 2 次）。",
+        "zh-Hant": "每當你對敵人施加|燒傷|時，使其層數 +{Level}（每名敵人每回合最多觸發 2 次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKaguyaRivalry",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Mokou loses {Value2} HP. Gain [Firepower {PassiveFirepower}].",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}妹紅はライフを{Value2}失う。火力{PassiveFirepower}を得る。",
+        "ko": "{FriendP}모코우는 체력을 {Value2} 잃습니다. 화력을 {PassiveFirepower} 얻습니다.",
+        "zh-Hans": "{FriendP}妹红失去 {Value2} 点生命。获得 {PassiveFirepower} 点火力。",
+        "zh-Hant": "{FriendP}妹紅失去 {Value2} 點生命。獲得 {PassiveFirepower} 點火力。"
+      },
+      "authorText": {
+        "ja": "{FriendP}妹紅はライフを {Value2} 失う。|火力| {PassiveFirepower} を得る。",
+        "ko": "{FriendP}모코우는 체력을 {Value2} 잃습니다. |화력|을 {PassiveFirepower} 얻습니다.",
+        "zh-Hans": "{FriendP}妹红失去 {Value2} 点生命。获得 {PassiveFirepower} 点|火力|。",
+        "zh-Hant": "{FriendP}妹紅失去 {Value2} 點生命。獲得 {PassiveFirepower} 點|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouLegendOfImmortality",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies (+{Value1} per Resurrection/Mantle held and per Resurrection this battle / Current: {TotalDamage}).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える（所持しているリザレクションと不死鳥の衣の数、およびこの戦闘中にリザレクションした回数の合計1につき+{Value1}／現在：{TotalDamage}）。\n",
+        "ko": "적 전체에게 피해를 {Damage} 줍니다(보유 중인 리저렉션과 불사조의 옷의 수, 그리고 이 전투 중에 리저렉션한 횟수의 합계 1당 +{Value1} / 현재: {TotalDamage}).\n",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害（你持有的复活与不死鸟之衣的层数，加上本场战斗已复活的次数，总和每有 1 点便 +{Value1}／当前：{TotalDamage}）。\n",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害（你持有的復活與不死鳥之衣的層數，加上本場戰鬥已復活的次數，總和每有 1 點便 +{Value1}／當前：{TotalDamage}）。\n"
+      },
+      "authorText": {
+        "ja": "敵全体に {Damage} ダメージを与える（所持している蘇生権と、この戦闘中に|リザレクション|した回数の合計 1 つにつき +{Value1}／現在：{TotalDamage}）。\n",
+        "ko": "적 전체에게 피해를 {Damage} 줍니다(소지하고 있는 소생권과 이 전투 중에 |리저렉션|한 횟수의 합계 1개당 +{Value1} / 현재: {TotalDamage}).\n",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害（你持有的复活层数与本场战斗已|复活|次数的总和每有 1 点便 +{Value1}／当前：{TotalDamage}）。\n",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害（你持有的復活層數與本場戰鬥已|復活|次數的總和每有 1 點便 +{Value1}／當前：{TotalDamage}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixClaw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 3 HP. Deal {Damage} damage.\nWhenever you Resurrect this battle, increases this card's damage by +{Value1} for the rest of combat.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを3失う。{Damage}ダメージを与える。\nこの戦闘中、リザレクションするたび、このカードのダメージが+{Value1}増加する。\n",
+        "ko": "체력을 3 잃습니다. 피해를 {Damage} 줍니다.\n이 전투 중, 리저렉션할 때마다 이 카드의 피해가 +{Value1} 증가합니다.\n",
+        "zh-Hans": "失去 3 点生命。造成 {Damage} 点伤害。\n本场战斗中，每当你复活时，此牌的伤害 +{Value1}。\n",
+        "zh-Hant": "失去 3 點生命。造成 {Damage} 點傷害。\n本場戰鬥中，每當你復活時，此牌的傷害 +{Value1}。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 3 失う。{Damage} ダメージを与える。\nこの戦闘中、|リザレクション|するたび、このカードのダメージが +{Value1} 増加する。\n",
+        "ko": "체력을 3 잃습니다. 피해를 {Damage} 줍니다.\n이 전투 중, |리저렉션|할 때마다 이 카드의 피해가 +{Value1} 증가합니다.\n",
+        "zh-Hans": "失去 3 点生命。造成 {Damage} 点伤害。\n本场战斗中，每当你|复活|时，此牌的伤害 +{Value1}。\n",
+        "zh-Hant": "失去 3 點生命。造成 {Damage} 點傷害。\n本場戰鬥中，每當你|復活|時，此牌的傷害 +{Value1}。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKaguyaRivalry",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Lose {ActiveHpLoss} HP. Draw {ActiveDraw} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}ライフを{ActiveHpLoss}失い、カードを{ActiveDraw}枚引く。"
+      },
+      "authorText": {
+        "ja": "{FriendA}ライフを {ActiveHpLoss} 失い、カードを {ActiveDraw} 枚引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouNightCourageTest",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} HP. Deal {Damage} damage 2 times (targets another enemy on kill).\nIf the target intends to attack, attack 1 additional time and gain [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失う。{Damage}ダメージを2回与える（対象撃破時は別の敵へ）。\n対象が攻撃を予定している場合、攻撃回数が+1回増加し、不死鳥の衣1を得る。\n",
+        "ko": "체력을 {Value1} 잃습니다. 피해를 {Damage}씩 2회 줍니다(대상 격파 시 다른 적에게).\n대상이 공격할 예정이라면, 공격 횟수가 +1회 증가하고 불사조의 옷을 1 얻습니다.\n",
+        "zh-Hans": "失去 {Value1} 点生命。造成 2 次 {Damage} 点伤害（击败目标时转向其他敌人）。\n若目标意图进行攻击，攻击次数 +1 次，并获得 1 层不死鸟之衣。\n",
+        "zh-Hant": "失去 {Value1} 點生命。造成 2 次 {Damage} 點傷害（擊敗目標時轉向其他敵人）。\n若目標意圖進行攻擊，攻擊次數 +1 次，並獲得 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "ライフを {Value1} 失う。{Damage} ダメージを 2 回与える（対象撃破時は別の敵へ）。\n対象が攻撃を予定している場合、攻撃回数が +1 回増加し、|不死鳥の衣| 1 を得る。\n",
+        "ko": "체력을 {Value1} 잃습니다. 피해를 {Damage}씩 2회 줍니다(대상 격파 시 다른 적에게).\n대상이 공격을 예정하고 있는 경우, 공격 횟수가 +1회 증가하고 |불사조의 옷|을 1 얻습니다.\n",
+        "zh-Hans": "失去 {Value1} 点生命。造成 2 次 {Damage} 点伤害（击败目标时转向其他敌人）。\n若目标意图进行攻击，攻击次数 +1 次，并获得 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "失去 {Value1} 點生命。造成 2 次 {Damage} 點傷害（擊敗目標時轉向其他敵人）。\n若目標意圖進行攻擊，攻擊次數 +1 次，並獲得 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEternalReincarnation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you Resurrect, gain Philosophy Mana and card draw equal to resurrections this turn (up to the 3rd per turn; extra copies do not stack).\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクションするたび、このターンのリザレクションした回数に等しい数の彩色マナとカードドローを得る（1ターン3回目まで。複数枚出しても重複しない）。\n",
+        "ko": "리저렉션할 때마다, 이번 턴의 리저렉션 횟수와 같은 수의 무지갯빛 마나와 카드 뽑기를 얻습니다(1턴에 3회째까지. 여러 장 사용해도 중첩되지 않습니다).\n",
+        "zh-Hans": "每当你复活时，获得等同于本回合复活次数的彩色法术力与抽牌（每回合限前3次，打出多张不叠加）。\n",
+        "zh-Hant": "每當你復活時，獲得等同於本回合復活次數的彩色法力 與抽牌（每回合限前3次，打出多張不疊加）。\n"
+      },
+      "authorText": {
+        "ja": "|リザレクション|するたび、このターンの蘇生回数に等しい数の虹マナ {P} とカードドローを得る（1ターン3回目まで。複数枚出しても重複しない）。\n",
+        "ko": "|리저렉션|할 때마다, 이번 턴의 소생 횟수와 같은 수의 무지개 마나 {P}와 카드 뽑기를 얻습니다(1턴에 3회째까지. 여러 장 사용해도 중첩되지 않습니다).\n",
+        "zh-Hans": "每当你|复活|时，获得等同于本回合复活次数的彩色法力 {P} 与抽牌（每回合限前3次，打出多张不叠加）。\n",
+        "zh-Hant": "每當你|復活|時，獲得等同於本回合復活次數的彩色法力 {P} 與抽牌（每回合限前3次，打出多張不疊加）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouFireBirdWindMoon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nDeal {Damage} damage 2 times (targets another enemy on kill). If you Resurrected this battle, gain {R} and draw 1 card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n{Damage}ダメージを2回与える（対象撃破時は別の敵へ）。この戦闘中に自分がリザレクションしていた場合、{R}を得てカードを1枚引く。\n",
+        "ko": "방어를 {Block} 얻습니다.\n피해를 {Damage}씩 2회 줍니다(대상 격파 시 다른 적에게). 이 전투 중에 자신이 리저렉션했다면, {R}를 얻고 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n造成 2 次 {Damage} 点伤害（击败目标时转向其他敌人）。若本场战斗中你已复活过，获得 {R} 并抽 1 张牌。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n造成 2 次 {Damage} 點傷害（擊敗目標時轉向其他敵人）。若本場戰鬥中你已復活過，獲得 {R} 並抽 1 張牌。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n{Damage} ダメージを 2 回与える（対象撃破時は別の敵へ）。この戦闘中に自分が|リザレクション|していた場合、{R} を得てカードを 1 枚引く。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n피해를 {Damage}씩 2회 줍니다(대상 격파 시 다른 적에게). 이 전투 중에 자신이 |리저렉션|했다면, {R}를 얻고 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n造成 2 次 {Damage} 点伤害（击败目标时转向其他敌人）。若本场战斗中你已|复活|过，获得 {R} 并抽 1 张牌。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n造成 2 次 {Damage} 點傷害（擊敗目標時轉向其他敵人）。若本場戰鬥中你已|復活|過，獲得 {R} 並抽 1 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouDeadAshRelight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Trigger |Burn| on all enemies once without decreasing it.\nThen, multiply |Burn| on all enemies by {Value1}x.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体の|火傷|を減少させずに1回発動させる。\nその後、敵全体の|火傷|を{Value1}倍にする。\n"
+      },
+      "authorText": {
+        "ja": "敵全体の|火傷|を減少させずに 1 回発動させる。\nその後、敵全体の|火傷|を {Value1} 倍にする。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAshSanctuarySe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Until start of next turn, whenever you |Resurrect|, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の自分のターン開始時まで、自分が|リザレクション|するたび{Level}|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "次の自分のターン開始時まで、自分が|リザレクション|するたび {Level} |バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixCradleSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, choose card(s) from the discard pile to put into your hand and gain Block.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、捨て札からカードを1枚まで選び手札に加え、ブロックを得る。",
+        "ko": "자신의 턴 시작 시, 버린 카드 더미에서 카드를 최대 1장 선택해 손에 넣고 방어를 얻습니다.",
+        "zh-Hans": "在你的回合开始时，从弃牌堆选择至多1张牌加入手中，并获得格挡。",
+        "zh-Hant": "在你的回合開始時，從棄牌堆選擇至多1張牌加入手中，並獲得格擋。"
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、捨て札からカードを1枚まで選び手札に加え、|ブロック|を得る。",
+        "ko": "자신의 턴 시작 시, 버린 카드 더미에서 카드를 최대 1장 선택해 손에 넣고 |방어|를 얻습니다.",
+        "zh-Hans": "在你的回合开始时，从弃牌堆选择至多1张牌加入手牌，并获得|格挡|。",
+        "zh-Hant": "在你的回合開始時，從棄牌堆選擇至多1張牌加入手牌，並獲得|格擋|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBambooGuideSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of your turn, lose {HpLoss} HP, draw {Level} cards, and gain {Mana} (does not trigger if it would kill you without a way to revive).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、ライフを{HpLoss}失い、カードを{Level}枚引き、{Mana}を得る（ライフが足りず蘇生手段もない場合は発動しない）。",
+        "ko": "자신의 턴 시작 시, 체력을 {HpLoss} 잃고 카드를 {Level}장 뽑으며 {Mana}를 얻습니다(체력이 부족하고 리저렉션 수단도 없는 경우에는 발동하지 않습니다)."
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、ライフを {HpLoss} 失い、カードを {Level} 枚引き、{Mana} を得る（ライフが足りず蘇生手段もない場合は発動しない）。",
+        "ko": "자신의 턴 시작 시, 체력을 {HpLoss} 잃고 카드를 {Level}장 뽑으며 {Mana}를 얻습니다(체력이 부족하고 소생 수단도 없는 경우에는 발동하지 않습니다)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKarmaOfFireSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Next attack card is played twice, then you die.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にプレイする攻撃カードは2回発動し、その後死亡する。",
+        "ko": "다음에 사용하는 공격 카드는 2회 발동하며, 그 후 사망합니다.",
+        "zh-Hans": "打出的下一张攻击牌会生效 2 次，随后死亡。",
+        "zh-Hant": "打出的下一張攻擊牌會生效 2 次，隨後死亡。"
+      },
+      "authorText": {
+        "ja": "次にプレイする攻撃カードは 2 回連続で発動し（対象撃破時は別の敵へ）、解決後に死亡する。",
+        "ko": "다음에 사용하는 공격 카드는 2회 연속으로 발동하며(대상 격파 시 다른 적에게), 해결 후에 사망합니다.",
+        "zh-Hans": "打出的下一张攻击牌会连续发动 2 次（击败目标时转向其他敌人），并在结算后死亡。",
+        "zh-Hant": "打出的下一張攻擊牌會連續發動 2 次（擊敗目標時轉向其他敵人），並在結算後死亡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "MokouExhibitR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At battle start, gain |Resurrection| {Value1}.\nDuring your turn, whenever you lose HP from self-damage effects of cards or abilities (excluding self-sacrifice), deal {Value2} damage to a random enemy. Whenever you |Resurrect|, deal {Value3} damage to all enemies.\n[Unchanging Body] Mokou's Max HP is fixed at 20 and cannot change (when gaining Max HP, gain 5 Gold per 1 Max HP instead; when losing Max HP, lose current HP instead. If HP drops to 0 outside of combat, revive with 10 HP once per event. At the end of each battle, heal to full HP).\n",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘開始時、|リザレクション|{Value1}を得る。\n自分のターン中、カードや能力の自傷効果でライフを失うたび（自死を除く）、ランダムな敵に{Value2}ダメージを与える。自分が|リザレクション|するたび、敵全体に{Value3}ダメージを与える。\n【不変の身体】妹紅の最大ライフは20で固定され変動しない（最大ライフが増える時は1につき資金力5を得て、減る時は代わりにライフを失う。戦闘外でライフが0になった時、各イベントにつき1回だけライフ10で復活する。戦闘終了時、ライフが全回復する）。\n",
+        "ko": "전투 시작 시, |리저렉션|을 {Value1} 얻습니다.\n자신의 턴 중, 카드나 능력의 자해 효과로 체력을 잃을 때마다(자살 제외), 무작위 적에게 피해를 {Value2} 줍니다. 자신이 |리저렉션|할 때마다, 적 전체에게 피해를 {Value3} 줍니다.\n【불변의 신체】모코우의 최대 체력은 20으로 고정되어 변동하지 않습니다(최대 체력이 증가할 때는 1당 돈을 5 얻고, 감소할 때는 대신 체력을 잃으며, 비전투 중에 체력이 0이 되면 각 이벤트당 1회만 체력 10으로 부활합니다. 전투 종료 시, 체력을 전부 회복합니다).\n",
+        "zh-Hans": "战斗开始时，获得 {Value1} 层|复活|。\n在你的回合中，每当你因卡牌或能力的自伤效果失去生命时（自杀除外），对随机一名敌人造成 {Value2} 点伤害。每当你|复活|时，对所有敌人造成 {Value3} 点伤害。\n【不灭之躯】妹红的最大生命值固定为 20 且不会变动（最大生命值增加时每 1 点转化为 5 金钱，最大生命值减少时改为失去等量生命；非战斗中生命降至 0 时，每次事件限 1 次以 10 点生命复活。战斗结束时，完全回复生命）。\n",
+        "zh-Hant": "戰鬥開始時，獲得 {Value1} 層|復活|。\n在你的回合中，每當你因卡牌或能力的自傷效果失去生命時（自殺除外），對隨機一名敵人造成 {Value2} 點傷害。每當你|復活|時，對所有敵人造成 {Value3} 點傷害。\n【不滅之軀】妹紅的最大生命值固定為 20 且不會變動（最大生命值增加時每 1 點轉化為 5 金錢，最大生命值減少時改為失去等量生命；非戰鬥中生命降至 0 時，每次事件限 1 次以 10 點生命復活。戰鬥結束時，完全回復生命）。\n"
+      },
+      "authorText": {
+        "ja": "戦闘開始時、|リザレクション| {Value1} を得る。\n自分のターン中、カードや能力の自傷効果でライフを失うたび（自死を除く）、ランダムな敵に {Value2} ダメージを与える。自分が|リザレクション|するたび、敵全体に {Value3} ダメージを与える。\n【不変の身体】妹紅の最大ライフは 20 で固定され変動しない（最大ライフが増える時は 1 につき 5 金を得て、減る時は代わりにライフを失う。戦闘外でライフが 0 になった時、各イベントにつき 1 回だけライフ 10 で復活する。戦闘終了時、ライフが全回復する）。\n",
+        "ko": "전투 시작 시, |리저렉션|을 {Value1} 얻습니다.\n자신의 턴 중, 카드나 능력의 자해 효과로 체력을 잃을 때마다(자살 제외), 무작위 적에게 피해를 {Value2} 줍니다. 자신이 |리저렉션|할 때마다, 적 전체에게 피해를 {Value3} 줍니다.\n【불변의 신체】모코우의 최대 체력은 20으로 고정되어 변동하지 않습니다(최대 체력이 증가할 때는 1당 5 골드를 얻고, 감소할 때는 대신 체력을 잃으며, 비전투 중에 체력이 0이 되면 각 이벤트당 1회만 체력 10으로 부활합니다. 전투 종료 시, 체력을 전부 회복합니다).\n",
+        "zh-Hans": "战斗开始时，获得 {Value1} 层|复活|。\n在你的回合中，每当你因卡牌或能力的自伤效果失去生命时（自杀除外），对随机一名敌人造成 {Value2} 点伤害。每当你|复活|时，对所有敌人造成 {Value3} 点伤害。\n【不灭之躯】妹红的最大生命固定为 20 且不会变动（最大生命增加时每 1 点转化为 5 金币，最大生命减少时改为失去等量生命；非战斗中生命降至 0 时，每次事件限 1 次以 10 点生命复活。战斗结束时，完全回复生命）。\n",
+        "zh-Hant": "戰鬥開始時，獲得 {Value1} 層|復活|。\n在你的回合中，每當你因卡牌或能力的自傷效果失去生命時（自殺除外），對隨機一名敵人造成 {Value2} 點傷害。每當你|復活|時，對所有敵人造成 {Value3} 點傷害。\n【不滅之軀】妹紅的最大生命固定為 20 且不會變動（最大生命增加時每 1 點轉化為 5 金幣，最大生命減少時改為失去等量生命；非戰鬥中生命降至 0 時，每次事件限 1 次以 10 點生命復活。戰鬥結束時，完全回復生命）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouFlameSweep",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and inflict {Value1} [Burn] to all enemies.\nThen set all enemies' [Burn] to match the highest [Burn] among enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与え、火傷{Value1}を与える。\nその後、すべての敵の火傷を、敵の中で最も高い火傷と同じ値にする。\n",
+        "ko": "적 전체에게 피해를 {Damage} 주고, 화상을 {Value1} 부여합니다.\n그 후, 모든 적의 화상을 적 중에서 가장 높은 화상과 같은 수치로 만듭니다.\n",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，并施加 {Value1} 层烧伤。\n随后，将所有敌人的烧伤提升至与全场最高烧伤层数相同。\n",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害，並施加 {Value1} 層燒傷。\n隨後，將所有敵人的燒傷提升至與全場最高燒傷層數相同。\n"
+      },
+      "authorText": {
+        "ja": "敵全体に {Damage} ダメージを与え、|火傷| {Value1} を与える。\nその後、すべての敵の|火傷|を、敵の中で最も高い|火傷|と同じ値にする。\n",
+        "ko": "적 전체에게 피해를 {Damage} 주고, |화상|을 {Value1} 부여합니다.\n그 후, 모든 적의 |화상|을 적 중에서 가장 높은 |화상|과 같은 수치로 만듭니다.\n",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，并施加 {Value1} 层|烧伤|。\n随后，将所有敌人的|烧伤|提升至与全场最高|烧伤|层数相同。\n",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害，並施加 {Value1} 層|燒傷|。\n隨後，將所有敵人的|燒傷|提升至與全場最高|燒傷|層數相同。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHonestManDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage (1.5x if resurrected this turn / Current: {TotalDamage}).\nThen, die immediately.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える（このターン蘇生済みなら1.5倍／現在：{TotalDamage}）。\nその後、自分は死亡する。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与える（このターン蘇生済みなら 1.5 倍／現在：{TotalDamage}）。\nその後、自分は死亡する。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBloodBoil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value2} HP.\nGain {Mana} and draw {Value1} {Value1:plural one=card other=cards}.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value2}失う。\n{Mana}を得て、カードを{Value1}枚引く。\n"
+      },
+      "authorText": {
+        "ja": "ライフを {Value2} 失う。\n{Mana}を得て、カードを {Value1} 枚引く。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouStartW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block and [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得て、不死鳥の衣1を得る。\n",
+        "ko": "방어를 {Block} 얻고, 불사조의 옷을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡，获得 1 层不死鸟之衣。\n",
+        "zh-Hant": "獲得 {Block} 點格擋，獲得 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得て、|不死鳥の衣| 1 を得る。\n",
+        "ko": "|방어|를 {Block} 얻고, |불사조의 옷|을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|，获得 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|，獲得 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKeineGuardian",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Gain {Block} Block.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendP}{Block}ブロックを得る。",
+        "ko": "{FriendP}방어를 {Block} 얻습니다.",
+        "zh-Hans": "{FriendP}获得 {Block} 点格挡。",
+        "zh-Hant": "{FriendP}獲得 {Block} 點格擋。"
+      },
+      "authorText": {
+        "ja": "{FriendP}{Block} |ブロック|を得る。",
+        "ko": "{FriendP}|방어|를 {Block} 얻습니다.",
+        "zh-Hans": "{FriendP}获得 {Block} 点|格挡|。",
+        "zh-Hant": "{FriendP}獲得 {Block} 點|格擋|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiElixir",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Resurrection| {Value1}, {Value2} |Firepower|, and fully restore HP.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|リザレクション|{Value1}と|火力|{Value2}を得て、ライフを全回復する。\n"
+      },
+      "authorText": {
+        "ja": "|リザレクション| {Value1} と |火力| {Value2} を得て、ライフを全回復する。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiDollSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you gain |Block|, |Barrier|, or |Phoenix Feather Mantle|, deal {Level} damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ブロック|・|バリア|・|不死鳥の衣|を得るたび敵全体に{Level}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "|ブロック|・|バリア|・|不死鳥の衣|を得るたび敵全体に {Level} ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouStartR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose 6 HP.\nDeal {Damage} damage and gain [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを6失う。\n{Damage}ダメージを与え、不死鳥の衣1を得る。\n",
+        "ko": "체력을 6 잃습니다.\n피해를 {Damage} 주고, 불사조의 옷을 1 얻습니다.\n",
+        "zh-Hans": "失去 6 点生命。\n造成 {Damage} 点伤害，获得 1 层不死鸟之衣。\n",
+        "zh-Hant": "失去 6 點生命。\n造成 {Damage} 點傷害，獲得 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "ライフを 6 失う。\n{Damage} ダメージを与え、|不死鳥の衣| 1 を得る。\n",
+        "ko": "체력을 6 잃습니다.\n피해를 {Damage} 주고, |불사조의 옷|을 1 얻습니다.\n",
+        "zh-Hans": "失去 6 点生命。\n造成 {Damage} 点伤害，获得 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "失去 6 點生命。\n造成 {Damage} 點傷害，獲得 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixRebirth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain [Resurrection 1] and [Phoenix Mantle 1].\nThen die immediately, and if you Resurrect, draw {Value1} cards.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクション1と不死鳥の衣1を得る。\nその後、自分は即座に死亡し、リザレクションした場合カードを{Value1}枚引く。\n",
+        "ko": "리저렉션 1과 불사조의 옷 1을 얻습니다.\n그 후, 자신은 즉시 사망하며, 리저렉션한 경우 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "获得 1 层复活与 1 层不死鸟之衣。\n随后，自己立即死亡，若成功复活则抽 {Value1} 张牌。\n",
+        "zh-Hant": "獲得 1 層復活與 1 層不死鳥之衣。\n隨後，自己立即死亡，若成功復活則抽 {Value1} 張牌。\n"
+      },
+      "authorText": {
+        "ja": "|リザレクション| 1 と |不死鳥の衣| 1 を得る。\nその後、自分は即座に死亡し、蘇生した場合カードを {Value1} 枚引く。\n",
+        "ko": "|리저렉션| 1과 |불사조의 옷| 1을 얻습니다.\n그 후, 자신은 즉시 사망하며, 소생한 경우 카드를 {Value1}장 뽑습니다.\n",
+        "zh-Hans": "获得 1 层|复活|与 1 层|不死鸟之衣|。\n随后，自己立即死亡，若成功复活则抽 {Value1} 张牌。\n",
+        "zh-Hant": "獲得 1 層|復活|與 1 層|不死鳥之衣|。\n隨後，自己立即死亡，若成功復活則抽 {Value1} 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouResurrectionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When dying, consume 1 to cancel death and fully restore HP to Max (20).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "死亡した時、この効果を1消費して死亡を無効化し、ライフが最大（20）まで全快する。"
+      },
+      "authorText": {
+        "ja": "死亡した時、この効果を 1 消費して死亡を無効化し、ライフが最大（20）まで全快する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixWingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until your next turn, inflicts {Level} [Burn] to enemies that attack you (once per enemy).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の自分のターン開始時まで、自分を攻撃した敵に火傷{Level}を与える（各敵1回まで）。",
+        "ko": "다음 자신의 턴 시작 시까지, 자신을 공격한 적에게 화상을 {Level} 부여합니다(각 적마다 1회까지).",
+        "zh-Hans": "直到你的下个回合开始为止，对攻击你的敌人施加 {Level} 层烧伤（每名敌人最多1次）。",
+        "zh-Hant": "直到你的下個回合開始為止，對攻擊你的敵人施加 {Level} 層燒傷（每名敵人最多1次）。"
+      },
+      "authorText": {
+        "ja": "次の自分のターン開始時まで、自分を攻撃した敵に |火傷| {Level} を与える（各敵1回まで）。",
+        "ko": "다음 자신의 턴 시작 시까지, 자신을 공격한 적에게 |화상|을 {Level} 부여합니다(각 적마다 1회까지).",
+        "zh-Hans": "直到你的下个回合开始为止，对攻击你的敌人施加 {Level} 层|烧伤|（每名敌人最多1次）。",
+        "zh-Hant": "直到你的下個回合開始為止，對攻擊你的敵人施加 {Level} 層|燒傷|（每名敵人最多1次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouLifeBurn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value2} HP.\nDeal {Damage} damage.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value2}失う。\n{Damage}ダメージを与える。\n"
+      },
+      "authorText": {
+        "ja": "ライフを {Value2} 失う。\n{Damage} ダメージを与える。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAttackR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与える。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPurifyingFlame",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "You may choose up to 1 card in hand to [Exile]. If you do, gain {Block} Block.\nDeal {Damage} damage to all enemies. If a card was [Exiled], also inflict [Burn {Value1}] to all enemies.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を1枚まで選び廃棄してもよい。そうした場合、{Block}ブロックを得る。\n敵全体に{Damage}ダメージを与える。カードを廃棄していた場合、さらに敵全体に火傷{Value1}を与える。\n",
+        "ko": "손에서 카드를 최대 1장 선택해 소멸시켜도 됩니다. 그렇게 했다면, 방어를 {Block} 얻습니다.\n적 전체에게 피해를 {Damage} 줍니다. 카드를 소멸시켰다면, 추가로 적 전체에게 화상을 {Value1} 부여합니다.\n",
+        "zh-Hans": "可选择至多 1 张手牌放逐。若如此做，获得 {Block} 点格挡。\n对所有敌人造成 {Damage} 点伤害。若以此法放逐了卡牌，再对所有敌人施加 {Value1} 层烧伤。\n",
+        "zh-Hant": "可選擇至多 1 張手牌放逐。若如此做，獲得 {Block} 點格擋。\n對所有敵人造成 {Damage} 點傷害。若以此法放逐了卡牌，再對所有敵人施加 {Value1} 層燒傷。\n"
+      },
+      "authorText": {
+        "ja": "手札を 1 枚まで選び|廃棄|してもよい。そうした場合、{Block} |ブロック|を得る。\n敵全体に {Damage} ダメージを与える。カードを|廃棄|していた場合、さらに敵全体に |火傷| {Value1} を与える。\n",
+        "ko": "손패를 최대 1장 선택해 |소멸|시켜도 됩니다. 그렇게 했다면, |방어|를 {Block} 얻습니다.\n적 전체에게 피해를 {Damage} 줍니다. 카드를 |소멸|시켰다면, 추가로 적 전체에게 |화상|을 {Value1} 부여합니다.\n",
+        "zh-Hans": "可选择至多 1 张手牌|放逐|。若如此做，获得 {Block} 点|格挡|。\n对所有敌人造成 {Damage} 点伤害。若以此法|放逐|了卡牌，再对所有敌人施加 {Value1} 层|烧伤|。\n",
+        "zh-Hant": "可選擇至多 1 張手牌|放逐|。若如此做，獲得 {Block} 點|格擋|。\n對所有敵人造成 {Damage} 點傷害。若以此法|放逐|了卡牌，再對所有敵人施加 {Value1} 層|燒傷|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouSpreadingBambooFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and gain {Mana}.\nThis card deals {Value1} more damage for the rest of combat. From the 2nd cast onward, hits all enemies and draws 1 card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、{Mana}を得る。\nこの戦闘中、このカードのダメージを{Value1}増加させる。2回目以降のプレイ時はダメージの対象が敵全体になり、カードを1枚引く。\n"
+      },
+      "authorText": {
+        "ja": "{Damage} ダメージを与え、{Mana}を得る。\nこの戦闘中、このカードのダメージを {Value1} 増加させる。2 回目以降のプレイ時はダメージの対象が敵全体になり、カードを 1 枚引く。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPossessedByPhoenix",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At start of turn, gain [Phoenix Mantle 1].\nWhenever you Resurrect, deal {Value1} damage to all enemies and draw 1 card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時不死鳥の衣1を得る。\nリザレクションするたび敵全体に{Value1}ダメージを与え、カードを1枚引く。\n",
+        "ko": "자신의 턴 시작 시 불사조의 옷을 1 얻습니다.\n리저렉션할 때마다 적 전체에게 피해를 {Value1} 주고, 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "在你的回合开始时获得 1 层不死鸟之衣。\n每当你复活时对所有敌人造成 {Value1} 点伤害，并抽 1 张牌。\n",
+        "zh-Hant": "在你的回合開始時獲得 1 層不死鳥之衣。\n每當你復活時對所有敵人造成 {Value1} 點傷害，並抽 1 張牌。\n"
+      },
+      "authorText": {
+        "ja": "自分のターン開始時 |不死鳥の衣| 1 を得る。\n|リザレクション|するたび敵全体に {Value1} ダメージを与え、カードを 1 枚引く。\n",
+        "ko": "자신의 턴 시작 시 |불사조의 옷|을 1 얻습니다.\n|리저렉션|할 때마다 적 전체에게 피해를 {Value1} 주고, 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "在你的回合开始时获得 1 层|不死鸟之衣|。\n每当你|复活|时对所有敌人造成 {Value1} 点伤害，并抽 1 张牌。\n",
+        "zh-Hant": "在你的回合開始時獲得 1 層|不死鳥之衣|。\n每當你|復活|時對所有敵人造成 {Value1} 點傷害，並抽 1 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixCradle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, choose up to {Value1} card(s) from the discard pile to put into your hand and gain {Value2} Block.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、捨て札からカードを{Value1}枚まで選び手札に加え、{Value2}ブロックを得る。\n",
+        "ko": "자신의 턴 시작 시, 버린 카드 더미에서 카드를 최대 {Value1}장 선택해 손에 넣고, 방어를 {Value2} 얻습니다.\n",
+        "zh-Hans": "在你的回合开始时，从弃牌堆中选择至多 {Value1} 张牌加入手中，并获得 {Value2} 点格挡。\n",
+        "zh-Hant": "在你的回合開始時，從棄牌堆中選擇至多 {Value1} 張牌加入手中，並獲得 {Value2} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、捨て札からカードを {Value1} 枚まで選び手札に加え、{Value2} |ブロック|を得る。\n",
+        "ko": "자신의 턴 시작 시, 버린 카드 더미에서 카드를 최대 {Value1}장 선택해 손에 넣고, |방어|를 {Value2} 얻습니다.\n",
+        "zh-Hans": "在你的回合开始时，从弃牌堆中选择至多 {Value1} 张牌加入手牌，并获得 {Value2} 点|格挡|。\n",
+        "zh-Hant": "在你的回合開始時，從棄牌堆中選擇至多 {Value1} 張牌加入手牌，並獲得 {Value2} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKarmaOfFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Next attack card plays twice (targets another enemy on kill), then you die.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にプレイする攻撃カードは2回連続で発動し（対象撃破時は別の敵へ）、解決後に死亡する。\n"
+      },
+      "authorText": {
+        "ja": "次にプレイする攻撃カードは 2 回連続で発動し（対象撃破時は別の敵へ）、解決後に死亡する。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUndyingGrudgeFireSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you lose HP, gain {Level} Temp Firepower. While at or below half Max HP, increase attack damage by {BonusPercent}%.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを失うたび臨時火力{Level}を得る。ライフが最大ライフの半分以下の間、すべての攻撃ダメージが{BonusPercent}%増加する。",
+        "ko": "체력을 잃을 때마다 일시 화력을 {Level} 얻습니다. 체력이 최대 체력의 절반 이하인 동안, 모든 공격 피해가 {BonusPercent}% 증가합니다.",
+        "zh-Hans": "每当你失去生命时获得 {Level} 点暂得火力。当你的生命不高于最大生命值的一半时，所有攻击伤害提高 {BonusPercent}%。",
+        "zh-Hant": "每當你失去生命時獲得 {Level} 點暫得火力。當你的生命不高於最大生命值的一半時，所有攻擊傷害提高 {BonusPercent}%。"
+      },
+      "authorText": {
+        "ja": "ライフを失うたび |臨時火力| {Level} を得る。ライフが最大ライフの半分以下の間、すべての攻撃ダメージが {BonusPercent}% 増加する。",
+        "ko": "체력을 잃을 때마다 |임시 화력|을 {Level} 얻습니다. 체력이 최대 체력의 절반 이하인 동안, 모든 공격 피해가 {BonusPercent}% 증가합니다.",
+        "zh-Hans": "每当你失去生命时获得 {Level} 点|暂得火力|。当你的生命不高于最大生命的一半时，所有攻击伤害提高 {BonusPercent}%。",
+        "zh-Hant": "每當你失去生命時獲得 {Level} 點|暫得火力|。當你的生命不高於最大生命的一半時，所有攻擊傷害提高 {BonusPercent}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouBreathOfLife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nIf you have [Phoenix Mantle], gain {Block} Block.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n自分が不死鳥の衣を持っている場合、{Block}ブロックを得る。\n",
+        "ko": "카드를 {Value1}장 뽑습니다.\n자신이 불사조의 옷을 가지고 있다면, 방어를 {Block} 얻습니다.\n",
+        "zh-Hans": "抽 {Value1} 张牌。\n若你拥有不死鸟之衣，获得 {Block} 点格挡。\n",
+        "zh-Hant": "抽 {Value1} 張牌。\n若你擁有不死鳥之衣，獲得 {Block} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "カードを {Value1} 枚引く。\n自分が|不死鳥の衣|を持っている場合、{Block} |ブロック|を得る。\n",
+        "ko": "카드를 {Value1}장 뽑습니다.\n자신이 |불사조의 옷|을 가지고 있다면, |방어|를 {Block} 얻습니다.\n",
+        "zh-Hans": "抽 {Value1} 张牌。\n若你拥有|不死鸟之衣|，获得 {Block} 点|格挡|。\n",
+        "zh-Hant": "抽 {Value1} 張牌。\n若你擁有|不死鳥之衣|，獲得 {Block} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixCradleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, choose up to {Level} card(s) from the discard pile to put into your hand and gain {BlockAmount} Block.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、捨て札からカードを{Level}枚まで選び手札に加え、{BlockAmount}ブロックを得る。",
+        "ko": "자신의 턴 시작 시, 버린 카드 더미에서 카드를 최대 {Level}장 선택해 손에 넣고 방어를 {BlockAmount} 얻습니다.",
+        "zh-Hans": "在你的回合开始时，从弃牌堆中选择至多 {Level} 张牌加入手中，并获得 {BlockAmount} 点格挡。",
+        "zh-Hant": "在你的回合開始時，從棄牌堆中選擇至多 {Level} 張牌加入手中，並獲得 {BlockAmount} 點格擋。"
+      },
+      "authorText": {
+        "ja": "自分のターン開始時、捨て札からカードを {Level} 枚まで選び手札に加え、{BlockAmount} |ブロック|を得る。",
+        "ko": "자신의 턴 시작 시, 버린 카드 더미에서 카드를 최대 {Level}장 선택해 손에 넣고 |방어|를 {BlockAmount} 얻습니다.",
+        "zh-Hans": "在你的回合开始时，从弃牌堆中选择至多 {Level} 张牌加入手牌，并获得 {BlockAmount} 点|格挡|。",
+        "zh-Hant": "在你的回合開始時，從棄牌堆中選擇至多 {Level} 張牌加入手牌，並獲得 {BlockAmount} 點|格擋|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouHouraiDollSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you gain |Block|, |Barrier|, or |Phoenix Feather Mantle|, deal {Level} damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分が|ブロック|・|バリア|・|不死鳥の衣|を得るたび、敵全体に{Level}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "自分が|ブロック|・|バリア|・|不死鳥の衣|を得るたび、敵全体に {Level} ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouAshStep",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile 1 card in hand.\nDraw {Value1} {Value1:plural one=card other=cards}. If you already lost HP this turn, draw 1 additional card.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を1枚選び廃棄する。\nカードを{Value1}枚引く。このターンすでに自分がライフを失っていた場合、さらにカードを1枚引く。\n",
+        "ko": "손에서 카드를 1장 선택해 소멸시킵니다.\n카드를 {Value1}장 뽑습니다. 이번 턴에 이미 자신이 체력을 잃었다면, 추가로 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "选择 1 张手牌放逐。\n抽 {Value1} 张牌。若本回合你已失去过生命，额外抽 1 张牌。\n",
+        "zh-Hant": "選擇 1 張手牌放逐。\n抽 {Value1} 張牌。若本回合你已失去過生命，額外抽 1 張牌。\n"
+      },
+      "authorText": {
+        "ja": "手札を 1 枚選び|廃棄|する。\nカードを {Value1} 枚引く。このターンすでに自分がライフを失っていた場合、さらにカードを 1 枚引く。\n",
+        "ko": "손패를 1장 선택해 |소멸|시킵니다.\n카드를 {Value1}장 뽑습니다. 이번 턴에 이미 자신이 체력을 잃었다면, 추가로 카드를 1장 뽑습니다.\n",
+        "zh-Hans": "选择 1 张手牌|放逐|。\n抽 {Value1} 张牌。若本回合你已失去过生命，额外抽 1 张牌。\n",
+        "zh-Hant": "選擇 1 張手牌|放逐|。\n抽 {Value1} 張牌。若本回合你已失去過生命，額外抽 1 張牌。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUndyingGrudgeFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you lose HP, gain [Temp Firepower {Value1}].\nWhile at or below half Max HP, all attack damage increases by {Value2}%.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを失うたび臨時火力{Value1}を得る。\nライフが最大ライフの半分以下の間、すべての攻撃ダメージが{Value2}% 増加する。\n",
+        "ko": "체력을 잃을 때마다 일시 화력을 {Value1} 얻습니다.\n체력이 최대 체력의 절반 이하인 동안, 모든 공격 피해가 {Value2}% 증가합니다.\n",
+        "zh-Hans": "每当你失去生命时获得 {Value1} 点暂得火力。\n当你的生命不高于最大生命的一半时，所有攻击伤害提高 {Value2}%。\n",
+        "zh-Hant": "每當你失去生命時獲得 {Value1} 點暫得火力。\n當你的生命不高於最大生命的一半時，所有攻擊傷害提高 {Value2}%。\n"
+      },
+      "authorText": {
+        "ja": "ライフを失うたび |臨時火力| {Value1} を得る。\nライフが最大ライフの半分以下の間、すべての攻撃ダメージが {Value2}% 増加する。\n",
+        "ko": "체력을 잃을 때마다 |임시 화력|을 {Value1} 얻습니다.\n체력이 최대 체력의 절반 이하인 동안, 모든 공격 피해가 {Value2}% 증가합니다.\n",
+        "zh-Hans": "每当你失去生命时获得 {Value1} 点|暂得火力|。\n当你的生命不高于最大生命的一半时，所有攻击伤害提高 {Value2}%。\n",
+        "zh-Hant": "每當你失去生命時獲得 {Value1} 點|暫得火力|。\n當你的生命不高於最大生命的一半時，所有攻擊傷害提高 {Value2}%。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouElixirPrice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} HP. Draw {Value2} cards.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失い、カードを{Value2}枚引く。\n"
+      },
+      "authorText": {
+        "ja": "ライフを {Value1} 失い、カードを {Value2} 枚引く。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouXuFuDimensionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you lose HP or Resurrect, gain White Mana and draw at start of next turn (up to 3 times).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを失うかリザレクションするたび、次の自分のターン開始時に白マナとドローを得る（最大3回）。",
+        "ko": "체력을 잃거나 리저렉션할 때마다, 다음 자신의 턴 시작 시에 하얀색 마나와 카드 뽑기를 얻습니다(최대 3회).",
+        "zh-Hans": "每当你失去生命或复活时，在下个自己的回合开始时获得白色法术力与抽牌（最多3次）。",
+        "zh-Hant": "每當你失去生命或復活時，在下個自己的回合開始時獲得白色法力與抽牌（最多3次）。"
+      },
+      "authorText": {
+        "ja": "ライフを失うか|リザレクション|するたび、次の自分のターン開始時に白マナとドローを得る（最大3回）。",
+        "ko": "체력을 잃거나 |리저렉션|할 때마다, 다음 자신의 턴 시작 시에 백마나와 카드 뽑기를 얻습니다(최대 3회).",
+        "zh-Hans": "每当你失去生命或|复活|时，在下个自己的回合开始时获得白法力与抽牌（最多3次）。",
+        "zh-Hant": "每當你失去生命或|復活|時，在下個自己的回合開始時獲得白法力與抽牌（最多3次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouPhoenixMantleSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Lasts until start of next player turn (max 1; excess converts to 4 Block each). When dying, consumed before Resurrection to fully restore HP to Max (20) (counts as Resurrection).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の自分のターン開始時まで持続（最大1まで。超過分は1につき4ブロックに変換）。死亡した時、リザレクションより優先して1消費され、ライフが最大（20）まで全快する（この効果による蘇生もリザレクションとして扱われる）。",
+        "ko": "다음 자신의 턴 시작 시까지 지속(최대 1까지. 초과분은 1당 4 방어로 변환). 사망했을 때, 리저렉션보다 우선하여 1 소모되고 체력을 최대치(20)까지 완전히 회복합니다(이 효과에 의한 리저렉션도 리저렉션으로 취급됩니다).",
+        "zh-Hans": "持续至你的下个回合开始时（上限 1 层，超出部分每 1 层转化为 4 点格挡）。死亡时优先于复活消耗 1 层，并将生命完全恢复至上限（20）（以此效果复活也视为触发复活）。",
+        "zh-Hant": "持續至你的下個回合開始時（上限 1 層，超出部分每 1 層轉化為 4 點格擋）。死亡時優先於復活消耗 1 層，並將生命完全恢復至上限（20）（以此效果復活也視為觸發復活）。"
+      },
+      "authorText": {
+        "ja": "次の自分のターン開始時まで持続（最大 1 まで。超過分は 1 につき 4 |ブロック|に変換）。死亡した時、|リザレクション|より優先して 1 消費され、ライフが最大（20）まで全快する（この効果による蘇生も|リザレクション|として扱われる）。",
+        "ko": "다음 자신의 턴 시작 시까지 지속(최대 1까지. 초과분은 1당 4 |방어|로 변환). 사망했을 때, |리저렉션|보다 우선하여 1 소모되고 체력을 최대치(20)까지 완전히 회복합니다(이 효과에 의한 소생도 |리저렉션|으로 취급됩니다).",
+        "zh-Hans": "持续至你的下个回合开始时（上限 1 层，超出部分每 1 层转化为 4 点|格挡|）。死亡时优先于|复活|消耗 1 层，并将生命完全恢复至上限（20）（以此效果苏生也视为触发|复活|）。",
+        "zh-Hant": "持續至你的下個回合開始時（上限 1 層，超出部分每 1 層轉化為 4 點|格擋|）。死亡時優先於|復活|消耗 1 層，並將生命完全恢復至上限（20）（以此效果甦生也視為觸發|復活|）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouResurrectionSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When dying, consume 1 to cancel death and fully restore HP to Max (20).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "死亡した時、この効果を1消費して死亡を無効化し、ライフが最大（20）まで全快する。"
+      },
+      "authorText": {
+        "ja": "死亡した時、この効果を 1 消費して死亡を無効化し、ライフが最大（20）まで全快する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouEndlessKillingSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "During your turn, whenever you play an Attack card, lose {SelfLoss} HP, make all enemies lose {Level} HP, and draw {DrawCount} card(s) (up to 3 times per turn).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン中、攻撃カードをプレイするたびライフを{SelfLoss}失い、敵全体のライフを{Level}失わせてカードを{DrawCount}枚引く（1ターン3回まで）。"
+      },
+      "authorText": {
+        "ja": "自分のターン中、攻撃カードをプレイするたびライフを {SelfLoss} 失い、敵全体のライフを {Level} 失わせてカードを {DrawCount} 枚引く（1ターン3回まで）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouStGermainAdvice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nIf any enemy intends to attack, gain [Phoenix Mantle 1].\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n攻撃を予定している敵がいる場合、不死鳥の衣1を得る。\n",
+        "ko": "방어를 {Block} 얻습니다.\n공격을 예정하고 있는 적이 있다면, 불사조의 옷을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点格挡。\n若有敌人意图进行攻击，获得 1 层不死鸟之衣。\n",
+        "zh-Hant": "獲得 {Block} 點格擋。\n若有敵人意圖進行攻擊，獲得 1 層不死鳥之衣。\n"
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n攻撃を予定している敵がいる場合、|不死鳥の衣| 1 を得る。\n",
+        "ko": "|방어|를 {Block} 얻습니다.\n공격을 예정하고 있는 적이 있다면, |불사조의 옷|을 1 얻습니다.\n",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n若有敌人意图进行攻击，获得 1 层|不死鸟之衣|。\n",
+        "zh-Hant": "獲得 {Block} 點|格擋|。\n若有敵人意圖進行攻擊，獲得 1 層|不死鳥之衣|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouFlameWhirlwind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and inflict {Value1} [Burn] to all enemies, then die immediately.\nIf you Resurrect, gain additional {Block} Block.\n",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与え、火傷{Value1}を与える。その後、自分は死亡する。\nリザレクションした場合、追加で{Block}ブロックを得る。\n",
+        "ko": "적 전체에게 피해를 {Damage} 주고, 화상을 {Value1} 부여합니다. 그 후, 자신은 사망합니다.\n리저렉션한 경우, 추가로 방어를 {Block} 얻습니다.\n",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，并施加 {Value1} 层烧伤。随后，自己死亡。\n若复活，额外获得 {Block} 点格挡。\n",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害，並施加 {Value1} 層燒傷。隨後，自己死亡。\n若復活，額外獲得 {Block} 點格擋。\n"
+      },
+      "authorText": {
+        "ja": "敵全体に {Damage} ダメージを与え、|火傷| {Value1} を与える。その後、自分は死亡する。\n蘇生した場合、追加で {Block} |ブロック|を得る。\n",
+        "ko": "적 전체에게 피해를 {Damage} 주고, |화상|을 {Value1} 부여합니다. 그 후, 자신은 사망합니다.\n소생한 경우, 추가로 |방어|를 {Block} 얻습니다.\n",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，并施加 {Value1} 层|烧伤|。随后，自己死亡。\n若成功复活，额外获得 {Block} 点|格挡|。\n",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害，並施加 {Value1} 層|燒傷|。隨後，自己死亡。\n若成功復活，額外獲得 {Block} 點|格擋|。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "MokouUltW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain [Resurrection {Value1}].\n[Accuracy] Deal {Damage} + your current Block and [Barrier] (max +{Value2}) damage to all enemies (Current: {TotalDamage}).\n",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "リザレクション{Value1}を得る。\n【精密】敵全体に{Damage}＋現在のブロックとバリアの合計（最大+{Value2}）ダメージを与える（現在：{TotalDamage}）。\n",
+        "ko": "리저렉션을 {Value1} 얻습니다.\n【명중】적 전체에게 {Damage} + 현재 방어와 보호막의 합계(최대 +{Value2})만큼 피해를 줍니다(현재: {TotalDamage}).\n",
+        "zh-Hans": "获得 {Value1} 层复活。\n【精准】对所有敌人造成 {Damage} ＋ 当前格挡与护盾总和（最多 +{Value2}）点伤害（当前：{TotalDamage}）。\n",
+        "zh-Hant": "獲得 {Value1} 層復活。\n【精準】對所有敵人造成 {Damage} ＋ 當前格擋與護盾總和（最多 +{Value2}）點傷害（當前：{TotalDamage}）。\n"
+      },
+      "authorText": {
+        "ja": "|リザレクション| {Value1} を得る。\n|精密|敵全体に {Damage} ＋ 現在の|ブロック|と|バリア|の合計（最大 +{Value2}）ダメージを与える（現在：{TotalDamage}）。\n",
+        "ko": "|리저렉션|을 {Value1} 얻습니다.\n|정밀|적 전체에게 {Damage} + 현재 |방어|와 |보호막|의 합계(최대 +{Value2})만큼 피해를 줍니다(현재: {TotalDamage}).\n",
+        "zh-Hans": "获得 {Value1} 层|复活|。\n|精准|对所有敌人造成 {Damage} ＋ 当前|格挡|与|护盾|总和（最多 +{Value2}）点伤害（当前：{TotalDamage}）。\n",
+        "zh-Hant": "獲得 {Value1} 層|復活|。\n|精準|對所有敵人造成 {Damage} ＋ 當前|格擋|與|護盾|總和（最多 +{Value2}）點傷害（當前：{TotalDamage}）。\n"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "MokouKeineGuardian",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Remove all debuffs from Mokou, heal {Value1} HP, and gain {UltBlock} Block. Draw {Value2} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}妹紅のデバフをすべて解除し、ライフを{Value1}回復して{UltBlock}ブロックを得る。カードを{Value2}枚引く。",
+        "ko": "{FriendU}모코우의 부정적 효과를 모두 제거하고, 체력을 {Value1} 회복하며 방어를 {UltBlock} 얻습니다. 카드를 {Value2}장 뽑습니다.",
+        "zh-Hans": "{FriendU}解除妹红的所有负面状态，恢复 {Value1} 点生命并获得 {UltBlock} 点格挡。抽 {Value2} 张牌。",
+        "zh-Hant": "{FriendU}解除妹紅的所有負面狀態，恢復 {Value1} 點生命並獲得 {UltBlock} 點格擋。抽 {Value2} 張牌。"
+      },
+      "authorText": {
+        "ja": "{FriendU}妹紅のデバフをすべて解除し、ライフを {Value1} 回復して {UltBlock} |ブロック|を得る。カードを {Value2} 枚引く。",
+        "ko": "{FriendU}모코우의 디버프를 모두 해제하고, 체력을 {Value1} 회복하며 |방어|를 {UltBlock} 얻습니다. 카드를 {Value2}장 뽑습니다.",
+        "zh-Hans": "{FriendU}解除妹红的所有负面效果，恢复 {Value1} 点生命并获得 {UltBlock} 点|格挡|。抽 {Value2} 张牌。",
+        "zh-Hant": "{FriendU}解除妹紅的所有負面效果，恢復 {Value1} 點生命並獲得 {UltBlock} 點|格擋|。抽 {Value2} 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MokouCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MokouMillenniumBambooSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is Exiled, gain {BlockGain} Block and apply {BurnGain} [Burn] to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが廃棄されるたび、{BlockGain}ブロックを得て、敵全体に火傷{BurnGain}を与える。",
+        "ko": "카드가 소멸될 때마다, 방어를 {BlockGain} 얻고 적 전체에게 화상을 {BurnGain} 부여합니다.",
+        "zh-Hans": "每当有卡牌被放逐时，获得 {BlockGain} 点格挡，并对所有敌人施加 {BurnGain} 层烧伤。",
+        "zh-Hant": "每當有卡牌被放逐時，獲得 {BlockGain} 點格擋，並對所有敵人施加 {BurnGain} 層燒傷。"
+      },
+      "authorText": {
+        "ja": "カードが|廃棄|されるたび、{BlockGain} |ブロック|を得て、敵全体に |火傷| {BurnGain} を与える。",
+        "ko": "카드가 |소멸|될 때마다, |방어|를 {BlockGain} 얻고 적 전체에게 |화상|을 {BurnGain} 부여합니다.",
+        "zh-Hans": "每当有卡牌被|放逐|时，获得 {BlockGain} 点|格挡|，并对所有敌人施加 {BurnGain} 层|烧伤|。",
+        "zh-Hant": "每當有卡牌被|放逐|時，獲得 {BlockGain} 點|格擋|，並對所有敵人施加 {BurnGain} 層|燒傷|。"
+      }
+    }
+  ]
+}

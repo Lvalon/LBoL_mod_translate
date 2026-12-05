@@ -1,0 +1,4750 @@
+{
+  "schema": 1,
+  "workshopId": "3823478720",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindwardBulwark",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Spend {Value1} |Faith|.\nGain {Shield} |Barrier|.\nGain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|信仰値|{Value1}を消費する。\n{Shield}|バリア|を得る。\n{Block}|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}|信仰値|を消費する。\n{Shield}|バリア|を得る。\n{Block}|ブロック|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeNuclearSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, gain <sprite=\"ManaSprite\" name=\"C\"> and add Tool to the hand. These Tool can be used once and have |Ethereal|, |Exile| and |Echo|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "あなたのターン開始時、<sprite=\"ManaSprite\" name=\"C\">を得て、道具カードを手札に加える。これらの道具カードは1回しか使用できず、|虚無|、|廃棄|、|反復|を持つ。",
+        "zh-Hans": "你的回合开始时，获得<sprite=\"ManaSprite\" name=\"C\">，并将若干张道具牌加入手中。这些道具牌使用次数为一，具有|虚无|、|放逐|、|回响|。"
+      },
+      "authorText": {
+        "ja": "あなたのターン開始時、<sprite=\"ManaSprite\" name=\"C\">を得て、手札に|消耗品X|を加える。これらの|消耗品X|は1回のみ使用でき、|虚無|・|廃棄|・|反復|を持つ。",
+        "zh-Hans": "你的回合开始时，获得<sprite=\"ManaSprite\" name=\"C\">。\n将若干张工具牌加入手中。\n这些工具牌使用次数为一，具有|虚无|、|放逐|、|回响|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SanaeMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeShiningG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Provide base mana {BaseMana}. |e:Sanae Kochiya|'s exclusive cards are added to the card pool.\nAt the start of battle, gain {Value1} |Block| and <sprite=\"ManaSprite\" name=\"P\">.\nAt the start of each turn, gain {Value2} |Divine Favor|.\nAt the end of each battle, gain {Value3} |Faith|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。|e:東風谷早苗|の専属カードがカードプールに加わる。\n戦闘開始時、{Value1}|ブロック|と<sprite=\"ManaSprite\" name=\"P\">を得る。\n各ターン開始時、{Value2}|神恩|を得る。\n戦闘終了時、{Value3}|信仰値|を得る。",
+        "zh-Hans": "提供基础法力{BaseMana}。|e:东风谷早苗|的专属卡牌会加入牌池。\n战斗开始时，获得 {Value1} 点|格挡|和<sprite=\"ManaSprite\" name=\"P\">。\n每回合开始时，获得 {Value2} 点|神恩|。\n战斗结束时，获得 {Value3} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "基本マナ{BaseMana}を提供する。|e:東風谷早苗|の専属カードがカードプールに加わる。\n戦闘開始時、{Value1}|ブロック|と<sprite=\"ManaSprite\" name=\"P\">を得る。\n各ターン開始時、{Value2}|神恩|を得る。\n各戦闘終了時、{Value3}|信仰値|を得る。",
+        "zh-Hans": "提供基础法力 {BaseMana}，|e:东风谷早苗|的专属卡牌会加入牌池。\n战斗开始时，获得 {Value1} 点|格挡|和<sprite=\"ManaSprite\" name=\"P\">。\n每回合开始时，获得 {Value2} 点|神恩|。\n每场战斗结束时，获得 {Value3} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeOfudaBomb",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies; on hit, apply {Value1} turn{Value1:plural one='' other='s'} of |Weak| or |Vulnerable|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害；命中时施加 {Value1} 回合|虚弱|或|易伤|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n命中时施加 {Value1} 回合|虚弱|或|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFaithSteadfast",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nUntil your next |Natural Turn|, whenever you lose {Value2} life, gain an equal amount of |Faith|.\n|d:Debut: Gain {Value1} <sprite=\"Point\" name=\"Power\">.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、ライフを{Value2}失うごとに同量の|信仰値|を得る。\n|d:初見：<sprite=\"Point\" name=\"Power\">{Value1}を得る。|"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、体力を{Value2}失うごとに同量の|信仰値|を得る。\n|d:初見：{Value1}<sprite=\"Point\" name=\"Power\">を得る。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFaithSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "A unique ability of Sanae Kochiya, used to strengthen her Ultimate Skill.\nCurrent {Level} / max {Count}. The cap is fixed at 100.\nAn Ultimate Skill consumes at most 20 |Faith| at a time.\nCarried through the whole run; it isn't reset after battle.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "東風谷早苗の独自の能力。スペルカードを強化するために使われる。\n現在{Level}／上限{Count}。上限は100に固定されている。\nスペルカード1回の使用で最大20|信仰値|を消費する。\n1回の攻略を通して引き継がれ、戦闘終了後もリセットされない。"
+      },
+      "authorText": {
+        "ja": "東風谷早苗の独自の能力。符卡を強化するために使われる。\n現在{Level}／上限{Count}。上限は100に固定されている。\n符卡1回の使用で最大20|信仰値|を消費する。\n1回のプレイ（run）を通して引き継がれ、戦闘終了後もリセットされない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SanaeMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeStarBottle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During this run, for every {Value1} Ultimate Skills you use, add a |e:Miracle Ritual| to the hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このプレイ中、スペルカードを{Value1}回使用するごとに、|e:奇跡の祝儀|を1枚手札に加える。",
+        "zh-Hans": "在本局游戏中，你每使用 {Value1} 次符卡，将一张|e:奇迹祝仪|加入手中。"
+      },
+      "authorText": {
+        "ja": "このプレイ中、符卡を{Value1}回使用するごとに、|e:奇跡の祝儀|を1枚手札に加える。",
+        "zh-Hans": "在本局游戏中，你每使用 {Value1} 次符卡，将一张|e:奇迹祝仪|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindRiseSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Repeat on Ultimate Skill / at turn start, adding a rare |Ability| card to your hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカード使用・ターン開始時に繰り返し、レア|能力|カードを手札に加える。"
+      },
+      "authorText": {
+        "ja": "符卡使用・ターン開始時に繰り返し、レア|能力|カードを手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFestivalWindUiSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Ultimate Skill has no use limit.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカードの使用回数に上限はない。"
+      },
+      "authorText": {
+        "ja": "符卡の使用回数に上限はない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindMaster",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Spend up to {Value1} <sprite=\"Point\" name=\"Power\">.\nAt the start of next turn, gain an equal amount of |Faith| and |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"Point\" name=\"Power\">を最大{Value1}消費する。\n次のターン開始時、同量の|信仰値|と|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "最大{Value1}<sprite=\"Point\" name=\"Power\">を消費する。\n次のターン開始時、同量の|信仰値|と|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeColdHurricane",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} uses an Ultimate Skill or shuffles, deal {Value1} damage to all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がスペルカードを使用するかシャッフルするたび、敵全体に{Value1}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が符卡を使用するかシャッフルするたび、全ての敵に{Value1}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Pack",
+      "assembly": "SanaeMod",
+      "resources": [
+        "PackEn.yaml",
+        "PackJa.yaml",
+        "PackZhHans.yaml"
+      ],
+      "path": [
+        "SanaeNeutralBeta",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sanae Neutral Cards Pack v1.0 Beta",
+      "sourceResource": "PackEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "早苗中立カード補充パック v1.0 Beta"
+      },
+      "authorText": {
+        "ja": "早苗中立カード补充パック v1.0 Beta"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SuspiciousSpore",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Poison| to an enemy.\nShuffle a |Suspicious Magic Spore+| into your discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵1体に|毒|{Value1}を与える。\n|怪しい魔法の胞子+|を1枚捨て札に混ぜる。"
+      },
+      "authorText": {
+        "ja": "敵1体に{Value1}|毒|を与える。\n|怪しい魔法の胞子+|を1枚捨て札に混ぜる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFullPower",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and gain {ManaTotal}.\n|Growth|: Gain {GrowManaOnce} more.\nLose {Value1} <sprite=\"Point\" name=\"Power\">. If <sprite=\"Point\" name=\"Power\"> reaches zero when lost, |Exile| this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、{ManaTotal}を得る。\n|成長|：追加で{GrowManaOnce}を得る。\n<sprite=\"Point\" name=\"Power\">{Value1}を失う。失った際に<sprite=\"Point\" name=\"Power\">が零になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "造成 {Damage} 点伤害，获得{ManaTotal}。\n|成长|：额外获得{GrowManaOnce}。\n失去 {Value1} 点<sprite=\"Point\" name=\"Power\">。如果<sprite=\"Point\" name=\"Power\">在失去时归零，将本牌|放逐|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与え、{ManaTotal}を得る。\n|成長|：追加で{GrowManaOnce}を得る。\n{Value1}<sprite=\"Point\" name=\"Power\">を失う。失った際に<sprite=\"Point\" name=\"Power\">が零になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {ManaTotal}。\n|成长|：额外获得 {GrowManaOnce}。\n失去 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n在失去<sprite=\"Point\" name=\"Power\">时如果<sprite=\"Point\" name=\"Power\">归零，将本牌|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiHuntUpgradedSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, damage the lowest-life enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵にダメージを与える。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵にダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeForgottenRitual",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|e:alternate cards| ignore mana, color and owner restrictions.\nThe {Value2}-cost cards include some |Forbidden| cards and cards that |Exile| themselves |When drawn|.\nForest Dwellers, Ship's Phantom, Peak Perfection, Psyche-Lock and Permanent Border are not in this card's alternate pool.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|e:代替カード|はマナ・色・所持者による制限を無視する。\n{Value2}コストのカードには一部の|禁止|カードや、|引いた時|に自身を|廃棄|するカードが含まれる。\n森の住民、船底の念縛霊、完全無欠、サイコ・ロック、常置陣はこのカードの代替プールに含まれない。",
+        "zh-Hans": "|e:备选牌|无视法力、颜色和所有者限制。\n {Value2} 费卡牌中包含部分|禁止|卡牌，以及|抽取时|会|放逐|自身的卡牌。\n森林居民、船底幽灵、毫无破绽、心灵枷锁、常置阵不在本牌的备选卡池中。"
+      },
+      "authorText": {
+        "ja": "|e:代替カード|はマナ・色・所持者による制限を無視する。\n{Value2}コストのカードには一部の|禁止|カードや|手札に入った時|に|廃棄|するカードが含まれる。\n森の住人、船底の幽霊、完璧な破绽、心の枷、恒久境界はこのカードの代替プールに含まれない。",
+        "zh-Hans": "|e:备选牌|无视法力、颜色和所有者限制。\n{Value2} 费卡牌中包含部分|禁止|卡牌与|进入手中时|放逐的卡牌。\n森林居民、船底幽灵、毫无破绽、心灵枷锁、常置阵不在本牌的备选卡池中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoonEncounter",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Playing {SelfName} has no effect other than |Exiling| it from the hand.\nNothing is played at the end of the turn while your hand is full.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}をプレイしても、手札から|廃棄|される以外の効果はない。\nターン終了時、手札が満杯の場合は何もプレイされない。",
+        "zh-Hans": "主动打出{SelfName}除|放逐|它外没有任何效果。\n手牌已满时，回合结束时不会打出任何牌。"
+      },
+      "authorText": {
+        "ja": "{SelfName}を能動的にプレイしても効果はなく、手札から|廃棄|して手札の枠を空けるだけである。\n手札が満杯の時はターン終了時にプレイされない。",
+        "zh-Hans": "主动打出{SelfName}没有任何效果，只是|放逐|掉这张牌以空出一个手牌位置。\n手牌已满时，回合结束不会施放。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "KazamiSake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\nGain {Value1} |Temporary Firepower|.\nDraw {Value1:plural one='% card' other='% cards'}.\nGain {Value1} |Ward|.\n|Overdraft| {Value2}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n获得 {Value1} 点|暂得火力|。\n抽 {Value1} 张牌。\n获得 {Value1} 层|庇护|。\n|透支| {Value2}"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|闪避|。\n获得 {Value1} 点|暂得火力|。\n抽 {Value1} 张牌。\n获得 {Value1} 层|庇护|。\n|透支| {Value2}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FantasyTravelGuide",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: This battle's quest is {QuestName}, progress {QuestProgress}/{QuestTotal}.\nWhen the quest is completed, remove {SelfName} from this battle.\n|At the start of the next turn|: Choose {Value1} card{Value1:plural one='' other='s'} in your deck and permanently |Upgrade| it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|手札効果|：この戦闘の任務は{QuestName}、進捗{QuestProgress}/{QuestTotal}。\n任務完了時、{SelfName}をこの戦闘から除外する。\n|次のターン開始時|：デッキからカード{Value1}枚を選び、永久に|アップグレード|する。",
+        "zh-Hans": "|手牌中|：本场战斗的任务为{QuestName}，进度 {QuestProgress}/{QuestTotal}。\n完成任务后，将{SelfName}移出本场战斗。\n|下回合开始时|：从牌库中选择 {Value1} 张牌永久|升级|。"
+      },
+      "authorText": {
+        "ja": "|手札中|：この戦闘の任務は{QuestName}、進捗{QuestProgress}/{QuestTotal}。\n任務完了時、{SelfName}をこの戦闘から取り除く。\n|次のターン開始時|：デッキからカード{Value1}枚を選んで永久にアップグレードする。",
+        "zh-Hans": "|手牌中|：本场任务为{QuestName}，进度 {QuestProgress}/{QuestTotal} 。\n完成任务后，将{SelfName}移出本场战斗。\n|下回合开始时|：从牌库中选择 {Value1} 张牌永久|升级|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBornMiracle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore {Value1} life.\nGain {Value1} <sprite=\"Point\" name=\"Power\">.\nGain {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}回復する。\n<sprite=\"Point\" name=\"Power\">{Value1}を得る。\n<sprite=\"Point\" name=\"Gold\">{Value2}を得る。",
+        "zh-Hans": "恢复 {Value1} 点生命。\n获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{Value1}ライフを回復する。\n{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{Value2}<sprite=\"Point\" name=\"Gold\">を得る。",
+        "zh-Hans": "恢复 {Value1} 点生命。\n获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n获得 {Value2}<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFruitGrace",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore {Value1} Life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}回復する。"
+      },
+      "authorText": {
+        "ja": "体力を{Value1}回復する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeNewsSp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, lose {Value1} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、|霊力|{Value1}を失う。",
+        "zh-Hans": "回合结束时，失去 {Value1} 点|灵力|。"
+      },
+      "authorText": {
+        "ja": "ターン終了時：{Value1}|霊力|を失う。",
+        "zh-Hans": "|回合结束时|：失去 {Value1} 点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSuwaStream",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wind Sign \"Suwa Clear Water\"",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "風符「諏訪清水」"
+      },
+      "authorText": {
+        "ja": "風符「諏訪清流」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "BugAiTurnSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Momoyo Himemushi is playing this extra turn for you.\nPlays one card every 0.7 seconds, cheapest first.\n{Level} card{Level:plural one='' other='s'} left to play, {Count} already played.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "姬虫百百世正在为你打出这个额外回合。\n每隔 0.7 秒打出一张牌，优先使用费用最低的牌。\n剩余可出牌数 {Level} 张，已打出 {Count} 张。"
+      },
+      "authorText": {
+        "zh-Hans": "姬姬虫百百世正在为你打出这个额外回合。\n每隔 0.7 秒打出一张牌，优先使用费用最低的牌。\n剩余可出牌数 {Level} 张，已打出 {Count} 张。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeDivinePulse",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and gain {Block} |Block|, {Value2} time{Value2:plural one='' other='s'}.\nGain {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、{Block}|ブロック|を{Value2}回得る。\n|信仰値|{Value1}を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Block} 点|格挡|，重复 {Value2} 次。\n获得 {Value1} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与え、{Block}|ブロック|を{Value2}回得る。\n{Value1}|信仰値|を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n重复 {Value2} 次。\n获得 {Value1} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBorrowedYinyangCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Yin-Yang Orb| to the hand.\nThis |Yin-Yang Orb|'s cost is |Temporary Cost Change| to <sprite=\"ManaSprite\" name=\"1\">.\n|When {SelfName} enters the hand|: {SelfName} costs {Mana} less this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|陰陽玉|を{Value1}枚手札に加える。\nこの|陰陽玉|は|臨時コスト|<sprite=\"ManaSprite\" name=\"1\">となる。\n|{SelfName}が手札に加わった時|：戦闘終了まで、{SelfName}のコストを{Mana}減らす。",
+        "zh-Hans": "将 {Value1} 张|阴阳玉|加入手中。\n这张|阴阳玉|的费用|暂塑|为<sprite=\"ManaSprite\" name=\"1\">。\n|{SelfName}进入手中时|：{SelfName}的费用降低{Mana}，直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "{Value1}枚の|陰陽玉|を手札に加える。\nこの|陰陽玉|のコストは<sprite=\"ManaSprite\" name=\"1\">になる（|臨時コスト|）。\nこのカードが手札に加えられる度、戦闘終了までこのカードのコストを{Mana}減らす。",
+        "zh-Hans": "将 {Value1} 张|阴阳玉|加入手中。\n这张|阴阳玉|的费用|暂塑|为<sprite=\"ManaSprite\" name=\"1\">。\n|进入手中时|：费用降低{Mana}，直到战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FantasyTravelGuide",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: At the start of each battle, gain a random quest.\nWhen the quest is completed, remove {SelfName} from this battle.\n|At the start of the next turn|: Choose {Value1} card{Value1:plural one='' other='s'} in your deck and permanently |Upgrade| it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|手札効果|：各戦闘の開始時、ランダムな任務を1つ得る。\n任務完了時、{SelfName}をこの戦闘から除外する。\n|次のターン開始時|：デッキからカード{Value1}枚を選び、永久に|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "|手札中|：各戦闘の開始時、ランダムな任務を1つ得る。\n任務完了時、{SelfName}をこの戦闘から取り除く。\n|次のターン開始時|：デッキからカード{Value1}枚を選んで永久にアップグレードする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ImperishableNight",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "If the Exile zone holds several {SelfName}, only {Value2} are shuffled each time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "廃棄場に{SelfName}が複数あっても、毎回{Value2}枚しか混ぜない。",
+        "zh-Hans": "如果放逐区内有多张{SelfName}，每次也就洗 {Value2} 张。"
+      },
+      "authorText": {
+        "ja": "|廃棄|ゾーンに{SelfName}が複数あっても、毎回{Value2}枚しか混ぜない。",
+        "zh-Hans": "如果放逐区内有多张 {SelfName}，每次也就洗 {Value2} 张。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SanaeMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFrogSign",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Consume up to {FaithCostCap} |Faith|, then deal 5+X damage (X is the |Faith| consumed). ({Damage})\nGain {DisplayShield} |Barrier|.\nAdd a |Kagura| to the hand - its values equal half the |Faith| consumed by this Ultimate Skill.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "最大{FaithCostCap}|信仰値|を消費し、5+Xダメージ（Xは消費した|信仰値|）を与える。（{Damage}）\n{DisplayShield}|バリア|を得る。\n手札に|御神楽|を1枚加える――その数値はこのスペルカードで消費した|信仰値|の半分に等しい。\n|精密|",
+        "zh-Hans": "消耗最多 {FaithCostCap} 点|信仰值|，造成 5 + X 点伤害（X为消耗的|信仰值|） ({Damage})。\n获得 {DisplayShield} 点|护盾|。\n将一张|御神乐|加入手中 —— 它的数值为你使用本次符卡消耗的|信仰值|的一半。\n|精准|"
+      },
+      "authorText": {
+        "ja": "最大{FaithCostCap}|信仰値|を消費し、5+Xダメージ（Xは消費した|信仰値|）を与える。（{Damage}）\n{DisplayShield}|バリア|を得る。\n手札に|御神楽|を1枚加える――その数値はこの符卡で消費した|信仰値|の半分に等しい。\n|精密|",
+        "zh-Hans": "消耗最多 {FaithCostCap} 点|信仰值|，造成 5 + X 点伤害（X为消耗的|信仰值|） ({Damage})。\n获得 {DisplayShield} 点|护盾|。\n将一张 御神乐 加入手中 —— 它的数值为你释放本次符卡消耗的|信仰值|的一半。\n|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindOnMountHiei",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |p:completely random| rare |Ability| card to the hand; its cost is |Temporary Cost Change| to {Mana} and it has |Exile| and |Ethereal|.\nRepeat this effect whenever {PlayerName} uses an Ultimate Skill.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|p:完全ランダム|なレア|能力|カードを1枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\n{PlayerName}がスペルカードを使用する時、この効果を繰り返す。",
+        "zh-Hans": "将一张|p:完全随机|的稀有|能力|牌加入手中，它|暂塑|为 {Mana}，具有|放逐|、|虚无|。\n当{PlayerName}使用符卡时，重复此效果。"
+      },
+      "authorText": {
+        "ja": "ランダムなレア|能力|カードを一枚手札に加える。そのコストは{Mana}になり（|臨時コスト|）、|廃棄|と|虚無|を持つ。\n{PlayerName}が符卡を使用する時、この効果を繰り返す。",
+        "zh-Hans": "将一张|p:完全随机|的稀有|能力|牌加入手中，|暂塑|为 {Mana}，这张牌具有|放逐|、|虚无|。\n当{PlayerName}使用符卡时，重复此效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMiracleTrick",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nAdd {Value2} |p:completely random| Attack card{Value2:plural one='' other='s'} with a total cost of {Value1} or less to your hand; its cost is |Temporary Cost Change| to {Mana} and it has |Exile| and |Ethereal|.\nAfter {PlayerName} uses {Value2} Skill or Ability card{Value2:plural one='' other='s'}, return this card from the discard pile to your hand.\n|Overdraft| {Value3}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n合計コストが{Value1}以下の|p:完全ランダム|な攻撃カードを{Value2}枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\n{PlayerName}がスキルまたは能力カードを{Value2}枚使用した後、このカードを捨て札から手札に戻す。\n|オーバードラフト|{Value3}",
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n将 {Value2} 张费用总和不超过 {Value1} 的|p:完全随机|攻击牌加入手中，它|暂塑|为{Mana}，具有|放逐|、|虚无|。\n在{PlayerName}使用 {Value2} 张技能牌或能力牌后，将本牌从弃牌堆移回手中。\n|透支| {Value3}"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n合計コストが{Value1}以下の|p:完全ランダム|な攻撃カードを{Value2}枚手札に加える。そのコストは{Mana}になり（|臨時コスト|）、|廃棄|と|虚無|を持つ。\n{PlayerName}がスキルまたは能力カードを{Value2}枚使用した後、このカードを捨て札から手札に戻す。\n|オーバードラフト|{Value3}",
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n将 {Value2} 张卡牌费用总数不高于{CostLimitZh}的|p:完全随机|攻击牌加入手中，它|暂塑|为 {Mana}，具有|放逐|、|虚无|。\n在{PlayerName}使用 {Value2} 张技能牌或能力牌后，将本牌从弃牌堆移回手中。\n|透支| {Value3}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeStarOverride",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wind Sign \"Star Falling\"",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "風符「星落とし」"
+      },
+      "authorText": {
+        "ja": "風符「星の落下」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMiracleFestival",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {RitualMana}.\nChoose 1 card from {Value1} |p:perfect card| and add it to the hand; it is already |Upgrade|d.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{RitualMana}を得る。\n{Value1}枚の|p:完璧なカード|から1枚選んで手札に加える。それは既に|アップグレード|されている。",
+        "zh-Hans": "获得{RitualMana}。\n从 {Value1} 张|p:完美的卡牌|中选择一张加入手中，它已|升级|。"
+      },
+      "authorText": {
+        "ja": "{RitualMana}を得る。\n{Value1}枚の|p:完璧なカード|から1枚選んで手札に加える。それは既にアップグレードされている。",
+        "zh-Hans": "获得 {RitualMana}。\n从 {Value1} 张|p:完美的卡牌|中选择一张加入手中，它已|升级|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeDivineWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nOn |Expel|, gain {Value1} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|退治|時、<sprite=\"Point\" name=\"Power\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|退治|時、{Value1}<sprite=\"Point\" name=\"Power\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeUnbrokenBarrage",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies {Value1} time{Value1:plural one='' other='s'} and gain |Block| equal to the damage dealt that was not blocked.\n|d:Debut: Gain {Value2} Faith.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを{Value1}回与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|d:初見：信仰値{Value2}を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次，获得等同于未被格挡伤害量的|格挡|。\n|d:初见：获得 {Value2} 点信仰值。|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを{Value1}回与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|d:初見：{Value2}点の信仰値を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。\n每造成未被阻挡的伤害，获得等量的|格挡|。\n|d:初见：获得 {Value2} 点信仰值。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMiracleFestival",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Perfect cards are picked dynamically from the whole card pool based on the current battle situation -- the cards you most likely need right now. Defense when you're in danger, lethal damage when lethal range is reached, resources and engine cards when you're running dry, plus all kinds of fitting Abilities and Tools. This pool covers every character and neutral card, but excludes Basic cards, derived cards and negative cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "完璧なカードとは、現在の戦況に応じて全カードプールから動的に選ばれる、今最も必要とされそうなカードのことである。危険な時は防御を、致死圏に入った時は致死ダメージを、資源が不足している時は資源やエンジンとなるカードを、さらに状況に合った様々な能力や道具を提供する。このプールはすべてのキャラクターと中立のカードを含むが、基本カード・派生カード・負のカードを除く。"
+      },
+      "authorText": {
+        "ja": "完璧なカードとは、現在の戦況に基づいて全カードプールから動的に選ばれる、今最も必要なカードのこと。危険時には防御を、撃殺圏に達した時には撃殺ダメージを、資源やエンジンが枯渇した時には資源やエンジンを、さらに様々な適した能力や道具を提供する。このプールは全キャラクターと中立カードを含むが、基本カード・派生カード・負のカードを除く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeGazeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, apply {Level} |Poison| to all enemies.\nWhenever you use your Ultimate Skill, apply {Count} |Poison| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、敵全体に{Level}|毒|を与える。\nスペルカードを使用するたび、敵全体に{Count}|毒|を与える。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、全ての敵に{Level}|毒|を与える。\n符卡を使用するたび、全ての敵に{Count}|毒|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeCobalt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} time{Value1:plural one='' other='s'}.\n|Debut|: Gain {Value2} |Faith|.\n|Growth|: Deal {GrowDamageOnce} more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|初見|：|信仰値|{Value2}を得る。\n|成長|：さらに{GrowDamageOnce}点のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|初見|：{Value2}|信仰値|を得る。\n|成長|：さらに{GrowDamageOnce}点のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeAyaShot",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA} ends {PlayerName}'s turn, then takes an extra turn. |Time Limit|{Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendA}结束{PlayerName}的回合，进行一个额外的回合。|时间有限|{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendA} 结束{PlayerName}的回合，进行一个额外的回合。|时间有限|{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSuwaBattleLegend",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add a |p:completely random| neutral rare card to the draw pile. It has |Exile|, |Ethereal| and |Replenish|, and mana of any color can be spent to pay its cost, which is reduced by {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|p:完全ランダム|な共通のレアカードを山札に加える。それは|廃棄|、|虚無|と|補充|を持ち、どの色のマナでもコストを支払うことができる。そのコストは{Mana}減少する。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|p:完全ランダム|な中立レアカードを山札に加える。それは|廃棄|、|虚無|と|補充|を持ち、どの色のマナでもコストを支払うことができる。そのコストは{Mana}減少する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTrialOfKami",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Quest|:\nWhile this card is in your hand, consume {GraceTotal} |Divine Favor|. ({GraceProgress}/{GraceTotal})\nWhile this card is in your hand, using a spell card consumes {PowerTotal} <sprite=\"Point\" name=\"Power\">. ({PowerProgress}/{PowerTotal})\nWhile this card is in your hand, deal {DamageTotal} unblocked damage. ({DamageProgress}/{DamageTotal})\nWhen all three |Quest|s are complete, remove {SelfName}. Gain your other Shining exhibit.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|任务|：\n当本牌在你手中时，消耗 {GraceTotal} 点|神恩|。（{GraceProgress}/{GraceTotal}）\n当本牌在你手中时，使用符卡消耗 {PowerTotal} 点<sprite=\"Point\" name=\"Power\">。（{PowerProgress}/{PowerTotal}）\n当本牌在你手中时，造成 {DamageTotal} 点未被格挡的伤害。（{DamageProgress}/{DamageTotal}）\n三项|任务|完成后，将 {SelfName} 移除。获得你的另一个光耀展品。"
+      },
+      "authorText": {
+        "zh-Hans": "|任务|：\n当本牌在你手中时，消耗 {GraceTotal} 点|神恩|。（{GraceProgress}/{GraceTotal}）\n当本牌在你手中时，使用符卡消耗 {PowerTotal} 点<sprite=\"Point\" name=\"Power\">。（{PowerProgress}/{PowerTotal}）\n当本牌在你手中时，造成 {DamageTotal} 点未被阻挡的伤害。（{DamageProgress}/{DamageTotal}）\n三项|任务|完成后，将 {SelfName} 移除。获得你的另一个光耀展品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBornMiracle",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore {Value1} life.\nGain {Value1} <sprite=\"Point\" name=\"Power\">.\nGain {Value2} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}回復する。\n<sprite=\"Point\" name=\"Power\">{Value1}を得る。\n<sprite=\"Point\" name=\"Gold\">{Value2}を得る。",
+        "zh-Hans": "恢复 {Value1} 点生命。\n获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "{Value1}ライフを回復する。\n{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{Value2}<sprite=\"Point\" name=\"Gold\">を得る。",
+        "zh-Hans": "恢复 {Value1} 点生命。\n获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n获得 {Value2}<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeShrineSweep",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nChoose {PickCount} of {CandidateCount} random Attack card{CandidateCount:plural one='' other='s'} whose total cost is greater than {CostThreshold} and put it into the hand; its cost is |Cost Change| to {Mana} and it has |Replenish|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}|火力|を得る。\n合計コストが{CostThreshold}より大きいランダムな攻撃カード{CandidateCount}枚から{PickCount}枚を選んで手札に加える。そのコストは{Mana}に|再設定|され、|補充|を持つ。",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n从 {CandidateCount} 张总费用大于{CostThreshold}的随机攻击牌中选择 {PickCount} 张加入手中，它|重塑|为{Mana}，且具有|填充|。"
+      },
+      "authorText": {
+        "ja": "{Value1}|火力|を得る。\n合計コストが{CostThresholdZh}より大きいランダムな攻撃カード{CandidateCount}枚から{PickCount}枚選んで手札に加える。そのコストは{Mana}になり（|臨時コスト|）、|補充|を持つ。",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n从 {CandidateCount} 张卡牌费用总数大于{CostThresholdZh}的随机攻击牌中选择 {PickCount} 张加入手中，它|重塑|为{Mana}，且具有|填充|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiPowerSpoiler",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, all enemies lose {Value1} |Firepower| and {Value2} |Spirit|.\n{PlayerName} gains {Value1} |Firepower| and {Value2} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、全ての敵は|火力|{Value1}と|霊力|{Value2}を失う。\n{PlayerName}は|火力|{Value1}と|霊力|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、全ての敵は{Value1}|火力|と{Value2}|霊力|を失う。\n{PlayerName}は{Value1}|火力|と{Value2}|霊力|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiHuntSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, damage the lowest-life enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵にダメージを与える。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵にダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeAyaShot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS} gains {SummonGraze} |Graze|.\n{FriendP} At the end of the turn, deal {DisplayDamage} attack damage to a random enemy {PassiveTimes} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}は|グレイズ|{SummonGraze}を得る。\n{FriendP}はターン終了時、ランダムな敵に{DisplayDamage}攻撃ダメージを{PassiveTimes}回与える。",
+        "zh-Hans": "{FriendS}获得 {SummonGraze} 层|闪避|。\n{FriendP}回合结束时，随机对一个敌人造成 {DisplayDamage} 点攻击伤害 {PassiveTimes} 次。"
+      },
+      "authorText": {
+        "ja": "{FriendS}は{SummonGraze}|グレイズ|を得る。\n{FriendP}はターン終了時、ランダムな敵に{DisplayDamage}攻撃ダメージを{PassiveTimes}回与える。",
+        "zh-Hans": "{FriendS} 获得 {SummonGraze} 层|闪避|。\n{FriendP} 回合结束时，随机对一个敌人造成 {DisplayDamage} 点攻击伤害 {PassiveTimes} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTakerukasa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS} gains {Block} |Block| and randomly |Upgrade|s {UpgradeCount:plural one='% card' other='% cards'} in the hand.\n{FriendP} randomly |Upgrade|s {PassiveUpgradeCount:plural one='% card' other='% cards'} in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}は{Block}|ブロック|を得て、手札のカードをランダムに{UpgradeCount}枚|アップグレード|する。\n{FriendP}は手札のカードをランダムに{PassiveUpgradeCount}枚|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "{FriendS}は{Block}|ブロック|を得て、手札のカードをランダムに{UpgradeCount}枚アップグレードする。\n{FriendP}は手札のカードをランダムに{PassiveUpgradeCount}枚アップグレードする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "BugAiTurnSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Momoyo Himemushi is playing for you, {Level} card{Level:plural one='' other='s'} left.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "姬虫百百世正在代打，剩余 {Level} 张额度。"
+      },
+      "authorText": {
+        "zh-Hans": "姬姬虫百百世正在代打，剩余 {Level} 张额度。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSeaSplit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return the discard pile and any number of cards in the hand to the draw pile. Shuffle the draw pile.\nDraw {Value1} card{Value1:plural one='' other='s'}.\nGain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "任意の枚数の手札と全ての捨て札を山札に戻し、山札をシャッフルする。\nカードを{Value1}枚引く。\n{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "捨て札と手札の任意の枚数を山札に戻し、山札をシャッフルする。\nカードを{Value1}枚引く。\n{Mana}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeNewsSp",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bunbunmaru - Sanae Special",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "文々。新聞　『東風谷早苗』特集"
+      },
+      "authorText": {
+        "ja": "文々。新聞・早苗特別号"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWardEvil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly choose up to {Value1} Status cards or |Misfortune| from the hand, draw pile and discard pile, and |Exile| them.\nWhenever a card is |Exiled|, restore {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札・山札・捨て札から状態異常カードまたは|厄災|を最大{Value1}枚ランダムに選んで|廃棄|する。\nカードを|廃棄|するたび、ライフを{Value2}回復する。"
+      },
+      "authorText": {
+        "ja": "手札・山札・捨て札からステータスカードまたは|厄災|を最大{Value1}枚ランダムに選んで|廃棄|する。\nカードを|廃棄|するたび、{Value2}ライフを回復する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeGuestStarSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever this card defeats an enemy, gain <sprite=\"ManaSprite\" name=\"P\"> and 1 |Firepower|.\nAt the start of next turn, deal {DisplayDamage} damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードが敵を倒すたび、<sprite=\"ManaSprite\" name=\"P\">と1|火力|を得る。\n次のターン開始時、敵全体に{DisplayDamage}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "このカードが敵を倒すたび、<sprite=\"ManaSprite\" name=\"P\">と1|火力|を得る。\n次のターン開始時、全ての敵に{DisplayDamage}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeGazeSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn and whenever you use your Ultimate Skill, apply |Poison| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、およびスペルカードを使用するたび、敵全体に|毒|を与える。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、および符卡を使用するたび、全ての敵に|毒|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoonEncounter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: At the start of your turn, gain {Mana}.\n|At the end of the turn|: Play {ToolName} with a random target.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|手札効果|：ターン開始時、{Mana}を得る。\n|ターン終了時|：{ToolName}をランダムな対象でプレイする。",
+        "zh-Hans": "|手牌中|：回合开始时，获得{Mana}。\n|回合结束时|：以随机目标打出{ToolName}。"
+      },
+      "authorText": {
+        "ja": "|手札中|：ターン開始時、{Mana}を得る。\n|ターン終了時|：{ToolName}をランダムな対象でプレイする。",
+        "zh-Hans": "|手牌中|：回合开始时，获得{Mana}。\n|回合结束时|：施放{ToolName}，目标随机指定。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeOuterScience",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} random |Tool| to the hand. They can be used once and have |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ランダムな|道具|カードを{Value1}枚手札に加える。それらは1回しか使用できず、|虚無|を持つ。",
+        "zh-Hans": "将 {Value1} 张随机|道具牌|加入手中，它们的使用次数为一，具有|虚无|。"
+      },
+      "authorText": {
+        "ja": "ランダムな|消耗品X|を{Value1}枚手札に加える。それらは1回のみ使用でき、|虚無|を持つ。",
+        "zh-Hans": "将 {Value1} 张随机|道具牌|加入手中，它们的使用次数为一，这些|道具牌|具有|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWilyToad",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {AttackTimes} times.\nGain <sprite=\"Point\" name=\"Power\"> equal to the amount of unblocked damage dealt.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{AttackTimes}回与える。\nブロックされずに通ったダメージに等しい<sprite=\"Point\" name=\"Power\">を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害 {AttackTimes} 次。\n获得等同于造成的未被格挡伤害的<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{AttackTimes}回与える。\nブロックされなかった与えたダメージに等しい<sprite=\"Point\" name=\"Power\">を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害 {AttackTimes} 次。\n获得等同于造成未被阻挡的伤害的<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFlyingSnakeCharm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {PoisonTotal} |Poison| to an enemy.\nGain {Value2} |Divine Favor|.\n|Growth|: Apply {GrowPoisonOnce} more |Poison|.\n|Debut|: Gain {DebutAmulet} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵一体に{PoisonTotal}|毒|を与える。\n{Value2}|神恩|を得る。\n|成長|：|毒|をさらに{GrowPoisonOnce}与える。\n|初見|：{DebutAmulet}点の|加護|を得る。"
+      },
+      "authorText": {
+        "ja": "敵一体に{PoisonTotal}|毒|を与える。\n{Value2}|神恩|を得る。\n|成長|：さらに{GrowPoisonOnce}の|毒|を与える。\n|初見|：{DebutAmulet}点の|加護|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiPowerSpoiler",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, all enemies lose {Value1} |Firepower|.\n{PlayerName} gains {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、全ての敵は|火力|{Value1}を失う。\n{PlayerName}は|火力|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、全ての敵は{Value1}|火力|を失う。\n{PlayerName}は{Value1}|火力|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFaithSteadfast",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nUntil your next |Natural Turn|, whenever you lose {Value2} life, gain an equal amount of |Faith|.\n|Debut|: Gain {Value1} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、ライフを{Value2}失うごとに同量の|信仰値|を得る。\n|初見|：<sprite=\"Point\" name=\"Power\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、体力を{Value2}失うごとに同量の|信仰値|を得る。\n|初見|：{Value1}<sprite=\"Point\" name=\"Power\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeScarletWeather",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} turn of |Flawless|.\nGain |Weather|. At the start of each turn, randomly change the current |Weather|. This effect doesn't stack.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|天衣無縫|{Value1}を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
+        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|，在每个回合开始时随机切换当前的|天气|。这个效果不会叠加。"
+      },
+      "authorText": {
+        "ja": "{Value1}ターン|天衣無縫|を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
+        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|。\n在每个回合开始时，随机切换当前的|天气|。\n这个效果不会叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiHunt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your next turn, deal {Value1} damage to the enemy with the lowest life.\nIf you used an ultimate skill this turn, the damage is dealt twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵に{Value1}ダメージを与える。\nこのターンにスペルカードを使用していた場合、ダメージを2回与える。",
+        "zh-Hans": "下回合开始时，对生命值最低的敌人造成 {Value1} 点伤害。\n如果本回合你使用过符卡，则造成两次伤害。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵に{Value1}ダメージを与える。\nこのターンに究極技を使用していた場合、ダメージ回数は二倍になる。",
+        "zh-Hans": "下回合开始时，对生命值最低的敌人造成 {Value1} 点伤害。\n如果本回合你使用过符卡，伤害次数翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeKagura",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\">, gain {DisplayBlock} |Block| and deal {DisplayDamage} damage.\nGain <sprite=\"ManaSprite\" name=\"P\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"Point\" name=\"Power\">{Value1}を得て、{DisplayBlock}|ブロック|を得て、{DisplayDamage}ダメージを与える。\n<sprite=\"ManaSprite\" name=\"P\">を得る。",
+        "zh-Hans": "获得 {Value1} 点<sprite=\"Point\" name=\"Power\">，获得 {DisplayBlock} 点|格挡|，并造成 {DisplayDamage} 点伤害。\n获得<sprite=\"ManaSprite\" name=\"P\">。"
+      },
+      "authorText": {
+        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得て、{DisplayBlock}|ブロック|を得り、{DisplayDamage}ダメージを与える。\n<sprite=\"ManaSprite\" name=\"P\">を得る。",
+        "zh-Hans": "获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n获得 {DisplayBlock} 点|格挡|。\n造成 {DisplayDamage} 点伤害。\n获得<sprite=\"ManaSprite\" name=\"P\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindMight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For each <sprite=\"ManaSprite\" name=\"1\"> paid, gain {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"ManaSprite\" name=\"1\">を支払うごとに、|信仰値|{Value1}を得る。",
+        "zh-Hans": "每支付一点<sprite=\"ManaSprite\" name=\"1\">，获得 {Value1} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "<sprite=\"ManaSprite\" name=\"1\">を支払うたび、{Value1}|信仰値|を得る。",
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"1\">：获得 {Value1} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFaithSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "A unique ability of Sanae Kochiya, used to strengthen her Ultimate Skill.\nCurrently some / max 100, carried through the whole run.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "東風谷早苗の独自の能力。スペルカードを強化するために使われる。\n現在／上限100、攻略全体を通して引き継がれる。"
+      },
+      "authorText": {
+        "ja": "東風谷早苗の独自の能力。符卡を強化するために使われる。\n現在／上限100、プレイ全体を通して引き継がれる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFruitMaxHp",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Max Life",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "最大ライフ"
+      },
+      "authorText": {
+        "ja": "最大体力"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFruitGrace",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Life",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフ"
+      },
+      "authorText": {
+        "ja": "体力"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBottledStarWind",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|e:alternate cards| ignore mana, color and owner restrictions.\n{SelfName} cannot find {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|e:候補カード|はマナ総量・色・所有者の制限を無視する。\n{SelfName}は{SelfName}を見つけることができない。",
+        "zh-Hans": "|e:备选牌|无视法力、颜色和所有者限制。\n{SelfName}无法找到{SelfName}。"
+      },
+      "authorText": {
+        "ja": "|e:代替カード|はマナ・色・所有者による制限を無視する。\n{SelfName}は{SelfName}を見つけることができない。",
+        "zh-Hans": "|e:备选牌|无视费用、颜色和所有者限制。\n{SelfName}无法找到{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeNuclearSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, gain <sprite=\"ManaSprite\" name=\"C\"> and add {Level} Tool to the hand. These Tool can be used once and have |Ethereal|, |Exile| and |Echo|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "あなたのターン開始時、<sprite=\"ManaSprite\" name=\"C\">を得て、道具カードを{Level}枚手札に加える。これらの道具カードは1回しか使用できず、|虚無|、|廃棄|、|反復|を持つ。",
+        "zh-Hans": "你的回合开始时，获得<sprite=\"ManaSprite\" name=\"C\">，并将 {Level} 张道具牌加入手中。这些道具牌使用次数为一，具有|虚无|、|放逐|、|回响|。"
+      },
+      "authorText": {
+        "ja": "あなたのターン開始時、<sprite=\"ManaSprite\" name=\"C\">を得て、手札に{Level}枚の|消耗品X|を加える。これらの|消耗品X|は1回のみ使用でき、|虚無|・|廃棄|・|反復|を持つ。",
+        "zh-Hans": "你的回合开始时，获得<sprite=\"ManaSprite\" name=\"C\">。\n将 {Level} 张工具牌加入手中。\n这些工具牌使用次数为一，具有|虚无|、|放逐|、|回响|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeCableCar",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|e:One-time cards| are cards that are removed from your deck once played (such as Devour History). Using them this way only |Exile|s them; they do not return to your hand next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|e:1回限りのカード|とは、プレイするとデッキから取り除かれるカード（「歴史喰い」など）のこと。これらをこの方法で使うと|廃棄|するだけで、次のターン開始時に手札には戻らない。"
+      },
+      "authorText": {
+        "ja": "|e:1回限りのカード|とは、プレイするとデッキから取り除かれるカード（「歴史を喰らう」など）のこと。これらをこの方法で使うと|廃棄|するだけで、次のターンに手札には戻らない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindVirtue",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Convert up to {Value1} |Faith| into |Divine Favor|.\nAdd a |Might of the Wind God| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|信仰値|を最大{Value1}まで|神恩|に変換する。\n|風神の神威|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "最大{Value1}|信仰値|を|神恩|に変換する。\n|風神の神威|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeForgottenRitual",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {LifeLoss} life.\nAdd {Value1} |p:completely random| {Value2}-cost cards to the hand; they have |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{LifeLoss}失う。\n|p:完全ランダム|なコスト{Value2}のカードを{Value1}枚手札に加える。それらは|廃棄|と|虚無|を持つ。"
+      },
+      "authorText": {
+        "ja": "ライフを{LifeLoss}失う。\nランダムな|p:完全ランダム|な{Value2}コストのカードを{Value1}枚手札に加える。それらは|廃棄|と|虚無|を持つ。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "SanaeMod",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelJa.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMod",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Sanae Kochiya",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "東風谷早苗"
+      },
+      "authorText": {
+        "zh-Hant": "东风谷早苗"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFaithSteadfast",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nUntil your next |Natural Turn|, whenever you lose {Value2} life, gain an equal amount of |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、ライフを{Value2}失うごとに同量の|信仰値|を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、体力を{Value2}失うごとに同量の|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SanaeMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeShiningG",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wind Priestess's Purification Rod",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "風祝の御幣"
+      },
+      "authorText": {
+        "ja": "風祝の御币"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFullPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and gain {ManaTotal}.\n|Growth|: Gain {GrowManaOnce} more.\nLose {Value1} <sprite=\"Point\" name=\"Power\">. If <sprite=\"Point\" name=\"Power\"> reaches zero when lost, |Exile| this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、{ManaTotal}を得る。\n|成長|：追加で{GrowManaOnce}を得る。\n<sprite=\"Point\" name=\"Power\">{Value1}を失う。失った際に<sprite=\"Point\" name=\"Power\">が零になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "造成 {Damage} 点伤害，获得{ManaTotal}。\n|成长|：额外获得{GrowManaOnce}。\n失去 {Value1} 点<sprite=\"Point\" name=\"Power\">。如果<sprite=\"Point\" name=\"Power\">在失去时归零，将本牌|放逐|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与え、{ManaTotal}を得る。\n|成長|：追加で{GrowManaOnce}を得る。\n{Value1}<sprite=\"Point\" name=\"Power\">を失う。失った際に<sprite=\"Point\" name=\"Power\">が零になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {ManaTotal}。\n|成长|：额外获得 {GrowManaOnce}。\n失去 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n在失去<sprite=\"Point\" name=\"Power\">时如果<sprite=\"Point\" name=\"Power\">归零，将本牌|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTrialOfKami",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Quest|:\nWhile this card is in your hand, consume {GraceTotal} |Divine Favor|. ({GraceProgress}/{GraceTotal})\nWhile this card is in your hand, using a spell card consumes {PowerTotal} <sprite=\"Point\" name=\"Power\">. ({PowerProgress}/{PowerTotal})\nWhile this card is in your hand, deal {DamageTotal} unblocked damage. ({DamageProgress}/{DamageTotal})\nWhen all three |Quest|s are complete, remove {SelfName}. Gain your other Shining exhibit.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|任务|：\n当本牌在你手中时，消耗 {GraceTotal} 点|神恩|。（{GraceProgress}/{GraceTotal}）\n当本牌在你手中时，使用符卡消耗 {PowerTotal} 点<sprite=\"Point\" name=\"Power\">。（{PowerProgress}/{PowerTotal}）\n当本牌在你手中时，造成 {DamageTotal} 点未被格挡的伤害。（{DamageProgress}/{DamageTotal}）\n三项|任务|完成后，将 {SelfName} 移除。获得你的另一个光耀展品。"
+      },
+      "authorText": {
+        "zh-Hans": "|任务|：\n当本牌在你手中时，消耗 {GraceTotal} 点|神恩|。（{GraceProgress}/{GraceTotal}）\n当本牌在你手中时，使用符卡消耗 {PowerTotal} 点<sprite=\"Point\" name=\"Power\">。（{PowerProgress}/{PowerTotal}）\n当本牌在你手中时，造成 {DamageTotal} 点未被阻挡的伤害。（{DamageProgress}/{DamageTotal}）\n三项|任务|完成后，将 {SelfName} 移除。获得你的另一个光耀展品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeColdHurricaneSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you use an Ultimate Skill or shuffle, deal damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカードを使用するかシャッフルするたび、敵全体にダメージを与える。"
+      },
+      "authorText": {
+        "ja": "符卡を使用するかシャッフルするたび、全ての敵にダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaePureRiceWine",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} Temporary Firepower and {Value1} Temporary Spirit.\n|d:Debut: Add a Tipsy to the hand.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "臨時火力{Value1}と臨時霊力{Value1}を得る。\n|d:初見：ちょい飲みを1枚手札に加える。|"
+      },
+      "authorText": {
+        "ja": "{Value1}|臨時火力|と{Value1}|臨時霊力|を得る。\n|d:初見：ちょい飲みを1枚手札に加える。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFestivalWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName}'s Ultimate Skill can be used multiple times in a single turn.\nGain {Value1} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のスペルカードは1ターンに複数回使用できる。\n<sprite=\"Point\" name=\"Power\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}の符卡は1ターンに複数回使用できる。\n{Value1}<sprite=\"Point\" name=\"Power\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeUnbrokenBarrage",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies {Value1} time{Value1:plural one='' other='s'} and gain |Block| equal to the damage dealt that was not blocked.\n|Debut|: Gain {Value2} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを{Value1}回与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|初見|：|信仰値|{Value2}を得る。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次，获得等同于未被格挡伤害量的|格挡|。\n|初见|：获得 {Value2} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを{Value1}回与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|初見|：{Value2}|信仰値|を得る。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。\n每造成未被阻挡的伤害，获得等量的|格挡|。\n|初见|：获得 {Value2} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeCableCarSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, add {StoredCards} to your hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "下回合开始时，将 {StoredCards} 加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "下回合开始时，将 {StoredCards} 加入你的手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeResolveToProtect",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life and gain {Value2} |Divine Favor|.\nAdd a |p:completely random| Attack card and Defense card to the hand; their cost is |Temporary Cost Change| to {Mana} and they have |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失い、{Value2}|神恩|を得る。\n|p:完全ランダム|な攻撃カードと防御カードを1枚ずつ手札に加える。それらは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "zh-Hans": "失去 {Value1} 点生命，获得 {Value2} 点|神恩|。\n将|p:完全随机|的攻击牌和防御牌各一张加入手中，它们|暂塑|为 {Mana}，具有|放逐|、|虚无|。"
+      },
+      "authorText": {
+        "ja": "{Value1}ライフを失い、{Value2}|神恩|を得る。\nランダムな|p:完全ランダム|な攻撃カードと防御カードを手札に加える。そのコストは{Mana}になり（|臨時コスト|）、|廃棄|と|虚無|を持つ。",
+        "zh-Hans": "失去 {Value1} 点生命。\n获得 {Value2} 点|神恩|。\n将一张|p:完全随机|攻击牌和防御牌加入手中，其|暂塑|为 {Mana}，具有|放逐|、|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindMasterSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, gain an equal amount of Faith and Barrier.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、同量の信仰値とバリアを得る。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、同量の|信仰値|と|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFlowerWindPriestSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, if you have unspent mana, add a Rainbow to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、未使用のマナがあれば幻虹を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、未使用のマナがあれば|幻虹|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeUnbrokenBarrage",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies and gain |Block| equal to the damage dealt that was not blocked.\n|d:Debut: Gain {Value2} Faith.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|d:初見：信仰値{Value2}を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，获得等同于未被格挡伤害量的|格挡|。\n|d:初见：获得 {Value2} 点信仰值。|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|d:初見：{Value2}点の信仰値を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每造成未被阻挡的伤害，获得等量的|格挡|。\n|d:初见：获得 {Value2} 点信仰值。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBathing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Divine Favor| and {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|神恩|{Value1}と|信仰値|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}|神恩|と{Value1}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindMaster",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Spend up to {Value1} <sprite=\"Point\" name=\"Power\">.\nAt the start of next turn, gain an equal amount of |Faith| and |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"Point\" name=\"Power\">を最大{Value1}消費する。\n次のターン開始時、同量の|信仰値|と|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "最大{Value1}<sprite=\"Point\" name=\"Power\">を消費する。\n次のターン開始時、同量の|信仰値|と|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindRiseSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Repeat {Count} times whenever you use an Ultimate Skill, and {Level} times at the start of your turn, adding a |p:completely random| rare |Ability| card to your hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカード使用時に{Count}回、ターン開始時に{Level}回、|p:完全ランダム|なレア|能力|カードを手札に加える。"
+      },
+      "authorText": {
+        "ja": "符卡使用時に{Count}回、ターン開始時に{Level}回、|p:完全ランダム|なレア|能力|カードを手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeDeadCalm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Double your current |Divine Favor|.\nGain {Value1} |Faith|.\nEnd {PlayerName}'s turn, and take an extra turn.\n|Time Limit|{Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "あなたの現在の|神恩|を二倍にする。\n|信仰値|{Value1}を得る。\n{PlayerName}のターンを終了し、追加のターンを得る。\n|時間制限|{Mana}。"
+      },
+      "authorText": {
+        "ja": "あなたの現在の|神恩|を二倍にする。\n{Value1}|信仰値|を得る。\n{PlayerName}のターンを終了し、追加のターンを得る。\n|時間制限|{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RainbowChime",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} can also affect card effects that resolve at the start of your next turn (such as Superspeed Flier). Multiple copies of {SelfName} do not stack.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}は、次のターン開始時に解決するカード効果（「超高速飛行体」など）にも影響する。複数の{SelfName}をプレイしても重複しない。",
+        "zh-Hans": "{SelfName}可以影响下回合开始生效的卡牌效果（如超高速飞行物体）。打出多张{SelfName}不叠加。"
+      },
+      "authorText": {
+        "ja": "{SelfName}は、次のターン開始時に解決するカード効果（「超速飛行物体」など）にも影響する。複数の{SelfName}をプレイしても重複しない。",
+        "zh-Hans": "{SelfName} 可以影响下回合开始生效的卡牌效果（如超高速飞行物体）。打出多张{SelfName} 不叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeScarletWeather",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Weather is a passive buff. It switches at the start of the turn and grants a buff at the end of the turn.\nClear: At the end of your turn, gain 1 turn of |Optical Camouflage|.\nDrizzle: At the end of your turn, gain 7 |Block| and 7 |Barrier|.\nCloudy: Your Ultimate Skill cost is reduced to 25 <sprite=\"Point\" name=\"Power\">.\nSnow: At the end of your turn, randomly apply 4 |Vulnerable| or |Weak| to enemies.\nAurora: At the end of your turn, gain a |Rainbow+|.\nCalm: At the end of your turn, restore 5 life and gain 1 |Firepower| and 1 |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "天気は受動的なバフ。ターン開始時に切り替わり、ターン終了時にバフを得る。\n快晴：ターン終了時、|光学迷彩|1を得る。\n霧雨：ターン終了時、7|ブロック|と7|バリア|を得る。\n曇天：あなたのスペルカードのコストが25<sprite=\"Point\" name=\"Power\">に減少する。\n雪：ターン終了時、敵に|弱体|または|脱力|をランダムに4与える。\n極光：ターン終了時、|幻虹+|を1枚得る。\n凪：ターン終了時、ライフを5回復し、|火力|1と|霊力|1を得る。",
+        "zh-Hans": "天气是一种被动增益效果。回合开始时切换，回合结束时获得增益。\n快晴：回合结束时，获得 1 回合|光学迷彩|。\n霧雨：回合结束时，获得 7 点|格挡|和 7 点|护盾|。\n曇天：你的符卡消耗降低至 25 点<sprite=\"Point\" name=\"Power\">。\n雪：回合结束时，随机对敌人施加 4 回合|易伤|或|虚弱|。\n極光：回合结束时，获得一张|幻虹+|。\n凪：回合结束时，恢复 5 点生命，获得 1 点|火力|和 1 点|灵力|。"
+      },
+      "authorText": {
+        "ja": "天気は受動的なバフ。ターン開始時に切り替わり、ターン終了時にバフを得る。\n快晴：ターン終了時、1ターン|光学迷彩|を得る。\n霧雨：ターン終了時、7|ブロック|と7|バリア|を得る。\n曇天：あなたの符卡コストが25<sprite=\"Point\" name=\"Power\">に減少する。\n雪：ターン終了時、敵に4回|弱体|または|脱力|をランダムに与える。\n極光：ターン終了時、|幻虹+|を1枚得る。\n凪：ターン終了時、5ライフを回復し、1|火力|、1|霊力|を得る。",
+        "zh-Hans": "天气是一种被动增益效果。回合开始时切换，回合结束时获得增益。\n快晴：回合结束时，获得 1 回合|光学迷彩|。\n霧雨：回合结束时，获得 7 点|格挡|和 7 点|护盾|。\n曇天：你的符卡消耗降低至 25 点<sprite=\"Point\" name=\"Power\">。\n雪：回合结束时，随机对敌人施加 4 次|易伤|或|虚弱|。\n極光：回合结束时，获得一张|幻虹+|。\n凪：回合结束时，恢复 5 点生命，获得 1 点|火力|和 1 点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSerpent",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Poison|.\n|Debut|: Gain {Value2} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|毒|{Value1}を与える。\n|初見|：|信仰値|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{Value1}|毒|を与える。\n|初見|：{Value2}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeDivinePulse",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and gain {Shield} |Barrier|, {Value2} time{Value2:plural one='' other='s'}.\nGain {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、{Shield}|バリア|を{Value2}回得る。\n|信仰値|{Value1}を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Shield} 点|护盾|，重复 {Value2} 次。\n获得 {Value1} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与え、{Shield}|バリア|を{Value2}回得る。\n{Value1}|信仰値|を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Shield} 点|护盾|。\n重复 {Value2} 次。\n获得 {Value1} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoonLanding",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {PickCount} of {Value1} random non-Rare |Tool| cards to add to the hand.\nAdd a |Lunar Capital Encounter| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "レア以外のランダムな|道具|カード{Value1}枚から{PickCount}枚を選び、手札に加える。\n|月の都との邂逅|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "ランダムな非レア|消耗品X|から{Value1}枚選び、その中から{PickCount}枚を手札に加える。\n|月の都との邂逅|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiHuntUpgradedSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, deal {Count} damage to the enemy with the lowest life, {Level} time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵に{Count}ダメージを{Level}回与える。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵に{Count}ダメージを{Level}回与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeGreenSnake",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "The |Poison| applied by the Snake Venom equals the |Poison| this card removes.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "蛇毒によって与えられる|毒|は、このカードが取り除いた|毒|の量に等しい。",
+        "zh-Hans": "这张牌移除多少层|中毒|，加入手中的蛇毒就施加多少层|中毒|。"
+      },
+      "authorText": {
+        "ja": "|蛇毒|によって与えられる|毒|は、このカードが取り除いた|毒|の量に等しい。",
+        "zh-Hans": "这张牌移除多少层|中毒|，加入手中的|蛇毒|就施加多少层|中毒|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFlowerWindPriestUpgradedSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, if you have unspent mana, add a Rainbow+ to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、未使用のマナがあれば幻虹+を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、未使用のマナがあれば|幻虹|+を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeGuestStarSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever this card defeats an enemy, gain <sprite=\"ManaSprite\" name=\"P\"> and 1 |Firepower|.\nAt the start of next turn, deal damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードが敵を倒すたび、<sprite=\"ManaSprite\" name=\"P\">と1|火力|を得る。\n次のターン開始時、敵全体にダメージを与える。"
+      },
+      "authorText": {
+        "ja": "このカードが敵を倒すたび、<sprite=\"ManaSprite\" name=\"P\">と1|火力|を得る。\n次のターン開始時、全ての敵にダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeLakeFrog",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\">.\nGain {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"Point\" name=\"Power\">{Value1}を得る。\n|信仰値|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{Value1}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFestivalWindSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, you can use your Ultimate Skill extra times.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、スペルカードを追加で使用できる。"
+      },
+      "authorText": {
+        "ja": "このターン中、符卡を追加で使用できる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeVenom",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Poison|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|毒|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "{Value1}|毒|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindCallSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, deal {Level} damage to the enemy character with the lowest life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵キャラクターに{Level}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵キャラクターに{Level}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeDeadCalm",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Double your current |Divine Favor|.\nGain {Value1} |Faith|.\nEnd {PlayerName}'s turn, and take an extra turn.\n|d:Time Limit {Mana}.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "あなたの現在の|神恩|を二倍にする。\n|信仰値|{Value1}を得る。\n{PlayerName}のターンを終了し、追加のターンを得る。\n|d:時間制限{Mana}。|",
+        "zh-Hans": "将当前|神恩|翻倍。\n获得 {Value1} 点|信仰值|。\n结束{PlayerName}的回合，进行一个额外的回合。\n|d:时间有限{Mana}。|"
+      },
+      "authorText": {
+        "ja": "あなたの現在の|神恩|を二倍にする。\n{Value1}|信仰値|を得る。\n{PlayerName}のターンを終了し、追加のターンを得る。\n|d:時間制限{Mana}。|",
+        "zh-Hans": "将当前|神恩|翻倍。\n获得 {Value1} 点|信仰值|。\n结束{PlayerName}的回合，进行一个额外的回合。\n|d:时间有限 {Mana}。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeGaze",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you use your Ultimate Skill and at the end of your turn, apply {Value1} |Poison| to all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカードを使用するたび、およびターン終了時、全ての敵に|毒|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "符卡を使用するたび、およびターン終了時、全ての敵に{Value1}|毒|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindLake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The maximum hand size becomes {Value1}.\nGain {Value2} |Faith|.\nDraw {DrawPerTurn} more {DrawPerTurn:plural one='card' other='cards'} during the draw step.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札の上限が{Value1}枚になる。\n|信仰値|{Value2}を得る。\nドローフェイズの時、カードを{DrawPerTurn}枚多く引く。"
+      },
+      "authorText": {
+        "ja": "手札の上限が{Value1}枚になる。\n{Value2}|信仰値|を得る。\nドローフェイズの時、カードを{DrawPerTurn}枚多く引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindCall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to the enemy character with the lowest life; at the start of next turn, repeat this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフが最も低い敵キャラクターに{Damage}ダメージを与える。次のターン開始時、この効果を繰り返す。",
+        "zh-Hans": "对生命值最低的敌方角色造成 {Damage} 点伤害；下回合开始时，重复该效果。"
+      },
+      "authorText": {
+        "ja": "体力が最も低い敵キャラクターに{Damage}ダメージを与える。次のターン開始時、この効果を繰り返す。",
+        "zh-Hans": "对生命值最低的敌方角色造成 {Damage} 点伤害。\n下回合开始时，重复该效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeUnbrokenBarrage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies and gain |Block| equal to the damage dealt that was not blocked.\n|Debut|: Gain {Value2} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|初見|：|信仰値|{Value2}を得る。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，获得等同于未被格挡伤害量的|格挡|。\n|初见|：获得 {Value2} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを与え、防がれなかったダメージ1点につき同量の|ブロック|を得る。\n|初見|：{Value2}|信仰値|を得る。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每造成未被阻挡的伤害，获得等量的|格挡|。\n|初见|：获得 {Value2} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaePureRiceWine",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower| and {Value1} |Temporary Spirit|.\n|Debut|: Add a |Tipsy| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|臨時火力|{Value1}と|臨時霊力|{Value1}を得る。\n|初見|：|ちょい飲み|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Value1}|臨時火力|と{Value1}|臨時霊力|を得る。\n|初見|：|ちょい飲み|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBusinessCharm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {AddTotal} |Vitality| or |Radiance| to the hand.\n|Growth|: Add {GrowAddOnce} more.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|活力|または|光明|を{AddTotal}枚手札に加える。\n|成長|：さらに{GrowAddOnce}枚加える。"
+      },
+      "authorText": {
+        "ja": "|活力|または|光明|を {AddTotal} 枚手札に加える。\n|成長|：さらに {GrowAddOnce} 枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindHymn",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nGain {Block} |Block|.\nGain {Value1} Divine Favor.\n|d:Debut: Gain {Value2} Faith.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n神恩{Value1}を得る。\n|d:初見：信仰値{Value2}を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n获得 {Value1} 点神恩。\n|d:初见：获得 {Value2} 点信仰值。|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n{Value1}|神恩|を得る。\n|d:初見：{Value2}点の信仰値を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n获得 {Value1} 点|神恩|。\n|d:初见：获得 {Value2} 点信仰值。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "BugBusyDay",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Momoyo may not play as well as you do, but she'll still try her best to play every card well.\nDuring this extra turn, hand your cards over to Momoyo and enjoy the show!\nMomoyo's extra turn resolves before Imperishable Night Return.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "百百世的操作水平可能不如自机，但是她依然会尽量把每一张牌都打好。\n在这个额外回合，将你的手牌交给百百世，看好她的表演吧！\n百百世的额外回合先于「永夜返」。"
+      },
+      "authorText": {
+        "zh-Hans": "百百世的操作水平可能不如自机，但是她依然会尽量把每一张牌都打好。\n在这个额外回合，将你的手牌交给百百世，看好她的表演吧！\n百百世的额外回合先于永夜返。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SanaeMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMicroscope",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When acquired, randomly upgrade 5 |Basic| cards in the deck.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "取得時、デッキの|基本|カード5枚をランダムにアップグレードする。",
+        "zh-Hans": "获取时，随机升级 5 张牌库中的|基础|牌。"
+      },
+      "authorText": {
+        "ja": "獲得時、デッキの|基本|カード5枚をランダムにアップグレードする。",
+        "zh-Hans": "获得时，随机升级 5 张牌库中的基础牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeGreenSnake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove the target's |Poison|, then deal damage equal to the amount removed ({DisplayDamage}).\nAdd a Snake Venom to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象の現在の|毒|を取り除き、取り除いた量に等しいダメージ（{DisplayDamage}）を与える。\n蛇毒を1枚手札に加える。",
+        "zh-Hans": "移除目标当前的|中毒|，然后造成等同于移除层数的伤害 ({DisplayDamage})。\n将一张蛇毒加入手中。"
+      },
+      "authorText": {
+        "ja": "対象の現在の|毒|を取り除き、取り除いた量に等しいダメージ（{DisplayDamage}）を与える。\n|蛇毒|を1枚手札に加える。",
+        "zh-Hans": "移除目标当前的|中毒|。\n造成等同于其中毒层数的伤害 ({DisplayDamage})。\n将一张|蛇毒|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFaithSteadfast",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nUntil your next |Natural Turn|, whenever you lose {Value2} life, gain an equal amount of |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、ライフを{Value2}失うごとに同量の|信仰値|を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n次の|通常ターン|まで、体力を{Value2}失うごとに同量の|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeCalmMind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and draw {DrawCount:plural one='% card' other='% cards'}.\n|Debut|: Gain {Value1} <sprite=\"Point\" name=\"Power\"> and {Value2} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得て、カードを{DrawCount}枚引く。\n|初見|：<sprite=\"Point\" name=\"Power\">{Value1}と|信仰値|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得て、カードを{DrawCount}枚引く。\n|初見|：{Value1}<sprite=\"Point\" name=\"Power\">と{Value2}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSuwaDance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} <sprite=\"Point\" name=\"Power\"> and restore {Value2} life.\nIf you have less than {Value1} <sprite=\"Point\" name=\"Power\">, gain {Value1} <sprite=\"Point\" name=\"Power\"> instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"Point\" name=\"Power\">{Value1}を失い、ライフを{Value2}回復する。\n<sprite=\"Point\" name=\"Power\">が{Value1}未満の場合、代わりに<sprite=\"Point\" name=\"Power\">{Value1}を得る。",
+        "zh-Hans": "失去 {Value1} 点<sprite=\"Point\" name=\"Power\">，恢复 {Value2} 点生命。\n如果<sprite=\"Point\" name=\"Power\">不足 {Value1} 点，则改为获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を失い、{Value2}ライフを回復する。\n<sprite=\"Point\" name=\"Power\">が{Value1}未満の場合、代わりに{Value1}<sprite=\"Point\" name=\"Power\">を得る。",
+        "zh-Hans": "失去 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n恢复 {Value2} 点生命值。\n如果<sprite=\"Point\" name=\"Power\">不足 {Value1} 点，则获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMiracleTrick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nAdd {Value2} |p:completely random| Attack card{Value2:plural one='' other='s'} with a total cost of {Value1} or less to your hand; its cost is |Temporary Cost Change| to {Mana} and it has |Exile| and |Ethereal|.\nAfter {PlayerName} uses {Value2} Skill or Ability card{Value2:plural one='' other='s'}, return this card from the discard pile to your hand.\n|Overdraft| {Value3}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n合計コストが{Value1}以下の|p:完全ランダム|な攻撃カードを{Value2}枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\n{PlayerName}がスキルまたは能力カードを{Value2}枚使用した後、このカードを捨て札から手札に戻す。\n|オーバードラフト|{Value3}",
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n将 {Value2} 张费用总和不超过 {Value1} 的|p:完全随机|攻击牌加入手中，它|暂塑|为{Mana}，具有|放逐|、|虚无|。\n在{PlayerName}使用 {Value2} 张技能牌或能力牌后，将本牌从弃牌堆移回手中。\n|透支| {Value3}"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n合計コストが{Value1}以下の|p:完全ランダム|な攻撃カードを{Value2}枚手札に加える。そのコストは{Mana}になり（|臨時コスト|）、|廃棄|と|虚無|を持つ。\n{PlayerName}がスキルまたは能力カードを{Value2}枚使用した後、このカードを捨て札から手札に戻す。\n|オーバードラフト|{Value3}",
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n将 {Value2} 张卡牌费用总数不高于{CostLimitZh}的|p:完全随机|攻击牌加入手中，它|暂塑|为 {Mana}，具有|放逐|、|虚无|。\n在{PlayerName}使用 {Value2} 张技能牌或能力牌后，将本牌从弃牌堆移回手中。\n|透支| {Value3}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSummonGodLaterSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn after next, gain |Firepower| and |Spirit|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "两回合后的回合开始时，获得若干点|火力|和|灵力|。"
+      },
+      "authorText": {
+        "zh-Hans": "两回合后的回合开始时，获得若干点火力和灵力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SanaeMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeSign",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {DisplayShield} |Barrier|.\nConsume up to {FaithCostCap} |Faith|, then deal 5+X damage (X is the |Faith| consumed). ({Damage})\nThis Sign's Barrier and damage all scale with |Firepower| and |Spirit|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{DisplayShield}|バリア|を得る。\n最大{FaithCostCap}|信仰値|を消費し、5+Xダメージ（Xは消費した|信仰値|）を与える。（{Damage}）\nこのスペルカードのバリアとダメージは全て|火力|と|霊力|の加算を受ける。\n|精密|"
+      },
+      "authorText": {
+        "ja": "{DisplayShield}|バリア|を得る。\n最大{FaithCostCap}|信仰値|を消費し、5+Xダメージ（Xは消費した|信仰値|）を与える。（{Damage}）\nこの符卡のバリアとダメージは全て|火力|と|霊力|の加算を受ける。\n|精密|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeMikoCombo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 card from {Value1} |e:Reimu Hakurei| cards and add it to the hand; its cost is |Temporary Cost Change| to {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚の|e:博麗霊夢|のカードから1枚選んで手札に加える。それは|臨時コスト|{Mana}となる。",
+        "zh-Hans": "从 {Value1} 张|e:博丽灵梦|的卡牌中选择一张加入手中，它|暂塑|为{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Value1}枚の|e:博麗霊夢|のカードから1枚選んで手札に加える。そのコストは{Mana}になる（|臨時コスト|）。",
+        "zh-Hans": "从 {Value1} 张|e:博丽灵梦|的卡牌中选择一张加入手中，它|暂塑|为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFlowerWindPriestSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the turn, if you have unspent mana, gain a Rainbow.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、未使用のマナがあれば幻虹を得る。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、未使用のマナがあれば|幻虹|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SuspiciousSpore",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Poison| to an enemy.\nShuffle a |Suspicious Magic Spore| into your discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵1体に|毒|{Value1}を与える。\n|怪しい魔法の胞子|を1枚捨て札に混ぜる。"
+      },
+      "authorText": {
+        "ja": "敵1体に{Value1}|毒|を与える。\n|怪しい魔法の胞子|を1枚捨て札に混ぜる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ImperishableNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIf {SelfName} is in your Exile zone, shuffle {Value2} {SelfName} into the discard pile whenever you shuffle.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n廃棄場に{SelfName}がある場合、シャッフルするたび{Value2}枚の{SelfName}を捨て札に混ぜる。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果你的放逐区内有{SelfName}，每次洗牌时，将 {Value2} 张{SelfName}洗入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|廃棄|ゾーンに{SelfName}がある場合、シャッフルするたび{Value2}枚の{SelfName}を捨て札に混ぜる。",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果你的放逐区内有 {SelfName}，每次洗牌时，将 {Value2} 张 {SelfName} 洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFlyingSnakeCharm",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {PoisonTotal} |Poison| to an enemy.\nGain {Value2} |Divine Favor|.\n|Growth|: Apply {GrowPoisonOnce} more |Poison|.\n|d:Debut: Gain {DebutAmulet} Amulet.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵一体に{PoisonTotal}|毒|を与える。\n{Value2}|神恩|を得る。\n|成長|：|毒|をさらに{GrowPoisonOnce}与える。\n|d:初見：{DebutAmulet}点の加護を得る。|"
+      },
+      "authorText": {
+        "ja": "敵一体に{PoisonTotal}|毒|を与える。\n{Value2}|神恩|を得る。\n|成長|：さらに{GrowPoisonOnce}の|毒|を与える。\n|d:初見：{DebutAmulet}点の加護を得る。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SpiritGather",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|霊力|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}|霊力|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeScarletWeather",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} turn of |Flawless|.\nGain |Weather|. At the start of each turn, randomly change the current |Weather|. This effect doesn't stack.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|天衣無縫|{Value1}を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
+        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|，在每个回合开始时随机切换当前的|天气|。这个效果不会叠加。"
+      },
+      "authorText": {
+        "ja": "{Value1}ターン|天衣無縫|を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
+        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|。\n在每个回合开始时，随机切换当前的|天气|。\n这个效果不会叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SanaeMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeShiningW",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Provide base mana {BaseMana}. |e:Sanae Kochiya|'s exclusive cards are added to the card pool.\nAt the end of each battle, gain {Value1} <sprite=\"Point\" name=\"Power\"> and gain {Value3} |Faith|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加える。|e:東風谷早苗|の専属カードがカードプールに加わる。\n各戦闘終了時、{Value1}<sprite=\"Point\" name=\"Power\">を得て、|信仰値|{Value3}を得る。",
+        "zh-Hans": "提供基础法力{BaseMana}。|e:东风谷早苗|的专属卡牌会加入牌池。\n每场战斗结束时，获得 {Value1} 点<sprite=\"Point\" name=\"Power\">，获得 {Value3} 点|信仰值|。"
+      },
+      "authorText": {
+        "ja": "基本マナ{BaseMana}を提供する。|e:東風谷早苗|の専属カードがカードプールに加わる。\n各戦闘終了時、{Value1}<sprite=\"Point\" name=\"Power\">を得て、{Value3}|信仰値|を得る。",
+        "zh-Hans": "提供基础法力 {BaseMana}，|e:东风谷早苗|的专属卡牌会加入牌池。\n每场战斗结束时，获得 {Value1} 点<sprite=\"Point\" name=\"Power\">，获得 {Value3} 点|信仰值|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Watershed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If your HP is higher than half of your max HP, gain {Value1} |Firepower|.\nOtherwise, gain {Value1} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフが最大ライフの半分より高い場合、{Value1}|火力|を得る。\nそうでない場合、{Value1}|霊力|を得る。",
+        "zh-Hans": "若你的生命值高于最大生命值的一半，获得 {Value1} 点|火力|；\n否则获得 {Value1} 点|灵力|。"
+      },
+      "authorText": {
+        "ja": "あなたの体力が最大体力の半分より高い場合、{Value1}|火力|を得る。\nそうでない場合、{Value1}|霊力|を得る。",
+        "zh-Hans": "若你的生命值高于上限的一半，获得 {Value1} 点|火力|；\n否则获得 {Value1} 点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTakerukasa",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA} chooses 1 card from {Value2} random |Tool| cards and adds it to the hand; it can be used once.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendA}はランダムな|道具|カード{Value2}枚から1枚選んで手札に加える。それは1回しか使用できない。"
+      },
+      "authorText": {
+        "ja": "{FriendA}はランダムな道具カード{Value2}枚から1枚選んで手札に加える。それは1回のみ使用できる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeCalmMind",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and draw {DrawCount:plural one='% card' other='% cards'}.\n|d:Debut: Gain {Value1} <sprite=\"Point\" name=\"Power\"> and {Value2} Faith.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得て、カードを{DrawCount}枚引く。\n|d:初見：<sprite=\"Point\" name=\"Power\">{Value1}と信仰値{Value2}を得る。|"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得て、カードを{DrawCount}枚引く。\n|d:初見：{Value1}点の<sprite=\"Point\" name=\"Power\">と{Value2}点の信仰値を得る。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindHymn",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nGain {Block} |Block|.\nGain {Value1} Divine Favor.\n|d:Debut: Gain {Value2} Faith.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n神恩{Value1}を得る。\n|d:初見：信仰値{Value2}を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n获得 {Value1} 点神恩。\n|d:初见：获得 {Value2} 点信仰值。|"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n{Value1}|神恩|を得る。\n|d:初見：{Value2}点の信仰値を得る。|",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n获得 {Value1} 点|神恩|。\n|d:初见：获得 {Value2} 点信仰值。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "RaucousParty",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Fill your hand with |p:completely random| |Teammates|. They enter the hand summoned, with {Value1} |Unity|.\nThey are exiled at the end of the turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|p:完全ランダム|な|パートナー|で手札を埋める。それらは召喚された状態で手札に入り、{Value1}|支援度|を持ち、ターン終了時に廃棄される。",
+        "zh-Hans": "用|p:完全随机|的|同伴|牌填满你的手牌，它们处于已召唤的状态。\n它们的|支援度|为 {Value1}，且会在回合结束时放逐。"
+      },
+      "authorText": {
+        "ja": "|p:完全ランダム|な|パートナー|で手札を埋める。それらは召喚された状態で手札に入り、{Value1}|支援度|を持ち、ターン終了時に|廃棄|される。",
+        "zh-Hans": "用|p:完全随机|的|同伴|牌填满你的手牌，它们处于已召唤的状态。\n它们的|支援度|为 {Value1}，且会在回合结束时|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiHuntSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, deal {Count} damage to the enemy with the lowest life, {Level} time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵に{Count}ダメージを{Level}回与える。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵に{Count}ダメージを{Level}回与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTakerukasa",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} randomly gains {UpgradedToolGainCount} |Tool| cards.\nAdditionally gains {RareToolGainCount:plural one='% random rare |Tool| card' other='% random rare |Tool| cards'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}はランダムな|道具|カードを{UpgradedToolGainCount}枚得る。\nさらに、ランダムなレア道具カードを{RareToolGainCount}枚得る。",
+        "zh-Hans": "{FriendU} 随机获得 {UpgradedToolGainCount} 张|道具牌|。\n额外获得 {RareToolGainCount} 张随机稀有道具牌。"
+      },
+      "authorText": {
+        "ja": "{FriendU}は|消耗品X|をランダムに{UpgradedToolGainCount}枚得る。\nさらに、ランダムなレア|道具カード|を{RareToolGainCount}枚得る。",
+        "zh-Hans": "{FriendU} 随机获得 {UpgradedToolGainCount} 张|道具牌|。\n额外获得 {RareToolGainCount} 张随机稀有|道具牌|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSkyWaterMiracle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nDraw cards until the hand is full.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n手札上限に達するまでカードを引く。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n手札が上限に達するまでカードを引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYamataSerpent",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {PoisonTotal} |Poison|.\nThe amount applied scales with |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|毒|{PoisonTotal}を与える。\n与える量は|霊力|によって増加する。"
+      },
+      "authorText": {
+        "ja": "{PoisonTotal}|毒|を与える。\n与える量は|霊力|によって増加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeVenom",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Poison|, apply {Value2} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|毒|{Value1}と|脱力|{Value2}を与える。",
+        "zh-Hans": "施加 {Value1} 层|中毒|，并施加 {Value2} 回合|虚弱|。"
+      },
+      "authorText": {
+        "ja": "{Value1}|毒|を与え、{Value2}|脱力|を与える。",
+        "zh-Hans": "施加 {Value1} 层|中毒|。\n施加 {Value2} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeRiceBath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all negative status effects from {PlayerName}.\nRestore {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の全てのデバフを取り除く。\nライフを{Value1}回復する。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}から全ての負のステータスを取り除く。\n{Value1}ライフを回復する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeShiningStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nDeal {Damage} damage to all enemies {AttackTimes} times.\nFor each <sprite=\"ManaSprite\" name=\"R\"> spent: deal that damage to each enemy an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}|火力|を得る。\n敵全体に{Damage}ダメージを{AttackTimes}回与える。\n<sprite=\"ManaSprite\" name=\"R\">を1つ支払うごとに、各敵にそのダメージをさらに1回与える。",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n对所有敌人造成 {Damage} 点伤害 {AttackTimes} 次。\n每支付一个<sprite=\"ManaSprite\" name=\"R\">：对每个敌人额外造成一次该伤害。"
+      },
+      "authorText": {
+        "ja": "{Value1}|火力|を得る。\n全ての敵に{Damage}ダメージを{AttackTimes}回与える。\n<sprite=\"ManaSprite\" name=\"R\">を1つ支払うごとに、各敵にそのダメージをさらに1回与える。",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n对所有敌人造成 {Damage} 点伤害 {AttackTimes} 次。\n|每支付|<sprite=\"ManaSprite\" name=\"R\">：额外造成一次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYoukaiPowerSpoilerSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the turn, drain Firepower and Spirit from all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、全ての敵から火力と霊力を奪う。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、全ての敵から|火力|と|霊力|を奪う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SanaeMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBronzeSword",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time you play 2 |Basic| cards, gain 1 Colorless mana. The count resets at the end of battle.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你每打出 2 张|基础|牌，获得 1 点无色法力。\n战斗结束时重置计数。"
+      },
+      "authorText": {
+        "zh-Hans": "你每使用 2 张基础牌，获得 1 点无色法力。\n战斗结束时重置计数。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FantasyTravelGuide",
+        "QuestDefenseName"
+      ],
+      "sourceLocale": "en",
+      "source": "Play 10 Defense cards",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打出 10 张防御牌"
+      },
+      "authorText": {
+        "zh-Hans": "使用 10 张防御牌"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFruitSpirit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|信仰値|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "|信仰値|を{Value1}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "DangerousPoint",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When |Exile|d, gain {Value1} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|された時、<sprite=\"Point\" name=\"Power\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "|廃棄|された時、{Value1}<sprite=\"Point\" name=\"Power\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFruitMaxHp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} Max Life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "最大ライフ{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}最大体力を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeOuterScience",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} random |Tool| to the hand. They can be used once and have |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ランダムな|道具|カードを{Value1}枚手札に加える。それらは1回しか使用できず、|虚無|を持つ。",
+        "zh-Hans": "将 {Value1} 张随机|道具牌|加入手中，它们的使用次数为一，具有|虚无|。"
+      },
+      "authorText": {
+        "ja": "ランダムな|消耗品X|を{Value1}枚手札に加える。それらは1回のみ使用でき、|虚無|を持つ。",
+        "zh-Hans": "将 {Value1} 张随机|道具牌|加入手中，它们的使用次数为一，这些|道具牌|具有|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeAyaShot",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} gains {WindGirlStacks} |Wind God Girl|.\nEnd {PlayerName}'s turn, then take an extra turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}は|風神少女|{WindGirlStacks}を得る。\n{PlayerName}のターンを終了し、追加のターンを得る。",
+        "zh-Hans": "{FriendU}获得 {WindGirlStacks} 层|风神少女|。\n结束{PlayerName}的回合，进行一个额外的回合。"
+      },
+      "authorText": {
+        "ja": "{FriendU}は{WindGirlStacks}|風神少女|を得る。\n{PlayerName}のターンを終了し、追加のターンを得る。",
+        "zh-Hans": "{FriendU} 获得 {WindGirlStacks} 层|风神少女|。\n结束{PlayerName}的回合，进行一个额外的回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeHarvestRain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\">.\nWhenever you use your Ultimate Skill, gain {Value2} |Firepower| and {Value2} |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得る。\nスペルカードを使用するたび、{Value2}|火力|と{Value2}|霊力|を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n符卡を使用するたび、{Value2}|火力|と{Value2}|霊力|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "CriticalMoment",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Multiple copies of {SelfName} do not stack.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打出多张{SelfName}不叠加。"
+      },
+      "authorText": {
+        "zh-Hans": "打出多张{SelfName} 不叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeNativeWorship",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Divine Favor|.\nChoose one of {Value2} random neutral Rare |Ability| cards to add to the hand. It |temporarily costs| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}|神恩|を得る。\nランダムな共通のレア|能力|カード{Value2}枚から1枚選び、|臨時コスト|{Mana}にして手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Value1}|神恩|を得る。\nランダムな中立レア|能力|カード{Value2}枚から一枚選んで手札に加える。そのコストは{Mana}になる（|臨時コスト|）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoonLanding",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "The {Value1} candidates are rolled at random and cannot be changed.\n|Lunar Capital Encounter| plays the |Tool| card you picked at the end of the turn, with a random target.\n|Intelligent Sweeping Robot| is never offered; a |Tool| card is removed from the game once its uses run out.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚の候補はランダムに決定され、選び直すことはできない。\n|月の都との邂逅|はターン終了時に、選んだ|道具|カードをランダムな対象でプレイする。\n|ロボット掃除機|は候補に現れない。|道具|カードは使用回数が尽きるとゲームから除外される。",
+        "zh-Hans": "{Value1} 张候选为随机给出，选定后无法更改。\n|月之都奇遇|会在回合结束时，以随机目标打出你选的那张|道具牌|。\n|智能清扫机|不会出现在候选中；|道具牌|的使用次数耗尽后会被移出游戏。"
+      },
+      "authorText": {
+        "ja": "{Value1}枚の候補はランダムに決定され、選び直すことはできない。\n|月の都との邂逅|はターン終了時に選んだ|消耗品X|をランダムな対象でプレイする。\n|ロボット掃除機|は候補に現れない。|消耗品X|の使用回数が尽きるとゲームから永久に取り除かれる。",
+        "zh-Hans": "{Value1} 张候选为随机给出，选定后无法更改。\n|月之都奇遇|会在回合结束时施放你选的那张|道具牌|，目标随机指定。\n|智能清扫机|不会出现在候选中；|道具牌|的使用次数耗尽后会永久移出游戏。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeGreenSnake",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove the target's |Poison|, then deal damage equal to the amount removed ({DisplayDamage}).\nAdd a Snake Venom to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象の現在の|毒|を取り除き、取り除いた量に等しいダメージ（{DisplayDamage}）を与える。\n蛇毒を1枚手札に加える。",
+        "zh-Hans": "移除目标当前的|中毒|，然后造成等同于移除层数的伤害 ({DisplayDamage})。\n将一张蛇毒加入手中。"
+      },
+      "authorText": {
+        "ja": "対象の現在の|毒|を取り除き、取り除いた量に等しいダメージ（{DisplayDamage}）を与える。\n|蛇毒|を1枚手札に加える。",
+        "zh-Hans": "移除目标当前的|中毒|。\n造成等同于其中毒层数的伤害 ({DisplayDamage})。\n将一张|蛇毒|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSerpent",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Poison|.\n|d:Debut: Gain {Value2} Faith.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|毒|{Value1}を与える。\n|d:初見：信仰値{Value2}を得る。|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{Value1}|毒|を与える。\n|d:初見：{Value2}点の信仰値を得る。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeLakeFrog",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\">.\nGain {Value1} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<sprite=\"Point\" name=\"Power\">{Value1}を得る。\n|信仰値|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{Value1}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PowerDevice",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "When several cards share the highest total cost, |Misfortune| or Status cards are chosen first; if several remain, the leftmost one in your hand is picked.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "合計コストが最も高いカードが複数ある場合、|厄災|カードか状態異常カードが優先され、それでも複数ある場合は手札で最も左のものが選ばれる。",
+        "zh-Hans": "卡牌费用总数最高的牌有多张时，优先选择|厄运|牌或状态牌；仍有多张时取手牌中最靠前的一张。"
+      },
+      "authorText": {
+        "ja": "コストが同じカードが複数ある場合、|厄災|やステータスカードが優先され、それでも複数ある場合は手札で最も左のものが選ばれる。",
+        "zh-Hans": "卡牌费用总数相同时，优先|放逐||厄运|或状态牌；仍有多张时取手牌中最靠前的一张。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFestivalWind",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName}'s Ultimate Skill can be used multiple times in a single turn.\nGain {Value1} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のスペルカードは1ターンに複数回使用できる。\n<sprite=\"Point\" name=\"Power\">{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}の符卡は1ターンに複数回使用できる。\n{Value1}<sprite=\"Point\" name=\"Power\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeGuestStarNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies {Value1} time{Value1:plural one='' other='s'} and gain <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">.\nWhen shuffling, return {SelfName} from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次，获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">。\n洗牌时，将{SelfName}从弃牌堆移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">。\n洗牌时回到手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindCallSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, deal damage to the enemy character with the lowest life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、ライフが最も低い敵にダメージを与える。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、体力が最も低い敵にダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSnakeGaze",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, apply {Value1} |Poison| to all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、全ての敵に|毒|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、全ての敵に{Value1}|毒|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindHymn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nGain {Block} |Block|.\nGain {Value1} |Divine Favor|.\n|Debut|: Gain {Value2} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n|神恩|{Value1}を得る。\n|初見|：|信仰値|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n{Value1}|神恩|を得る。\n|初見|：{Value2}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeOfudaBomb",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies; on hit, apply {Value1} turn{Value1:plural one='' other='s'} of |Weak| and |Vulnerable|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害；命中时施加 {Value1} 回合|虚弱|和|易伤|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n命中时施加 {Value1} 回合|虚弱|和|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSuwaBattleLegend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add a |p:completely random| neutral rare card to the draw pile. It has |Exile|, |Ethereal| and |Replenish|, and mana of any color can be spent to pay its cost, which is reduced by {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|p:完全ランダム|な共通のレアカードを山札に加える。それは|廃棄|、|虚無|と|補充|を持ち、どの色のマナでもコストを支払うことができる。そのコストは{Mana}減少する。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|p:完全ランダム|な中立レアカードを山札に加える。それは|廃棄|、|虚無|と|補充|を持ち、どの色のマナでもコストを支払うことができる。そのコストは{Mana}減少する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeCobalt",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} time{Value1:plural one='' other='s'}.\n|d:Debut: Gain {Value2} Faith.|\n|Growth|: Deal {GrowDamageOnce} more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|d:初見：信仰値{Value2}を得る。|\n|成長|：さらに{GrowDamageOnce}点のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|d:初見：{Value2}点の信仰値を得る。|\n|成長|：さらに{GrowDamageOnce}点のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "BugAiTurnSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Momoyo Himemushi Plays for You",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "姬虫百百世代打"
+      },
+      "authorText": {
+        "zh-Hans": "姬姬虫百百世代打"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeYamataSerpent",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {PoisonTotal} |Poison|.\nThe amount applied scales with |Firepower| and |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|毒|{PoisonTotal}を与える。\n与える量は|火力|と|霊力|によって増加する。"
+      },
+      "authorText": {
+        "ja": "{PoisonTotal}|毒|を与える。\n与える量は|火力|と|霊力|によって増加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeQuestRewardSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the next turn, permanently upgrade {Level} card{Level:plural one='' other='s'} in your deck.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、デッキからカード{Level}枚を永久にアップグレードする。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時、デッキからカード{Level}枚を永久に|アップグレード|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeBorrowedYinyangCard",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Yin-Yang Orb| to the hand.\nThis |Yin-Yang Orb|'s cost is |Temporary Cost Change| to <sprite=\"ManaSprite\" name=\"0\">.\n|When {SelfName} enters the hand|: {SelfName} costs {Mana} less this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|陰陽玉|を{Value1}枚手札に加える。\nこの|陰陽玉|は|臨時コスト|<sprite=\"ManaSprite\" name=\"0\">となる。\n|{SelfName}が手札に加わった時|：戦闘終了まで、{SelfName}のコストを{Mana}減らす。",
+        "zh-Hans": "将 {Value1} 张|阴阳玉|加入手中。\n这张|阴阳玉|的费用|暂塑|为<sprite=\"ManaSprite\" name=\"0\">。\n|{SelfName}进入手中时|：{SelfName}的费用降低{Mana}，直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "{Value1}枚の|陰陽玉|を手札に加える。\nこの|陰陽玉|のコストは<sprite=\"ManaSprite\" name=\"0\">になる（|臨時コスト|）。\nこのカードが手札に加えられる度、戦闘終了までこのカードのコストを{Mana}減らす。",
+        "zh-Hans": "将 {Value1} 张|阴阳玉|加入手中。\n这张|阴阳玉|的费用|暂塑|为<sprite=\"ManaSprite\" name=\"0\">。\n|进入手中时|：费用降低{Mana}，直到战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWaveRise",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|; at the start of next turn, repeat this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|；下回合开始时，重复该效果。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n下回合开始时，重复该效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWardEvil",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly choose up to {Value1} Status cards or |Misfortune| from the hand, draw pile and discard pile, and |Exile| them.\nWhenever a card is |Exiled|, restore {Value2} life.\nGain {ShelterAmount} |Ward|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札・山札・捨て札から状態異常カードまたは|厄災|を最大{Value1}枚ランダムに選んで|廃棄|する。\nカードを|廃棄|するたび、ライフを{Value2}回復する。\n|庇護|{ShelterAmount}を得る。"
+      },
+      "authorText": {
+        "ja": "手札・山札・捨て札からステータスカードまたは|厄災|を最大{Value1}枚ランダムに選んで|廃棄|する。\nカードを|廃棄|するたび、{Value2}ライフを回復する。\n{ShelterAmount}|庇護|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSummonGodOverride",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wind Sign \"Summon Take-Minakata\"",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "風符「サモンタケミナカタ」"
+      },
+      "authorText": {
+        "ja": "風符「建御名方神召喚」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeHarvestRainSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you use your Ultimate Skill, gain {Level} |Firepower| and {Level} |Spirit|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカードを使用するたび、{Level}|火力|と{Level}|霊力|を得る。"
+      },
+      "authorText": {
+        "ja": "符卡を使用するたび、{Level}|火力|と{Level}|霊力|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSuwaBattleLegendSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, add {Level} |p:completely random| neutral rare card{Level:plural one='' other='s'} to the draw pile. Mana of any color can be spent to pay their mana costs, and their costs are reduced by {Count}. They have |Exile|, |Ethereal| and |Replenish|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|p:完全ランダム|な共通のレアカードを{Level}枚山札に加える。そのマナコストは任意の色で支払え、コストが{Count}減少し、|廃棄|、|虚無|、|補充|を持つ。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、|p:完全ランダム|なニュートラルレアカードを{Level}枚山札に加える。そのマナコストは任意の色で支払え、コストが{Count}減少し、|放逐|、|虚無|と|補充|を持つ。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeRadio",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "While this card is in the hand, gain <sprite=\"ManaSprite\" name=\"P\"> at the start of your turn.\nAt the end of your turn, upgrade {Value1} card{Value1:plural one='' other='s'} in the hand and lose {Value2} <sprite=\"Point\" name=\"Power\">.\nIf <sprite=\"Point\" name=\"Power\"> reaches zero when lost, |Exile| this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードが手札にある間、ターン開始時に<sprite=\"ManaSprite\" name=\"P\">を得る。\nターン終了時、手札のカード{Value1}枚をアップグレードし、<sprite=\"Point\" name=\"Power\">{Value2}を失う。\n失った際に<sprite=\"Point\" name=\"Power\">が0になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "当本牌在手牌中时，回合开始时获得<sprite=\"ManaSprite\" name=\"P\">。\n回合结束时，升级 {Value1} 张手牌，并失去 {Value2} 点<sprite=\"Point\" name=\"Power\">。\n如果<sprite=\"Point\" name=\"Power\">在失去时归零，将本牌|放逐|。"
+      },
+      "authorText": {
+        "ja": "このカードが手札にある間、ターン開始時ごとに<sprite=\"ManaSprite\" name=\"P\">を得る。\nターン終了時、手札のカード{Value1}枚をアップグレードし、{Value2}<sprite=\"Point\" name=\"Power\">を失う。\n失った際に<sprite=\"Point\" name=\"Power\">が零になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "当本牌在手牌中时，回合开始时获得<sprite=\"ManaSprite\" name=\"P\">。\n回合结束时，升级 {Value1} 张手牌。\n失去 {Value2} 点<sprite=\"Point\" name=\"Power\">。\n在失去<sprite=\"Point\" name=\"Power\">时如果<sprite=\"Point\" name=\"Power\">归零，将本牌|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeRadio",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "While this card is in the hand, gain one random colored mana at the start of your turn.\nAt the end of your turn, upgrade {Value1} card{Value1:plural one='' other='s'} in the hand and lose {Value2} <sprite=\"Point\" name=\"Power\">.\nIf <sprite=\"Point\" name=\"Power\"> reaches zero when lost, |Exile| this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードが手札にある間、ターン開始時にランダムな有色マナを1つ得る。\nターン終了時、手札のカード{Value1}枚をアップグレードし、<sprite=\"Point\" name=\"Power\">{Value2}を失う。\n失った際に<sprite=\"Point\" name=\"Power\">が0になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "当本牌在手牌中时，回合开始时获得一点随机有色法力。\n回合结束时，升级 {Value1} 张手牌，并失去 {Value2} 点<sprite=\"Point\" name=\"Power\">。\n如果<sprite=\"Point\" name=\"Power\">在失去时归零，将本牌|放逐|。"
+      },
+      "authorText": {
+        "ja": "このカードが手札にある間、ターン開始時ごとにランダムな有色マナを1つ得る。\nターン終了時、手札のカード{Value1}枚をアップグレードし、{Value2}<sprite=\"Point\" name=\"Power\">を失う。\n失った際に<sprite=\"Point\" name=\"Power\">が零になった場合、このカードを|廃棄|する。",
+        "zh-Hans": "当本牌在手牌中时，回合开始时获得一点随机有色法力。\n回合结束时，升级 {Value1} 张手牌。\n失去 {Value2} 点<sprite=\"Point\" name=\"Power\">。\n在失去<sprite=\"Point\" name=\"Power\">时如果<sprite=\"Point\" name=\"Power\">归零，将本牌|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeManaConvert",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For each <sprite=\"ManaSprite\" name=\"R\"> spent: gain a |Flame|.\nFor each <sprite=\"ManaSprite\" name=\"B\"> spent: gain an |Occult|.\nFor each <sprite=\"ManaSprite\" name=\"U\"> spent: gain a |Splash|.\nFor each <sprite=\"ManaSprite\" name=\"C\"> spent: gain a |Pure|.\nFor each <sprite=\"ManaSprite\" name=\"P\"> spent: gain a |Rainbow|.\nGain <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"G\">. |Overdraft| {Value1}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每支付<sprite=\"ManaSprite\" name=\"R\">：获得一张|火焰|。\n每支付<sprite=\"ManaSprite\" name=\"B\">：获得一张|灵异|。\n每支付<sprite=\"ManaSprite\" name=\"U\">：获得一张|水花|。\n每支付<sprite=\"ManaSprite\" name=\"C\">：获得一张|纯粹|。\n每支付<sprite=\"ManaSprite\" name=\"P\">：获得一张|幻虹|。\n获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"G\">。|透支| {Value1}"
+      },
+      "authorText": {
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"R\">：获得一张|火焰|。\n|每支付|<sprite=\"ManaSprite\" name=\"B\">：获得一张|灵异|。\n|每支付|<sprite=\"ManaSprite\" name=\"U\">：获得一张|水花|。\n|每支付|<sprite=\"ManaSprite\" name=\"C\">：获得一张|纯粹|。\n|每支付|<sprite=\"ManaSprite\" name=\"P\">：获得一张|幻虹|。\n获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"G\">。|透支| {Value1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeColdHurricaneSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} uses an Ultimate Skill or shuffles, deal {Level} damage to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がスペルカードを使用するかシャッフルするたび、敵全体に{Level}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が符卡を使用するかシャッフルするたび、全ての敵に{Level}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWilyToad",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain <sprite=\"Point\" name=\"Power\"> equal to the amount of unblocked damage dealt.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nブロックされずに通ったダメージに等しい<sprite=\"Point\" name=\"Power\">を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得等同于造成的未被格挡伤害的<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nブロックされなかった与えたダメージに等しい<sprite=\"Point\" name=\"Power\">を得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得等同于造成未被阻挡的伤害的<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFestivalWindUiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Your Ultimate Skill can be used any number of times each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "あなたのスペルカードは1ターンに何度でも使用できる。"
+      },
+      "authorText": {
+        "ja": "あなたの符卡は1ターンに何度でも使用できる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTakerukasa",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS} gains {Shield} |Barrier| and randomly |Upgrade|s {UpgradeCount:plural one='% card' other='% cards'} in the hand.\n{FriendP} randomly |Upgrade|s {PassiveUpgradeCount:plural one='% card' other='% cards'} in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}は{Shield}|バリア|を得て、手札のカードをランダムに{UpgradeCount}枚|アップグレード|する。\n{FriendP}は手札のカードをランダムに{PassiveUpgradeCount}枚|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "{FriendS}は{Shield}|バリア|を得て、手札のカードをランダムに{UpgradeCount}枚アップグレードする。\n{FriendP}は手札のカードをランダムに{PassiveUpgradeCount}枚アップグレードする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSteadfastSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until your next |Natural Turn|, whenever you lose 1 life, gain an equal amount of |Faith|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の|通常ターン|まで、ライフを1失うごとに同量の|信仰値|を得る。"
+      },
+      "authorText": {
+        "ja": "次の|通常ターン|まで、体力を1失うごとに同量の|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSuwaStream",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nIncrease {SelfName}'s damage by {Value2} for each |Ability| card played this combat. ({AdditionalDamage})",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこの戦闘中、|能力|カードをプレイするたび、{SelfName}のダメージを{Value2}増加させる。({AdditionalDamage})",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n本场战斗中每打出一张|能力|牌，{SelfName}的伤害提高 {Value2} 点。({AdditionalDamage})"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|能力|カードを1枚プレイするごとに、ダメージが{Value2}増加する（計{AdditionalDamage}）。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n每打出一张|能力|牌，伤害提高 {Value2} 点。（共计 {AdditionalDamage} 点）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFlowerWindPriestUpgradedSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the turn, if you have unspent mana, gain a Rainbow+.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、未使用のマナがあれば幻虹+を得る。"
+      },
+      "authorText": {
+        "ja": "ターン終了時、未使用のマナがあれば|幻虹|+を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindwardBulwark",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Spend {Value1} |Faith|.\nGain {Shield} |Barrier|.\nGain {Block} |Block|.\nGain {Value2} |Reflect|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|信仰値|{Value1}を消費する。\n{Shield}|バリア|を得る。\n{Block}|ブロック|を得る。\n|反射|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "{Value1}|信仰値|を消費する。\n{Shield}|バリア|を得る。\n{Block}|ブロック|を得る。\n{Value2}|反射|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindOnMountHiei",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |p:completely random| rare |Ability| card to the hand; its cost is |Temporary Cost Change| to {Mana} and it has |Exile| and |Ethereal|.\nRepeat this effect whenever {PlayerName} uses an Ultimate Skill or at the start of the turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|p:完全ランダム|なレア|能力|カードを1枚手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\n{PlayerName}がスペルカードを使用する時、またはターン開始時に、この効果を繰り返す。",
+        "zh-Hans": "将一张|p:完全随机|的稀有|能力|牌加入手中，它|暂塑|为 {Mana}，具有|放逐|、|虚无|。\n当{PlayerName}使用符卡或回合开始时，重复此效果。"
+      },
+      "authorText": {
+        "ja": "ランダムなレア|能力|カードを一枚手札に加える。そのコストは{Mana}になり（|臨時コスト|）、|廃棄|と|虚無|を持つ。\n{PlayerName}が符卡を使用する時、またはターン開始時に、この効果を繰り返す。",
+        "zh-Hans": "将一张|p:完全随机|的稀有|能力|牌加入手中，|暂塑|为 {Mana}，这张牌具有|放逐|、|虚无|。\n当{PlayerName}使用符卡或回合开始时，重复此效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeFestivalWindSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, you can use your Ultimate Skill {Count} extra time{Count:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン中、スペルカードを追加で{Count}回使用できる。"
+      },
+      "authorText": {
+        "ja": "このターン中、符卡を追加で{Count}回使用できる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeManaConvert",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "For each <sprite=\"ManaSprite\" name=\"R\"> spent: gain a |Flame|.\nFor each <sprite=\"ManaSprite\" name=\"B\"> spent: gain an |Occult|.\nFor each <sprite=\"ManaSprite\" name=\"U\"> spent: gain a |Splash|.\nFor each <sprite=\"ManaSprite\" name=\"C\"> spent: gain a |Pure|.\nFor each <sprite=\"ManaSprite\" name=\"P\"> spent: gain a |Rainbow|.\nGain <sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"G\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每支付<sprite=\"ManaSprite\" name=\"R\">：获得一张|火焰|。\n每支付<sprite=\"ManaSprite\" name=\"B\">：获得一张|灵异|。\n每支付<sprite=\"ManaSprite\" name=\"U\">：获得一张|水花|。\n每支付<sprite=\"ManaSprite\" name=\"C\">：获得一张|纯粹|。\n每支付<sprite=\"ManaSprite\" name=\"P\">：获得一张|幻虹|。\n获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"G\">。"
+      },
+      "authorText": {
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"R\">：获得一张|火焰|。\n|每支付|<sprite=\"ManaSprite\" name=\"B\">：获得一张|灵异|。\n|每支付|<sprite=\"ManaSprite\" name=\"U\">：获得一张|水花|。\n|每支付|<sprite=\"ManaSprite\" name=\"C\">：获得一张|纯粹|。\n|每支付|<sprite=\"ManaSprite\" name=\"P\">：获得一张|幻虹|。\n获得<sprite=\"ManaSprite\" name=\"W\"><sprite=\"ManaSprite\" name=\"G\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FantasyTravelGuide",
+        "QuestAttackName"
+      ],
+      "sourceLocale": "en",
+      "source": "Play 10 Attack cards",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "打出 10 张攻击牌"
+      },
+      "authorText": {
+        "zh-Hans": "使用 10 张攻击牌"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SanaeMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeSteadfastSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Until your next |Natural Turn|, whenever you lose life, gain an equal amount of |Faith|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の|通常ターン|まで、ライフを失うごとに同量の|信仰値|を得る。"
+      },
+      "authorText": {
+        "ja": "次の|通常ターン|まで、体力を失うごとに同量の|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaePureRiceWine",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower| and {Value1} |Temporary Spirit|.\n|Debut|: Add a |Tipsy| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|臨時火力|{Value1}と|臨時霊力|{Value1}を得る。\n|初見|：|ちょい飲み|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "{Value1}|臨時火力|と{Value1}|臨時霊力|を得る。\n|初見|：|ちょい飲み|を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FantasyTravelGuide",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Retain {SelfName} to work on its quest; playing it has no effect other than |Exiling| it from the hand.\n{SelfName} cannot be copied or duplicated.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "任務を進めるには{SelfName}を保持する。プレイしても、手札から|廃棄|される以外の効果はない。\n{SelfName}はコピーや複製ができない。",
+        "zh-Hans": "保留{SelfName}以进行任务；主动打出它除|放逐|外没有任何效果。\n{SelfName}不可被复制或衍生。"
+      },
+      "authorText": {
+        "ja": "{SelfName}を保持して任務に取り組む。プレイしても効果はなく、手札から|廃棄|して手札の枠を空けるだけである。\n{SelfName}はコピーや派生を作ることはできない。",
+        "zh-Hans": "保留{SelfName}以进行任务；主动打出它没有任何效果，只是|放逐|这张牌以空出一个手牌位置。\n{SelfName}不可被复制或衍生。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeWindHymn",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nGain {Block} |Block|.\nGain {Value1} |Divine Favor|.\n|Debut|: Gain {Value2} |Faith|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n|神恩|{Value1}を得る。\n|初見|：|信仰値|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "全ての敵に{Damage}ダメージを与える。\n{Block}|ブロック|を得る。\n{Value1}|神恩|を得る。\n|初見|：{Value2}|信仰値|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SanaeMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SanaeTakerukasa",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU} randomly gains {ToolGainCount} |Tool| cards.\nAdditionally gains {RareToolGainCount:plural one='% random rare |Tool| card' other='% random rare |Tool| cards'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendU}はランダムな|道具|カードを{ToolGainCount}枚得る。\nさらに、ランダムなレア道具カードを{RareToolGainCount}枚得る。",
+        "zh-Hans": "{FriendU} 随机获得 {ToolGainCount} 张|道具牌|。\n额外获得 {RareToolGainCount} 张随机稀有道具牌。"
+      },
+      "authorText": {
+        "ja": "{FriendU}は|消耗品X|をランダムに{ToolGainCount}枚得る。\nさらに、ランダムなレア|道具カード|を{RareToolGainCount}枚得る。",
+        "zh-Hans": "{FriendU} 随机获得 {ToolGainCount} 张|道具牌|。\n额外获得 {RareToolGainCount} 张随机稀有|道具牌|。"
+      }
+    }
+  ]
+}

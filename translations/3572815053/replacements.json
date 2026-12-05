@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "workshopId": "3572815053",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "MainMenuButton"
+      ],
+      "sourceLocale": "en",
+      "source": "Mod Configuration",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "模组设置",
+        "zh-Hant": "模組設定"
+      },
+      "authorText": {
+        "zh-Hans": "模组调整",
+        "zh-Hant": "模組調整"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "RequiresRestart"
+      ],
+      "sourceLocale": "en",
+      "source": "Requires Restart",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "需要重启",
+        "zh-Hant": "需要重新啟動"
+      },
+      "authorText": {
+        "zh-Hans": "需要重开",
+        "zh-Hant": "需要重開"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "RestartNotice"
+      ],
+      "sourceLocale": "en",
+      "source": "Some changes require restarting the game to take effect.",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "一部の変更は、ゲームを再起動するまで反映されません。",
+        "zh-Hans": "部分更改需要重启游戏后才能生效。",
+        "zh-Hant": "部分變更需要重新啟動遊戲後才會生效。"
+      },
+      "authorText": {
+        "ja": "一部のModでは、変更を反映するためにゲームを再起動する必要があります。",
+        "zh-Hans": "有些改动只会在重开游戏后实施",
+        "zh-Hant": "有些改動只會在重開遊戲後實施"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "Reset"
+      ],
+      "sourceLocale": "en",
+      "source": "Reset",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "重置"
+      },
+      "authorText": {
+        "zh-Hans": "重设"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "PressAKey"
+      ],
+      "sourceLocale": "en",
+      "source": "Press a key...",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "请按下按键...",
+        "zh-Hant": "請按下按鍵..."
+      },
+      "authorText": {
+        "zh-Hans": "按个按键",
+        "zh-Hant": "按個按鍵"
+      }
+    }
+  ]
+}

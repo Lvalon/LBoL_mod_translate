@@ -1,0 +1,1369 @@
+{
+  "schema": 1,
+  "workshopId": "3796048740",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FreeFly",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Freefly",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "自由飛行",
+        "ja": "自由自在",
+        "ko": "자유 비행",
+        "es": "Vuelo libre",
+        "fr": "Vol Libre",
+        "de": "Freiflug",
+        "uk": "Вільний Політ",
+        "ru": "Свободный полёт",
+        "hu": "Szabadröpte",
+        "pl": "Swobodny Lot",
+        "vi": "Tự Do Bay Lượn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FreeFly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}''s turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}。",
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。",
+        "ko": "{PlayerName}의 턴 시작 시 {Mana}를 얻습니다.",
+        "es": "Al comienzo de cada turno de {PlayerName}, gana {Mana}.",
+        "fr": "Lorsque {PlayerName} débute son tour, gagnez {Mana}.",
+        "de": "{PlayerName} erhält zu Beginn ihres Zuges {Mana}.",
+        "uk": "{PlayerName} отримуватиме {Mana} на початку свого ходу.",
+        "ru": "В начале хода {PlayerName} получает {Mana}.",
+        "hu": "{PlayerName} a fordulója kezdetén, kap {Mana} manát.",
+        "pl": "Na początku tury {PlayerName} zyskaj {Mana}.",
+        "vi": "Vào đầu lượt của {PlayerName}, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "FreeFly",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}''s turn, gain {Mana}.\nAdd a |Rainbow| to the Hand 。",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}。\n將一張|幻虹|加入手中。",
+        "ja": "{PlayerName}のターン開始時、{Mana}を得る。\n|幻虹|を手札に加える。",
+        "ko": "{PlayerName}의 턴 시작 시 {Mana}를 얻습니다.\n|채홍|을 한 장 얻습니다.",
+        "es": "Al comienzo de cada turno de {PlayerName}, gana {Mana}.\nAgrega un |Arcoíris| a la mano.",
+        "fr": "Lorsque {PlayerName} débute son tour, gagnez {Mana}.\nAjoutez un |Arc-en-ciel| à la main.",
+        "de": "{PlayerName} erhält zu Beginn ihres Zuges {Mana}.\nFüge einen |Regenbogen| deiner Hand hinzu.",
+        "uk": "{PlayerName} отримуватиме {Mana} на початку свого ходу.\nДодає |Веселку| в руку.",
+        "ru": "В начале хода {PlayerName} получает {Mana}.\nДобавляет |Радугу| в руку.",
+        "hu": "{PlayerName} a fordulója kezdetén, kap {Mana} manát.\nKézbe tesz egy |Szivárványt|.",
+        "pl": "Na początku tury {PlayerName} zyskaj {Mana}.\nDodaj |Tęczę| do ręki.",
+        "vi": "Vào đầu lượt của {PlayerName}, nhận {Mana}.\nThêm 1 lá |Cầu Vồng| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Jiangshen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} adds a card during this combat, |Upgrade| it.\nAdd a |Radiance| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "本場戰鬥中，{PlayerName}臨時獲得的卡牌都會|升級|。\n將一張|光芒|加入手中。",
+        "ja": "この戦闘中、{PlayerName}が一時的に加えたカードはすべて|アップグレード|される。\n|光明|を手札に加える。",
+        "ko": "이번 전투 중 {PlayerName}가 카드를 획득할 때마다 그 카드를 |강화|합니다.\n|광휘|를 한 장 얻습니다.",
+        "es": "Siempre que {PlayerName} agrega una carta durante este combate, se |Mejora|.\nAgrega un |Resplandor| a la mano.",
+        "fr": "Chaque fois que {PlayerName} ajoute une carte pendant ce combat, |Améliorez|-la.\nAjoutez un |Éclat| à la main.",
+        "de": "|Verbessere| bis zum Ende des Kampfes alle von {PlayerName} hinzugefügten Karten.\nFüge |Lichtstrahlen| deiner Hand hinzu.",
+        "uk": "Щоразу коли {PlayerName} тимчасово додаватиме собі карту у цій битві, вона |Покращується|.\nДодає |Сяйво| в руку.",
+        "ru": "Когда {PlayerName} создаёт карту в бою, эта карта |Улучшается|.\nДобавляет |Сияние| в руку.",
+        "hu": "Amikor {PlayerName} készít egy kártyát a csata során, |Fejleszti| azt.\nEgy |Ragyogást| ad a kézbe.",
+        "pl": "Gdy {PlayerName} doda kartę podczas walki, |Ulepsz| ją.\nDodaj |Światłość| do ręki.",
+        "vi": "Cho đến hết trận đấu, mỗi khi {PlayerName} thêm một lá bài vào trận đấu, |Nâng Cấp| lá đó.\nThêm 1 lá |Quang Mang| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Jiangshen",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Faithful Meditation",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "降神修行",
+        "ja": "神降ろしの修行",
+        "ko": "신내림 수행",
+        "es": "Meditación fiel",
+        "fr": "Méditation Entraînée",
+        "de": "Spirituelle Meditation",
+        "uk": "Практика Медитації",
+        "ru": "Медитация веры",
+        "hu": "Hittelt Meditáció",
+        "pl": "Wierna Medytacja",
+        "vi": "Tu Luyện Giáng Thần"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SenluoJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nAt the start of {PlayerName}'s next turn, deal damage equal |Barrier| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Shield} 點|護盾|。\n在{PlayerName}的下個回合開始時，對所有敵人造成相當於|護盾|值的傷害。",
+        "ja": "{Shield}|バリア|を得る。\n{PlayerName}の次のターン開始時、|バリア|値に等しいダメージを敵全体に与える。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n{PlayerName}의 다음 턴 시작 시 |보호막| 수치만큼 모든 적에게 피해를 줍니다.",
+        "es": "Gana {Shield} |Barrera|.\nAl comienzo del próximo turno de {PlayerName}, inflige a cada enemigo tanto daño como |Barrera| tengas.",
+        "fr": "Gagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.\nAu début du prochain tour de {PlayerName}, infligez à chaque ennemi autant de dégâts que vous avez de |Barrière|.",
+        "de": "Erhalte {Shield} |Barriere|.\nFüge zu Beginn des nächsten Zuges von {PlayerName} allen Feinden Schaden in Höhe deiner |Barriere| zu.",
+        "uk": "Отримуєш {Shield} |Бар'єру|.\nНа початку свого наступного ходу {PlayerName} завдає всім ворогам шкоди в розмірі поточного |Бар'єру|.",
+        "ru": "Даёт {Shield} |Барьера|.\nВ начале своего следующего хода {PlayerName} наносит всем врагам урон, равный значению |Барьера|.",
+        "hu": "{Shield} |Gátat| ad.\n{PlayerName} következő fordulója elején az összes ellenfélnek az aktuális |Gáttal| megegyező sebzést okoz.",
+        "pl": "Zyskaj {Shield} |Bariery|.\nNa początku swojej następnej tury {PlayerName} zadaje wszystkim wrogom obrażenia równe obecnej |Barierze|.",
+        "vi": "Nhận {Shield} |Hộ Giáp|.\nVào đầu lượt tiếp theo của {PlayerName}, gây lên mỗi kẻ địch một lượng sát thương bằng lượng |Hộ Giáp| hiện có."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SenluoJiejie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Aggregate Border",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "森羅結界",
+        "ja": "森羅結界",
+        "ko": "삼라결계",
+        "es": "Frontera agregada",
+        "fr": "Agrégat de Bordure",
+        "de": "Zusammenführung der Grenzen",
+        "uk": "Сукупний Бар'єр",
+        "ru": "Агрегатный барьер",
+        "hu": "Összesített határ",
+        "pl": "Zagreguj Granicę",
+        "vi": "Kết Giới Siêu Nhiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ReimuInstant",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nEnd {PlayerName}'s turn. Then, take an extra turn.\nFor each |Attack| play this turn, {SelfName} costs {Mana} less to play.\n|Time Limit| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n結束{PlayerName}的回合，進行一個額外的回合。\n本回合每打出過一張|攻擊牌|，{SelfName}費用降低{Mana}。\n|時間有限|{Mana}。",
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}はターンを終了し、追加ターンを得る。\nこのターンに使用した|アタックカード|1枚につき、{SelfName}のコストは{Mana}減少する。\n|時間制限|{Mana}。",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 턴을 종료하고, 한 차례 더 진행합니다.\n이번 턴에 사용한 |공격 카드| 한 장당 {SelfName}의 코스트가 {Mana} 감소합니다.\n|시간 제한| {Mana}.",
+        "es": "Inflige {Damage} de daño.\nFinaliza el turno de {PlayerName}. Luego, toma un turno extra.\nPor cada carta de |Ataque| jugada este turno, {SelfName} cuesta {Mana} menos.\n|Límite de tiempo| {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nTerminez le tour, et {PlayerName} joue un tour supplémentaire.\nPour chaque carte d'|Attaque| jouée ce tour-ci, {SelfName} coûte {Mana} de moins.\n|Limite de temps| {Mana}.",
+        "de": "Verursache {Damage} Schaden.\nBeende den Zug von {PlayerName} und erhalte einen Extrazug.\nFür jede in diesem Zug gespielte |Angriffskarte| kostet {SelfName} beim Ausspielen {Mana} weniger.\n|Zeitlimit| {Mana}.",
+        "uk": "Завдає {Damage} шкоди.\n{PlayerName} закінчує свій хід і отримує додатковий хід.\nЗа кожну розіграну цього ходу карту |Атаки| {SelfName} коштує на {Mana} менше.\n|Часовий Ліміт| {Mana}.",
+        "ru": "Наносит {Damage} урона.\n{PlayerName} завершает свой ход и получает дополнительный ход.\nЗа каждую сыгранную в этом ходу карту |Атаки| стоимость карты {SelfName} снижается на {Mana}.\n|Ограничение времени| {Mana}.",
+        "hu": "{Damage} sebzést okoz.\nBefejezi {PlayerName} fordulóját. Utána, egy extra fordulóba lép.\nMinden ebben a fordulóban kijátszott |Támadás| kártya után {SelfName} kijátszási költsége {Mana} manával csökken.\n|Időkorlátoz| {Mana} manát.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZakończ turę. Następnie {PlayerName} zacznie dodatkową turę.\nZa każdą kartę |Ataku| zagraną w tej turze {SelfName} kosztuje o {Mana} mniej.\n|Limit Czasowy| {Mana}.",
+        "vi": "Gây {Damage} sát thương.\n{PlayerName} kết thúc lượt và nhận một lượt phụ.\nVới mỗi lá |Tấn Công| đã chơi trong lượt này, phí chơi {SelfName} giảm {Mana}.\n|Giới Hạn Thời Gian| {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ReimuInstant",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Fantasy Seal -Blink-\"",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "「夢想封印 瞬」",
+        "ja": "「夢想封印　瞬」",
+        "ko": "「몽상봉인 순」",
+        "es": "\"Sello de fantasía -Traslación-\"",
+        "fr": "Sceau de Rêve -Instantané-",
+        "de": "\"Traumsiegel -Augenblick-\"",
+        "uk": "\"Печать Фантазії -Мить-\"",
+        "ru": "\"Печать Фантазии -Мерцание-\"",
+        "hu": "\"Képzelet Pecsét -Pillanat-\"",
+        "pl": "\"Pieczęć Snów -Mignięcie-\"",
+        "vi": "\"Mộng Tưởng Phong Ấn -Chớp-\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ReimuInstant",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nEnd {PlayerName}'s turn. Then, take an extra turn.\nFor each |Attack| play this turn, {SelfName} costs {Mana} less to play.\n|d:Time Limit {Mana}.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n結束{PlayerName}的回合，進行一個額外的回合。\n本回合每打出過一張|攻擊牌|，{SelfName}費用降低{Mana}。\n|d:時間有限{Mana}。|",
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}はターンを終了し、追加ターンを得る。\nこのターンに使用した|アタックカード|1枚につき、{SelfName}のコストは{Mana}減少する。\n|d:時間制限{Mana}。|",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 턴을 종료하고, 한 차례 더 진행합니다.\n이번 턴에 사용한 |공격 카드| 한 장당 {SelfName}의 코스트가 {Mana} 감소합니다.\n|d:시간 제한 {Mana}.|",
+        "es": "Inflige {Damage} de daño.\nFinaliza el turno de {PlayerName}. Luego, toma un turno extra.\nPor cada carta de |Ataque| jugada este turno, {SelfName} cuesta {Mana} menos.\n|d:Límite de tiempo {Mana}.|",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nTerminez le tour, et {PlayerName} joue un tour supplémentaire.\nPour chaque carte d'|Attaque| jouée ce tour-ci, {SelfName} coûte {Mana} de moins.\n|d:Limite de temps {Mana}.|",
+        "de": "Verursache {Damage} Schaden.\nBeende den Zug von {PlayerName} und erhalte einen Extrazug.\nFür jede in diesem Zug gespielte |Angriffskarte| kostet {SelfName} beim Ausspielen {Mana} weniger.\n|d:Zeitlimit {Mana}.|",
+        "uk": "Завдає {Damage} шкоди.\n{PlayerName} закінчує свій хід і отримує додатковий хід.\nЗа кожну розіграну цього ходу карту |Атаки| {SelfName} коштує на {Mana} менше.\n|d:Часовий Ліміт {Mana}.|",
+        "ru": "Наносит {Damage} урона.\n{PlayerName} завершает свой ход и получает дополнительный ход.\nЗа каждую сыгранную в этом ходу карту |Атаки| стоимость карты {SelfName} снижается на {Mana}.\n|d:Ограничение времени {Mana}.|",
+        "hu": "{Damage} sebzést okoz.\nBefejezi {PlayerName} fordulóját. Utána, egy extra fordulóba lép.\nMinden ebben a fordulóban kijátszott |Támadás| kártya után {SelfName} kijátszási költsége {Mana} manával csökken.\n|d:Időkorlátoz {Mana} manát.|",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZakończ turę. Następnie {PlayerName} zacznie dodatkową turę.\nZa każdą kartę |Ataku| zagraną w tej turze {SelfName} kosztuje o {Mana} mniej.\n|d:Limit Czasowy {Mana}.|",
+        "vi": "Gây {Damage} sát thương.\n{PlayerName} kết thúc lượt và nhận một lượt phụ.\nVới mỗi lá |Tấn Công| đã chơi trong lượt này, phí chơi {SelfName} giảm {Mana}.\n|d:Giới Hạn Thời Gian {Mana}.|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "HuijuQiankun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Yin-Yang Orb| to the hand, it |temporarily costs| {Mana}.\n|Exile| all other cards in the hand, then increase the damage of |Yin-Yang Orb| by {Value1} for each card |Exiled| this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "將一張|陰陽玉|加入手中，它|暫塑|為{Mana}。\n|放逐|所有其它手牌，每|放逐|一張牌，|陰陽玉|傷害提高 {Value1} 點。",
+        "ja": "|陰陽玉|を1枚手札に加える。それは|臨時コスト|{Mana}となる。\nその|陰陽玉|以外の手札をすべて|廃棄|する。その方法で|廃棄|したカード1枚につき、その陰陽玉のダメージを{Value1}増加する。",
+        "ko": "|음양옥|을 한 장 얻습니다. 그 카드는 |일시적으로| 코스트가 {Mana}가 됩니다.\n그 |음양옥|을 제외한 모든 손패를 |소멸|시킵니다. 이렇게 |소멸|시킨 카드 한 장마다 그 음양옥의 피해량이 {Value1}씩 증가합니다.",
+        "es": "Agrega un |Orbe yin-yang| a la mano. |Cuesta temporalmente| {Mana}.\n|Exilia| todas las demás cartas de la mano, luego aumenta el daño de ese |Orbe yin-yang| en {Value1} por cada carta que haya sido |Exiliada| de esta manera.",
+        "fr": "Ajoutez un |Orbe Yin-Yang| à la main. Il |coûte temporairement| {Mana}.\n|Exilez| toutes les autres cartes de la main. Pour chaque carte ainsi |exilée|, augmentez les dégâts de cet |Orbe Yin-Yang| de {Value1}.",
+        "de": "Füge eine |Yin-Yang-Kugel| deiner Hand hinzu. Sie |kostet temporär| {Mana}.\nSchicke alle anderen Karten deiner Hand ins |Exil|. Erhöhe für jede so |exilierte| Karte den Schaden der |Yin-Yang-Kugel| um {Value1}.",
+        "uk": "Додає |Сферу Їнь-Ян| в руку. Вона |тимчасово коштуватиме| {Mana}.\n|Знищує| всі інші карти в руці. За кожну |знищену| таким чином карту збільшує шкоду |Сфери Їнь-Ян| на {Value1}.",
+        "ru": "Добавляет |Сферу Инь-Ян| в руку. Она |временно стоит| {Mana}.\n|Изгоняет| все остальные карты из руки. За каждую |изгнанную| таким способом карту увеличивает урон |Сферы Инь-Ян| на {Value1}.",
+        "hu": "Kézbe tesz egy |Jin-Jang Gömböt|. |Ideiglenesen| {Mana} manába kerül.\n|Száműzi| a kéz összes többi kártyáját, majd megnöveli a |Jin-Jang Gömb| sebzését {Value1} egységgel minden |Száműzött| kártyáért.",
+        "pl": "Dodaj |Kulę Yin-Yang| do ręki. |Tymczasowo kosztuje| {Mana}.\n|Wygnaj| wszystkie pozostałe karty z ręki. Za każdą |wygnaną| w ten sposób kartę zwiększ obrażenia |Kuli Yin-Yang| o {Value1}.",
+        "vi": "Thêm 1 lá |Âm Dương Ngọc| lên tay. Nó |tạm thời tốn| {Mana}.\n|Trục Xuất| mọi lá khác trên tay. Với mỗi lá bị |Trục Xuất| theo cách này, tăng sát thương của |Âm Dương Ngọc| thêm {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "HuijuQiankun",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Yin-Yang Confluence",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "匯聚乾坤",
+        "ja": "乾坤の権化",
+        "ko": "음양의 합일",
+        "es": "Confluencia del yin-yang",
+        "fr": "Confluence Yin-Yang",
+        "de": "Yin-Yang-Zusammenfluss",
+        "uk": "Зародження Їнь-Ян",
+        "ru": "Слияние Инь-Ян",
+        "hu": "Jin-Jang Egybeolvadás",
+        "pl": "Zgromadzenie Yin-Yang",
+        "vi": "Đất Trời Tụ Hội"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "HuijuQiankun",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Yin-Yang Orb| to the hand, it |temporarily costs| {Mana}.\n|Exile| all other cards in the hand, then increase the damage of |Yin-Yang Orb| by {Value1} and its |Barrier| by {Value2} for each card |Exiled| this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "將一張|陰陽玉|加入手中，它|暫塑|為{Mana}。\n|放逐|所有其它手牌，每|放逐|一張牌，|陰陽玉|傷害提高 {Value1} 點，|護盾|提高 {Value2} 點。",
+        "ja": "|陰陽玉|を1枚手札に加える。それは|臨時コスト|{Mana}となる。\nその|陰陽玉|以外の手札をすべて|廃棄|する。その方法で|廃棄|したカード1枚につき、その陰陽玉のダメージを{Value1}、|バリア|を{Value2}増加する。",
+        "ko": "|음양옥|을 한 장 얻습니다. 그 카드는 |일시적으로| 코스트가 {Mana}가 됩니다.\n그 |음양옥|을 제외한 모든 손패를 |소멸|시킵니다. 이렇게 |소멸|시킨 카드 한 장마다 그 음양옥의 피해량이 {Value1}, |보호막|이 {Value2}씩 증가합니다.",
+        "es": "Agrega un |Orbe yin-yang| a la mano. |Cuesta temporalmente| {Mana}.\n|Exilia| todas las demás cartas de la mano, luego aumenta el daño de ese |Orbe yin-yang| en {Value1} y su |Barrera| en {Value2} por cada carta que haya sido |Exiliada| de esta manera.",
+        "fr": "Ajoutez un |Orbe Yin-Yang| à la main. Il |coûte temporairement| {Mana}.\n|Exilez| toutes les autres cartes de la main. Pour chaque carte ainsi |exilée|, augmentez les dégâts de cet |Orbe Yin-Yang| de {Value1} et sa |Barrière| de {Value2}.",
+        "de": "Füge eine |Yin-Yang-Kugel| deiner Hand hinzu. Sie |kostet temporär| {Mana}.\nSchicke alle anderen Karten deiner Hand ins |Exil|. Erhöhe für jede so |exilierte| Karte den Schaden der |Yin-Yang-Kugel| um {Value1} und ihre |Barriere| um {Value2}.",
+        "uk": "Додає |Сферу Їнь-Ян| в руку. Вона |тимчасово коштуватиме| {Mana}.\n|Знищує| всі інші карти в руці. За кожну |знищену| таким чином карту збільшує шкоду |Сфери Їнь-Ян| на {Value1} і її |Бар'єр| на {Value2}.",
+        "ru": "Добавляет |Сферу Инь-Ян| в руку. Она |временно стоит| {Mana}.\n|Изгоняет| все остальные карты из руки. За каждую |изгнанную| таким способом карту увеличивает урон |Сферы Инь-Ян| на {Value1} и её |Барьер| на {Value2}.",
+        "hu": "Kézbe tesz egy |Jin-Jang Gömböt|. |Ideiglenesen| {Mana} manába kerül.\n|Száműzi| a kéz összes többi kártyáját, majd megnöveli a |Jin-Jang Gömb| sebzését {Value1} és |Gátját| {Value2} egységgel minden |Száműzött| kártyáért.",
+        "pl": "Dodaj |Kulę Yin-Yang| do ręki. |Tymczasowo kosztuje| {Mana}.\n|Wygnaj| wszystkie pozostałe karty z ręki. Za każdą |wygnaną| w ten sposób kartę zwiększ obrażenia |Kuli Yin-Yang| o {Value1} i jej |Barierę| o {Value2}.",
+        "vi": "Thêm 1 lá |Âm Dương Ngọc| lên tay. Nó |tạm thời tốn| {Mana}.\n|Trục Xuất| mọi lá khác trên tay. Với mỗi lá bị |Trục Xuất| theo cách này, tăng sát thương của |Âm Dương Ngọc| thêm {Value1} và |Hộ Giáp| của nó thêm {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TaijiLiangyi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Yin-Yang Orb| to the hand. At the start of {PlayerName}'s turn, add a |Yin-Yang Orb| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "將一張|陰陽玉|加入手中。\n{PlayerName}的回合開始時，將一張|陰陽玉|加入手中。",
+        "ja": "|陰陽玉|を1枚手札に加える。\n{PlayerName}のターン開始時、|陰陽玉|を1枚手札に加える。",
+        "ko": "|음양옥|을 한 장 얻습니다.\n{PlayerName}의 턴 시작 시 |음양옥|을 한 장 얻습니다.",
+        "es": "Agrega un |Orbe yin-yang| a la mano.\nAl comienzo de cada turno de {PlayerName}, agrega un |Orbe yin-yang| a la mano.",
+        "fr": "Ajoutez un |Orbe Yin-Yang| à la main.\nAu début de chaque tour de {PlayerName}, ajoutez un |Orbe Yin-Yang| à la main.",
+        "de": "Füge eine |Yin-Yang-Kugel| deiner Hand hinzu.\nFüge zu Beginn jedes Zuges von {PlayerName} eine |Yin-Yang-Kugel| deiner Hand hinzu.",
+        "uk": "Додає |Сферу Їнь-Ян| в руку.\nНа початку свого ходу {PlayerName} додає |Сферу Їнь-Ян| в руку.",
+        "ru": "Добавляет |Сферу Инь-Ян| в руку.\nВ начале своего хода {PlayerName} добавляет |Сферу Инь-Ян| в руку.",
+        "hu": "Kézbe tesz egy |Jin-Jang Gömböt|.\n{PlayerName} fordulója elején kézbe tesz egy |Jin-Jang Gömböt|.",
+        "pl": "Dodaj |Kulę Yin-Yang| do ręki.\nGdy {PlayerName} zaczyna turę, dodaj |Kulę Yin-Yang| do ręki.",
+        "vi": "Thêm 1 lá |Âm Dương Ngọc| lên tay.\nVào đầu lượt của {PlayerName}, thêm 1 lá |Âm Dương Ngọc| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TaijiLiangyi",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Birth of Yin-Yang",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "太極生兩儀",
+        "ja": "太極から両儀に",
+        "ko": "음양의 탄생",
+        "es": "El nacimiento del yin-yang",
+        "fr": "Naissance du Yin-Yang",
+        "de": "Die Geburt des Yin-Yang",
+        "uk": "Становлення Їнь-Ян",
+        "ru": "Рождение Инь-Ян",
+        "hu": "Jin-Jang Születése",
+        "pl": "Narodziny Kuli Yin-Yang",
+        "vi": "Thái Cực Sinh Lưỡng Nghi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MomentPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} lose |Temporary Firepower| or |Temporary Spirit| or |Divine Favor|, only lose |Half| value.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}失去|暫得火力|或|暫得靈力|或|神恩|時，只會失去|一半|的數值。",
+        "ja": "{PlayerName}が|臨時火力|、|臨時霊力|、|神恩|のいずれかを失うとき、失う量が|半分|になる。",
+        "ko": "{PlayerName}가 |일시 화력|, |일시 영력| 또는 |은총|을 잃을 때마다, 잃는 양이 |절반|으로 줄어듭니다.",
+        "es": "Cuando {PlayerName} pierde |Poder temporal|, |Espíritu temporal| o |Gracia divina|, solo pierde la |mitad| de la cantidad.",
+        "fr": "Lorsque {PlayerName} perd de la |Puissance temporaire|, de l'|Esprit temporaire| ou de la |Faveur divine|, la perte est réduite de |moitié|.",
+        "de": "Wenn {PlayerName} |temporäre Feuerkraft|, |temporären Geist| oder |Göttliche Gunst| verliert, verliert sie nur die |Hälfte| der Menge.",
+        "uk": "Щоразу, коли {PlayerName} втрачає |Тимчасову Силу|, |Тимчасовий Дух| або |Благодать|, втрачає лише |половину| цієї кількості.",
+        "ru": "Когда {PlayerName} теряет |Временную Огневую мощь|, |Временную Духовность| или |Божественную милость|, теряет только |половину| от этого количества.",
+        "hu": "Amikor {PlayerName} |Ideiglenes Tűzerőt|, |Ideiglenes Lelket| vagy |Isteni Szívességet| veszít, csak a mennyiség |felét| veszíti el.",
+        "pl": "Za każdym razem, gdy {PlayerName} traci |Tymczasową Moc|, |Tymczasowe Uduchowienie| lub |Boską Przychylność|, traci tylko |połowę| tej wartości.",
+        "vi": "Mỗi khi {PlayerName} mất |Hỏa Lực Tạm Thời|, |Linh Lực Tạm Thời| hoặc |Phước Lành|, chỉ mất |một nửa| lượng tương ứng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MomentPower",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Instant Dimensional Rift",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "刹那亞空穴",
+        "ja": "刹那亜空穴",
+        "ko": "찰나아공혈",
+        "es": "Grieta dimensional instantánea",
+        "fr": "Faille Instantanée",
+        "de": "Sofortiger Dimensionsriss",
+        "uk": "Миттєвий Просторовий Розлом",
+        "ru": "Мгновенный разлом",
+        "hu": "Azonnali Dimenziós Rés",
+        "pl": "Wyrwa Wymiarowa",
+        "vi": "Sát Na Á Không Huyệt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "JiejieAttack",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {PlayerName}'s |Block| and |Barrier|. ({ShieldDamage})",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n額外造成相當於{PlayerName}|格擋|和|護盾|值 ({ShieldDamage}) 的傷害。",
+        "ja": "{Damage}ダメージを与える。\n追加で、{PlayerName}の|ブロック|と|バリア|の合計値に等しいダメージを与える。（{ShieldDamage}）",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |방어|와 |보호막|의 합계만큼 피해를 추가로 줍니다. ({ShieldDamage})",
+        "es": "Inflige {Damage} de daño.\nInflige daño adicional igual a la suma del |Bloqueo| y la |Barrera| de {PlayerName}. ({ShieldDamage})",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nInfligez des dégâts supplémentaires égaux au total du |Bouclier| et de la |Barrière| de {PlayerName}. ({ShieldDamage})",
+        "de": "Verursache {Damage} Schaden.\nVerursache zusätzlichen Schaden in Höhe der Summe aus |Block| und |Barriere| von {PlayerName}. ({ShieldDamage})",
+        "uk": "Завдає {Damage} шкоди.\nЗавдає додаткової шкоди, що дорівнює сумі значень |Блоку| й |Бар'єру|, які має {PlayerName}. ({ShieldDamage})",
+        "ru": "Наносит {Damage} урона.\nНаносит дополнительный урон, равный сумме значений |Защиты| и |Барьера|, которыми располагает {PlayerName}. ({ShieldDamage})",
+        "hu": "{Damage} sebzést okoz.\nTovábbi sebzést okoz {PlayerName} |Blokkolásának| és |Gátjának| összegével megegyezően. ({ShieldDamage})",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZadaj dodatkowe obrażenia równe sumie |Bloku| i |Bariery|, które ma {PlayerName}. ({ShieldDamage})",
+        "vi": "Gây {Damage} sát thương.\nGây thêm sát thương bằng tổng |Khiên| và |Hộ Giáp| của {PlayerName}. ({ShieldDamage})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "JiejieAttack",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {PlayerName}'s |Block| and |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n額外造成相當於{PlayerName}|格擋|和|護盾|值的傷害。",
+        "ja": "{Damage}ダメージを与える。\n追加で、{PlayerName}の|ブロック|と|バリア|の合計値に等しいダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |방어|와 |보호막|의 합계만큼 피해를 추가로 줍니다.",
+        "es": "Inflige {Damage} de daño.\nInflige daño adicional igual a la suma del |Bloqueo| y la |Barrera| de {PlayerName}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nInfligez des dégâts supplémentaires égaux au total du |Bouclier| et de la |Barrière| de {PlayerName}.",
+        "de": "Verursache {Damage} Schaden.\nVerursache zusätzlichen Schaden in Höhe der Summe aus |Block| und |Barriere| von {PlayerName}.",
+        "uk": "Завдає {Damage} шкоди.\nЗавдає додаткової шкоди, що дорівнює сумі значень |Блоку| й |Бар'єру|, які має {PlayerName}.",
+        "ru": "Наносит {Damage} урона.\nНаносит дополнительный урон, равный сумме значений |Защиты| и |Барьера|, которыми располагает {PlayerName}.",
+        "hu": "{Damage} sebzést okoz.\nTovábbi sebzést okoz {PlayerName} |Blokkolásának| és |Gátjának| összegével megegyezően.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZadaj dodatkowe obrażenia równe sumie |Bloku| i |Bariery|, które ma {PlayerName}.",
+        "vi": "Gây {Damage} sát thương.\nGây thêm sát thương bằng tổng |Khiên| và |Hộ Giáp| của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "JiejieAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Barrier Slam",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "結界猛擊",
+        "ja": "結界猛撃",
+        "ko": "결계 타격",
+        "es": "Golpe de barrera",
+        "fr": "Coup de Barrière",
+        "de": "Barrierenschlag",
+        "uk": "Стусан Бар'єром",
+        "ru": "Удар барьером",
+        "hu": "Gátcsapás",
+        "pl": "Cios Barierą",
+        "vi": "Kết Giới Mãnh Kích"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Changzhizhen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Deal {Value1} damage to a random enemy.\n|While in hand|: Whenever {PlayerName} loses a buff, increase {SelfName}'s damage by {Value2} this combat.\n|Play|: Gain {PlayerName} |Barrier| equal the damage value.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "|回合結束時|：對隨機敵人造成 {Value1} 點傷害。\n|手牌中|：當{PlayerName}失去一個正面效果時，本場戰鬥中{SelfName}的傷害提高 {Value2} 點。\n|打出時|：{PlayerName}獲得等同於傷害值的|護盾|。",
+        "ja": "|保留効果|：ランダムな敵に{Value1}ダメージを与える。\n|手札効果|：{PlayerName}がバフを失うたび、この戦闘中{SelfName}のダメージが{Value2}増加する。\n|使用時|：{PlayerName}はダメージ値に等しい|バリア|を得る。",
+        "ko": "|턴 종료 시|: 무작위 적에게 피해를 {Value1} 줍니다.\n|손에 있을 경우|: {PlayerName}가 버프를 잃을 때마다 이번 전투에서 {SelfName}의 피해량이 {Value2} 증가합니다.\n|사용 시|: {PlayerName}는 피해량만큼 |보호막|을 얻습니다.",
+        "es": "|Al final del turno|: Inflige {Value1} de daño a un enemigo aleatorio.\n|Mientras esté en la mano|: Cuando {PlayerName} pierde un efecto positivo, aumenta el daño de {SelfName} en {Value2} en este combate.\n|Al jugarla|: {PlayerName} gana tanta |Barrera| como daño inflige esta carta.",
+        "fr": "|Fin du tour| : Infligez {Value1} dégât{Value1:plural one='' other='s'} à un ennemi aléatoire.\n|En main| : À chaque fois que {PlayerName} perd un bonus, augmentez les dégâts de {SelfName} de {Value2} pendant ce combat.\n|Jouée| : {PlayerName} gagne autant de |Barrière| que la valeur des dégâts.",
+        "de": "|Am Ende des Zuges|: Verursache an einem zufälligen Feind {Value1} Schaden.\n|Auf der Hand|: Jedes Mal, wenn {PlayerName} einen positiven Effekt verliert, erhöhe den Schaden von {SelfName} bis zum Ende des Kampfes um {Value2}.\n|Beim Ausspielen|: {PlayerName} erhält |Barriere| in Höhe des Schadenswerts.",
+        "uk": "|Наприкінці ходу|: Завдає {Value1} шкоди випадковому ворогу.\n|Доки в руці|: Щоразу як {PlayerName} втрачає позитивний ефект, {SelfName} збільшує свою шкоду на {Value2} цієї битви.\n|При розіграші|: {PlayerName} отримує стільки |Бар'єру|, скільки становить значення шкоди.",
+        "ru": "|В конце хода:| Наносит {Value1} урона случайному врагу.\n|Пока находится в руке:| Когда {PlayerName} теряет положительный эффект, урон карты {SelfName} в этом бою увеличивается на {Value2}.\n|При розыгрыше:| {PlayerName} получает |Барьер| в количестве, равном значению урона.",
+        "hu": "|A forduló végén|: {Value1} sebzést okoz egy véletlen ellenfélnek.\n|Amíg kézben van|: Amikor {PlayerName} elveszt egy erősítést, növeli {SelfName} sebzését a csata során {Value2} ponttal.\n|Kijátszáskor|: {PlayerName} a sebzés értékével egyező mennyiségű |Gátat| kap.",
+        "pl": "|Na końcu tury:| Zadaj {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi.\n|Gdy w ręce:| Gdy {PlayerName} straci wzmocnienie, zwiększ obrażenia karty {SelfName} o {Value2} na czas walki.\n|Po zagraniu:| {PlayerName} zyskuje tyle |Bariery|, ile wynosi wartość obrażeń.",
+        "vi": "|Khi kết thúc lượt|: Gây {Value1} sát thương lên một kẻ địch ngẫu nhiên.\n|Khi trên tay|: Mỗi khi {PlayerName} mất một hiệu ứng có lợi, sát thương của lá {SelfName} này trong trận đấu tăng thêm {Value2}.\n|Khi chơi|: {PlayerName} nhận |Hộ Giáp| bằng giá trị sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Changzhizhen",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Permanent Border",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "常置陣",
+        "ja": "常置陣",
+        "ko": "상치진",
+        "es": "Frontera permanente",
+        "fr": "Frontière Permanente",
+        "de": "Permanente Grenze",
+        "uk": "Одвічний Бар'єр",
+        "ru": "Устойчивый барьер",
+        "hu": "Örök Határ",
+        "pl": "Stała Bariera",
+        "vi": "Pháp Trận Vĩnh Cửu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ReimuHeavyAttack",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "造成 {Damage} 点伤害。\n|火力|对{SelfName}效果提升为 {Value1} 倍。\n以{SelfName}击败一名敌人时获得{Mana}。",
+      "sourceResource": "CardsZhHans.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。\n|火力|對{SelfName}效果提升為 {Value1} 倍。\n以{SelfName}擊敗一名敵人時獲得{Mana}。",
+        "ja": "{Damage}ダメージを与える。\n{SelfName}に対する|火力|の効果は{Value1}倍になる。\n{SelfName}で敵を倒したとき、{Mana}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}에 한해 |화력|의 효과가 {Value1}배로 적용됩니다.\n{SelfName}(으)로 적을 쓰러뜨리면 {Mana}를 얻습니다.",
+        "es": "Inflige {Damage} de daño.\nEl efecto del |Poder| sobre el daño de {SelfName} se multiplica por {Value1}.\nAl derrotar a un enemigo con {SelfName}, gana {Mana}.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nL’effet de la |Puissance| sur les dégâts de {SelfName} est multiplié par {Value1}.\nLorsque vous vainquez un ennemi avec {SelfName}, gagnez {Mana}.",
+        "de": "Verursache {Damage} Schaden.\n|Feuerkraft| wirkt sich {Value1}-mal so stark auf den Schaden von {SelfName} aus.\nWenn du mit {SelfName} einen Feind besiegst, erhalte {Mana}.",
+        "uk": "Завдає {Damage} шкоди.\n|Сила| діє на шкоду карти {SelfName} з множником {Value1}.\nЯкщо карта {SelfName} перемагає ворога, отримуєш {Mana}.",
+        "ru": "Наносит {Damage} урона.\n|Огневая мощь| влияет на урон карты {SelfName} с множителем {Value1}.\nДаёт {Mana}, если карта {SelfName} побеждает врага.",
+        "hu": "{Damage} sebzést okoz.\n{SelfName} sebzésére a |Tűzerő| {Value1} szorzóval hat.\nHa {SelfName} legyőz egy ellenfelet, {Mana} manát ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Moc| wpływa na obrażenia karty {SelfName} z mnożnikiem {Value1}.\nGdy karta {SelfName} pokona wroga, zyskaj {Mana}.",
+        "vi": "Gây {Damage} sát thương.\nHiệu ứng gia tăng sát thương của |Hỏa Lực| lên {SelfName} được tăng gấp {Value1} lần.\nKhi hạ một kẻ địch bằng {SelfName}, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "ReimuHeavyAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fist of the Hakurei",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "博麗神拳",
+        "ja": "博麗神拳",
+        "ko": "하쿠레이 신권",
+        "es": "Puño de los Hakurei",
+        "fr": "Poing Hakurei",
+        "de": "Hakureis Faust",
+        "uk": "Кулак Хакурей",
+        "ru": "Кулак Хакурэй",
+        "hu": "Hakurei Ökle",
+        "pl": "Pięść Hakurei",
+        "vi": "Bác Lệ Thần Quyền"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {Value1} time{Value1:plural one='' other='s'}.\nAdd a |Flame| to the top of the draw pile. It has |Replenish|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "隨機對敵人造成 {Damage} 點傷害 {Value1} 次。\n將一張|火焰|置於抽牌堆頂，它具有|填充|。",
+        "ja": "ランダムな敵に{Damage}ダメージを{Value1}回与える。\n|火焔|を1枚山札の一番上に置く。それは|補充|を持つ。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {Value1}번 줍니다.\n뽑을 카드 더미의 맨 위에 |보충|이 붙은 |화염|을 한 장 추가합니다.",
+        "es": "Inflige {Damage} de daño a un enemigo aleatorio {Value1} ve{Value1:plural one='z' other='ces'}.\nAgrega una |Llama| a la parte superior de la pila de robo. Tiene |Reponer|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à un ennemi aléatoire {Value1} fois.\nAjoutez une |Flamme| en haut de la pioche. Elle a |Renfloue|.",
+        "de": "Verursache an einem zufälligen Feind {Value1} Mal {Damage} Schaden.\nFüge eine |Flamme| oben auf deinen Ziehstapel hinzu. Sie hat |Nachschub|.",
+        "uk": "Завдає {Damage} шкоди випадковому ворогу {Value1:plural one='% раз' few='% рази' many='% разів'}.\nДодає |Полум'я| наверх стосу добору. Воно матиме |Поповнюється|.",
+        "ru": "Наносит {Damage} урона случайному врагу {Value1:plural one='% раз' few='% раза' many='% раз' other='% раз'}.\nДобавляет |Пламя| на верх стопки добора. Эта карта получает |Добор|.",
+        "hu": "{Damage} sebzést okoz egy véletlen ellenfélnek {Value1} alkalommal.\nEgy |Lángot| tesz a húzóhalom tetejére. |Újratölt| van rajta.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'} losowym celom.\nDodaj |Płomień| na wierzch stosu doboru. Ma |Dopełnienie|.",
+        "vi": "Gây {Damage} sát thương ngẫu nhiên {Value1} lần lên kẻ địch.\nThêm 1 lá |Hỏa Diễm| lên trên cùng Chồng Bài Bốc. Lá này có |Lấp Đầy|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Zhuizongfu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Homing Amulet",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "追蹤符",
+        "ja": "ホーミングアミュレット",
+        "ko": "호밍 애뮬릿",
+        "es": "Amuleto teledirigido",
+        "fr": "Amulette à Tête Chercheuse",
+        "de": "Zielsuchendes Amulett",
+        "uk": "Амулет Самонаведення",
+        "ru": "Самонаводящийся талисман",
+        "hu": "Követő Amulett",
+        "pl": "Samonaprowadzający Amulet",
+        "vi": "Bùa Truy Tung"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "DreamInnate",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Innate Dream",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "夢想天生",
+        "ja": "夢想天生",
+        "ko": "몽상천생",
+        "es": "Sueño Innato",
+        "fr": "Rêve inné",
+        "de": "Angeborener Traum",
+        "uk": "Вроджений Сон",
+        "ru": "Врождённая мечта",
+        "hu": "Veleszületett Álom",
+        "pl": "Wrodzony Sen",
+        "vi": "Mộng Tưởng Thiên Sinh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "DreamInnate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, immunity to |Damage| and |Negative Effects| from enemies.\n{PlayerName}'s Attack cards cost {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "免疫來自敵人的|傷害|和|負面效果|一回合。\n本回合{PlayerName}的攻擊牌費用變為{Mana}。",
+        "ja": "このターン、敵から受ける|ダメージ|と|デバフ|を無効化する。\n{PlayerName}の攻撃カードのコストは{Mana}になる。",
+        "ko": "이번 턴 동안 적이 가하는 |피해|와 |디버프|에 면역이 됩니다.\n이번 턴에 {PlayerName}의 공격 카드 코스트는 {Mana}가 됩니다.",
+        "es": "Durante este turno, obtén inmunidad al |Daño| y a los |Efectos negativos| de los enemigos.\nLas cartas de Ataque de {PlayerName} cuestan {Mana} este turno.",
+        "fr": "Ce tour-ci, immunisez-vous contre les |Dégâts| et les |Malus| des ennemis.\nLes cartes d'Attaque de {PlayerName} coûtent {Mana} ce tour-ci.",
+        "de": "Erhalte in diesem Zug Immunität gegen |Schaden| und |negative Effekte| von Feinden.\n{PlayerName}s Angriffskarten kosten in diesem Zug {Mana}.",
+        "uk": "Цього ходу отримуєш імунітет до |Шкоди| й |Негативних ефектів| від ворогів.\nЦього ходу {PlayerName} розігрує карти атаки за {Mana}.",
+        "ru": "В этом ходу действует иммунитет к |Урону| и |Отрицательным эффектам| от врагов.\nВ этом ходу {PlayerName} разыгрывает карты атаки за {Mana}.",
+        "hu": "Ebben a fordulóban immunitást ad az ellenségektől származó |Sebzés| és |Negatív hatások| ellen.\nEbben a fordulóban {PlayerName} Támadás kártyáinak költsége {Mana} mana.",
+        "pl": "W tej turze zyskaj odporność na |Obrażenia| i |Negatywne efekty| pochodzące od wrogów.\nW tej turze {PlayerName} zagrywa karty Ataku za {Mana}.",
+        "vi": "Trong lượt này, miễn nhiễm với |Sát Thương| và |Hiệu Ứng Bất Lợi| từ kẻ địch.\nCác lá Tấn Công của {PlayerName} có phí {Mana} trong lượt này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitA",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "First exhibit",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "第一件展品",
+        "zh-Hant": "第一件展品",
+        "ja": "最初の展示品",
+        "ko": "첫 번째 전시품",
+        "es": "Primera exhibición",
+        "fr": "Premier objet d’exposition",
+        "de": "Erstes Ausstellungsstück",
+        "uk": "Перший експонат",
+        "ru": "Первый экспонат",
+        "hu": "Első kiállítási tárgy",
+        "pl": "Pierwszy eksponat",
+        "vi": "Vật trưng bày thứ nhất"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |SampleCharacter| are added to the card pool.\nAt the start of the first turn each combat, add a |Rainbow| to the hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{Mana}。|示例角色|的专属卡牌会加入牌池。\n每场战斗的首个回合开始时，将一张|幻虹|加入手中。",
+        "zh-Hant": "提供基礎法力{Mana}。|範例角色|的專屬卡牌會加入牌池。\n每場戰鬥的首個回合開始時，將一張|幻虹|加入手中。",
+        "ja": "マナ基盤に{Mana}を加え、|サンプルキャラクター|専用のカードが出現するようになる。\n各戦闘の最初のターン開始時、|幻虹|を手札に加える。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |샘플 캐릭터|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투의 첫 턴 시작 시 |채홍|을 한 장 얻습니다.",
+        "es": "Agrega {Mana} al maná base. Las cartas exclusivas del |personaje de ejemplo| se agregan al grupo de cartas.\nAl comienzo del primer turno de cada combate, agrega un |Arcoíris| a la mano.",
+        "fr": "Ajoute {Mana} à la base de mana. Les cartes du |personnage d’exemple| sont ajoutées aux cartes disponibles.\nAu début du premier tour de chaque combat, ajoutez un |Arc-en-ciel| à la main.",
+        "de": "Fügt {Mana} der Manabasis hinzu. Die exklusiven Karten des |Beispielcharakters| werden dem Kartenpool hinzugefügt.\nFüge zu Beginn des ersten Zuges jedes Kampfes einen |Regenbogen| deiner Hand hinzu.",
+        "uk": "Додає {Mana} до загальної мани. Карти, унікальні для |персонажа-зразка|, потрапляють до вибору карт.\nНа початку першого ходу кожної битви додає |Веселку| в руку.",
+        "ru": "Добавляет {Mana} к базовой мане. В пул карт добавляются эксклюзивные карты |персонажа-примера|.\nВ начале первого хода каждого боя добавляет |Радугу| в руку.",
+        "hu": "{Mana} manát tesz a manabázisba. A |mintakarakter| egyedi kártyái bekerülnek a kártyakészletbe.\nMinden csata első fordulójának elején kézbe tesz egy |Szivárványt|.",
+        "pl": "Dodaje {Mana} do bazy many. Unikalne karty |przykładowej postaci| trafiają do puli kart.\nNa początku pierwszej tury każdej walki dodaj |Tęczę| do ręki.",
+        "vi": "Thêm {Mana} vào kho mana. Các lá bài riêng của |nhân vật mẫu| được thêm vào nguồn thẻ.\nVào đầu lượt đầu tiên của mỗi trận đấu, thêm 1 lá |Cầu Vồng| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitB",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Second Exhibit",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "第二件展品",
+        "zh-Hant": "第二件展品",
+        "ja": "2つ目の展示品",
+        "ko": "두 번째 전시품",
+        "es": "Segunda exhibición",
+        "fr": "Deuxième objet d’exposition",
+        "de": "Zweites Ausstellungsstück",
+        "uk": "Другий експонат",
+        "ru": "Второй экспонат",
+        "hu": "Második kiállítási tárgy",
+        "pl": "Drugi eksponat",
+        "vi": "Vật trưng bày thứ hai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "ExhibitsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |SampleCharacter| are added to the card pool.\nAt the end of {PlayerName}'s turn, increase this exhibit's counter by {Value1}.\nResets at the end of combat.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hans": "提供基础法力{Mana}。|示例角色|的专属卡牌会加入牌池。\n{PlayerName}的回合结束时，此展品的计数增加 {Value1} 。\n战斗结束时重置计数。",
+        "zh-Hant": "提供基礎法力{Mana}。|範例角色|的專屬卡牌會加入牌池。\n{PlayerName}的回合結束時，此展品的計數增加 {Value1} 。\n戰鬥結束時重置計數。",
+        "ja": "マナ基盤に{Mana}を加え、|サンプルキャラクター|専用のカードが出現するようになる。\n{PlayerName}のターン終了時、この展示品のカウントを{Value1}増やす。\n戦闘終了時にカウントをリセットする。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |샘플 캐릭터|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 턴 종료 시 이 전시품의 카운터가 {Value1} 증가합니다.\n전투가 끝나면 카운터가 초기화됩니다.",
+        "es": "Agrega {Mana} al maná base. Las cartas exclusivas del |personaje de ejemplo| se agregan al grupo de cartas.\nAl final del turno de {PlayerName}, aumenta el contador de esta exhibición en {Value1}.\nSe reinicia al final del combate.",
+        "fr": "Ajoute {Mana} à la base de mana. Les cartes du |personnage d’exemple| sont ajoutées aux cartes disponibles.\nÀ la fin du tour de {PlayerName}, augmentez le compteur de cet objet d’exposition de {Value1}.\nIl se réinitialise à la fin du combat.",
+        "de": "Fügt {Mana} der Manabasis hinzu. Die exklusiven Karten des |Beispielcharakters| werden dem Kartenpool hinzugefügt.\nErhöhe den Zähler dieses Ausstellungsstücks am Ende des Zuges von {PlayerName} um {Value1}.\nDer Zähler wird am Ende des Kampfes zurückgesetzt.",
+        "uk": "Додає {Mana} до загальної мани. Карти, унікальні для |персонажа-зразка|, потрапляють до вибору карт.\nНаприкінці свого ходу {PlayerName} збільшує лічильник цього експоната на {Value1}.\nНаприкінці битви лічильник скидається.",
+        "ru": "Добавляет {Mana} к базовой мане. В пул карт добавляются эксклюзивные карты |персонажа-примера|.\nКогда {PlayerName} заканчивает свой ход, счётчик этого экспоната увеличивается на {Value1}.\nСчётчик сбрасывается в конце боя.",
+        "hu": "{Mana} manát tesz a manabázisba. A |mintakarakter| egyedi kártyái bekerülnek a kártyakészletbe.\n{PlayerName} fordulója végén {Value1} egységgel növeli ennek a kiállítási tárgynak a számlálóját.\nA csata végén a számláló visszaáll.",
+        "pl": "Dodaje {Mana} do bazy many. Unikalne karty |przykładowej postaci| trafiają do puli kart.\nGdy {PlayerName} kończy turę, zwiększ licznik tego eksponatu o {Value1}.\nLicznik jest resetowany na końcu walki.",
+        "vi": "Thêm {Mana} vào kho mana. Các lá bài riêng của |nhân vật mẫu| được thêm vào nguồn thẻ.\nVào cuối lượt của {PlayerName}, tăng bộ đếm của vật trưng bày này thêm {Value1}.\nBộ đếm được đặt lại khi kết thúc trận đấu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add {Level:plural one='a |Yin-Yang Orb|' other='|Yin-Yang Orbs|'} to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，將{Level:plural one='|陰陽玉|' other='|陰陽玉|'}加入手中。",
+        "ja": "{PlayerName}のターン開始時、{Level:plural one='|陰陽玉|を1枚' other='|陰陽玉|を'}手札に加える。",
+        "ko": "{PlayerName}의 턴 시작 시 {Level:plural one='|음양옥|을 한 장' other='|음양옥|을'} 얻습니다.",
+        "es": "Al comienzo del turno de {PlayerName}, agrega {Level:plural one='un |Orbe yin-yang|' other='|Orbes yin-yang|'} a la mano.",
+        "fr": "Au début du tour de {PlayerName}, ajoutez {Level:plural one='un |Orbe Yin-Yang|' other='des |Orbes Yin-Yang|'} à la main.",
+        "de": "Füge zu Beginn des Zuges von {PlayerName} {Level:plural one='eine |Yin-Yang-Kugel|' other='|Yin-Yang-Kugeln|'} deiner Hand hinzu.",
+        "uk": "На початку свого ходу {PlayerName} додає {Level:plural one='|Сферу Їнь-Ян|' other='|Сфери Їнь-Ян|'} в руку.",
+        "ru": "В начале своего хода {PlayerName} добавляет {Level:plural one='|Сферу Инь-Ян|' other='|Сферы Инь-Ян|'} в руку.",
+        "hu": "{PlayerName} fordulója elején {Level:plural one='egy |Jin-Jang Gömböt|' other='|Jin-Jang Gömböket|'} tesz a kézbe.",
+        "pl": "Gdy {PlayerName} zaczyna turę, dodaj {Level:plural one='|Kulę Yin-Yang|' other='|Kule Yin-Yang|'} do ręki.",
+        "vi": "Vào đầu lượt của {PlayerName}, thêm {Level:plural one='1 lá |Âm Dương Ngọc|' other='các lá |Âm Dương Ngọc|'} lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add |Yin-Yang Orbs| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，將|陰陽玉|加入手中。",
+        "ja": "{PlayerName}のターン開始時、|陰陽玉|を手札に加える。",
+        "ko": "{PlayerName}의 턴 시작 시 |음양옥|을 얻습니다.",
+        "es": "Al comienzo del turno de {PlayerName}, agrega |Orbes yin-yang| a la mano.",
+        "fr": "Au début du tour de {PlayerName}, ajoutez des |Orbes Yin-Yang| à la main.",
+        "de": "Füge zu Beginn des Zuges von {PlayerName} |Yin-Yang-Kugeln| deiner Hand hinzu.",
+        "uk": "На початку свого ходу {PlayerName} додає |Сфери Їнь-Ян| в руку.",
+        "ru": "В начале своего хода {PlayerName} добавляет |Сферы Инь-Ян| в руку.",
+        "hu": "{PlayerName} fordulója elején |Jin-Jang Gömböket| tesz a kézbe.",
+        "pl": "Gdy {PlayerName} zaczyna turę, dodaj |Kule Yin-Yang| do ręki.",
+        "vi": "Vào đầu lượt của {PlayerName}, thêm các lá |Âm Dương Ngọc| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Birth of Yin-Yang",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "太極生兩儀",
+        "ja": "太極は両儀を生ず",
+        "ko": "음양의 탄생",
+        "es": "El nacimiento del yin-yang",
+        "fr": "La Naissance du Yin-Yang",
+        "de": "Die Geburt des Yin-Yang",
+        "uk": "Становлення Їнь-Ян",
+        "ru": "Рождение Инь-Ян",
+        "hu": "Jin-Jang Születése",
+        "pl": "Narodziny Yin-Yang",
+        "vi": "Thái Cực Sinh Lưỡng Nghi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MomentPowerSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Instant Dimensional Rift",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "刹那亞空穴",
+        "ja": "刹那亜空穴",
+        "ko": "찰나아공혈",
+        "es": "Grieta dimensional instantánea",
+        "fr": "Faille Dimensionnelle Instantanée",
+        "de": "Sofortiger Dimensionsriss",
+        "uk": "Миттєвий Просторовий Розлом",
+        "ru": "Мгновенный пространственный разлом",
+        "hu": "Azonnali Dimenziós Rés",
+        "pl": "Natychmiastowa Wymiarowa Wyrwa",
+        "vi": "Sát Na Á Không Huyệt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MomentPowerSe",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "每当{OwnerName}失去|暂得火力|或|暂得灵力|或|神恩|时，其中 {Rate}% 不会失去。",
+      "sourceResource": "StatusEffectsZhHans.yaml",
+      "values": {
+        "zh-Hant": "每當{OwnerName}失去|暫得火力|或|暫得靈力|或|神恩|時，其中 {Rate}% 不會失去。",
+        "ja": "{OwnerName}が|臨時火力|、|臨時霊力|、|神恩|のいずれかを失うとき、失う分の{Rate}%を失わずに済む。",
+        "ko": "{OwnerName}가 |일시 화력|, |일시 영력| 또는 |은총|을 잃을 때마다, 잃을 수치 중 {Rate}%를 잃지 않습니다.",
+        "es": "Cuando {OwnerName} pierde |Poder temporal|, |Espíritu temporal| o |Gracia divina|, conserva el {Rate} % de la cantidad que iba a perder.",
+        "fr": "Lorsque {OwnerName} perd de la |Puissance temporaire|, de l'|Esprit temporaire| ou de la |Faveur divine|, la perte est réduite de {Rate} %.",
+        "de": "Wenn {OwnerName} |temporäre Feuerkraft|, |temporären Geist| oder |Göttliche Gunst| verliert, wird der Verlust um {Rate} % verringert.",
+        "uk": "Щоразу, коли {OwnerName} втрачає |Тимчасову Силу|, |Тимчасовий Дух| або |Благодать|, втрата зменшується на {Rate}%.",
+        "ru": "Когда {OwnerName} теряет |Временную Огневую мощь|, |Временную Духовность| или |Божественную милость|, потеря уменьшается на {Rate}%.",
+        "hu": "Amikor {OwnerName} |Ideiglenes Tűzerőt|, |Ideiglenes Lelket| vagy |Isteni Szívességet| veszít, a veszteség {Rate}%-kal csökken.",
+        "pl": "Za każdym razem, gdy {OwnerName} traci |Tymczasową Moc|, |Tymczasowe Uduchowienie| lub |Boską Przychylność|, strata zmniejsza się o {Rate}%.",
+        "vi": "Mỗi khi {OwnerName} mất |Hỏa Lực Tạm Thời|, |Linh Lực Tạm Thời| hoặc |Phước Lành|, lượng bị mất giảm đi {Rate}%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MomentPowerSe",
+        "Brief"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "每当{OwnerName}失去|暂得火力|或|暂得灵力|或|神恩|时，其中若干点不会失去。",
+      "sourceResource": "StatusEffectsZhHans.yaml",
+      "values": {
+        "zh-Hant": "每當{OwnerName}失去|暫得火力|或|暫得靈力|或|神恩|時，其中若干點不會失去。",
+        "ja": "{OwnerName}が|臨時火力|、|臨時霊力|、|神恩|のいずれかを失うとき、その一部を失わずに済む。",
+        "ko": "{OwnerName}가 |일시 화력|, |일시 영력| 또는 |은총|을 잃을 때마다, 잃을 수치의 일부를 잃지 않습니다.",
+        "es": "Cuando {OwnerName} pierde |Poder temporal|, |Espíritu temporal| o |Gracia divina|, conserva parte de la cantidad que iba a perder.",
+        "fr": "Lorsque {OwnerName} perd de la |Puissance temporaire|, de l'|Esprit temporaire| ou de la |Faveur divine|, une partie de la perte est évitée.",
+        "de": "Wenn {OwnerName} |temporäre Feuerkraft|, |temporären Geist| oder |Göttliche Gunst| verliert, wird ein Teil des Verlusts verhindert.",
+        "uk": "Щоразу, коли {OwnerName} втрачає |Тимчасову Силу|, |Тимчасовий Дух| або |Благодать|, частини втрати вдається уникнути.",
+        "ru": "Когда {OwnerName} теряет |Временную Огневую мощь|, |Временную Духовность| или |Божественную милость|, часть потери предотвращается.",
+        "hu": "Amikor {OwnerName} |Ideiglenes Tűzerőt|, |Ideiglenes Lelket| vagy |Isteni Szívességet| veszít, a veszteség egy része elmarad.",
+        "pl": "Za każdym razem, gdy {OwnerName} traci |Tymczasową Moc|, |Tymczasowe Uduchowienie| lub |Boską Przychylność|, część straty zostaje powstrzymana.",
+        "vi": "Mỗi khi {OwnerName} mất |Hỏa Lực Tạm Thời|, |Linh Lực Tạm Thời| hoặc |Phước Lành|, một phần lượng bị mất được giữ lại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "DreamInnateSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Innate Dream",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "夢想天生",
+        "ja": "夢想天生",
+        "ko": "몽상천생",
+        "es": "Sueño Innato",
+        "fr": "Rêve inné",
+        "de": "Angeborener Traum",
+        "uk": "Вроджений Сон",
+        "ru": "Врождённая мечта",
+        "hu": "Veleszületett Álom",
+        "pl": "Wrodzony Sen",
+        "vi": "Mộng Tưởng Thiên Sinh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "DreamInnateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} is immune to |Damage| and |Negative Effects| from enemies, and Attack cards cost {Mana}. {Duration} turns remaining. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}免疫來自敵人的|傷害|和|負面效果|，攻擊牌費用變為{Mana}。剩餘 {Duration} 回合。",
+        "ja": "{OwnerName}は、敵から受ける|ダメージ|と|デバフ|を無効化する。攻撃カードのコストは{Mana}になる。残り{Duration}ターン。",
+        "ko": "{OwnerName}는 적이 가하는 |피해| 및 |디버프|에 면역이 됩니다. 공격 카드 코스트가 {Mana}가 됩니다. 남은 턴: {Duration}.",
+        "es": "{OwnerName} es inmune al |Daño| y a los |Efectos negativos| de los enemigos, y sus cartas de Ataque cuestan {Mana}. {Duration:plural one='Queda % turno' other='Quedan % turnos'}.",
+        "fr": "{OwnerName} est immunisée contre les |Dégâts| et les |Malus| des ennemis, et ses cartes d'Attaque coûtent {Mana}. {Duration:plural one='Il reste % tour' other='Il reste % tours'}.",
+        "de": "{OwnerName} ist immun gegen |Schaden| und |negative Effekte| von Feinden. Ihre Angriffskarten kosten {Mana}. Noch {Duration:plural one='% Zug' other='% Züge'}.",
+        "uk": "{OwnerName} має імунітет до |Шкоди| й |Негативних ефектів| від ворогів, а карти атаки коштують {Mana}. Залишилося {Duration:plural one='% хід' few='% ходи' many='% ходів' other='% ходів'}.",
+        "ru": "{OwnerName} невосприимчива к |Урону| и |Отрицательным эффектам| от врагов, а карты атаки стоят {Mana}. Осталось {Duration:plural one='% ход' few='% хода' many='% ходов' other='% ходов'}.",
+        "hu": "{OwnerName} immunis az ellenségektől származó |Sebzésre| és |Negatív hatásokra|, és Támadás kártyáinak költsége {Mana} mana. Még {Duration} fordulóig tart.",
+        "pl": "{OwnerName} jest odporna na |Obrażenia| i |Negatywne efekty| pochodzące od wrogów, a jej karty Ataku kosztują {Mana}. Pozostało {Duration:plural one='% tura' few='% tury' many='% tur' other='% tur'}.",
+        "vi": "{OwnerName} miễn nhiễm với |Sát Thương| và |Hiệu Ứng Bất Lợi| từ kẻ địch, và các lá Tấn Công có phí {Mana}. Còn {Duration} lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "DreamInnateSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} is immune to |Damage| and |Negative Effects| from enemies, and Attack cards cost {Mana}. Lasts for a certain number of turns.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}免疫來自敵人的|傷害|和|負面效果|，攻擊牌費用變為{Mana}。持續一定的回合數。",
+        "ja": "{OwnerName}は、敵から受ける|ダメージ|と|デバフ|を無効化する。攻撃カードのコストは{Mana}になる。一定のターン数の間持続する。",
+        "ko": "{OwnerName}는 적이 가하는 |피해| 및 |디버프|에 면역이 됩니다. 공격 카드 코스트가 {Mana}가 됩니다. 일정한 턴 동안 지속됩니다.",
+        "es": "{OwnerName} es inmune al |Daño| y a los |Efectos negativos| de los enemigos, y sus cartas de Ataque cuestan {Mana}. Dura un número determinado de turnos.",
+        "fr": "{OwnerName} est immunisée contre les |Dégâts| et les |Malus| des ennemis, et ses cartes d'Attaque coûtent {Mana}. Dure un certain nombre de tours.",
+        "de": "{OwnerName} ist immun gegen |Schaden| und |negative Effekte| von Feinden. Ihre Angriffskarten kosten {Mana}. Hält eine bestimmte Anzahl von Zügen lang an.",
+        "uk": "{OwnerName} має імунітет до |Шкоди| й |Негативних ефектів| від ворогів, а карти атаки коштують {Mana}. Триває певну кількість ходів.",
+        "ru": "{OwnerName} невосприимчива к |Урону| и |Отрицательным эффектам| от врагов, а карты атаки стоят {Mana}. Длится определённое число ходов.",
+        "hu": "{OwnerName} immunis az ellenségektől származó |Sebzésre| és |Negatív hatásokra|, és Támadás kártyáinak költsége {Mana} mana. Bizonyos számú fordulóig tart.",
+        "pl": "{OwnerName} jest odporna na |Obrażenia| i |Negatywne efekty| pochodzące od wrogów, a jej karty Ataku kosztują {Mana}. Trwa przez określoną liczbę tur.",
+        "vi": "{OwnerName} miễn nhiễm với |Sát Thương| và |Hiệu Ứng Bất Lợi| từ kẻ địch, và các lá Tấn Công có phí {Mana}. Kéo dài một số lượt nhất định."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "UltimateSkillsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltA",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Title",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hans": "标题",
+        "zh-Hant": "標題",
+        "ja": "題名",
+        "ko": "제목",
+        "es": "Título",
+        "fr": "Titre",
+        "de": "Titel",
+        "uk": "Назва",
+        "ru": "Название",
+        "hu": "Cím",
+        "pl": "Tytuł",
+        "vi": "Tiêu đề"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "UltimateSkillsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltA",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Ultimate A",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hans": "符卡 A",
+        "zh-Hant": "符卡 A",
+        "ja": "スペルカードA",
+        "ko": "스펠 카드 A",
+        "es": "Carta de hechizo A",
+        "fr": "Carte de sort A",
+        "de": "Zauberkarte A",
+        "uk": "Карта заклинання A",
+        "ru": "Карта заклинания A",
+        "hu": "Varázskártya A",
+        "pl": "Karta zaklęcia A",
+        "vi": "Thẻ Phép A"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "UltimateSkillsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hans": "对指定的敌人造成 {Damage} 点|精准|的伤害。",
+        "zh-Hant": "對指定的敵人造成 {Damage} 點|精準|的傷害。",
+        "ja": "{Damage}ダメージを与える。|精密|。",
+        "ko": "선택한 적에게 반드시 |명중|하는 {Damage}의 피해를 가합니다.",
+        "es": "Inflige {Damage} de daño. |Certero|.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n|Précis|",
+        "de": "Verursache {Damage} |präzisen| Schaden.",
+        "uk": "Завдає {Damage} шкоди. |Точна|",
+        "ru": "Наносит {Damage} урона.\n|Точность|",
+        "hu": "{Damage} sebzést okoz. |Pontos|",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. |Celna|",
+        "vi": "Gây {Damage} sát thương |Chuẩn Xác|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "UltimateSkillsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltB",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Title",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hans": "标题",
+        "zh-Hant": "標題",
+        "ja": "題名",
+        "ko": "제목",
+        "es": "Título",
+        "fr": "Titre",
+        "de": "Titel",
+        "uk": "Назва",
+        "ru": "Название",
+        "hu": "Cím",
+        "pl": "Tytuł",
+        "vi": "Tiêu đề"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "UltimateSkillsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltB",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Ultimate B",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hans": "符卡 B",
+        "zh-Hant": "符卡 B",
+        "ja": "スペルカードB",
+        "ko": "스펠 카드 B",
+        "es": "Carta de hechizo B",
+        "fr": "Carte de sort B",
+        "de": "Zauberkarte B",
+        "uk": "Карта заклинання B",
+        "ru": "Карта заклинания B",
+        "hu": "Varázskártya B",
+        "pl": "Karta zaklęcia B",
+        "vi": "Thẻ Phép B"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "UltimateSkillsEn.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Weak|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n施加 {Value1} 回合|虚弱|。\n|精准|",
+        "zh-Hant": "造成 {Damage} 點傷害。\n施加 {Value1} 回合|虛弱|。\n|精準|",
+        "ja": "{Damage}ダメージを与える。\n|脱力|{Value1}を与える。\n|精密|。",
+        "ko": "피해를 {Damage} 줍니다.\n|허약|을 {Value1} 줍니다.\n|명중|",
+        "es": "Inflige {Damage} de daño.\nAplica {Value1} de |Débil|.\n|Certero|",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\nAppliquez {Value1} |Faible{Value1:plural one='' other='s'}|.\n|Précis|",
+        "de": "Verursache {Damage} Schaden.\nFüge {Value1} |Schwach| zu.\n|Präzise|",
+        "uk": "Завдає {Damage} шкоди.\nЗавдає {Value1} |Слабкості|.\n|Точна|",
+        "ru": "Наносит {Damage} урона.\nНакладывает {Value1} |Слабости|.\n|Точность|",
+        "hu": "{Damage} sebzést okoz.\n{Value1} |Gyengeséget| tesz a célpontra.\n|Pontos|",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż {Value1} |Bezsilności|.\n|Celna|",
+        "vi": "Gây {Damage} sát thương.\nYểm {Value1} |Suy Nhược|.\n|Chuẩn Xác|"
+      }
+    }
+  ]
+}

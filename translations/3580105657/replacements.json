@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "workshopId": "3580105657",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeEternalNight",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards cost {Mana2} more to play.\n{SelfName} cannot be removed or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全てのカードのコストが{Mana2}増える。\n{SelfName}は削除も変化もできない。"
+      },
+      "authorText": {
+        "ja": "全てのカードのコストが{Mana2}増える。\n{SelfName}は|廃棄|、除外、変化させられない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofLiberation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All bosses cannot lose life more than {Value1}% of their maximum life per turn.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全てのボスは1ターンに最大ライフの{Value1}%を超えてライフを失わない。",
+        "ko": "모든 보스는 한 턴에 최대 체력의 {Value1}%를 초과하여 체력을 잃지 않습니다.",
+        "zh-Hans": "所有首领每回合失去的生命值不能超过其最大生命值的 {Value1}%。"
+      },
+      "authorText": {
+        "ja": "全てのボスは1ターンに最大ライフの{Value1}%以上のダメージを受けない。",
+        "ko": "모든 보스는 한 턴에 최대 체력의 {Value1}% 이상 피해를 입지 않습니다.",
+        "zh-Hans": "BOSS每回合最多只能失去 {Value1}% 的最大生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Curse| is a negative exhibit that cannot be removed. Its effect strenghtens with each loop.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|呪い|はマイナス効果を持つ取り除くことのできない展示品である。その効果はループするごとに強くなる。"
+      },
+      "authorText": {
+        "ja": "|呪い|はマイナス効果を持つ取り除くことのできない展示品である。|呪い|の効果はループするごとに強くなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EndlessMode",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Curse| is a negative exhibit that cannot be removed. Its effect strenghtens with each loop.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|呪い|はマイナス効果を持つ取り除くことのできない展示品である。その効果はループするごとに強くなる。"
+      },
+      "authorText": {
+        "ja": "|呪い|はマイナス効果を持つ取り除くことのできない展示品である。|呪い|の効果はループするごとに強くなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofBattery",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce <sprite=\"Point\" name=\"Power\"> gained by {Counter}%. Increased by {Value1}% per loop, up to {Value2}%.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "得られる<sprite=\"Point\" name=\"Power\">が{Counter}%減少する。ループするごとに{Value1}%増加する（最大{Value2}%）。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のスペルカードの最大チャージ回数を増やすことはできない。\n得られる<sprite=\"Point\" name=\"Power\">は{Counter}%減少する。ループするごとに減少量が{Value1}%大きくなる、最大{Value2}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeBrick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be played, copied, moved, discarded, |Exiled|, removed, or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}は使用、複製、移動、捨てること、|廃棄|、削除、変化のいずれもできない。"
+      },
+      "authorText": {
+        "ja": "{SelfName}は使用も複製もできず、移動、|廃棄|、消滅、変化させることはできず、捨てることもできない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofMicrotransaction",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} advances a level, lose {Counter} <sprite=\"Point\" name=\"Gold\">. Increased by {Value1} per loop, up to {Value2}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がフロアを進むたび、{Counter}<sprite=\"Point\" name=\"Gold\">を失う。ループするごとに{Value1}増加する（最大{Value2}）。"
+      },
+      "authorText": {
+        "ja": "|能力|カードを使用するためには<sprite=\"Point\" name=\"Gold\">{Counter}を支払う必要がある。ループするごとに金額が{Value1}増える、最大{Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeBrick",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be played, copied, moved, discarded, |Exiled|, removed, or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}は使用、複製、移動、捨てること、|廃棄|、削除、変化のいずれもできない。"
+      },
+      "authorText": {
+        "ja": "{SelfName}は使用も複製もできず、移動、|廃棄|、消滅、変化させることはできず、捨てることもできない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EndlessMode",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxJa.yaml",
+        "JadeBoxKo.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Defeating Act {Final} boss will send you back to Act 1. Each loop increases all enemies' stats.\nWhenever {PlayerName} loops, choose 1 of {Value1} random |Curses| to gain.\n|Current loop|: {Loop}\n|Current Hp Multiplier|: {HpMultiplier}%\n|Current Damage Multiplier|: {DamageMultiplier}%\n|Current Status Effect Multiplier|: {SeMultiplier}%",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "第{Final}章のボスを倒すと第1章に戻る。ループするごとに全ての敵のステータスが上昇する。\n{PlayerName}がループするたび、{Value1}つのランダムな|呪い|から1つを選んで得る。\n|現在のループ|：{Loop}\n|現在のライフ倍率|：{HpMultiplier}%\n|現在のダメージ倍率|：{DamageMultiplier}%\n|現在の状態効果倍率|：{SeMultiplier}%",
+        "ko": "제 {Final}장의 보스를 쓰러뜨리면 제 1장으로 돌아갑니다. 루프할 때마다 모든 적의 능력치가 상승합니다.\n{PlayerName}가 루프할 때마다 무작위 |저주| {Value1}개 중 1개를 골라 얻습니다.\n|현재 루프|: {Loop}\n|현재 체력 배율|: {HpMultiplier}%\n|현재 피해 배율|: {DamageMultiplier}%\n|현재 상태 효과 배율|: {SeMultiplier}%",
+        "zh-Hans": "击败第 {Final} 幕的首领后，回到第 1 幕。每次循环都会提升所有敌人的属性。\n{PlayerName}每次循环时，从 {Value1} 个随机的|诅咒|中选择一个获得。\n|当前循环|：{Loop}\n|当前生命倍率|：{HpMultiplier}%\n|当前伤害倍率|：{DamageMultiplier}%\n|当前状态效果倍率|：{SeMultiplier}%"
+      },
+      "authorText": {
+        "ja": "{Final}章のボスを撃破すると1章に戻る。ループするごとに全ての敵のステータスが上昇する。\n{PlayerName}がループするたび、{Value1}つのランダムな|呪い|から1つを選択して得る。",
+        "ko": "{Final}막의 보스를 쓰러뜨리면 다시 1막으로 돌아갑니다. 루프를 반복할수록 모든 적의 능력치가 상승합니다.\n{PlayerName}가 루프할 때마다, 무작위 |저주| {Value1}개 중 1개를 선택하여 획득합니다.",
+        "zh-Hans": "击败第 {Final} 幕的BOSS后，回到第 1 幕。每次循环，敌人都会变强。\n{PlayerName}每次循环时，从 {Value1} 个随机的|诅咒|中选择一个获得。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofEternalNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Long Night| would have added, add an |Eternal Night| instead.\nIncrease |Eternal Night|'s mana by {Mana} per {Value1} loops, up to {Mana2}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|永き夜|が加えられる場合、代わりに|永遠の夜|を加える。\nループ{Value1}回ごとに|永遠の夜|のマナを{Mana}増やす（最大{Mana2}）。",
+        "ko": "|기나긴 밤|이 추가될 때마다 대신 |영원한 밤|을 추가합니다.\n루프 {Value1}회마다 |영원한 밤|의 마나가 {Mana} 증가하며, 최대 {Mana2}까지 증가합니다.",
+        "zh-Hans": "每当将要加入|漫漫长夜|时，改为加入|永夜|。\n每 {Value1} 次循环使|永夜|的法力增加{Mana}，至多为{Mana2}。"
+      },
+      "authorText": {
+        "ja": "取得時、難題|永き夜の疲れ|を有効にする。\n|永き夜|が加えられる場合、代わりに|永遠の夜|を加える。\n{Value1}ループするごとに、|永遠の夜|の要求マナを{Mana}増やす。最大{Mana2}。",
+        "ko": "획득 시 |밤샘 피로|를 활성화합니다.\n|긴 밤|이 추가될 때마다 대신 |영원의 밤|이 추가됩니다.\n루프 {Value1}회마다 |영원의 밤|의 마나가 {Mana}만큼 증가하며, 최대 {Mana2}까지 올라갑니다.",
+        "zh-Hans": "获取时，启用|长夜的疲惫|。\n|漫漫长夜|无法被自身以外的效果|放逐|，打出卡牌次数增加 {Counter} 张。每次循环增加 {Value1} 张，至多为 {Value2} 张。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofFortress",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All enemies gain |Barrier| equal to their maximum life.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての敵は自身の最大ライフに等しい|バリア|を得る。"
+      },
+      "authorText": {
+        "ja": "全ての敵は戦闘開始時または召喚された時、自身の最大ライフに等しい|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "EndlessMode",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelKo.yaml"
+      ],
+      "path": [
+        "EndlessModeWangling",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Death Butterfly",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "사접령"
+      },
+      "authorText": {
+        "ko": "사접령령"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofTengu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "During odd-numbered round, {PlayerName}'s attacks cannot be |Accurate|.\nDuring even-numbered round, all enemy attacks are |Accurate|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "홀수 라운드에는 {PlayerName}의 공격이 |명중|을 가질 수 없습니다.\n짝수 라운드에는 모든 적의 공격이 |명중|을 가집니다."
+      },
+      "authorText": {
+        "ko": "홀수 턴에는 {PlayerName}의 공격이 |명중|할 수 없습니다.\n짝수 턴에는 모든 적의 공격이 |명중|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EndlessMode",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeEternalNight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards cost {Mana2} more to play.\n{SelfName} cannot be removed or transformed.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全てのカードのコストが{Mana2}増える。\n{SelfName}は削除も変化もできない。"
+      },
+      "authorText": {
+        "ja": "全てのカードのコストが{Mana2}増える。\n{SelfName}は|廃棄|、除外、変化させられない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofSmallHand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The maximum hand size is reduced by {Value1}.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札の上限が{Value1}枚減る。",
+        "zh-Hans": "手牌上限减少 {Value1} 张。"
+      },
+      "authorText": {
+        "ja": "戦闘開始時、|レンガ|を{Value1}枚手札に加える。",
+        "zh-Hans": "战斗开始时，将 2 张|砖头|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "EndlessMode",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml",
+        "ExhibitZhHans.yaml"
+      ],
+      "path": [
+        "EndlessModeCurseofUnmotivated",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName}'s attacks deal {Counter}% less damage. Increased by {Value1}% per loop, up to {Value2}%.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の攻撃が与えるダメージが{Counter}%減少する。ループするごとに{Value1}%増加する（最大{Value2}%）。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}の攻撃が与えるダメージは{Counter}%減少する。ループするごとに減少量が{Value1}%大きくなる、最大{Value2}%。\n|スペルカード|を使用すると戦闘終了までこの効果は無効化される。"
+      }
+    }
+  ]
+}

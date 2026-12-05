@@ -1,0 +1,3682 @@
+{
+  "schema": 1,
+  "workshopId": "3634746504",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AlwaysWatching",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Always Watching",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "늘 지켜보고 있다"
+      },
+      "authorText": {
+        "ko": "지켜보고있다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "Momiji",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "ExpelleesCanan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nGain {Value2} Block.\nApply {Value1} |Firepower Down| to all enemies.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n{Value2}ブロックを得る。\n敵全体に|火力ダウン|{Value1}を与える。\n|精密|",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n방어를 {Value2} 얻습니다.\n모든 적에게 |화력 소실|을 {Value1} 줍니다.\n|명중|"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n{Value2}ブロックを得る。\n敵全体に|臨時火力|{Value1}を与える。\n|精密|",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|방어|를 {Value2} 얻습니다.\n모든 적에게 |화력 감소|를 {Value1} 줍니다.\n|명중|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WoodlandSentry",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} life.\nAt the end of {PlayerName}'s turn, gain {Value1} |Block| for each card in hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value2}回復する。\n{PlayerName}のターン終了時、手札1枚につき{Value1}|ブロック|を得る。",
+        "ko": "체력을 {Value2} 회복합니다.\n{PlayerName}의 턴 종료 시 손에 있는 카드 1장당 |방어|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "ライフ{Value2}を回復する。\n{PlayerName}のターン終了時、手札1枚につき{Value1}|ブロック|を得る。",
+        "ko": "체력을 {Value2} 얻습니다.\n{PlayerName}의 턴 종료 시, 손에 있는 카드 1장당 |방어|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PlungePool",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nGain additional |Barrier| Equal to {PlayerName}'s |Retaliation|. ({ReflectShield})",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n{PlayerName}の|報復|に等しい|バリア|を追加で得る。({ReflectShield})",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n{PlayerName}의 |보복|만큼 |보호막|을 추가로 얻습니다. ({ReflectShield})"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n追加で{PlayerName}の|報復|に等しい|バリア|を得る。({ReflectShield})",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n{PlayerName}의 |보복|에 따라 추가로 |보호막|을 얻습니다. ({ReflectShield})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PatientHunter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "gain {Block} |Block|. Block is not lost at the start of {PlayerName}'s next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}の次のターン開始時、ブロックは失われない。",
+        "ko": "|방어|를 {Block} 얻습니다. {PlayerName}의 다음 턴 시작 시 방어가 사라지지 않습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|ブロック保留|。",
+        "ko": "|방어|를 {Block} 얻습니다. {PlayerName}의 다음 턴까지 |방어|가 사라지지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MomijiReflect",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nGain {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}回復する。\n{Shield}|バリア|を得る。",
+        "ko": "체력을 {Value1} 회복합니다.\n|보호막|을 {Shield} 얻습니다."
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}回復する。\n{Shield}バリアを得る。",
+        "ko": "체력을 {Value1} 얻습니다.\n|보호막|을 {Shield} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TrainingRecord",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf this is the first time a {SelfName} has been played this combat, upgrade a random card in {PlayerName}'s deck based on the targeted enemy's intention.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこの戦闘で{SelfName}を初めて使用した場合、対象の敵の行動予定に応じて{PlayerName}のデッキのカードをランダムに1枚アップグレードする。",
+        "ko": "피해를 {Damage} 줍니다.\n이 전투에서 {SelfName}을 처음 사용했다면, 대상 적의 의도에 따라 {PlayerName}의 덱에서 무작위 카드 1장을 강화합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこの戦闘において{SelfName}が最初に使われたカードならば、相手の行動に基づいて{PlayerName}のデッキのカードをランダムに1枚アップグレードする。",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}이 이 전투에서 처음으로 사용된 경우, {PlayerName}의 덱에서 무작위 카드 1장을 대상 적의 행동에 따라 강화합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TirelessGuardSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever |Reflection| is triggered, gain |Reflection| equal to half the damage dealt.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|が発動する度に、与えたダメージの半分に等しい|反射|を得る。",
+        "ko": "|반사|가 발동할 때마다 준 피해의 절반만큼 |반사|를 얻습니다."
+      },
+      "authorText": {
+        "ja": "|反射|が発動する度に、|反射|で与えたダメージの半分の|反射|を得る。",
+        "ko": "|반사|가 발동할 때마다 입힌 피해의 절반만큼 |반사|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "OffensiveIntention",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "\"An Offensive Intention is one of the following Intentions: |Attack|, |Debuff|, |Status|, |Detonate|, or |Spell Card|.\"",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃予定とは、次のいずれかの行動予定のことである：|攻撃|、|デバフ|、|状態異常|、|爆発|、|スペルカード|。",
+        "ko": "공격 의도는 다음 중 하나입니다: |공격|, |약화|, |상태이상|, |폭발|, |스펠 카드|."
+      },
+      "authorText": {
+        "ja": "攻撃姿勢は次のいずれかに該当する行動である。\n\n|攻撃|、|デバフ|、|状態異常|、|爆発|、|スペルカード|",
+        "ko": "\"공격 의도는 다음 중 하나입니다: |공격|, |상태 이상|, |상태|, |폭발|,|스펠 카드|\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FarSight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "gain {Value1} |Reflection|. If any enemy intends to attack, gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|{Value1}を得る。攻撃を予定している敵がいる場合、{Block}|ブロック|を得る。",
+        "ko": "|반사|를 {Value1} 얻습니다. 적이 공격하고자 한다면 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|反射|{Value1}を得る。\n敵が攻撃しようとしているならば、{Block}|ブロック|を得る。",
+        "ko": "|반사|를 {Value1} 얻습니다. 공격하려는 적이 있다면, |방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FrigidSky",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an |Air Cutter| deals unblocked damage to an enemy, apply |Cold| to that enemy.\nAdd an |Air Cutter| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|が敵にブロックされなかったダメージを与える度に、その敵に|冷気|を与える。\n|エアカッター|を1枚手札に加える。",
+        "ko": "|에어 커터|가 적에게 막히지 않은 피해를 줄 때마다 그 적에게 |빙결|을 줍니다.\n|에어 커터|를 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "|エアカッター|が敵にブロックされなかった度に、その敵に|凍結|を与える。\n手札に|エアカッター|を1枚加える。",
+        "ko": "|에어 커터|가 적에게 막히지 않은 피해를 줄 때마다, 그 적에게 |빙결|을 줍니다.\n손에 |에어 커터|를 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "PlayerUnit",
+      "assembly": "Momiji",
+      "resources": [
+        "PlayerUnitEn.yaml",
+        "PlayerUnitJa.yaml",
+        "PlayerUnitKo.yaml"
+      ],
+      "path": [
+        "Momiji",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Petty Patrol Tengu",
+      "sourceResource": "PlayerUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "下っ端の哨戒天狗"
+      },
+      "authorText": {
+        "ja": "小柄な見張り天狗"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AyaTeammate",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{ActiveCostIcon}Apply {Value2} |Lock On| to each enemy. Add {Value1} |Air Cutter{Value1:plural one='' other='s'}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{ActiveCostIcon}敵全体に|ロックオン|{Value2}を与える。|エアカッター|を{Value1}枚手札に加える。",
+        "ko": "{ActiveCostIcon}모든 적에게 |록온|을 {Value2} 줍니다. |에어 커터|를 {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{ActiveCostIcon}敵全体に|ロックオン|{Value2}を与える。手札に|エアカッター|を{Value1}枚加える。",
+        "ko": "{ActiveCostIcon}모든 적에게 |록 온|을 {Value2} 줍니다. |에어 커터|를 {Value1}장 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "WoodlandSentrySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, gain |Block| equal to {Level} times the number of cards in hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン終了時、手札1枚につき|ブロック|{Level}を得る。",
+        "ko": "{OwnerName}의 턴 종료 시 손에 있는 카드 1장당 |방어|를 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン終了時、手札1枚につき{Level}|ブロック|を得る。",
+        "ko": "{OwnerName}의 턴 종료시, 손의 카드 한장 마다 |방어|를 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AlwaysWatching",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nIf any enemy has an |Offensive Intention|, gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|攻撃予定|の敵がいる場合、{Block}|ブロック|を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|공격 의도|를 가진 적이 있다면 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|攻撃姿勢|の敵がいれば、{Block}|ブロック|を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|공격|하려는 적이 있다면, |방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LongVigil",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile up the {Value1} cards from your hand, draw, or discard piles. Gain {Block} |Block| for each card exiled this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札、山札、捨て札からカードを{Value1}枚まで廃棄する。このカードで廃棄したカード1枚につき、{Block}|ブロック|を得る。",
+        "ko": "손, 뽑을 카드 더미 또는 버린 카드 더미에서 카드를 최대 {Value1}장 소멸시킵니다. 이렇게 소멸시킨 카드마다 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札、山札、捨て札から{Value1}枚までカードを|廃棄|する。\nこのカードで廃棄したカード1枚につき、{Block}|ブロック|を得る。",
+        "ko": "손, 뽑을 카드 더미 또는 버릴 카드 더미에서 최대 {Value1}장의 카드를 소멸시킵니다. 이렇게 소멸된 카드마다 |방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PlungePool",
+        "UpgradedNonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|. Gain additional |Barrier| Equal to {PlayerName}'s |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。{PlayerName}の|報復|に等しい|バリア|を追加で得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다. {PlayerName}의 |보복|만큼 |보호막|을 추가로 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n追加で{PlayerName}の|報復|に等しい|バリア|を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n{PlayerName}의 |보복|에 따라 추가로 |보호막|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DefensiveStrike",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Defensive Strike",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "수비 일격"
+      },
+      "authorText": {
+        "ko": "방패 밀어치기"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "RipApart",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply {Value1} |Vulnerable| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n敵全体に|弱体|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n敵全体に|弱体|{Value1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AyaTeammate",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon}Gain 1 |Wind God Girl|. {PlayerName}'s attacks are |Accurate| for the rest of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}|風神少女|1を得る。戦闘終了まで、{PlayerName}の攻撃は|精密|を持つ。",
+        "ko": "{UltimateCostIcon}|풍신소녀|를 1 얻습니다. 전투가 끝날 때까지 {PlayerName}의 공격이 |명중|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}|風神少女|1を得る。戦闘終了まで{PlayerName}の攻撃は|精密|を持つ。",
+        "ko": "{UltimateCostIcon}|풍신소녀| 1을 얻습니다. {PlayerName}의 공격이 전투가 끝날 때까지 |명중|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PlungePool",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain additional |Block| Equal to {PlayerName}'s |Retaliation|. ({ReflectShield})",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}の|報復|に等しい|ブロック|を追加で得る。({ReflectShield})",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 |보복|만큼 |방어|를 추가로 얻습니다. ({ReflectShield})"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n追加で{PlayerName}の|報復|に等しい|ブロック|を得る。({ReflectShield})",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 |보복|에 따라 추가로 |방어|를 얻습니다. ({ReflectShield})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "BlackWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Air Cutters inflict {Value1} |Vulnerable|.\nAdd {Value2} |Air Cutter|{Value2:plural one='' other='s'} to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "エアカッターは|弱体|{Value1}を与えるようになる。\n|エアカッター|を{Value2}枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "|エアカッター|は|弱体|{Value1}を与えるようになる。\n手札に|エアカッター|を{Value2}枚加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Momiji",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "BatteredShield",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Battered Shield",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "닳고 닳은 방패"
+      },
+      "authorText": {
+        "ko": "닳디닳은 방패"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SmellofDeath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Vulnerable|.\nWhen target enemy dies, it deals damage to all other enemies equal to half its max HP.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|弱体|{Value1}を与える。\n対象の敵が倒れる時、その最大ライフの半分に等しいダメージを他のすべての敵に与える。",
+        "ko": "|취약|을 {Value1} 줍니다.\n대상 적이 죽으면 그 적의 최대 체력의 절반만큼 다른 모든 적에게 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "|弱体|{Value1}を与える。\n敵が倒れる時、その最大HPの半分に等しいダメージを他の敵に与える。",
+        "ko": "|취약|을 {Value1} 줍니다.\n대상 적이 죽으면, 그 최대 체력의 절반만큼 모든 적에게 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "MapleLeafFestivalSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, add a |Maple Leaf| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、|楓の葉|を1枚手札に加える。",
+        "ko": "{OwnerName}의 턴 시작 시 |단풍잎|을 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン開始時、|楓の葉|を手札に加える。",
+        "ko": "{OwnerName}의 턴 시작 시, |단풍잎|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CircularPacing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains a debuff, {PlayerName} gains {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "적이 부정적 효과를 얻을 때마다 {PlayerName}는 |보호막|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "적이 상태이상을 얻을 때마다, {PlayerName}는 |보호막|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Destabilize",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals unblocked attack damage, they gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の攻撃ダメージがブロックされなかった度に、{Value1}|ブロック|を得る。",
+        "ko": "{PlayerName}가 막히지 않은 공격 피해를 줄 때마다 |방어|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}の攻撃がブロックされなかった度に、{Value1}|ブロック|を得る。",
+        "ko": "{PlayerName}가 막히지 않은 공격 피해를 줄 때마다, |방어|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HuntingHurricanes",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy. \n{SelfName} deals damage an additional time for each |Exiled Air Cutter|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n|廃棄されたエアカッター|1枚につき、{SelfName}は追加でダメージを1回与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|소멸된 에어 커터|마다 {SelfName}은 피해를 한 번 더 줍니다."
+      },
+      "authorText": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n|廃棄されたエアカッター|の1枚につき、{SelfName}は追加でダメージを1回与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n{SelfName}은 추방된 |에어 커터|마다 한 번 더 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "MapleLeafFestivalSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Maple Leaf Festival",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "단풍잎 축제"
+      },
+      "authorText": {
+        "ko": "단풍 잎 축제"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CallToArms",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card{Value1:plural one='' other='s'} in the draw or discard piles and put {Value1:plural one='it' other='them'} into the hand. \nUpgrade {Value1:plural one='it' other='them'}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札か捨て札からカードを{Value1}枚まで選び、手札に加える。\nそのカードをアップグレードする。",
+        "ko": "뽑을 카드 더미나 버린 카드 더미에서 카드를 최대 {Value1}장 선택해 손으로 가져옵니다.\n그 카드들을 강화합니다."
+      },
+      "authorText": {
+        "ja": "山札か捨て札からカードを{Value1}枚まで選び、手札に加える。\nそれをアップグレードする。",
+        "ko": "뽑을 카드 더미나 버린 카드 더미에서 카드를 최대 {Value1}장 선택해 손으로 가져옵니다. \n그 카드들을 강화합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CleanKill",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} Damage.\n|Expel|: Gain {Value1} <sprite=\"Point\" name=\"Power\"\\>.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|退治|：<sprite=\"Point\" name=\"Power\"\\>{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|退治|: <sprite=\"Point\" name=\"Power\"\\>{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Momiji",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "HeavyBlade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Momiji Inubashiri| are added to the card pool.\nThe first time {PlayerName} deals attack damage to an enemy each combat, apply {Value1} |Temporary Firepower Down| to that enemy.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|犬走椛|固有のカードがカードプールに加わる。\n各戦闘で{PlayerName}が敵に初めて攻撃ダメージを与えた時、その敵に|臨時火力ダウン|{Value1}を与える。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |이누바시리 모미지|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투 {PlayerName}가 적에게 처음 공격 피해를 줄 때 그 적에게 |일시 화력 저하|를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加える。|椛|固有のカードが出現するようになる。\n各ターン最初に攻撃した敵に対し、|臨時火力ダウン|{Value1}を与える。\n(それぞれの敵につき各戦闘中1回まで)",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |이누바시리 모미지|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}가 매 전투에서 처음 적에게 피해를 줄 때, 그 적에게 |일시 화력 감소|를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WoodlandSentry",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Woodland Sentry",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "森の歩哨"
+      },
+      "authorText": {
+        "ja": "森の守護者"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "StandWatchSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, gain {Level} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、|ブロック|{Level}を得る。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン開始時、{Level}|ブロック|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CrashingWaterBlade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Deals damage an additional time for every {Value1} |Reflection| {PlayerName} has.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。{PlayerName}が持つ|反射|{Value1}ごとに、追加でダメージを1回与える。",
+        "ko": "피해를 {Damage} 줍니다. {PlayerName}가 가진 |반사| {Value1}마다 피해를 한 번 더 줍니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nプレイヤーの|反射|{Value1}ごとに、追加で1回ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다. {PlayerName}가 가진 |반사|만큼 추가로 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "ShieldCounterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When |Reflection| or |Static Charge| is triggered, apply {Level} |Vulnerable| to the attacker.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|か|帯電|が発動する度に、攻撃してきた敵に|弱体|{Level}を与える。",
+        "ko": "|반사| 또는 |정전기|가 발동할 때 공격한 적에게 |취약|을 {Level} 줍니다."
+      },
+      "authorText": {
+        "ja": "|反射|か|帯電|が発動する度に、その対象に|弱体|{Level}を与える。",
+        "ko": "|반사| 또는 |정전기|가 발동할 때, 그 적에게 |취약|을 {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "RabidBite",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rabid Bite",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "狂犬の一噛み",
+        "ko": "광견 물기"
+      },
+      "authorText": {
+        "ja": "獣の一噛み",
+        "ko": "레이비즈 바이트"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AyaTeammate",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon}Gain 1 |Wind God Girl|. {PlayerName}'s attacks are |Accurate| for the rest of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}|風神少女|1を得る。戦闘終了まで、{PlayerName}の攻撃は|精密|を持つ。",
+        "ko": "{UltimateCostIcon}|풍신소녀|를 1 얻습니다. 전투가 끝날 때까지 {PlayerName}의 공격이 |명중|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}|風神少女|1を得る。戦闘終了まで{PlayerName}の攻撃は|精密|を持つ。",
+        "ko": "{UltimateCostIcon}|풍신소녀| 1을 얻습니다. {PlayerName}의 공격이 전투가 끝날 때까지 |명중|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SurgeofPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "the next {Value1} cards that {PlayerName} plays cost {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が次に使用する{Value1}枚のカードのコストが{Mana}になる。",
+        "ko": "{PlayerName}가 다음에 사용하는 카드 {Value1}장의 코스트가 {Mana}가 됩니다."
+      },
+      "authorText": {
+        "ja": "次にプレイする{Value1}枚のカードコストが{Mana}になる。",
+        "ko": "{PlayerName}의 다음 {Value1}장의 카드 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TengusForesight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}. |Block| is not lost at the start of {PlayerName}'s next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。{PlayerName}の次のターン開始時、|ブロック|は失われない。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n{PlayerName}の次のターン開始時、|ブロック|は失われない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoubleDown",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Double Down",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "곱절 공세"
+      },
+      "authorText": {
+        "ko": "확인 제압"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MapleLeafFestival",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |Maple Leaf| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|楓の葉|を手札に加える。",
+        "ko": "{PlayerName}의 턴 시작 시 |단풍잎|을 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札に|楓の葉|を加える。",
+        "ko": "{PlayerName}의 턴 시작 시, |단풍잎|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FeedOnTheWeak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy dies, {PlayerName} gains 10 <sprite=\"Point\" name=\"Power\"\\> and 4 life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "적이 죽을 때마다 {PlayerName}는 <sprite=\"Point\" name=\"Power\"\\> 10을 얻고 체력을 4 회복합니다."
+      },
+      "authorText": {
+        "ko": "적이 죽을 때마다, {PlayerName}가 <sprite=\"Point\" name=\"Power\"\\> 10과 체력 4를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "SpecialIntention",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Special Intention",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "特殊予定"
+      },
+      "authorText": {
+        "ja": "特殊行動"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SeizeTheMoment",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "If the enemy has an |Offensive Intention|, apply {Value1} |Temporary Firepower Down| to the enemy. \nIf the enemy has a |Defensive Intention|, apply {Value2} |Vulnerable| and {Value1} |Spirit Down|.\nIf the enemy has a |Special Intention|, deal damage an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|攻撃予定|の場合、その敵に|臨時火力ダウン|{Value1}を与える。\n敵が|防御予定|の場合、|弱体|{Value2}と|霊力ダウン|{Value1}を与える。\n敵が|特殊予定|の場合、追加でダメージを1回与える。",
+        "ko": "적이 |공격 의도|를 가졌다면 그 적에게 |일시 화력 저하|를 {Value1} 줍니다.\n적이 |방어 의도|를 가졌다면 |취약|을 {Value2}, |영력 소실|을 {Value1} 줍니다.\n적이 |특수 의도|를 가졌다면 피해를 한 번 더 줍니다."
+      },
+      "authorText": {
+        "ja": "敵が攻撃姿勢の時： 対象に|臨時火力ダウン|{Value1}を与える。        \n敵が防御姿勢の時： |弱体|{Value2}と|霊力ダウン|{Value2}を与える。        \n敵が特殊姿勢の時： 追加でもう1回攻撃する。",
+        "ko": "적이 |공격|하려 한다면, 적에게 |일시 화력 저하|를 {Value1} 줍니다. \n적이 |방어|하려 한다면, |취약| {Value2}와 |영력 저하| {Value1}를 적용합니다.\n적이 |특수한 행동|을 하려 한다면, 추가로 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "RagingWaterfall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nDraw {Value1} extra cards at the start of {PlayerName}'s next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}ブロックを得る。\n{PlayerName}の次のターン開始時、追加でカードを{Value1}枚引く。",
+        "ko": "방어를 {Block} 얻습니다.\n{PlayerName}의 다음 턴 시작 시 카드를 {Value1}장 추가로 뽑습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}の次のターン開始時、追加でカードを{Value1}枚引く。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 다음 턴 시작 시 카드를 {Value1}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AutumnView",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When {SelfName} enters the hand|: Gain {Value1} |Barrier| and exile {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|このカードが手札に加えられた時|：|バリア|{Value1}を得て、{SelfName}を廃棄する。"
+      },
+      "authorText": {
+        "ja": "このカードが手札に加えられた時、|バリア|{Value1}を得て{SelfName}を廃棄する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LookoutsIntuition",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|. Select an enemy. Gain {Shield} |Barrier| for every {Value2} levels of |Vulnerable| that enemy has.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。敵を1体選ぶ。その敵が持つ|弱体|{Value2}ごとに、{Shield}|バリア|を得る。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다. 적 하나를 선택합니다. 그 적이 가진 |취약| {Value2}마다 |보호막|을 {Shield} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|グレイズ|{Value1}を得る。\n対象を選び、その対象が持っている|弱体|{Value2}ごとに、{Shield}|バリア|を得る。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n선택한 적의 |취약| 값 {Value2}마다 |보호막|을 {Shield} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "IndiscriminateRevenge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever |Reflection| is triggered, {PlayerName} deals damage to all enemies equal to her |Retaliation|.\nGain {Value1} |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|が発動する度、{PlayerName}はすべての敵に自身の|報復|に等しいダメージを与える。\n|報復|{Value1}を得る。",
+        "ko": "|반사|가 발동할 때마다 {PlayerName}가 모든 적에게 자신의 |보복|만큼 피해를 줍니다.\n|보복|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|反射|が発動する時、すべての敵に|報復|に等しいダメージを与える。\n|報復|{Value1}を得る。",
+        "ko": "|반사|가 발동할 시, {PlayerName}가 모든 적에게 피해를 |보복|만큼 줍니다.\n|보복|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DefensiveIntention",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Defensive Intention",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "防御予定"
+      },
+      "authorText": {
+        "ja": "防御姿勢"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "IronStance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Value1} |Static Charge| until {PlayerName}'s next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の次のターンまで、{Block}|ブロック|と{Value1}|帯電|を得る。",
+        "ko": "{PlayerName}의 다음 턴까지 |방어|를 {Block} 얻고 |정전기|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|と{Value1}|帯電|を得る。{PlayerName}の次のターンまで失われない。",
+        "ko": "{PlayerName}의 다음 턴까지 |방어|를 {Block} 얻고, |정전기|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PlungePool",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Plunge Pool",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "폭포 웅덩이"
+      },
+      "authorText": {
+        "ko": "급류"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PlungePool",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain additional |Block| Equal to {PlayerName}'s |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}の|報復|に等しい|ブロック|を追加で得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 |보복|만큼 |방어|를 추가로 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Block}ブロックを得る。\n追加で{PlayerName}の|報復|に等しい|ブロック|を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 |보복|에 따라 추가로 |방어|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AutumnView",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|When {SelfName} enters the hand|: Gain {Value1} |Barrier|, apply {Value2} |Firepower Down| to each enemy, and exile {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|このカードが手札に加えられた時|：|バリア|{Value1}を得て、敵全体に|火力ダウン|{Value2}を与え、{SelfName}を廃棄する。",
+        "ko": "|{SelfName}이 손에 들어올 때|: |보호막|을 {Value1} 얻고, 모든 적에게 |화력 소실|을 {Value2} 주고, {SelfName}은 소멸합니다."
+      },
+      "authorText": {
+        "ja": "このカードが手札に加えられた時、|バリア|{Value1}を得て敵全体に|臨時火力ダウン|{Value2}を与える。\n{SelfName}を廃棄する。",
+        "ko": "|{SelfName}이 손에 들어올 때|: |보호막|을 {Value1} 얻고, 모든 적에게 |화력 저하|를 {Value2} 줍니다. {SelfName}은 소멸합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "Momiji",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "RabiesBite",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Rabies Bite",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "狂犬病の噛みつき",
+        "ko": "광견병 물기"
+      },
+      "authorText": {
+        "ja": "レイビーズバイト",
+        "ko": "레이비즈 바이트"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SenseWeakness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Vulnerable| to all enemies. Enemies with |Vulnerable| take {Value2}% more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|弱体|{Value1}を与える。|弱体|を持つ敵が受けるダメージが{Value2}%増加する。"
+      },
+      "authorText": {
+        "ja": "敵全体に|弱体|{Value1}を与える。敵が受ける弱体の効果を{Value2}%増加させる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "IndiscriminateRevengeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Indiscriminate Revenge",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "無差別の復讐"
+      },
+      "authorText": {
+        "ja": "無情な復讐"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "StandWatch",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAt the start of {PlayerName}'s turn, gain {Value1} |Block|.\nBlock is not lost at the start of {PlayerName}'s turn for the next {Value2} turns.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}のターン開始時、{Value1}|ブロック|を得る。\n次の{Value2}ターンの間、{PlayerName}のターン開始時にブロックは失われない。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 턴 시작 시 |방어|를 {Value1} 얻습니다.\n다음 {Value2}턴 동안 {PlayerName}의 턴 시작 시 방어가 사라지지 않습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}のターン開始時、{Value1}|ブロック|を得る。\n{PlayerName}の次の{Value2}ターンの開始時、ブロックは失われない。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 턴 시작 시 |방어|를 {Value1} 얻습니다.\n|방어|는 다음 {Value2} 턴 동안 {PlayerName}의 턴 시작 시 사라지지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CollectingMomiji",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Maple Leaves| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|楓の葉|を{Value1}枚手札に加える。",
+        "ko": "|단풍잎|을 {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札に|楓の葉|を{Value1}枚加える。",
+        "ko": "|단풍잎|을 {Value1}장 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CrashingWaterBlade",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crashing Water Blade",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "쏟아지는 물의 칼날"
+      },
+      "authorText": {
+        "ko": "폭포 떨구기"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "IronStance",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier| and {Value1} |Static Charge| until {PlayerName}'s next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の次のターンまで、{Shield}|バリア|と{Value1}|帯電|を得る。",
+        "ko": "{PlayerName}의 다음 턴까지 |보호막|을 {Shield} 얻고 |정전기|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|と{Value1}|帯電|を得る。{PlayerName}の次のターンまで失われない。",
+        "ko": "{PlayerName}의 다음 턴까지 |보호막|을 {Block} 얻고, |정전기|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "HowlingMountainWindSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} plays an |Air Cutter| targeting an enemy with |Vulnerable|, that |Air Cutter| deals damage twice.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が|弱体|を持つ敵に|エアカッター|を使用する度、その|エアカッター|は2回ダメージを与える。",
+        "ko": "{OwnerName}가 |취약| 상태의 적에게 |에어 커터|를 사용할 때마다 그 |에어 커터|가 피해를 두 번 줍니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}が|弱体|を持ってる敵に|エアカッター|を使うと、その|エアカッター|のダメージは2倍になる。",
+        "ko": "{OwnerName}가 |에어 커터|로 |취약| 상태의 적을 공격할 때마다, |에어 커터|가 한 번 더 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "InstantofContact",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Retaliation|.\nEnd {PlayerName}'s turn. Then, take an extra turn.\nDuring this extra turn, whenever {PlayerName} gains |Block| or |Barrier|, {PlayerName} gains {Value2} |Retaliation|.\n|d:Time Limit {Mana}.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|報復|{Value1}を得る。\n{PlayerName}はターンを終了し、追加ターンを得る。\nこの追加ターン中、{PlayerName}が|ブロック|または|バリア|を得る度に、|報復|{Value2}を得る。\n|d:時間制限{Mana}。|",
+        "ko": "|보복|을 {Value1} 얻습니다.\n지금 턴을 종료하고, 내 턴을 한 차례 더 진행합니다.\n이 추가 턴 동안 {PlayerName}가 |방어| 또는 |보호막|을 얻을 때마다 |보복|을 {Value2} 얻습니다.\n|d:시간 제한 {Mana}.|"
+      },
+      "authorText": {
+        "ja": "|報復|{Value1}を得る。{PlayerName}のターン終了時、追加ターンを得る。\nこの追加ターン中に{PlayerName}が|ブロック|又は|バリア|を得る度に、|報復|{Value2}を得る。\n|時間制限{Mana}|",
+        "ko": "|보복|을 {Value1} 얻습니다.\n{PlayerName}의 턴이 종료됩니다. 그리고 추가 턴을 얻습니다.\n이 추가 턴 동안, {PlayerName}가 |방어| 또는 |보호막|을 얻을 때마다, {PlayerName}는 |보복|을 {Value2} 얻습니다.\n|d:시간 제한 {Mana}.|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CrispFallAir",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Now and at the start of {PlayerName}'s next turn, add {Value1} |Air Cutters| to the hand and gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "今と{PlayerName}の次のターン開始時に、|エアカッター|を{Value1}枚手札に加え、{Mana}を得る。",
+        "ko": "지금과 {PlayerName}의 다음 턴 시작 시 |에어 커터|를 {Value1}장 얻고 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札に|エアカッター|を{Value1}枚加える。\n次のター開始時、|エアカッター|を{Value1}枚手札に加える。\n{PlayerName}の次のターン開始時、{Mana}を得る。",
+        "ko": "지금과 {PlayerName}의 다음 턴 시작 시, |에어 커터|를 {Value1}장 손에 추가하고 {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "RetaliationSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} gains |Retaliation|, gain that much |Reflection|. \nGain x |Reflection| at the start of the turn, where x is the level of |Retaliation| {OwnerName} has. Then, lose 1 |Retaliation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が|報復|を得る度に、同じ量の|反射|を得る。\nターン開始時、|反射|xを得る。xは{OwnerName}が持つ|報復|の値に等しい。その後、|報復|を1失う。",
+        "ko": "{OwnerName}가 |보복|을 얻을 때마다 같은 양의 |반사|를 얻습니다.\n턴 시작 시 |반사|를 x 얻습니다. x는 {OwnerName}가 가진 |보복|의 수치와 같습니다. 그 후 |보복|을 1 잃습니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}が|報復|を得る時、それに等しい|反射|を得る。\nターン開始時|反射|xを得る。(xは{OwnerName}が持つ|報復|に等しい)\nそれから|報復|のカウントを1減らす。",
+        "ko": "{OwnerName}가 |보복|을 얻으면, 그만큼 |반사|를 얻습니다. {OwnerName}의 턴 시작 시 |반사|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DestabilizeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals unblocked attack damage to an enemy, they gain {Level} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が敵に攻撃ダメージを与えてブロックされなかった度に、{Level}|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "敵を攻撃してブロックされなかった時、その度に{Level}|ブロック|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PartingSlice",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy two times.\nFor each enemy with an |Offensive Intention|, gain {Value1} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを2回与える。\n|攻撃予定|の敵1体につき、|グレイズ|{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage}씩 2번 줍니다.\n|공격 의도|를 가진 적 한 명마다 |그레이즈|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "すべての敵に{Damage}ダメージを2回与える。\n|攻撃態勢|の敵の数ごとに、グレイズ{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage}를 2번 줍니다.\n|공격|하려는 적마다 |그레이즈|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TirelessGuard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever |Reflection| is triggered, gain |Reflection| equal to half the damage dealt by {PlayerName}'s |Reflection|.\nGain {Value2} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|が発動する度に、{PlayerName}の|反射|が与えたダメージの半分に等しい|反射|を得る。\n|反射|{Value2}を得る。",
+        "ko": "|반사|가 발동할 때마다 {PlayerName}의 |반사|가 준 피해의 절반만큼 |반사|를 얻습니다.\n|반사|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|反射|が発動する度に、|反射|で与えたダメージの半分の|反射|を得る。\n|反射|{Value2}を得る。",
+        "ko": "|반사|가 발동할 때마다, {PlayerName}의 |반사|가 입힌 피해의 절반만큼 |반사|를 얻습니다.\n|반사|를 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "RipApart",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value1} times.\nApply {Value1} |Vulnerable| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを{Value1}回与える。\n敵全体に|弱体|{Value1}を与える。"
+      },
+      "authorText": {
+        "ja": "すべての敵に{Damage}ダメージを{Value1}回与える。\n敵全体に|弱体|{Value1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "BlackWindSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Air Cutters| inflict 1 Vulnerable.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|は弱体1を与える。",
+        "ko": "|에어 커터|가 취약을 1 줍니다."
+      },
+      "authorText": {
+        "ja": "|エアカッター|は弱体1を付与する。",
+        "ko": "|에어 커터|가 |취약|을 1 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Patrol",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} Cards.\nGain {Value2} |Graze| for each red, Status, or |Misfortune| card drawn this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこのカードで引いた赤のカード、状態異常カード、または|厄災|カード1枚につき、|グレイズ|{Value2}を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이렇게 뽑은 적색 카드, 상태 카드 또는 |액운| 카드마다 |그레이즈|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのカードで引いた赤のカードか|厄災|ごとに、|グレイズ|{Value2}を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이렇게 뽑은 적색 카드, 상태 카드, 또는 |액운| 카드마다 |그레이즈|를 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "SurgeofPowerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "the next {Level} cards {OwnerName} plays will cost {Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が次に使用する{Level}枚のカードのコストが{Mana}になる。",
+        "ko": "{OwnerName}가 다음에 사용하는 카드 {Level}장의 코스트가 {Mana}가 됩니다."
+      },
+      "authorText": {
+        "ja": "次に{OwnerName}がプレイする{Level}枚のカードコストが{Mana}になる。",
+        "ko": "{OwnerName}의 다음 {Level}장의 카드 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PartingSlice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nFor each enemy with an |Offensive Intention|, gain {Value1} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n|攻撃予定|の敵1体につき、|グレイズ|{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|공격 의도|를 가진 적 한 명마다 |그레이즈|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "すべての敵に{Damage}ダメージを与える。\n|攻撃態勢|の敵の数ごとに、グレイズ{Value1}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|공격|하려는 적마다 |그레이즈|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HowlingMountainWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} plays an |Air Cutter| targeting an enemy with |Vulnerable|, that |Air Cutter| deals damage twice. Add {Value2} |Air Cutter{Value2:plural one='' other='s'}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|弱体|を持つ敵に|エアカッター|を使用する度、その|エアカッター|は2回ダメージを与える。|エアカッター|を{Value2}枚手札に加える。",
+        "ko": "{PlayerName}가 |취약| 상태의 적에게 |에어 커터|를 사용할 때마다 그 |에어 커터|가 피해를 두 번 줍니다. |에어 커터|를 {Value2}장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|弱体|を持ってる敵に|エアカッター|を使うと、その|エアカッター|のダメージは2倍になる。\n手札に|エアカッター|を{Value2}枚加える。",
+        "ko": "{PlayerName}가 |에어 커터|로 |취약| 상태의 적을 공격할 때마다, |에어 커터|가 한 번 더 피해를 줍니다. |에어 커터|를 {Value2}장 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "OffensiveIntention",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Offensive Intention",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃予定"
+      },
+      "authorText": {
+        "ja": "攻撃姿勢"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "WoodlandSentrySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Woodland Sentry",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "森の歩哨",
+        "ko": "숲의 경비병"
+      },
+      "authorText": {
+        "ja": "森の守護者",
+        "ko": "산림 감시"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "Momiji",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "ExpelleesCanan",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Expellee's Canan",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "追放者のカナン",
+        "ko": "추방자의 가나안"
+      },
+      "authorText": {
+        "ja": "エクスペリーズカナン",
+        "ko": "익스펠리즈 가나안"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "InstantofContactSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} gains |Block| or |Barrier|, gain {Level} |Retaliation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が|ブロック|または|バリア|を得る度に、|報復|{Level}を得る。",
+        "ko": "{OwnerName}가 |방어| 또는 |보호막|을 얻을 때마다 |보복|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "この追加ターン中に{PlayerName}が|ブロック|又は|バリア|を得る度に、|報復|{Level}を得る。",
+        "ko": "{OwnerName}가 |방어| 또는 |보호막|을 얻을 때마다, {OwnerName}는 |보복|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DefensiveIntention",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "a Defensive Intention is one of the following: |Buff|, |Cleanse|, |Defense|, |Graze|, |Escape|, or |Repair|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "防御予定とは、次のいずれかの行動予定のことである：|強化|、|洗浄|、|防御|、|グレイズ|、|逃走|、|修理|。",
+        "ko": "방어 의도는 다음 중 하나입니다: |강화|, |청소|, |방어|, |그레이즈|, |도망|, |수리|."
+      },
+      "authorText": {
+        "ja": "防御姿勢は次のいずれかに該当する行動である。: |バフ|、|浄化|、|デバフを解除?|、|防御|、|グレイズ|、|逃走|、|修理|",
+        "ko": "방어 의도는 다음 중 하나입니다: |버프|, |방어|, |그레이즈|, |탈출|, |수리|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TrapStance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Retaliation|.\nThe first time that {PlayerName} is attacked each turn, gain |Reflection| equal to {PlayerName}'s |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|報復|{Value1}を得る。\n各ターン、{PlayerName}が初めて攻撃を受けた時、{PlayerName}の|報復|に等しい|反射|を得る。",
+        "ko": "|보복|을 {Value1} 얻습니다.\n매 턴 {PlayerName}가 처음 공격받을 때 {PlayerName}의 |보복|만큼 |반사|를 얻습니다."
+      },
+      "authorText": {
+        "ja": "|報復|{Value1}を得る。\nそれぞれのターン{PlayerName}が最初に攻撃された時、{PlayerName}の|報復|に等し|反射|を得る。",
+        "ko": "|보복|을 {Value1} 얻습니다.\n매 턴마다 {PlayerName}가 처음 공격받을 때, {PlayerName}의 |보복|과 같은 양의 |반사|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ShieldCounter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Reflection|.\nWhenever |Reflection| or |Static Charge| is triggered, apply {Value1} |Vulnerable| to the enemy that triggered it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|{Value2}を得る。\n|反射|か|帯電|が発動する度に、それを発動させた敵に|弱体|{Value1}を与える。",
+        "ko": "|반사|를 {Value2} 얻습니다.\n|반사| 또는 |정전기|가 발동할 때마다 발동시킨 적에게 |취약|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "|反射|{Value2}を得る。\n|反射|か|帯電|が発動する度に、その対象に|弱体|{Value1}を与える。",
+        "ko": "|반사|를 {Value2} 얻습니다.\n|반사| 또는 |정전기|가 발동할 때마다, 그 적에게 |취약|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "GentlyCirclingLeaves",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards. \nGain {Value2} |Reflection| for each Attack card drawn this way.\nGain {Block} |Block| for each Defense card drawn this way",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこのカードで引いた攻撃カード1枚につき、|反射|{Value2}を得る。\nこのカードで引いた防御カード1枚につき、{Block}|ブロック|を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이렇게 뽑은 공격 카드마다 |반사|를 {Value2} 얻습니다.\n이렇게 뽑은 방어 카드마다 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのカードで引いた攻撃かスキルカードの1枚につき|反射|{Value2}を得る。\nこのカードで引いた防御カード1枚につき、{Block}|ブロック|を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n뽑은 공격 카드마다 |반사|를 {Value2} 얻습니다.\n뽑은 방어 카드마다 |방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "Momiji",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "RabiesBite",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage |n:2| times.\nApply {Value1} Vulnerable.\n|Expel| : gain {Value2} maximum life.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを|n:2|回与える。\n弱体{Value1}を与える。\n|退治|：最大ライフ{Value2}を得る。\n|精密|",
+        "ko": "피해를 {Damage}씩 |n:2|번 줍니다.\n취약을 {Value1} 줍니다.\n|퇴치|: 최대 체력을 {Value2} 얻습니다.\n|명중|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを2回与える。\n|弱体|{Value1}を与える。\n|退治|: 最大ライフ{Value2}を得る。\n|精密|",
+        "ko": "피해를 {Damage}씩 2번 줍니다.\n취약을 {Value1} 줍니다.\n|퇴치| : 최대 체력을 {Value2} 얻습니다.\n|명중|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "CircularPacingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy gains a debuff, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵がデバフを得る度に、|バリア|{Level}を得る。",
+        "ko": "적이 부정적 효과를 얻을 때마다 |보호막|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "敵がデバフを得る度に、{Level}|バリア|を得る。",
+        "ko": "적이 상태이상을 얻을 때마다 |보호막|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "IndiscriminateRevengeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When |Reflection| is triggered, {OwnerName} deals damage to each enemy equal to their |Retaliation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|が発動する度に、{OwnerName}はすべての敵に自身の|報復|に等しいダメージを与える。",
+        "ko": "|반사|가 발동할 때마다 {OwnerName}가 모든 적에게 자신의 |보복|만큼 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "|反射|が発動する時、すべての敵に|報復|に等しいダメージを与える。",
+        "ko": "|반사|가 발동할 시, {PlayerName}가 모든 적에게 피해를 |보복|만큼 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Momiji",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "BatteredShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Momiji Inubashiri| are added to the card pool.\nThe first time Block or Barrier is gained each turn, gain {Value1} |Reflection|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|犬走椛|固有のカードがカードプールに加わる。\n各ターンに初めてブロックかバリアを得た時、|反射|{Value1}を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |이누바시리 모미지|의 전용 카드가 카드 풀에 추가됩니다.\n매 턴 처음 방어나 보호막을 얻을 때 |반사|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加える。|椛|固有のカードが出現するようになる。\n各ターン|ブロック|か|バリア|を得た時、一度だけ|反射|を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |이누바시리 모미지|의 전용 카드가 카드 풀에 추가됩니다.\n매 턴 처음 |방어|나 |보호막|을 얻을 때, |반사|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CleavingSwipe",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy 2 times. Draw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "すべての敵に{Damage}ダメージを2回与える。カードを{Value1}枚引く。"
+      },
+      "authorText": {
+        "ja": "すべての敵に{Damage}ダメージを2回与える。\nカードを{Value1}枚引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "SeizeTheMoment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply an additional effect based on the enemy's |Intention|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n敵の|行動予定|に応じて追加効果を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n적의 |의도|에 따라 추가 효과를 적용합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n敵の行動により、追加効果を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n적의 |행동|에 따라 추가 효과를 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FrigidSky",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an |Air Cutter| deals unblocked damage to an enemy, apply |Cold| to that enemy. Add two |Air Cutters| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|が敵にブロックされなかったダメージを与える度に、その敵に|冷気|を与える。|エアカッター|を2枚手札に加える。",
+        "ko": "|에어 커터|가 적에게 막히지 않은 피해를 줄 때마다 그 적에게 |빙결|을 줍니다. |에어 커터|를 두 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "|エアカッター|が敵にブロックされなかった度に、その敵に|凍結|を与える。\n手札に|エアカッター|を2枚加える。",
+        "ko": "|에어 커터|가 적에게 막히지 않은 피해를 줄 때마다, 그 적에게 |빙결|을 줍니다.\n손에 |에어 커터|를 2장 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DefensiveStrike",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain |Block| equal to the amount of unblocked damage dealt this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこのダメージのうちブロックされなかった分に等しい|ブロック|を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n이렇게 준 피해 중 막히지 않은 만큼 |방어|를 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこのカードでブロックされたなかったダメージに等しい|ブロック|を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n막히지 않은 피해만큼 |방어|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ImageTraining",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add an |Air Cutter| to the hand. \nAt the start of the turn, add an |Air Cutter| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|を1枚手札に加える。\nターン開始時、|エアカッター|を1枚手札に加える。",
+        "ko": "|에어 커터|를 한 장 얻습니다.\n턴 시작 시 |에어 커터|를 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札に|エアカッター|を加える。\nターン開始時、手札に|エアカッター|を加える。",
+        "ko": "손에 |에어 커터|를 1장 추가합니다.\n턴 시작 시 손에 |에어 커터|를 1장 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ExploitOpenings",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Vulnerable|.\nGain {Value1} |Firepower|. Gain 1 additional |Firepower| for every {Value2} levels of |Vulnerable| target enemy has.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|弱体|{Value1}を与える。\n|火力|{Value1}を得る。対象の敵が持つ|弱体|{Value2}ごとに、追加で|火力|1を得る。",
+        "ko": "|취약|을 {Value1} 줍니다.\n|화력|을 {Value1} 얻습니다. 대상 적이 가진 |취약| {Value2}마다 |화력|을 추가로 1 얻습니다."
+      },
+      "authorText": {
+        "ja": "|弱体|{Value1}を得る。\n|火力|{Value1}を得る。対象の|弱体|2ごとに、追加で|火力|1を得る。",
+        "ko": "|취약|을 {Value1} 줍니다.\n|화력|을 {Value1} 얻습니다. 대상이 가진 |취약| {Value2}마다 |화력|을 추가로 1 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FollowUp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf the target has |Vulnerable|, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n対象が|弱体|を持っている場合、{Mana}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n대상이 |취약| 상태라면 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n対象が|弱体|を持っている時、{Mana}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n대상이 |취약| 상태라면, {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HuntingCall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply 2 |Vulnerable| to each enemy. If any enemy has an |Offensive Intention|, draw {Value2} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|弱体|2を与える。|攻撃予定|の敵がいる場合、カードを{Value2}枚引く。",
+        "ko": "모든 적에게 |취약|을 2 줍니다. |공격 의도|를 가진 적이 있다면 카드를 {Value2}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "敵全体に|弱体|2を与える。\n|攻撃姿勢|の敵がいればカードを{Value2}枚引く。",
+        "ko": "모든 적에게 |취약|을 2 줍니다. |공격|하려는 적이 있다면, 카드를 {Value2}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WardingStrike",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {PlayerName}'s |Reflection|. ({ReflectDamage})",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |반사|만큼 추가 피해를 줍니다. ({ReflectDamage})"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |반사|와 같은 양의 추가 피해를 줍니다. ({ReflectDamage})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "VacuumCutter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Add an |Air Cutter| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|エアカッター|を1枚手札に加える。",
+        "ko": "피해를 {Damage} 줍니다. |에어 커터|를 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n手札に|エアカッター|を1枚加える。",
+        "ko": "피해를 {Damage} 줍니다. 손에 |에어 커터|를 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DefensiveIntention",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "a Defensive Intention is one of the following: |Buff|, |Cleanse|, |Defense|, |Graze|, |Escape|, or |Repair|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "防御予定とは、次のいずれかの行動予定のことである：|強化|、|洗浄|、|防御|、|グレイズ|、|逃走|、|修理|。",
+        "ko": "방어 의도는 다음 중 하나입니다: |강화|, |청소|, |방어|, |그레이즈|, |도망|, |수리|."
+      },
+      "authorText": {
+        "ja": "防御姿勢は次のいずれかに該当する行動である。\n\n|バフ|、|浄化|、|デバフを解除?|、|防御|、|グレイズ|、|逃走|、|修理|",
+        "ko": "방어 의도는 다음 중 하나입니다: |버프|, |방어|, |그레이즈|, |탈출|, |수리|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WindsweptBlade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} times.\nGain {Value1} |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|報復|{Value1}を得る。",
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|보복|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを2回与える。\n|報復|{Value1}を得る。",
+        "ko": "피해를 {Damage} 2번 줍니다.\n|보복|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MapleLeaf",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "마나를 {Mana} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "BladeWarding",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak|.\nGain {Value1} |Retaliation|.\nAdd an |Air Cutter| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|脱力|{Value1}を与える。\n|報復|{Value1}を得る。\n|エアカッター|を1枚手札に加える。",
+        "ko": "|허약|을 {Value1} 줍니다.\n|보복|을 {Value1} 얻습니다.\n|에어 커터|를 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "|脱力|{Value1}を与える。\n|報復|{Value1}を得る。\n手札に|エアカッター|を1枚加える。",
+        "ko": "|허약|을 {Value1} 줍니다.\n|보복|을 {Value1} 얻습니다.\n|에어 커터|를 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "ForestAmbushSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals attack damage, deal additional damage to all damaged enemies equal to {OwnerName}'s |Retaliation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを与える度に、ダメージを受けたすべての敵に{OwnerName}の|報復|に等しいダメージを追加で与える。",
+        "ko": "{OwnerName}가 공격 피해를 줄 때마다 피해를 입은 모든 적에게 {OwnerName}의 |보복|만큼 추가 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}がダメージを与える度に、|報復|に等しいダメージを追加で与える。",
+        "ko": "{OwnerName}가 공격 피해를 줄 때마다, 피해를 입은 모든 적에게 {OwnerName}의 |보복|만큼 추가 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "SenseWeaknessSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies with Vulnerable take {Level}% more damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "弱体を持つ敵が受けるダメージが{Level}%増加する。",
+        "ko": "취약 상태인 적은 {Level}% 더 많은 피해를 받습니다."
+      },
+      "authorText": {
+        "ja": "敵が受ける弱体の効果を{Level}%増加させる。",
+        "ko": "|취약| 상태인 적은 {Level}% 더 많은 피해를 받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "IndiscriminateRevenge",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Indiscriminate Revenge",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "無差別の復讐"
+      },
+      "authorText": {
+        "ja": "無情な復讐"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoubleDown",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. If the enemy has a |Defensive Intention|, deal damage {Value1} additional time{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。敵が|防御予定|の場合、追加で{Value1}回ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다. 적이 |방어 의도|를 가졌다면 피해를 {Value1}번 더 줍니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。もし対象が|防御姿勢|ならば、{Value1}回追加で攻撃する。",
+        "ko": "피해를 {Damage} 줍니다. 적이 |방어 의도|를 가졌다면, 추가로 {Value1}번 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CleanKill",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Clean Kill",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "鮮やかな仕留め"
+      },
+      "authorText": {
+        "ja": "無垢な殺し"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WaterfallMeditation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Select an enemy. Perform an action based on the selected enemy's intentions.\nDraw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵を1体選ぶ。選んだ敵の行動予定に応じた効果を得る。\nカードを{Value1}枚引く。",
+        "ko": "적 하나를 선택합니다. 선택한 적의 의도에 따라 효과를 적용합니다.\n카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "対象を選ぶ。敵の行動によって効果が変わる。\nカードを{Value1}枚引く。",
+        "ko": "대상 적의 의도에 따라 효과를 얻습니다.\n카드를 {Value1}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "BloodScent",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf the targeted enemy has |Vulnerable|, gain {Value1} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n対象の敵が|弱体|を持っている場合、|反射|{Value1}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n대상 적이 |취약| 상태라면 |반사|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n対象が|弱体|を持っている時、|反射|{Value1}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n대상 적이 |취약| 상태라면, |반사|를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "RabidBite",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Gain {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nライフを{Value1}回復する。",
+        "ko": "피해를 {Damage} 줍니다.\n체력을 {Value1} 회복합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。 ライフ{Value1}を回復する。",
+        "ko": "피해를 {Damage} 줍니다. 체력을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "SpecialIntention",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "A Special Intention is one of the following: |Summon|, |Stunned|, |Do Nothing|, |Charge|, |Heal|, |Noh of Darkness|, or |Jinx|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "特殊予定とは、次のいずれかの行動予定のことである：|召喚|、|気絶|、|何もしない|、|充填中|、|治療|、|暗黒能楽|、|祟り|。",
+        "ko": "특수 의도는 다음 중 하나입니다: |소환|, |기절|, |아무것도 하지 않음|, |준비|, |치료|, |암흑노가쿠|, |방해|."
+      },
+      "authorText": {
+        "ja": "特殊行動は次のいずれかに該当する行動である。: |召喚|、|スタン|、|なにもしない|、|チャージ|、|回復|、|暗黒能楽|、|呪い|",
+        "ko": "특수 의도는 다음 중 하나입니다: |소환|, |기절|, |아무것도 하지 않기|, |충전|, |치유|, |암흑 노가쿠|, |방해|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FarSight",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Far Sight",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "천리안"
+      },
+      "authorText": {
+        "ko": "망원"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "MountainsideTrailTrackingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals damage to an enemy with |Vulnerable| for the first time each turn, draw {Level} cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターンに{OwnerName}が|弱体|を持つ敵に初めてダメージを与えた時、カードを{Level}枚引く。",
+        "ko": "매 턴 {OwnerName}가 |취약| 상태의 적에게 처음으로 공격 피해를 줄 때마다 카드를 {Level}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "プレイヤーのそれぞれのターンの最初に|弱体|を持ってる敵にダメージを与えた時、カードを{Level}枚引く。",
+        "ko": "{OwnerName}가 매 턴 처음 |취약|를 가진 적에게 공격 피해를 줄 때마다 카드를 {Level}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "EyeforanEye",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nThe targeted enemy deals {Value1} attack damage to {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n対象の敵が{PlayerName}に{Value1}の攻撃ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n대상 적이 {PlayerName}에게 공격 피해를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n対象の敵が{PlayerName}に{Value1}ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n대상이 {Value1}의 공격 피해를 {PlayerName}에게 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "OverhandBlade",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Overhand Blade",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "내리치는 칼날"
+      },
+      "authorText": {
+        "ko": "오버핸드 블레이드"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "ImageTrainingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, add an |Air Cutter| to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン開始時、|エアカッター|を1枚手札に加える。",
+        "ko": "{OwnerName}의 턴 시작 시 |에어 커터|를 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン開始時、|エアカッター|を手札に加える。",
+        "ko": "{OwnerName}의 턴 시작 시 손에 |에어 커터|를 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Patrol",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} Cards. \nGain {Value2} |Graze| for each red card drawn this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこのカードで引いた赤のカード1枚につき、|グレイズ|{Value2}を得る。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのカードで引いた赤のカードごとに、|グレイズ|{Value2}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MomijiReflect",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reflect",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "内省",
+        "ko": "성찰"
+      },
+      "authorText": {
+        "ja": "反省する",
+        "ko": "반격"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "CrispFallAirSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "at the start of {OwnerName}'s next turn, add {Level} |Air Cutter|s to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}の次のターン開始時、|エアカッター|を{Level}枚手札に加える。",
+        "ko": "{OwnerName}의 다음 턴 시작 시 |에어 커터|를 {Level}장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}の次のターン、|エアカッター|を{Level}枚手札に加える。",
+        "ko": "{OwnerName}의 다음 턴 시작 시 손에 |에어 커터|를 {Level}장 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "CrispFallAir",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Air Cutters| to the hand.\nAt the start of {PlayerName}'s next turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|を{Value1}枚手札に加える。\n{PlayerName}の次のターン開始時、{Mana}を得る。",
+        "ko": "|에어 커터|를 {Value1}장 얻습니다.\n{PlayerName}의 다음 턴 시작 시 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札に|エアカッター|を{Value1}枚加える。\n{PlayerName}の次のターン開始時、{Mana}を得る。",
+        "ko": "|에어 커터|를 {Value1}장 손에 추가합니다.\n{PlayerName}의 다음 턴 시작 시, {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AyaTeammate",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Gain {Graze} |Graze|.\n{PassiveCostIcon}|Graze| does not decay at the start of {PlayerName}'s turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}|グレイズ|{Graze}を得る。\n{PassiveCostIcon}|グレイズ|は{PlayerName}のターン開始時に減少しない。",
+        "ko": "{FriendS}|그레이즈|를 {Graze} 얻습니다.\n{PassiveCostIcon}|그레이즈|는 {PlayerName}의 턴 시작 시 감소하지 않습니다."
+      },
+      "authorText": {
+        "ja": "{FriendS}|グレイズ|{Graze}を得る。\n{PassiveCostIcon}|グレイズ|は{PlayerName}のターン開始時失われない。",
+        "ko": "\"{FriendS}|그레이즈|를 {Graze} 얻습니다.\n{PassiveCostIcon}|그레이즈|는 {PlayerName}의 턴 시작 시 감소하지 않습니다.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ForestAmbush",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Retaliation|. Whenever {PlayerName} deals attack damage this turn, deal additional damage equal to {PlayerName}'s |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|報復|{Value1}を得る。\nこのターン、{PlayerName}が攻撃ダメージを与える度に、{PlayerName}の|報復|に等しいダメージを追加で与える。",
+        "ko": "|보복|을 {Value1} 얻습니다.\n이번 턴 동안 {PlayerName}가 공격 피해를 줄 때마다 {PlayerName}의 |보복|만큼 추가 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "|報復|{Value1}を得る。 このターン{PlayerName}がダメージを与える度に,{PlayerName}の|報復|に等しいダメージを追加で与える。",
+        "ko": "|보복|을 {Value1} 얻습니다. 이 턴 동안 {PlayerName}가 공격 피해를 줄 때마다, {PlayerName}의 |보복|만큼 추가로 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "ImageTraining",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Air Cutter|s to the hand. \nAt the start of the turn, add an |Air Cutter| to the hand.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|を{Value1}枚手札に加える。\nターン開始時、|エアカッター|を1枚手札に加える。",
+        "ko": "|에어 커터|를 {Value1}장 얻습니다.\n턴 시작 시 |에어 커터|를 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札に|エアカッター|を{Value1}枚に加える。\nターン開始時、手札に|エアカッター|を加える。",
+        "ko": "손에 |에어 커터|를 {Value1}장 추가합니다.\n턴 시작 시 손에 |에어 커터|를 1장 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Howl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If the enemy has an |Offensive Intention|, Apply {Value1} |Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|攻撃予定|の場合、|火力ダウン|{Value1}を与える。",
+        "ko": "적이 |공격 의도|를 가졌다면 |화력 소실|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "もし対象が|攻撃姿勢|ならば、対象は|火力|{Value1}を失う。",
+        "ko": "공격하려는 적이 있다면, |화력 저하|를 {Value1} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AyaTeammate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Gain {Graze} |Graze|.\n{PassiveCostIcon}|Graze| does not decay at the start of {PlayerName}'s turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}|グレイズ|{Graze}を得る。\n{PassiveCostIcon}|グレイズ|は{PlayerName}のターン開始時に減少しない。",
+        "ko": "{FriendS}|그레이즈|를 {Graze} 얻습니다.\n{PassiveCostIcon}|그레이즈|는 {PlayerName}의 턴 시작 시 감소하지 않습니다."
+      },
+      "authorText": {
+        "ja": "{FriendS}|グレイズ|{Graze}を得る。\n{PassiveCostIcon}|グレイズ|は{PlayerName}のターン開始時失われない。",
+        "ko": "\"{FriendS}|그레이즈|를 {Graze} 얻습니다.\n{PassiveCostIcon}|그레이즈|는 {PlayerName}의 턴 시작 시 감소하지 않습니다.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "OffensiveIntention",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "An offensive intention is one of the following intentions: |Attack|, |Debuff|, |Status|, |Detonate|, or |Spell Card|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃予定とは、次のいずれかの行動予定のことである：|攻撃|、|デバフ|、|状態異常|、|爆発|、|スペルカード|。",
+        "ko": "공격 의도는 다음 중 하나입니다: |공격|, |약화|, |상태이상|, |폭발|, |스펠 카드|."
+      },
+      "authorText": {
+        "ja": "攻撃姿勢は次のいずれかに該当する行動である。: |攻撃|、|デバフ|、|状態異常|、|爆発|、|スペルカード|",
+        "ko": "공격 의도는 다음 중 하나입니다: |공격|, |상태 이상|, |상태|, |폭발|,|스펠 카드|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "HuntersTrap",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd an |Air Cutter| or a |Maple Leaf| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|エアカッター|か|楓の葉|を1枚手札に加える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|에어 커터| 또는 |단풍잎|을 한 장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n手札に|エアカッター|か|楓の葉|を1枚加える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손에 |에어 커터| 또는 |단풍잎|을 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "Distract",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals attack damage to an enemy, if that enemy has |Vulnerable|, apply 1 |Weak| to that enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が敵に攻撃ダメージを与える度に、その敵が|弱体|を持っていれば、その敵に|脱力|1を与える。",
+        "ko": "{PlayerName}가 적에게 공격 피해를 줄 때마다, 그 적이 |취약| 상태라면 그 적에게 |허약|을 1 줍니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}が敵に攻撃する度に、相手が|弱体|を持っていれば|脱力|1を与える。",
+        "ko": "{PlayerName}가 적에게 공격 피해를 줄 때마다, 그 적이 |취약| 상태라면 |허약|을 1 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TacticalInsight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value2} of {Value1} |p:completely random| defense cards to the hand. It temporarily costs {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚の|p:完全ランダム|な防御カードから{Value2}枚を選び、手札に加える。そのカードは臨時コスト{Mana}になり、|廃棄|と|虚無|を持つ。",
+        "ko": "|p:완전 무작위| 방어 카드 {Value1}장 중 {Value2}장을 골라 손으로 가져옵니다. 그 카드는 일시적으로 코스트가 {Mana}가 되며 |소멸|과 |휘발성|을 가집니다."
+      },
+      "authorText": {
+        "ja": "{Value1}枚の防御カードから{Value2}枚を選び、手札に加える。\nそのコストは{Mana}で|廃棄|と|虚無|を持つ。",
+        "ko": "손에 |p:완전 무작위| 방어 카드를 {Value2}장중 {Value1}장 추가합니다. 그 카드들은 일시적으로 비용이 {Mana}가 되며 |소멸|과 |휘발성| 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "RecklessStrike",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {Value1} times {PlayerName}'s |Block|. ({BlockDamage})\nGain {Value2} |Vulnerable| and |Frail|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n{PlayerName}の|ブロック|の{Value1}倍に等しいダメージを追加で与える。({BlockDamage})\n|弱体|と|脆弱化|を{Value2}ずつ得る。",
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |방어|의 {Value1}배만큼 추가 피해를 줍니다. ({BlockDamage})\n|취약|과 |연약|을 {Value2}씩 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n(追加ダメージ:{PlayerName}の|ブロック|の{Value1}倍\n現在追加されてるダメージ: {BlockDamage})\n|弱体|{Value1}を得る。\n|脆弱化|{Value2}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n|취약|을 {Value1} 줍니다.\n|연약|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TwinFangSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next time |Reflection| is triggered, gain |Reflection| equal to the amount of damage dealt.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次に|反射|が発動した時、与えたダメージ量に等しい|反射|を得る。",
+        "ko": "다음에 |반사|가 발동할 때 준 피해량만큼 |반사|를 얻습니다."
+      },
+      "authorText": {
+        "ja": "次に|反射|は発動する時、|反射|で与えたダメージに等しい|反射|を得る。",
+        "ko": "다음 |반사|가 발동할 때, 입힌 피해량과 같은 양의 |반사|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "FakeOpening",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Retaliation|.\nAt the start of {PlayerName}'s turn, gain {Value1} |Retaliation|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|報復|{Value1}を得る。\n{PlayerName}のターン開始時、|報復|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "|報復|{Value1}を得る。\n{PlayerName}のターン開始時、"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "SpecialIntention",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "A Special Intention is one of the following: |Summon|, |Stunned|, |Do Nothing|, |Charge|, |Heal|, |Noh of Darkness|, or |Jinx|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "特殊予定とは、次のいずれかの行動予定のことである：|召喚|、|気絶|、|何もしない|、|充填中|、|治療|、|暗黒能楽|、|祟り|。",
+        "ko": "특수 의도는 다음 중 하나입니다: |소환|, |기절|, |아무것도 하지 않음|, |준비|, |치료|, |암흑노가쿠|, |방해|."
+      },
+      "authorText": {
+        "ja": "特殊行動は次のいずれかに該当する行動である。\n|召喚|、|スタン|、|なにもしない|、|チャージ|、|回復|、|暗黒能楽|、|呪い|",
+        "ko": "특수 의도는 다음 중 하나입니다: |소환|, |기절|, |아무것도 하지 않기|, |충전|, |치유|, |암흑 노가쿠|, |방해|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "AyaTeammate",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{ActiveCostIcon}Apply {Value2} |Lock On| to each enemy. Add {Value1} |Air Cutter{Value1:plural one='' other='s'}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{ActiveCostIcon}敵全体に|ロックオン|{Value2}を与える。|エアカッター|を{Value1}枚手札に加える。",
+        "ko": "{ActiveCostIcon}모든 적에게 |록온|을 {Value2} 줍니다. |에어 커터|를 {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{ActiveCostIcon}敵全体に|ロックオン|{Value2}を与える。手札に|エアカッター|を{Value1}枚加える。",
+        "ko": "{ActiveCostIcon}모든 적에게 |록 온|을 {Value2} 줍니다. |에어 커터|를 {Value1}장 손에 추가합니다"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "TrapStanceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time that {OwnerName} is attacked each turn, {OwnerName} gains |Reflection| equal to their |Retaliation|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、{OwnerName}が初めて攻撃を受けた時、{OwnerName}の|報復|に等しい|反射|を得る。",
+        "ko": "매 턴 {OwnerName}가 처음 공격받을 때 {OwnerName}의 |보복|만큼 |반사|를 얻습니다."
+      },
+      "authorText": {
+        "ja": "それぞれのターン{OwnerName}が最初に攻撃された時、{OwnerName}の|報復|に等し|反射|を得る。",
+        "ko": "매 턴마다 {OwnerName}가 처음 공격받을 때, {OwnerName}의 |보복|과 같은 양의 |반사|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "FrigidSkySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an |Air Cutter| deals unblocked attack damage to an enemy, apply |Cold| to that enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|エアカッター|が敵にブロックされなかった攻撃ダメージを与える度に、その敵に|冷気|を与える。",
+        "ko": "|에어 커터|가 적에게 막히지 않은 공격 피해를 줄 때마다 그 적에게 |빙결|을 줍니다."
+      },
+      "authorText": {
+        "ja": "|エアカッター|が敵にブロックされなかった度に、その敵に|凍結|を与える。",
+        "ko": "|에어 커터|가 적에게 막히지 않은 피해를 줄 때마다, 그 적에게 |빙결|을 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "MountainsideTrailTracking",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "the first time {PlayerName} deals attack damage to an enemy with Vulnerable each turn, draw {Value1} card{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターンに{PlayerName}が弱体を持つ敵に初めて攻撃ダメージを与えた時、カードを{Value1}枚引く。",
+        "ko": "매 턴 {PlayerName}가 취약 상태의 적에게 처음으로 공격 피해를 줄 때마다 카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "プレイヤーのそれぞれのターンの最初に|弱体|を持ってる敵にダメージを与えた時、\nカードを{Value1}枚引く。",
+        "ko": "{PlayerName}가 매 턴 처음 |취약|를 가진 적에게 공격 피해를 줄 때마다 카드를 {Value1}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TwinFang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Reflection|.\nThe next time |Reflection| is triggered, gain |Reflection| equal to the amount of damage dealt by {PlayerName}'s |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|{Value2}を得る。\n次に|反射|が発動した時、{PlayerName}の|反射|が与えたダメージ量に等しい|反射|を得る。",
+        "ko": "|반사|를 {Value2} 얻습니다.\n다음에 |반사|가 발동할 때 {PlayerName}의 |반사|가 준 피해량만큼 |반사|를 얻습니다."
+      },
+      "authorText": {
+        "ja": "|反射|{Value2}を得る。\n次に|反射|は発動する時、|反射|で与えたダメージに等しい|反射|を得る。",
+        "ko": "|반사|를 {Value2} 얻습니다.\n다음 |반사|가 발동할 때, {PlayerName}의 |반사|가 입힌 피해량과 같은 양의 |반사|를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DistractSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals damage to an enemy with |Vulnerable|, apply 1 |Weak| to that enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が|弱体|を持つ敵にダメージを与える度に、その敵に|脱力|1を与える。",
+        "ko": "{OwnerName}가 |취약| 상태의 적에게 공격 피해를 줄 때마다 그 적에게 |허약|을 1 줍니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}が敵を攻撃する度に、相手が|弱体|を持っていれば|脱力|1を与える。",
+        "ko": "{OwnerName}가 적에게 공격 피해를 줄 때마다, 그 적이 |취약| 상태라면 |허약|을 1 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "OverhandBlade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIf the target has |Vulnerable|, apply {Value1} |Weak|.\nIf the target has |Weak|, apply {Value1} |Vulnerable|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n対象が|弱体|を持っている場合、|脱力|{Value1}を与える。\n対象が|脱力|を持っている場合、|弱体|{Value1}を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n대상이 |취약| 상태라면 |허약|을 {Value1} 줍니다.\n대상이 |허약| 상태라면 |취약|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n対象が|弱体|を持っているならば、|脱力|{Value1}を得る。\n対象が|脱力|を持っているならば、|弱体|{Value1}を得る。        ",
+        "ko": "피해를 {Damage} 줍니다.\n대상이 |취약| 상태라면, |허약|을 {Value1} 줍니다.\n대상이 |허약| 상태라면, |취약|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "LongVigil",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile up to {Value1} cards from your hand. Gain {Block} |Block| for each card exiled this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札からカードを{Value1}枚まで廃棄する。このカードで廃棄したカード1枚につき、{Block}|ブロック|を得る。",
+        "ko": "손에서 카드를 최대 {Value1}장 소멸시킵니다. 이렇게 소멸시킨 카드마다 |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ja": "手札から{Value1}枚までカードを|廃棄|する。\nこのカードで廃棄したカード1枚につき、{Block}|ブロック|を得る。",
+        "ko": "손에서 최대 {Value1}장의 카드를 소멸시킵니다. 이렇게 소멸된 카드마다 |방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "TrainingRecord",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "If the enemy has an |Offensive Intention|, an Attack card may be upgraded. \nIf the enemy has a |Defensive Intention|, a Defense card may be upgraded.\nIf the enemy has a |Special Intention|, an Ability or Skill card may be upgraded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|攻撃予定|なら、攻撃カードをアップグレードすることがある。\n敵が|防御予定|なら、防御カードをアップグレードすることがある。\n敵が|特殊予定|なら、能力カードかスキルカードをアップグレードすることがある。",
+        "ko": "적이 |공격 의도|를 가졌다면 공격 카드를 강화할 수 있습니다.\n적이 |방어 의도|를 가졌다면 방어 카드를 강화할 수 있습니다.\n적이 |특수 의도|를 가졌다면 능력 카드 또는 스킬 카드를 강화할 수 있습니다."
+      },
+      "authorText": {
+        "ja": "|攻撃姿勢|なら、攻撃カードをアップグレードされる。\n|防御姿勢|なら、防御カードをアップグレードされる。 \n|特殊姿勢|なら、能力かスキルカードをアップグレードされる。",
+        "ko": "적이 |공격|하려 한다면, 공격 카드를 강화합니다.\n적이 |방어|하려 한다면, 방어 카드를 강화합니다.\n적이 |특수한 행동|을 하려 한다면, 능력 또는 스킬 카드를 강화합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Momiji",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "FeedOnTheWeakSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy dies, gain 10 <sprite=\"Point\" name=\"Power\"\\> and 4 life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が倒れる度に、<sprite=\"Point\" name=\"Power\"\\> 10を得て、ライフ4を回復する。",
+        "ko": "적이 죽을 때마다 <sprite=\"Point\" name=\"Power\"\\> 10을 얻고 체력을 4 회복합니다."
+      },
+      "authorText": {
+        "ja": "敵が倒れる度、<sprite=\"Point\" name=\"Power\"\\> 10を得て、ライフ4を回復する。",
+        "ko": "적이 죽을 때마다, {OwnerName}가 <sprite=\"Point\" name=\"Power\"\\> 10과 체력 4를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WaterfallMeditation",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "If the enemy has an |Offensive Intention|, gain {CardBlock} |Block| and upgrade {Value2} random card{Value1:plural one='' other='s'} in the hand, prioritizing Attack cards.\nIf the enemy has a |Defensive Intention|, apply {Value1} |Vulnerable| and |Spirit Down| to the enemy.\nIf the enemy has a |Special Intention|, gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵が|攻撃予定|の場合、{CardBlock}|ブロック|を得て、手札のランダムなカードを{Value2}枚アップグレードする。攻撃カードが優先される。\n敵が|防御予定|の場合、その敵に|弱体|{Value1}と|霊力ダウン|{Value1}を与える。\n敵が|特殊予定|の場合、|火力|{Value1}を得る。",
+        "ko": "적이 |공격 의도|를 가졌다면 |방어|를 {CardBlock} 얻고, 손에서 무작위 카드 {Value2}장을 강화합니다. 공격 카드가 우선됩니다.\n적이 |방어 의도|를 가졌다면 그 적에게 |취약|과 |영력 소실|을 {Value1}씩 줍니다.\n적이 |특수 의도|를 가졌다면 |화력|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "敵が攻撃姿勢の時： {CardBlock}|ブロック|を得て、手札のランダムな{Value2}枚のカードをアップグレードする。\n攻撃カードが優先される。\n\n敵が防御姿勢の時： 敵に|弱体|{Value1}と|霊力ダウン|{Value1}を与える。\n\n敵が特殊姿勢の時： |火力|{Value1}を得る。",
+        "ko": "적이 |공격|하려 한다면, |방어|를 {CardBlock} 얻고, 손의 카드를 {Value2}장(공격 카드를 우선적으로) 강화합니다.\n적이 |방어|하려 한다면, 적에게 |취약|과 |영력 저하|를 {Value1} 적용합니다.\n적이 |특수한 행동|을 하려 한다면, |화력|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "PreparedDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Reflection|.\nConvert all |Reflection| {PlayerName} currently possesses into |Static Charge| for this turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|{Value1}を得る。\nこのターンの間、{PlayerName}が現在持っているすべての|反射|を|帯電|に変換する。",
+        "ko": "|반사|를 {Value1} 얻습니다.\n이번 턴 동안 {PlayerName}가 현재 가지고 있는 모든 |반사|를 |정전기|로 바꿉니다."
+      },
+      "authorText": {
+        "ja": "|反射|{Value1}を得る。\nこのターンの間、{PlayerName}が持っている|反射|をすべて|帯電|に変換する。",
+        "ko": "|반사|를 {Value1} 얻습니다.\n{PlayerName}가 현재 가지고 있는 모든 |반사|를 이번 턴 동안 |정전기|로 바꿉니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Momiji",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "WardingStrike",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal additional damage equal to {PlayerName}'s |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |반사|만큼 추가 피해를 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n{PlayerName}의 |반사|와 같은 양의 추가 피해를 줍니다."
+      }
+    }
+  ]
+}

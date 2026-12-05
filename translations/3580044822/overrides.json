@@ -1,0 +1,934 @@
+{
+  "schema": 1,
+  "workshopId": "3580044822",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllExtraTurns",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Space Time Hole",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "时空裂隙",
+        "zh-Hant": "時空裂隙",
+        "es": "Agujero espaciotemporal",
+        "fr": "Brèche spatio-temporelle",
+        "de": "Raumzeitriss",
+        "uk": "Розрив простору-часу",
+        "ru": "Разлом пространства-времени",
+        "hu": "Téridőhasadék",
+        "pl": "Rozdarcie czasoprzestrzeni",
+        "vi": "Khe nứt không-thời gian"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllExtraTurns",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the |Lunar Fan|. The Player and the enemies take two turns in a row.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "冒险开始时，获得|月扇|。玩家和敌人各连续行动两个回合。",
+        "zh-Hant": "冒險開始時，獲得|月扇|。玩家和敵人各連續行動兩個回合。",
+        "es": "Al inicio de la partida, obtén el |Abanico lunar|. Tú y los enemigos jugáis dos turnos seguidos cada uno.",
+        "fr": "Au début de la partie, obtenez l’|Éventail Lunaire|. Le joueur et les ennemis jouent chacun deux tours d’affilée.",
+        "de": "Erhalte zu Spielbeginn den |Mondfächer|. Du und die Gegner machen jeweils zwei Züge hintereinander.",
+        "uk": "На початку пригоди отримайте |Місячне Віяло|. Гравець і вороги роблять по два ходи поспіль.",
+        "ru": "В начале похода получите |Лунный веер|. Игрок и враги делают по два хода подряд.",
+        "hu": "A menet kezdetén megszerzed a |Holdi Ventillátort|. A játékos és az ellenfelek is egymás után két fordulót kapnak.",
+        "pl": "Na początku wyprawy zyskaj |Księżycowy Wachlarz|. Gracz i wrogowie wykonują po dwie tury z rzędu.",
+        "vi": "Khi bắt đầu hành trình, nhận |Nguyệt Phiến|. Người chơi và kẻ địch mỗi bên đều hành động hai lượt liên tiếp."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllShinies",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Oh, Shiny!",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "闪闪发光！",
+        "zh-Hant": "閃閃發光！",
+        "es": "¡Cuánto brillo!",
+        "fr": "Oh, ça brille !",
+        "de": "Oh, wie es schimmert!",
+        "uk": "О, як блищить!",
+        "ru": "О, блестит!",
+        "hu": "Ó, de ragyog!",
+        "pl": "Ale się błyszczy!",
+        "vi": "Ôi, lấp lánh quá!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetAllShinies",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shining exhibits that don't add mana to the mana base are removed from the pool. After each boss fight, gain all offered shining exhibits without gaining any base mana, instead add {Mana} to the mana base.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "从展品池中移除不增加基础法力的光耀展品。每次首领战后，获得提供的所有光耀展品。将{Mana}加入基础法力，代替这些展品通常提供的法力。",
+        "zh-Hant": "從展品池中移除不增加基礎法力的光耀展品。每次首領戰後，獲得提供的所有光耀展品。將{Mana}加入基礎法力，代替這些展品通常提供的法力。",
+        "es": "Se retiran del conjunto las exhibiciones brillantes que no añaden maná a la base de maná. Tras cada combate contra un jefe, obtén todas las exhibiciones brillantes ofrecidas sin ganar su maná base. Añade {Mana} a la base de maná en su lugar.",
+        "fr": "Les merveilles brillantes qui n’ajoutent pas de mana à la base de mana sont retirées du lot. Après chaque combat de boss, obtenez toutes les merveilles brillantes proposées sans gagner leur mana de base. À la place, ajoutez {Mana} à la base de mana.",
+        "de": "Schimmernde Ausstellungsstücke, die der Manabasis kein Mana hinzufügen, werden aus dem Pool entfernt. Erhalte nach jedem Bosskampf alle angebotenen schimmernden Ausstellungsstücke ohne ihr Basismana. Füge der Manabasis stattdessen {Mana} hinzu.",
+        "uk": "Блискучі експонати, що не додають базової мани, вилучаються з набору доступних експонатів. Після кожного бою з босом отримайте всі запропоновані блискучі експонати без їхньої базової мани. Натомість додайте {Mana} до своєї базової мани.",
+        "ru": "Сияющие экспонаты, которые не дают базовой маны, удаляются из пула. После каждого боя с боссом получите все предложенные сияющие экспонаты без их базовой маны. Вместо неё добавьте {Mana} к базовой мане.",
+        "hu": "Azok a ragyogó kiállítási tárgyak, amelyek nem adnak manát a manabázishoz, kikerülnek a választható tárgyak közül. Minden főellenség után megkapod az összes felajánlott ragyogó kiállítási tárgyat, de azok manája nem kerül be a manabázisba. Helyette {Mana} kerül a manabázisba.",
+        "pl": "Lśniące eksponaty niedodające many do bazy many zostają usunięte z puli. Po każdej walce z bossem zyskaj wszystkie oferowane lśniące eksponaty bez przyznawanej przez nie many bazowej. Zamiast tego dodaj {Mana} do bazy many.",
+        "vi": "Các Chứng Vật Hoàn Mỹ không thêm mana vào kho mana bị loại khỏi danh sách chứng vật có thể xuất hiện. Sau mỗi trận đánh trùm, nhận tất cả Chứng Vật Hoàn Mỹ được đưa ra. Thêm {Mana} vào kho mana thay cho lượng mana mà các chứng vật đó thường cung cấp."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "AllUpgradedJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Adored by All",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "众星捧月",
+        "zh-Hant": "眾星捧月",
+        "es": "Admiración unánime",
+        "fr": "L’Adoration de tous",
+        "de": "Von allen verehrt",
+        "uk": "Загальне обожнювання",
+        "ru": "Всеобщее обожание",
+        "hu": "Mindenki kedvence",
+        "pl": "Uwielbienie tłumów",
+        "vi": "Được mọi người mến mộ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "AllUpgradedJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All cards that get added to your library are upgraded. Non-shining exhibits that \nupgrade cards are removed from the pool. At the start of each combat, all enemies \ngain {Value1} Firepower and {Value2} Lingering Regrets.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "所有加入牌库的牌都会升级。\n将能升级卡牌的非光耀展品从展品池中移除。\n每场战斗开始时，所有敌人获得{Value1}点火力和{Value2}层留恋尘世。",
+        "zh-Hant": "所有加入牌庫的牌都會升級。\n將能升級卡牌的非光耀展品從展品池中移除。\n每場戰鬥開始時，所有敵人獲得{Value1}點火力和{Value2}層留戀塵世。",
+        "es": "Se mejoran todas las cartas que añadas a la biblioteca.\nSe retiran del conjunto las exhibiciones que mejoran cartas y no son brillantes.\nAl inicio de cada combate, todos los enemigos ganan {Value1} de Poder y {Value2} de Remordimientos persistentes.",
+        "fr": "Toutes les cartes ajoutées à votre bibliothèque sont améliorées.\nLes merveilles qui améliorent des cartes et ne sont pas brillantes sont retirées du lot.\nAu début de chaque combat, tous les ennemis gagnent {Value1} de Puissance et {Value2} de Regrets Persistants.",
+        "de": "Alle Karten, die deiner Bibliothek hinzugefügt werden, werden verbessert.\nNicht schimmernde Ausstellungsstücke, die Karten verbessern, werden aus dem Pool entfernt.\nAlle Gegner erhalten zu Beginn jedes Kampfes {Value1} Feuerkraft und {Value2} Stapel des Effekts Anhaltende Reue.",
+        "uk": "Усі карти, додані до вашої бібліотеки, покращуються.\nНеблискучі експонати, що покращують карти, вилучаються з набору.\nНа початку кожної битви всі вороги отримують {Value1} Сили та {Value2:plural one='% рівень' few='% рівні' many='% рівнів' other='% рівнів'} ефекту «Непоборна Журба».",
+        "ru": "Все карты, добавленные в колоду, улучшаются.\nЭкспонаты, которые улучшают карты и не относятся к сияющим, удаляются из пула.\nВ начале каждого боя все враги получают {Value1} Огневой мощи и {Value2} ур. Томительных сожалений.",
+        "hu": "A könyvtáradhoz adott összes kártya felfejlődik.\nA lapokat felfejlesztő, nem ragyogó kiállítási tárgyak kikerülnek a tárgyak készletéből.\nMinden harc kezdetén az összes ellenfél {Value1} Tűzerőt és {Value2} Hosszadalmas Megbánást kap.",
+        "pl": "Wszystkie karty dodawane do biblioteki są ulepszane.\nZ puli usuwane są nielśniące eksponaty, które ulepszają karty.\nNa początku każdej walki wszyscy wrogowie zyskują {Value1} Mocy i {Value2:plural one='% poziom' few='% poziomy' many='% poziomów' other='% poziomów'} efektu Zwlekający Żal.",
+        "vi": "Mọi lá bài được thêm vào thư viện đều được nâng cấp.\nLoại khỏi nguồn chứng vật các chứng vật có khả năng nâng cấp bài mà không thuộc loại Chứng Vật Hoàn Mỹ.\nKhi bắt đầu mỗi trận, mọi kẻ địch nhận {Value1} Hỏa Lực và {Value2} tầng Nuối Tiếc Không Nguôi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetCardLimit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Knockout in Five Steps",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "五步绝杀",
+        "zh-Hant": "五步絕殺",
+        "es": "KO en cinco pasos",
+        "fr": "Mise K.-O. en cinq temps",
+        "de": "K. o. in fünf Schritten",
+        "uk": "Нокаут у п’ять кроків",
+        "ru": "Нокаут за пять шагов",
+        "hu": "Kiütés öt lépésben",
+        "pl": "Nokaut w pięciu krokach",
+        "vi": "Hạ gục trong năm bước"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetCardLimit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, gain {Mana} for each shining exhibit you have. Only {Value1} cards can be played each turn.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "回合开始时，每拥有一件光耀展品，获得{Mana}。每回合最多只能打出{Value1}张牌。",
+        "zh-Hant": "回合開始時，每擁有一件光耀展品，獲得{Mana}。每回合最多只能打出{Value1}張牌。",
+        "es": "Al inicio de tu turno, obtén {Mana} por cada exhibición brillante que tengas. Solo puedes jugar {Value1:plural one='% carta' other='% cartas'} por turno.",
+        "fr": "Au début de votre tour, gagnez {Mana} pour chaque merveille brillante que vous possédez. Au maximum {Value1:plural one='% carte peut être jouée' other='% cartes peuvent être jouées'} par tour.",
+        "de": "Erhalte zu Beginn deines Zuges {Mana} für jedes schimmernde Ausstellungsstück, das du besitzt. Du kannst pro Zug höchstens {Value1:plural one='% Karte' other='% Karten'} ausspielen.",
+        "uk": "На початку свого ходу отримайте {Mana} за кожен ваш блискучий експонат. За хід можна розіграти щонайбільше {Value1:plural one='% карту' few='% карти' many='% карт' other='% карт'}.",
+        "ru": "В начале своего хода получите {Mana} за каждый сияющий экспонат. За ход можно разыграть не более {Value1:plural one='% карты' few='% карт' many='% карт' other='% карт'}.",
+        "hu": "A fordulód kezdetén minden ragyogó kiállítási tárgyad után kapsz {Mana} manát. Fordulónként legfeljebb {Value1} lapot játszhatsz ki.",
+        "pl": "Na początku swojej tury zyskaj {Mana} za każdy posiadany lśniący eksponat. W każdej turze można zagrać najwyżej {Value1:plural one='% kartę' few='% karty' many='% kart' other='% kart'}.",
+        "vi": "Khi bắt đầu lượt của bạn, nhận {Mana} cho mỗi Chứng Vật Hoàn Mỹ bạn sở hữu. Mỗi lượt chỉ được chơi tối đa {Value1} lá bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetChromaShift",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Chroma Shift",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "色彩迁移",
+        "zh-Hant": "色彩遷移",
+        "es": "Cambio cromático",
+        "fr": "Virage chromatique",
+        "de": "Farbwechsel",
+        "uk": "Зміна кольору",
+        "ru": "Смена цвета",
+        "hu": "Színváltás",
+        "pl": "Zmiana barwy",
+        "vi": "Chuyển sắc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetChromaShift",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain a random character shining exhibit of a different color than the mana color in your mana base without increasing your base mana. All mana in your mana base of your less abundant mana color and all basic block cards become the color of the new exhibit.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "冒险开始时，从基础法力尚未包含的颜色中随机获得一件角色光耀展品，基础法力总量不变。基础法力中数量最少的颜色，以及所有基础格挡牌，均改为新展品的颜色。",
+        "zh-Hant": "冒險開始時，從基礎法力尚未包含的顏色中隨機獲得一件角色光耀展品，基礎法力總量不變。基礎法力中數量最少的顏色，以及所有基礎格擋牌，均改為新展品的顏色。",
+        "es": "Al inicio de la partida, obtén una exhibición brillante de personaje al azar, de un color distinto a los de tu base de maná y sin añadir maná a la base. Todo el maná de tu color menos abundante y todas las cartas de bloqueo básicas pasan a ser del color de la nueva exhibición.",
+        "fr": "Au début de la partie, obtenez au hasard une merveille brillante de personnage d’une couleur absente de votre base de mana, sans augmenter la quantité de mana de base. Tout le mana de votre couleur la moins représentée et toutes les cartes de bouclier basiques prennent la couleur de la nouvelle merveille.",
+        "de": "Erhalte zu Spielbeginn ein zufälliges schimmerndes Charakter-Ausstellungsstück einer Farbe, die in deiner Manabasis fehlt, ohne die Menge an Basismana zu erhöhen. Das gesamte Basismana deiner seltensten Farbe und alle Basis-Blockkarten nehmen die Farbe des neuen Ausstellungsstücks an.",
+        "uk": "На початку пригоди отримайте випадковий блискучий експонат персонажа кольору, якого немає у вашій базовій мані. Загальна кількість базової мани не збільшується. Уся базова мана найменш поширеного кольору й усі базові карти блоку набувають кольору нового експоната.",
+        "ru": "В начале похода получите случайный сияющий экспонат персонажа цвета, которого нет в вашей базовой мане. Количество базовой маны не увеличивается. Вся базовая мана самого редкого цвета и все базовые карты защиты принимают цвет нового экспоната.",
+        "hu": "A menet kezdetén kapsz egy véletlenszerű ragyogó kiállítási tárgyat az egyik karakter készletéből. A tárgy színe nem szerepel a manabázisodban, a manabázis mérete pedig nem nő. A manabázisban a legkisebb mennyiségben jelen lévő szín összes manája és minden alap blokkolókártyád az új tárgy színét veszi fel.",
+        "pl": "Na początku wyprawy zyskaj losowy lśniący eksponat postaci o kolorze nieobecnym w bazie many, bez zwiększania ilości many bazowej. Cała mana w najmniej licznym kolorze bazy many i wszystkie podstawowe karty bloku przyjmują kolor nowego eksponatu.",
+        "vi": "Khi bắt đầu hành trình, nhận ngẫu nhiên một Chứng Vật Hoàn Mỹ của nhân vật có màu chưa có trong kho mana. Tổng lượng mana trong kho không tăng. Toàn bộ mana thuộc màu có ít mana nhất trong kho và mọi lá bài cơ bản tạo Khiên đều đổi sang màu của chứng vật mới."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetDefenseBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Turtle Up",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "缩进龟壳",
+        "zh-Hant": "縮進龜殼",
+        "es": "A cubierto",
+        "fr": "Dans sa carapace",
+        "de": "Ab in den Panzer",
+        "uk": "Сховайся в панцир",
+        "ru": "В панцирь",
+        "hu": "A páncél mögé",
+        "pl": "Schowaj się do skorupy",
+        "vi": "Rụt vào mai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetDefenseBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Card rewards have one more option. At the start of combat, gain {Value1} Spirit and lose {Value1} Firepower.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "卡牌奖励增加一个选项。战斗开始时，获得{Value1}点灵力并失去{Value1}点火力。",
+        "zh-Hant": "卡牌獎勵增加一個選項。戰鬥開始時，獲得{Value1}點靈力並失去{Value1}點火力。",
+        "es": "Las recompensas de cartas ofrecen una opción más. Al inicio del combate, gana {Value1} de Espíritu y pierde {Value1} de Poder.",
+        "fr": "Les récompenses de cartes proposent une option de plus. Au début du combat, gagnez {Value1} d’Esprit et perdez {Value1} de Puissance.",
+        "de": "Kartenbelohnungen bieten eine zusätzliche Option. Erhalte zu Kampfbeginn {Value1} Geist und verliere {Value1} Feuerkraft.",
+        "uk": "У нагородах картами з’являється ще один варіант. На початку бою отримайте {Value1} Духу й утратьте {Value1} Сили.",
+        "ru": "Среди карточных наград появляется ещё один вариант. В начале боя получите {Value1} Духовности и потеряйте {Value1} Огневой мощи.",
+        "hu": "A kártyajutalmaknál eggyel több lehetőség jelenik meg. A harc kezdetén kapsz {Value1} Lelket és veszítesz {Value1} Tűzerőt.",
+        "pl": "Nagrody kart mają jedną dodatkową opcję. Na początku walki zyskaj {Value1} Uduchowienia i strać {Value1} Mocy.",
+        "vi": "Bài thưởng có thêm một lựa chọn. Khi bắt đầu trận đấu, nhận {Value1} Linh Lực và mất {Value1} Hỏa Lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGapActivities",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crafting at Campfires",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "间隙工坊",
+        "zh-Hant": "間隙工坊",
+        "es": "Taller junto a la hoguera",
+        "fr": "Atelier au coin du feu",
+        "de": "Werkstatt am Lagerfeuer",
+        "uk": "Майстерня біля вогнища",
+        "ru": "Мастерская у костра",
+        "hu": "Műhely a tábortűznél",
+        "pl": "Warsztat przy ognisku",
+        "vi": "Chế tác bên lửa trại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGapActivities",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain {Value1} random exhibits that unlock options at a gap. Upgrading cards at a shop or non-basic cards at a gap costs {Value2}<sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "冒险开始时，获得{Value1}件可在隙间小屋解锁选项的随机展品。在商店升级卡牌，或在隙间小屋升级非基础牌，均需支付{Value2}<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "冒險開始時，獲得{Value1}件可在隙間小屋解鎖選項的隨機展品。在商店升級卡牌，或在隙間小屋升級非基礎牌，均需支付{Value2}<sprite=\"Point\" name=\"Gold\">。",
+        "es": "Al inicio de la partida, obtén {Value1:plural one='% exhibición aleatoria que desbloquea' other='% exhibiciones aleatorias que desbloquean'} opciones en una Brecha. Mejorar cartas en una tienda o cartas no básicas en una Brecha cuesta {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "fr": "Au début de la partie, obtenez {Value1:plural one='% merveille aléatoire qui débloque' other='% merveilles aléatoires qui débloquent'} des options dans une inter-dimension. Améliorer une carte en boutique ou une carte non basique dans une inter-dimension coûte {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "de": "Erhalte zu Spielbeginn {Value1:plural one='% zufälliges Ausstellungsstück, das Optionen in einer Spalte freischaltet' other='% zufällige Ausstellungsstücke, die Optionen in einer Spalte freischalten'}. Karten im Laden oder Nicht-Basiskarten in einer Spalte zu verbessern kostet {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "uk": "На початку пригоди отримайте {Value1:plural one='% випадковий експонат' few='% випадкові експонати' many='% випадкових експонатів' other='% випадкових експонатів'}, що відкривають додаткові можливості в Лакуні. Покращення карт у крамниці або небазових карт у Лакуні коштує {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "ru": "В начале похода получите {Value1:plural one='% случайный экспонат' few='% случайных экспоната' many='% случайных экспонатов' other='% случайных экспонатов'} из числа тех, что открывают дополнительные возможности в Разрыве. Улучшение карт в магазине или небазовых карт в Разрыве стоит {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "hu": "A menet kezdetén szerezz {Value1} véletlenszerű kiállítási tárgyat, amely lehetőségeket old fel a Résben. Egy kártya felfejlesztése a boltban vagy egy nem alap kártyáé a Résben {Value2} <sprite=\"Point\" name=\"Gold\"> összegbe kerül.",
+        "pl": "Na początku wyprawy zyskaj {Value1:plural one='% losowy eksponat odblokowujący' few='% losowe eksponaty odblokowujące' many='% losowych eksponatów odblokowujących' other='% losowych eksponatów odblokowujących'} opcje w Wyrwie. Ulepszanie kart w sklepie lub kart innych niż podstawowe w Wyrwie kosztuje {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "vi": "Khi bắt đầu hành trình, nhận ngẫu nhiên {Value1} chứng vật mở khóa tùy chọn trong Phòng khe nứt. Nâng cấp bài ở cửa hàng hoặc nâng cấp bài không cơ bản trong Phòng khe nứt tốn {Value2} <sprite=\"Point\" name=\"Gold\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "OnlyRareJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Burden of the Mighty",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "强者的重担",
+        "zh-Hant": "強者的重擔",
+        "es": "La carga de los poderosos",
+        "fr": "Le Fardeau des puissants",
+        "de": "Die Bürde der Mächtigen",
+        "uk": "Тягар могутніх",
+        "ru": "Бремя сильных",
+        "hu": "A hatalmasok terhe",
+        "pl": "Brzemię potężnych",
+        "vi": "Gánh nặng của kẻ mạnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "OnlyRareJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Only Rare Cards can appear in card rewards, shops, events and during combat.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "卡牌奖励、商店、事件及战斗中只会出现稀有牌。",
+        "zh-Hant": "卡牌獎勵、商店、事件及戰鬥中只會出現稀有牌。",
+        "es": "Solo pueden aparecer cartas raras en las recompensas de cartas, en las tiendas, en los eventos y durante los combates.",
+        "fr": "Seules des cartes rares peuvent apparaître en récompense, en boutique, dans les événements et pendant les combats.",
+        "de": "In Kartenbelohnungen, Läden, Ereignissen und Kämpfen können nur seltene Karten erscheinen.",
+        "uk": "У нагородах картами, крамницях, подіях і під час бою можуть з’являтися лише рідкісні карти.",
+        "ru": "Среди карточных наград, в магазинах, событиях и во время боя могут появляться только редкие карты.",
+        "hu": "Kártyajutalmakban, boltokban, eseményeknél és harc közben csak ritka kártyák jelenhetnek meg.",
+        "pl": "W nagrodach kart, w sklepach, w wydarzeniach i podczas walki mogą pojawiać się wyłącznie rzadkie karty.",
+        "vi": "Chỉ bài Hiếm mới có thể xuất hiện trong phần thưởng bài, ở cửa hàng, trong sự kiện và trong trận đấu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetPurchasePower",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Capitalism, Ho!",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "资本主义万岁！",
+        "zh-Hant": "資本主義萬歲！",
+        "es": "¡Viva el capitalismo!",
+        "fr": "Vive le capitalisme !",
+        "de": "Hoch lebe der Kapitalismus!",
+        "uk": "Хай живе капіталізм!",
+        "ru": "Да здравствует капитализм!",
+        "hu": "Éljen a kapitalizmus!",
+        "pl": "Niech żyje kapitalizm!",
+        "vi": "Chủ nghĩa tư bản muôn năm!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetPurchasePower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the |Membership Card| and the |Portal Gun|. Card rewards \nhave two less options.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "冒险开始时，获得|会员卡|和|传送枪|。\n卡牌奖励减少两个选项。",
+        "zh-Hant": "冒險開始時，獲得|會員卡|和|傳送槍|。\n卡牌獎勵減少兩個選項。",
+        "es": "Al inicio de la partida, obtén la |Tarjeta de membresía| y la |Pistola de portales|.\nLas recompensas de cartas ofrecen dos opciones menos.",
+        "fr": "Au début de la partie, obtenez la |Carte de Membre| et le |Pistolet de Portail|.\nLes récompenses de cartes proposent deux options de moins.",
+        "de": "Erhalte zu Spielbeginn die |Mitgliedskarte| und die |Portalkanone|.\nKartenbelohnungen bieten zwei Optionen weniger.",
+        "uk": "На початку пригоди отримайте експонати |Членський Квиток| і |Портальна Зброя|.\nУ нагородах картами на два варіанти менше.",
+        "ru": "В начале похода получите экспонаты |Карта покупателя| и |Портальная пушка|.\nСреди карточных наград на два варианта меньше.",
+        "hu": "A menet kezdetén megkapod a |Tagsági Kártyát| és a |Portálvetőt|.\nA kártyajutalmaknál kettővel kevesebb lehetőség jelenik meg.",
+        "pl": "Na początku wyprawy zyskaj eksponaty |Karta Członkowska| i |Działo Portalowe|.\nNagrody kart mają o dwie opcje mniej.",
+        "vi": "Khi bắt đầu hành trình, nhận |Thẻ thành viên| và |Súng tạo Cổng Kép|.\nBài thưởng có ít hơn hai lựa chọn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "RareMisfortuneJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Power Bait",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "力量的诱饵",
+        "zh-Hant": "力量的誘餌",
+        "es": "Cebo de poder",
+        "fr": "Appât de puissance",
+        "de": "Köder der Macht",
+        "uk": "Принада сили",
+        "ru": "Приманка силы",
+        "hu": "A hatalom csalija",
+        "pl": "Przynęta mocy",
+        "vi": "Mồi nhử sức mạnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "RareMisfortuneJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Card rewards from non-boss combats have a {Value2}% chance to be a Rare card. When you gain a Rare card from a non-boss reward screen, add a random common Misfortune to the library.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "非首领战斗的卡牌奖励有{Value2}%的概率为稀有牌。从非首领战斗的奖励界面获得稀有牌时，将一张随机的普通厄运牌加入牌库。",
+        "zh-Hant": "非首領戰鬥的卡牌獎勵有{Value2}%的機率為稀有牌。從非首領戰鬥的獎勵介面獲得稀有牌時，將一張隨機的普通厄運牌加入牌庫。",
+        "es": "Las cartas de recompensa de combates que no sean contra jefes tienen un {Value2} % de probabilidad de ser raras. Cuando obtengas una carta rara de la pantalla de recompensas de uno de estos combates, añade una Desgracia común al azar a la biblioteca.",
+        "fr": "Les cartes offertes en récompense des combats sans boss ont {Value2} % de chances d’être rares. Lorsque vous obtenez une carte rare à l’écran de récompense d’un combat sans boss, ajoutez un Malheur commun aléatoire à la bibliothèque.",
+        "de": "Kartenbelohnungen aus Kämpfen ohne Boss sind mit einer Wahrscheinlichkeit von {Value2} % selten. Wenn du eine seltene Karte im Belohnungsfenster eines solchen Kampfes erhältst, füge deiner Bibliothek ein zufälliges gewöhnliches Unglück hinzu.",
+        "uk": "Карти в нагородах за бої без боса мають {Value2}% шанс бути рідкісними. Коли ви отримуєте рідкісну карту на екрані нагород за бій без боса, додайте випадкове звичайне Лихо до бібліотеки.",
+        "ru": "Карты в наградах за бои без босса с вероятностью {Value2}% оказываются редкими. Когда вы получаете редкую карту на экране наград за бой без босса, добавьте в колоду случайное обычное Несчастье.",
+        "hu": "A főellenség nélküli harcok kártyajutalmai {Value2}% eséllyel ritkák. Ha egy ilyen harc jutalomképernyőjén ritka kártyát szerzel, adj a könyvtáradhoz egy véletlenszerű közönséges Szerencsétlenség kártyát.",
+        "pl": "Karty w nagrodach za walki bez bossa mają {Value2}% szansy na to, że będą rzadkie. Gdy zdobędziesz rzadką kartę z ekranu nagród za taką walkę, dodaj do biblioteki losowe pospolite Nieszczęście.",
+        "vi": "Mỗi lá bài thưởng từ trận đấu không có trùm có {Value2}% khả năng là bài Hiếm. Khi nhận một lá Hiếm trên màn hình thưởng của một trận như vậy, thêm một lá Vận Rủi độ hiếm Thường ngẫu nhiên vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "SellItAllJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Traveling Lightly",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "轻装上阵",
+        "zh-Hant": "輕裝上陣",
+        "es": "Viajar ligero",
+        "fr": "Voyager léger",
+        "de": "Mit leichtem Gepäck",
+        "uk": "Подорож без тягаря",
+        "ru": "Путешествие налегке",
+        "hu": "Könnyű csomaggal",
+        "pl": "Podróż na lekko",
+        "vi": "Hành trang gọn nhẹ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "SellItAllJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you gain an Exhibit that can be sold, lose that Exhibit and gain <sprite=\"Point\" name=\"Gold\"> equal to its sell value. Exhibits in the shop have a {Value1}% chance to be shining exhibits.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "每当获得一件可出售的展品时，失去该展品并获得等同于其售价的<sprite=\"Point\" name=\"Gold\">。商店展品有{Value1}%的概率为光耀展品。",
+        "zh-Hant": "每當獲得一件可出售的展品時，失去該展品並獲得等同於其售價的<sprite=\"Point\" name=\"Gold\">。商店展品有{Value1}%的機率為光耀展品。",
+        "es": "Cada vez que obtengas una exhibición que se pueda vender, piérdela y obtén su precio de venta en <sprite=\"Point\" name=\"Gold\">. Las exhibiciones de la tienda tienen un {Value1} % de probabilidad de ser brillantes.",
+        "fr": "Chaque fois que vous obtenez une merveille qui peut être vendue, perdez-la et gagnez sa valeur de revente en <sprite=\"Point\" name=\"Gold\">. Les merveilles en boutique ont {Value1} % de chances d’être brillantes.",
+        "de": "Verliere jedes verkäufliche Ausstellungsstück, sobald du es erhältst, und erhalte seinen Verkaufswert in <sprite=\"Point\" name=\"Gold\">. Ausstellungsstücke im Laden sind mit einer Wahrscheinlichkeit von {Value1} % schimmernd.",
+        "uk": "Щоразу, коли отримуєте експонат, який можна продати, втратьте його й отримайте його продажну вартість у <sprite=\"Point\" name=\"Gold\">. Експонати в крамниці мають {Value1}% шанс бути блискучими.",
+        "ru": "Всякий раз, когда вы получаете экспонат, который можно продать, потеряйте его и получите его продажную стоимость в <sprite=\"Point\" name=\"Gold\">. Экспонаты в магазине с вероятностью {Value1}% оказываются сияющими.",
+        "hu": "Ha eladható kiállítási tárgyat szerzel, elveszíted, és az eladási értékét <sprite=\"Point\" name=\"Gold\"> formájában megkapod. A boltban a kiállítási tárgyak {Value1}% eséllyel ragyogóak.",
+        "pl": "Za każdym razem, gdy zyskujesz eksponat, który można sprzedać, strać go i otrzymaj równowartość jego ceny sprzedaży w <sprite=\"Point\" name=\"Gold\">. Eksponaty w sklepie mają {Value1}% szansy na to, że będą lśniące.",
+        "vi": "Mỗi khi nhận một chứng vật có thể bán, mất chứng vật đó và nhận số <sprite=\"Point\" name=\"Gold\"> đúng bằng giá bán của nó. Chứng vật trong cửa hàng có {Value1}% khả năng là Chứng Vật Hoàn Mỹ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "SmallDeckJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Growth Inhibition",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "抑制增长",
+        "zh-Hant": "抑制增長",
+        "es": "Inhibición del crecimiento",
+        "fr": "Croissance limitée",
+        "de": "Wachstumshemmung",
+        "uk": "Обмеження зростання",
+        "ru": "Ограничение роста",
+        "hu": "Növekedésgátlás",
+        "pl": "Zahamowanie wzrostu",
+        "vi": "Kìm hãm tăng trưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "SmallDeckJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you add a card to your Library when you have {Value1} or more cards in your Library, remove cards than can be removed from your Library until {Value1} remain. Cards are removed in the order they where added to the Library.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "向已拥有至少{Value1}张牌的牌库加入一张牌时，按卡牌加入牌库的先后顺序移除可移除的牌，直到牌库只剩{Value1}张牌。",
+        "zh-Hant": "向已擁有至少{Value1}張牌的牌庫加入一張牌時，按卡牌加入牌庫的先後順序移除可移除的牌，直到牌庫只剩{Value1}張牌。",
+        "es": "Si añades una carta a tu biblioteca cuando ya contiene {Value1:plural one='% carta' other='% cartas'} o más, retira las cartas que se puedan eliminar hasta que queden {Value1}. Las cartas se retiran en el orden en el que se añadieron a la biblioteca.",
+        "fr": "Si vous ajoutez une carte à votre bibliothèque alors qu’elle en contient au moins {Value1}, retirez les cartes qui peuvent l’être jusqu’à ce qu’il n’en reste que {Value1}. Les cartes sont retirées dans l’ordre de leur ajout à la bibliothèque.",
+        "de": "Fügst du deiner Bibliothek eine Karte hinzu, wenn sie bereits mindestens {Value1:plural one='% Karte' other='% Karten'} enthält, entferne Karten, die sich entfernen lassen, bis noch {Value1} übrig sind. Entferne die Karten in der Reihenfolge, in der sie der Bibliothek hinzugefügt wurden.",
+        "uk": "Якщо додаєте карту до бібліотеки, у якій уже є щонайменше {Value1:plural one='% карта' few='% карти' many='% карт' other='% карт'}, вилучайте карти, які можна вилучити, доки їх не залишиться {Value1}. Карти вилучаються в порядку додавання до бібліотеки.",
+        "ru": "Если при добавлении карты в колоде уже есть {Value1:plural one='% карта' few='% карты' many='% карт' other='% карт'} или больше, удаляйте карты, которые можно удалить, пока не останется {Value1}. Карты удаляются в том порядке, в каком были добавлены в колоду.",
+        "hu": "Ha úgy adsz egy lapot a könyvtáradhoz, hogy már legalább {Value1} lap van benne, távolíts el eltávolítható lapokat, amíg csak {Value1} marad. A lapok a hozzáadás sorrendjében kerülnek ki a könyvtárból.",
+        "pl": "Jeśli dodajesz kartę do biblioteki, w której jest już co najmniej {Value1:plural one='% karta' few='% karty' many='% kart' other='% kart'}, usuwaj karty, które można usunąć, aż zostanie ich {Value1}. Karty są usuwane w kolejności, w jakiej dodano je do biblioteki.",
+        "vi": "Khi thêm một lá bài vào thư viện đã có từ {Value1} lá trở lên, loại bỏ các lá có thể loại bỏ cho đến khi còn {Value1} lá. Loại bỏ chúng theo thứ tự đã thêm vào thư viện, bắt đầu từ lá được thêm sớm nhất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGetTreasureHuner",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Treasure Hunter",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "寻宝猎人",
+        "zh-Hant": "尋寶獵人",
+        "es": "Cazatesoros",
+        "fr": "Chasseur de trésors",
+        "de": "Schatzjäger",
+        "uk": "Мисливець за скарбами",
+        "ru": "Охотник за сокровищами",
+        "hu": "Kincsvadász",
+        "pl": "Łowca skarbów",
+        "vi": "Thợ săn kho báu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetGetTreasureHuner",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shining exhibit rewards after each boss are replaced with Kaguya's treasures. They do not add mana to the mana base.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "每次首领战后，用辉夜的秘宝替换光耀展品奖励。这些秘宝不增加基础法力。",
+        "zh-Hant": "每次首領戰後，用輝夜的秘寶替換光耀展品獎勵。這些秘寶不增加基礎法力。",
+        "es": "Tras cada combate contra un jefe, los tesoros de Kaguya sustituyen a las exhibiciones brillantes como recompensa. Estos tesoros no añaden maná a la base de maná.",
+        "fr": "Après chaque boss, les trésors de Kaguya remplacent les merveilles brillantes en récompense. Ils n’ajoutent pas de mana à la base de mana.",
+        "de": "Nach jedem Bosskampf ersetzen Kaguyas Schätze die schimmernden Ausstellungsstücke als Belohnung. Die Schätze fügen der Manabasis kein Mana hinzu.",
+        "uk": "Після перемоги над кожним босом блискучі експонати в нагородах замінюються скарбами Каґуї. Ці скарби не додають базової мани.",
+        "ru": "После победы над каждым боссом вместо сияющих экспонатов в награде появляются сокровища Кагуи. Эти сокровища не дают базовой маны.",
+        "hu": "Minden főellenség után Kaguya kincsei lépnek a ragyogó kiállítási tárgyak helyébe a jutalmak között. Ezek a kincsek nem adnak manát a manabázishoz.",
+        "pl": "Po każdej walce z bossem skarby Kaguyi zastępują lśniące eksponaty w nagrodach. Skarby te nie dodają many do bazy many.",
+        "vi": "Sau mỗi trận đánh trùm, phần thưởng Chứng Vật Hoàn Mỹ được thay bằng Bảo Vật của Kaguya. Các Bảo Vật này không thêm mana vào kho mana."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetWorldOfHurt",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "World of Hurt",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "伤痛世界",
+        "zh-Hant": "傷痛世界",
+        "es": "Un mundo de dolor",
+        "fr": "Un monde de douleur",
+        "de": "Welt der Schmerzen",
+        "uk": "Світ болю",
+        "ru": "Мир боли",
+        "hu": "A fájdalom világa",
+        "pl": "Świat bólu",
+        "vi": "Thế giới đau thương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetWorldOfHurt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the |Sewing Machine|. At the start of combat, gain {Value1} Spirit. \nThis Spirit gain decreases after every boss fight. At the start of the Player's turn, gain Vulnerable and apply Vulnerable to each enemy.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "冒险开始时，获得|缝纫机|。战斗开始时，获得{Value1}点灵力。\n每次首领战后，获得的灵力减少。玩家回合开始时，获得易伤，并对所有敌人施加易伤。",
+        "zh-Hant": "冒險開始時，獲得|縫紉機|。戰鬥開始時，獲得{Value1}點靈力。\n每次首領戰後，獲得的靈力減少。玩家回合開始時，獲得易傷，並對所有敵人施加易傷。",
+        "es": "Al inicio de la partida, obtén la |Máquina de coser|. Al inicio del combate, gana {Value1} de Espíritu.\nEsta ganancia de Espíritu disminuye tras cada combate contra un jefe. Al inicio del turno del jugador, gana Vulnerable y aplica Vulnerable a cada enemigo.",
+        "fr": "Au début de la partie, obtenez la |Machine à Coudre|. Au début du combat, gagnez {Value1} d’Esprit.\nCe gain d’Esprit diminue après chaque combat de boss. Au début du tour du joueur, devenez Vulnérable et appliquez Vulnérable à chaque ennemi.",
+        "de": "Erhalte zu Spielbeginn die |Nähmaschine|. Erhalte zu Kampfbeginn {Value1} Geist.\nNach jedem Bosskampf erhältst du weniger Geist durch diesen Effekt. Zu Beginn deines Zuges wirst du Verwundbar und belegst jeden Gegner mit Verwundbar.",
+        "uk": "На початку пригоди отримайте експонат |Швейна Машинка|. На початку бою отримайте {Value1} Духу.\nПісля кожного бою з босом цей приріст Духу зменшується. На початку ходу гравця отримайте Вразливість і накладіть Вразливість на кожного ворога.",
+        "ru": "В начале похода получите экспонат |Швейная машина|. В начале боя получите {Value1} Духовности.\nПосле каждого боя с боссом этот прирост Духовности уменьшается. В начале хода игрока получите Уязвимость и наложите Уязвимость на каждого врага.",
+        "hu": "A menet kezdetén megkapod a |Varrógépet|. A harc kezdetén {Value1} Lelket kapsz.\nEz a Lélekbónusz minden főellenség után csökken. A játékos fordulójának elején Sebezhetőséget kapsz, és Sebezhetőséget alkalmazol minden ellenfélre.",
+        "pl": "Na początku wyprawy zyskaj eksponat |Maszyna do Szycia|. Na początku walki zyskaj {Value1} Uduchowienia.\nPo każdej walce z bossem zyskujesz w ten sposób mniej Uduchowienia. Na początku swojej tury zyskujesz efekt Wrażliwy i nakładasz go na każdego wroga.",
+        "vi": "Khi bắt đầu hành trình, nhận |Máy khâu|. Khi bắt đầu trận đấu, nhận {Value1} Linh Lực.\nLượng Linh Lực nhận được giảm sau mỗi trận đánh trùm. Khi bắt đầu lượt của bạn, nhận Dễ Tổn Hại và áp dụng Dễ Tổn Hại lên từng kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "ForgetYourName",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Forget Your Name",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "忘记你的名字",
+        "zh-Hant": "忘記你的名字",
+        "es": "Olvida tu nombre",
+        "fr": "Oubliez votre nom",
+        "de": "Vergiss deinen Namen",
+        "uk": "Забудьте своє ім’я",
+        "ru": "Забудьте своё имя",
+        "hu": "Felejtsd el a neved",
+        "pl": "Zapomnij swoje imię",
+        "vi": "Quên tên mình"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "ForgetYourName",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, replace each mana in the mana base with {Mana}. Cards of all colors are added to the card pool. Card rewards have one more option. Only Neutral cards \ncan appear.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "冒险开始时，将每一点基础法力替换为{Mana}。所有颜色的牌都加入牌池。卡牌奖励增加一个选项。\n只会出现中立牌。",
+        "zh-Hant": "冒險開始時，將每一點基礎法力替換為{Mana}。所有顏色的牌都加入牌池。卡牌獎勵增加一個選項。\n只會出現中立牌。",
+        "es": "Al inicio de la partida, sustituye cada maná de la base de maná por {Mana}. Se añaden cartas de todos los colores al conjunto de cartas disponibles. Las recompensas de cartas ofrecen una opción más.\nSolo pueden aparecer cartas neutrales.",
+        "fr": "Au début de la partie, remplacez chaque point de mana de la base de mana par {Mana}. Des cartes de toutes les couleurs sont ajoutées aux cartes disponibles. Les récompenses de cartes proposent une option de plus.\nSeules les cartes neutres peuvent apparaître.",
+        "de": "Ersetze zu Spielbeginn jedes Mana in deiner Manabasis durch {Mana}. Karten aller Farben werden zum Kartenpool hinzugefügt. Kartenbelohnungen bieten eine zusätzliche Option.\nNur neutrale Karten können erscheinen.",
+        "uk": "На початку пригоди замініть кожну одиницю базової мани на {Mana}. До набору доступних карт додаються карти всіх кольорів. У нагородах картами з’являється ще один варіант.\nМожуть з’являтися лише нейтральні карти.",
+        "ru": "В начале похода замените каждую единицу базовой маны на {Mana}. В пул добавляются карты всех цветов. Среди карточных наград появляется ещё один вариант.\nМогут появляться только нейтральные карты.",
+        "hu": "A menet kezdetén cserélj minden manát a manabázisban erre: {Mana}. Minden szín kártyái bekerülnek a választható lapok közé. A kártyajutalmaknál eggyel több lehetőség jelenik meg.\nCsak semleges kártyák jelenhetnek meg.",
+        "pl": "Na początku wyprawy zastąp każdą jednostkę many w bazie many przez {Mana}. Karty wszystkich kolorów trafiają do puli. Nagrody kart mają jedną dodatkową opcję.\nMogą pojawiać się tylko karty neutralne.",
+        "vi": "Khi bắt đầu hành trình, thay từng điểm mana trong kho mana bằng {Mana}. Thêm các lá bài thuộc mọi màu vào danh sách bài có thể xuất hiện. Bài thưởng có thêm một lựa chọn.\nChỉ bài Trung Lập mới có thể xuất hiện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetIntoTheVoid",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Into The Void",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "遁入虚空",
+        "zh-Hant": "遁入虛空",
+        "es": "Hacia el vacío",
+        "fr": "Dans le vide",
+        "de": "In die Leere",
+        "uk": "У порожнечу",
+        "ru": "В пустоту",
+        "hu": "Az ürességbe",
+        "pl": "W otchłań",
+        "vi": "Vào hư không"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CustomJadebox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml"
+      ],
+      "path": [
+        "GetIntoTheVoid",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All non-basic cards cost one random mana less and gain exile.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "所有非基础牌的费用随机减去一点法力，并获得放逐。",
+        "zh-Hant": "所有非基礎牌的費用隨機減去一點法力，並獲得放逐。",
+        "es": "Todas las cartas que no sean básicas cuestan un maná aleatorio menos y ganan Exilio.",
+        "fr": "Toutes les cartes non basiques coûtent un mana aléatoire de moins et gagnent Exil.",
+        "de": "Alle Nicht-Basiskarten kosten ein zufälliges Mana weniger und erhalten Exil.",
+        "uk": "Усі небазові карти коштують на одну випадкову ману менше й отримують властивість «Знищується».",
+        "ru": "Стоимость всех небазовых карт уменьшается на одну случайную ману, и они получают Изгнание.",
+        "hu": "Minden nem alapkártya egy véletlen manával kevesebbe kerül, és Száműzt kap.",
+        "pl": "Wszystkie karty inne niż podstawowe kosztują o jedną losową manę mniej i zyskują Wygnanie.",
+        "vi": "Mọi lá bài không phải bài cơ bản giảm chi phí đi một điểm mana ngẫu nhiên và nhận Trục Xuất."
+      }
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "workshopId": "3819627072",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsLegion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDoubles |Block| and |Shield| {PlayerName} gained from a card, then goes to sleep for {Value1} turns.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n将{PlayerName}从一张卡牌中获得的|格挡|和|护盾|翻倍，然后此展品会休眠{Value1}回合。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n将{PlayerName}从一张卡牌中获得的|格挡|和|护盾|翻倍，然后此遗物会休眠{Value1}回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ThrowingAxe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nThe first {InitialCounter} card {PlayerName} plays each combat is played twice.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}每场战斗打出的前{InitialCounter}张牌会被打出两次。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每场战斗中打出的第{InitialCounter}张牌会打出两次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ElectricSrymp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose a card in the library.\nAt the start of combat, play it automatically.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择牌库中的一张防御或技能牌。\n每场战斗开始时，自动打出这张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择{Value1}张防御或技能牌。这张牌在每场战斗开始时自动打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "LordsParasol",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen {PlayerName} encounters Takane, immediately obtain EVERYTHING she sells.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}遇到高岭时，立刻获得她出售的所有商品。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n遇见|商人|时，立刻获得他所出售的所有物品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "NutritiousSoup",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, all basic attack cards in the library costs {Mana}, deals {Value1} more damage, and gains |Unremovable|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，牌库中所有基础攻击牌的费用变为{Mana}，伤害增加{Value1}点，并获得|无法移除|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，使牌库中的所有|基础|攻击牌的基础费用变为{Mana}，造成{Value1}点额外伤害，且获得|无法移除|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Sai",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, gain {Value1} block.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}的回合开始时，获得{Value1}点格挡。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}的回合开始时，获得{Value1}点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WarHammer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {PlayerName} beats an Elite, |Upgrade| {Value1} random cards in the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每当{PlayerName}击败一名精英敌人时，随机|升级|牌库中的{Value1}张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每当{PlayerName}击败一名精英敌人时，随机|升级|{Value1}张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Fiddle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDraw {Value1} more card during the draw step.\n{PlayerName} may not draw cards during your turn.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n抽牌阶段额外抽{Value1}张牌。\n{PlayerName}在自己的回合中不能抽牌。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n在每个回合开始时，额外抽{Value1}张牌。{PlayerName}在回合进行中不再能抽任何牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "IronClub",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {Value1} cards are played, draw {Value2} cards.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每当打出{Value1}张牌，就抽{Value2}张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n每当{PlayerName}打出{Value1}张牌，就抽{Value2}张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ElectricSrymp",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose a card in the library.\nAt the start of combat, play it automatically.\nNow : |{HoldedCard}|",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择牌库中的一张防御或技能牌。\n每场战斗开始时，自动打出这张牌。\n当前：|{HoldedCard}|"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择{Value1}张防御或技能牌。这张牌在每场战斗开始时自动打出。\n当前：|{HoldedCard}|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "AlchemicalCoffer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nGain {Value1} |Tool| cards.\n{PlayerName}'s maximum amount of Spell Card charges is increased by {Value2}.\nGain {Value3} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获得{Value1}张|道具|牌。\n{PlayerName}的符卡最大充能次数增加{Value2}。\n获得{Value3}点<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获得{Value1}张道具牌。{PlayerName}的符卡最大充能次数增加{Value2}。获得{Value3}点<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SereTalon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, {PlayerName} loses {Value1} maximum life.\nAdd {Value2} |Wish| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，{PlayerName}失去{Value1}点最大生命值。\n将{Value2}张|许愿|加入牌库。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，{PlayerName}失去{Value1}点最大生命值。将{Value2}张许愿加入牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Relax",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|。\nAt the start of {PlayerName}'s next turn, draw {Value1} cards and gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得{Block}点|格挡|。\n{PlayerName}的下个回合开始时，抽{Value1}张牌并获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "获得{Block}点|格挡|。\n下个回合，抽{Value1}张牌并获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Claws",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose up to {Value1} cards in the library. Replace them with that many |Maul|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，选择牌库中至多{Value1}张牌，将它们替换为同等数量的|撕咬|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n获取时，将至多{Value1}张牌变化为|撕咬|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Crossbow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, add {Value1} random Attack to the hand. It |temporarily costs| {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}的回合开始时，将{Value1}张随机攻击牌加入手牌，它|暂塑|为{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}的回合开始时，将{Value1}张随机|攻击牌|加入手牌。这张牌暂塑为{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "JeweledMask",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of combat, put {Value1} random Ability from the draw pile into the hand. It's free to play this combat.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n战斗开始时，将抽牌堆中的{Value1}张随机能力牌移入手牌。本场战斗中，它可以免费打出。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n在每场战斗开始时，将{Value1}张随机|能力牌|从抽牌堆放入手牌，这张牌在本场战斗可以免费打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nEvery {Value1} times {PlayerName} skips a card reward, gain an |Exhibit|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}每放弃{Value1}次卡牌奖励，就能获得一件|展品|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}每放弃卡牌{Value1}次，就能获得一件|展品|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MusicBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nCreate {Value2} Ethereal copy of the first {InitialCounter} |Attack| {PlayerName} plays each turn.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n{PlayerName}每回合打出的前{InitialCounter}张|攻击|牌，各创造{Value2}张具有虚无的复制加入手牌。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}。\n将每回合打出的第{InitialCounter}张攻击牌的{Value2}张|虚无||复制品|加入手牌。"
+      }
+    }
+  ]
+}

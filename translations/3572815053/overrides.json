@@ -1,0 +1,593 @@
+{
+  "schema": 1,
+  "workshopId": "3572815053",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "MainMenuButton"
+      ],
+      "sourceLocale": "en",
+      "source": "Mod Configuration",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "모드 설정",
+        "fr": "Paramètres des mods",
+        "de": "Mod-Einstellungen",
+        "uk": "Налаштування модів",
+        "ru": "Настройки модов",
+        "hu": "Modok beállításai",
+        "pl": "Ustawienia modów",
+        "vi": "Cài Đặt Mod"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "Reset"
+      ],
+      "sourceLocale": "en",
+      "source": "Reset",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "기본 설정으로",
+        "fr": "Réinitialiser",
+        "de": "Standard",
+        "uk": "Скинути",
+        "ru": "Сброс",
+        "hu": "Visszaállítás",
+        "pl": "Domyślne",
+        "vi": "Đặt Lại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "RequiresRestart"
+      ],
+      "sourceLocale": "en",
+      "source": "Requires Restart",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "게임 재시작 필요",
+        "fr": "Redémarrage requis",
+        "de": "Neustart erforderlich",
+        "uk": "Потрібен перезапуск",
+        "ru": "Требуется перезапуск",
+        "hu": "Újraindítás szükséges",
+        "pl": "Wymaga ponownego uruchomienia",
+        "vi": "Cần khởi động lại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "RestartNotice"
+      ],
+      "sourceLocale": "en",
+      "source": "Some changes require restarting the game to take effect.",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "일부 변경 사항은 게임을 다시 시작해야 적용됩니다.",
+        "fr": "Certaines modifications ne prennent effet qu’après un redémarrage du jeu.",
+        "de": "Einige Änderungen werden erst nach einem Neustart des Spiels wirksam.",
+        "uk": "Деякі зміни набудуть чинності після перезапуску гри.",
+        "ru": "Некоторые изменения вступят в силу после перезапуска игры.",
+        "hu": "Egyes módosítások csak a játék újraindítása után lépnek életbe.",
+        "pl": "Niektóre zmiany zaczną obowiązywać po ponownym uruchomieniu gry.",
+        "vi": "Một số thay đổi chỉ có hiệu lực sau khi khởi động lại trò chơi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "PressAKey"
+      ],
+      "sourceLocale": "en",
+      "source": "Press a key...",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "키를 누르세요...",
+        "fr": "Appuyez sur une touche...",
+        "de": "Eine Taste drücken...",
+        "uk": "Натисніть клавішу...",
+        "ru": "Нажмите клавишу...",
+        "hu": "Nyomj meg egy billentyűt...",
+        "pl": "Naciśnij klawisz...",
+        "vi": "Nhấn một phím..."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "On"
+      ],
+      "sourceLocale": "en",
+      "source": "On",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "켜기",
+        "fr": "Activé",
+        "de": "An",
+        "uk": "Увімк.",
+        "ru": "Вкл.",
+        "hu": "Be",
+        "pl": "Wł.",
+        "vi": "Bật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ConfigPanel",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ConfigPanelEn.yaml",
+        "ConfigPanel/ConfigPanelEs.yaml",
+        "ConfigPanel/ConfigPanelJa.yaml",
+        "ConfigPanel/ConfigPanelZhHans.yaml",
+        "ConfigPanel/ConfigPanelZhHant.yaml"
+      ],
+      "path": [
+        "ModOptionsPanel",
+        "Off"
+      ],
+      "sourceLocale": "en",
+      "source": "Off",
+      "sourceResource": "ConfigPanel/ConfigPanelEn.yaml",
+      "values": {
+        "ko": "끄기",
+        "fr": "Désactivé",
+        "de": "Aus",
+        "uk": "Вимк.",
+        "ru": "Выкл.",
+        "hu": "Ki",
+        "pl": "Wył.",
+        "vi": "Tắt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "_Plugin",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Entity Sideloader",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "Entity Sideloader",
+        "zh-Hant": "Entity Sideloader",
+        "ja": "Entity Sideloader",
+        "ko": "Entity Sideloader",
+        "es": "Entity Sideloader",
+        "fr": "Entity Sideloader",
+        "de": "Entity Sideloader",
+        "uk": "Entity Sideloader",
+        "ru": "Entity Sideloader",
+        "hu": "Entity Sideloader",
+        "pl": "Entity Sideloader",
+        "vi": "Entity Sideloader"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "_Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Developer Mode",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "开发者模式",
+        "zh-Hant": "開發者模式",
+        "ja": "開発者モード",
+        "ko": "개발자 모드",
+        "es": "Modo de desarrollador",
+        "fr": "Mode développeur",
+        "de": "Entwicklermodus",
+        "uk": "Режим розробника",
+        "ru": "Режим разработчика",
+        "hu": "Fejlesztői mód",
+        "pl": "Tryb deweloperski",
+        "vi": "Chế độ nhà phát triển"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "DevMode",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Developer Mode",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "开发者模式",
+        "zh-Hant": "開發者模式",
+        "ja": "開発者モード",
+        "ko": "개발자 모드",
+        "es": "Modo de desarrollador",
+        "fr": "Mode développeur",
+        "de": "Entwicklermodus",
+        "uk": "Режим розробника",
+        "ru": "Режим разработчика",
+        "hu": "Fejlesztői mód",
+        "pl": "Tryb deweloperski",
+        "vi": "Chế độ nhà phát triển"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "DevMode",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enables mod developer mode for extra functionality and error feedback.",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "启用模组开发者模式，提供额外功能和错误反馈。",
+        "zh-Hant": "啟用模組開發者模式，提供額外功能及錯誤回饋。",
+        "ja": "Modの開発者モードを有効にし、追加機能やエラー情報を利用できるようにします。",
+        "ko": "모드 개발자 모드를 켜서 추가 기능과 오류 정보를 이용할 수 있게 합니다.",
+        "es": "Activa el modo de desarrollador de mods, que ofrece funciones adicionales e información sobre errores.",
+        "fr": "Active le mode développeur des mods, avec des fonctionnalités supplémentaires et des informations sur les erreurs.",
+        "de": "Aktiviert den Entwicklermodus für Mods mit zusätzlichen Funktionen und Fehlermeldungen.",
+        "uk": "Увімкніть режим розробника модів, щоб отримати доступ до додаткових функцій та інформації про помилки.",
+        "ru": "Включает режим разработчика модов с дополнительными функциями и сведениями об ошибках.",
+        "hu": "Bekapcsolja a modok fejlesztői módját, amely további funkciókat és hibajelzéseket biztosít.",
+        "pl": "Włącza tryb deweloperski modów, który udostępnia dodatkowe funkcje i informacje o błędach.",
+        "vi": "Bật chế độ nhà phát triển mod để sử dụng thêm tính năng và xem thông tin lỗi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "ExtraLogging",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Extra Logging",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "额外日志",
+        "zh-Hant": "額外記錄",
+        "ja": "追加ログ",
+        "ko": "추가 로그",
+        "es": "Registro adicional",
+        "fr": "Journalisation supplémentaire",
+        "de": "Zusätzliche Protokollierung",
+        "uk": "Додаткове журналювання",
+        "ru": "Дополнительное журналирование",
+        "hu": "Kiegészítő naplózás",
+        "pl": "Dodatkowe logowanie",
+        "vi": "Ghi nhật ký bổ sung"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "ExtraLogging",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Enables some additional error feedback when devMode is enabled.",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "启用开发者模式时，记录更多错误信息。",
+        "zh-Hant": "啟用開發者模式時，記錄更多錯誤資訊。",
+        "ja": "開発者モードが有効なときに、追加のエラー情報をログに記録します。",
+        "ko": "개발자 모드가 켜져 있을 때 추가 오류 정보를 기록합니다.",
+        "es": "Registra más información sobre los errores cuando el modo de desarrollador está activado.",
+        "fr": "Consigne davantage d’informations sur les erreurs lorsque le mode développeur est activé.",
+        "de": "Protokolliert zusätzliche Fehlerinformationen, wenn der Entwicklermodus aktiviert ist.",
+        "uk": "Записує додаткову інформацію про помилки, коли ввімкнено режим розробника.",
+        "ru": "Записывает дополнительные сведения об ошибках, если включён режим разработчика.",
+        "hu": "További hibainformációkat naplóz, ha a fejlesztői mód be van kapcsolva.",
+        "pl": "Zapisuje dodatkowe informacje o błędach, gdy tryb deweloperski jest włączony.",
+        "vi": "Ghi thêm thông tin lỗi khi chế độ nhà phát triển đang bật."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "ReloadKey",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reload Key",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "重载快捷键",
+        "zh-Hant": "重新載入快捷鍵",
+        "ja": "再読み込みキー",
+        "ko": "다시 불러오기 단축키",
+        "es": "Tecla de recarga",
+        "fr": "Touche de rechargement",
+        "de": "Taste zum Neuladen",
+        "uk": "Клавіша перезавантаження",
+        "ru": "Клавиша перезагрузки",
+        "hu": "Újratöltés billentyűje",
+        "pl": "Klawisz ponownego wczytania",
+        "vi": "Phím tải lại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "ReloadKey",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reload all entities (requires scriptengine).",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "重载全部实体（需要 ScriptEngine）。",
+        "zh-Hant": "重新載入所有實體（需要 ScriptEngine）。",
+        "ja": "すべてのエンティティを再読み込みします（ScriptEngineが必要です）。",
+        "ko": "모든 엔티티를 다시 불러옵니다(ScriptEngine 필요).",
+        "es": "Vuelve a cargar todas las entidades (requiere ScriptEngine).",
+        "fr": "Recharge toutes les entités (ScriptEngine requis).",
+        "de": "Lädt alle Entitäten neu (erfordert ScriptEngine).",
+        "uk": "Перезавантажує всі сутності (потрібен ScriptEngine).",
+        "ru": "Перезагружает все сущности (требуется ScriptEngine).",
+        "hu": "Újratölti az összes entitást (ScriptEngine szükséges).",
+        "pl": "Wczytuje ponownie wszystkie encje (wymaga ScriptEngine).",
+        "vi": "Tải lại tất cả thực thể (cần ScriptEngine)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "HardReloadKey",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hard Reload Key",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "强制重载快捷键",
+        "zh-Hant": "強制重新載入快捷鍵",
+        "ja": "強制再読み込みキー",
+        "ko": "강제 다시 불러오기 단축키",
+        "es": "Tecla de recarga forzada",
+        "fr": "Touche de rechargement forcé",
+        "de": "Taste zum erzwungenen Neuladen",
+        "uk": "Клавіша примусового перезавантаження",
+        "ru": "Клавиша принудительной перезагрузки",
+        "hu": "Kényszerített újratöltés billentyűje",
+        "pl": "Klawisz wymuszonego wczytania",
+        "vi": "Phím buộc tải lại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "HardReloadKey",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Hard reload localization and all entities (requires scriptengine).",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "强制重载本地化文本和全部实体（需要 ScriptEngine）。",
+        "zh-Hant": "強制重新載入本地化文字及所有實體（需要 ScriptEngine）。",
+        "ja": "ローカライズテキストとすべてのエンティティを強制的に再読み込みします（ScriptEngineが必要です）。",
+        "ko": "현지화 텍스트와 모든 엔티티를 강제로 다시 불러옵니다(ScriptEngine 필요).",
+        "es": "Fuerza la recarga de los textos localizados y de todas las entidades (requiere ScriptEngine).",
+        "fr": "Force le rechargement des textes localisés et de toutes les entités (ScriptEngine requis).",
+        "de": "Erzwingt das Neuladen der lokalisierten Texte und aller Entitäten (erfordert ScriptEngine).",
+        "uk": "Примусово перезавантажує локалізовані тексти та всі сутності (потрібен ScriptEngine).",
+        "ru": "Принудительно перезагружает локализованные тексты и все сущности (требуется ScriptEngine).",
+        "hu": "Kényszerítve újratölti a lokalizált szövegeket és az összes entitást (ScriptEngine szükséges).",
+        "pl": "Wymusza ponowne wczytanie zlokalizowanych tekstów i wszystkich encji (wymaga ScriptEngine).",
+        "vi": "Buộc tải lại văn bản bản địa hóa và tất cả thực thể (cần ScriptEngine)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "AutoRestart",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Auto Restart",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "自动重开关卡",
+        "zh-Hant": "自動重開關卡",
+        "ja": "自動リトライ",
+        "ko": "단계 자동 재시작",
+        "es": "Reinicio automático",
+        "fr": "Redémarrage automatique",
+        "de": "Automatischer Levelneustart",
+        "uk": "Автоматичний перезапуск рівня",
+        "ru": "Автоматический перезапуск уровня",
+        "hu": "Szint automatikus újrakezdése",
+        "pl": "Automatyczne ponawianie poziomu",
+        "vi": "Tự động bắt đầu lại màn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "LBoL-Entity-Sideloader",
+      "resources": [
+        "ConfigPanel/ModConfigsEn.yaml"
+      ],
+      "path": [
+        "DevMode",
+        "AutoRestart",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Restart level after reloading all entities.",
+      "sourceResource": "ConfigPanel/ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "重载全部实体后，重开当前关卡。",
+        "zh-Hant": "重新載入所有實體後，重開當前關卡。",
+        "ja": "すべてのエンティティを再読み込みしたあと、現在のフロアをリトライします。",
+        "ko": "모든 엔티티를 다시 불러온 뒤 현재 단계를 재시작합니다.",
+        "es": "Reinicia el nivel actual después de volver a cargar todas las entidades.",
+        "fr": "Relance le niveau en cours après le rechargement de toutes les entités.",
+        "de": "Startet das aktuelle Level neu, nachdem alle Entitäten neu geladen wurden.",
+        "uk": "Перезапускає поточний рівень після перезавантаження всіх сутностей.",
+        "ru": "Перезапускает текущий уровень после перезагрузки всех сущностей.",
+        "hu": "Az összes entitás újratöltése után újrakezdi az aktuális szintet.",
+        "pl": "Ponawia bieżący poziom po ponownym wczytaniu wszystkich encji.",
+        "vi": "Bắt đầu lại màn hiện tại sau khi tải lại tất cả thực thể."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoL-Entity-Sideloader",
+      "category": "ConfigPanelDefaults",
+      "type": "LBoLEntitySideloader.ModConfigs.ModConfigPanelL10n",
+      "method": "Translate",
+      "path": [
+        "Act1BossNote"
+      ],
+      "sourceLocale": "en",
+      "source": "|This option may not work. Check the mods page to see if an act 1 boss exists.|",
+      "values": {
+        "zh-Hans": "|此选项可能无法生效。请在模组页面确认第一幕是否有首领。|",
+        "zh-Hant": "|此選項可能無法生效。請在模組頁面確認第一幕是否有首領。|",
+        "ja": "|この設定は機能しない場合があります。Modのページで第1章のボスがいるか確認してください。|",
+        "ko": "|이 옵션이 작동하지 않을 수 있습니다. 모드 페이지에서 1장 보스가 있는지 확인하세요.|",
+        "es": "|Esta opción podría no funcionar. Consulta la página de mods para comprobar si hay un jefe para el acto 1.|",
+        "fr": "|Cette option peut ne pas fonctionner. Consultez la page des mods pour vérifier s’il existe un boss pour l’acte 1.|",
+        "de": "|Diese Option funktioniert möglicherweise nicht. Prüfe auf der Mod-Seite, ob es einen Boss für Akt 1 gibt.|",
+        "uk": "|Цей параметр може не спрацювати. Перевірте на сторінці модів, чи є бос для першого акту.|",
+        "ru": "|Эта настройка может не сработать. Проверьте на странице модов, есть ли босс для первого акта.|",
+        "hu": "|Előfordulhat, hogy ez a beállítás nem működik. A modok oldalán ellenőrizheted, hogy van-e főellenség az 1. színhez.|",
+        "pl": "|Ta opcja może nie zadziałać. Sprawdź na stronie modów, czy istnieje boss dla pierwszego aktu.|",
+        "vi": "|Tùy chọn này có thể không hoạt động. Hãy kiểm tra trên trang mod xem có trùm cho chương 1 hay không.|"
+      }
+    }
+  ]
+}

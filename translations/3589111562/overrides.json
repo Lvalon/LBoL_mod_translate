@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "workshopId": "3589111562",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "Act1BossExhibitReplacer",
+      "resources": [
+        "jadeboxEn.yaml"
+      ],
+      "path": [
+        "BossExhibitReplacerJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Boss Exhibit Replacer",
+      "sourceResource": "jadeboxEn.yaml",
+      "values": {
+        "zh-Hans": "首领奖励展品替换",
+        "zh-Hant": "首領獎勵展品替換",
+        "ja": "ボス報酬の展示品入れ替え",
+        "ko": "보스 보상 전시품 교체",
+        "es": "Sustitución de exhibiciones tras vencer a los jefes",
+        "fr": "Remplacement des merveilles de boss",
+        "de": "Austausch von Ausstellungsstücken aus Bossbelohnungen",
+        "uk": "Заміна експонатів за перемогу над босами",
+        "ru": "Замена экспонатов за победу над боссами",
+        "hu": "A főellenségek után járó kiállítási tárgyak cseréje",
+        "pl": "Wymiana eksponatów za pokonanie bossów",
+        "vi": "Thay chứng vật thưởng từ trùm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "Act1BossExhibitReplacer",
+      "resources": [
+        "jadeboxEn.yaml"
+      ],
+      "path": [
+        "BossExhibitReplacerJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Replaces boss exhibit rewards with exhibits from modded characters",
+      "sourceResource": "jadeboxEn.yaml",
+      "values": {
+        "zh-Hans": "将首领奖励中的展品替换为模组角色的展品。",
+        "zh-Hant": "將首領獎勵中的展品替換為模組角色的展品。",
+        "ja": "ボス報酬の展示品が、MODで追加されたキャラクターの展示品に置き換わる。",
+        "ko": "보스 보상 전시품을 모드로 추가된 캐릭터의 전시품으로 교체합니다.",
+        "es": "Sustituye las exhibiciones que se obtienen al derrotar a los jefes por las de personajes añadidos por mods.",
+        "fr": "Remplace les merveilles obtenues après avoir battu un boss par celles de personnages ajoutés par des mods.",
+        "de": "Ersetzt Ausstellungsstücke aus Bossbelohnungen durch Ausstellungsstücke von Charakteren aus Mods.",
+        "uk": "Замінює експонати, які дають за перемогу над босами, на експонати персонажів із модів.",
+        "ru": "Заменяет экспонаты, получаемые за победу над боссами, на экспонаты персонажей из модов.",
+        "hu": "A főellenségek legyőzéséért járó kiállítási tárgyakat modokból származó szereplők kiállítási tárgyaira cseréli.",
+        "pl": "Zastępuje eksponaty otrzymywane za pokonanie bossów eksponatami postaci dodanych przez mody.",
+        "vi": "Thay chứng vật thưởng khi hạ trùm bằng chứng vật của các nhân vật do mod thêm vào."
+      }
+    }
+  ]
+}

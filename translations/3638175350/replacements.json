@@ -1,0 +1,3805 @@
+{
+  "schema": 1,
+  "workshopId": "3638175350",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seabyssdweller",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards will be moved and hand to the discard pile after being |Exiled|.\n{SelfName} lasts {Level:plural one='until end of turn' other='for the next % turns'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "卡牌被|放逐|后会被移到弃牌堆。\n{SelfName}持续 {Level} 个回合。",
+        "zh-Hant": "卡牌被|放逐|後會被移到棄牌堆。\n{SelfName}持續 {Level} 個回合。"
+      },
+      "authorText": {
+        "zh-Hans": "卡牌被放逐后会被移到弃牌堆。\n剩余 {Level} 回合。",
+        "zh-Hant": "卡牌被放逐後會被移到棄牌堆。\n剩餘 {Level} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seBat",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is drawn outside the draw step while {SelfName} has no |Graze|, gain |c:1| |Graze|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在抽牌阶段外抽牌，而{SelfName}没有|闪避|时，获得 |c:1| 层|闪避|。",
+        "zh-Hant": "在抽牌階段外抽牌，而{SelfName}沒有|閃避|時，獲得 |c:1| 層|閃避|。"
+      },
+      "authorText": {
+        "zh-Hans": "在抽牌阶段外抽牌，而{OwnerName}没有|闪避|时，获得 |c:1| 层|闪避|。",
+        "zh-Hant": "在抽牌階段外抽牌，而{OwnerName}沒有|閃避|時，獲得 |c:1| 層|閃避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "lvalonmima",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "ultmimab",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Evil Field",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "邪恶领域",
+        "zh-Hant": "邪惡領域"
+      },
+      "authorText": {
+        "zh-Hans": "Evil Field",
+        "zh-Hant": "Evil Field"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardshinki",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}|While in hand|: Whenever a card is played, lose {Value1} life, |Upgrade| {Value1} random card in hand, gain {Value1} |Temporary Firepower|.\n{FriendP}Choose a card on the battlefield that is colored {ManaW}/{ManaB}/{ManaR}, return it to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendS}|手牌中|：打出一张牌后，失去 {Value1} 点生命值，|升级|随机 {Value1} 张手牌，获得 {Value1} 点|暂得火力|。\n{FriendP}选择战场上一张颜色包含{ManaW}/{ManaB}/{ManaR}的牌移回手中。",
+        "zh-Hant": "{FriendS}|手牌中|：打出一張牌後，失去 {Value1} 點生命值，|升級|隨機 {Value1} 張手牌，獲得 {Value1} 點|暫得火力|。\n{FriendP}選擇戰場上一張顏色包含{ManaW}/{ManaB}/{ManaR}的牌移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendS}|手牌中|：打出一张牌后，失去 {Value1} 点生命值，升级随机 {Value1} 张手牌，获得 {Value1} 点|暂得火力|。\n{FriendP}选择战场上一张颜色包含{ManaW}/{ManaB}/{ManaR}的牌移回手中。",
+        "zh-Hant": "{FriendS}|手牌中|：打出一張牌後，失去 {Value1} 點生命值，升級隨機 {Value1} 張手牌，獲得 {Value1} 點|暫得火力|。\n{FriendP}選擇戰場上一張顏色包含{ManaW}/{ManaB}/{ManaR}的牌移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "lvalonmima",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "exmimaa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Mima| are added to the card pool.\nCards of all colors are added to the card pool.\n|Mima| is |Creative|.\n|Mima| has |Evil Spirit| while in combat.\n{PlayerName} enters |Transcendence| when {PlayerName}'s |Evil Spirit| life-related effects trigger.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。|魅魔|的专属卡牌会加入牌池。\n奖励和售卖的卡牌从所有颜色中随机。\n|魅魔|有|创意|。\n|魅魔|战斗时拥有|恶灵|。\n{PlayerName}的|恶灵|生命值相关效果触发时，进入|超然物外|。",
+        "zh-Hant": "提供基礎法力{BaseMana}。|魅魔|的專屬卡牌會加入牌池。\n獎勵和售賣的卡牌從所有顏色中隨機。\n|魅魔|有|創意|。\n|魅魔|戰鬥時擁有|惡靈|。\n{PlayerName}的|惡靈|生命值相關效果觸發時，進入|超然物外|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}，|魅魔|的专属卡牌会加入牌池。\n奖励和售卖的卡牌从所有颜色中随机。\n|魅魔|有|创意|。\n|魅魔|战斗时拥有|恶灵|。\n{PlayerName}的|恶灵|生命值相关效果触发时，进入|超然物外|。",
+        "zh-Hant": "提供基礎法力{BaseMana}，|魅魔|的專屬卡牌會加入牌池。\n獎勵和售賣的卡牌從所有顏色中隨機。\n|魅魔|有|創意|。\n|魅魔|戰鬥時擁有|惡靈|。\n{PlayerName}的|惡靈|生命值相關效果觸發時，進入|超然物外|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest16",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Condition|: End {Value1} combat{Value1:plural one='' other='s'}'{Value1:plural one='s' other=''} first turn without drawing cards outside the draw step and with at least an |Ability| card in the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|条件|：在 {Value1} 场战斗的第一回合结束时，没有在抽牌阶段外抽牌，且抽牌堆内至少有一张|能力|牌。",
+        "zh-Hant": "|條件|：在 {Value1} 場戰鬥的第一回合結束時，沒有在抽牌階段外抽牌，且抽牌堆內至少有一張|能力|牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|条件|：在 {Value1} 场战斗的第一回合结束时，没有在抽牌阶段外抽牌，且抽牌堆内至少有 |n:1| 张|能力|牌。",
+        "zh-Hant": "|條件|：在 {Value1} 場戰鬥的第一回合結束時，沒有在抽牌階段外抽牌，且抽牌堆內至少有 |n:1| 張|能力|牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardrerolldiscard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, the |Challenger| may send all cards in the draw pile and hand to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，|挑战者|可以把抽牌堆和手牌全部置入弃牌堆。",
+        "zh-Hant": "戰鬥開始時，|挑戰者|可以把抽牌堆和手牌全部置入棄牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时可把抽牌堆和手牌置入弃牌堆。",
+        "zh-Hant": "戰鬥開始時可把抽牌堆和手牌置入棄牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardbigbang",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nWhen {PlayerName} enters |Transcendence| or the |Abyss|, place {SelfName} from the discard pile to the draw pile.\n|Expel|: Gain {Value1} maximum life, |Overdraft| {Value2}.\nIf |< 50%|{hp50bs}during play: After attacking, perform a |Follow-Up Attack|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n{PlayerName}进入|超然物外|或|深渊|时，将{SelfName}从弃牌堆洗入抽牌堆。\n|退治|时，获得 {Value1} 点最大生命值，|透支| {Value2}。\n如果打出时|< 50%|{hp50bs}：攻击后进行一次|追加攻击|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n{PlayerName}進入|超然物外|或|深淵|時，將{SelfName}從棄牌堆洗入抽牌堆。\n|退治|時，獲得 {Value1} 點最大生命值，|透支| {Value2}。\n如果打出時|< 50%|{hp50bs}：攻擊後進行一次|追加攻擊|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n{PlayerName}进入|超然物外|或|深渊|时，将{SelfName}从弃牌堆洗入抽牌堆。\n|退治|时，获得 {Value1} 点最大生命值，|透支| {Value2}。\n如果打出时|< 50%|{hp50ns}：攻击后进行一次|追加攻击|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n{PlayerName}進入|超然物外|或|深淵|時，將{SelfName}從棄牌堆洗入抽牌堆。\n|退治|時，獲得 {Value1} 點最大生命值，|透支| {Value2}。\n如果打出時|< 50%|{hp50ns}：攻擊後進行一次|追加攻擊|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardmicrocosmos",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "End {PlayerName}'s turn, then take an extra turn.\nAt the start of that turn, enter the |Abyss|.\nDuring that turn, only |Skill| cards can be played, gain |n:1| |Temporary Firepower|, |Magical Burst| and |Charge| whenever a card is played.\nIf |< 50%|{hp50bs}during play: At the start of that turn, enter the |Abyss| once more.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "结束{PlayerName}的回合，获得一个额外的回合。\n这个回合开始时，进入|深渊|。\n这个回合中，只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|，|魔爆|和|充能|。\n如果打出时|< 50%|{hp50bs}：该回合开始时，再次进入|深渊|。",
+        "zh-Hant": "結束{PlayerName}的回合，獲得一個額外的回合。\n這個回合開始時，進入|深淵|。\n這個回合中，只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|，|魔爆|和|充能|。\n如果打出時|< 50%|{hp50bs}：該回合開始時，再次進入|深淵|。"
+      },
+      "authorText": {
+        "zh-Hans": "结束{PlayerName}的回合，获得一个额外的回合。\n这个回合开始时，进入|深渊|。\n这个回合中，只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|，|魔爆|和|充能|。\n如果打出时|< 50%|{hp50ns}：该回合开始时，再次进入|深渊|。",
+        "zh-Hant": "結束{PlayerName}的回合，獲得一個額外的回合。\n這個回合開始時，進入|深淵|。\n這個回合中，只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|，|魔爆|和|充能|。\n如果打出時|< 50%|{hp50ns}：該回合開始時，再次進入|深淵|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardentertainment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nGain {Value10} <sprite=\"Point\" name=\"Gold\">.\nGain {Mana}.\nAdd {Value2} |Pure Diamond{Value2:plural one='' other='s'}| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value1} 点生命值。\n获得 {Value10} 点<sprite=\"Point\" name=\"Gold\">。\n获得{Mana}。\n将 {Value2} 张|纯洁钻石|洗入抽牌堆。",
+        "zh-Hant": "失去 {Value1} 點生命值。\n獲得 {Value10} 點<sprite=\"Point\" name=\"Gold\">。\n獲得{Mana}。\n將 {Value2} 張|純潔鑽石|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value1} 点生命值。\n获得 {Value10} 点<sprite=\"Point\" name=\"Gold\">。\n获得{Mana}。\n将 {Value2} 张|纯净钻石|洗入抽牌堆。",
+        "zh-Hant": "失去 {Value1} 點生命值。\n獲得 {Value10} 點<sprite=\"Point\" name=\"Gold\">。\n獲得{Mana}。\n將 {Value2} 張|純淨鑽石|洗入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seaccumulate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}, |Overdraft| {Level}, |Purify| {Level}, Add {Level} |Pure Diamond{Level:plural one='' other='s'}| to the draw pile.\nIf |< 25%| during activation: {SelfName} will not |Overdraft| and |Purify|.\nAt the end of combat, gain {Count} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}，|透支| {Level}，|纯化| {Level}，将 {Level} 张|纯洁钻石|洗入抽牌堆。\n如果生效时|< 25%|： {SelfName}不会|透支|和|纯化|。\n战斗结束时，获得 {Count} <sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}，|透支| {Level}，|純化| {Level}，將 {Level} 張|純潔鑽石|洗入抽牌堆。\n如果生效時|< 25%|： {SelfName}不會|透支|和|純化|。\n戰鬥結束時，獲得 {Count} <sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}，|透支| {Level}，|纯化| {Level}，将 {Level} 张|纯净钻石|洗入抽牌堆。\n如果生效时|< 25%|： {SelfName}不会|透支|和|纯化|。\n战斗结束时，获得 {Count} <sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}，|透支| {Level}，|純化| {Level}，將 {Level} 張|純淨鑽石|洗入抽牌堆。\n如果生效時|< 25%|： {SelfName}不會|透支|和|純化|。\n戰鬥結束時，獲得 {Count} <sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "battle",
+        "rolldiscard",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, the |Challenger| may send all cards in the draw pile and hand to the discard pile.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，|挑战者|可以把抽牌堆和手牌中的所有牌置入弃牌堆。",
+        "zh-Hant": "戰鬥開始時，|挑戰者|可以把抽牌堆和手牌中的所有牌置入棄牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时可把抽牌堆的牌置入弃牌堆。",
+        "zh-Hant": "戰鬥開始時可把抽牌堆的牌置入棄牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardbirdq",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card{Value1:plural one='' other='s'} in the hand, {Value1:plural one='it gains' other='they gain'} |Pure|.\nAdd {Value1} |Pure Diamond{Value1:plural one='' other='s'}| into the draw pile.\nIf |< 50%|{hp50ns}: Add {Value1} more |Pure Diamond{Value1:plural one='' other='s'}|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择至多 {Value1} 张手牌|净化|。\n将 {Value1} 张|纯洁钻石|洗入抽牌堆。\n如果|< 50%|{hp50ns}：洗入多 {Value1} 张|纯洁钻石|。",
+        "zh-Hant": "選擇至多 {Value1} 張手牌|淨化|。\n將 {Value1} 張|純潔鑽石|洗入抽牌堆。\n如果|< 50%|{hp50ns}：洗入多 {Value1} 張|純潔鑽石|。"
+      },
+      "authorText": {
+        "zh-Hans": "选择至多 {Value1} 张手牌|净化|。\n将 {Value1} 张|纯净钻石|洗入抽牌堆。\n如果|< 50%|{hp50ns}：洗入多 {Value1} 张|纯净钻石|。",
+        "zh-Hant": "選擇至多 {Value1} 張手牌|淨化|。\n將 {Value1} 張|純淨鑽石|洗入抽牌堆。\n如果|< 50%|{hp50ns}：洗入多 {Value1} 張|純淨鑽石|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seSakuya",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Silver Lockdown (Ascended)",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "银之封锁（升华）",
+        "zh-Hant": "銀之封鎖（昇華）"
+      },
+      "authorText": {
+        "zh-Hans": "银色封锁（升华）",
+        "zh-Hant": "銀色封鎖（昇華）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sequest29",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals damage to an enemy, gain {Level} |Temporary Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当{OwnerName}对敌人造成伤害时，获得 {Level} 点|暂得火力|。",
+        "zh-Hant": "每當{OwnerName}對敵人造成傷害時，獲得 {Level} 點|暫得火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}对敌人造成伤害时，获得 {Level} 点|暂得火力|。",
+        "zh-Hant": "每當{PlayerName}對敵人造成傷害時，獲得 {Level} 點|暫得火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sehaunted",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next time {OwnerName} would be defeated by taking damage, heal to half of maximium life instead, then remove {SelfName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}下次将因受到伤害而被击败时，改为恢复至最大生命值的一半，然后移除{SelfName}。",
+        "zh-Hant": "{OwnerName}下次將因受到傷害而被擊敗時，改為恢復至最大生命值的一半，然後移除{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}被伤害杀死时，免除死亡并恢复至最大生命值的一半，然后移除{SelfName}。",
+        "zh-Hant": "{OwnerName}被傷害殺死時，免除死亡並恢復至最大生命值的一半，然後移除{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seReimu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an |Orb| enemy is defeated, {OwnerName} gains |c:3| |Temporary Firepower|.\nIf there is any unspent mana at the end of {PlayerName}'s turn, {OwnerName} gains |c:3| |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当一名|玉|敌人被击败时，{OwnerName}获得 |c:3| 点|暂得火力|。\n{PlayerName}的回合结束时，如果有剩余法力，{OwnerName}获得 |c:3| 点|护盾|。",
+        "zh-Hant": "當一名|玉|敵人被擊敗時，{OwnerName}獲得 |c:3| 點|暫得火力|。\n{PlayerName}的回合結束時，如果有剩餘法力，{OwnerName}獲得 |c:3| 點|護盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "当一名|玉|敌人被击败时，{OwnerName}获得 |c:3| 点|暂得火力|。\n回合结束有剩余法力时，{OwnerName}获得 |c:3| 点|护盾|。",
+        "zh-Hant": "當一名|玉|敵人被擊敗時，{OwnerName}獲得 |c:3| 點|暫得火力|。\n回合結束有剩餘法力時，{OwnerName}獲得 |c:3| 點|護盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardflameon",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Charge|.\nApply |n:1| |Vulnerable|.\nDeal {Damage} damage.\n|Expel|: Lose {Value2} life, gain {Value3} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|充能|。\n施加 |n:1| 回合|易伤|。\n造成 {Damage} 点伤害。\n|退治|时，失去 {Value2} 点生命值，获得 {Value3} 点<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "獲得 {Value1} 層|充能|。\n施加 |n:1| 回合|易傷|。\n造成 {Damage} 點傷害。\n|退治|時，失去 {Value2} 點生命值，獲得 {Value3} 點<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|充能|。\n施加 |n:1| 层|易伤|。\n造成 {Damage} 点伤害。\n|退治|时，失去 {Value2} 点生命值，获得 {Value3} 点<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "獲得 {Value1} 層|充能|。\n施加 |n:1| 層|易傷|。\n造成 {Damage} 點傷害。\n|退治|時，失去 {Value2} 點生命值，獲得 {Value3} 點<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seabyssdweller",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards will be moved and hand to the discard pile after being |Exiled|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "卡牌被|放逐|后会被移到弃牌堆。",
+        "zh-Hant": "卡牌被|放逐|後會被移到棄牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "卡牌被放逐后会被移到弃牌堆。\n持续一定的回合数。",
+        "zh-Hant": "卡牌被放逐後會被移到棄牌堆。\n持續一定的回合數。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "LiteShopButton",
+        "Effect"
+      ],
+      "sourceLocale": "en",
+      "source": "<b>Effect</b>: ",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "<b>效果</b>： ",
+        "zh-Hant": "<b>效果</b>： "
+      },
+      "authorText": {
+        "zh-Hans": "<b>效果</b>：",
+        "zh-Hant": "<b>效果</b>："
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seDoll",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals unblocked damage, apply |c:1| |Poison| and |Vulnerable| to {PlayerName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}造成未被阻挡的伤害时，对{PlayerName}施加 |c:1| 层|中毒|和|易伤|。",
+        "zh-Hant": "當{OwnerName}造成未被阻擋的傷害時，對{PlayerName}施加 |c:1| 層|中毒|和|易傷|。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}造成未被格挡的伤害时，对{PlayerName}施加 |c:1| 层|中毒|和 |c:1| 回合|易伤|。",
+        "zh-Hant": "當{OwnerName}造成未被格擋的傷害時，對{PlayerName}施加 |c:1| 層|中毒|和 |c:1| 回合|易傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "alter",
+        "freechoice",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "The |Challenger| can successfully identify the true culprit without needing any items.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|挑战者|无需任何道具也能成功搜索真凶。",
+        "zh-Hant": "|挑戰者|無需任何道具也能成功搜索真兇。"
+      },
+      "authorText": {
+        "zh-Hans": "不需要搜索真凶用的道具也能成功搜索真凶。",
+        "zh-Hant": "不需要搜索真兇用的道具也能成功搜索真兇。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardwraitsoth",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Magical Burst|.\n|Magical Burst| is no longer consumed on its activation.\nWhenever |Magical Burst| is activated, choose up to {Value1} card{Value1:plural one='' other='s'} from the hand, draw and discard pile, {Value1:plural one='it gains' other='they gain'} |Pure|.\nIf |< 25%|{hp25bs}during activation: Also add the chosen card{Value1:plural one='' other='s'} to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value2} 层|魔爆|。\n|魔爆|不再在触发时消耗层数。\n每当|魔爆|被触发时，从手牌、抽牌堆和弃牌堆中选择至多 {Value1} 张牌|净化|。\n如果生效时|< 25%|{hp25bs}：被选择的牌也将被移入手中。",
+        "zh-Hant": "獲得 {Value2} 層|魔爆|。\n|魔爆|不再在觸發時消耗層數。\n每當|魔爆|被觸發時，從手牌、抽牌堆和棄牌堆中選擇至多 {Value1} 張牌|淨化|。\n如果生效時|< 25%|{hp25bs}：被選擇的牌也將被移入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value2} 层|魔爆|。\n|魔爆|不再在触发时消耗层数。\n每当|魔爆|被触发时，从手牌、抽牌堆和弃牌堆中选择至多 {Value1} 张牌|净化|。\n如果生效时|< 25%|{hp25ns}：被选择的牌也将被移入手中。",
+        "zh-Hant": "獲得 {Value2} 層|魔爆|。\n|魔爆|不再在觸發時消耗層數。\n每當|魔爆|被觸發時，從手牌、抽牌堆和棄牌堆中選擇至多 {Value1} 張牌|淨化|。\n如果生效時|< 25%|{hp25ns}：被選擇的牌也將被移入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "secdarkness",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Complete Darkness",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "完全的黑暗",
+        "zh-Hant": "完全的黑暗"
+      },
+      "authorText": {
+        "zh-Hans": "Complete Darkness",
+        "zh-Hant": "Complete Darkness"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seSanae",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, apply |c:3| |Weak|, |Vulnerable| and |Frail| to {PlayerName}.\nWhenever a |Skill| card is played, discard the leftmost card in the hand, {OwnerName} gains |c:1| |Temporary Firepower|, {PlayerName} loses |c:1| |Temporary Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，对{PlayerName}施加 |c:3| 回合的|虚弱|、|易伤|和|脆弱|。\n每当一张|技能|牌被打出时，弃掉最左侧的手牌，{OwnerName}获得 |c:1| 点|暂得火力|，{PlayerName}失去 |c:1| 点|暂得火力|。",
+        "zh-Hant": "戰鬥開始時，對{PlayerName}施加 |c:3| 回合的|虛弱|、|易傷|和|脆弱|。\n每當一張|技能|牌被打出時，棄掉最左側的手牌，{OwnerName}獲得 |c:1| 點|暫得火力|，{PlayerName}失去 |c:1| 點|暫得火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时，对{PlayerName}施加 |c:3| 回合的|虚弱|、|易伤|和|脆弱|。\n每当一张|技能|牌被打出时，弃掉最左侧的手牌，{OwnerName}获得 |c:1| 点|暂得火力|，{PlayerName}获得 |c:1| 点|暂失火力|。",
+        "zh-Hant": "戰鬥開始時，對{PlayerName}施加 |c:3| 回合的|虛弱|、|易傷|和|脆弱|。\n每當一張|技能|牌被打出時，棄掉最左側的手牌，{OwnerName}獲得 |c:1| 點|暫得火力|，{PlayerName}獲得 |c:1| 點|暫失火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seKoSerious",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards cannot be drawn outside the draw phase if there are less than |c:2| non-|Exiled Status| cards on the battlefield.\nMana cannot be gained outside the start of turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战场上未被放逐的|状态|牌少于 |c:2| 张时，无法在抽牌阶段外抽牌。\n在回合开始外不能获得法力。",
+        "zh-Hant": "戰場上未被放逐的|狀態|牌少於 |c:2| 張時，無法在抽牌階段外抽牌。\n在回合開始外不能獲得法力。"
+      },
+      "authorText": {
+        "zh-Hans": "战场上未被|放逐|的|状态|牌数少于 |c:2| 张时，无法在抽牌阶段外抽牌。\n在回合开始外不能获得法力。",
+        "zh-Hant": "戰場上未被|放逐|的|狀態|牌數少於 |c:2| 張時，無法在抽牌階段外抽牌。\n在回合開始外不能獲得法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seabyss",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When entering, leaving the {SelfName} or at the start of turn, gain {Mana}, all cards in hand gain |Pure|, if they already have |Pure|, remove all costs instead.\n{SelfName} loses |n:1| Level at the end of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "进入或退出{SelfName}，或回合开始时，获得{Mana}，|净化|所有手牌；如果它们已经拥有|净化|，则改为移除其所有费用。\n每个回合结束时，{SelfName}失去 |n:1| 层。",
+        "zh-Hant": "進入或退出{SelfName}，或回合開始時，獲得{Mana}，|淨化|所有手牌；如果它們已經擁有|淨化|，則改為移除其所有費用。\n每個回合結束時，{SelfName}失去 |n:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "进入，退出{SelfName}或回合开始时，获得{Mana}，|净化|所有手牌，如果它们已经拥有|净化|，则移除所有费用。\n持续一定的回合数。",
+        "zh-Hant": "進入，退出{SelfName}或回合開始時，獲得{Mana}，|淨化|所有手牌，如果它們已經擁有|淨化|，則移除所有費用。\n持續一定的回合數。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardendlesswalk",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card{Value1:plural one='' other='s'}, the card{Value1:plural one='' other='s'} drawn this way gain{Value1:plural one='s' other=''} |Pure|.\n|Overdraft| {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌，抽到的牌|净化|。\n|透支| {Value1}。",
+        "zh-Hant": "抽 {Value1} 張牌，抽到的牌|淨化|。\n|透支| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌，|净化|它。\n|透支| {Value1}。",
+        "zh-Hant": "抽 {Value1} 張牌，|淨化|它。\n|透支| {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardentrance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} costs {Mana} to play if no cards have been played this combat.\nAdd {Value1} |Pure Diamond{Value1:plural one='' other='s'}| to the draw pile, gain {Value2} |Time Pulse|, gain {Value2} |Magical Burst|, apply |Cold| and {Value2} |Poison| to everyone.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{SelfName}在这场战斗内未曾打出过卡牌时，费用为{Mana}。\n将 {Value1} 张|纯洁钻石|洗入抽牌堆，获得 {Value2} 层|时域冲击|，获得 {Value2} 层|魔爆|，对所有单位施加|寒冷|和 {Value2} 层|中毒|。",
+        "zh-Hant": "{SelfName}在這場戰鬥內未曾打出過卡牌時，費用為{Mana}。\n將 {Value1} 張|純潔鑽石|洗入抽牌堆，獲得 {Value2} 層|時域衝擊|，獲得 {Value2} 層|魔爆|，對所有單位施加|寒冷|和 {Value2} 層|中毒|。"
+      },
+      "authorText": {
+        "zh-Hans": "这场战斗内未曾打出过卡牌时费用为{Mana}。\n将 {Value1} 张|纯净钻石|洗入抽牌堆，获得 {Value2} 层|时域冲击|，获得 {Value2} 层|魔爆|，对所有单位施加 |寒冷|和 {Value2} 层|中毒|。",
+        "zh-Hant": "這場戰鬥內未曾打出過卡牌時費用為{Mana}。\n將 {Value1} 張|純淨鑽石|洗入抽牌堆，獲得 {Value2} 層|時域衝擊|，獲得 {Value2} 層|魔爆|，對所有單位施加|寒冷|和 {Value2} 層|中毒|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest20",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|Reward|: Add {Value2} random |Incident Stone{Value2:plural one='' other='s'}| to add to the library.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|奖励|：将 {Value2} 张随机|异变石|加入牌库。",
+        "zh-Hant": "|獎勵|：將 {Value2} 張隨機|異變石|加入牌庫。"
+      },
+      "authorText": {
+        "zh-Hans": "|奖励|：将随机 {Value2} 张|异变石|加入牌库。",
+        "zh-Hant": "|獎勵|：將隨機 {Value2} 張|異變石|加入牌庫。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardspeedupshot",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Speed Up Rapidfire Shot",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "加速高速连射",
+        "zh-Hant": "加速高速連射"
+      },
+      "authorText": {
+        "zh-Hans": "Speed Up + 高速连射",
+        "zh-Hant": "Speed Up + 高速連射"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardmimaexb",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Play {SelfName}.\n|Pure| non-|Basic| cards played will be played again.\nEnter the |Abyss|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|战斗开始时|：打出{SelfName}。\n拥有|净化|的非|基础|牌被打出时会被再次打出。\n进入|深渊|。",
+        "zh-Hant": "|戰鬥開始時|：打出{SelfName}。\n擁有|淨化|的非|基礎|牌被打出時會被再次打出。\n進入|深淵|。"
+      },
+      "authorText": {
+        "zh-Hans": "|战斗开始时|：|打出|{SelfName}。\n拥有|净化|的非|基础|牌被打出时会被再次打出。\n进入|深渊|。",
+        "zh-Hant": "|戰鬥開始時|：|打出|{SelfName}。\n擁有|淨化|的非|基礎|牌被打出時會被再次打出。\n進入|深淵|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardconversion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, lose life and gain |Time Pulse| equal to the number of enemies.\nGain {Value2} |Time Pulse|.\nIf |< 25%|{hp25bs}during activation: The |Time Pulse| gain from playing {SelfName} and its effects are doubled.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合开始时，失去敌人数量的生命值并获得等量的|时域冲击|。\n获得 {Value2} 层|时域冲击|。\n如果生效时|< 25%|{hp25bs}：{SelfName}打出后和此状态获得的|时域冲击|为双倍。",
+        "zh-Hant": "{PlayerName}的回合開始時，失去敵人數量的生命值並獲得等量的|時域衝擊|。\n獲得 {Value2} 層|時域衝擊|。\n如果生效時|< 25%|{hp25bs}：{SelfName}打出後和此狀態獲得的|時域衝擊|為雙倍。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，失去敌人数量的生命值并获得等量的|时域冲击|。\n获得 {Value2} 层|时域冲击|。\n如果生效时|< 25%|{hp25ns}：{SelfName}打出后和此状态获得的|时域冲击|为双倍。",
+        "zh-Hant": "{PlayerName}的回合開始時，失去敵人數量的生命值並獲得等量的|時域衝擊|。\n獲得 {Value2} 層|時域衝擊|。\n如果生效時|< 25%|{hp25ns}：{SelfName}打出後和此狀態獲得的|時域衝擊|為雙倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "lvalonmima",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "exmimab",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Mima| are added to the card pool.\nCards of all colors are added to the card pool.\n|Mima| is |Creative|.\n|Mima| has |Evil Spirit| while in combat.\n|Evil Spirit|'s |Block| and |Barrier| to damage conversion cap is halved. \nWhen {PlayerName}'s |Evil Spirit| life-related effects would trigger, {PlayerName} enters the |Abyss|, has the life-related effects delayed to the end of round, and will not be defeated until then.\n{SelfName}'s |Karma| is equal to amount of times {PlayerName} has lost life while at |n:0| life each round.\nIf {SelfName}'s |Karma| exceeds {PlayerName}'s maximum life, set {PlayerName}'s maximum life to |n:1|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{BaseMana}。|魅魔|的专属卡牌会加入牌池。\n奖励和售卖的卡牌从所有颜色中随机。\n|魅魔|有|创意|。\n|魅魔|战斗时拥有|恶灵|。\n|恶灵|的|格挡|和|护盾|至伤害转化上限减半。\n{PlayerName}的|恶灵|生命值相关效果触发时，{PlayerName}进入|深渊|，这些效果被延迟至这轮结束时触发，且在此之前不会被击败。\n{SelfName}的|业报|为每轮玩家在 |n:0| 点生命值时失去生命的次数。\n如果{SelfName}的|业报|大于{PlayerName}的最大生命值，{PlayerName}的最大生命值变为 |n:1|。",
+        "zh-Hant": "提供基礎法力{BaseMana}。|魅魔|的專屬卡牌會加入牌池。\n獎勵和售賣的卡牌從所有顏色中隨機。\n|魅魔|有|創意|。\n|魅魔|戰鬥時擁有|惡靈|。\n|惡靈|的|格擋|和|護盾|至傷害轉化上限減半。\n{PlayerName}的|惡靈|生命值相關效果觸發時，{PlayerName}進入|深淵|，這些效果被延遲至這輪結束時觸發，且在此之前不會被擊敗。\n{SelfName}的|業報|為每輪玩家在 |n:0| 點生命值時失去生命的次數。\n如果{SelfName}的|業報|大於{PlayerName}的最大生命值，{PlayerName}的最大生命值變為 |n:1|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力{BaseMana}，|魅魔|的专属卡牌会加入牌池。\n奖励和售卖的卡牌从所有颜色中随机。\n|魅魔|有|创意|。\n|魅魔|战斗时拥有|恶灵|。\n|恶灵|的|格挡|和|护盾|至伤害转化上限减半。\n{PlayerName}的|恶灵|生命值相关效果触发时，进入|深渊|，延迟{PlayerName}的|恶灵|生命值相关效果至这轮结束时触发，且在触发该效果前不会被击败。\n{SelfName}的|业报|为每轮玩家在 |n:0| 点生命值时失去生命的次数。\n如果{SelfName}的|业报|大于{PlayerName}的最大生命值，{PlayerName}的最大生命值变为 |n:1|。",
+        "zh-Hant": "提供基礎法力{BaseMana}，|魅魔|的專屬卡牌會加入牌池。\n獎勵和售賣的卡牌從所有顏色中隨機。\n|魅魔|有|創意|。\n|魅魔|戰鬥時擁有|惡靈|。\n|惡靈|的|格擋|和|護盾|至傷害轉化上限減半。\n{PlayerName}的|惡靈|生命值相關效果觸發時，進入|深淵|，延遲{PlayerName}的|惡靈|生命值相關效果至這輪結束時觸發，且在觸發該效果前不會被擊敗。\n{SelfName}的|業報|為每輪玩家在 |n:0| 點生命值時失去生命的次數。\n如果{SelfName}的|業報|大於{PlayerName}的最大生命值，{PlayerName}的最大生命值變為 |n:1|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seWaterGirl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals unblocked damage, increase {PlayerName}'s |Drowning| by |c:1|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}造成未被阻挡的伤害时，{PlayerName}的|溺水|提升 |c:1| 层。",
+        "zh-Hant": "當{OwnerName}造成未被阻擋的傷害時，{PlayerName}的|溺水|提升 |c:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}造成未被格挡的伤害时，{PlayerName}的|溺水|提升 |c:1| 层。",
+        "zh-Hant": "當{OwnerName}造成未被格擋的傷害時，{PlayerName}的|溺水|提升 |c:1| 層。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "selinked",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This card will be |Exiled| when the card it's been linked to is |Exiled|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "与此牌连结的牌被|放逐|时，此牌也会被|放逐|。",
+        "zh-Hant": "與此牌連結的牌被|放逐|時，此牌也會被|放逐|。"
+      },
+      "authorText": {
+        "zh-Hans": "与此牌|连结|的牌被|放逐|时，|放逐|此牌。",
+        "zh-Hant": "與此牌|連結|的牌被|放逐|時，|放逐|此牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest13",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|Reward|: Remove all |Misfortune{Value2:plural one='' other='s'}| from the library, gain |Hina Doll|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|奖励|：移除牌库中所有|厄运{Value2:plural one='' other=''}|，获得展品|雏人偶|。",
+        "zh-Hant": "|獎勵|：移除牌庫中所有|厄運{Value2:plural one='' other=''}|，獲得展品|雛人偶|。"
+      },
+      "authorText": {
+        "zh-Hans": "|奖励|：移除牌库中所有|厄运|，获得展品|雏人偶|。",
+        "zh-Hant": "|獎勵|：移除牌庫中所有|厄運|，獲得展品|雛人偶|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "BluePoint",
+        "hurryact4win",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Resolve the incident perfectly.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "完美解决异变。",
+        "zh-Hant": "完美解決異變。"
+      },
+      "authorText": {
+        "zh-Hans": "在第四幕完美解决异变。",
+        "zh-Hant": "在第四幕完美解決異變。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardstarliege",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} card{Value1:plural one='' other='s'} in the hand, {Value1:plural one='it gains' other='they gain'} |Retain|.\nReturn a card from |Exile| to the hand.\nIf either card is |Exiled|, |Exile| the other.\nAdd {Value1} |Pure Diamond{Value1:plural one='' other='s'}| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择 {Value1} 张手牌赋予|保留|。\n从|放逐|区选择一张牌移回手中。\n如果其中一张牌被|放逐|，|放逐|另一张牌。\n将 {Value1} 张|纯洁钻石|洗入抽牌堆。",
+        "zh-Hant": "選擇 {Value1} 張手牌賦予|保留|。\n從|放逐|區選擇一張牌移回手中。\n如果其中一張牌被|放逐|，|放逐|另一張牌。\n將 {Value1} 張|純潔鑽石|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "选择 {Value1} 张手牌赋予|保留|。\n从|放逐|区选择一张牌移回手中。\n如果其中一张牌被|放逐|，|放逐|另一张牌。\n将 {Value1} 张|纯净钻石|洗入抽牌堆。",
+        "zh-Hant": "選擇 {Value1} 張手牌賦予|保留|。\n從|放逐|區選擇一張牌移回手中。\n如果其中一張牌被|放逐|，|放逐|另一張牌。\n將 {Value1} 張|純淨鑽石|洗入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "init",
+        "card",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "Begin the game by choosing {0} |Ability| card from the last game's Library to add to this game's Library.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "游戏开始时可从上一局的牌库中选择 {0} 张|能力|牌加入这局的牌库。",
+        "zh-Hant": "遊戲開始時可從上一局的牌庫中選擇 {0} 張|能力|牌加入這局的牌庫。"
+      },
+      "authorText": {
+        "zh-Hans": "游戏开始时可从上一局的牌库中选择 {0} 张能力牌加入这局的牌库。",
+        "zh-Hant": "遊戲開始時可從上一局的牌庫中選擇 {0} 張能力牌加入這局的牌庫。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardextratick",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After the end of {PlayerName}'s |Natural Turn| and all other extra turns, take an extra turn.\nAt the start of that turn, perform {Value2} |Follow-Up Attack{Value2:plural one='' other='s'}|, {Value1} random card{Value1:plural one='' other='s'} in the hand gain{Value1:plural one='s' other=''} |Pure|, then end the turn.\nIf |< 50%|{hp50bs}during activation: Perform {Value1} more |Follow-Up Attack{Value1:plural one='' other='s'}|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的|自然回合|和其他额外回合结束后，进行一个额外的回合。\n这个回合开始时，进行 {Value2} 次|追加攻击|，|净化|随机 {Value1} 张手牌，然后结束回合。\n如果生效时|< 50%|{hp50bs}：多进行 {Value1} 次|追加攻击|。",
+        "zh-Hant": "{PlayerName}的|自然回合|和其他額外回合結束後，進行一個額外的回合。\n這個回合開始時，進行 {Value2} 次|追加攻擊|，|淨化|隨機 {Value1} 張手牌，然後結束回合。\n如果生效時|< 50%|{hp50bs}：多進行 {Value1} 次|追加攻擊|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的|自然回合|和其他额外回合结束后，进行一个额外的回合。\n这个回合开始时，进行 {Value2} 次|追加攻击|，|净化|随机 {Value1} 张手牌，然后结束回合。\n如果生效时|< 50%|{hp50ns}：多进行 {Value1} 次|追加攻击|。",
+        "zh-Hant": "{PlayerName}的|自然回合|和其他額外回合結束後，進行一個額外的回合。\n這個回合開始時，進行 {Value2} 次|追加攻擊|，|淨化|隨機 {Value1} 張手牌，然後結束回合。\n如果生效時|< 50%|{hp50ns}：多進行 {Value1} 次|追加攻擊|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest12",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Challenge|: At the start of the next {Value1} combat{Value1:plural one='' other='s'}, transform up to {Value30} random card{Value30:plural one='' other='s'} to cards of the same rarity.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|挑战|：下 {Value1} 场战斗开始时，将至多 {Value30} 张随机的牌变化为相同稀有度的牌。",
+        "zh-Hant": "|挑戰|：下 {Value1} 場戰鬥開始時，將至多 {Value30} 張隨機的牌變化為相同稀有度的牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|挑战|：下 {Value1} 场战斗开始时，将 {Value30} 张随机的牌变化为相同稀有度的牌。",
+        "zh-Hant": "|挑戰|：下 {Value1} 場戰鬥開始時，將 {Value30} 張隨機的牌變化為相同稀有度的牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seSakuya",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} deals |c:10|% more damage and takes |c:10|% less damage per non-|Exiled Time Lockdown| on the battlefield.\n(Both {Count}%)",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战场上每有一张未被放逐的|时间封锁|，{OwnerName}受到的伤害减少 |c:10|%，造成的伤害提高 |c:10|%。\n（各为 {Count}%）",
+        "zh-Hant": "戰場上每有一張未被放逐的|時間封鎖|，{OwnerName}受到的傷害減少 |c:10|%，造成的傷害提高 |c:10|%。\n（各為 {Count}%）"
+      },
+      "authorText": {
+        "zh-Hans": "战场上每有一张未被|放逐|的|时间封锁|，{OwnerName}受到的伤害减少 |c:10|%，造成的伤害提高 |c:10|%。\n（各为 {Count}%）",
+        "zh-Hant": "戰場上每有一張未被|放逐|的|時間封鎖|，{OwnerName}受到的傷害減少 |c:10|%，造成的傷害提高 |c:10|%。\n（各為 {Count}%）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "BluePoint",
+        "hurryact1",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Why is Cirno the strongest?",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "琪露諾怎麼是最強的？"
+      },
+      "authorText": {
+        "zh-Hant": "琪露诺怎麼是最強的？"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardentertainment",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nGain {Value10} <sprite=\"Point\" name=\"Gold\"> and {Value10} <sprite=\"Point\" name=\"Power\">.\nGain {Mana}.\nAdd {Value2} |Pure Diamond{Value2:plural one='' other='s'}| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value1} 点生命值。\n获得 {Value10} 点<sprite=\"Point\" name=\"Gold\">和 {Value10} 点<sprite=\"Point\" name=\"Power\">。\n获得{Mana}。\n将 {Value2} 张|纯洁钻石|洗入抽牌堆。",
+        "zh-Hant": "失去 {Value1} 點生命值。\n獲得 {Value10} 點<sprite=\"Point\" name=\"Gold\">和 {Value10} 點<sprite=\"Point\" name=\"Power\">。\n獲得{Mana}。\n將 {Value2} 張|純潔鑽石|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value1} 点生命值。\n获得 {Value10} 点<sprite=\"Point\" name=\"Gold\">和 {Value10} 点<sprite=\"Point\" name=\"Power\">。\n获得{Mana}。\n将 {Value2} 张|纯净钻石|洗入抽牌堆。",
+        "zh-Hant": "失去 {Value1} 點生命值。\n獲得 {Value10} 點<sprite=\"Point\" name=\"Gold\">和 {Value10} 點<sprite=\"Point\" name=\"Power\">。\n獲得{Mana}。\n將 {Value2} 張|純淨鑽石|洗入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "discount",
+        "shop",
+        "Next"
+      ],
+      "sourceLocale": "en",
+      "source": "<b>|c:Next|</b>: {1}% cheaper",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "<b>|c:下一级|</b>：价格降低 {1}%",
+        "zh-Hant": "<b>|c:下一級|</b>：價格降低 {1}%"
+      },
+      "authorText": {
+        "zh-Hans": "<b>|c:下一级|</b>：打折 {1}%",
+        "zh-Hant": "<b>|c:下一級|</b>：打折 {1}%"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardignition",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Vulnerable| to each enemy.\nGain {Value2} |Charge|, |Temporary Firepower| and |Magical Burst|.\nDeal damage to each enemy equal to the |Magical Burst| level.\n|Expel|: |Sideload {svalue}|: Choose a card in the hand, gain maximum life equal to its total cost, |Exile| it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人施加 {Value1} 回合|易伤|。\n获得 {Value2} 层|充能|，|暂得火力|和|魔爆|。\n对所有敌人造成等于|魔爆|层数的伤害。\n|退治|时，|侧载 {svalue}|：选择一张手牌，获得等于其总费用的最大生命值，|放逐|它。",
+        "zh-Hant": "對所有敵人施加 {Value1} 回合|易傷|。\n獲得 {Value2} 層|充能|，|暫得火力|和|魔爆|。\n對所有敵人造成等於|魔爆|層數的傷害。\n|退治|時，|側載 {svalue}|：選擇一張手牌，獲得等於其總費用的最大生命值，|放逐|它。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人施加 {Value1} 层|易伤|.\n获得 {Value2} 层|充能|，|暂得火力|和|魔爆|。\n对所有敌人造成等于|魔爆|层数的伤害。\n|退治|时，|侧载 {svalue}|：选择一张手牌，获得等于其总费用的最大生命值，|放逐|它。",
+        "zh-Hant": "對所有敵人施加 {Value1} 層|易傷|.\n獲得 {Value2} 層|充能|，|暫得火力|和|魔爆|。\n對所有敵人造成等於|魔爆|層數的傷害。\n|退治|時，|側載 {svalue}|：選擇一張手牌，獲得等於其總費用的最大生命值，|放逐|它。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "InDevelopmentSuffix"
+      ],
+      "sourceLocale": "en",
+      "source": " (In Development)",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": " （开发中）",
+        "zh-Hant": " （開發中）"
+      },
+      "authorText": {
+        "zh-Hans": "（开发中）",
+        "zh-Hant": "（開發中）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardmexploit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each {Mana} spent|: Gain {Mana}.\n|For each {Mana2} spent|: Apply {Value1} |Poison| to each enemy.\n|For each {Mana3} spent|: Add {Value1} |Pure Diamond| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|每支付{Mana}|：获得{Mana}。\n|每支付{Mana2}|：对所有敌人施加 {Value1} 层|中毒|。\n|每支付{Mana3}|：将 {Value1} 张|纯洁钻石|洗入抽牌堆。",
+        "zh-Hant": "|每支付{Mana}|：獲得{Mana}。\n|每支付{Mana2}|：對所有敵人施加 {Value1} 層|中毒|。\n|每支付{Mana3}|：將 {Value1} 張|純潔鑽石|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "|每支付{Mana}|：获得{Mana}。\n|每支付{Mana2}|：对所有敌人施加 {Value1} 层|中毒|。\n|每支付{Mana3}|：将 {Value1} 张|纯净钻石|洗入抽牌堆。",
+        "zh-Hant": "|每支付{Mana}|：獲得{Mana}。\n|每支付{Mana2}|：對所有敵人施加 {Value1} 層|中毒|。\n|每支付{Mana3}|：將 {Value1} 張|純淨鑽石|洗入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardtwilightspark",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value4} |Charge|.\n|Sideload Burst|: Exile all cards in hand, lose all mana. For each {Mana} lost, increase the damage by {Value2}%, if the base damage times the mana multiplier and the |Burst| damage multiplier{showtextfs}exceeds the enemy's life, defeat the enemy.\nDeal {Damage} damage to each enemy.\nIf |< 10%|{hp10ns}: Choosing to |Sideload Burst| will not exit |Burst|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value4} 层|充能|。\n|侧载 爆发|：放逐所有手牌，失去所有法力。每失去{Mana}，将伤害提升 {Value2}%，如果基础伤害乘法力的倍数和|爆发|的伤害倍数{showtextfs}超过敌人的生命值，击败敌人。\n对所有敌人造成 {Damage} 点伤害。\n如果|< 10%|{hp10ns}：选择|侧载 爆发|时不会离开|爆发|。",
+        "zh-Hant": "獲得 {Value4} 層|充能|。\n|側載 爆發|：放逐所有手牌，失去所有法力。每失去{Mana}，將傷害提升 {Value2}%，如果基礎傷害乘法力的倍數和|爆發|的傷害倍數{showtextfs}超過敵人的生命值，擊敗敵人。\n對所有敵人造成 {Damage} 點傷害。\n如果|< 10%|{hp10ns}：選擇|側載 爆發|時不會離開|爆發|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value4} 层|充能|。\n|侧载 爆发|：放逐所有手牌，失去所有法力。每失去{Mana}，将伤害提升 {Value2}%，如果基础伤害乘法力的倍数和|爆发|的伤害倍数{showtext}超过敌人的生命值，击败敌人。\n对所有敌人造成 {Damage} 点伤害。\n如果|< 10%|{hp10ns}：选择|侧载 爆发|时不会离开|爆发|。",
+        "zh-Hant": "獲得 {Value4} 層|充能|。\n|側載 爆發|：放逐所有手牌，失去所有法力。每失去{Mana}，將傷害提升 {Value2}%，如果基礎傷害乘法力的倍數和|爆發|的傷害倍數{showtext}超過敵人的生命值，擊敗敵人。\n對所有敵人造成 {Damage} 點傷害。\n如果|< 10%|{hp10ns}：選擇|側載 爆發|時不會離開|爆發|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "feature",
+        "gapple",
+        "Next"
+      ],
+      "sourceLocale": "en",
+      "source": "<b>|c:Next|</b>: Every {1} life restored",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "<b>|c:下一级|</b>：每恢复 {1} 点",
+        "zh-Hant": "<b>|c:下一級|</b>：每恢復 {1} 點"
+      },
+      "authorText": {
+        "zh-Hans": "<b>|c:下一级|</b>：{1} 点",
+        "zh-Hant": "<b>|c:下一級|</b>：{1} 點"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardreckfly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "A random unit on the battlefield loses {Value1} life.\nRepeat this effect until a unit reaches |n:0| life by this effect.\nRemove {SelfName} from combat.\nIf |< 25%|{hp25bs}during each effect's resolution: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战场中的一个随机单位失去 {Value1} 点生命值。\n重复这效果直到有一个单位因此达到 |n:0| 点生命值。\n将{SelfName}移出战斗。\n每段效果处理时如果|< 25%|{hp25bs}：获得{Mana}。",
+        "zh-Hant": "戰場中的一個隨機單位失去 {Value1} 點生命值。\n重複這效果直到有一個單位因此達到 |n:0| 點生命值。\n將{SelfName}移出戰鬥。\n每段效果處理時如果|< 25%|{hp25bs}：獲得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "战场中的一个随机单位失去 {Value1} 点生命值。\n重复这效果直到有一个单位因此达到 |n:0| 点生命值。\n将{SelfName}移出战斗。\n每段效果处理时如果|< 25%|{hp25ns}：获得{Mana}。",
+        "zh-Hant": "戰場中的一個隨機單位失去 {Value1} 點生命值。\n重複這效果直到有一個單位因此達到 |n:0| 點生命值。\n將{SelfName}移出戰鬥。\n每段效果處理如果時|< 25%|{hp25ns}：獲得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "carddragonslay",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {self} life.\nThe target loses {damage} life, if the life loss exceeds the target's life, defeat the target instead.\nChoose {Value2} card{Value2:plural one='' other='s'} from hand to |Exile|, and if you do, double {SelfName}'s life loss effects.\nReturn {SelfName} to the hand, it loses |Used|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {self} 点生命值。\n目标失去 {damage} 点生命值，如果失去的生命值超过目标的生命值，则改为击败目标。\n选择 {Value2} 张手牌|放逐|，若如此做，{SelfName}的失去生命值效果加倍。\n将{SelfName}的|已打出|移除并移回手中。",
+        "zh-Hant": "失去 {self} 點生命值。\n目標失去 {damage} 點生命值，如果失去的生命值超過目標的生命值，則改為擊敗目標。\n選擇 {Value2} 張手牌|放逐|，若如此做，{SelfName}的失去生命值效果加倍。\n將{SelfName}的|已打出|移除並移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {self} 点生命值。\n目标失去 {damage} 点生命值，如果失去的生命值超过目标的生命值，则变为击败目标。\n选择 {Value2} 张手牌|放逐|，|放逐| {Value2} 张后加倍{SelfName}的失去生命值效果。\n将{SelfName}的|已打出|移除并移回手中。",
+        "zh-Hant": "失去 {self} 點生命值。\n目標失去 {damage} 點生命值，如果失去的生命值超過目標的生命值，則變為擊敗目標。\n選擇 {Value2} 張手牌|放逐|，|放逐| {Value2} 張後加倍{SelfName}的失去生命值效果。\n將{SelfName}的|已打出|移除並移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardrerolldiscard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Reroll",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "重掷",
+        "zh-Hant": "重擲"
+      },
+      "authorText": {
+        "zh-Hans": "roll了",
+        "zh-Hant": "roll了"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "setranscendence",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} takes damage or loses life, draw |n:1| cards and gain {Mana}.\n{SelfName} loses |n:1| Level at the end of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}受到伤害或失去生命时，抽 |n:1| 张牌并获得{Mana}。\n每个回合结束时，{SelfName}失去 |n:1| 层。",
+        "zh-Hant": "當{OwnerName}受到傷害或失去生命時，抽 |n:1| 張牌並獲得{Mana}。\n每個回合結束時，{SelfName}失去 |n:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}受到伤害或失去生命时，抽 |n:1| 张牌并获得{Mana}。\n持续一定的回合数。",
+        "zh-Hant": "當{OwnerName}受到傷害或失去生命時，抽 |n:1| 張牌並獲得{Mana}。\n持續一定的回合數。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardstone3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: |Exile| {SelfName}, exile all |Long Nights|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "|戰鬥開始時|：|放逐|{SelfName}，放逐所有|月黑風高|。"
+      },
+      "authorText": {
+        "zh-Hant": "|戰鬥開始時|：|放逐|{SelfName}，放逐所有|漫漫長夜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seaccumulate",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}, |Overdraft|, |Purify|, Add |Pure Diamonds| to the draw pile.\nIf |< 25%| during activation: {SelfName} will not |Overdraft| and |Purify|.\nAt the end of combat, gain <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}，|透支|，|纯化|，将|纯洁钻石|洗入抽牌堆。\n如果生效时|< 25%|： {SelfName}不会|透支|和|纯化|。\n战斗结束时，获得<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}，|透支|，|純化|，將|純潔鑽石|洗入抽牌堆。\n如果生效時|< 25%|： {SelfName}不會|透支|和|純化|。\n戰鬥結束時，獲得<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}，|透支|，|纯化|，将|纯净钻石|洗入抽牌堆。\n如果生效时|< 25%|： {SelfName}不会|透支|和|纯化|。\n战斗结束时，获得<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}，|透支|，|純化|，將|純淨鑽石|洗入抽牌堆。\n如果生效時|< 25%|： {SelfName}不會|透支|和|純化|。\n戰鬥結束時，獲得<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seKoXi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} takes unblocked damage, gain |c:1| |Graze|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}受到未被阻挡的伤害时，获得 |c:1| 层|闪避|。",
+        "zh-Hant": "當{OwnerName}受到未被阻擋的傷害時，獲得 |c:1| 層|閃避|。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}造成未被格挡的伤害时，获得 |c:1| 层|闪避|。",
+        "zh-Hant": "當{OwnerName}造成未被格擋的傷害時，獲得 |c:1| 層|閃避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardcdarkness",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nFor {Value1} round, single target attacks will target random units on the battlefield.\nRemove {SelfName} from combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n在 {Value1} 轮内，单体攻击将会指定战场中的随机单位。\n将 {SelfName} 移出战斗。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n在 {Value1} 輪內，單體攻擊將會指定戰場中的隨機單位。\n將 {SelfName} 移出戰鬥。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n在一轮内，单体攻击将会指定战场中的随机单位。\n将 {SelfName} 移出战斗。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n在一輪內，單體攻擊將會指定戰場中的隨機單位。\n將 {SelfName} 移出戰鬥。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardfromhell",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Pure Diamond{Value1:plural one='' other='s'}| into the draw pile.\nGain {Value10} |Magical Burst|.\n|Purify| {Value2}.\nGain {Value2} |Charge|.\nIf |< 25%|{hp25ns}: Repeat these effects.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将 {Value1} 张|纯洁钻石|洗入抽牌堆。\n获得 {Value10} 层|魔爆|。\n|纯化| {Value2}。\n获得 {Value2} 层|充能|。\n如果|< 25%|{hp25ns}：再次生效。",
+        "zh-Hant": "將 {Value1} 張|純潔鑽石|洗入抽牌堆。\n獲得 {Value10} 層|魔爆|。\n|純化| {Value2}。\n獲得 {Value2} 層|充能|。\n如果|< 25%|{hp25ns}：再次生效。"
+      },
+      "authorText": {
+        "zh-Hans": "将 {Value1} 张|纯净钻石|洗入抽牌堆。\n获得 {Value10} 层|魔爆|。\n|纯化| {Value2}。\n获得 {Value2} 层|充能|。\n如果|< 25%|{hp25ns}：再次生效。",
+        "zh-Hant": "將 {Value1} 張|純淨鑽石|洗入抽牌堆。\n獲得 {Value10} 層|魔爆|。\n|純化| {Value2}。\n獲得 {Value2} 層|充能|。\n如果|< 25%|{hp25ns}：再次生效。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardcdarkness",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Complete Darkness",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "完全的黑暗",
+        "zh-Hant": "完全的黑暗"
+      },
+      "authorText": {
+        "zh-Hans": "Complete Darkness",
+        "zh-Hant": "Complete Darkness"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seYuyuko",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} randomly gains |c:1| |Weak|, |Frail| or |Vulnerable| after taking unblocked damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}受到未被阻挡的伤害后，随机获得 |c:1| 回合|虚弱|、|脆弱|或|易伤|。",
+        "zh-Hant": "{PlayerName}受到未被阻擋的傷害後，隨機獲得 |c:1| 回合|虛弱|、|脆弱|或|易傷|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}受到未被格挡的伤害时，获得 |c:1| 回合负面状态。从|虚弱|、|脆弱|和|易伤|中随机。",
+        "zh-Hant": "{PlayerName}受到未被格擋的傷害時，獲得 |c:1| 回合負面狀態。從|虛弱|、|脆弱|和|易傷|中隨機。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sebackground",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy with |Poison| is attacked, lose life and deal damage to the enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "拥有|中毒|的敌人被攻击时，失去生命值并对该敌人造成伤害。",
+        "zh-Hant": "擁有|中毒|的敵人被攻擊時，失去生命值並對該敵人造成傷害。"
+      },
+      "authorText": {
+        "zh-Hans": "拥有|中毒|的敌人被攻击时，{PlayerName}失去生命值并造成伤害。",
+        "zh-Hant": "擁有|中毒|的敵人被攻擊時，{PlayerName}失去生命值並造成傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardsuperimpact",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {svalue} |Charge|.\n|Sideload {svalue}|: Lose {Value1} life, on |Expel|, Lose {Value10} life, gain {Value2} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {svalue} 层|充能|。\n|侧载 {svalue}|：失去 {Value1} 点生命值，|退治|时，失去 {Value10} 点生命值，获得 {Value2} 点<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n獲得 {svalue} 層|充能|。\n|側載 {svalue}|：失去 {Value1} 點生命值，|退治|時，失去 {Value10} 點生命值，獲得 {Value2} 點<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {svalue} 点|充能|。\n|侧载 {svalue}|：失去 {Value1} 点生命值，|退治|时，失去 {Value10} 点生命值，获得 {Value2} 点<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n獲得 {svalue} 點|充能|。\n|側載 {svalue}|：失去 {Value1} 點生命值，|退治|時，失去 {Value10} 點生命值，獲得 {Value2} 點<sprite=\"Point\" name=\"Power\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "discount",
+        "remove",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "Takane's card removal serivce costs {0} less <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "高岭商店的移除卡牌服务费用减少 {0} 点<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "高嶺商店的移除卡牌服務費用減少 {0} 點<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "山城商店的移除卡牌服务费用减少 {0} 点<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "山城商店的移除卡牌服務費用減少 {0} 點<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sequest28",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Non-|Misfortune| non-|Status| cards added during combat cost {Level} random mana less to play and lose |Ethereal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "所有战斗中添加的非|厄运|非|状态|牌，打出所需费用降低随机 {Level} 点法力，且失去|虚无|。",
+        "zh-Hant": "所有戰鬥中添加的非|厄運|非|狀態|牌，打出所需費用降低隨機 {Level} 點法力，且失去|虛無|。"
+      },
+      "authorText": {
+        "zh-Hans": "所有临时增加的非|厄运|非|状态|卡牌费用降低随机 {Level} 点，且失去|虚无|。",
+        "zh-Hant": "所有臨時增加的非|厄運|非|狀態|卡牌費用降低隨機 {Level} 點，且失去|虛無|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "secdarkness",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Single target attacks will target random units on the battlefield.\n{SelfName} loses |n:1| Level at the end of each round.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "单体攻击将会指定战场中的随机单位。\n每轮结束时，{SelfName}失去 |n:1| 层。",
+        "zh-Hant": "單體攻擊將會指定戰場中的隨機單位。\n每輪結束時，{SelfName}失去 |n:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "单体攻击将会指定战场中的随机单位。\n持续一定的轮数。",
+        "zh-Hant": "單體攻擊將會指定戰場中的隨機單位。\n持續一定的輪數。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sesideload",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Could be activated if the Player has at least X |Charge|, consuming that |Charge|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果玩家至少拥有 X 层|充能|，则可以触发，并消耗这些|充能|。",
+        "zh-Hant": "如果玩家至少擁有 X 層|充能|，則可以觸發，並消耗這些|充能|。"
+      },
+      "authorText": {
+        "zh-Hans": "可以消耗 X 层|充能|触发效果。",
+        "zh-Hant": "可以消耗 X 層|充能|觸發效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "battle",
+        "heal",
+        "Next"
+      ],
+      "sourceLocale": "en",
+      "source": "<b>|c:Next|</b>: Gain {1} life",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "<b>|c:下一级|</b>：恢复 {1} 点生命",
+        "zh-Hant": "<b>|c:下一級|</b>：恢復 {1} 點生命"
+      },
+      "authorText": {
+        "zh-Hans": "<b>|c:下一级|</b>：{1} 点生命值",
+        "zh-Hant": "<b>|c:下一級|</b>：{1} 點生命值"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "carddpillar",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply |Cold| to each enemy.\nGain {Value1} |Time Pulse|.\nAdd {Value2} |Pure Diamond{Value2:plural one='' other='s'}| to the draw pile.\n|Expel|: Repeat these effects, lose {Value1} life, gain |Cold|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n对所有敌人施加|寒冷|。\n获得 {Value1} 层|时域冲击|。\n将 {Value2} 张|纯洁钻石|洗入抽牌堆。\n|退治|时，再次生效，失去 {Value1} 点生命值，获得|寒冷|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n對所有敵人施加|寒冷|。\n獲得 {Value1} 層|時域衝擊|。\n將 {Value2} 張|純潔鑽石|洗入抽牌堆。\n|退治|時，再次生效，失去 {Value1} 點生命值，獲得|寒冷|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n对所有敌人施加|寒冷|。\n获得 {Value1} 层|时域冲击|。\n将 {Value2} 张|纯净钻石|洗入抽牌堆。\n|退治|时，再次生效，失去 {Value1} 点生命值，获得|寒冷|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n對所有敵人施加|寒冷|。\n獲得 {Value1} 層|時域衝擊|。\n將 {Value2} 張|純淨鑽石|洗入抽牌堆。\n|退治|時，再次生效，失去 {Value1} 點生命值，獲得|寒冷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "carddoubleit",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "After an enemy has been targeted (twice on upgrade), the card will no longer target it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "一名敌人被指定后（升级后为指定两次后），这张牌将不再指定该敌人。",
+        "zh-Hant": "一名敵人被指定後（升級後為指定兩次後），這張牌將不再指定該敵人。"
+      },
+      "authorText": {
+        "zh-Hans": "当一名敌人被指定后（升级后则是指定两次后），{SelfName}不会再指定该敌人。",
+        "zh-Hant": "當一名敵人被指定後（升級後則是指定兩次後），{SelfName}不會再指定該敵人。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardstone3",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Perishable Moon",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "須臾之月"
+      },
+      "authorText": {
+        "zh-Hant": "须臾之月"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest11",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "11. Gold Rush",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "序列 11：淘金热",
+        "zh-Hant": "序列 11：淘金熱"
+      },
+      "authorText": {
+        "zh-Hans": "序列 11：Gold Rush",
+        "zh-Hant": "序列 11：Gold Rush"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "discount",
+        "shop",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "Takane's shop prices are {0}% cheaper.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "高岭商店的商品价格降低 {0}%。",
+        "zh-Hant": "高嶺商店的商品價格降低 {0}%。"
+      },
+      "authorText": {
+        "zh-Hans": "所有山城商店的商品打折 {0}% 。",
+        "zh-Hant": "所有山城商店的商品打折 {0}% 。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "secdarkness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Single target attacks will target random units on the battlefield.\n{SelfName} loses |n:1| Level at the end of each round.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "单体攻击将会指定战场中的随机单位。\n每轮结束时，{SelfName}失去 |n:1| 层。",
+        "zh-Hant": "單體攻擊將會指定戰場中的隨機單位。\n每輪結束時，{SelfName}失去 |n:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "单体攻击将会指定战场中的随机单位。\n剩余 {Level} 轮。",
+        "zh-Hant": "單體攻擊將會指定戰場中的隨機單位。\n剩餘 {Level} 輪。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest28",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copies| of cards that are in the library are not counted as being in the library.\n{SelfName} cannot be randomly generated if it has been completed.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "存在于牌库中的牌的|复制品|不算作存在于牌库中。\n{SelfName}被完成后将脱离备选池。",
+        "zh-Hant": "存在於牌庫中的牌的|複製品|不算作存在於牌庫中。\n{SelfName}被完成後將脫離備選池。"
+      },
+      "authorText": {
+        "zh-Hans": "原卡牌为|存在于牌仓中的牌|的|复制|牌不算为存在于牌库中。\n{SelfName}被完成后将脱离备选池。",
+        "zh-Hant": "原卡牌為|存在於牌倉中的牌|的|複製|牌不算為存在於牌庫中。\n{SelfName}被完成後將脫離備選池。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sesideload",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Could be activated if the Player has at least X |Charge|, consuming that |Charge|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果玩家至少拥有 X 层|充能|，则可以触发，并消耗这些|充能|。",
+        "zh-Hant": "如果玩家至少擁有 X 層|充能|，則可以觸發，並消耗這些|充能|。"
+      },
+      "authorText": {
+        "zh-Hans": "可以消耗 X 层|充能|触发效果。",
+        "zh-Hant": "可以消耗 X 層|充能|觸發效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest12",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|Reward|: Choose up to {Value2} card{Value2:plural one='' other='s'} in the library, transform {Value2:plural one='it into a card with rarity that is |n:1| level higher' other='them into cards with rarities that are |n:1| level higher'}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|奖励|：从牌库中选择至多 {Value2} 张牌，将其变化为稀有度高一级的牌。",
+        "zh-Hant": "|獎勵|：從牌庫中選擇至多 {Value2} 張牌，將其變化為稀有度高一級的牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|奖励|：从牌库选择至多 {Value2} 张牌变化为稀有度高一级的牌。",
+        "zh-Hant": "|獎勵|：從牌庫選擇至多 {Value2} 張牌變化為稀有度高一級的牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seRin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Vengeful Spirit| is defeated, all |Vengeful Spirits| gain |c:1| |Firepower|, {OwnerName} loses |c:1| |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当一名|怨灵|被击败时，所有|怨灵|获得 |c:1| 点|火力|，{OwnerName}失去 |c:1| 点|火力|。",
+        "zh-Hant": "當一名|怨靈|被擊敗時，所有|怨靈|獲得 |c:1| 點|火力|，{OwnerName}失去 |c:1| 點|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "当一名|怨灵|被击败时，所有|怨灵|获得 |c:1| 点火力，{OwnerName}失去 |c:1| 点火力。",
+        "zh-Hant": "當一名|怨靈|被擊敗時，所有|怨靈|獲得 |c:1| 點火力，{OwnerName}失去 |c:1| 點火力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardmicrocosmos",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "End {PlayerName}'s turn, then take an extra turn.\nDuring that turn, only |Skill| cards can be played, gain |n:1| |Temporary Firepower|, |Magical Burst| and |Charge| whenever a card is played.\nIf |< 50%|{hp50bs}during play: At the start of that turn, enter the |Abyss|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "结束{PlayerName}的回合，获得一个额外的回合。\n这个回合中，只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|，|魔爆|和|充能|。\n如果打出时|< 50%|{hp50bs}：该回合开始时，进入|深渊|。",
+        "zh-Hant": "結束{PlayerName}的回合，獲得一個額外的回合。\n這個回合中，只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|，|魔爆|和|充能|。\n如果打出時|< 50%|{hp50bs}：該回合開始時，進入|深淵|。"
+      },
+      "authorText": {
+        "zh-Hans": "结束{PlayerName}的回合，获得一个额外的回合。\n这个回合中，只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|，|魔爆|和|充能|。\n如果打出时|< 50%|{hp50ns}：该回合开始时，进入|深渊|。",
+        "zh-Hant": "結束{PlayerName}的回合，獲得一個額外的回合。\n這個回合中，只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|，|魔爆|和|充能|。\n如果打出時|< 50%|{hp50ns}：該回合開始時，進入|深淵|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest29",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Condition|: Reach the boss of this Act.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "|條件|：抵達這一幕的首領敵人。"
+      },
+      "authorText": {
+        "zh-Hant": "|條件|：抵達這一幕的首領敌人。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seClownpiece",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For every |c:2| enemies, a random non-|Exiled Status| card on the battlefield loses |Exile| at the end of each round.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每有 |c:2| 名敌人，每轮结束时战场上随机一张未被放逐的|状态|牌失去|放逐|。",
+        "zh-Hant": "每有 |c:2| 名敵人，每輪結束時戰場上隨機一張未被放逐的|狀態|牌失去|放逐|。"
+      },
+      "authorText": {
+        "zh-Hans": "每有 |c:2| 名敌人，每轮结束时战场上随机一张未被|放逐|的|状态|牌失去|放逐|。",
+        "zh-Hant": "每有 |c:2| 名敵人，每輪結束時戰場上隨機一張未被|放逐|的|狀態|牌失去|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "selinked",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This card will be |Exiled| when the card it's been linked to is |Exiled|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "与此牌连结的牌被|放逐|时，此牌也会被|放逐|。",
+        "zh-Hant": "與此牌連結的牌被|放逐|時，此牌也會被|放逐|。"
+      },
+      "authorText": {
+        "zh-Hans": "与此牌|连结|的牌被|放逐|时，|放逐|此牌。",
+        "zh-Hant": "與此牌|連結|的牌被|放逐|時，|放逐|此牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardalgophobia",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses life, lose {Value1} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}每次失去生命时，失去 {Value1} 点生命值。",
+        "zh-Hant": "{PlayerName}每次失去生命時，失去 {Value1} 點生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}每次失去生命时，失去 {Value1} 点生命值",
+        "zh-Hant": "{PlayerName}每次失去生命時，失去 {Value1} 點生命值"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "semicrocosmos",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "When {SelfName} resolves, enter the |Abyss| {Level} time{Level:plural one='' other='s'}.\nOnly |Skill| cards can be played, gain |n:1| |Temporary Firepower|, |Magical Burst| and |Charge| whenever a card is played.\n{SelfName} is inactive and will only be removed after the turn it resolves.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{SelfName}生效时，进入|深渊|{Level}次。\n只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|、|魔爆|和|充能|。\n还未生效；只有在生效的回合结束时才会移除{SelfName}。",
+        "zh-Hant": "{SelfName}生效時，進入|深淵|{Level}次。\n只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|、|魔爆|和|充能|。\n還未生效；只有在生效的回合結束時才會移除{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "{SelfName}生效时，进入|深渊|{Level}次。\n这个回合中，只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|，|魔爆|和|充能|。\n还未生效；只有在生效的回合结束时才会移除{SelfName}。",
+        "zh-Hant": "{SelfName}生效時，進入|深淵|{Level}次。\n這個回合中，只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|，|魔爆|和|充能|。\n還未生效；只有在生效的回合結束時才會移除{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seBigCrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} takes unblocked damage, {PlayerName} takes attack damage equal to half of that damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}受到未被阻挡的伤害时，{PlayerName}受到等同于其一半的攻击伤害。",
+        "zh-Hant": "當{OwnerName}受到未被阻擋的傷害時，{PlayerName}受到等同於其一半的攻擊傷害。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}受到未被格挡的伤害时，{PlayerName}受到等同于其一半的攻击伤害。",
+        "zh-Hant": "當{OwnerName}受到未被格擋的傷害時，{PlayerName}受到等同於其一半的攻擊傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest28",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Condition|: Reach the boss of this Act.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "|條件|：抵達這一幕的首領敵人。"
+      },
+      "authorText": {
+        "zh-Hant": "|條件|：抵達這一幕的首領敌人。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seabyss",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When entering, leaving the {SelfName} or at the start of turn, gain {Mana}, all cards in hand gain |Pure|, if they already have |Pure|, remove all costs instead.\n{SelfName} loses |n:1| Level at the end of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "进入或退出{SelfName}，或回合开始时，获得{Mana}，|净化|所有手牌；如果它们已经拥有|净化|，则改为移除其所有费用。\n每个回合结束时，{SelfName}失去 |n:1| 层。",
+        "zh-Hant": "進入或退出{SelfName}，或回合開始時，獲得{Mana}，|淨化|所有手牌；如果它們已經擁有|淨化|，則改為移除其所有費用。\n每個回合結束時，{SelfName}失去 |n:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "进入，退出{SelfName}或回合开始时，获得{Mana}，|净化|所有手牌，如果它们已经拥有|净化|，则移除所有费用。\n剩余 {Level} 回合。",
+        "zh-Hant": "進入，退出{SelfName}或回合開始時，獲得{Mana}，|淨化|所有手牌，如果它們已經擁有|淨化|，則移除所有費用。\n剩餘 {Level} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardmarisaskill",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} of {Value2} |Marisa| skill card{Value2:plural one='' other='s'} to add to the hand.\n{Value1:plural one='It' other='They'} |temporarily cost{Value1:plural one='s' other=''}| {Mana} and {Value1:plural one='has' other='have'} |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从 {Value2} 张|魔理沙|技能牌中选择至多 {Value1} 张加入手中，它|暂塑|为{Mana}，具有|放逐|和|虚无|。",
+        "zh-Hant": "從 {Value2} 張|魔理沙|技能牌中選擇至多 {Value1} 張加入手中，它|暫塑|為{Mana}，具有|放逐|和|虛無|。"
+      },
+      "authorText": {
+        "zh-Hans": "从 {Value2} 张|魔理沙|技能牌中选择 {Value1} 张加入手中，它|暂塑|为{Mana}，具有|放逐|和|虚无|。",
+        "zh-Hant": "從 {Value2} 張|魔理沙|技能牌中選擇 {Value1} 張加入手中，它|暫塑|為{Mana}，具有|放逐|和|虛無|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardstake",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} card in the hand, draw pile or discard pile, |Exile| it.\n|Overdraft| and gain |Charge| equal to that card's total cost.\nPut a card with a shared color as that card's color from the |battlefield| into the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中选择 {Value1} 张牌|放逐|。\n|透支|并获得等于该牌总费用的|充能|。\n从|战场|中将一张与该牌颜色相同的牌移入手中。",
+        "zh-Hant": "從手牌、抽牌堆和棄牌堆中選擇 {Value1} 張牌|放逐|。\n|透支|並獲得等於該牌總費用的|充能|。\n從|戰場|中將一張與該牌顏色相同的牌移入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中选择 {Value1} 张牌|放逐|。\n|透支|并获得等于该牌基础费用的|充能|。\n从|战场|中将一张包含该牌包含的颜色的牌移入手中。",
+        "zh-Hant": "從手牌、抽牌堆和棄牌堆中選擇 {Value1} 張牌|放逐|。\n|透支|並獲得等於該牌基礎費用的|充能|。\n從|戰場|中將一張包含該牌包含的顏色的牌移入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "battle",
+        "hacks",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the |Challenger|'s first turn, there is a {0}% chance to play |c:1| random |Ability| card on the battlefield.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|挑战者|的第一回合结束时，有 {0}% 概率打出战场上的 |c:1| 张随机|能力|牌。",
+        "zh-Hant": "|挑戰者|的第一回合結束時，有 {0}% 機率打出戰場上的 |c:1| 張隨機|能力|牌。"
+      },
+      "authorText": {
+        "zh-Hans": "玩家的第一回合结束时，有 {0}% 概率可以打出战场上的 |c:1| 张随机能力牌。",
+        "zh-Hant": "玩家的第一回合結束時，有 {0}% 機率可以打出戰場上的 |c:1| 張隨機能力牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardaccumulate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}, |Overdraft| {Value1}, |Purify| {Value1}, Add {Value1} |Pure Diamond{Value1:plural one='' other='s'}| to the draw pile.\nAt the end of combat, gain {Value2} <sprite=\"Point\" name=\"Gold\">.\nIf |< 25%|{hp25bs}during activation: {SelfName} will not |Overdraft| and |Purify|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}，|透支| {Value1}，|纯化| {Value1}，将 {Value1} 张|纯洁钻石|洗入抽牌堆。\n战斗结束时，获得 {Value2} <sprite=\"Point\" name=\"Gold\">。\n如果生效时|< 25%|{hp25bs}：{SelfName}不会|透支|和|纯化|。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}，|透支| {Value1}，|純化| {Value1}，將 {Value1} 張|純潔鑽石|洗入抽牌堆。\n戰鬥結束時，獲得 {Value2} <sprite=\"Point\" name=\"Gold\">。\n如果生效時|< 25%|{hp25bs}：{SelfName}不會|透支|和|純化|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，获得{Mana}，|透支| {Value1}，|纯化| {Value1}，将 {Value1} 张|纯净钻石|洗入抽牌堆。\n战斗结束时，获得 {Value2} <sprite=\"Point\" name=\"Gold\">。\n如果生效时|< 25%|{hp25ns}：{SelfName}不会|透支|和|纯化|。",
+        "zh-Hant": "{PlayerName}的回合開始時，獲得{Mana}，|透支| {Value1}，|純化| {Value1}，將 {Value1} 張|純淨鑽石|洗入抽牌堆。\n戰鬥結束時，獲得 {Value2} <sprite=\"Point\" name=\"Gold\">。\n如果生效時|< 25%|{hp25ns}：{SelfName}不會|透支|和|純化|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardmountain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Pure Diamond{Value1:plural one='' other='s'}| to the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "将 {Value1} 张|纯洁钻石|洗入抽牌堆。",
+        "zh-Hant": "將 {Value1} 張|純潔鑽石|洗入抽牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "将 {Value1} 张|纯净钻石|洗入抽牌堆。",
+        "zh-Hant": "將 {Value1} 張|純淨鑽石|洗入抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "battle",
+        "rolldiscard",
+        "Text"
+      ],
+      "sourceLocale": "en",
+      "source": "Reroll",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "重掷",
+        "zh-Hant": "重擲"
+      },
+      "authorText": {
+        "zh-Hans": "roll了",
+        "zh-Hant": "roll了"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "lvalonmima",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "ultmimab",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose all life, all enemies lose that much life, if {PlayerName}'s life is {Value1}, all enemies lose life equal to {PlayerName}'s maximum life instead.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去所有生命值，所有敌人失去等量的生命值；如果{PlayerName}的生命值为 {Value1}，则改为所有敌人失去等同于{PlayerName}最大生命值的生命值。",
+        "zh-Hant": "失去所有生命值，所有敵人失去等量的生命值；如果{PlayerName}的生命值為 {Value1}，則改為所有敵人失去等同於{PlayerName}最大生命值的生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "失去所有生命值，所有敌人失去等量的生命值，如果{PlayerName}的生命值为 {Value1}，则改为所有敌人失去等于玩家最大生命值的生命值。",
+        "zh-Hant": "失去所有生命值，所有敵人失去等量的生命值，如果{PlayerName}的生命值為 {Value1}，則改為所有敵人失去等於玩家最大生命值的生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardignition",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Vulnerable| to each enemy.\nGain {Value2} |Charge| and |Magical Burst|.\nDeal damage to each enemy equal to the |Magical Burst| level.\n|Expel|: |Sideload {svalue}|: Choose a card in the hand, gain maximum life equal to its total cost, |Exile| it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人施加 {Value1} 回合|易伤|。\n获得 {Value2} 层|充能|和|魔爆|。\n对所有敌人造成等于|魔爆|层数的伤害。\n|退治|时，|侧载 {svalue}|：选择一张手牌，获得等于其总费用的最大生命值，|放逐|它。",
+        "zh-Hant": "對所有敵人施加 {Value1} 回合|易傷|。\n獲得 {Value2} 層|充能|和|魔爆|。\n對所有敵人造成等於|魔爆|層數的傷害。\n|退治|時，|側載 {svalue}|：選擇一張手牌，獲得等於其總費用的最大生命值，|放逐|它。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人施加 {Value1} 层|易伤|.\n获得 {Value2} 层|充能|和|魔爆|。\n对所有敌人造成等于|魔爆|层数的伤害。\n|退治|时，|侧载 {svalue}|：选择一张手牌，获得等于其总费用的最大生命值，|放逐|它。",
+        "zh-Hant": "對所有敵人施加 {Value1} 層|易傷|.\n獲得 {Value2} 層|充能|和|魔爆|。\n對所有敵人造成等於|魔爆|層數的傷害。\n|退治|時，|側載 {svalue}|：選擇一張手牌，獲得等於其總費用的最大生命值，|放逐|它。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardbigbang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nWhen {PlayerName} enters |Transcendence| or the |Abyss|, place {SelfName} from the discard pile to the draw pile.\n|Expel|: |Overdraft| {Value2}.\nIf |< 50%|{hp50bs}during play: After attacking, perform a |Follow-Up Attack|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n{PlayerName}进入|超然物外|或|深渊|时，将{SelfName}从弃牌堆洗入抽牌堆。\n|退治|时，|透支| {Value2}。\n如果打出时|< 50%|{hp50bs}：攻击后进行一次|追加攻击|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n{PlayerName}進入|超然物外|或|深淵|時，將{SelfName}從棄牌堆洗入抽牌堆。\n|退治|時，|透支| {Value2}。\n如果打出時|< 50%|{hp50bs}：攻擊後進行一次|追加攻擊|。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n{PlayerName}进入|超然物外|或|深渊|时，将{SelfName}从弃牌堆洗入抽牌堆。\n|退治|时，|透支| {Value2}。\n如果打出时|< 50%|{hp50ns}：攻击后进行一次|追加攻击|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n{PlayerName}進入|超然物外|或|深淵|時，將{SelfName}從棄牌堆洗入抽牌堆。\n|退治|時，|透支| {Value2}。\n如果打出時|< 50%|{hp50ns}：攻擊後進行一次|追加攻擊|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "carddpillar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nApply |Cold| to each enemy.\nGain {Value1} |Time Pulse|.\nAdd {Value2} |Pure Diamond{Value2:plural one='' other='s'}| to the draw pile.\n|Expel|: Repeat these effects.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n对所有敌人施加|寒冷|。\n获得 {Value1} 层|时域冲击|。\n将 {Value2} 张|纯洁钻石|洗入抽牌堆。\n|退治|时，再次生效。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n對所有敵人施加|寒冷|。\n獲得 {Value1} 層|時域衝擊|。\n將 {Value2} 張|純潔鑽石|洗入抽牌堆。\n|退治|時，再次生效。"
+      },
+      "authorText": {
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n对所有敌人施加|寒冷|。\n获得 {Value1} 层|时域冲击|。\n将 {Value2} 张|纯净钻石|洗入抽牌堆。\n|退治|时，再次生效。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n對所有敵人施加|寒冷|。\n獲得 {Value1} 層|時域衝擊|。\n將 {Value2} 張|純淨鑽石|洗入抽牌堆。\n|退治|時，再次生效。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardreckfly",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "A random unit on the battlefield loses {Value1} life.\nRepeat this effect until a unit reaches |n:0| life by this effect, then a unit reaches |n:0| life by this effect again.\nRemove {SelfName} from combat.\nIf |< 25%|{hp25bs}during each effect's resolution: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战场中的一个随机单位失去 {Value1} 点生命值。\n重复这效果直到有一个单位达到 |n:0| 点生命值，然后再有单位因此达到 |n:0| 点生命值。\n将{SelfName}移出战斗。\n每段效果处理时如果|< 25%|{hp25bs}：获得{Mana}。",
+        "zh-Hant": "戰場中的一個隨機單位失去 {Value1} 點生命值。\n重複這效果直到有一個單位達到 |n:0| 點生命值，然後再有單位因此達到 |n:0| 點生命值。\n將{SelfName}移出戰鬥。\n每段效果處理時如果|< 25%|{hp25bs}：獲得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "战场中的一个随机单位失去 {Value1} 点生命值。\n重复这效果直到有一个单位达到 |n:0| 点生命值，然后再有单位因此达到 |n:0| 点生命值。\n将{SelfName}移出战斗。\n每段效果处理时如果|< 25%|{hp25ns}：获得{Mana}。",
+        "zh-Hant": "戰場中的一個隨機單位失去 {Value1} 點生命值。\n重複這效果直到有一個單位達到 |n:0| 點生命值，然後再有單位因此達到 |n:0| 點生命值。\n將{SelfName}移出戰鬥。\n每段效果處理時如果|< 25%|{hp25ns}：獲得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest6",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Challenge|: The next combat with |Summon| enemies will have them gain |Haunted|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|挑战|：下一场出现|召唤|敌人的战斗中，这些敌人将获得|活死人|。",
+        "zh-Hant": "|挑戰|：下一場出現|召喚|敵人的戰鬥中，這些敵人將獲得|活死人|。"
+      },
+      "authorText": {
+        "zh-Hans": "|挑战|：下一场出现了|召唤|敌人的战斗内，|召唤|敌人将获得|活死人|。",
+        "zh-Hant": "|挑戰|：下一場出現了|召喚|敵人的戰鬥內，|召喚|敵人將獲得|活死人|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sesbKoishi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, shuffle a random |Exiled| non-|Status| non-|Misfortune| card from |Exile| into the draw pile, |Exile| another non-|Status| non-|Misfortune| card on the battlefield.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}的回合开始时，将一张被|放逐|的非|状态|非|厄运|牌从|放逐|区洗入抽牌堆，|放逐|战场上的另一张非|状态|非|厄运|牌。",
+        "zh-Hant": "{OwnerName}的回合開始時，將一張被|放逐|的非|狀態|非|厄運|牌從|放逐|區洗入抽牌堆，|放逐|戰場上的另一張非|狀態|非|厄運|牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}的回合开始时，将一张被|放逐|的非|状态|非|厄运|牌洗入抽牌堆，|放逐|战场上的另一张非|状态|非|厄运|牌。",
+        "zh-Hant": "{OwnerName}的回合開始時，將一張被|放逐|的非|狀態|非|厄運|牌洗入抽牌堆，|放逐|戰場上的另一張非|狀態|非|厄運|牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "setranscendence",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} takes damage or loses life, draw |n:1| card and gain {Mana}.\n{SelfName} loses |n:1| Level at the end of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}受到伤害或失去生命时，抽 |n:1| 张牌并获得{Mana}。\n每个回合结束时，{SelfName}失去 |n:1| 层。",
+        "zh-Hant": "當{OwnerName}受到傷害或失去生命時，抽 |n:1| 張牌並獲得{Mana}。\n每個回合結束時，{SelfName}失去 |n:1| 層。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}受到伤害或失去生命时，抽 |n:1| 张牌并获得{Mana}。\n剩余 {Level} 回合。",
+        "zh-Hant": "當{OwnerName}受到傷害或失去生命時，抽 |n:1| 張牌並獲得{Mana}。\n剩餘 {Level} 回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "refund",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "Refund all purchased upgrades in the Roguelite Shop.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "退款所有在 Roguelite 商店中购买过的升级。",
+        "zh-Hant": "退還所有在 Roguelite 商店中購買過的升級。"
+      },
+      "authorText": {
+        "zh-Hans": "退款所有在 |Roguelite 商店| 中购买过的升级。",
+        "zh-Hant": "退款所有在 |Roguelite 商店| 中購買過的升級。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "init",
+        "exhibit",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "Begin the game by gaining {0} random non-|Mythic| non-|Shining| exhibit that isn't obtained in the last game.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "游戏开始时可获得随机 {0} 个上一局未拥有的非|秘宝|非|光耀|展品。",
+        "zh-Hant": "遊戲開始時可獲得隨機 {0} 個上一局未擁有的非|祕寶|非|光耀|展品。"
+      },
+      "authorText": {
+        "zh-Hans": "游戏开始时可获得随机 {0} 个上一局未拥有的非|光耀|非|秘宝|展品。",
+        "zh-Hant": "遊戲開始時可獲得隨機 {0} 個上一局未擁有的非|光耀|非|祕寶|展品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest16",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|p:Permanent Reward|: At the end of {PlayerName}'s first turn, if cards weren't drawn outside the draw step and at least an |Ability| card is in the draw pile, play all |Ability| cards in the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|p:永久奖励|：{PlayerName}的第一回合结束时，如果没有在抽牌阶段外抽牌，且抽牌堆内至少有一张|能力|牌，则打出抽牌堆内所有的|能力|牌。",
+        "zh-Hant": "|p:永久獎勵|：{PlayerName}的第一回合結束時，如果沒有在抽牌階段外抽牌，且抽牌堆內至少有一張|能力|牌，則打出抽牌堆內所有的|能力|牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|p:永久奖励|：第一回合结束时，如果没有在抽牌阶段外抽牌，且抽牌堆内至少有 |n:1| 张|能力|牌，则打出所有抽牌堆内的|能力|牌。",
+        "zh-Hant": "|p:永久獎勵|：{PlayerName}的第一回合結束時，如果沒有在抽牌階段外抽牌，且抽牌堆內至少有 |n:1| 張|能力|牌，則打出所有抽牌堆內的|能力|牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "battle",
+        "heal",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, gain {0} life.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗结束时，恢复 {0} 点生命。",
+        "zh-Hant": "戰鬥結束時，恢復 {0} 點生命。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗结束时，获得 {0} 点生命值。",
+        "zh-Hant": "戰鬥結束時，獲得 {0} 點生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seSuwako",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, |c:4| random cards on the battlefield are |Jinxed|.\nFor every {limit} card{limit:plural one=' is' other='s are'} drawn outside the draw step, a random card in the hand is |Jinxed| and made useless.\n(Draw {Count} more)",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始时，战场上 |c:4| 张随机的牌被|作祟|，变为无用之物。\n每在抽牌阶段外抽 {limit} 张牌，一张随机的手牌被|作祟|，变为无用之物。\n（还需抽 {Count} 张）",
+        "zh-Hant": "戰鬥開始時，戰場上 |c:4| 張隨機的牌被|作祟|，變為無用之物。\n每在抽牌階段外抽 {limit} 張牌，一張隨機的手牌被|作祟|，變為無用之物。\n（還需抽 {Count} 張）"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始时，战场上 |c:4| 张随机的牌被作祟，变为无用之物。\n每在抽牌阶段外抽 {limit} 张牌，一张随机的手牌被作祟，变为无用之物。",
+        "zh-Hant": "戰鬥開始時，戰場上 |c:4| 張隨機的牌被作祟，變為無用之物。\n每在抽牌階段外抽 {limit} 張牌，一張隨機的手牌被作祟，變為無用之物。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "LiteShopButton",
+        "Desc",
+        "Normalize"
+      ],
+      "sourceLocale": "en",
+      "source": " |p:(Swapping currently cancelled by Difficulty's Normalize)|",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": " |p:（行动阶段的跳过已被难度调整的正常化取消）|",
+        "zh-Hant": " |p:（行動階段的跳過已被難度調整的正常化取消）|"
+      },
+      "authorText": {
+        "zh-Hans": "|p:（行动阶段的跳过已被难度调整的正常化取消）|",
+        "zh-Hant": "|p:（行動階段的跳過已被難度調整的正常化取消）|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "carddawntime",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "End {PlayerName}'s turn, then take an extra turn.\n{PlayerName} cannot cause any life loss, cards cost {Mana}, cannot gain mana or draw cards that turn.\nAt the start of that turn, remove all cards in hand from combat, add {Value1} random {PlayerName} cards to the hand, they have |Exile| and |Ethereal|.\nIf |< 10%|{hp10bs}during play: Remove all restrictions during that turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "结束{PlayerName}的回合，获得一个额外的回合。\n这个回合中，{PlayerName}不能使任何单位失去生命，卡牌的费用为{Mana}，不能抽牌或获得法力。\n这个回合开始时，将所有手牌移出战斗，将随机 {Value1} 张{PlayerName}牌加入手中，这些牌具有|放逐|和|虚无|。\n如果打出时|< 10%|{hp10bs}：移除该回合的所有限制。",
+        "zh-Hant": "結束{PlayerName}的回合，獲得一個額外的回合。\n這個回合中，{PlayerName}不能使任何單位失去生命，卡牌的費用為{Mana}，不能抽牌或獲得法力。\n這個回合開始時，將所有手牌移出戰鬥，將隨機 {Value1} 張{PlayerName}牌加入手中，這些牌具有|放逐|和|虛無|。\n如果打出時|< 10%|{hp10bs}：移除該回合的所有限制。"
+      },
+      "authorText": {
+        "zh-Hans": "结束{PlayerName}的回合，获得一个额外的回合。\n这个回合中，{PlayerName}不能使任何单位失去生命，卡牌的费用为{Mana}，不能抽牌或获得法力。\n这个回合开始时，将所有手牌移出战斗，将随机 {Value1} 张{PlayerName}牌加入手中，这些牌具有|放逐|和|虚无|。\n如果打出时|< 10%|{hp10ns}：移除该回合的所有限制。",
+        "zh-Hant": "結束{PlayerName}的回合，獲得一個額外的回合。\n這個回合中，{PlayerName}不能使任何單位失去生命，卡牌的費用為{Mana}，不能抽牌或獲得法力。\n這個回合開始時，將所有手牌移出戰鬥，將隨機 {Value1} 張{PlayerName}牌加入手中，這些牌具有|放逐|和|虛無|。\n如果打出時|< 10%|{hp10ns}：移除該回合的所有限制。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest25",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|p:Permanent Reward|: The |n:first| |Ability| card played each combat is played again.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|p:永久奖励|：每场战斗中，打出的第 |n:1| 张|能力|牌将再次被打出。",
+        "zh-Hant": "|p:永久獎勵|：每場戰鬥中，打出的第 |n:1| 張|能力|牌將再次被打出。"
+      },
+      "authorText": {
+        "zh-Hans": "|p:永久奖励|：每张战斗中，打出的第 |n:1| 张能力将再次被打出。",
+        "zh-Hant": "|p:永久獎勵|：每場戰鬥中，打出的第 |n:1| 張能力將再次被打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardstone3",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be randomly generated if the |Nighttime Fatigue| request is inactive.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "如果难题|长夜的疲惫|没被启用，{SelfName}不会在备选池内。",
+        "zh-Hant": "如果難題|長夜的疲憊|沒被啟用，{SelfName}不會在備選池內。"
+      },
+      "authorText": {
+        "zh-Hans": "如果难题|长夜的疲累|没被启用，{SelfName}不会在备选池内。",
+        "zh-Hant": "如果難題|長夜的疲累|沒被啟用，{SelfName}不會在備選池內。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seindomitable",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Negate and record all the life loss and damage {PlayerName} would take during this round.\nAt the start of the next round, lose {Count} life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "无效化并记录这轮内{PlayerName}所有失去的生命值和受到的伤害。\n下轮开始时，失去 {Count} 点生命值。",
+        "zh-Hant": "無效化並記錄這輪內{PlayerName}所有失去的生命值和受到的傷害。\n下輪開始時，失去 {Count} 點生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "无效化并记录这轮内{PlayerName}所有失去的生命值和受到的伤害。\n下轮开始时，失去记录总和的生命值。",
+        "zh-Hant": "無效化並記錄這輪內{PlayerName}所有失去的生命值和受到的傷害。\n下輪開始時，失去記錄總和的生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seistone",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This is an |Incident Stone| card. |Incident Stones| cannot be upgraded.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "这是一张|异变石|牌。|异变石|不能被升级。",
+        "zh-Hant": "這是一張|異變石|牌。|異變石|不能被升級。"
+      },
+      "authorText": {
+        "zh-Hans": "这是一张|异变石|牌。|异变石|不能被|升级|。",
+        "zh-Hant": "這是一張|異變石|牌。|異變石|不能被|升級|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "semicrocosmos",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Only |Skill| cards can be played, gain |n:1| |Temporary Firepower|, |Magical Burst| and |Charge| whenever a card is played.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|、|魔爆|和|充能|。",
+        "zh-Hant": "只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|、|魔爆|和|充能|。"
+      },
+      "authorText": {
+        "zh-Hans": "这个回合中，只能打出|技能|牌，每打出一张牌，获得 |n:1| 点|暂得火力|，|魔爆|和|充能|。",
+        "zh-Hant": "這個回合中，只能打出|技能|牌，每打出一張牌，獲得 |n:1| 點|暫得火力|，|魔爆|和|充能|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardsmashpass",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Deal {Damage} damage and gain {Mana}, or perform {Value1} |Follow-Up Attacks|.\nIf |< 25%|{hp25ns}: Perform both |Choose| effects consecutively instead.\n|Expel|: Repeat both |Choose| effects consecutively, gain {Value2} maximum life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|抉择|：造成 {Damage} 点伤害并获得{Mana}；或进行 {Value1} 次|追加攻击|。\n如果|< 25%|{hp25ns}：改为依次生效|抉择|的两个选项。\n|退治|时，依次生效|抉择|的两个选项，获得 {Value2} 点最大生命值。",
+        "zh-Hant": "|抉擇|：造成 {Damage} 點傷害並獲得{Mana}；或進行 {Value1} 次|追加攻擊|。\n如果|< 25%|{hp25ns}：改為依次生效|抉擇|的兩個選項。\n|退治|時，依次生效|抉擇|的兩個選項，獲得 {Value2} 點最大生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "|抉择|：造成 {Damage} 点伤害并获得{Mana}；或进行 {Value1} 次|追加攻击|。\n如果|< 25%|{hp25ns}：|抉择|改为依次生效|抉择|选项。\n|退治|时，依次生效|抉择|的选项，获得 {Value2} 点最大生命值。",
+        "zh-Hant": "|抉擇|：造成 {Damage} 點傷害並獲得{Mana}；或進行 {Value1} 次|追加攻擊|。\n如果|< 25%|{hp25ns}：|抉擇|改為依次生效|抉擇|選項。\n|退治|時，依次生效|抉擇|的選項，獲得 {Value2} 點最大生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seFox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, if {OwnerName} has not taken unblocked damage this round, gain |c:1| |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}的回合结束时，如果这轮内{OwnerName}没受到未被阻挡的伤害，获得 |c:1| 点|火力|。",
+        "zh-Hant": "{OwnerName}的回合結束時，如果這輪內{OwnerName}沒受到未被阻擋的傷害，獲得 |c:1| 點|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}的回合结束时，如果这轮内{OwnerName}没受到未被格挡的伤害，获得 |c:1| 点|火力|。",
+        "zh-Hant": "{OwnerName}的回合結束時，如果這輪內{OwnerName}沒受到未被格擋的傷害，獲得 |c:1| 點|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "discount",
+        "upgrade",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "Takane's card upgrade serivce costs {0} less <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "高岭商店的升级卡牌服务费用减少 {0} 点<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "高嶺商店的升級卡牌服務費用減少 {0} 點<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "山城商店的升级卡牌服务费用减少 {0} 点<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "山城商店的升級卡牌服務費用減少 {0} 點<sprite=\"Point\" name=\"Gold\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seTenshi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} takes half as much damage while her intention is an attack |Spell Card|.\n When {OwnerName} takes more than |c:52| damage at once, gain |c:1| |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}的意图为攻击|符卡|时，她受到的伤害降低一半。\n 当{OwnerName}单次受到的伤害高于 |c:52|，获得 |c:1| 点|火力|。",
+        "zh-Hant": "當{OwnerName}的意圖為攻擊|符卡|時，她受到的傷害降低一半。\n 當{OwnerName}單次受到的傷害高於 |c:52|，獲得 |c:1| 點|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}的意图为攻击|符卡|时，她受到的伤害降低一半。\n当{OwnerName}单次受到的伤害高于 |c:52|，获得 |c:1| 点|火力|。",
+        "zh-Hant": "當{OwnerName}的意圖為攻擊|符卡|時，她受到的傷害降低一半。\n當{OwnerName}單次受到的傷害高於 |c:52|，獲得 |c:1| 點|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest18",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Condition|: |Upgrade| {Value1} card{Value1:plural one='' other='s'} in the library.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|条件|：|升级|牌库中的 {Value1} 张牌。",
+        "zh-Hant": "|條件|：|升級|牌庫中的 {Value1} 張牌。"
+      },
+      "authorText": {
+        "zh-Hans": "|条件|：|升级|牌库中的牌 {Value1} 次。",
+        "zh-Hant": "|條件|：|升級|牌庫中的牌 {Value1} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardtwilightspark",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|Sideload Burst|: Exile all cards in hand, lose all mana. For each {Mana} lost, increase the damage by {Value2}%, if the base damage times the mana multiplier and the |Burst| damage multiplier{showtextfs2} exceeds the enemy's life, defeat the enemy.\nIf |< 10%|{hp10ns}: Choosing to |Sideload Burst| will not exit |Burst|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|侧载 爆发|：放逐所有手牌，失去所有法力。每失去{Mana}，将伤害提升 {Value2}%，如果基础伤害乘法力的倍数和|爆发|的伤害倍数{showtextfs2}超过敌人的生命值，击败敌人。\n如果|< 10%|{hp10ns}：选择|侧载 爆发|时不会离开|爆发|。",
+        "zh-Hant": "|側載 爆發|：放逐所有手牌，失去所有法力。每失去{Mana}，將傷害提升 {Value2}%，如果基礎傷害乘法力的倍數和|爆發|的傷害倍數{showtextfs2}超過敵人的生命值，擊敗敵人。\n如果|< 10%|{hp10ns}：選擇|側載 爆發|時不會離開|爆發|。"
+      },
+      "authorText": {
+        "zh-Hans": "|侧载 爆发|：放逐所有手牌，失去所有法力。每失去{Mana}，将伤害提升 {Value2}%，如果基础伤害乘法力的倍数和|爆发|的伤害倍数{showtext2}超过敌人的生命值，击败敌人。\n如果|< 10%|{hp10ns}：选择|侧载 爆发|时不会离开|爆发|。",
+        "zh-Hant": "|側載 爆發|：放逐所有手牌，失去所有法力。每失去{Mana}，將傷害提升 {Value2}%，如果基礎傷害乘法力的倍數和|爆發|的傷害倍數{showtext2}超過敵人的生命值，擊敗敵人。\n如果|< 10%|{hp10ns}：選擇|側載 爆發|時不會離開|爆發|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardstake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} card in the hand, |Exile| it.\n|Overdraft| and gain |Charge| equal to that card's total cost.\nPut a card with a shared color as that card's color from the |battlefield| into the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从手牌选择 {Value1} 张牌|放逐|。\n|透支|并获得等于该牌总费用的|充能|。\n从|战场|中将一张与该牌颜色相同的牌移入手中。",
+        "zh-Hant": "從手牌選擇 {Value1} 張牌|放逐|。\n|透支|並獲得等於該牌總費用的|充能|。\n從|戰場|中將一張與該牌顏色相同的牌移入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "从手牌选择 {Value1} 张牌|放逐|。\n|透支|并获得等于该牌基础费用的|充能|。\n从|战场|中将一张包含该牌包含的颜色的牌移入手中。",
+        "zh-Hant": "從手牌選擇 {Value1} 張牌|放逐|。\n|透支|並獲得等於該牌基礎費用的|充能|。\n從|戰場|中將一張包含該牌包含的顏色的牌移入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest26",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|p:Permanent Reward|: In each combat, {PlayerName} takes no unblocked damage until {PlayerName}'s turn starts while their last turn has ended with a card in hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|p:永久奖励|：每场战斗中，如果{PlayerName}上回合结束时手中仍有牌，则直到{PlayerName}的回合开始前，不会受到未被阻挡的伤害。",
+        "zh-Hant": "|p:永久獎勵|：每場戰鬥中，如果{PlayerName}上回合結束時手中仍有牌，則直到{PlayerName}的回合開始前，不會受到未被阻擋的傷害。"
+      },
+      "authorText": {
+        "zh-Hans": "|p:永久奖励|：每场战斗中，{PlayerName}不会受到未被阻挡的伤害，直到{PlayerName}的回合开始，而上回合结束时持有手牌。",
+        "zh-Hant": "|p:永久獎勵|：每場戰鬥中，{PlayerName}不會受到未被阻擋的傷害，直到{PlayerName}的回合開始，而上回合結束時持有手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "difficulty",
+        "reverse",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "|Challenge Mode| will not skip the first Player Phase anymore, but <sprite=\"Point\" name=\"Point\"> cannot be saved if the |Challenger| loses, and only |c:50|% of the <sprite=\"Point\" name=\"Point\"> will be saved.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|挑战者模式|不会再跳过玩家的首次行动，不过|挑战者|失败时无法储存<sprite=\"Point\" name=\"Point\">，且获胜时只会储存 |c:50|% 的<sprite=\"Point\" name=\"Point\">。",
+        "zh-Hant": "|挑戰者模式|不會再跳過玩家的首次行動，不過|挑戰者|失敗時無法儲存<sprite=\"Point\" name=\"Point\">，且獲勝時只會儲存 |c:50|% 的<sprite=\"Point\" name=\"Point\">。"
+      },
+      "authorText": {
+        "zh-Hans": "|挑战者模式|不会再跳过玩家的首次行动，不过游戏胜利时只会储存 |c:50|% 的<sprite=\"Point\" name=\"Point\">，且游戏失败时不会储存<sprite=\"Point\" name=\"Point\">。",
+        "zh-Hant": "|挑戰者模式|不會再跳過玩家的首次行動，不過遊戲勝利時只會儲存 |c:50|% 的<sprite=\"Point\" name=\"Point\">，且遊戲失敗時不會儲存<sprite=\"Point\" name=\"Point\">。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "ChallengerModeToggleFront"
+      ],
+      "sourceLocale": "en",
+      "source": "|Challenger Mode| is currently... ",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|挑战者模式|目前⋯⋯ ",
+        "zh-Hant": "|挑戰者模式|目前⋯⋯ "
+      },
+      "authorText": {
+        "zh-Hans": "|挑战者模式|目前⋯⋯",
+        "zh-Hant": "|挑戰者模式|目前⋯⋯"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "alter",
+        "wings",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "The |Challenger| may ignore paths when choosing the next level.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择下一关时，|挑战者|可以无视路线。",
+        "zh-Hant": "選擇下一關時，|挑戰者|可以無視路線。"
+      },
+      "authorText": {
+        "zh-Hans": "选择下一关时可以无视路线。",
+        "zh-Hant": "選擇下一關時可以無視路線。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "ChallengerModeToggleBack"
+      ],
+      "sourceLocale": "en",
+      "source": " Click the button below to toggle, or you could |shift-click| the main menu shop button to toggle as well!",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": " 点击下方按钮以更改模式，或|按住 Shift 键点击|主页面的商店按钮也能更改模式！",
+        "zh-Hant": " 點擊下方按鈕以更改模式，或|按住 Shift 鍵點擊|主頁面的商店按鈕也能更改模式！"
+      },
+      "authorText": {
+        "zh-Hans": "点击下方按钮以更改模式，或|按住 Shift 键点击|主页面的商店按钮也能更改模式！",
+        "zh-Hant": "點擊下方按鈕以更改模式，或|按住 Shift 鍵點擊|主頁面的商店按鈕也能更改模式！"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardcdarkness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Purify| all mana.\nDeal {Damage} damage to each enemy.\nFor {Value1} round, single target attacks will target random units on the battlefield.\nRemove {SelfName} from combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|纯化|所有法力。\n对所有敌人造成 {Damage} 点伤害。\n在 {Value1} 轮内，单体攻击将会指定战场中的随机单位。\n将 {SelfName} 移出战斗。",
+        "zh-Hant": "|純化|所有法力。\n對所有敵人造成 {Damage} 點傷害。\n在 {Value1} 輪內，單體攻擊將會指定戰場中的隨機單位。\n將 {SelfName} 移出戰鬥。"
+      },
+      "authorText": {
+        "zh-Hans": "|纯化|所有法力。\n对所有敌人造成 {Damage} 点伤害。\n在一轮内，单体攻击将会指定战场中的随机单位。\n将 {SelfName} 移出战斗。",
+        "zh-Hant": "|純化|所有法力。\n對所有敵人造成 {Damage} 點傷害。\n在一輪內，單體攻擊將會指定戰場中的隨機單位。\n將 {SelfName} 移出戰鬥。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest19",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Condition|: |Purchase| {Value1} item{Value1:plural one='' other='s'} from Takane's shop.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|条件|：在商店|购买| {Value1} 件商品。",
+        "zh-Hant": "|條件|：在商店|購買| {Value1} 件商品。"
+      },
+      "authorText": {
+        "zh-Hans": "|条件|：在商店购买商品 {Value1} 次。",
+        "zh-Hant": "|條件|：在商店購買商品 {Value1} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "discount",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "|Discounts| reduce the cost of various shop items and actions, increasing the yield of each <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|折扣|能减少商店中各种商品和服务的费用，提高<sprite=\"Point\" name=\"Gold\">的使用效率。",
+        "zh-Hant": "|折扣|能減少商店中各種商品和服務的費用，提高<sprite=\"Point\" name=\"Gold\">的使用效率。"
+      },
+      "authorText": {
+        "zh-Hans": "|折扣|能减少商店中各种商品和服务的费用，提高<sprite=\"Point\" name=\"Point\">的使用效率。",
+        "zh-Hant": "|折扣|能減少商店中各種商品和服務的費用，提高<sprite=\"Point\" name=\"Point\">的使用效率。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardspeedupshot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of turn|: Both deal {Damage} damage and apply {Value1} |Poison| to a random enemy {Value2} time{Value2:plural one='' other='s'}. Discard {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|回合结束时|：对随机敌人造成 {Damage} 点伤害并施加 {Value1} 层|中毒|，各 {Value2} 次。丢弃{SelfName}。",
+        "zh-Hant": "|回合結束時|：對隨機敵人造成 {Damage} 點傷害並施加 {Value1} 層|中毒|，各 {Value2} 次。丟棄{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "|回合结束时|：对随机敌人造成 {Damage} 点伤害并施加 {Value1} 点|中毒|各 {Value2} 次。丢弃{SelfName}。",
+        "zh-Hant": "|回合結束時|：對隨機敵人造成 {Damage} 點傷害並施加 {Value1} 點|中毒|各 {Value2} 次。丟棄{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "battle",
+        "graze",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat and the Challenger's first turn, gain {0} |Graze|.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗开始和挑战者的第一回合开始时，获得 {0} 层|闪避|。",
+        "zh-Hant": "戰鬥開始和挑戰者的第一回合開始時，獲得 {0} 層|閃避|。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗开始和挑战者的第一回合开始时，获得 {0} 层闪避。",
+        "zh-Hant": "戰鬥開始和挑戰者的第一回合開始時，獲得 {0} 層閃避。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "carddragonslay",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {self} life.\nThe target loses {damage} life, if the life loss exceeds the target's life, defeat the target instead.\nChoose {Value2} card{Value2:plural one='' other='s'} from hand to |Exile|, double {SelfName}'s life loss effects.\nReturn {SelfName} to the hand, it loses |Used|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {self} 点生命值。\n目标失去 {damage} 点生命值，如果失去的生命值超过目标的生命值，则改为击败目标。\n选择 {Value2} 张手牌|放逐|，{SelfName}的失去生命值效果加倍。\n将{SelfName}的|已打出|移除并移回手中。",
+        "zh-Hant": "失去 {self} 點生命值。\n目標失去 {damage} 點生命值，如果失去的生命值超過目標的生命值，則改為擊敗目標。\n選擇 {Value2} 張手牌|放逐|，{SelfName}的失去生命值效果加倍。\n將{SelfName}的|已打出|移除並移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {self} 点生命值。\n目标失去 {damage} 点生命值，如果失去的生命值超过目标的生命值，则变为击败目标。\n选择 {Value2} 张手牌|放逐|，加倍{SelfName}的失去生命值效果。\n将{SelfName}的|已打出|移除并移回手中。",
+        "zh-Hant": "失去 {self} 點生命值。\n目標失去 {damage} 點生命值，如果失去的生命值超過目標的生命值，則變為擊敗目標。\n選擇 {Value2} 張手牌|放逐|，加倍{SelfName}的失去生命值效果。\n將{SelfName}的|已打出|移除並移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seMaoyu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} gains |Fluffy| equal to unblocked damage taken after taking unblocked attack damage while having no |Fluffy|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}没有|毛茸茸|时，受到未被阻挡的攻击伤害后，获得与所受伤害等量的|毛茸茸|。",
+        "zh-Hant": "{OwnerName}沒有|毛茸茸|時，受到未被阻擋的攻擊傷害後，獲得與所受傷害等量的|毛茸茸|。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}在没|毛茸茸|时被攻击后获得受到伤害等量的|毛茸茸|。",
+        "zh-Hant": "{OwnerName}在沒|毛茸茸|時被攻擊後獲得受到傷害等量的|毛茸茸|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seistone",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This is an |Incident Stone| card. |Incident Stones| cannot be upgraded.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "这是一张|异变石|牌。|异变石|不能被升级。",
+        "zh-Hant": "這是一張|異變石|牌。|異變石|不能被升級。"
+      },
+      "authorText": {
+        "zh-Hans": "这是一张|异变石|牌。|异变石|不能被|升级|。",
+        "zh-Hant": "這是一張|異變石|牌。|異變石|不能被|升級|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seSunny",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an enemy is defeated, {OwnerName} gains |c:1| |Firepower|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当一名敌人被击败时，{OwnerName}获得 |c:1| 点|火力|。",
+        "zh-Hant": "當一名敵人被擊敗時，{OwnerName}獲得 |c:1| 點|火力|。"
+      },
+      "authorText": {
+        "zh-Hans": "当一名敌人被击败时，获得 |c:1| 点|火力|。",
+        "zh-Hant": "當一名敵人被擊敗時，獲得 |c:1| 點|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seSickGirl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} deals unblocked damage, apply |c:2| |Weak| to {PlayerName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{OwnerName}造成未被阻挡的伤害时，对{PlayerName}施加 |c:2| 回合|虚弱|。",
+        "zh-Hant": "當{OwnerName}造成未被阻擋的傷害時，對{PlayerName}施加 |c:2| 回合|虛弱|。"
+      },
+      "authorText": {
+        "zh-Hans": "当{OwnerName}造成未被格挡的伤害时，对{PlayerName}施加 |c:2| 回合|虚弱|。",
+        "zh-Hant": "當{OwnerName}造成未被格擋的傷害時，對{PlayerName}施加 |c:2| 回合|虛弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardquest30",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Condition|: Reach the boss of this Act.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "|條件|：抵達這一幕的首領敵人。"
+      },
+      "authorText": {
+        "zh-Hant": "|條件|：抵達這一幕的首領敌人。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "RogueliteShop",
+      "assembly": "lvalonmima",
+      "resources": [
+        "RogueliteShopEn.yaml",
+        "RogueliteShopZhHans.yaml",
+        "RogueliteShopZhHant.yaml"
+      ],
+      "path": [
+        "Shop",
+        "feature",
+        "gapple",
+        "Desc"
+      ],
+      "sourceLocale": "en",
+      "source": "For every {0} life restored while drinking tea at Gaps, gain |c:1| maximum life.",
+      "sourceResource": "RogueliteShopEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在隙间小屋饮茶时，每恢复 {0} 点生命值，获得 |c:1| 点最大生命值。",
+        "zh-Hant": "在隙間小屋飲茶時，每恢復 {0} 點生命值，獲得 |c:1| 點最大生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "在|饮茶|时每回复 {0} 点生命值，获得 |c:1| 点最大生命值。",
+        "zh-Hant": "在|飲茶|時每回復 {0} 點生命值，獲得 |c:1| 點最大生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "sehaunted",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The next time {OwnerName} would be defeated by taking damage, heal to half of maximium life instead, then remove {SelfName}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}下次将因受到伤害而被击败时，改为恢复至最大生命值的一半，然后移除{SelfName}。",
+        "zh-Hant": "{OwnerName}下次將因受到傷害而被擊敗時，改為恢復至最大生命值的一半，然後移除{SelfName}。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}被伤害杀死时，免除死亡并恢复至最大生命值的一半，然后移除{SelfName}。",
+        "zh-Hant": "{OwnerName}被傷害殺死時，免除死亡並恢復至最大生命值的一半，然後移除{SelfName}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "lvalonmima",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "cardabyssdweller",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Expel|: Lose {Value1} life, until end of turn, cards will be moved and hand to the discard pile after being |Exiled|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|退治|时，失去 {Value1} 点生命值，直到回合结束，卡牌被|放逐|后会被移到弃牌堆。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n|退治|時，失去 {Value1} 點生命值，直到回合結束，卡牌被|放逐|後會被移到棄牌堆。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n|退治|时，失去 {Value1} 点生命值，在一回合内，卡牌被放逐后会被移到弃牌堆。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n|退治|時，失去 {Value1} 點生命值，在一回合內，卡牌被放逐後會被移到棄牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seMegumu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Shining Tripod (Ascended)",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "闪光三脚架（升华）",
+        "zh-Hant": "閃光三腳架（昇華）"
+      },
+      "authorText": {
+        "zh-Hans": "闪光三脚架（升华)",
+        "zh-Hant": "閃光三腳架（昇華)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seJunko",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} has |c:3| or more |Overflowing Blemishes|, |Purify| |c:1| at the start of {PlayerName}'s turn.\nWhen {PlayerName} reaches |c:5| |Overflowing Blemishes|, |Purify| a mana in the mana base.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "当{PlayerName}拥有 |c:3| 层或更多|溢出的瑕秽|时，{PlayerName}的回合开始时，|纯化| |c:1|。\n当{PlayerName}达到 |c:5| 层|溢出的瑕秽|时，|纯化|基础法力中的一点法力。",
+        "zh-Hant": "當{PlayerName}擁有 |c:3| 層或更多|溢出的瑕穢|時，{PlayerName}的回合開始時，|純化| |c:1|。\n當{PlayerName}達到 |c:5| 層|溢出的瑕穢|時，|純化|基礎法力中的一點法力。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}拥有 |c:3| 或更多层|溢出的瑕秽|，{PlayerName}的回合开始时，|纯化| |c:5|。当{PlayerName}达到 |c:4| 层|溢出的瑕秽|时，|纯化|一点基础法力。",
+        "zh-Hant": "當{PlayerName}擁有 |c:3| 或更多層|溢出的瑕穢|，{PlayerName}的回合開始時，|純化| |c:5|。當{PlayerName}達到 |c:4| 層|溢出的瑕穢|時，|純化|一點基礎法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Pack",
+      "assembly": "lvalonmima",
+      "resources": [
+        "PacksEn.yaml",
+        "PacksZhHans.yaml",
+        "PacksZhHant.yaml"
+      ],
+      "path": [
+        "packtrump",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Added to the library conditionally when playing as Mima.",
+      "sourceResource": "PacksEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "以魅魔游玩时，有条件地加入牌库。",
+        "zh-Hant": "以魅魔遊玩時，有條件地加入牌庫。"
+      },
+      "authorText": {
+        "zh-Hans": "以魅魔游玩时条件性地加入牌组。",
+        "zh-Hant": "以魅魔遊玩時條件性地加入牌組。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seharden",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After {OwnerName} takes unblocked damage, gain |Block| equal to |number of times they have taken unblocked damage|, resets at the end of their turn.\n({Count} |Block|)",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}受到未被阻挡的伤害后，获得与|受到未被阻挡的伤害的次数|等量的|格挡|，在{OwnerName}的回合结束时重置。\n（{Count} 点|格挡|）",
+        "zh-Hant": "{OwnerName}受到未被阻擋的傷害後，獲得與|受到未被阻擋的傷害的次數|等量的|格擋|，在{OwnerName}的回合結束時重置。\n（{Count} 點|格擋|）"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}受到未被阻挡的伤害后，获得{OwnerName}|受到未被阻挡的伤害的次数|等量的|格挡|，在{OwnerName}的回合结束时重置。",
+        "zh-Hant": "{OwnerName}受到未被阻擋的傷害後，獲得{OwnerName}|受到未被阻擋的傷害的次數|等量的|格擋|，在{OwnerName}的回合結束時重置。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "lvalonmima",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "seMarisa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For every unique non-|Exiled Status| cards on the battlefield, increase {OwnerName}'s damage dealt with attacks by |c:2|.\n(Increase by {Count})",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战场上每有一种未被放逐的|状态|牌，{OwnerName}攻击造成的伤害提升 |c:2| 点。\n（提升 {Count} 点）",
+        "zh-Hant": "戰場上每有一種未被放逐的|狀態|牌，{OwnerName}攻擊造成的傷害提升 |c:2| 點。\n（提升 {Count} 點）"
+      },
+      "authorText": {
+        "zh-Hans": "战场上每有一种未被|放逐|的|状态|牌，{OwnerName}攻击造成的伤害提升 |c:2| 点。\n（提升 {Count} 点）",
+        "zh-Hant": "戰場上每有一種未被|放逐|的|狀態|牌，{OwnerName}攻擊造成的傷害提升 |c:2| 點。\n（提升 {Count} 點）"
+      }
+    }
+  ]
+}

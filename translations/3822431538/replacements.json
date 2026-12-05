@@ -1,0 +1,4857 @@
+{
+  "schema": 1,
+  "workshopId": "3822431538",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:50%| of your library size ({Damage}).",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:50%|分（{Damage}）のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキ枚数の|n:50|%分（{Damage}）のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:eventide_sumireko_tshirt_purchase_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Purchase] Pay {0} <sprite=\"Point\" name=\"Gold\"> to get one of three Rare cards.",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【購入】{0} <sprite=\"Point\" name=\"Gold\">支払い、三枚のレアカードの内一枚を購入する"
+      },
+      "authorText": {
+        "ja": "【取引】 {0} <sprite=\"Point\" name=\"Gold\">支払い、三枚のレアカードの内一枚を購入する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventideCreatedKeyword",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Card is considered |Created| if it didn't originate from your library. Represented by a paintbrush widget.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキに由来しないカードは|生成|カードとして扱われる。ペイントブラシのマークで示される。"
+      },
+      "authorText": {
+        "ja": "戦闘中に一時的に加えられたカード、またはカードを一時的に加える事の総称。 戦闘中に一時的に加えられたカードは|生成|カードとして扱われる。パレットとペイントブラシのマークで示される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaApolloReflectionMirror",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|, {Value1} |Reflection|, and {Value2} |Collateral|.\n|When discarded|: Play {SelfName}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|、|反射|{Value1}、|担保|{Value2}を得る。\n|このカードを捨てた時|：{SelfName}を使用する。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|反射|{Value1}を得る。\n|担保|{Value2}を得る。\nこのカードを捨てた時、このカードを使用する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:eventide_sumireko_tshirt_leave_player"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Maybe I'll hold on to it for now.\"",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「とりあえず、今は手元に置いておこうかな。」"
+      },
+      "authorText": {
+        "ja": "「そんなに珍しいものなら、今は手元に置いておこう」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_a_reply_koishi"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Acceptable losses. Proceed with the experiment. Now, I can help tune your affinity with these jewels.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「許容範囲の損失ね。実験を続けましょう。今度はこの宝珠との親和性を調整するのを手伝ってあげるわ。」"
+      },
+      "authorText": {
+        "ja": "「本は読むだけのものではないわ。よくわかっているじゃない。実験を続けましょう。今度はこの宝珠との親和性を調整するのを手伝ってあげるわ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:result_tempered_again"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Yes! I'll sprinkle in some unobtainium coating for increased danmaku resistance, and... well, you know!\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そうなの！ アンオブタニウムのコーティングを少し振りかけて、弾幕耐性を上げておくよ。それから……まあ、わかるでしょ！」"
+      },
+      "authorText": {
+        "ja": "「これはね、弾幕をもっと頑丈にする技術なんだ！ ……うん、仕組みは単純だけど、効果は確かだよ！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sacrificetothesnake",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SacrificeToTheSnakeEn.yaml",
+        "events/SacrificeToTheSnakeJa.yaml"
+      ],
+      "path": [
+        "line:bottom_card_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Put it at the bottom] Lose {0} life. Reveal a different card.",
+      "sourceResource": "events/SacrificeToTheSnakeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【一番下に置く】ライフを{0}失う。別のカードを表示する"
+      },
+      "authorText": {
+        "ja": "【カードをデッキに戻す】 ライフを{0}失う。上の選択肢のカードを再抽選する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_reward_cleanse_1"
+      ],
+      "sourceLocale": "en",
+      "source": "[{0}] Remove every removable Misfortune from the library.",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【{0}】デッキの除去可能な厄災カードを全て削除する"
+      },
+      "authorText": {
+        "ja": "【{0}】デッキの|厄災|カードを全て削除する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "yuukaenchant",
+      "assembly": "Eventide",
+      "resources": [
+        "events/YuukaEnchantEn.yaml",
+        "events/YuukaEnchantJa.yaml"
+      ],
+      "path": [
+        "line:take_lavender"
+      ],
+      "sourceLocale": "en",
+      "source": "[Take Lavender] Enchant an unenchanted Attack card with |Growing|.",
+      "sourceResource": "events/YuukaEnchantEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【ラベンダーを受け取る】エンチャントされていない攻撃カード1枚に|成熟|を付与する"
+      },
+      "authorText": {
+        "ja": "【ラベンダーを受け取る】 攻撃カード1枚に|成熟|を付与する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack2",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:100%| of your library size.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:100%|分のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキの枚数分のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideStocks3",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Set the price to a random value between {LowMinimumPrice} and {LowMaximumPrice}, or between {HighMinimumPrice} and {HighMaximumPrice}.\nGain that much <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：価格を{LowMinimumPrice}から{LowMaximumPrice}、または{HighMinimumPrice}から{HighMaximumPrice}のランダムな値に設定する。\nその額の<sprite=\"Point\" name=\"Gold\">を得る。"
+      },
+      "authorText": {
+        "ja": "|戦闘開始時|：このカードは{LowMinimumPrice}から{LowMaximumPrice}、もしくは{HighMinimumPrice}から{HighMaximumPrice}のランダムな値を得る。\nこのカードを使用した場合、その数値分の<sprite=\"Point\" name=\"Gold\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideTShirtCard",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Someone from the Outside World might be interested in this...",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "外の世界の誰かが興味を持つかもしれない……"
+      },
+      "authorText": {
+        "ja": "誰かが興味を持つかもしれない……"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideSpectacularScoutingSphere",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Before the first |Skill| card played each combat resolves, Scry {Value1}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各戦闘で最初に使用する|スキル|カードの効果処理前に、占術{Value1}を行う。"
+      },
+      "authorText": {
+        "ja": "各戦闘で最初にプレイしたスキルカードの効果処理前に占術{Value1}を行う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:eventide_sumireko_exhibit_purchase_invalid"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invalid] You need {0} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【無効】{0} <sprite=\"Point\" name=\"Gold\">が必要"
+      },
+      "authorText": {
+        "ja": "【無効】{0} <sprite=\"Point\" name=\"Gold\">不足"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SpookyEnchantmentStatusEffect",
+        "OptionBrief"
+      ],
+      "sourceLocale": "en",
+      "source": "Give a card |Innate| and |Exile|, and set its cost to <sprite=\"ManaSprite\" name=\"0\">.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カード1枚に|固有|と|廃棄|を付与し、コストを<sprite=\"ManaSprite\" name=\"0\">にする。"
+      },
+      "authorText": {
+        "ja": "このカードは|廃棄|と|固有|を持ち、元々のコストが<sprite=\"ManaSprite\" name=\"0\">になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:eventide_rinnosuke_purchase_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Buy] Pay {0} <sprite=\"Point\" name=\"Gold\">, gain |{1}|.",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【購入する】{0} <sprite=\"Point\" name=\"Gold\">支払い、|{1}|を得る。"
+      },
+      "authorText": {
+        "ja": "[購入する] {0} <sprite=\"Point\" name=\"Gold\">支払い、|{1}|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "GrowingEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time this card is played this combat, increase its damage by {Amount}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中、このカードを使用するたびにダメージが{Amount}増加する。"
+      },
+      "authorText": {
+        "ja": "このカードを使用する度、戦闘終了時までこのカードのダメージが元々のダメージの半分増加する。(端数切り上げ)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "tewithreat",
+      "assembly": "Eventide",
+      "resources": [
+        "events/TewiThreatEn.yaml",
+        "events/TewiThreatJa.yaml"
+      ],
+      "path": [
+        "line:tewi_threat_get_her"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Oh, you want it to be the hard way? Get her!\"",
+      "sourceResource": "events/TewiThreatEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「へえ、痛い目を見たいってこと？ やっちまいな！」"
+      },
+      "authorText": {
+        "ja": "「へえ、痛い目を見たいってこと？それなら仕方ないね」\n 彼女が指を鳴らすと、どこからともなく表れた兎の集団があなたに襲い掛かる！"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "tewithreat",
+      "assembly": "Eventide",
+      "resources": [
+        "events/TewiThreatEn.yaml",
+        "events/TewiThreatJa.yaml"
+      ],
+      "path": [
+        "line:tewi_threat_tewi_intro"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Wow, aren't you lucky today, Miss {0}.\"",
+      "sourceResource": "events/TewiThreatEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「おや、今日はついてるじゃないか、{0}君」"
+      },
+      "authorText": {
+        "ja": "「おや、何かいいことでもあったかい、{0}君」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_a_accept_marisa"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Thanks, Patchouli. Didn't know you could be so nice!\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ありがとな、パチュリー。お前がこんなに優しいとは知らなかったぜ！」"
+      },
+      "authorText": {
+        "ja": "「さすがはパチュリーだな、助かったぜ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:eventide_rinnosuke_purchase_leave_expensive"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I don't have that much.\"",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そんなにお金を持ってないよ。」"
+      },
+      "authorText": {
+        "ja": "「高すぎる！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_dig_t5"
+      ],
+      "sourceLocale": "en",
+      "source": "\"It's almost like gambling, except we can't lose!\"",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「まるで賭け事みたいだね、負けることはないけど！」"
+      },
+      "authorText": {
+        "ja": "「まるで賭け事みたいだね。でも安心しなよ。私が損をするわけじゃないんだから！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_c_accept_marisa"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Thanks, Patchouli. Didn't know you could be so nice!\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ありがとな、パチュリー。お前がこんなに優しいとは知らなかったぜ！」"
+      },
+      "authorText": {
+        "ja": "「さすがはパチュリーだな、助かったぜ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideInterest",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Lose {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|このカードを引いた時|：{Value1} <sprite=\"Point\" name=\"Gold\">を失う。"
+      },
+      "authorText": {
+        "ja": "このカードを引いた時、{Value1}<sprite=\"Point\" name=\"Gold\">を失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_c_accept_reply_sakuya"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I believe our agreement was that you would remain discreet.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「確か、あなたは口外しない約束だったはずだけれど。」"
+      },
+      "authorText": {
+        "ja": "「……余計なことをレミィに話すつもりはないでしょうね？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_intro_1"
+      ],
+      "sourceLocale": "en",
+      "source": "\"{0}? The flow of fate is rather curious, is it not? To some, it's but a cruel jester's caprice, weaving tales where even the righteous receive no accolades. Their threads entwined in tragedy and injustice, whilst villains revel in opulent glory.\"",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「{0}？ 運命の流れとは、実に奇妙なものだと思わない？ ある者にとっては、残酷な道化の気まぐれにすぎず、正しき者ですら称賛を受けない物語を紡ぐ。その糸は悲劇と不正に絡め取られ、悪党どもは豪奢な栄光に浸るのよ。」"
+      },
+      "authorText": {
+        "ja": "「運命とは、なんとも滑稽なものね。勝利を確信した者が思わぬ不運に足をすくわれることもあれば、窮地に陥った者が思いがけない幸運をつかむこともある。実力だけでは結末を決められない……だからこそ、運命に翻弄される者たちを見るのは飽きないわ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:moon_pitch"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Indeed! The future has arrived! Very soon, the wealthy of the world will yearn for celestial travel, and whoever pioneers this new field will reap its profits uncontested! Think big! Believe! Reach for the Moon!\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そうです！ 未来はすでに到来しているのです！ 近いうちに世界中の富裕層が宇宙旅行に憧れ、この新分野を切り開いた者が利益を独占するでしょう！ 大きく考えて！ 信じて！ 月を目指しましょう！」"
+      },
+      "authorText": {
+        "ja": "「月には、未開拓の土地がたくさんあります。今のうちに所有権を手に入れておけば、将来その価値は大きく上がるでしょう。皆が気づく前に手に入れる。それが投資の秘訣です！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "tewithreat",
+      "assembly": "Eventide",
+      "resources": [
+        "events/TewiThreatEn.yaml",
+        "events/TewiThreatJa.yaml"
+      ],
+      "path": [
+        "line:tewi_threat_lucky"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Ooh! I didn't expect you to be so kind. I wish you all the best tonight!\"",
+      "sourceResource": "events/TewiThreatEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「おぉ！ そんなに気前がいいとは思わなかったよ。今夜の幸運を祈ってるよ！」"
+      },
+      "authorText": {
+        "ja": "「おぉ！いつにも増して素直じゃないの。今夜はきっといいことがあるよ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack1",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:50%| of your library size ({Damage}).",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:50%|分（{Damage}）のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキ枚数の|n:50|%分（{Damage}）のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticJewelFromTheDragonsNeckSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Discarded cards are played, then exiled.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨てられたカードは使用され、その後廃棄される。"
+      },
+      "authorText": {
+        "ja": "カードを効果で捨てた場合、そのカードを使用して|廃棄|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_more_colors"
+      ],
+      "sourceLocale": "en",
+      "source": "[More Colors]",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【ほかの色】"
+      },
+      "authorText": {
+        "ja": "【ほかの色]"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticBuddhasStoneBowlSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Plastic Buddha's Stone Bowl",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "プラスチックの仏の石鉢"
+      },
+      "authorText": {
+        "ja": "プラスチック製仏の石鉢"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:option_spooky_again"
+      ],
+      "sourceLocale": "en",
+      "source": "[The Spooky One] Pay {0} <sprite=\"Point\" name=\"Gold\">. Enchant a non-ability, non-teammate without exile, costing up to 3, with |Spooky|.",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【びっくりする弾幕】{0} <sprite=\"Point\" name=\"Gold\">支払う。コスト3以下で、能力カードでもパートナーでもない、廃棄を持たないカード1枚に|不意打ち|を付与する"
+      },
+      "authorText": {
+        "ja": "【びっくりする弾幕】{0} <sprite=\"Point\" name=\"Gold\">支払う。コスト3以下で、能力カードでもパートナーでもない、|廃棄|を持たないカード1枚に|不意打ち|を付与する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "suikaspellcard",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SuikaSpellcardEn.yaml",
+        "events/SuikaSpellcardJa.yaml"
+      ],
+      "path": [
+        "line:offer"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Hey, {0}... Did ya know that nowadays, Spell Cards come in all kinds of sizes? What, yours is merely 'average'? Well, ya know, with density manipulation, I can easily solve that for you. Just get me something good from 'ere, and it'll be worth your cash, aye?\"",
+      "sourceResource": "events/SuikaSpellcardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「なあ、{0}……最近のスペルカードって、いろんな大きさがあるって知ってるか？ えっ、お前のは『普通』サイズだって？ だったら密度を操る私の力で簡単に解決してやれるぞ。ここで何かいいものを奢ってくれれば、その分の価値はあるはずさ。な？」"
+      },
+      "authorText": {
+        "ja": "「なあ、最近のスペルカードって、いろんな大きさがあるって知ってるか？ えっ、お前のは「普通」サイズだって？ うまい酒をおごってくれたら、私の力で簡単に解決してやれるぞ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:01e38f2"
+      ],
+      "sourceLocale": "en",
+      "source": "[Trade] Sell |{0}|, receive {1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【取引】|{0}|を売って、{1} <sprite=\"Point\" name=\"Gold\">を得る"
+      },
+      "authorText": {
+        "ja": "【取引】|{0}| を売って、 {1} <sprite=\"Point\" name=\"Gold\">を得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sacrificetothesnake",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SacrificeToTheSnakeEn.yaml",
+        "events/SacrificeToTheSnakeJa.yaml"
+      ],
+      "path": [
+        "line:top_card_result"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I can feel it: anticipation carried within your act. Let this knowledge live anew within your collection.\"",
+      "sourceResource": "events/SacrificeToTheSnakeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「感じるよ、君の行いに宿る期待を。この知識を、君のコレクションの中で新たに生かしてやってくれ。」"
+      },
+      "authorText": {
+        "ja": "「捧げられた知識は確かに受け取った。さあ、古き姿を脱ぎ捨て、新たな知識として生まれ変わるのだ！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "narekopuzzle",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NarekoPuzzleEn.yaml",
+        "events/NarekoPuzzleJa.yaml"
+      ],
+      "path": [
+        "line:eventide_nareko_ouch"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Ouch!\"",
+      "sourceResource": "events/NarekoPuzzleEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「いたっ！」"
+      },
+      "authorText": {
+        "ja": "「神聖なる謎かけを冒涜しやがって……」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaApokatastasisPanton",
+        "BaseDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose:\nA) Exile all Status cards in the hand, draw, and discard piles. If you've exiled less than {Value1}, gain |Ward| equal to the remainder.\nB) Lose {Value2}% of |Collateral|. Each enemy loses that much life. {LossPreview}",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "以下から1つを選ぶ：\nA) 手札、山札、捨て札の状態異常カードを全て廃棄する。廃棄した枚数が{Value1}枚未満なら、不足分と同量の|庇護|を得る。\nB) |担保|を{Value2}%失い、敵全体はその失った分のライフを失う。{LossPreview}"
+      },
+      "authorText": {
+        "ja": "|チョイス|：手札、山札、捨て札の|状態異常|を全て|廃棄|し、|廃棄|した枚数が{Value1}枚未満なら不足分と同量の|庇護|を得る。\nもしくは、{PlayerName}の|担保|を{Value2}%失い、敵全体はその失った|担保|分のライフを失う。{LossPreview}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_c_accept_marisa_punchline"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Then technically it can't be overdue!\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「じゃあ、厳密には返却期限切れにはならないぜ！」"
+      },
+      "authorText": {
+        "ja": "「心配しなくても、私が死んだら返すぜ！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "doremypillowshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DoremyPillowShopEn.yaml",
+        "events/DoremyPillowShopJa.yaml"
+      ],
+      "path": [
+        "line:doremy_pillow_intro"
+      ],
+      "sourceLocale": "en",
+      "source": "\"{0}! Welcome! Do you share my affinity for fine bedding? After all, good sleep means peak performance when resolving incidents! And don't get me started on what nightmares can do...\"",
+      "sourceResource": "events/DoremyPillowShopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「{0}、ようこそ！ 貴方は上質な寝具へのこだわりをお持ちかしら？ 何しろ、ぐっすり眠れば異変解決でも最高の力を発揮できるものね！ 悪夢がどれほど恐ろしいかなんて、言い出したらきりがないわ……」"
+      },
+      "authorText": {
+        "ja": "「ようこそ。貴方は寝具にはこだわりがあるほうかしら？ ぐっすり眠れば異変解決でも最高の力を発揮できるでしょう？ それに、悪夢がどれほど恐ろしいかなんて……言うまでもありませんよね。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaPlasticJewelFromTheDragonsNeck",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After you discard a card, play it and exile it.\nAdd {Value1} |Escape Velocity| to the draw pile.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを捨てた後、そのカードを使用して廃棄する。\n|脱出速度|を{Value1}枚山札に加える。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、カードを効果で捨てた場合、そのカードを使用して|廃棄|する。\n|脱出速度|を{Value1}枚山札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "RabbitFoot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of combat|: If {SelfName} isn't |Exiled|, cards in that combat's card reward are 4 times as likely to be Rare.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘終了時|：{SelfName}が|廃棄|されていない場合、カード報酬にレアカードが出現する確率が4倍になる。"
+      },
+      "authorText": {
+        "ja": "|戦闘終了時|：このカードが|廃棄|されていない場合、カード報酬にレアカードが出現する確率が4倍になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_option_hire_invalid"
+      ],
+      "sourceLocale": "en",
+      "source": "[Hire — Unavailable] You need {0} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【雇う - 選択不可】{0} <sprite=\"Point\" name=\"Gold\">が必要"
+      },
+      "authorText": {
+        "ja": "【雇う - 選択不可】{0} <sprite=\"Point\" name=\"Gold\">不足"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaCopyRight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a non-X-cost card in the hand. Add a copy of it to the hand. Gain |Collateral| equal to the card's current cost times {Value1}.\nIt temporarily costs 0, has |Exile| and |Ethereal|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のXコストでないカードを1枚選び、そのコピーを1枚手札に加える。そのカードの現在のコスト×{Value1}の|担保|を得る。\nそのコピーは臨時コスト0で、|廃棄|と|虚無|を持つ。"
+      },
+      "authorText": {
+        "ja": "手札のXコストでないカードを|e:1|枚選び、そのカードの|臨時コスト|0かつ|廃棄|と|虚無|を持つコピーを|e:1|枚手札に加える。\nその後、コピー元のカードのコスト×{Value1}の|担保|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sacrificetothesnake",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SacrificeToTheSnakeEn.yaml",
+        "events/SacrificeToTheSnakeJa.yaml"
+      ],
+      "path": [
+        "line:invitation"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Come! Submit that impure knowledge to my snake, and let it be reborn!\"",
+      "sourceResource": "events/SacrificeToTheSnakeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「さあ！ その不純な知識を我が蛇に捧げ、生まれ変わらせるのだ！」"
+      },
+      "authorText": {
+        "ja": "「さあ、君の知識を私に捧げたまえ！　失われるものを恐れる必要はない。知識は死してこそ、新たな姿を得るのだから！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_relevance_sakuya"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I also believe that knowledge needs a chance to stretch and interact with the world every once in a while. That aside, what does that have to do with me?\"",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「私も、知識人は時折世界に触れ、交流する機会を持つべきだと思います。それはさておき、それが私とどう関係するのでしょうか？」"
+      },
+      "authorText": {
+        "ja": "「私も、知識人は時折外の世界に触れ、交流する機会を持つべきだと思います。それはさておき、私が協力する理由はあるのでしょうか？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "appliedhistoryconsumption",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AppliedHistoryConsumptionEn.yaml",
+        "events/AppliedHistoryConsumptionJa.yaml"
+      ],
+      "path": [
+        "line:intro"
+      ],
+      "sourceLocale": "en",
+      "source": "\"If you're struggling with an unpleasant past that won't let you alone, perhaps you might benefit from an applied history consumption session, with a competent licensed history-eater.\"",
+      "sourceResource": "events/AppliedHistoryConsumptionEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「忘れられない過去に苛まれているのなら、資格を持つ有能な歴史喰いによる、歴史喰いの応用セッションを受けてみてはどうだろう。」"
+      },
+      "authorText": {
+        "ja": "「忘れられない過去に苦しんでいるのなら、私がその歴史に手を加えてやろう。きっと力になれるはずだ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaApokatastasisPanton",
+        "LossPreview"
+      ],
+      "sourceLocale": "en",
+      "source": "({Loss})   ",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "({Loss})    "
+      },
+      "authorText": {
+        "ja": "（{Loss}）  "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaApokatastasisPanton",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile all Status cards in the hand, draw, and discard piles. If you've exiled less than {Value1}, gain |Ward| equal to the remainder.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札、山札、捨て札の状態異常カードを全て廃棄する。廃棄した枚数が{Value1}枚未満なら、不足分と同量の|庇護|を得る。"
+      },
+      "authorText": {
+        "ja": "手札、山札、捨て札の|状態異常|を全て|廃棄|し、|廃棄|した枚数が{Value1}枚未満なら不足分と同量の|庇護|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "BafflingEnchantmentStatusEffect",
+        "OptionBrief"
+      ],
+      "sourceLocale": "en",
+      "source": "When this card is played, apply 2 |Vulnerable| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードを使用すると、敵全体に|弱体|2を与える。"
+      },
+      "authorText": {
+        "ja": "このカードを使用すると、敵全体に|弱体||e:1|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:moon_tourism_player"
+      ],
+      "sourceLocale": "en",
+      "source": "\"All right, let's bet on the moon. Wouldn't the Lunarians hate this, though?\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「よし、月に賭けてみようかな。でも、月の民は嫌がるんじゃないの？」"
+      },
+      "authorText": {
+        "ja": "「月の土地を買ってみようかな。でも月の土地って月の都の人たちのものじゃないの？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "narekopuzzle",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NarekoPuzzleEn.yaml",
+        "events/NarekoPuzzleJa.yaml"
+      ],
+      "path": [
+        "line:eventide_nareko_accept"
+      ],
+      "sourceLocale": "en",
+      "source": "[Accept] Gain |{0}| if you answer correctly. You have 45 seconds.",
+      "sourceResource": "events/NarekoPuzzleEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【挑戦する】 正解すると|{0}|を得る。制限時間は45秒"
+      },
+      "authorText": {
+        "ja": "【挑戦する】 正解すると|{0}|を得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_for_what"
+      ],
+      "sourceLocale": "en",
+      "source": "\"For what?\"",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「何のために？」"
+      },
+      "authorText": {
+        "ja": "「？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack1",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:50%| of your library size.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:50%|分のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキ枚数の|n:50|%分のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "appliedhistoryconsumption",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AppliedHistoryConsumptionEn.yaml",
+        "events/AppliedHistoryConsumptionJa.yaml"
+      ],
+      "path": [
+        "line:option_erase"
+      ],
+      "sourceLocale": "en",
+      "source": "[Erase the Past] Heal equal to the amount of life you've lost during last combat. ({0})",
+      "sourceResource": "events/AppliedHistoryConsumptionEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【過去を消す】直前の戦闘で失ったライフと同じ量のライフを回復する（{0}）"
+      },
+      "authorText": {
+        "ja": "【歴史を食べてもらう】直前の戦闘で失ったライフと同じ量のライフを回復する（{0}）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:eventide_rinnosuke_purchase_success_player"
+      ],
+      "sourceLocale": "en",
+      "source": "\"What does this thing do again?\"",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「これ、どうやって使うんだっけ？」"
+      },
+      "authorText": {
+        "ja": "（この四角い箱は何に使うんだろう、騙されたような気がする）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_c_accept_reply_marisa"
+      ],
+      "sourceLocale": "en",
+      "source": "\"That book was not checked out.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「その本は貸し出していないわよ。」"
+      },
+      "authorText": {
+        "ja": "「待ちなさい。その本、返しなさいよ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:result_tempered"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Yes! I'll sprinkle in some unobtainium coating for increased danmaku resistance, and... well, you know!\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そうなの！ アンオブタニウムのコーティングを少し振りかけて、弾幕耐性を上げておくよ。それから……まあ、わかるでしょ！」"
+      },
+      "authorText": {
+        "ja": "「これはね、弾幕をもっと頑丈にする技術なんだ！ ……うん、仕組みは単純だけど、効果は確かだよ！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "medicinepoison",
+      "assembly": "Eventide",
+      "resources": [
+        "events/MedicinePoisonEn.yaml",
+        "events/MedicinePoisonJa.yaml"
+      ],
+      "path": [
+        "line:eventide_medicine_poison_invite_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invite] Gain |{0}|.",
+      "sourceResource": "events/MedicinePoisonEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【誘う】 |{0}|を得る"
+      },
+      "authorText": {
+        "ja": "【まとめて誘う】 |{0}|をデッキに加える"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "VampireShoot2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Debut|: Gain {Value1} life. Excess healing is converted into |Barrier|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|初見|：ライフを{Value1}回復する。超過した回復量は|バリア|に変換される。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|初見|：ライフを{Value1}回復する。回復量がライフ上限を超えた場合その数値分の|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaOrbitalDelivery",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\nChoose up to {Value1} out of {CandidateCount} completely random Rare and Uncommon cards and add them to the hand. They have |Exile| and |Ethereal|, and mana of any color can be spent to pay their mana costs.\n{SingletonConditionLine}\n{DuplicateConditionLine}",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n{CandidateCount}枚の完全ランダムなレアおよびアンコモンカードの中から最大{Value1}枚を選び、手札に加える。それらは|廃棄|と|虚無|を持ち、どの色のマナでもコストを支払うことができる。\n{SingletonConditionLine}\n{DuplicateConditionLine}"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|e:5|枚ずつの|p:完全ランダム|なレア・アンコモンカードの中から最大{Value1}枚を選び、手札に加える。それらは|廃棄|と|虚無|を持ち、どの色のマナでもコストを支払うことができる。\n{SingletonConditionLine}\n{DuplicateConditionLine}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "remiliameet",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RemiliaMeetEn.yaml",
+        "events/RemiliaMeetJa.yaml"
+      ],
+      "path": [
+        "line:eventide_remilia_nibble_generic"
+      ],
+      "sourceLocale": "en",
+      "source": "\"See? Clean and harmless. I'm in a good mood now, so let me help you a little~\"",
+      "sourceResource": "events/RemiliaMeetEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ほらね？ 痛くも害もないでしょう。今は機嫌がいいから、少し手を貸してあげるわ～」"
+      },
+      "authorText": {
+        "ja": "「ほらね？ 痛くもないし、害もないでしょう。今は機嫌がいいから、あなたの運命を少しだけ弄ってあげるわ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_a_accept_reply_sakuya"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Some earl grey would be perfect. Please and thank you.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「アールグレイがいいわ。お願いね。」"
+      },
+      "authorText": {
+        "ja": "「ダージリンティーでお願い」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:moon_tourism_chimata_sakuya"
+      ],
+      "sourceLocale": "en",
+      "source": "\"It'll be fine! Just like markets, people have a tendency to want what they don't have! Just don't open windows while in space!\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「心配ご無用です！ 市場と同じで、人は持っていないものを欲しがるものですから！ ただし、宇宙では窓を開けないでくださいね！」"
+      },
+      "authorText": {
+        "ja": "「心配はいりませんよ。なぜ月には未開拓の土地が多いのか？ それは、月の民がその価値に気づいていないからです！ だからこそ、皆が気づく前に手に入れるのです！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaInternecineIatrogenesis",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Law of Mortality| to <b>everyone</b>.\nWhenever you'd lose life during your turn, gain that much |Collateral| instead.\nWhenever you gain |Collateral|, each enemy loses that much life.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<b>全員</b>に|生者必滅|{Value1}を与える。\n自分のターン中にライフを失う場合、代わりに同量の|担保|を得る。\n|担保|を得るたび、敵全体はその同量のライフを失う。"
+      },
+      "authorText": {
+        "ja": "|生者必滅|{Value1}を受ける。\n敵全体に|生者必滅|{Value1}を与える。\n{PlayerName}のターン中に{PlayerName}がライフを失う場合、代わりに同量の|担保|を得る。\n|担保|を得るたび、敵全体はその同量のライフを失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaOumagatoki",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower| and {Value2} |Collateral|. Draw 1 card.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|臨時火力|{Value1}と|担保|{Value2}を得る。カードを1枚引く。"
+      },
+      "authorText": {
+        "ja": "|臨時火力|{Value1}を得る。\n|担保|{Value2}を得る。\nカードを|e:1|枚引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_a_accept_reply_koishi"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Please show some restraint.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「少しは加減してちょうだい。」"
+      },
+      "authorText": {
+        "ja": "「感心するけれど、少しは加減しなさい。……角が潰れるじゃない。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ManicEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This card has |Exile|. It is played twice, and you lose {LifeLoss} life. |d:(life is lost once)|",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードは|廃棄|を持つ。2回使用され、ライフを{LifeLoss}失う。|d:(ライフを失うのは1回のみ)|"
+      },
+      "authorText": {
+        "ja": "このカードは|廃棄|を持つ。このカードを使用した場合2回使用され、ライフを{LifeLoss}失う。|d:(ライフを失うのは1回のみ)|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_explanation"
+      ],
+      "sourceLocale": "en",
+      "source": "\"A spellcard is an abbreviated definition of its owner. If I remake yours in the image of mine, the remaining similarities should develop naturally. In theory, the effect should last only for this incident.\"",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「スペルカードは、その持ち主を簡潔に表したものよ。あなたのスペルカードを私のものに似せて作り直せば、ほかの共通する性質も自然と現れるはず。理論上、この効果は今回の異変の間だけ続くわ。」"
+      },
+      "authorText": {
+        "ja": "「スペルカードは、その持ち主を簡潔に表したものよ。あなたのスペルカードを私のものに似せて作り直せば、ほかの共通する性質も自然と現れるはず。理論上、この効果は夜明けまで続くわ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideStocks2",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Set the price to a random value between {MinimumPrice} and {MaximumPrice}.\nGain that much <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：価格を{MinimumPrice}から{MaximumPrice}のランダムな値に設定する。\nその額の<sprite=\"Point\" name=\"Gold\">を得る。"
+      },
+      "authorText": {
+        "ja": "|戦闘開始時|：このカードは{MinimumPrice}から{MaximumPrice}のランダムな値を得る。\nこのカードを使用した場合、その数値分の<sprite=\"Point\" name=\"Gold\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "appliedhistoryconsumption",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AppliedHistoryConsumptionEn.yaml",
+        "events/AppliedHistoryConsumptionJa.yaml"
+      ],
+      "path": [
+        "line:option_relive"
+      ],
+      "sourceLocale": "en",
+      "source": "[Relive the Past] Take an Exhibit you didn't take during your first Reisen encounter.",
+      "sourceResource": "events/AppliedHistoryConsumptionEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【過去を追体験する】鈴仙との初回遭遇時に選ばなかった展示品を得る"
+      },
+      "authorText": {
+        "ja": "【歴史を創造してもらう】鈴仙との初回遭遇時に選ばなかった展示品を得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack2",
+        "UpgradedNonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:100%| of your library size.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:100%|分のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキの枚数分のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:07acb35"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a colored base mana, and convert it into Philosopher's Mana.",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤の色付きマナを1つ選び、彩色マナに変換する"
+      },
+      "authorText": {
+        "ja": "1個のマナを彩色マナに変換する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "prismriverchaos",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PrismriverChaosEn.yaml",
+        "events/PrismriverChaosJa.yaml"
+      ],
+      "path": [
+        "line:intro"
+      ],
+      "sourceLocale": "en",
+      "source": "Your journey leads you to a concert in progress. Three poltergeist sisters are on the stage. Each of a different temperament, each playing her own part. The melody is intense, almost... too intense.",
+      "sourceResource": "events/PrismriverChaosEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "コンサートの最中にたどり着いた。ステージでは騒霊三姉妹が演奏している。それぞれ気質も違い、それぞれが自分のパートを奏でている。旋律は激しく、まるで……激しすぎるほどだ。"
+      },
+      "authorText": {
+        "ja": "コンサート会場にたどり着いた。ステージでは騒霊三姉妹が演奏している。それぞれ気質も違えば、担当するパートも違う。誰の演奏に集中しようか？"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideStocks1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Set the price to a random value between {MinimumPrice} and {MaximumPrice}.\nGain {Price} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：価格を{MinimumPrice}から{MaximumPrice}のランダムな値に設定する。\n{Price} <sprite=\"Point\" name=\"Gold\">を得る。"
+      },
+      "authorText": {
+        "ja": "{Price} <sprite=\"Point\" name=\"Gold\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaBlackLotus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When added to the library|: Lose {Value1} <sprite=\"Point\" name=\"Gold\">. The deficit is paid in life.\nGain {Mana}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|デッキに加えられた時|：{Value1} <sprite=\"Point\" name=\"Gold\">を失う。不足分はライフで支払う。\n{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "|デッキに加えられた時|：{Value1} <sprite=\"Point\" name=\"Gold\">を失い、不足分の<sprite=\"Point\" name=\"Gold\">に等しい数値のライフを失う。\n{Mana}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "doremypillowshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DoremyPillowShopEn.yaml",
+        "events/DoremyPillowShopJa.yaml"
+      ],
+      "path": [
+        "line:doremy_pillow_punch_confirm_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Punch Her] Fight |Doremy| (Act 3 Elite). She starts the fight awake. Gain |{0}| and a random |Gap| exhibit.",
+      "sourceResource": "events/DoremyPillowShopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【殴る】 起きた状態の|ドレミー|（第三章のエリート）と戦う。|{0}|と|スキマ|で有効なランダムな展示品を得る"
+      },
+      "authorText": {
+        "ja": "【殴る】 起きた状態の|ドレミー|と戦う。|{0}|と|スキマ|で有効なランダムな展示品を得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "TemperedEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Increase this card's |Block| by {BlockIncrease} and |Barrier| by {BarrierIncrease}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードの|ブロック|が{BlockIncrease}、|バリア|が{BarrierIncrease}増加する。"
+      },
+      "authorText": {
+        "ja": "このカードの|ブロック|と|バリア|を元々の値の30%増加させる。(端数切り上げ)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "VampireShoot2",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|d:Debut: Gain {Value1} life. Excess healing is converted into Barrier.|",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|d:初見：ライフを{Value1}回復する。超過した回復量はバリアに変換される。|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|d:初見：ライフを{Value1}回復する。回復量がライフ上限を超えた場合その数値分のバリアを得る。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_c_cirno_question"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Eh? Which book?\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「え？ どの本？」"
+      },
+      "authorText": {
+        "ja": "「本ってこれのこと？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SoothingEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When this card is played, apply {Amount} |Weak| to <b>everyone</b>.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードを使用すると、<b>全員</b>に|脱力|{Amount}を与える。"
+      },
+      "authorText": {
+        "ja": "このカードを使用すると|脱力|を受け、敵全体に|脱力|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_wish_mana"
+      ],
+      "sourceLocale": "en",
+      "source": "[Wish for Mana] Choose a mana color. Act 1's boss rewards will include at least 2 shining exhibits of that color.",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【マナを願う】 マナの色を1つ選ぶ。第一章のボス報酬に、その色の光耀展示品が必ず2つ以上含まれる"
+      },
+      "authorText": {
+        "ja": "【マナを願う】 第一章の報酬に、特定の色のマナを持つ光耀展示品が必ず2つ以上出現する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fairyconflict",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FairyConflictEn.yaml",
+        "events/FairyConflictJa.yaml"
+      ],
+      "path": [
+        "line:fairy_conflict_win_luna"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Nothing beats perseverance! Miss {0}, try this!\"",
+      "sourceResource": "events/FairyConflictEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「何事も粘り強さが一番よ！ {0}さん、これを試してみて！」"
+      },
+      "authorText": {
+        "ja": "「やっぱり堅実に、粘り強く攻めるのが一番ね。 これを試してみて」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaChainingTheKatechon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Value1} times you would lose life, gain that much |Collateral| instead.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にライフを失う{Value1}回は、代わりに同量の|担保|を得る。"
+      },
+      "authorText": {
+        "ja": "次の{Value1}回、{PlayerName}がライフを失うときそれを無効化し、無効化した数値分の|担保|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "yuukaenchant",
+      "assembly": "Eventide",
+      "resources": [
+        "events/YuukaEnchantEn.yaml",
+        "events/YuukaEnchantJa.yaml"
+      ],
+      "path": [
+        "line:take_hydrangea"
+      ],
+      "sourceLocale": "en",
+      "source": "[Take Hydrangea] Enchant an unenchanted Defense card with |Midsummer|.",
+      "sourceResource": "events/YuukaEnchantEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【アジサイを受け取る】エンチャントされていない防御カード1枚に|常夏|を付与する"
+      },
+      "authorText": {
+        "ja": "【アジサイを受け取る】 防御カード1枚に|常夏|を付与する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:moon_tourism_afterthought"
+      ],
+      "sourceLocale": "en",
+      "source": "\"...And what do I even do with this piece of paper?\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「……それで、この紙切れをどうすればいいの？」"
+      },
+      "authorText": {
+        "ja": "「……この紙切れを見せれば、月の都の人たちにここは自分の土地だって主張できるの？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_short_story_told"
+      ],
+      "sourceLocale": "en",
+      "source": "\"A short story still is a tale worth its while. Go forth and fill your world with such stories and more!\"",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「短い物語であっても、語る価値のある物語よ。行きなさい、そしてあなたの世界を、そんな物語で、いえ、それ以上のもので満たすのよ！」"
+      },
+      "authorText": {
+        "ja": "「どんなに小さな物語にも、語る意味があるのよ。あなたの毎日にも、まだ語られていない物語が隠れているかもしれないわね。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_reward_philosophy_hp_1"
+      ],
+      "sourceLocale": "en",
+      "source": "[{0}] Choose 1 mana in your mana base and transform it into Philosopher's Mana, then increase maximum life by {1}.",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【{0}】マナ基盤のマナを1つ選び、彩色マナに変化させ、最大ライフを{1}増やす"
+      },
+      "authorText": {
+        "ja": "【{0}】マナ基盤のマナを1つ選び、彩色マナに変化させ、最大ライフを{1}得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ScarletEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever this card is played, gain {Amount} |Temporary Firepower|. This amount is base cost + 1.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードを使用するたび、|臨時火力|{Amount}を得る。この値は元々のコスト+1。"
+      },
+      "authorText": {
+        "ja": "このカードを使用するたび、元々のコスト+1の|臨時火力|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fairyconflict",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FairyConflictEn.yaml",
+        "events/FairyConflictJa.yaml"
+      ],
+      "path": [
+        "line:fairy_conflict_star"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Purple is the most atmospheric! It sets the tone to an entire battlefield!\"",
+      "sourceResource": "events/FairyConflictEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「紫が一番雰囲気があるわ！ 戦場全体の空気を決めてくれるもの！」"
+      },
+      "authorText": {
+        "ja": "「弾幕は美しくなくちゃ！ 見惚れるような美しい弾幕こそ一番！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaEscapeVelocity",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Collateral|.\n|Scry| {Scry}.\nDraw {Value2} cards, then discard a card.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|担保|{Value1}を得る。\n|占術|{Scry}。\nカードを{Value2}枚引き、手札を1枚捨てる。"
+      },
+      "authorText": {
+        "ja": "|担保|{Value1}を得る。\n|占術|{Scry}。\nカードを{Value2}枚引く。\n手札を|e:1|枚捨てる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "VampireShoot1",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|d:Debut: Gain {Value1} life. Excess healing is converted into Barrier.|",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|d:初見：ライフを{Value1}回復する。超過した回復量はバリアに変換される。|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|d:登場：ライフを{Value1}回復する。回復量がライフ上限を超えた場合その数値分のバリアを得る。|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:result_spooky"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Good choice! Very good! It might be... not very scary, but the surprise factor is real, trust me!\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「いい選択だね！ すごくいいよ！ ……あんまり怖くないかもしれないけど、びっくりさせる効果は本物だよ、信じて！」"
+      },
+      "authorText": {
+        "ja": "「やっぱりこれだよね！ 不意打ちで相手をびっくりさせるんだ！ ……まあ、そんなに怖くないかもしれないけどさ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaKaguyaChanFUMOSale",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Gold\">. Lose {Value2} max life.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1} <sprite=\"Point\" name=\"Gold\">を得る。最大ライフ{Value2}を失う。"
+      },
+      "authorText": {
+        "ja": "{Value1} <sprite=\"Point\" name=\"Gold\">を得る。\n最大ライフ{Value2}を失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "debut",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DebutEn.yaml",
+        "events/DebutJa.yaml"
+      ],
+      "path": [
+        "line:0a8b17e"
+      ],
+      "sourceLocale": "en",
+      "source": "[Blue Pill] Gain {0} maximum life. Reveal all the Mythical exhibits stolen by the culprit.",
+      "sourceResource": "events/DebutEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【青色の錠剤】 {0} 点の最大ライフを得る。真犯人に盗まれた秘宝をすべて明らかにする"
+      },
+      "authorText": {
+        "ja": "【青色の錠剤】 {0} 点の最大ライフを得る。真犯人に盗まれた道具をすべて明らかにする"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticBuddhasStoneBowlSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "For each stack, the first card played from each character each turn gains <sprite=\"ManaSprite\" name=\"P\"> and draws {DrawPerStack} card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スタックごとに、各ターン各キャラクターのカードを最初に使用するたび、<sprite=\"ManaSprite\" name=\"P\">を得てカードを{DrawPerStack}枚引く。"
+      },
+      "authorText": {
+        "ja": "各ターンでまだ使用していないキャラクターの専用カードを使用するたび、<sprite=\"ManaSprite\" name=\"P\">を得てカードを{DrawPerStack}枚引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fairyconflict",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FairyConflictEn.yaml",
+        "events/FairyConflictJa.yaml"
+      ],
+      "path": [
+        "line:fairy_conflict_win_star"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Purple like corpseflesh! Take this, Miss {0}!\"",
+      "sourceResource": "events/FairyConflictEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「屍肉のような紫！ これを受け取って、{0}さん！」"
+      },
+      "authorText": {
+        "ja": "「やっぱり弾幕の本質は美しさよね。 これを受け取って！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:100%| of your library size ({Damage}).",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:100%|分（{Damage}）のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキの枚数分（{Damage}）のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticJewelFromTheDragonsNeckSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Plastic Jewel from the Dragon's Neck",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "プラスチックの龍の頸の玉"
+      },
+      "authorText": {
+        "ja": "プラスチック製龍の頸の玉"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:0977eb5"
+      ],
+      "sourceLocale": "en",
+      "source": "\"We can trade with |Rare| cards. If you don't have any, a reasonable price is also acceptable.\"",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ぜひ|レア|カードを交換しましょう、相応の値段でも構わないわ」"
+      },
+      "authorText": {
+        "ja": "「ぜひレアカードを交換しましょう、相応の値段でも構わないわ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventideChainingTheKatechonSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level} times the player would lose life, gain that much |Collateral| instead.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にプレイヤーがライフを失う{Level}回は、代わりに同量の|担保|を得る。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}の{Level}回のライフ喪失を防ぐ。無効化した数値分の|担保|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SustainedEnchantmentStatusEffect",
+        "OptionBrief"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove |Ethereal| from a card and give it |Retain|. When it is retained, reduce its cost by 1 random mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カード1枚から|虚無|を取り除き、|保留|を付与する。保留されるたびに、ランダムなマナ1点分のコストが減少する。"
+      },
+      "authorText": {
+        "ja": "このカードは|虚無|を失い、|保留|を持つ。このカードが|保留|されるたびに、戦闘終了までランダムなコストが1点減少する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideLavishLegendaryLatte",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first non-X-cost |Defense| card played each combat costs {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各戦闘で最初に使用するXコスト以外の|防御|カードのコストは{Mana}になる。"
+      },
+      "authorText": {
+        "ja": "各戦闘で最初にプレイするXコスト以外の防御カードのコストは{Mana}になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventideCollateralSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If the player's life is equal to or lower than their |Collateral|, they are defeated.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "プレイヤーのライフが|担保|以下になった場合、プレイヤーは敗北する。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のライフが|担保|以下になった場合、{OwnerName}は敗北する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack1",
+        "UpgradedNonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:50%| of your library size.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:50%|分のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキ枚数の|n:50|%分のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_a_accept_reply_cirno"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Sounds impractical. Where would all the letters go?\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「実用的とは思えないわね。文字はどこへ行くのかしら？」"
+      },
+      "authorText": {
+        "ja": "「バカね。本に発声器官なんてあるわけないじゃない。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "Eventide",
+      "resources": [
+        "AdventureEn.yaml",
+        "AdventureJa.yaml"
+      ],
+      "path": [
+        "SuikaSpellcard",
+        "CirnoUltUSmallTooltip"
+      ],
+      "sourceLocale": "en",
+      "source": "Cost: 35 <sprite=\"Point\" name=\"Power\">. Maximum: 210 <sprite=\"Point\" name=\"Power\">. Deal 5 damage and apply Cold to each enemy.",
+      "sourceResource": "AdventureEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "コスト：35 <sprite=\"Point\" name=\"Power\">。最大：210 <sprite=\"Point\" name=\"Power\">。敵全体に5ダメージを与え、冷気を与える。"
+      },
+      "authorText": {
+        "ja": "コスト：35 <sprite=\"Point\" name=\"Power\">。最大：210 <sprite=\"Point\" name=\"Power\">。敵全体に5ダメージを与え、冷気を付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideMoonTourismBond",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, lose {Value1} <sprite=\"Point\" name=\"Gold\"> and add |Pure| to the hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘開始時、<sprite=\"Point\" name=\"Gold\">{Value1}を失い、|純粋|を手札に加える。"
+      },
+      "authorText": {
+        "ja": "戦闘開始時、<sprite=\"Point\" name=\"Gold\">{Value1}を失い、|純粋|を|e:1|枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:option_guilt"
+      ],
+      "sourceLocale": "en",
+      "source": "[Mercilessly, cruelly, heartlessly ignore her desperate pleas] Leave. Gain Misfortune: |Guilt|.",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【容赦なく、冷酷に、無慈悲に、必死の懇願を無視する】立ち去る。厄災：|罪悪感|"
+      },
+      "authorText": {
+        "ja": "【容赦なく、冷酷に、無慈悲に、必死の懇願を無視する】厄災：|罪悪感|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_base_accept_marisa"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Thanks, Patchouli. Didn't know you could be so nice!\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ありがとな、パチュリー。お前がこんなに優しいとは知らなかったぜ！」"
+      },
+      "authorText": {
+        "ja": "「さすがはパチュリーだな、助かったぜ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaTShirt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Hecatia| are added to the card pool.\nAt the start of combat, {PlayerName} gains {Counter} maximum life, then gains {Counter} |Lock On|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加え、|ヘカーティア|専用のカードが出現するようになる。\n戦闘開始時、{PlayerName}は最大ライフ{Counter}を得て、続けて|ロックオン|{Counter}を受ける。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加え、|ヘカーティア|専用のカードが出現するようになる。\n戦闘開始時、{PlayerName}は最大ライフ{Counter}を得て、|ロックオン|{Counter}を受ける。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliSe",
+        "PreventCardUsageMessage"
+      ],
+      "sourceLocale": "en",
+      "source": "Seven-Day Circulation has no checkouts remaining this turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンは7日間貸出の残り枠がない。"
+      },
+      "authorText": {
+        "ja": "貸出枠がいっぱいだ！|生成|カードならまだ使えるみたい。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:player_moon_question"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Moon... Tourism?\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「月面……観光？」"
+      },
+      "authorText": {
+        "ja": "「月の土地？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideStocks1",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Set the price to a random value between {MinimumPrice} and {MaximumPrice}.\nGain that much <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：価格を{MinimumPrice}から{MaximumPrice}のランダムな値に設定する。\nその額の<sprite=\"Point\" name=\"Gold\">を得る。"
+      },
+      "authorText": {
+        "ja": "|戦闘開始時|：このカードは{MinimumPrice}から{MaximumPrice}のランダムな値を得る。\nこのカードを使用した場合、その数値分の<sprite=\"Point\" name=\"Gold\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_c_accept_sakuya"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Thanks a lot. I'm sure Milady has been missing your company.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「本当にありがとうございます。お嬢様もきっと、パチュリー様とのお時間を恋しがっていらっしゃいますよ。」"
+      },
+      "authorText": {
+        "ja": "「本当にありがとうございます。パチュリー様が外出を嫌がっていらっしゃると知ったら、お嬢様も悲しまれるでしょうね。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_darkened"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Hmph! Perhaps the threads shall converge on a black comedy!\"",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ふん！ 運命の糸は、ブラックコメディへと収束するのかもしれないわね！」"
+      },
+      "authorText": {
+        "ja": "「ふん！ 私の慈悲を無下にするとはね。いいわ、どんな結末を迎えるにせよ、せいぜい私を退屈させないでちょうだいね。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_a_exhausted"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Why do I suddenly feel exhausted?\"",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「どうして急に疲れを感じるのかしら？」"
+      },
+      "authorText": {
+        "ja": "「これは……疲れる。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "You can play only |n:7| non-|Created| cards each turn. |Created| cards can always be played.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターンに使用できる非|生成|カードは|n:7|枚までになる。|生成|カードは常に使用できる。"
+      },
+      "authorText": {
+        "ja": "各ターンにプレイできる非|生成|カードは|n:7|枚までになる。|生成|カードはこの制限を受けない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideFlawlessHistory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, gain {Mana}. Breaks if the game is reloaded.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン開始時、{Mana}を得る。ゲームをロードし直すと、この効果は失われる。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}ターンの開始時、{Mana}を得る。時戻しを使用した場合、その周回中はこの効果が失われる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideSuckerPunch",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If the target has |Barrier|, deal just enough damage to break through it. Otherwise, deal {Damage} damage.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象が|バリア|を持つ場合、それを破れるだけのダメージを与える。そうでなければ{Damage}ダメージを与える。"
+      },
+      "authorText": {
+        "ja": "対象が|バリア|を持つ場合、それを破壊できるだけのダメージ+1ダメージを与える。それ以外の場合、{Damage}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "Eventide",
+      "resources": [
+        "AdventureEn.yaml",
+        "AdventureJa.yaml"
+      ],
+      "path": [
+        "Fateweaver",
+        "WishesTooltip"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose one:\nWish for Mana: Act 1's boss rewards include at least 2 shining exhibits of a chosen mana color. If the boss shares that color, all 3 will be.\nWish for Cards: from 20 random cards, choose up to 10. They won't appear for the rest of the run.\nWish for Steady Path: from 3 particularly annoying Act 3 encounters, choose 1. It won't appear.",
+      "sourceResource": "AdventureEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "以下から1つを選ぶ：\nマナを願う：第一章のボス報酬に、選んだ色のマナを持つ光耀展示品が必ず2つ以上含まれる。ボスが同じ色の場合、3つすべてがその色になる。\nカードを願う：ランダムな20枚のカードから最大10枚を選ぶ。選んだカードはこの周回で出現しなくなる。\n安定した道を願う：第三章の特に厄介な遭遇戦3つから1つを選ぶ。選んだ遭遇戦はこの周回で出現しなくなる。"
+      },
+      "authorText": {
+        "ja": "以下から1つ選ぶ：\nマナを願う：第一章の報酬に、特定の色のマナを持つ光耀展示品が必ず2つ以上出現する。\nカードを願う：ランダムな20枚のカードから最大10枚を選ぶ。選んだカードはこの周回で出現しなくなる。\n安定した道を願う：第三章の遭遇戦3つから1つを選ぶ。その遭遇戦はこの周回で出現しなくなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_option_b"
+      ],
+      "sourceLocale": "en",
+      "source": "[Can you limit the changes to my cards?] Pay {0} <sprite=\"Point\" name=\"Gold\">. Enchant 2 cards with random enchantments.",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【カードだけの変更にできない？】{0} <sprite=\"Point\" name=\"Gold\">を支払う。2枚のカードにランダムなエンチャントを付与する"
+      },
+      "authorText": {
+        "ja": "【カードだけの変更にできない？】{0} <sprite=\"Point\" name=\"Gold\"> 失う。ランダムなエンチャントを2枚のカードに付与する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaEscapeVelocity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Collateral|.\nDraw {Value2} cards, then discard a card.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|担保|{Value1}を得る。\nカードを{Value2}枚引き、手札を1枚捨てる。"
+      },
+      "authorText": {
+        "ja": "|担保|{Value1}を得る。\nカードを{Value2}枚引く。\n手札を|e:1|枚捨てる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SustainedEnchantmentStatusEffect",
+        "EnchantmentLine"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#E8735A>{0}</color>: gains |Retain|. When retained, reduce cost by {1} random mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<color=#E8735A>{0}</color>：|保留|を得る。保留されるたびに、ランダムなマナ{1}点分のコストが減少する。"
+      },
+      "authorText": {
+        "ja": "<color=#E8735A>{0}</color>：このカードは|虚無|を失い、|保留|を持つ。このカードが|保留|されるたびに、戦闘終了までランダムなコストが{1}点減少する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaBambooCuttersSuperchat",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana} and {Value1} |Collateral|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}と|担保|{Value1}を得る。"
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|担保|{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ManicEnchantmentStatusEffect",
+        "EnchantmentLine"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#48BAFF>{0}</color>: gains |Exile|. Play twice. Lose {1} life. |d:(life is lost once)|",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<color=#48BAFF>{0}</color>：|廃棄|を持つ。2回使用され、ライフを{1}失う。|d:(ライフを失うのは1回のみ)|"
+      },
+      "authorText": {
+        "ja": "<color=#48BAFF>{0}</color>：このカードは|廃棄|を持つ。このカードは2回使用され、ライフを{1}失う。|d:(ライフを失うのは1回のみ)|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:moon_reveal"
+      ],
+      "sourceLocale": "en",
+      "source": "\"And yet, and yet! For true visionaries, there's an even greater prospect: Moon Tourism!\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ですが、ですが！ 先見の明がある方には、さらに大きな将来性を秘めたものがあります。月面観光です！」"
+      },
+      "authorText": {
+        "ja": "「ですが、先見の明がある方には、さらに魅力的な投資先があります。それは月の土地！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaCosmicRadiation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Collateral|.\nGain |Time Pulse| equal to |n:60%| of your |Collateral|.\n|When discarded|: Play {SelfName}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|担保|{Value1}を得る。\n自分の|担保|の|n:60%|分の|タイムパルス|を得る。\n|このカードを捨てた時|：{SelfName}を使用する。"
+      },
+      "authorText": {
+        "ja": "|担保|{Value1}を得る。\n{PlayerName}が得ている|担保|の|n:60%|分の|タイムパルス|を得る。\nこのカードを捨てた時、このカードを使用する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SpookyEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This card is |Innate|, costs {Mana}, and has |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードは|固有|と|廃棄|を持ち、コストが{Mana}になる。"
+      },
+      "authorText": {
+        "ja": "このカードは|廃棄|と|固有|を持ち、元々のコストが{Mana}になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideLucidDreamPillow",
+        "GapOptionDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore {Rate}% of maximum life ({Value}), then perform all other available Gap actions.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "最大ライフの{Rate}%({Value})を回復し、その後スキマで実行可能な他の行動をすべて行う。"
+      },
+      "authorText": {
+        "ja": "ライフを最大値の{Rate}%({Value})回復する。\nスキマで実行可能な行動を全て行う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:060422d"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Th-that's Nentendo's latest console!\"",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そ、それは『ネンテンドー』の最新ゲーム機！？」"
+      },
+      "authorText": {
+        "ja": "「そのゲーム機—{Censor:select true='外の世界' false='『N天堂』'}の最新のやつだよね！？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fairyconflict",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FairyConflictEn.yaml",
+        "events/FairyConflictJa.yaml"
+      ],
+      "path": [
+        "line:fairy_conflict_sunny"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Red danmaku is the best! It goes faster!\"",
+      "sourceResource": "events/FairyConflictEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「赤い弾幕が最高よ！ だって速いもの！」"
+      },
+      "authorText": {
+        "ja": "「狙いを定めて、速い弾幕を一気に撃ち込む！ これが一番ね！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:moon_tourism_chimata"
+      ],
+      "sourceLocale": "en",
+      "source": "\"It'll be fine! Just like markets, people have a tendency to want what they don't have!\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「心配ご無用です！ 市場と同じで、人は持っていないものを欲しがるものですから！」"
+      },
+      "authorText": {
+        "ja": "「心配はいりませんよ。なぜ月には未開拓の土地が多いのか？ それは、月の民がその価値に気づいていないからです！ だからこそ、皆が気づく前に手に入れるのです！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hecatiatshirt",
+      "assembly": "Eventide",
+      "resources": [
+        "events/HecatiaTshirtEn.yaml",
+        "events/HecatiaTshirtJa.yaml"
+      ],
+      "path": [
+        "line:eventide_hecatia_punch_eirin_warning"
+      ],
+      "sourceLocale": "en",
+      "source": "\"{0}? I barely managed to bring you back.\"",
+      "sourceResource": "events/HecatiaTshirtEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「{0}？ あなたを連れ戻すのも一苦労だったのよ。」"
+      },
+      "authorText": {
+        "ja": "「本当に大丈夫なの？倒れていたあなたを兎たちが運んでくれたのよ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:result_soothing_again"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Perfect for babysitting! Or, eh, I dunno, for putting your opponents to sleep? Maybe a pattern that'll...\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「子守りにぴったり！ それとも、うーん、相手を眠らせるのにもいいのかな？ そんな模様が……」"
+      },
+      "authorText": {
+        "ja": "「子守りで培った技術を活かしたんだ！ これを使えば、みんなの力が抜けて、いつもの力が出せなくなるんだよ！ すごいでしょ？ ……あれ？ これって、自分にも効くんじゃ……？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SoothingEnchantmentStatusEffect",
+        "EnchantmentLine"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#A78BFA>{0}</color>: Apply {1} |Weak| to <b>everyone</b>.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<color=#A78BFA>{0}</color>：<b>全員</b>に|脱力|{1}を与える。"
+      },
+      "authorText": {
+        "ja": "<color=#A78BFA>{0}</color>：|脱力|{1}を受け、敵全体に|脱力|{1}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SustainedEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This card loses |Ethereal| and gains |Retain|. When it is retained, reduce its cost by {CostReduction} random mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードは|虚無|を失い、|保留|を得る。保留されるたびに、ランダムなマナ{CostReduction}点分のコストが減少する。"
+      },
+      "authorText": {
+        "ja": "このカードは|虚無|を失い、|保留|を持つ。このカードが|保留|されるたびに、戦闘終了までランダムなコストが{CostReduction}点減少する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_reward_cleanse_2"
+      ],
+      "sourceLocale": "en",
+      "source": "[{0}] Remove every removable Misfortune from the library.",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【{0}】デッキの除去可能な厄災カードを全て削除する"
+      },
+      "authorText": {
+        "ja": "【{0}】デッキの|厄災|カードを全て削除する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideBluePill",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Mythic exhibits stolen by the culprit:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nThis Exhibit cannot be lost.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "真犯人に盗まれた秘宝：\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nこの展示品は失われない。"
+      },
+      "authorText": {
+        "ja": "真犯人に盗まれた道具：\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nこの展示品は失われない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "doremypillowshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DoremyPillowShopEn.yaml",
+        "events/DoremyPillowShopJa.yaml"
+      ],
+      "path": [
+        "line:doremy_pillow_refuse_result"
+      ],
+      "sourceLocale": "en",
+      "source": "\"If you insist! Sleep well... so that you may face your nightmares boldly.\"",
+      "sourceResource": "events/DoremyPillowShopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そこまで言うなら仕方ないわね！ ぐっすりお休みなさい……悪夢に堂々と立ち向かえるように。」"
+      },
+      "authorText": {
+        "ja": "「そう……いらないのね。可哀相に……せめて、いい夢を。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticBuddhasStoneBowlSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first time a card from each character is played this turn, gain {Mana} and draw {Draw} card. Neutral cards are ignored.\nCharacters played this turn: {PlayedOwners}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各ターン、各キャラクターのカードを初めて使用するたび、{Mana}を得てカードを{Draw}枚引く。共通カードは対象外。\nこのターンに使用したキャラクター：{PlayedOwners}。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン毎にまだ使用していないキャラクターの専用カードを使用するたび、{Mana}を得てカードを{Draw}枚引く。共通カードは対象外。\nこのターンに使用したキャラクター：{PlayedOwners}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fairyconflict",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FairyConflictEn.yaml",
+        "events/FairyConflictJa.yaml"
+      ],
+      "path": [
+        "line:fairy_conflict_win_sunny"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I knew Miss {0}'s style is blazing fast! Here, take this!\"",
+      "sourceResource": "events/FairyConflictEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「やっぱり{0}さんのスタイルは目にも留まらぬ速さよね！ はい、これあげる！」"
+      },
+      "authorText": {
+        "ja": "「やっぱり速い弾幕が一番だよね！ はい、これあげる！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hecatiatshirt",
+      "assembly": "Eventide",
+      "resources": [
+        "events/HecatiaTshirtEn.yaml",
+        "events/HecatiaTshirtJa.yaml"
+      ],
+      "path": [
+        "line:01566ec"
+      ],
+      "sourceLocale": "en",
+      "source": "[Trade Clothes] Gain Exhibit: |Idol T-Shirt (Large)|.",
+      "sourceResource": "events/HecatiaTshirtEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【服を交換する】|変なオタクTシャツ(L)|を手に入れる"
+      },
+      "authorText": {
+        "ja": "【服を受け取る】|変なオタクTシャツ(L)|を手に入れる"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "debut",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DebutEn.yaml",
+        "events/DebutJa.yaml"
+      ],
+      "path": [
+        "line:eventide_debut_discipline_eirin"
+      ],
+      "sourceLocale": "en",
+      "source": "\"A training regimen of my own design. It shortens your life a little, but was it really all that worthy, anyway?\"",
+      "sourceResource": "events/DebutEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「私が考案した鍛錬法よ。少し寿命が縮むけれど、そもそもそれほど価値のある寿命だったのかしら？」"
+      },
+      "authorText": {
+        "ja": "「私が考案した健康体操よ。上半身をしっかり固定して、下半身だけを動かすのがポイントなの。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaApokatastasisPanton",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value2}% of |Collateral|. Each enemy loses that much life. {LossPreview}",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|担保|を{Value2}%失い、敵全体はその失った分のライフを失う。{LossPreview}"
+      },
+      "authorText": {
+        "ja": "{PlayerName}の|担保|を{Value2}%失い、敵全体はその失った|担保|分のライフを失う。{LossPreview}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:eventide_sumireko_exhibit_purchase_leave_expensive"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I don't have that much.\"",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「そんなにお金を持ってないよ。」"
+      },
+      "authorText": {
+        "ja": "「ちょっと高いなあ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaKaguyaChanForever",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Growth|: Increase the damage by {Value1}% of your max life.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|成長|：ダメージを最大ライフの{Value1}%分増やす。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|成長|：ダメージを{PlayerName}の最大ライフの{Value1}%分増やす。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliAttack2",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to |n:100%| of your library size ({Damage}).",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキ枚数の|n:100%|分（{Damage}）のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "デッキの枚数分（{Damage}）のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "Eventide",
+      "resources": [
+        "AdventureEn.yaml",
+        "AdventureJa.yaml"
+      ],
+      "path": [
+        "SuikaSpellcard",
+        "CirnoUltUBigTooltip"
+      ],
+      "sourceLocale": "en",
+      "source": "Cost: 150 <sprite=\"Point\" name=\"Power\">. Maximum: 300 <sprite=\"Point\" name=\"Power\">. Deal 36 damage and apply Cold 3 times to each enemy.",
+      "sourceResource": "AdventureEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "コスト：150 <sprite=\"Point\" name=\"Power\">。最大：300 <sprite=\"Point\" name=\"Power\">。敵全体に36ダメージを与え、冷気を3回与えるする。"
+      },
+      "authorText": {
+        "ja": "コスト：150 <sprite=\"Point\" name=\"Power\">。最大：300 <sprite=\"Point\" name=\"Power\">。敵全体に36ダメージを与え、冷気を3回付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideStocks2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Set the price to a random value between {MinimumPrice} and {MaximumPrice}.\nGain {Price} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：価格を{MinimumPrice}から{MaximumPrice}のランダムな値に設定する。\n{Price} <sprite=\"Point\" name=\"Gold\">を得る。"
+      },
+      "authorText": {
+        "ja": "{Price} <sprite=\"Point\" name=\"Gold\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fairyconflict",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FairyConflictEn.yaml",
+        "events/FairyConflictJa.yaml"
+      ],
+      "path": [
+        "line:fairy_conflict_luna"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Red might be faster, but yellow lasts longer!\"",
+      "sourceResource": "events/FairyConflictEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「赤は速いかもしれないけど、黄色は長持ちするわ！」"
+      },
+      "authorText": {
+        "ja": "「広くばらまいて、粘り強く堅実に攻める弾幕が一番よ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticJeweledBranchOfHouraiSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Plastic Jeweled Branch of Hourai",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "プラスチックの蓬莱の玉の枝"
+      },
+      "authorText": {
+        "ja": "プラスチック製蓬莱の玉の枝"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "MinorBlossomingOfLife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and gain {TotalMana}.\n|When Retained|: Increase {SelfName}'s damage by {Value1} and increase its mana gain by {Mana}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与え、{TotalMana}を得る。\n{SelfName}が|保留|されるたびに、{SelfName}のダメージが{Value1}増加し、得るマナが{Mana}増加する。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{TotalMana}を得る。\nこのカードが|保留|されるたびに、ダメージが{Value1}増加し、得るマナが{Mana}増加する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaPlasticBuddhasStoneBowl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play a card from a character you haven't played a card from this turn, gain {Mana} and draw {Value1} card.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンにまだカードを使用していないキャラクターのカードを使用するたび、{Mana}を得てカードを{Value1}枚引く。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン毎にまだ使用していないキャラクターの専用カードを使用するたび、{Mana}を得てカードを{Value1}枚引く。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_punch_nazrin"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Ouch...\"",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「いたた……」"
+      },
+      "authorText": {
+        "ja": "「いたた……。やれやれ、当たりを引けなかったからって、私に当たらないでくれよ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_base_accept_reply_sakuya"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Some earl grey would be perfect. Please and thank you.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「アールグレイがいいわ。お願いね。」"
+      },
+      "authorText": {
+        "ja": "「ダージリンティーでお願い」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaCopyRight",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a non-X-cost card in the hand. Add a copy of it to the hand. Gain |Collateral| equal to the card's current cost times {Value1}. Then, |Upgrade| it.\nIt temporarily costs 0, has |Exile| and |Ethereal|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のXコストでないカードを1枚選び、そのコピーを1枚手札に加える。そのカードの現在のコスト×{Value1}の|担保|を得る。その後、コピーを|アップグレード|する。\nそのコピーは臨時コスト0で、|廃棄|と|虚無|を持つ。"
+      },
+      "authorText": {
+        "ja": "手札のXコストでないカードを|e:1|枚選び、そのカードの|臨時コスト|0かつ|廃棄|と|虚無|を持つ|アップグレード|済みのコピーを|e:1|枚手札に加える。\nその後、コピー元のカードのコスト×{Value1}の|担保|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:04eeb1a"
+      ],
+      "sourceLocale": "en",
+      "source": "[Refuse — Nothing happens.]",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【遠慮する — 何も起こらない】"
+      },
+      "authorText": {
+        "ja": "【遠慮する】何も起こらない"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SpookyEnchantmentStatusEffect",
+        "EnchantmentLine"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#63A9E8>{0}</color>: gains |Exile| and |Innate|. Costs {1}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<color=#63A9E8>{0}</color>：|廃棄|と|固有|を持つ。コストが{1}になる。"
+      },
+      "authorText": {
+        "ja": "<color=#63A9E8>{0}</color>：このカードは|廃棄|と|固有|を持ち、元々のコストが{1}になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "hecatiatshirt",
+      "assembly": "Eventide",
+      "resources": [
+        "events/HecatiaTshirtEn.yaml",
+        "events/HecatiaTshirtJa.yaml"
+      ],
+      "path": [
+        "line:eventide_hecatia_punch_proceed"
+      ],
+      "sourceLocale": "en",
+      "source": "D O Y O U W I S H T O P R O C E E D ?",
+      "sourceResource": "events/HecatiaTshirtEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "先 へ 進 み ま す か ？"
+      },
+      "authorText": {
+        "ja": "先へ進みますか？"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_option_a"
+      ],
+      "sourceLocale": "en",
+      "source": "[Agree] Replace Basic Attacks, replace the Spell Card with |Moving Great Library|, and gain |{2}|.",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【承諾する】基本攻撃カードを置き換え、スペルカードを|動く大図書館|に置き換え、|{2}|を得る"
+      },
+      "authorText": {
+        "ja": "【承諾する】基本攻撃カードを|本カード|と交換し、スペルカードを|動く大図書館|に置き換え、|{2}|を得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideTShirtCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Idol T-Shirt",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "変なオタクTシャツ"
+      },
+      "authorText": {
+        "ja": "サイン入りの変なオタクTシャツ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:eventide_rinnosuke_purchase_leave_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Leave] Nothing happens.",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【立ち去る】何も起こらない。"
+      },
+      "authorText": {
+        "ja": "[立ち去る] 何も起こらない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "nazrindetect",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NazrinDetectEn.yaml",
+        "events/NazrinDetectJa.yaml"
+      ],
+      "path": [
+        "line:nazrin_reward_philosophy_hp_2"
+      ],
+      "sourceLocale": "en",
+      "source": "[{0}] Choose 1 mana in your mana base and transform it into Philosopher's Mana, then increase maximum life by {1}.",
+      "sourceResource": "events/NazrinDetectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【{0}】マナ基盤のマナを1つ選び、彩色マナに変化させ、最大ライフを{1}増やす"
+      },
+      "authorText": {
+        "ja": "【{0}】マナ基盤のマナを1つ選び、彩色マナに変化させ、最大ライフを{1}得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaAbsoluteLiberty",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|. You are immune to |Scarlet Fate|, |Pyramid-Shaped Puzzle|, |Charm|, and |Sealed|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。|紅色の運命|、|ピラミッド型のパズル|、|妖狐の魅惑|、|封印|の影響を受けなくなる。"
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n{PlayerName}はカードの使用制限やドローの妨害効果を受けなくなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "tewithreat",
+      "assembly": "Eventide",
+      "resources": [
+        "events/TewiThreatEn.yaml",
+        "events/TewiThreatJa.yaml"
+      ],
+      "path": [
+        "line:tewi_threat_refuse_player"
+      ],
+      "sourceLocale": "en",
+      "source": "\"You're seriously trying to blackmail me? If you want it, come take it by force.\"",
+      "sourceResource": "events/TewiThreatEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「本気で脅すつもり？ 欲しいなら、力ずくで奪ってみなさいよ。」"
+      },
+      "authorText": {
+        "ja": "「それで脅してるつもり？奪いたいなら……」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SharpEnchantmentStatusEffect",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage dealt by this card is increased by {Amount}. This amount is 30% of its base damage, rounded up.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードのダメージが{Amount}増加する。この値は元々のダメージの30%（端数切り上げ）。"
+      },
+      "authorText": {
+        "ja": "このカードのダメージを元々の値の30%増加させる。(端数切り上げ)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventideInternecineIatrogenesisSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life during their turn, gain that much |Collateral| instead.\n{LifeLossLine}",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は自分のターン中にライフを失う場合、代わりに同量の|担保|を得る。\n{LifeLossLine}"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン中に{OwnerName}がライフを失う場合、代わりに同量の|担保|を得る。\n{LifeLossLine}\nLifeLossSingle: {OwnerName}が|担保|を得るたび、敵全体はその同量のライフを失う。\nLifeLossStacked: {OwnerName}が|担保|を得るたび、敵全体はその{Level}倍のライフを失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaApokatastasisPanton",
+        "BaseNonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose:\nA) Exile all Status cards in the hand, draw, and discard piles. If you've exiled less than {Value1}, gain |Ward| equal to the remainder.\nB) Lose {Value2}% of |Collateral|. Each enemy loses that much life.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "以下から1つを選ぶ：\nA) 手札、山札、捨て札の状態異常カードを全て廃棄する。廃棄した枚数が{Value1}枚未満なら、不足分と同量の|庇護|を得る。\nB) |担保|を{Value2}%失い、敵全体はその失った分のライフを失う。"
+      },
+      "authorText": {
+        "ja": "|チョイス|：手札、山札、捨て札の|状態異常|を全て|廃棄|し、|廃棄|した枚数が{Value1}枚未満なら不足分と同量の|庇護|を得る。\nもしくは、{PlayerName}の|担保|を{Value2}%失い、敵全体はその失った|担保|分のライフを失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_option_b_invalid_money"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invalid] Requires {0} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【無効】{0} <sprite=\"Point\" name=\"Gold\">が必要"
+      },
+      "authorText": {
+        "ja": "【無効】{0} <sprite=\"Point\" name=\"Gold\">不足"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "economicseminar",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EconomicSeminarEn.yaml",
+        "events/EconomicSeminarJa.yaml"
+      ],
+      "path": [
+        "line:single_stock_chimata"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Keep an eye on its price, even if it means missing breakfast!\"",
+      "sourceResource": "events/EconomicSeminarEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「株価から目を離さないでくださいね、朝食を抜くことになっても！」"
+      },
+      "authorText": {
+        "ja": "「いい選択ですね。あとは、株価の動きをこまめに確認してください。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideNaggingQuestion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn|: Lose {Value1} random mana.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|このカードを引いた時|：ランダムなマナ{Value1}点を失う。"
+      },
+      "authorText": {
+        "ja": "このカードを引いた時、ランダムなマナ{Value1}点を失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_friend_a_reply_cirno"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Huh. What in the world have you been reading? Whatever. Proceed with the experiment. Now, I can help tune your affinity with these jewels.\"",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「あら。いったい何を読んでいるのかしら？ まあいいわ。実験を続けましょう。今度はこの宝珠との親和性を調整するのを手伝ってあげるわ。」"
+      },
+      "authorText": {
+        "ja": "「紙の手触りも、インクの匂いもないものを本と呼ぶ価値があるのかしら。……まあいいわ。実験を続けましょう。今度はこの宝珠との親和性を調整するのを手伝ってあげるわ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_option_c_invalid"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invalid] Patchouli has no unclaimed books left.",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【無効】パチュリーに未入手の本が残っていない"
+      },
+      "authorText": {
+        "ja": "【無効】役立ちそうな本が残っていない"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "anunmovingportablelibrary",
+      "assembly": "Eventide",
+      "resources": [
+        "events/AnUnmovingPortableLibraryEn.yaml",
+        "events/AnUnmovingPortableLibraryJa.yaml"
+      ],
+      "path": [
+        "line:eventide_patchouli_relevance"
+      ],
+      "sourceLocale": "en",
+      "source": "\"And what does that have to do with me?\"",
+      "sourceResource": "events/AnUnmovingPortableLibraryEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「それが私と何の関係があるの？」"
+      },
+      "authorText": {
+        "ja": "「つまり、どういうこと？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:eventide_rinnosuke_purchase_invalid"
+      ],
+      "sourceLocale": "en",
+      "source": "[Invalid] You need {0} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【無効】{0} <sprite=\"Point\" name=\"Gold\">が必要。"
+      },
+      "authorText": {
+        "ja": "[無効] {0} <sprite=\"Point\" name=\"Gold\">が必要。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "narekopuzzle",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NarekoPuzzleEn.yaml",
+        "events/NarekoPuzzleJa.yaml"
+      ],
+      "path": [
+        "line:eventide_nareko_question"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Which of these characters matches both conditions?\n|{0}.|\n|{1}.|\"",
+      "sourceResource": "events/NarekoPuzzleEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「次のうち、2つの条件を両方満たすキャラクターは誰？\n|{0}。|\n|{1}。|」"
+      },
+      "authorText": {
+        "ja": "「次のうち、2つの条件を両方満たすキャラクターは誰？Danbooruとは日本で言うところのpixivのようなサイトのことよ！」\n|{0}|\n|{1}|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:option_spooky"
+      ],
+      "sourceLocale": "en",
+      "source": "[The Spooky One] Pay {0} <sprite=\"Point\" name=\"Gold\">. Enchant a non-ability, non-teammate without exile, costing up to 3, with |Spooky|.",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【びっくりする弾幕】{0} <sprite=\"Point\" name=\"Gold\">支払う。コスト3以下で、能力カードでもパートナーでもない、廃棄を持たないカード1枚に|不意打ち|を付与する"
+      },
+      "authorText": {
+        "ja": "【びっくりする弾幕】{0} <sprite=\"Point\" name=\"Gold\">支払う。コスト3以下で、能力カードでもパートナーでもない、|廃棄|を持たないカード1枚に|不意打ち|を付与する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "debut",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DebutEn.yaml",
+        "events/DebutJa.yaml"
+      ],
+      "path": [
+        "line:eventide_debut_blue_pill_result"
+      ],
+      "sourceLocale": "en",
+      "source": "You feel refreshed, which lets you recall all the stolen exhibits that possessed a mythical-level power: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
+      "sourceResource": "events/DebutEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "気分がすっきりし、強大な力を持つ盗まれた展示品の記憶がよみがえった：|{0}|、|{1}|、|{2}|、|{3}|、|{4}|、|{5}|。"
+      },
+      "authorText": {
+        "ja": "気分が良くなり、盗まれた道具のイメージが頭に流れ込んできた。：|{0}|、|{1}|、|{2}|、|{3}|、|{4}|、|{5}|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sacrificetothesnake",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SacrificeToTheSnakeEn.yaml",
+        "events/SacrificeToTheSnakeJa.yaml"
+      ],
+      "path": [
+        "line:top_card_option"
+      ],
+      "sourceLocale": "en",
+      "source": "[Throw in the top card] Transform |{0}|.",
+      "sourceResource": "events/SacrificeToTheSnakeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【一番上のカードを捧げる】|{0}|を変化させる"
+      },
+      "authorText": {
+        "ja": "【カードを捧げる】 |{0}|を変化させる"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideStocks3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: Set the price to a random value between {LowMinimumPrice} and {LowMaximumPrice}, or between {HighMinimumPrice} and {HighMaximumPrice}.\nGain {Price} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：価格を{LowMinimumPrice}から{LowMaximumPrice}、または{HighMinimumPrice}から{HighMaximumPrice}のランダムな値に設定する。\n{Price} <sprite=\"Point\" name=\"Gold\">を得る。"
+      },
+      "authorText": {
+        "ja": "{Price} <sprite=\"Point\" name=\"Gold\">を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePatchouliSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "You may play {Level} more non-|Created| cards this turn. At 0, non-|Created| cards cannot be played. Resets to 7 at the start of each turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターンに、あと{Level}枚まで非|生成|カードを使用できる。0になると、非|生成|カードは使用できなくなる。各ターン開始時に7に戻る。"
+      },
+      "authorText": {
+        "ja": "各ターンでプレイできる非|生成|カードは|e:7|枚までになる。（残り{Level}枚）残り枚数が0になると、非|生成|カードはプレイできなくなる。|生成|カードはこの制限を受けない。{OwnerName}のターン開始時に残り枚数は|e:7|に戻る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideTealPillow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After |drinking tea| at a Gap, |Enchant| a random card with |Swift|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スキマで|一服|した後、ランダムなカード1枚に|迅速|の|エンチャント|を付与する。"
+      },
+      "authorText": {
+        "ja": "スキマで|一服|を選んだとき、ランダムなカード1枚に|俊敏|を付与する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "ManicEnchantmentStatusEffect",
+        "OptionBrief"
+      ],
+      "sourceLocale": "en",
+      "source": "Give a card |Exile|. It is played twice, and you lose 3 life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カード1枚に|廃棄|を付与する。そのカードは2回使用され、ライフを3失う。"
+      },
+      "authorText": {
+        "ja": "このカードは|廃棄|を持つ。このカードを使用した場合2回使用され、ライフを3失う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:result_spooky_again"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Good choice! Very good! It might be... not very scary, but the surprise factor is real, trust me!\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「いい選択だね！ すごくいいよ！ ……あんまり怖くないかもしれないけど、びっくりさせる効果は本物だよ、信じて！」"
+      },
+      "authorText": {
+        "ja": "「やっぱりこれだよね！ 不意打ちで相手をびっくりさせるんだ！ ……まあ、そんなに怖くないかもしれないけどさ。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:result_soothing"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Perfect for babysitting! Or, eh, I dunno, for putting your opponents to sleep? Maybe a pattern that'll...\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「子守りにぴったり！ それとも、うーん、相手を眠らせるのにもいいのかな？ そんな模様が……」"
+      },
+      "authorText": {
+        "ja": "「子守りで培った技術を活かしたんだ！ これを使えば、みんなの力が抜けて、いつもの力が出せなくなるんだよ！ すごいでしょ？ ……あれ？ これって、自分にも効くんじゃ……？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideHakugyokurouInvitation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Upon pickup, gain {Value1} max life. While you hold this, Youmu and Mystia will not appear.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "取得時、最大ライフを{Value1}増加させる。所持している間、妖夢とミスティアは出現しなくなる。"
+      },
+      "authorText": {
+        "ja": "取得時、{PlayerName}の最大ライフを{Value1}増加させる。所持している間、妖夢とミスティアは出現しなくなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideDawnsHourglass",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Starting with |Natural Turn| {Value1}, lose {Value2} life at its start, then increase this amount by {Value2} for the rest of combat. In each subsequent Act, this starts {Value3} |Natural Turn|s earlier.\nThis Exhibit cannot be lost.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|通常ターン|{Value1}から、そのターン開始時にライフを{Value2}失い、以降は戦闘終了まで、失う量が{Value2}ずつ増加する。以降の各章では、開始が{Value3}|通常ターン|ずつ早くなる。\nこの展示品は失われない。"
+      },
+      "authorText": {
+        "ja": "{Value1}回目の|通常ターン|開始時から、{PlayerName}の|通常ターン|開始時ごとにライフを{Value2}失う。以降、|通常ターン|開始時ごとに失うライフが{Value2}ずつ増加する。この増加は戦闘終了まで続く。章が進むごとに、発動開始する|通常ターン|が{Value3}ずつ早くなる。\nこの展示品は失われない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_story_sakuya_answer"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Too strong? Nonsense! Black as midnight and sharp as the first stab of winter frost is the best! It would seem that fairy has potential indeed...\"",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「濃すぎる？ 馬鹿なことを！ 真夜中のように黒く、冬の初霜が刺すように鋭いのが最高なのよ！ その妖精、確かに見込みがありそうね……」"
+      },
+      "authorText": {
+        "ja": "「あら、そんなに淹れるのが下手だったの？ せっかくの才能も、腕が伴わなければ宝の持ち腐れね……。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaMassProducedFireRatsRobe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When drawn:| Apply {Value1} |Lock On| to <b>everyone</b>.\nRemove {PlayerName}'s |Lock On|. For each removed, gain {Value2} |Barrier| and {FirepowerPerStack} |Firepower|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|このカードを引いた時|：<b>全員</b>に|ロックオン|{Value1}を与える。\n{PlayerName}の|ロックオン|を全て取り除く。取り除いたロックオン1つにつき、{Value2}|バリア|と|火力|{FirepowerPerStack}を得る。"
+      },
+      "authorText": {
+        "ja": "このカードを引いた時、|ロックオン|{Value1}を受け、敵全体に|ロックオン|{Value1}を与える。\n{PlayerName}の|ロックオン|を全て解除する。解除した|ロックオン|の値|e:1|につき{Value2}|バリア|と|火力|{FirepowerPerStack}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "budusuanming",
+      "assembly": "Eventide",
+      "resources": [
+        "events/BuduSuanmingEn.yaml",
+        "events/BuduSuanmingJa.yaml"
+      ],
+      "path": [
+        "line:0152f90"
+      ],
+      "sourceLocale": "en",
+      "source": "[Dream Interpretation] Pay {0} <sprite=\"Point\" name=\"Gold\">. Reveal the first Friend Event in the second Act.",
+      "sourceResource": "events/BuduSuanmingEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【夢占い】 {0} <sprite=\"Point\" name=\"Gold\">支払い、第二章で最初に起こるイベントを明らかにする"
+      },
+      "authorText": {
+        "ja": "【夢占い】{0} <sprite=\"Point\" name=\"Gold\">支払い、第二章で最初に発生するイベントを明らかにする"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideLucidDreamPillow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Replaces the ability to drink tea at Gaps with |Lucid Dreaming|, which performs all available Gap actions.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スキマでの一服が|明晰夢|に置き換わる。これはスキマで実行可能な行動をすべて行う。"
+      },
+      "authorText": {
+        "ja": "スキマの|一服|が|明晰夢|に置き換わる。これを実行した場合、スキマで実行可能な行動を全て行う。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "VampireShoot1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Debut|: Gain {Value1} life. Excess healing is converted into |Barrier|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|初見|：ライフを{Value1}回復する。超過した回復量は|バリア|に変換される。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|初見|：ライフを{Value1}回復する。回復量がライフ上限を超えた場合その数値分の|バリア|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_intro_2"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I may be harsh, yet not heartless. For but a simple reprieve from my boredom, I could weave a tale most fitting for our incident resolver. Will you lend a hand in alleviating it with but a mere performance?\"",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「私は厳しいけれど、冷たい人間ではないわ。ほんのひとときでも退屈を紛らわせてくれるなら、異変解決人にふさわしい物語を紡いであげてもいいのよ。ささやかな余興で、その退屈を和らげてくれないかしら？」"
+      },
+      "authorText": {
+        "ja": "「他人の運命を眺めるのは楽しいものだけれど、たまには自分で筋書きを変えてみるのも悪くないわね。異変解決に奮闘するあなたに、少しくらい手を貸してあげてもいいわ。……もちろん、ただでというわけにはいかないわ。そうね、私の退屈を紛らわせるだけの余興を見せてちょうだい。」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sacrificetothesnake",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SacrificeToTheSnakeEn.yaml",
+        "events/SacrificeToTheSnakeJa.yaml"
+      ],
+      "path": [
+        "line:whole_deck_offer"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Observe: old knowledge is shed, and glorious knowledge rises in its wake! Come, grasp it: a newborn of purity!\"",
+      "sourceResource": "events/SacrificeToTheSnakeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「見よ！ 古き知識は脱ぎ捨てられ、その跡に輝かしい知識が立ち上がる！ さあ、掴め、純粋なる新生児を！」"
+      },
+      "authorText": {
+        "ja": "「さあ、儀式は成った！ 古き知識は失われ、新たな知識がここに生まれた！ 失われたものを嘆く必要はない。これぞ知識のあるべき姿なのだ！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "spookyworkshop",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SpookyWorkshopEn.yaml",
+        "events/SpookyWorkshopJa.yaml"
+      ],
+      "path": [
+        "line:after_spook"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Whoa, {0}? Have I scared you? Maybe just a little? Maybe a teensy bit?\"",
+      "sourceResource": "events/SpookyWorkshopEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「わっ、{0}さん！？ 驚いた？ ちょっとだけ？ ほんのちょっぴり？」"
+      },
+      "authorText": {
+        "ja": "「わっ、{0}さん！ 驚いた？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "narekopuzzle",
+      "assembly": "Eventide",
+      "resources": [
+        "events/NarekoPuzzleEn.yaml",
+        "events/NarekoPuzzleJa.yaml"
+      ],
+      "path": [
+        "line:eventide_nareko_intro"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I finally found a new guinea pig!\"",
+      "sourceResource": "events/NarekoPuzzleEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ようやく新しい実験台を見つけたわ！」"
+      },
+      "authorText": {
+        "ja": "「やった！久しぶりの挑戦者ね！」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "eternityascension",
+      "assembly": "Eventide",
+      "resources": [
+        "events/EternityAscensionEn.yaml",
+        "events/EternityAscensionJa.yaml"
+      ],
+      "path": [
+        "line:0f513e5"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Err... could you spare me some of that power?\"",
+      "sourceResource": "events/EternityAscensionEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「えーと……あんたの力を私に分けてくれるの？」"
+      },
+      "authorText": {
+        "ja": "「えーと……あんたの力を分けてくれるの？」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Eventide",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml"
+      ],
+      "path": [
+        "EventideDangerouslyDaringDanmakuDuplicator",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first |Attack| card played each combat is played twice.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各戦闘で最初に使用する|攻撃|カードは2回使用される。"
+      },
+      "authorText": {
+        "ja": "各戦闘で最初にプレイした攻撃カードは2回使用される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaDistortedFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|. You may |Exile| a |Created| card. If you did, gain {Mana}.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。|生成|カードを1枚|廃棄|してもよい。そうした場合、{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n手札の|生成|カードを最大|e:1|枚|廃棄|し、|廃棄|した場合、{Mana}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "rinnosuketrade",
+      "assembly": "Eventide",
+      "resources": [
+        "events/RinnosukeTradeEn.yaml",
+        "events/RinnosukeTradeJa.yaml"
+      ],
+      "path": [
+        "line:06c2fe7"
+      ],
+      "sourceLocale": "en",
+      "source": "[Trade] Sell |{0}|, receive {1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "events/RinnosukeTradeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【取引】|{0}|を売って、{1} <sprite=\"Point\" name=\"Gold\">を得る"
+      },
+      "authorText": {
+        "ja": "【取引】|{0}|を売って、 {1} <sprite=\"Point\" name=\"Gold\">を得る"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "patchouliphilosophy",
+      "assembly": "Eventide",
+      "resources": [
+        "events/PatchouliPhilosophyEn.yaml",
+        "events/PatchouliPhilosophyJa.yaml"
+      ],
+      "path": [
+        "line:01cdad3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Accept — Choose a colored base mana, and convert it into Philosopher's Mana.]",
+      "sourceResource": "events/PatchouliPhilosophyEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【お言葉に甘えて — マナ基盤の色付きマナを1つ選び、彩色マナに変換する】"
+      },
+      "authorText": {
+        "ja": "【お言葉に甘えて】{0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:07a7bdc"
+      ],
+      "sourceLocale": "en",
+      "source": "[Purchase] Pay {0} <sprite=\"Point\" name=\"Gold\"> to get one of three Rare cards.",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【購入】{0} <sprite=\"Point\" name=\"Gold\">支払い、三枚のレアカードの内一枚を購入する"
+      },
+      "authorText": {
+        "ja": "【取引】 {0} <sprite=\"Point\" name=\"Gold\">支払い、三枚のレアカードの内一枚を購入する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticJewelFromTheDragonsNeckSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After a card is discarded, play it, then exile it.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが捨てられた後、そのカードを使用し、その後廃棄する。"
+      },
+      "authorText": {
+        "ja": "カードを効果で捨てた場合、そのカードを使用して|廃棄|する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideTShirtCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|When drawn|: Gain {Value1} |Lock On|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|このカードを引いた時|：|ロックオン|{Value1}を受ける。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\nこのカードを引いた時、|ロックオン|{Value1}を受ける。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "yuukaenchant",
+      "assembly": "Eventide",
+      "resources": [
+        "events/YuukaEnchantEn.yaml",
+        "events/YuukaEnchantJa.yaml"
+      ],
+      "path": [
+        "line:take_sunflower"
+      ],
+      "sourceLocale": "en",
+      "source": "[Take Sunflower] Enchant an unenchanted Skill card that costs more than 0 with |Blooming|.",
+      "sourceResource": "events/YuukaEnchantEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【ヒマワリを受け取る】エンチャントされておらず、コストが0ではないスキルカード1枚に|開花|を付与する"
+      },
+      "authorText": {
+        "ja": "【ヒマワリを受け取る】 コストが0ではないスキルカード1枚に|開花|を付与する"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sumirekogathering",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SumirekoGatheringEn.yaml",
+        "events/SumirekoGatheringJa.yaml"
+      ],
+      "path": [
+        "line:05de04c"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Deal!\"",
+      "sourceResource": "events/SumirekoGatheringEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「ぜひぜひ！」"
+      },
+      "authorText": {
+        "ja": "「ぜひぜひ！」\n（相場よりだいぶ高い、儲かったわ～）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SoothingEnchantmentStatusEffect",
+        "OptionBrief"
+      ],
+      "sourceLocale": "en",
+      "source": "When this card is played, apply 2 |Weak| to <b>everyone</b>.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードを使用すると、<b>全員</b>に|脱力|2を与える。"
+      },
+      "authorText": {
+        "ja": "このカードを使用するとプレイヤーは|脱力||e:2|を受け、敵全体に|脱力||e:2|を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "EventidePlasticJeweledBranchOfHouraiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All non-Philosopher's mana gained is converted to <sprite=\"ManaSprite\" name=\"P\">. Unspent mana isn't lost at the end of the turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "得る彩色マナ以外のマナは全て<sprite=\"ManaSprite\" name=\"P\">に変換される。ターン終了時に未使用のマナは失われない。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}が得るマナは全て<sprite=\"ManaSprite\" name=\"P\">になり、ターン終了時に残ったマナが失われなくなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Eventide",
+      "resources": [
+        "cardsEn.yaml",
+        "cardsJa.yaml"
+      ],
+      "path": [
+        "EventideHecatiaProtectYourOshi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|, {Shield} |Barrier|, {Value1} |Lock On|, and {Value2} |Collateral|.",
+      "sourceResource": "cardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|、{Shield}|バリア|、|担保|{Value2}を得て、|ロックオン|{Value1}を受ける。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{Shield}|バリア|を得る。\n|担保|{Value2}を得る。\n|ロックオン|{Value1}を受ける。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "fateweaver",
+      "assembly": "Eventide",
+      "resources": [
+        "events/FateweaverEn.yaml",
+        "events/FateweaverJa.yaml"
+      ],
+      "path": [
+        "line:fateweaver_story_marisa"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I was brewing up the ultimate magic-boosting elixir at home when I realized something! My magical knowledge has already become immense and flawless and everything, I am pretty much already perfect! So I drank it and, naturally, nothing happened!\"",
+      "sourceResource": "events/FateweaverEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「家で究極の魔力増強薬を調合してたら、ふと気づいたんだ！ 私の魔法の知識はもう膨大で完璧で、何もかも完璧で、私はほとんどもう完璧じゃないか！ だから飲んでみたけど、当然、何も起こらなかったぜ！」"
+      },
+      "authorText": {
+        "ja": "「家で究極の魔力増強薬を調合して、飲んでみたんだが、何も起こらなかったんだ。そこでふと思ったんだ！ 私の魔法の力は膨大で、すでに完璧！ そりゃあ、飲んでも何も起こらないよな！ 」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "debut",
+      "assembly": "Eventide",
+      "resources": [
+        "events/DebutEn.yaml",
+        "events/DebutJa.yaml"
+      ],
+      "path": [
+        "line:eventide_debut_option_destiny"
+      ],
+      "sourceLocale": "en",
+      "source": "[Destiny] Turn on |Reveal Fate| for this run. Remilia becomes much more likely to appear.",
+      "sourceResource": "events/DebutEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【運命】 この周回で|運命を知る|を有効にする。レミリアが出現する確率が大幅に上がる"
+      },
+      "authorText": {
+        "ja": "【運命】 この周回で|e:イベント||運命の織り手|を有効にする。レミリアが出現する確率が大幅に上がる"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Eventide",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "SustainedEnchantmentStatusEffect",
+        "EtherealEnchantmentLine"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#E8735A>{0}</color>: loses |Ethereal|, gains |Retain|. When retained, reduce cost by {1} random mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "<color=#E8735A>{0}</color>：|虚無|を失い、|保留|を得る。保留されるたびに、ランダムなマナ{1}点分のコストが減少する。"
+      },
+      "authorText": {
+        "ja": "<color=#E8735A>{0}</color>：このカードは|虚無|を失い、|保留|を持つ。このカードが|保留|されるたび、ランダムなコストが{1}点減少する。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "atransformativeencounter",
+      "assembly": "Eventide",
+      "resources": [
+        "events/ATransformativeEncounterEn.yaml",
+        "events/ATransformativeEncounterJa.yaml"
+      ],
+      "path": [
+        "line:mamizou_option_learn"
+      ],
+      "sourceLocale": "en",
+      "source": "[Learn Shapeshifting] Lose {0} <sprite=\"Point\" name=\"Gold\">. Choose 1 out of 3 random characters and add their cards to the card pool.",
+      "sourceResource": "events/ATransformativeEncounterEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【化け方を教わる】 {0} <sprite=\"Point\" name=\"Gold\">支払う。ランダムな3人のキャラクターから1人を選び、そのカードをカードプールに加える"
+      },
+      "authorText": {
+        "ja": "【化け方を教わる】 {0} <sprite=\"Point\" name=\"Gold\">支払う。3人の主人公から1人を選ぶ。その人物のカードが出現するようになる"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "sacrificetothesnake",
+      "assembly": "Eventide",
+      "resources": [
+        "events/SacrificeToTheSnakeEn.yaml",
+        "events/SacrificeToTheSnakeJa.yaml"
+      ],
+      "path": [
+        "line:whole_deck_result"
+      ],
+      "sourceLocale": "en",
+      "source": "\"I can see it: relief written on your face. Let us hunt together sometime.\"",
+      "sourceResource": "events/SacrificeToTheSnakeEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "「分かるよ、君の顔には安堵が浮かんでいる。いつか一緒に狩りをしよう。」"
+      },
+      "authorText": {
+        "ja": "「気に入ってくれたみたいだね！ イイネ！ 今度は一緒に狩りをしよう！」"
+      }
+    }
+  ]
+}

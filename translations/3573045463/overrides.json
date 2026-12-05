@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "workshopId": "3573045463",
+  "entries": [
+    {
+      "assembly": "RngFix",
+      "type": "RngFix.Patches.Debug.RngGetDebugCardDef",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "Card",
+      "path": [
+        "RngGetDebugCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Sus:{ShouldSuspend} ({SuspendCost})\nNat:{NaturalCost}\nActual:{Cost}",
+      "values": {
+        "zh-Hans": "是否延缓：{ShouldSuspend}（{SuspendCost}）\n常规费用：{NaturalCost}\n实际费用：{Cost}",
+        "zh-Hant": "是否延緩：{ShouldSuspend}（{SuspendCost}）\n常規費用：{NaturalCost}\n實際費用：{Cost}",
+        "ja": "延期判定：{ShouldSuspend}（{SuspendCost}）\n通常コスト：{NaturalCost}\n実際のコスト：{Cost}",
+        "ko": "유예 여부: {ShouldSuspend} ({SuspendCost})\n일반 코스트: {NaturalCost}\n실제 코스트: {Cost}",
+        "es": "Suspensión: {ShouldSuspend} ({SuspendCost})\nCoste normal: {NaturalCost}\nCoste real: {Cost}",
+        "fr": "Suspension : {ShouldSuspend} ({SuspendCost})\nCoût normal : {NaturalCost}\nCoût réel : {Cost}",
+        "de": "Aussetzen: {ShouldSuspend} ({SuspendCost})\nNormale Kosten: {NaturalCost}\nTatsächliche Kosten: {Cost}",
+        "uk": "Призупинення: {ShouldSuspend} ({SuspendCost})\nЗвичайна вартість: {NaturalCost}\nФактична вартість: {Cost}",
+        "ru": "Приостановка: {ShouldSuspend} ({SuspendCost})\nОбычная цена: {NaturalCost}\nФактическая цена: {Cost}",
+        "hu": "Felfüggesztés: {ShouldSuspend} ({SuspendCost})\nSzokásos költség: {NaturalCost}\nTényleges költség: {Cost}",
+        "pl": "Zawieszenie: {ShouldSuspend} ({SuspendCost})\nZwykły koszt: {NaturalCost}\nRzeczywisty koszt: {Cost}",
+        "vi": "Tạm hoãn: {ShouldSuspend} ({SuspendCost})\nChi phí thông thường: {NaturalCost}\nChi phí thực tế: {Cost}"
+      }
+    }
+  ]
+}

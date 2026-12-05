@@ -1,0 +1,746 @@
+{
+  "schema": 1,
+  "workshopId": "3826861502",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModStalwartSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until the start of {PlayerName}'s next turn, take {Level} less Attack damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の{PlayerName}のターン開始時まで、受ける攻撃ダメージが{Level}減る。"
+      },
+      "authorText": {
+        "ja": "次のターン開始時まで、受ける攻撃ダメージが{Level}減る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModYuugiFriend",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}Deal {Damage} |Accurate| damage to all enemies. (Damage increases by half of your missing life, rounded down)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendU}모든 적에게 |명중| 피해를 {Damage} 줍니다. (잃은 체력의 절반만큼 피해가 증가합니다)"
+      },
+      "authorText": {
+        "ko": "{FriendU}모든 적에게 |정밀| 피해를 {Damage} 줍니다. (잃은 체력의 절반만큼 피해가 증가합니다)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModGiantSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When |Density| is used by an attack, up to 10 |Density| remains instead of being lost.\nAt the start of {PlayerName}'s turn, lose {Count} |Firepower| and gain {Level} |Density|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|密|が攻撃で使われるとき、10までは|密|が失われずに残る。\n{PlayerName}のターン開始時、|火力|を{Count}失い、|密|{Level}を得る。",
+        "ko": "|밀|이 공격에 사용될 때, |밀| 10까지는 잃지 않고 남습니다.\n{PlayerName}의 턴 시작 시, |화력|을 {Count} 잃고 |밀|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|密|が攻撃で使われるとき、10までは失われずに残る。\n{PlayerName}のターン開始時、|火力|を{Count}失い、|密|{Level}を得る。",
+        "ko": "|밀|이 공격에 사용될 때, 10까지는 잃지 않고 남습니다.\n{PlayerName}의 턴 시작 시, |화력|을 {Count} 잃고 |밀|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModPureMist",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} {Value1:plural one='card' other='cards'} in hand to |Exile|, and draw that many cards.\nApply {Value1} |Weak| and {Value1} |Lock On| to all enemies, and gain {Value2} |Sparseness|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を最大{Value1}枚まで選び|廃棄|し、同じ枚数だけカードを引く。\n敵全体に|脱力|{Value1}と|ロックオン|{Value1}を与え、|疎|{Value2}を得る。",
+        "ko": "손에 있는 카드를 최대 {Value1}장까지 선택해 |소멸|시키고, 같은 장수만큼 카드를 뽑습니다.\n모든 적에게 |허약|을 {Value1}, |록온|을 {Value1} 주고, |소|를 {Value2} 얻습니다.",
+        "zh-Hans": "选择手牌中最多 {Value1} 张牌|放逐|，并抽取等量的牌。\n对所有敌人施加 {Value1} 回合|虚弱|和 {Value1} 层|锁定|，获得 {Value2} 层|疏|。",
+        "zh-Hant": "選擇手牌中最多 {Value1} 張牌|放逐|，並抽取等量的牌。\n對所有敵人施加 {Value1} 回合|虛弱|和 {Value1} 層|鎖定|，獲得 {Value2} 層|疏|。"
+      },
+      "authorText": {
+        "ja": "手札を最大{Value1}枚まで選び|廃棄|し、|廃棄|した枚数と同じだけカードを引く。\n敵全体に|脱力|{Value1}と|ロックオン|{Value1}を与え、|疎|{Value2}を得る。",
+        "ko": "손에 있는 카드를 최대 {Value1}장까지 선택해 |소멸|시키고, |소멸|시킨 장수만큼 카드를 뽑습니다.\n모든 적에게 |허약|을 {Value1}, |록 온|을 {Value1} 주고, |소|를 {Value2} 얻습니다.",
+        "zh-Hans": "选择手牌中最多 {Value1} 张牌|放逐|，并抽取等量的牌。\n对所有敌人施加 {Value1} 层|虚弱|和 {Value1} 层|锁定|，获得 {Value2} 层|疏|。",
+        "zh-Hant": "選擇手牌中最多 {Value1} 張牌|放逐|，並抽取等量的牌。\n對所有敵人施加 {Value1} 層|虛弱|和 {Value1} 層|鎖定|，獲得 {Value2} 層|疏|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModThreeDayFeast",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards, gain {Mana}, and add {Value2} |Mini Suika| to your hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "抽 {Value1} 张牌，获得{Mana}，并将 {Value2} 张|迷你萃香|加入手中。",
+        "zh-Hant": "抽 {Value1} 張牌，獲得{Mana}，並將 {Value2} 張|迷你萃香|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "抽 {Value1} 张牌，获得 {Mana}，并将 {Value2} 张|迷你萃香|加入手中。",
+        "zh-Hant": "抽 {Value1} 張牌，獲得 {Mana}，並將 {Value2} 張|迷你萃香|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModPurgatory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply {Value1} |Weak| to all enemies.\nChoose up to {Value1} {Value1:plural one='card' other='cards'} in hand to |Exile|, and gain {Value2} |Density| for each card |Exiled|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage} 주고, |허약|을 {Value1} 줍니다.\n손에 있는 카드를 최대 {Value1}장까지 선택해 |소멸|시키고, |소멸|시킨 카드 1장당 |밀|을 {Value2} 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，施加 {Value1} 回合|虚弱|。\n选择手牌中最多 {Value1} 张牌|放逐|，每|放逐| 1 张牌便获得 {Value2} 层|密|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害，施加 {Value1} 回合|虛弱|。\n選擇手牌中最多 {Value1} 張牌|放逐|，每|放逐| 1 張牌便獲得 {Value2} 層|密|。"
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage} 주고, |탈력| {Value1}을 줍니다.\n손에 있는 카드를 최대 {Value1}장까지 선택해 |소멸|시키고, |소멸|시킨 카드 1장당 |밀|을 {Value2} 얻습니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，施加 {Value1} 层|虚弱|。\n选择手牌中最多 {Value1} 张牌|放逐|，每|放逐| 1 张牌便获得 {Value2} 层|密|。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害，施加 {Value1} 層|虛弱|。\n選擇手牌中最多 {Value1} 張牌|放逐|，每|放逐| 1 張牌便獲得 {Value2} 層|密|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModWeightStrike",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {Value1} |Lock On|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n대상에게 |록온|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n대상에게 |록 온|을 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModDenseFog",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} cards in hand to |Exile|, and gain {Block} |Block| and 1 |Sparseness| for each card |Exiled|.\nIf at least 1 |Mini Suika| was |Exiled| this way, also gain {Value2} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを最大{Value1}枚まで選び|廃棄|する。|廃棄|したカード1枚につき、{Block}|ブロック|と|疎|1を得る。\nこの効果で|チビ萃香|を1枚以上|廃棄|したなら、さらに|グレイズ|{Value2}を得る。",
+        "ko": "손에 있는 카드를 최대 {Value1}장까지 선택해 |소멸|시킵니다. |소멸|시킨 카드 1장당 |방어|를 {Block}, |소|를 1 얻습니다.\n이 효과로 |꼬마 스이카|를 1장 이상 |소멸|시켰다면, 추가로 |그레이즈|를 {Value2} 얻습니다.",
+        "zh-Hans": "选择手牌中最多 {Value1} 张牌|放逐|，每|放逐| 1 张获得 {Block} 点|格挡|与 1 层|疏|。\n若以此法|放逐|了至少 1 张|迷你萃香|，额外获得 {Value2} 层|闪避|。",
+        "zh-Hant": "選擇手牌中最多 {Value1} 張牌|放逐|，每|放逐| 1 張獲得 {Block} 點|格擋|與 1 層|疏|。\n若以此法|放逐|了至少 1 張|迷你萃香|，額外獲得 {Value2} 層|閃避|。"
+      },
+      "authorText": {
+        "ja": "手札のカードを最大{Value1}枚まで選び|廃棄|し、1枚につき{Block}|ブロック|と|疎|1を得る。\nこの効果で|チビ萃香|を1枚以上|廃棄|したなら、さらに|グレイズ|{Value2}を得る。",
+        "ko": "손에 있는 카드를 최대 {Value1}장까지 선택해 |소멸|시키고, 1장당 {Block} |블록|과 |소|를 1 얻습니다.\n이 효과로 |꼬마 스이카|를 1장 이상 |소멸|시켰다면, 추가로 |그레이즈|를 {Value2} 얻습니다.",
+        "zh-Hans": "选择手牌中最多 {Value1} 张牌|放逐|，每张获得 {Block} 点|格挡|与 1 层|疏|。\n若以此法|放逐|了至少 1 张|迷你萃香|，额外获得 {Value2} 层|闪避|。",
+        "zh-Hant": "選擇手牌中最多 {Value1} 張牌|放逐|，每張獲得 {Block} 點|格擋|與 1 層|疏|。\n若以此法|放逐|了至少 1 張|迷你萃香|，額外獲得 {Value2} 層|閃避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModExhibitG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Mana} to your Mana Base. |Suika|'s unique cards will now appear.\nAt the start of combat, gain {Value1} |Sparseness|.\nEvery {Value2} cards you play in a turn, add 1 |Mini Suika| to your hand (up to {Value3} times per turn).",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |스이카| 전용 카드가 출현합니다.\n전투 시작 시, |소|를 {Value1} 얻습니다.\n한 턴에 카드를 {Value2}장 사용할 때마다, |꼬마 스이카| 1장을 손에 넣습니다 (턴당 최대 {Value3}회).",
+        "zh-Hans": "提供基础法力{Mana}。允许出现|萃香|专属卡牌。\n战斗开始时，获得 {Value1} 层|疏|。\n一回合内每打出 {Value2} 张牌，将 1 张|迷你萃香|加入手中（每回合最多触发 {Value3} 次）。",
+        "zh-Hant": "提供基礎法力{Mana}。允許出現|萃香|專屬卡牌。\n戰鬥開始時，獲得 {Value1} 層|疏|。\n一回合內每打出 {Value2} 張牌，將 1 張|迷你萃香|加入手中（每回合最多觸發 {Value3} 次）。"
+      },
+      "authorText": {
+        "ko": "마나 기반에 {Mana}를 추가합니다. |스이카| 전용 카드가 출현합니다.\n전투 시작 시, |소|를 {Value1} 얻습니다.\n한 턴에 카드를 {Value2}장 사용할 때마다, |꼬마 스이카| 1장을 손에 넣습니다 (턴당 최대 {Value3}회).",
+        "zh-Hans": "将 {Mana} 加入法力基础。允许出现|萃香|专属卡牌。\n战斗开始时，获得 {Value1} 层|疏|。\n一回合内每打出 {Value2} 张牌，将 1 张|迷你萃香|加入手中（每回合最多触发 {Value3} 次）。",
+        "zh-Hant": "將 {Mana} 加入法力基礎。允許出現|萃香|專屬卡牌。\n戰鬥開始時，獲得 {Value1} 層|疏|。\n一回合內每打出 {Value2} 張牌，將 1 張|迷你萃香|加入手中（每回合最多觸發 {Value3} 次）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModRockSmash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all |Block| from the target.\nDeal {Damage} damage and apply {Value1} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대상의 |방어|를 모두 잃게 합니다.\n피해를 {Damage} 주고 |허약|을 {Value1} 줍니다.",
+        "zh-Hans": "使目标失去所有|格挡|。\n造成 {Damage} 点伤害，施加 {Value1} 回合|虚弱|。",
+        "zh-Hant": "使目標失去所有|格擋|。\n造成 {Damage} 點傷害，施加 {Value1} 回合|虛弱|。"
+      },
+      "authorText": {
+        "ko": "대상의 |방어|를 모두 잃게 합니다.\n피해를 {Damage} 주고 |탈력|을 {Value1} 줍니다.",
+        "zh-Hans": "使目标失去所有|格挡|。\n造成 {Damage} 点伤害，施加 {Value1} 层|虚弱|。",
+        "zh-Hant": "使目標失去所有|格擋|。\n造成 {Damage} 點傷害，施加 {Value1} 層|虛弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModSegaki",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply {Value1} |Lock On|.\nIf the target already has |Lock On|, this attack does not consume |Density|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 주고 |록온|을 {Value1} 줍니다.\n대상이 이미 |록온| 상태라면, 이 공격은 |밀|을 잃지 않습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 주고 |록 온|을 {Value1} 줍니다.\n대상이 이미 |록 온| 상태라면, 이 공격은 |밀|을 잃지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModStalwart",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nUntil the start of {PlayerName}'s next turn, take {Value1} less Attack damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n次の{PlayerName}のターン開始時まで、受ける攻撃ダメージが{Value1}減る。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n次のターン開始時まで、受ける攻撃ダメージが{Value1}減る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModMistShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and apply {Value1} |Weak| to all enemies.\nThen |Scatter|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻고, 모든 적에게 |허약|을 {Value1} 줍니다.\n그 후, |흩뿌리기|를 합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|，对所有敌人施加 {Value1} 回合|虚弱|。\n随后，|发散|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|，對所有敵人施加 {Value1} 回合|虛弱|。\n隨後，|發散|。"
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻고, 모든 적에게 |탈력| {Value1}을 줍니다.\n그 후, |흩뿌리기|를 합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|，对所有敌人施加 {Value1} 层|虚弱|。\n随后，|发散|。",
+        "zh-Hant": "獲得 {Block} 點|格擋|，對所有敵人施加 {Value1} 層|虛弱|。\n隨後，|發散|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModMissingPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Density|.\nWhen |Density| is used by an attack, up to 10 |Density| remains instead of being lost.\nAt the start of {PlayerName}'s turn, lose 1 |Firepower| and gain {Value2} |Density|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|密|{Value1}を得る。\n|密|が攻撃で使われるとき、10までの|密|は失われずに残る。\n{PlayerName}のターン開始時、|火力|を1失い、|密|{Value2}を得る。",
+        "ko": "|밀|을 {Value1} 얻습니다.\n|밀|이 공격에 사용될 때, |밀| 10까지는 잃지 않고 남습니다.\n{PlayerName}의 턴 시작 시, |화력|을 1 잃고 |밀|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|密|{Value1}を得る。\n|密|が攻撃で使われるとき、10までは失われずに残る。\n{PlayerName}のターン開始時、|火力|を1失い、|密|{Value2}を得る。",
+        "ko": "|밀|을 {Value1} 얻습니다.\n|밀|이 공격에 사용될 때, 10까지는 잃지 않고 남습니다.\n{PlayerName}의 턴 시작 시, |화력|을 1 잃고 |밀|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModUltG",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies {Value1} times.\n|Density| applies to every hit.\nAdd {Value2} |Mini Suika| to your hand.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다.\n모든 공격에 |밀|이 적용됩니다.\n|꼬마 스이카| {Value2}장을 손에 넣습니다.\n|명중|"
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value1}번 줍니다.\n모든 공격에 |밀|이 적용됩니다.\n|꼬마 스이카| {Value2}장을 손에 넣습니다.\n|정밀|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModUltR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Density|, then deal {Damage} damage. This Spell Card does not consume |Density|.\nGain {Value2} |Peerless Might|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|밀|을 {Value1} 얻고, 대상에게 피해를 {Damage} 줍니다. 이 스펠 카드는 |밀|을 잃지 않습니다.\n|강력무쌍|을 {Value2} 얻습니다.\n|명중|"
+      },
+      "authorText": {
+        "ko": "|밀|을 {Value1} 얻고, 대상에게 피해를 {Damage} 줍니다. 이 스펠카드는 |밀|을 잃지 않습니다.\n|강력무쌍|을 {Value2} 얻습니다.\n|정밀|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModGorikiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, the next {Level} Attack card(s) with base cost 2 or more cost {Mana}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合内，下一张打出的基本费用大于等于 2 的攻击牌费用变为{Mana}。（剩余 {Level} 次）",
+        "zh-Hant": "本回合內，下一張打出的基本費用大於等於 2 的攻擊牌費用變為{Mana}。（剩餘 {Level} 次）"
+      },
+      "authorText": {
+        "zh-Hans": "本回合内，下一张打出的基本费用大于等于 2 的攻击牌费用变为 {Mana}。（剩余 {Level} 次）",
+        "zh-Hant": "本回合內，下一張打出的基本費用大於等於 2 的攻擊牌費用變為 {Mana}。（剩餘 {Level} 次）"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModGoriki",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Density|.\nThis turn, the next Attack card with base cost 2 or more costs {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 层|密|。\n本回合内，下一张打出的基本费用大于等于 2 的攻击牌费用变为{Mana}。",
+        "zh-Hant": "獲得 {Value1} 層|密|。\n本回合內，下一張打出的基本費用大於等於 2 的攻擊牌費用變為{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 层|密|。\n本回合内，下一张打出的基本费用大于等于 2 的攻击牌费用变为 {Mana}。",
+        "zh-Hant": "獲得 {Value1} 層|密|。\n本回合內，下一張打出的基本費用大於等於 2 的攻擊牌費用變為 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModOniStrength",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose all current |Firepower| and |Temporary Firepower|, and gain {Value2} |Density| for each point lost.\nGain {Value1} |Density|, then double your |Density|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "현재의 |화력|・|일시 화력|을 모두 잃고, 잃은 값×{Value2}만큼의 |밀|을 얻습니다.\n|밀|을 {Value1} 얻고, 그 후 |밀|을 2배로 만듭니다.",
+        "zh-Hans": "失去当前所有|火力|与|暂得火力|，每失去 1 点便获得 {Value2} 层|密|。\n获得 {Value1} 层|密|，随后将|密|翻倍。",
+        "zh-Hant": "失去當前所有|火力|與|暫得火力|，每失去 1 點便獲得 {Value2} 層|密|。\n獲得 {Value1} 層|密|，隨後將|密|翻倍。"
+      },
+      "authorText": {
+        "ko": "현재의 |화력|・|임시 화력|을 모두 잃고, 잃은 값×{Value2}만큼의 |밀|을 얻습니다.\n|밀|을 {Value1} 얻고, 그 후 |밀|을 2배로 만듭니다.",
+        "zh-Hans": "失去当前所有|火力|与|临时火力|，每失去 1 点便获得 {Value2} 层|密|。\n获得 {Value1} 层|密|，随后将|密|翻倍。",
+        "zh-Hant": "失去當前所有|火力|與|臨時火力|，每失去 1 點便獲得 {Value2} 層|密|。\n獲得 {Value1} 層|密|，隨後將|密|翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModOniBind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On| to all enemies and gain {Value2} |Sparseness| for each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |록온|을 {Value1} 주고, 적 1체당 |소|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 |록 온|을 {Value1} 주고, 적 1체당 |소|를 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModGreatOni",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Costs {Mana} less for every {Value2} |Density| you have.\nDeal {Damage} damage and gain {Value1} |Sparseness|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每拥有 {Value2} 层|密|，这张牌的费用便减少{Mana}。\n造成 {Damage} 点伤害，并获得 {Value1} 层|疏|。",
+        "zh-Hant": "每擁有 {Value2} 層|密|，這張牌的費用便減少{Mana}。\n造成 {Damage} 點傷害，並獲得 {Value1} 層|疏|。"
+      },
+      "authorText": {
+        "zh-Hans": "每拥有 {Value2} 层|密|，这张牌的费用便减少 {Mana}。\n造成 {Damage} 点伤害，并获得 {Value1} 层|疏|。",
+        "zh-Hant": "每擁有 {Value2} 層|密|，這張牌的費用便減少 {Mana}。\n造成 {Damage} 點傷害，並獲得 {Value1} 層|疏|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml",
+        "ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModExhibitR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Mana} to your Mana Base. |Suika|'s unique cards will now appear.\nAt the start of combat, gain {Value1} |Density|.\nWhenever you play an Attack card, gain {Value2} |Density| (or {Value3} |Density| and {Value3} |Block| instead if its base cost is 2 or more).",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |스이카| 전용 카드가 출현합니다.\n전투 시작 시, |밀|을 {Value1} 얻습니다.\n공격 카드를 사용할 때마다, |밀|을 {Value2} 얻습니다 (기본 비용이 2 이상인 공격 카드라면, 대신 |밀|을 {Value3} 얻고 |방어|를 {Value3} 얻습니다).",
+        "zh-Hans": "提供基础法力{Mana}。允许出现|萃香|专属卡牌。\n战斗开始时，获得 {Value1} 层|密|。\n每当打出攻击牌时，获得 {Value2} 层|密|（若为基本费用大于等于 2 的攻击牌，则改为获得 {Value3} 层|密|和 {Value3} 点|格挡|）。",
+        "zh-Hant": "提供基礎法力{Mana}。允許出現|萃香|專屬卡牌。\n戰鬥開始時，獲得 {Value1} 層|密|。\n每當打出攻擊牌時，獲得 {Value2} 層|密|（若為基本費用大於等於 2 的攻擊牌，則改為獲得 {Value3} 層|密|和 {Value3} 點|格擋|）。"
+      },
+      "authorText": {
+        "ko": "마나 기반에 {Mana}를 추가합니다. |스이카| 전용 카드가 출현합니다.\n전투 시작 시, |밀|을 {Value1} 얻습니다.\n공격 카드를 사용할 때마다, |밀|을 {Value2} 얻습니다 (기본 비용이 2 이상인 공격 카드라면, 대신 |밀|을 {Value3} 얻고 |방어|를 {Value3} 얻습니다).",
+        "zh-Hans": "将 {Mana} 加入法力基础。允许出现|萃香|专属卡牌。\n战斗开始时，获得 {Value1} 层|密|。\n每当打出攻击牌时，获得 {Value2} 层|密|（若为基本费用大于等于 2 的攻击牌，则改为获得 {Value3} 层|密|和 {Value3} 点|格挡|）。",
+        "zh-Hant": "將 {Mana} 加入法力基礎。允許出現|萃香|專屬卡牌。\n戰鬥開始時，獲得 {Value1} 層|密|。\n每當打出攻擊牌時，獲得 {Value2} 層|密|（若為基本費用大於等於 2 的攻擊牌，則改為獲得 {Value3} 層|密|和 {Value3} 點|格擋|）。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModMountainKings",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies 3 times.\n|Density| applies to every hit.\nGain {Value1} |Sparseness|.\nIncrease |Unity| of all Teammates in your hand, draw pile, and discard pile by {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage}씩 3회 줍니다.\n모든 공격에 |밀|이 적용됩니다.\n|소|를 {Value1} 얻습니다.\n손, 뽑을 카드 더미, 버린 카드 더미에 있는 모든 동료의 |지원력|가 {Value2} 증가합니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 3 次。\n|密|在每次攻击上均生效。\n获得 {Value1} 层|疏|。\n手牌、抽牌堆和弃牌堆中所有同伴的|支援度|增加 {Value2} 点。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害 3 次。\n|密|在每次攻擊上均生效。\n獲得 {Value1} 層|疏|。\n手牌、抽牌堆和棄牌堆中所有同伴的|支援度|增加 {Value2} 點。"
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage}씩 3회 줍니다.\n모든 공격에 |밀|이 적용됩니다.\n|소|를 {Value1} 얻습니다.\n손, 뽑을 카드 더미, 버린 카드 더미에 있는 모든 동료의 |호감도|가 {Value2} 증가합니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 3 次。\n|密|在每次攻击上均生效。\n获得 {Value1} 层|疏|。\n手牌、抽牌堆和弃牌堆中所有伙伴的|支援度|增加 {Value2} 点。",
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害 3 次。\n|密|在每次攻擊上均生效。\n獲得 {Value1} 層|疏|。\n手牌、抽牌堆和棄牌堆中所有夥伴的|支援度|增加 {Value2} 點。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModDeepBreath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value2} |Sparseness|.\n|Exile| up to {Value1} |Mini Suika| in hand; for each card |Exiled|, gain 1 |Sparseness| and draw 1 card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|疎|{Value2}を得る。\n手札の|チビ萃香|を最大{Value1}枚まで|廃棄|する。|廃棄|したカード1枚につき、|疎|1を得て、カードを1枚引く。",
+        "ko": "|소|를 {Value2} 얻습니다.\n손에 있는 |꼬마 스이카|를 최대 {Value1}장까지 |소멸|시킵니다. |소멸|시킨 카드 1장당 |소|를 1 얻고 카드를 1장 뽑습니다.",
+        "zh-Hans": "获得 {Value2} 层|疏|。\n|放逐|手牌中最多 {Value1} 张|迷你萃香|，每|放逐| 1 张获得 1 层|疏|并抽 1 张牌。",
+        "zh-Hant": "獲得 {Value2} 層|疏|。\n|放逐|手牌中最多 {Value1} 張|迷你萃香|，每|放逐| 1 張獲得 1 層|疏|並抽 1 張牌。"
+      },
+      "authorText": {
+        "ja": "|疎|{Value2}を得る。\n手札の|チビ萃香|を最大{Value1}枚まで|廃棄|し、1枚につき|疎|1を得て、カードを1枚引く。",
+        "ko": "|소|를 {Value2} 얻습니다.\n손에 있는 |꼬마 스이카|를 최대 {Value1}장까지 |소멸|시키고, 1장당 |소|를 1 얻고 카드를 1장 뽑습니다.",
+        "zh-Hans": "获得 {Value2} 层|疏|。\n将手牌中最多 {Value1} 张|迷你萃香||放逐|，每张获得 1 层|疏|并抽 1 张牌。",
+        "zh-Hant": "獲得 {Value2} 層|疏|。\n將手牌中最多 {Value1} 張|迷你萃香||放逐|，每張獲得 1 層|疏|並抽 1 張牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModBindingChain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| and {Value1} |Lock On| to the target.\nGain {Value2} |Sparseness|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대상에게 |허약|을 {Value1}, |록온|을 {Value1} 줍니다.\n|소|를 {Value2} 얻습니다.",
+        "zh-Hans": "对目标施加 {Value1} 回合|虚弱|和 {Value1} 层|锁定|。\n获得 {Value2} 层|疏|。",
+        "zh-Hant": "對目標施加 {Value1} 回合|虛弱|和 {Value1} 層|鎖定|。\n獲得 {Value2} 層|疏|。"
+      },
+      "authorText": {
+        "ko": "대상에게 |탈력| {Value1}, |록온| {Value1}을 줍니다.\n|소|를 {Value2} 얻습니다.",
+        "zh-Hans": "对目标施加 {Value1} 层|虚弱|和 {Value1} 层|锁定|。\n获得 {Value2} 层|疏|。",
+        "zh-Hant": "對目標施加 {Value1} 層|虛弱|和 {Value1} 層|鎖定|。\n獲得 {Value2} 層|疏|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SuikaCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "SuikaModYuugiFriend",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Lose {Value2} life. Gain {Mana} and draw 1 card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{FriendA}失去 {Value2} 点生命。获得{Mana}，抽 1 张牌。",
+        "zh-Hant": "{FriendA}失去 {Value2} 點生命。獲得{Mana}，抽 1 張牌。"
+      },
+      "authorText": {
+        "zh-Hans": "{FriendA}失去 {Value2} 点生命。获得 {Mana}，抽 1 张牌。",
+        "zh-Hant": "{FriendA}失去 {Value2} 點生命。獲得 {Mana}，抽 1 張牌。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1636 @@
+{
+  "schema": 1,
+  "workshopId": "3848311643",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateDrawThree",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой",
+        "zh-Hans": "操纵命运",
+        "zh-Hant": "操縱命運"
+      },
+      "authorText": {
+        "ru": "Управление судьбой",
+        "zh-Hans": "命运操纵",
+        "zh-Hant": "命運操縱"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventKogasaSpook",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Kogasa",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Когаса Татара",
+        "zh-Hans": "操纵命运「多多良小伞」",
+        "zh-Hant": "操縱命運「多多良小傘」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Когаса Татара",
+        "zh-Hans": "命运操纵「多多良小伞」",
+        "zh-Hant": "命運操縱「多多良小傘」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "KillingTimeSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your next turn, draw cards and gain |Scarlet Blood|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "В начале вашего следующего хода доберите карты и получите |Алую кровь|."
+      },
+      "authorText": {
+        "ru": "В начале вашего следующего хода доберите карты и получите |Алая кровь|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateMeetParsee",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Parsee Mizuhashi",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Парси Мидзухаси",
+        "zh-Hans": "操纵命运「水桥帕露西」",
+        "zh-Hant": "操縱命運「水橋帕露西」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Парси Мидзухаси",
+        "zh-Hans": "命运操纵「水桥帕露西」",
+        "zh-Hant": "命運操縱「水橋帕露西」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventNarumiOfferCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Narumi",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Наруми Ятадера",
+        "zh-Hans": "操纵命运「矢田寺成美」",
+        "zh-Hant": "操縱命運「矢田寺成美」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Наруми Ятадера",
+        "zh-Hans": "命运操纵「矢田寺成美」",
+        "zh-Hant": "命運操縱「矢田寺成美」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "NoLifePrincess",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play {Value1:plural one='% card' other='% cards'} that cost at least |e:1| mana, add a |Red Moon| to the hand. |Red Moon| does not cause life loss.\n|d:Debut: Gain <sprite=\"Point\" name=\"Power\">{Value2}.|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 {Value1}장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|로 체력을 잃지 않습니다.\n|d:선보임: <sprite=\"Point\" name=\"Power\">{Value2}를 얻습니다.|"
+      },
+      "authorText": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 {Value1}장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|으로 체력을 잃지 않습니다.\n|d:선보임: <sprite=\"Point\" name=\"Power\">{Value2}을 얻습니다.|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventNazrinDetect",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Nazrin",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Назрин",
+        "zh-Hans": "操纵命运「娜兹玲」",
+        "zh-Hant": "操縱命運「娜茲玲」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Назрин",
+        "zh-Hans": "命运操纵「娜兹玲」",
+        "zh-Hant": "命運操縱「娜茲玲」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "StarOfDavid",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Transform all |Status| cards in the hand into |Red Moon| cards. Gain {Mana} for each card transformed.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다. 손의 모든 |상태| 카드를 |붉은 달|로 바꿉니다. 바꾼 카드 한 장당 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. 손의 모든 |상태| 카드를 |붉은 달|으로 바꿉니다. 바꾼 카드 한 장당 {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventJunkoColorless",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Junko",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Дзюнко",
+        "zh-Hans": "操纵命运「纯狐」",
+        "zh-Hant": "操縱命運「純狐」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Дзюнко",
+        "zh-Hans": "命运操纵「纯狐」",
+        "zh-Hant": "命運操縱「純狐」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "NoLifePrincessSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play |e:3| cards that cost at least |e:1| mana, add a |Red Moon| to the hand. |Red Moon| does not cause life loss.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 |e:3|장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|로 체력을 잃지 않습니다."
+      },
+      "authorText": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 |e:3|장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|으로 체력을 잃지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventHinaCollect",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Hina",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Хина Кагияма",
+        "zh-Hans": "操纵命运「键山雏」",
+        "zh-Hant": "操縱命運「鍵山雛」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Хина Кагияма",
+        "zh-Hans": "命运操纵「键山雏」",
+        "zh-Hant": "命運操縱「鍵山雛」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "LadyNosferatuSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Full Moon| effect resolves, apply a debuff to |e:1| random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:1|명에게 부정적 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите негативный эффект на |e:1| случайного врага.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:1|个敌人施加负面状态。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:1|個敵人施加負面狀態。"
+      },
+      "authorText": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:1|명에게 약화 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите отрицательный эффект на |e:1| случайного врага.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:1|个敌人施加负面效果。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:1|個敵人施加負面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventEternityAscension",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Eternity Larva",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Этернити",
+        "zh-Hans": "操纵命运「爱塔妮缇」",
+        "zh-Hant": "操縱命運「愛塔妮緹」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Этернити",
+        "zh-Hans": "命运操纵「爱塔妮缇」",
+        "zh-Hant": "命運操縱「愛塔妮緹」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "BatMirageSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain |Scarlet Blood| whenever an enemy attack hits you.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "При попадании вражеской атаки получите |Алую кровь|."
+      },
+      "authorText": {
+        "ru": "При попадании вражеской атаки получите |Алая кровь|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventWatatsukiPurify",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Watatsuki",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Сёстры Ватацуки",
+        "zh-Hans": "操纵命运「绵月姐妹」",
+        "zh-Hant": "操縱命運「綿月姐妹」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Сёстры Ватацуки",
+        "zh-Hans": "命运操纵「绵月姐妹」",
+        "zh-Hant": "命運操縱「綿月姐妹」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventKosuzuBookstore",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Kosuzu",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Косудзу Мотоори",
+        "zh-Hans": "操纵命运「本居小铃」",
+        "zh-Hant": "操縱命運「本居小鈴」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Косудзу Мотоори",
+        "zh-Hans": "命运操纵「本居小铃」",
+        "zh-Hant": "命運操縱「本居小鈴」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateMeetYoumu",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Youmu Konpaku",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Ёму Компаку",
+        "zh-Hans": "操纵命运「魂魄妖梦」",
+        "zh-Hant": "操縱命運「魂魄妖夢」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Ёму Компаку",
+        "zh-Hans": "命运操纵「魂魄妖梦」",
+        "zh-Hant": "命運操縱「魂魄妖夢」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventMikeInvest",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Mike",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Мике Готокудзи",
+        "zh-Hans": "操纵命运「豪德寺三花」",
+        "zh-Hant": "操縱命運「豪德寺三花」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Мике Готокудзи",
+        "zh-Hans": "命运操纵「豪德寺三花」",
+        "zh-Hant": "命運操縱「豪德寺三花」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventMystiaBbq",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Mystia",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Мистия",
+        "zh-Hans": "操纵命运「米斯蒂娅」",
+        "zh-Hant": "操縱命運「米斯蒂婭」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Мистия",
+        "zh-Hans": "命运操纵「米斯蒂娅」",
+        "zh-Hant": "命運操縱「米斯蒂婭」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventNueUfo",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Nue",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Нуэ Ходзю",
+        "zh-Hans": "操纵命运「封兽鵺」",
+        "zh-Hant": "操縱命運「封獸鵺」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Нуэ Ходзю",
+        "zh-Hans": "命运操纵「封兽鵺」",
+        "zh-Hant": "命運操縱「封獸鵺」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventSatoriCounseling",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Satori",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Сатори Комейдзи",
+        "zh-Hans": "操纵命运「古明地觉」",
+        "zh-Hant": "操縱命運「古明地覺」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Сатори Комейдзи",
+        "zh-Hans": "命运操纵「古明地觉」",
+        "zh-Hant": "命運操縱「古明地覺」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventBackgroundDancers",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Mai Teireida and Satono Nishida",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Май Тейрейда и Сатоно Нисида",
+        "zh-Hans": "操纵命运「丁礼田舞与尔子田里乃」",
+        "zh-Hant": "操縱命運「丁禮田舞與爾子田里乃」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Май Тейрейда и Сатоно Нисида",
+        "zh-Hans": "命运操纵「丁礼田舞与尔子田里乃」",
+        "zh-Hant": "命運操縱「丁禮田舞與爾子田里乃」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MidnightBallSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you |Graze| an enemy attack, increase the number of cards drawn at the start of your next turn. Currently |e:{Count}| cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Каждый раз, когда вы избегаете вражеской атаки благодаря |Увороту|, увеличивайте число карт, добираемых в начале вашего следующего хода. Сейчас: |e:{Count}| карт."
+      },
+      "authorText": {
+        "ru": "При каждом применении |Уворот| к вражеской атаке увеличьте число карт, добираемых в начале вашего следующего хода. Сейчас: |e:{Count}| карт."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventNarekoPuzzle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Nareko",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Нарэко Митигами",
+        "zh-Hans": "操纵命运「道神驯子」",
+        "zh-Hant": "操縱命運「道神馴子」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Нарэко Митигами",
+        "zh-Hans": "命运操纵「道神驯子」",
+        "zh-Hant": "命運操縱「道神馴子」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "LadyNosferatuPlusSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Full Moon| effect resolves, apply a debuff to |e:2| random enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:2|명에게 부정적 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите негативный эффект на |e:2| случайных врагов.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:2|个敌人施加负面状态。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:2|個敵人施加負面狀態。"
+      },
+      "authorText": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:2|명에게 약화 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите отрицательный эффект на |e:2| случайных врагов.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:2|个敌人施加负面效果。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:2|個敵人施加負面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventMiyoiBartender",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Miyoi",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Миёй Окунода",
+        "zh-Hans": "操纵命运「奥野田美宵」",
+        "zh-Hant": "操縱命運「奧野田美宵」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Миёй Окунода",
+        "zh-Hans": "命运操纵「奥野田美宵」",
+        "zh-Hant": "命運操縱「奧野田美宵」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventBuduSuanming",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Mononobe no Futo",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Мононобе-но Футо",
+        "zh-Hans": "操纵命运「物部布都」",
+        "zh-Hant": "操縱命運「物部布都」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Мононобе-но Футо",
+        "zh-Hans": "命运操纵「物部布都」",
+        "zh-Hant": "命運操縱「物部布都」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventRingoEmp",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Ringo",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Ринго",
+        "zh-Hans": "操纵命运「铃瑚」",
+        "zh-Hant": "操縱命運「鈴瑚」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Ринго",
+        "zh-Hans": "命运操纵「铃瑚」",
+        "zh-Hant": "命運操縱「鈴瑚」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventShinmyoumaruForge",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Shinmyoumaru",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Симмёмару Сукуна",
+        "zh-Hans": "操纵命运「少名针妙丸」",
+        "zh-Hant": "操縱命運「少名針妙丸」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Симмёмару Сукуна",
+        "zh-Hans": "命运操纵「少名针妙丸」",
+        "zh-Hant": "命運操縱「少名針妙丸」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "ChainGang",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|d:Apply {Value1} Temporary Firepower Down to the targeted enemy.| This effect can only activate once per combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|d:대상 적에게 일시 화력 저하를 {Value1} 줍니다.| 이 효과는 전투마다 한 번만 발동합니다."
+      },
+      "authorText": {
+        "ko": "|d:대상 적에게 일시 화력 저하을 {Value1} 줍니다.| 이 효과는 전투마다 한 번만 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventHecatiaTshirt",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Hecatia",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Гекатия",
+        "zh-Hans": "操纵命运「赫卡提亚」",
+        "zh-Hant": "操縱命運「赫卡提亞」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Гекатия",
+        "zh-Hans": "命运操纵「赫卡提亚」",
+        "zh-Hant": "命運操縱「赫卡提亞」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventHatateInterview",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Hatate",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Хататэ Химэкайдо",
+        "zh-Hans": "操纵命运「姬海棠果」",
+        "zh-Hant": "操縱命運「姬海棠果」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Хататэ Химэкайдо",
+        "zh-Hans": "命运操纵「姬海棠果」",
+        "zh-Hant": "命運操縱「姬海棠果」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateMeetKagerou",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Kagerou Imaizumi",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Кагеро Имаидзуми",
+        "zh-Hans": "操纵命运「今泉影狼」",
+        "zh-Hant": "操縱命運「今泉影狼」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Кагеро Имаидзуми",
+        "zh-Hans": "命运操纵「今泉影狼」",
+        "zh-Hant": "命運操縱「今泉影狼」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "NoLifePrincessSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play |e:3| cards that cost at least |e:1| mana, add a |Red Moon| to the hand. |Red Moon| does not cause life loss.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 |e:3|장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|로 체력을 잃지 않습니다."
+      },
+      "authorText": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 |e:3|장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|으로 체력을 잃지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventDoremyPortal",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Doremy",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Дореми",
+        "zh-Hans": "操纵命运「哆来咪」",
+        "zh-Hant": "操縱命運「哆來咪」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Дореми",
+        "zh-Hans": "命运操纵「哆来咪」",
+        "zh-Hant": "命運操縱「哆來咪」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "NoLifePrincess",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play {Value1:plural one='% card' other='% cards'} that cost at least |e:1| mana, add a |Red Moon| to the hand. |Red Moon| does not cause life loss.\n|Debut|: Gain <sprite=\"Point\" name=\"Power\">{Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 {Value1}장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|로 체력을 잃지 않습니다.\n|선보임|: <sprite=\"Point\" name=\"Power\">{Value2}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 {Value1}장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|으로 체력을 잃지 않습니다.\n|선보임|: <sprite=\"Point\" name=\"Power\">{Value2}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventMedicinePoison",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Medicine",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Медисин",
+        "zh-Hans": "操纵命运「梅蒂欣」",
+        "zh-Hant": "操縱命運「梅蒂欣」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Медисин",
+        "zh-Hans": "命运操纵「梅蒂欣」",
+        "zh-Hant": "命運操縱「梅蒂欣」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateMeetKaguyaMokou",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Kaguya Houraisan and Mokou Fujiwara",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Кагуя Хорайсан и Фудзивара-но Моко",
+        "zh-Hans": "操纵命运「蓬莱山辉夜与藤原妹红」",
+        "zh-Hant": "操縱命運「蓬萊山輝夜與藤原妹紅」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Кагуя Хорайсан и Фудзивара-но Моко",
+        "zh-Hans": "命运操纵「蓬莱山辉夜与藤原妹红」",
+        "zh-Hant": "命運操縱「蓬萊山輝夜與藤原妹紅」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "LadyNosferatuSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Full Moon| effect resolves, apply a debuff to |e:1| random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:1|명에게 부정적 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите негативный эффект на |e:1| случайного врага.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:1|个敌人施加负面状态。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:1|個敵人施加負面狀態。"
+      },
+      "authorText": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:1|명에게 약화 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите отрицательный эффект на |e:1| случайного врага.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:1|个敌人施加负面效果。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:1|個敵人施加負面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "NoLifePrincess",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play {Value1:plural one='% card' other='% cards'} that cost at least |e:1| mana, add a |Red Moon| to the hand. |Red Moon| does not cause life loss.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 {Value1}장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|로 체력을 잃지 않습니다."
+      },
+      "authorText": {
+        "ko": "코스트가 |e:1|마나 이상인 카드를 {Value1}장 사용할 때마다 |붉은 달| 한 장을 손에 넣습니다. |붉은 달|으로 체력을 잃지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventRumiaDriving",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Rumia",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Румия",
+        "zh-Hans": "操纵命运「露米娅」",
+        "zh-Hant": "操縱命運「露米婭」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Румия",
+        "zh-Hans": "命运操纵「露米娅」",
+        "zh-Hant": "命運操縱「露米婭」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateMeetTewi",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Tewi Inaba",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Тэви Инаба",
+        "zh-Hans": "操纵命运「因幡帝」",
+        "zh-Hant": "操縱命運「因幡帝」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Тэви Инаба",
+        "zh-Hans": "命运操纵「因幡帝」",
+        "zh-Hant": "命運操縱「因幡帝」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventYachieOppression",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Yachie",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Ятиэ Киттё",
+        "zh-Hans": "操纵命运「吉吊八千慧」",
+        "zh-Hant": "操縱命運「吉吊八千慧」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Ятиэ Киттё",
+        "zh-Hans": "命运操纵「吉吊八千慧」",
+        "zh-Hant": "命運操縱「吉吊八千慧」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsRu.yaml",
+        "UltimateSkillsZhHans.yaml",
+        "UltimateSkillsZhHant.yaml"
+      ],
+      "path": [
+        "RemiliaCharacterUltB",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой",
+        "zh-Hans": "操纵命运",
+        "zh-Hant": "操縱命運"
+      },
+      "authorText": {
+        "ru": "Управление судьбой",
+        "zh-Hans": "命运操纵",
+        "zh-Hant": "命運操縱"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventRemiliaMeet",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Remilia",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Ремилия",
+        "zh-Hans": "操纵命运「蕾米莉亚」",
+        "zh-Hant": "操縱命運「蕾米莉亞」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Ремилия",
+        "zh-Hans": "命运操纵「蕾米莉亚」",
+        "zh-Hant": "命運操縱「蕾米莉亞」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventPrismriverChaos",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Prismriver Sisters",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Сёстры Призмривер",
+        "zh-Hans": "操纵命运「骚灵三姐妹」",
+        "zh-Hant": "操縱命運「騷靈三姐妹」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Сёстры Призмривер",
+        "zh-Hans": "命运操纵「骚灵三姐妹」",
+        "zh-Hant": "命運操縱「騷靈三姐妹」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventYorigamiSisters",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Yorigami Sisters",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Сёстры Ёригами",
+        "zh-Hans": "操纵命运「依神姐妹」",
+        "zh-Hant": "操縱命運「依神姐妹」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Сёстры Ёригами",
+        "zh-Hans": "命运操纵「依神姐妹」",
+        "zh-Hant": "命運操縱「依神姐妹」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventKeineSales",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Keine",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Кэйнэ Камисирасава",
+        "zh-Hans": "操纵命运「上白泽慧音」",
+        "zh-Hant": "操縱命運「上白澤慧音」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Кэйнэ Камисирасава",
+        "zh-Hans": "命运操纵「上白泽慧音」",
+        "zh-Hant": "命運操縱「上白澤慧音」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventPatchouliPhilosophy",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Patchouli",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Пачули",
+        "zh-Hans": "操纵命运「帕秋莉」",
+        "zh-Hant": "操縱命運「帕秋莉」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Пачули",
+        "zh-Hans": "命运操纵「帕秋莉」",
+        "zh-Hant": "命運操縱「帕秋莉」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "LadyNosferatuPlusSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Full Moon| effect resolves, apply a debuff to |e:2| random enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:2|명에게 부정적 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите негативный эффект на |e:2| случайных врагов.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:2|个敌人施加负面状态。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:2|個敵人施加負面狀態。"
+      },
+      "authorText": {
+        "ko": "|만월| 효과를 처리할 때마다 무작위 적 |e:2|명에게 약화 효과를 줍니다.",
+        "ru": "При каждом срабатывании |Полнолуния| наложите отрицательный эффект на |e:2| случайных врагов.",
+        "zh-Hans": "每结算一次|满月|效果，对随机|e:2|个敌人施加负面效果。",
+        "zh-Hant": "每結算一次|滿月|效果，對隨機|e:2|個敵人施加負面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "FateEventMikoDonation",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate Manipulation: Toyosatomimi no Miko",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Манипуляция над судьбой: Тоёсатомими-но Мико",
+        "zh-Hans": "操纵命运「丰聪耳神子」",
+        "zh-Hant": "操縱命運「豐聰耳神子」"
+      },
+      "authorText": {
+        "ru": "Управление судьбой: Тоёсатомими-но Мико",
+        "zh-Hans": "命运操纵「丰聪耳神子」",
+        "zh-Hant": "命運操縱「豐聰耳神子」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "StarOfDavid",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Transform all |Status| cards in the hand into |Red Moon| cards. Gain {Mana} for each card transformed.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다. 손의 모든 |상태| 카드를 |붉은 달|로 바꿉니다. 바꾼 카드 한 장당 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. 손의 모든 |상태| 카드를 |붉은 달|으로 바꿉니다. 바꾼 카드 한 장당 {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsRu.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MidnightBallSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you |Graze| an enemy attack, increase the number of cards drawn at the start of your next turn. Currently |e:{Count}| cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ru": "Каждый раз, когда вы избегаете вражеской атаки благодаря |Увороту|, увеличивайте число карт, добираемых в начале вашего следующего хода. Сейчас: |e:{Count}| карт."
+      },
+      "authorText": {
+        "ru": "При каждом применении |Уворот| к вражеской атаке увеличьте число карт, добираемых в начале вашего следующего хода. Сейчас: |e:{Count}| карт."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RemiliaMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsRu.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "ChainGang",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|d:Apply {Value1} Temporary Firepower Down to the targeted enemy.| This effect can only activate once per combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|d:대상 적에게 일시 화력 저하를 {Value1} 줍니다.| 이 효과는 전투마다 한 번만 발동합니다."
+      },
+      "authorText": {
+        "ko": "|d:대상 적에게 일시 화력 저하을 {Value1} 줍니다.| 이 효과는 전투마다 한 번만 발동합니다."
+      }
+    }
+  ]
+}

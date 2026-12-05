@@ -1,0 +1,812 @@
+{
+  "schema": 1,
+  "workshopId": "3573026893",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Spring Cleaning",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "봄맞이 대청소"
+      },
+      "authorText": {
+        "ko": "봄청소"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EverHoardingCard",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "The more mana is spent casting this card, the greater Uncommon and Rare chances. Caps at |14|. {JustNameBlue} cannot be randomly generated in combat.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードの使用に支払ったマナが多いほど、アンコモンとレアの確率が高くなる。上限は|14|。{JustNameBlue}は戦闘中にランダムに生成されない。",
+        "ko": "이 카드를 사용할 때 지불한 마나가 많을수록 고급 및 희귀 카드의 확률이 높아집니다. 최대 |14|까지 적용됩니다. {JustNameBlue}는 전투 중 무작위로 생성되지 않습니다."
+      },
+      "authorText": {
+        "ja": "このカードをプレイするために支払うマナが多いほど、アンコモンとレアの確率が高くなる。上限は|14|。{JustNameBlue}は加えられない。",
+        "ko": "이 카드로 마나를 많이 소모할수록 고급 및 희귀 카드의 확률이 높아집니다.  Caps at |14|. {JustNameBlue}는 전투에서 무작위로 생성될 수 없습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "RollingPebbleCard",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"C\"> or <sprite=\"ManaSprite\" name=\"P\"> spent|: Until the end of the combat, |this| card deals {Value1} more damage.\nDeal {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|<sprite=\"ManaSprite\" name=\"C\">または<sprite=\"ManaSprite\" name=\"P\">を1支払うごとに|：この戦闘中、|このカード|が与えるダメージが{Value1}増える。\n{Damage}ダメージを与える。",
+        "ko": "|<sprite=\"ManaSprite\" name=\"C\"> 또는 <sprite=\"ManaSprite\" name=\"P\">를 1 지불할 때마다|: 이번 전투 동안 |이 카드|의 피해량이 {Value1} 증가합니다.\n피해를 {Damage} 줍니다."
+      },
+      "authorText": {
+        "ja": "|<sprite=\"ManaSprite\" name=\"C\"> または <sprite=\"ManaSprite\" name=\"P\"> につき|: この戦闘中に与えるダメージが{Value1} 増える。\n{Damage}ダメージを与える。",
+        "ko": "|<sprite=\"ManaSprite\" name=\"C\"> 또는 <sprite=\"ManaSprite\" name=\"P\">를 지불할 시|: 이번 전투에서 모든 |굴러가는 돌|의 피해량이 {Value1} 증가합니다.\n피해를 {Damage} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "ChocolateCoinEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Reimu| are added to the card pool.\nAt the start of the first {Value1} turns of each combat, |Exile| a random |Basic| card from the drawpile, discard or hand, prioritizing drawpile first, discard second and hand last.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加え、|霊夢|専用のカードが出現するようになる。\n各戦闘の最初の{Value1}ターンの開始時、山札、捨て札、手札の順に優先して、ランダムな|基本|カードを1枚|廃棄|する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |레이무|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투의 첫 {Value1}턴 동안 턴 시작 시 무작위 |기본| 카드 1장을 |소멸|시킵니다. 뽑을 카드 더미, 버린 카드 더미, 손 순으로 우선합니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。|霊夢|専用のカードが出現するようになる。\n各戦闘の最初の{Value1}ターンの開始時、ランダムな|基本カード|を1枚|廃棄|する。山札、捨て札、手札の順に優先する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |레이무|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투 마다 첫 {Value1}턴동안 뽑을 카드 더미, 손, 버린 카드 더미의 무작위 |기본|카드를 |소멸|시킵니다.\n뽑을 카드 더미/버린 카드 더미/손 순으로 우선적으로 소멸시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BalancedBasicCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|. \nDeal {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{Damage}ダメージを与える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n피해를 {Damage} 줍니다."
+      },
+      "authorText": {
+        "ja": "{Block} |ブロック|を得る。\n{Damage} ダメージを与える。",
+        "ko": "|방어|를 {Block} 얻습니다. \n피해를 {Damage} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "JabReimuCUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Jab",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ジャブ"
+      },
+      "authorText": {
+        "ja": "拳"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "PachyBagEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Marisa| are added to the card pool.\nAt the start of {PlayerName}'s turn, for every {Value1} cards in the |Library| gain 1 random mana.\n\nThe number of choices for card rewards is decreased by {Value2} but |non-boss| combats reward an additional card reward.\n\nChanges |Innate| keyword behavior. At the start of the battle, instead of being placed at the top of the Draw Pile, |Innate| cards are guaranteed to be shuffled into the <i>first half</i> of the Draw Pile. ",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加え、|魔理沙|専用のカードが出現するようになる。\n{PlayerName}のターン開始時、|デッキ|のカード{Value1}枚ごとにランダムなマナを1得る。\n\nカード報酬の選択肢が{Value2}つ減るが、|ボス以外|の戦闘で追加のカード報酬を得る。\n\n|固有|の効果が変わる。戦闘開始時、|固有|カードは山札の一番上に置かれる代わりに、必ず山札の<i>前半</i>にシャッフルされる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |마리사|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 턴 시작 시 |덱|의 카드 {Value1}장마다 무작위 마나를 1 얻습니다.\n\n카드 보상의 선택지가 {Value2}개 줄어들지만, |보스 외| 전투에서 카드 보상을 추가로 얻습니다.\n\n|선천성|의 효과가 바뀝니다. 전투 시작 시 |선천성| 카드는 뽑을 카드 더미의 맨 위에 놓이는 대신, 반드시 뽑을 카드 더미의 <i>앞쪽 절반</i>에 섞여 들어갑니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。|魔理沙|専用のカードが出現するようになる。\n{PlayerName}のターン開始時に、|デッキ|の枚数 {Value1}枚ごとにランダムなマナを一つ獲得する。\n\nカード報酬の選択肢が{Value2}つ減るが、|ボス|以外の戦闘で追加のカード報酬を得ることができるようになる。\n\n |固有|のカードは、戦闘開始時に、山札の一番上ではなく山札の <i>前半</i>部分にシャッフルされる 。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |마리사| 의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 턴 시작시, |덱|의 카드 {Value1}장 마다 무작위 마나를 1 얻습니다.\n\n|선천성|의 효과가 바뀝니다. 전투 시작시, 뽑을 카드 더미의 맨 위에 배치되는 대신, |선천성|카드가 뽑을 카드 더미의 <i>윗 쪽 절반</i>에 무작위로 배치됩니다. "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Randomly select {HalfDeckWrap} <i>unupgraded</i> cards in the |Library|. The amount is equal to half the |Library| size, at most. \n<color=#B2FFFF>Ever Hoarding</color> can never be selected.\nRemove half{ToRemoveWrap} of the selected cards and |Upgrade| half{ToUpgradeWrap} of the other half. \nUpdate cards on the |battlefield| accordingly.\nGain a random |Misfortune|.\n\nDiscard all cards in the hand and draw pile.\nDraw {Value1} cards. Gain {Mana}.\n\n<i>Removed/Upgraded cards can be reviewed in battle log, default bind |F4|.</i>",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|デッキ|から<i>アップグレードされていない</i>カードを{HalfDeckWrap}枚ランダムに選ぶ。枚数は最大で|デッキ|の枚数の半分。\n<color=#B2FFFF>ため込み癖</color>は選ばれない。\n選んだカードの半分{ToRemoveWrap}を削除し、残りのカードの半分{ToUpgradeWrap}を|アップグレード|する。\n|フィールド|上のカードも同様に変化する。\nランダムな|厄災|を得る。\n\n手札と山札のカードをすべて捨てる。\nカードを{Value1}枚引く。{Mana}を得る。\n\n<i>削除/アップグレードされたカードはバトルログで確認できる（初期設定は|F4|キー）。</i>",
+        "ko": "|덱|에서 <i>강화되지 않은</i> 카드를 무작위로 {HalfDeckWrap}장 선택합니다. 최대 |덱| 크기의 절반까지 선택됩니다.\n<color=#B2FFFF>언젠간 쓰겠지</color>는 선택되지 않습니다.\n선택한 카드의 절반{ToRemoveWrap}을 제거하고, 나머지 절반 중 절반{ToUpgradeWrap}을 |강화|합니다.\n|전장|의 카드도 그에 맞게 변경됩니다.\n무작위 |액운|을 얻습니다.\n\n손과 뽑을 카드 더미의 모든 카드를 버립니다.\n카드를 {Value1}장 뽑습니다. {Mana}를 얻습니다.\n\n<i>제거/강화된 카드는 전투 기록에서 확인할 수 있습니다. 기본 단축키는 |F4|입니다.</i>"
+      },
+      "authorText": {
+        "ja": "|デッキ|のアップグレードしていないカードをデッキ枚数の半分まで（ {HalfDeckWrap}枚）ランダムに選ぶ。\n<color=#B2FFFF>ため込み癖</color> は選ばれない。\n選ばれたカードの半分{ToRemoveWrap} をランダムにデッキから削除し、残りの半分から削除したカードの半分{ToUpgradeWrap} だけカードをランダムに|アップグレード|する。\n|フィールド| のカードも同様に変化する。\nランダムに|厄災|を一枚デッキに加える。\n\n手札と山札をすべて捨て札に送る。\nカードを {Value1}枚引き、 {Mana}を得る。\n\n<i>削除/アップグレードされたカードはバトルログで見直せる。初期設定は|F4|キー。</i>",
+        "ko": "|덱|에서 {HalfDeckWrap} <i>강화되지 않은</i> 무작위 카드를 선택합니다. |덱|크기의 절반까지 선택할 수 있습니다. \n<color=#B2FFFF>언젠간 쓰겠지</color>는 선택할 수 없습니다.\n선택한 카드들 중 절반{ToRemoveWrap}을 제거하고 나머지 절반{ToUpgradeWrap}을 |강화|합니다.\n그에 따라 |전장|에서 카드를 업데이트합니다.\n무작위 |액운|을 얻습니다.\n\n손과 뽑을 카드 더미의 모든 카드를 버립니다.\n카드를 {Value1}장 뽑습니다.{Mana}를 얻습니다.\n\n<i>제거/강화된 카드는 전투 기록에서 확인할 수 있습니다, 기본적으로 |F4|입니다.</i>"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "SpringCleaningUlt",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "I'll wash your ass!",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "엉덩이를 씻겨 주마!"
+      },
+      "authorText": {
+        "ko": "내가 씻겨줄게!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicAttacksPack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Rusting Equipment",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "錆びた装備",
+        "ko": "녹슨 장비"
+      },
+      "authorText": {
+        "ja": "さびた装置",
+        "ko": "녹슨장비"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "BatFormUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Blood Drain|. \nAdd {Value2} |Throwing Knifes| to the hand.",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|吸血|{Value1}を得る。\n|投げナイフ|を{Value2}枚手札に加える。",
+        "ko": "|흡혈|을 {Value1} 얻습니다.\n|단검|을 {Value2}장 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Value1} |Blood Drain|.を得る\n{Value2} |投げナイフ| を2枚手札に加える。",
+        "ko": "|흡혈|을 {Value1} 얻습니다. \n손에 |단검|을 {Value2}장 가져옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "FakePackForCommonLoc",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, randomly transform {JustNameBlue} to one of the following set of cards: \n{ListCards}",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ゲーム開始時、{JustNameBlue}は以下のカードの組からランダムに1組に変化する：\n{ListCards}",
+        "ko": "게임 시작 시 {JustNameBlue}가 다음 카드 세트 중 무작위 하나로 바뀝니다:\n{ListCards}"
+      },
+      "authorText": {
+        "ja": "ゲーム開始時、 {JustNameBlue} は以下の中からランダムな1組に変化する。これを｛X｝の数だけ繰り返す。 \n{ListCards}",
+        "ko": "게임 시작시, {JustNameBlue}를 다음 세트중 무작위 카드로 바꿉니다: \n{ListCards}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "BatFormUlt",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Blood Slurping Half-human Psycho Killer",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피를 들이켜는 반인반요 사이코 킬러"
+      },
+      "authorText": {
+        "ko": "흡혈에 미친 반인 살인마"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EverHoardingCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {CardCounter} cards are played, increase {JustNameBlue} cost by {Mana}.\nAdd as many random cards to the |Library| as there was mana spend casting this card minus <color=#B2FFFF>1</color>, up to <color=#B2FFFF>{MaxGen}</color>. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>Comm:<b>{CommonChance}</b></color> <color={UncommonColor}>Uncomm:<b>{UncommonChance}</b></color> <color={RareColor}>Rare:<b>{RareChance}</b></color> ",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{CardCounter}枚使用するたびに、{JustNameBlue}のコストが{Mana}増える。\nこのカードの使用に支払ったマナの数-<color=#B2FFFF>1</color>枚（最大<color=#B2FFFF>{MaxGen}</color>枚）のランダムなカードを|デッキ|に加える。（<color=#B2FFFF><b>{GenAmount}</b></color>）\n<color={CommonColor}>コモン:<b>{CommonChance}</b></color> <color={UncommonColor}>アンコモン:<b>{UncommonChance}</b></color> <color={RareColor}>レア:<b>{RareChance}</b></color> ",
+        "ko": "카드를 {CardCounter}장 사용할 때마다 {JustNameBlue}의 코스트가 {Mana} 증가합니다.\n이 카드를 사용할 때 지불한 마나 - <color=#B2FFFF>1</color>만큼 무작위 카드를 |덱|에 추가합니다. 최대 <color=#B2FFFF>{MaxGen}</color>장. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>일반:<b>{CommonChance}</b></color> <color={UncommonColor}>고급:<b>{UncommonChance}</b></color> <color={RareColor}>희귀:<b>{RareChance}</b></color> "
+      },
+      "authorText": {
+        "ja": "カードを{CardCounter}枚プレイするたびに、{JustNameBlue}のコストを{Mana}増やす。\nこのカードをプレイするために支払ったコスト- <color=#B2FFFF>1</color> (<color=#B2FFFF><b>{GenAmount}</b></color>)枚のランダムなカードを|デッキ|に加える。（最大で <color=#B2FFFF>{MaxGen}</color>枚）\n<color={CommonColor}>コモン:<b>{CommonChance}</b></color> <color={UncommonColor}>アンコモン:<b>{UncommonChance}</b></color> <color={RareColor}>レア:<b>{RareChance}</b></color> ",
+        "ko": "카드를 {CardCounter}번 사용할 때 마다, {JustNameBlue}의 비용이 {Mana} 증가합니다.\n이 카드로 소모한 마나 - <color=#B2FFFF>1</color> 만큼 무작위 카드를 최대 <color=#B2FFFF>MaxGen</color>장 까지 |덱|에 추가합니다. (<color=#B2FFFF><b>{GenAmount}</b></color>)\n<color={CommonColor}>일반:<b>{CommonChance}</b></color> <color={UncommonColor}>고급:<b>{UncommonChance}</b></color> <color={RareColor}>희귀:<b>{RareChance}</b></color> "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life, reduce life lost by <color=#B2FFFF>1</color>.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 체력을 잃을 때마다 잃는 체력이 <color=#B2FFFF>1</color> 감소합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 체력을 잃을 때마다, 체력소모량을 <color=#B2FFFF>1</color> 줄입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "VariantsC",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Sakuya| are added to the card pool.\nWhile this Exhibit is in {PlayerName}'s possession increase maximum life by {Value1}.\nAfter a non-|Knife| card is played lose <color=#B2FFFF>1~3</color> life. This lifeloss can never kill {PlayerName}.\nWhenever {PlayerName} plays an attack card increase counter by <color=#B2FFFF>1</color>. When the counter reaches {Value2}, reset the counter and gain |Blood Drain|. Counter is decreased by <color=#B2FFFF>1</color> at the end of the turn.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{BaseMana}を加え、|咲夜|専用のカードが出現するようになる。\nこの展示品を所持している間、{PlayerName}の最大ライフが{Value1}増える。\n|投げナイフ|以外のカードを使用した後、ライフを<color=#B2FFFF>1~3</color>失う。このライフ喪失で{PlayerName}が倒れることはない。\n{PlayerName}が攻撃カードを使用するたび、カウンターが<color=#B2FFFF>1</color>増える。カウンターが{Value2}に達した時、カウンターをリセットして|吸血|を得る。ターン終了時、カウンターが<color=#B2FFFF>1</color>減る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |사쿠야|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}이(가) 이 전시품을 보유하는 동안 최대 체력이 {Value1} 증가합니다.\n|단검| 이외의 카드를 사용한 후 체력을 <color=#B2FFFF>1~3</color> 잃습니다. 이 체력 상실로는 {PlayerName}이(가) 죽지 않습니다.\n{PlayerName}이(가) 공격 카드를 사용할 때마다 카운터가 <color=#B2FFFF>1</color> 증가합니다. 카운터가 {Value2}에 도달하면 카운터를 초기화하고 |흡혈|을 얻습니다. 턴 종료 시 카운터가 <color=#B2FFFF>1</color> 감소합니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{BaseMana}を加える。|咲夜|専用のカードが出現するようになる。\nこの展示品を持っている間、最大ライフが{Value1}増える。\n|投げナイフ|以外のカードをプレイした後、ライフを <color=#B2FFFF>1~3</color>失う。この効果でライフは0にはならない。\n {PlayerName}が攻撃カードをプレイした時、カウンターを<color=#B2FFFF>1</color>増やす。カウンターが{Value2}になった時、カウンターをリセットして|吸血|を得る。ターン終了時にカウンターを<color=#B2FFFF>1</color>減らす。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |사쿠야| 의 전용 카드가 카드 풀에 추가됩니다.\n이 전시품을 {PlayerName}이 보유하고있을 때 최대 체력이 {Value1} 증가합니다.\n|단검|이외의 카드를 사용시 체력을 <color=#B2FFFF>1~3</color> 소모합니다. 이 체력 소모로 {PlayerName}는 죽지 않습니다.\n{PlayerName}가 공격카드를 사용할 시 카운터를 <color=#B2FFFF>1</color> 얻습니다. 카운터가 {Value2}이 되면, 카운터를 초기화하고 |흡혈|을 얻습니다. 턴 종료시 카운터가 <color=#B2FFFF>1</color> 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "JabReimuCUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage (non-accurate).",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える（精密ではない）。",
+        "ko": "피해를 {Damage} 줍니다. (명중 아님)"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える（精密ではない）",
+        "ko": "피해를 {Damage} 줍니다. (명중 아님)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicMiseryPack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Something Stinky",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "냄새나는 무언가"
+      },
+      "authorText": {
+        "ko": "냄새나는것"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ChaoticBloodMagicCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nWhen an enemy is defeated using {SelfName}, gain {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n{SelfName}で敵を倒した時、{Mana}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n{SelfName}(으)로 적을 쓰러트릴 시 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n{SelfName}で敵を撃破した時、{Mana}を得る。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n{SelfName}으로 적을 쓰러트릴시 , {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicDefencePack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Dusty Books",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "埃まみれの本"
+      },
+      "authorText": {
+        "ja": "埃塗れの本"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cosmetic counter for Bloody Ripper.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "血塗れ包丁の表示用カウンター。",
+        "ko": "핏빛 살인귀의 표시용 카운터입니다."
+      },
+      "authorText": {
+        "ja": "血塗れ包丁のカウンター",
+        "ko": "핏빛 살인귀 카운터."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "BatFormUlt",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Bat Form",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "蝙蝠形態",
+        "ko": "박쥐 형태"
+      },
+      "authorText": {
+        "ja": "吸血形態",
+        "ko": "박쥐 태세"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "VariantsC",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "JabReimuCUlt",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "A Fist in YOUR face",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "네 얼굴에 주먹을"
+      },
+      "authorText": {
+        "ko": "니 얼굴에 주먹을"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodDrainSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When attack damage is dealt, {OwnerName} gains life equal to unblocked damage dealt and lose <color=#B2FFFF>1</color> |Blood Drain|. |Blood Drain| is removed at the start of the next turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを与えた時、ブロックされなかったダメージと同じ値のライフを回復し、|吸血|を<color=#B2FFFF>1</color>失う。次のターン開始時、|吸血|は除去される。",
+        "ko": "{OwnerName}이(가) 공격 피해를 줄 때, 막히지 않은 피해만큼 체력을 회복하고 |흡혈|을 <color=#B2FFFF>1</color> 잃습니다. 다음 턴 시작 시 |흡혈|이 제거됩니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName} が攻撃ダメージによって敵のHPを減らした時与えた時、それと同じ値のライフを得て、|吸血|を <color=#B2FFFF>1</color> つ失う。 |吸血|は次のターン開始時にすべて失う。",
+        "ko": "막히지 않은 피해만큼 {OwnerName}가 체력을 회복하고, |흡혈|을 <color=#B2FFFF>1</color> 소모합니다. 턴 시작시 |흡혈|은 사라집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodyRipperSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Cosmetic counter for Bloody Ripper.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "血塗れ包丁の表示用カウンター。",
+        "ko": "핏빛 살인귀의 표시용 카운터입니다."
+      },
+      "authorText": {
+        "ja": "血塗れ包丁のカウンター",
+        "ko": "핏빛 살인귀 카운터."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "<i>|Bloody Ripper| band-aid</i>\n|For the rest of the battle|: Whenever {PlayerName} would lose life, reduce life lost by <color=#B2FFFF>1</color>.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "<i>|핏빛 살인귀| 반창고</i>\n|남은 전투 동안|: {PlayerName}이(가) 체력을 잃을 때마다 잃는 체력이 <color=#B2FFFF>1</color> 감소합니다."
+      },
+      "authorText": {
+        "ko": "<i>|핏빛 살인귀| 반창고</i>\n|남은 전투동안|: {PlayerName}가 체력을 잃을 때마다, 체력소모량을 <color=#B2FFFF>1</color> 줄입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BalancedBasicCard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Balanced Boundary",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "균형 잡힌 경계"
+      },
+      "authorText": {
+        "ko": "균형잡힌 경계"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "RollingPebbleCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|For each <sprite=\"ManaSprite\" name=\"C\"> or <sprite=\"ManaSprite\" name=\"P\"> spent|: Until the end of the combat, |this| card deals {Value1} more damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|<sprite=\"ManaSprite\" name=\"C\">または<sprite=\"ManaSprite\" name=\"P\">を1支払うごとに|：この戦闘中、|このカード|が与えるダメージが{Value1}増える。",
+        "ko": "피해를 {Damage} 줍니다.\n|<sprite=\"ManaSprite\" name=\"C\"> 또는 <sprite=\"ManaSprite\" name=\"P\">를 1 지불할 때마다|: 이번 전투 동안 |이 카드|의 피해량이 {Value1} 증가합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|<sprite=\"ManaSprite\" name=\"C\"> または <sprite=\"ManaSprite\" name=\"P\"> につき|: この戦闘中に与えるダメージが{Value1} 増える。",
+        "ko": "피해를 {Damage} 줍니다.\n|<sprite=\"ManaSprite\" name=\"C\"> 또는 <sprite=\"ManaSprite\" name=\"P\">를 지불할 시|: 이번 전투에서 모든 |굴러가는 돌|의 피해량이 {Value1} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ConsequenceOfHickeysCard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life.\nDeal {Damage} damage.\nAdd {Value2} |Throwing Knifes| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "체력을 {Value1} 잃습니다.\n피해를 {Damage} 줍니다.\n|단검|을 {Value2}장 얻습니다."
+      },
+      "authorText": {
+        "ko": "체력을 {Value1} 소모합니다.\n피해를 {Damage} 줍니다.\n손에 |단검|을 {Value2}장 가져옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "VariantsC",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BasicTreasurePack",
+        "JustName"
+      ],
+      "sourceLocale": "en",
+      "source": "Treasured Junk",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "보물 같은 고철"
+      },
+      "authorText": {
+        "ko": "고철더미"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "BloodDrainSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When attack damage is dealt, {OwnerName} gains life equal to unblocked damage dealt and lose <color=#B2FFFF>1</color> |Blood Drain|. |Blood Drain| is removed at the start of the next turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}が攻撃ダメージを与えた時、ブロックされなかったダメージと同じ値のライフを回復し、|吸血|を<color=#B2FFFF>1</color>失う。次のターン開始時、|吸血|は除去される。",
+        "ko": "{OwnerName}이(가) 공격 피해를 줄 때, 막히지 않은 피해만큼 체력을 회복하고 |흡혈|을 <color=#B2FFFF>1</color> 잃습니다. 다음 턴 시작 시 |흡혈|이 제거됩니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName} が攻撃ダメージによって敵のHPを減らした時与えた時、それと同じ値のライフを得て、|吸血|を <color=#B2FFFF>1</color> つ失う。 |吸血|は次のターン開始時にすべて失う。",
+        "ko": "막히지 않은 피해만큼 {OwnerName}가 체력을 회복하고, |흡혈|을 <color=#B2FFFF>1</color> 소모합니다. 턴 시작시 |흡혈|은 사라집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "VariantsC",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MoonTipsSpacesuitSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life, reduce life lost by <color=#B2FFFF>1</color>.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 체력을 잃을 때마다 잃는 체력이 <color=#B2FFFF>1</color> 감소합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 체력을 잃을 때마다, 체력소모량을 <color=#B2FFFF>1</color> 줄입니다."
+      }
+    }
+  ]
+}

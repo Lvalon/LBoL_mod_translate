@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "workshopId": "3845434537",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterUltU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nEnter the next |Season|.\n|Proliferate|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n次の|季節|に移行する。\n|増殖|。\n|精密|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。次の|季節|に移行する。\n|増殖| |精密|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterUltR",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nGain {Value2} |Divine Favor|.\n|Divine Favor| isn't removed when activating |u:{Name}|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|神恩|{Value2}を得る。\n|神恩|は|u:{Name}|を発動しても取り除かれない。\n|精密|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|神恩|{Value2}を得る。\n|神恩|は|u:{Name}|を発動しても失いません。\n|精密|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterSummerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When entering Summer and at the start of each {PlayerName}'s turn|: Gain {Amount} |Divine Favor|. When entering |Summer|, |Divine Favor| isn't removed if it was activated. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|夏に移行した時と{PlayerName}の各ターン開始時|: |神恩|{Amount}を得る。|夏|に移行する時、発動済みの|神恩|は取り除かれない。"
+      },
+      "authorText": {
+        "ja": "|夏に移行又は、各ターン開始時|: |神恩|{Amount}を得る。|夏|に移行したとき|神恩|は取り除かれない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterSpringSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|When entering Spring and at the start of each {PlayerName}'s turn|: Gain {Amount} |Block|. Next turn, Gain {Amount} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|春に移行した時と{PlayerName}の各ターン開始時|: {Amount}|ブロック|を得る。次のターン、{Amount}|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "|春に移行又は、各ターン開始時|: {Amount}|ブロック|を得る(次のターンも)。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterSpringSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When entering Spring and at the start of each {PlayerName}'s turn|: Gain {Amount} |Block|. Next turn, gain {Amount} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|春に移行した時と{PlayerName}の各ターン開始時|: {Amount}|ブロック|を得る。次のターン、{Amount}|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "|春に移行又は、各ターン開始時|: {Amount}|ブロック|を得る(次のターンも)。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterWinterSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|When entering Winter and at the start of each {PlayerName}'s turn|: Apply {Amount} |Exhaustion| to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|冬に移行した時と{PlayerName}の各ターン開始時|: 敵全体に|疲弊|{Amount}を与える。"
+      },
+      "authorText": {
+        "ja": "|冬に移行又は、各ターン開始時|: 敵全体に|疲弊|{Amount}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterSummerSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|When entering Summer and at the start of each {PlayerName}'s turn|: Gain {Amount} |Divine Favor|. When entering |Summer|, |Divine Favor| isn't removed if it was activated. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|夏に移行した時と{PlayerName}の各ターン開始時|: |神恩|{Amount}を得る。|夏|に移行する時、発動済みの|神恩|は取り除かれない。"
+      },
+      "authorText": {
+        "ja": "|夏に移行又は、各ターン開始時|: |神恩|{Amount}を得る。|夏|に移行したとき|神恩|は取り除かれない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OkinaCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml"
+      ],
+      "path": [
+        "OkinaCharacterWinterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When entering Winter and at the start of each {PlayerName}'s turn|: Apply {Amount} |Exhaustion| to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|冬に移行した時と{PlayerName}の各ターン開始時|: 敵全体に|疲弊|{Amount}を与える。"
+      },
+      "authorText": {
+        "ja": "|冬に移行又は、各ターン開始時|: 敵全体に|疲弊|{Amount}を与える。"
+      }
+    }
+  ]
+}

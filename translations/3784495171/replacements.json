@@ -1,0 +1,2549 @@
+{
+  "schema": 1,
+  "workshopId": "3784495171",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyTagHost"
+      ],
+      "sourceLocale": "en",
+      "source": " [host]",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": " [anfitrión]"
+      },
+      "authorText": {
+        "es": " [anfitrion]"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpInspiredBondsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When a |Teammate|'s |a:Active Skill| or |u:Ultimate Skill| is used, a random |Teammate| in each |Partner|'s hand gains {Level} |Unity|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Cuando se utiliza la |a:Habilidad activa| o la |u:Habilidad definitiva| de una |Aliada|, una |Aliada| aleatoria de la mano de cada |Compañera| gana {Level} |Influencia|.",
+        "ja": "|パートナー|の|a:起動能力|または|u:奥義|が使用される度、各|仲間|の手札にあるランダムな|パートナー|が|支援度|{Level}を得る。"
+      },
+      "authorText": {
+        "es": "Cuando se utiliza la |Habilidad activa| o la |Habilidad definitiva| de una |Aliada|, una |Aliada| aleatoria de la mano de cada |Compañera| gana {Level} |Influencia{Level:plural one='' other='s'}|.",
+        "ja": "|パートナー|の|a:起動スキル|または|u:奥義スキル|が使用される度、各|仲間|の手札にあるランダムな|パートナー|が|支援値|{Level}を得る。 "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpBackUp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nChoose a |Teammate| card in the hand. Add a copy of that card to their hand. It |temporarily costs| {Mana} and has |Ethereal|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nElige una carta |Aliada| en la mano. Agrega una copia de esa carta a su mano. |Cuesta temporalmente| {Mana} y tiene |Etéreo|.",
+        "ja": "|仲間|を1人選ぶ。\n手札から|パートナー|カードを1枚選ぶ。そのカードのコピーをその仲間の手札に加える。それは|臨時コスト|{Mana}となり、|虚無|を持つ。"
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nElige una carta |Aliada| en la mano. Agrega esa carta a la mano de la |Compañera|. |Cuesta temporalmente| {Mana} y tiene |Etéreo|.",
+        "ja": "|仲間|を1人選ぶ。\n手札から|パートナー|カードを1枚選ぶ。そのカードを相手の手札に加える。\nそのカードは|臨時コスト|が{Mana}になり、|虚無|を持つ。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "MpPerformanceLesson",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/MpPerformanceLessonEn.yaml",
+        "Resources/MpPerformanceLessonEs.yaml",
+        "Resources/MpPerformanceLessonJa.yaml",
+        "Resources/MpPerformanceLessonZhHans.yaml",
+        "Resources/MpPerformanceLessonZhHant.yaml"
+      ],
+      "path": [
+        "line:mpperf_optrefuse"
+      ],
+      "sourceLocale": "en",
+      "source": "[Refuse] Leave.",
+      "sourceResource": "Resources/MpPerformanceLessonEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【断る】立ち去る。"
+      },
+      "authorText": {
+        "ja": "[断る] 立ち去る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpAnatta",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} exits |Serenity|, all players gain {Mana}.\nEnter |Serenity|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}离开|平静|时，所有玩家获得{Mana}。\n进入|平静|。",
+        "zh-Hant": "{PlayerName}離開|平靜|時，所有玩家獲得{Mana}。\n進入|平靜|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}离开|平静|时，\n所有玩家获得{Mana}。\n进入|平静|。",
+        "zh-Hant": "{PlayerName}離開|平靜|時，\n所有玩家獲得{Mana}。\n進入|平靜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpSharedTechnique",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "In this turn, the next {Value1:plural one='% attack card played is' other='% attack cards played are'} also played for all |Partners|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "En este turno, {Value1:plural one='la próxima carta de ataque que se juegue también se jugará' other='las próximas % cartas de ataque que se jueguen también se jugarán'} para todas las |Compañeras|.",
+        "ja": "このターン、次に使用する攻撃カード{Value1}枚は、すべての|仲間|も使用する。"
+      },
+      "authorText": {
+        "es": "En este turno, la{Value1:plural one='' other='s'} siguiente{Value1:plural one='% carta' other='s % cartas'} de ataque que se juegue se jugará también para todas las |Compañeras|.",
+        "ja": "このターン、次の{Value1}枚の攻撃カードは、すべての|仲間|にもプレイされる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "StatusSteamLobbyFailed"
+      ],
+      "sourceLocale": "en",
+      "source": "Cannot open a Steam lobby",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "无法创建 Steam 房间",
+        "zh-Hant": "無法建立 Steam 房間"
+      },
+      "authorText": {
+        "zh-Hans": "Steam 未能创建房间，无法邀请好友",
+        "zh-Hant": "Steam 未能建立房間，無法邀請好友"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpWhim",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nThey play the top {Value1} cards of their draw pile.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nElla juega las {Value1} cartas superiores de su pila de robo.",
+        "ja": "|仲間|を1人選択する。\nその仲間は山札の一番上から{Value1}枚のカードを使用する。"
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nLa |Compañera| juega las {Value1} cartas superiores de su pila de robo.",
+        "ja": "|仲間|を1人選択する。\nその仲間は山札の一番上から{Value1}枚のカードをプレイする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ReasonResumeDifferentRuns"
+      ],
+      "sourceLocale": "en",
+      "source": "These saves are not the same run. Everyone has to continue the run you were playing together.",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "これらのセーブデータは同じランのものではありません。全員で一緒にプレイしていたランを続行する必要があります。"
+      },
+      "authorText": {
+        "ja": "これらのセーブデータは同じランのものではありません。 全員で一緒にプレイしていたランを続行する必要があります。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyInviteFriends"
+      ],
+      "sourceLocale": "en",
+      "source": "Invite friends...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "フレンドを招待…",
+        "zh-Hans": "邀请好友……",
+        "zh-Hant": "邀請好友……"
+      },
+      "authorText": {
+        "ja": "フレンドを招待・・・",
+        "zh-Hans": "邀请好友⋯⋯",
+        "zh-Hant": "邀請好友⋯⋯"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "StatusRunResumed"
+      ],
+      "sourceLocale": "en",
+      "source": "Run continued (seed {0})",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ランを再開しました（SEED {0}）"
+      },
+      "authorText": {
+        "ja": "ランを再開しました（SEED {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpEscapePlan",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nYou both gain {Value1} |Graze|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择一名|队友|。\n你和她一起获得 {Value1} 层|闪避|。",
+        "zh-Hant": "選擇一名|隊友|。\n你和她一起獲得 {Value1} 層|閃避|。"
+      },
+      "authorText": {
+        "zh-Hans": "选择一名|队友|。\n{PlayerName}和她一起获得 {Value1} 层|闪避|。",
+        "zh-Hant": "選擇一名|隊友|。\n{PlayerName}和她一起獲得 {Value1} 層|閃避|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpSelfControlSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, all players gain {Level} |Firepower| if she's in |Passion|, or {Count} |Block| if she's in |Serenity|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Al final del turno de {PlayerName}, todos los jugadores ganan {Level} de |Poder| si {PlayerName} está en |Pasión|, o {Count} de |Bloqueo| si está en |Serenidad|.",
+        "ja": "{PlayerName}のターン終了時、{PlayerName}が|熱情|状態であればすべてのプレイヤーは|火力|{Level}を、|平静|状態であればすべてのプレイヤーは{Count}|ブロック|を得る。"
+      },
+      "authorText": {
+        "es": "Al final de cada turno de {PlayerName}, todos los jugadores ganan {Level} de |Poder| si estás en el estado |Pasión|, o {Count} de |Bloqueo| si estás en el estado |Serenidad|.",
+        "ja": "プレイヤーのターン終了時、|熱情|状態ならすべてのプレイヤーは|火力|{Level}得る。\n|平静|状態なら、すべてのプレイヤーは|ブロック|{Count}得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpWrenchToss",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIncrease this card's damage by {Value1} this combat, and add it to the top of a random |Partner|'s draw pile. Mana of any color can be spent to pay its cost.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこの戦闘中、このカードのダメージを{Value1}増加させ、ランダムな|仲間|の山札の一番上にこのカードを加える。どの色のマナでもコストを支払うことができる。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n本场战斗中此牌的伤害提高 {Value1} 点，将此牌置于一名随机|队友|的抽牌堆顶。此牌的费用可以用任意颜色支付。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n本場戰鬥中此牌的傷害提高 {Value1} 點，將此牌置於一名隨機|隊友|的抽牌堆頂。此牌的費用可以用任意顏色支付。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nこの戦闘中、このカードのダメージを{Value1}増加させ、ランダムな|仲間|の山札の一番上にこのカードを加える。\nコストの支払いには任意の色のマナを使用できる。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n本场战斗中此牌的伤害提高 {Value1} 点，将此牌置于一名随机|队友|的抽牌堆顶。{SelfName}的费用可以用任意颜色支付。",
+        "zh-Hant": "造成 {Damage} 點傷害。\n本場戰鬥中此牌的傷害提高 {Value1} 點，將此牌置於一名隨機|隊友|的抽牌堆頂。{SelfName}的費用可以用任意顏色支付。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingResilienceName"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies are Resilient",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Los enemigos tienen Resistencia"
+      },
+      "authorText": {
+        "es": "Enemigos Resistentes"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpOffering",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Value1:plural one='Ability card played is' other='% Ability cards played are'} also played for all |Partners|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "{Value1:plural one='La próxima carta de Habilidad que se juegue también se jugará' other='Las próximas % cartas de Habilidad que se jueguen también se jugarán'} para todas las |Compañeras|.",
+        "ja": "次に使用する能力カード{Value1}枚は、すべての|仲間|も使用する。",
+        "zh-Hans": "下 {Value1} 张打出的能力牌也会被所有|队友|打出。",
+        "zh-Hant": "下 {Value1} 張打出的能力牌也會被所有|隊友|打出。"
+      },
+      "authorText": {
+        "es": "La{Value1:plural one=' próxima' other='s próximas %'} carta{Value1:plural one='' other='s'} de Habilidad que se juegue{Value1:plural one='' other='n'} también se jugará{Value1:plural one='' other='n'} para todas las |Compañeras|.",
+        "ja": "次に使用する{Value1:plural one='能力カード' other='%枚の能力カード'}は、あなたの|仲間|全員も使用する。",
+        "zh-Hans": "{PlayerName}打出的下 {Value1} 张能力牌也会被所有|队友|打出。",
+        "zh-Hant": "{PlayerName}打出的下 {Value1} 張能力牌也會被所有|隊友|打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpFrontalDefenseTalisman",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you gain |Barrier| from a card,\nall |Partners| gain half that much |Block|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你从卡牌获得|护盾|时，\n所有|队友|获得该数值一半的|格挡|。",
+        "zh-Hant": "你從卡牌獲得|護盾|時，\n所有|隊友|獲得該數值一半的|格擋|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}从卡牌获得|护盾|时，\n所有|队友|获得该数值一半的|格挡|。",
+        "zh-Hant": "{PlayerName}從卡牌獲得|護盾|時，\n所有|隊友|獲得該數值一半的|格擋|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "StateHp"
+      ],
+      "sourceLocale": "en",
+      "source": "{0}/{1} HP",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "{0}/{1} de vida",
+        "ja": "ライフ {0}/{1}",
+        "zh-Hans": "{0}/{1} 生命值",
+        "zh-Hant": "{0}/{1} 生命值"
+      },
+      "authorText": {
+        "es": "{0}/{1} PV",
+        "ja": "{0}/{1} HP",
+        "zh-Hans": "{0}/{1} 生命",
+        "zh-Hant": "{0}/{1} 生命"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpProtect",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nYou both gain {Shield} |Barrier|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|仲間|を選ぶ。\nあなたとその仲間は{Shield}|バリア|を得る。",
+        "zh-Hans": "选择一名|队友|。\n你和她一起获得 {Shield} 点|护盾|。",
+        "zh-Hant": "選擇一名|隊友|。\n你和她一起獲得 {Shield} 點|護盾|。"
+      },
+      "authorText": {
+        "ja": "|仲間|を選ぶ。\nあなたとその|仲間|は{Shield}|バリア|を得る。",
+        "zh-Hans": "选择一名|队友|。\n{PlayerName}和她一起获得 {Shield} 点|护盾|。",
+        "zh-Hant": "選擇一名|隊友|。\n{PlayerName}和她一起獲得 {Shield} 點|護盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "StatusHostingOnPort"
+      ],
+      "sourceLocale": "en",
+      "source": "Hosting on port {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "已在端口 {0} 上创建房间",
+        "zh-Hant": "已在連接埠 {0} 上建立房間"
+      },
+      "authorText": {
+        "zh-Hans": "正在端口 {0} 上主持房间",
+        "zh-Hant": "正在連接埠 {0} 上主持房間"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpSelfControlSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, all players gain |Firepower| if you are in |Passion|, or |Block| if you are in |Serenity|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、あなたが|熱情|状態であればすべてのプレイヤーは|火力|を、|平静|状態であればすべてのプレイヤーは|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "プレイヤーのターン終了時、|熱情|状態ならすべてのプレイヤーは|火力|{Level}得る。|平静|状態なら、すべてのプレイヤーは{Count}|ブロック|得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyBalanceSettings"
+      ],
+      "sourceLocale": "en",
+      "source": "Balance settings...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "バランス設定…",
+        "zh-Hans": "平衡性设定……",
+        "zh-Hant": "平衡性設定……"
+      },
+      "authorText": {
+        "ja": "バランス設定・・・",
+        "zh-Hans": "平衡性设定⋯⋯",
+        "zh-Hant": "平衡性設定⋯⋯"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpAuraOfTranquility",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"2\"> spent|: add a |Pure| to each |Partner|'s hand.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "|Por cada <sprite=\"ManaSprite\" name=\"2\"> gastado|: Agrega una |Pureza| a la mano de cada |Compañera|.",
+        "ja": "|<sprite=\"ManaSprite\" name=\"2\">につき|：すべての|仲間|の手札に|純粋|を1枚加える。",
+        "zh-Hans": "|每支付<sprite=\"ManaSprite\" name=\"2\">|：将一张|纯粹|加入每名|队友|的手中。",
+        "zh-Hant": "|每支付<sprite=\"ManaSprite\" name=\"2\">|：將一張|純粹|加入每名|隊友|的手中。"
+      },
+      "authorText": {
+        "es": "|Por cada <sprite=\"ManaSprite\" name=\"2\"> gastado|: Agrega un |Puro| a la mano de cada |Compañera|.",
+        "ja": "|<sprite=\"ManaSprite\" name=\"2\">を消費する度|：すべての|仲間|の手札に|純粋|を1枚加える。",
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"2\">：将一张|纯粹|加入每名|队友|的手中。",
+        "zh-Hant": "|每支付|<sprite=\"ManaSprite\" name=\"2\">：將一張|純粹|加入每名|隊友|的手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpDeepFreezeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} applies |Cold| to an enemy that already has |Cold|, apply {Level} |Vulnerable|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がすでに|冷気|を持つ敵に|冷気|を与える度、|弱体|{Level}を与える。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}がすでに|冷気|を持つ敵に|冷気|を付与する度、|弱体|{Level} を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingResilienceHelp"
+      ],
+      "sourceLocale": "en",
+      "source": "Give every enemy the Resilient status effect. For each extra player, enemies lose debuffs faster. Disable this to make debuffs decay as fast as in single player.",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Todos los enemigos ganan el estado Resistencia. Los enemigos pierden los efectos negativos más rápido con cada jugador adicional. Desactiva esta opción para que los efectos negativos disminuyan a la misma velocidad que en el modo de un jugador.",
+        "zh-Hans": "让每个敌人获得「坚韧」状态。每多一位额外玩家，敌人的减益效果消退得越快。关闭后，减益效果的消退速度与单人游戏时相同。",
+        "zh-Hant": "讓每個敵人獲得「堅韌」狀態。每多一位額外玩家，敵人的減益效果消退得越快。關閉後，減益效果的消退速度與單人遊戲時相同。"
+      },
+      "authorText": {
+        "es": "Todos los enemigos ganan el estado Resistente. Los enemigos pierden los efectos negativos más rápido con cada jugador adicional. Desactiva esta opción para mantener la velocidad de los efectos negativos para que sea igual al modo de un jugador.",
+        "zh-Hans": "让每个敌人获得「坚韧」状态。除第一位玩家外，每多一位玩家，敌人在回合结束时额外失去 1 层虚弱、易伤和锁定，并且获得的失去火力减少 1 点，但不低于 1 点。关闭后，减益效果与单人游戏时完全相同。",
+        "zh-Hant": "讓每個敵人獲得「堅韌」狀態。除第一位玩家外，每多一位玩家，敵人在回合結束時額外失去 1 層虛弱、易傷和鎖定，並且獲得的失去火力減少 1 點，但不低於 1 點。關閉後，減益效果與單人遊戲時完全相同。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "MpPerformanceLesson",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/MpPerformanceLessonEn.yaml",
+        "Resources/MpPerformanceLessonEs.yaml",
+        "Resources/MpPerformanceLessonJa.yaml",
+        "Resources/MpPerformanceLessonZhHans.yaml",
+        "Resources/MpPerformanceLessonZhHant.yaml"
+      ],
+      "path": [
+        "line:mpperf_optaccept"
+      ],
+      "sourceLocale": "en",
+      "source": "[Accept help] Choose 1 of 3 multiplayer cards to add to the deck.",
+      "sourceResource": "Resources/MpPerformanceLessonEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "【助けを借りる】マルチプレイヤー用カード3枚の中から1枚を選び、デッキに加える。"
+      },
+      "authorText": {
+        "ja": "[助けを借りる] マルチプレイヤー用カード3枚の中から1枚を選び、デッキに加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpResilient",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of its turn, loses {Level} more |Weak|, |Vulnerable|, and |Lock On|.\nGains {Level} less |Firepower Down|, to a minimum of 1.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Al final de su turno, pierde {Level} más de |Débil|, |Vulnerable| y |Marcado|.\nGana {Level} menos de |Reducción de poder|, hasta un mínimo de 1.",
+        "ja": "ターン終了時、|脱力|、|弱体|、|ロックオン|を追加で{Level}減少させる。\n|火力ダウン|を得る量が{Level}減る（最低1）。"
+      },
+      "authorText": {
+        "es": "Al final de su turno, pierde {Level} más de |Débil|, |Vulnerable| y |Marcado|.\nGana {Level} menos de |Poder reducido|, hasta un mínimo de 1.",
+        "ja": "ターン終了時、|脱力|、|弱体| 、|ロックオン|を追加で{Level}減少させる。\n|火力低下|の減少量が{Level}少なくなる。(最低1)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpDivergingTimePeek",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copies| cannot be targeted.\nThe card added to your hand becomes a |Copy|.\nIf the card is an Ability or has |Exile|, their card becomes a |Copy| as well.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|复制品|不能被选中。\n加入你手中的牌为|复制品|。\n如果该牌是能力牌或有|放逐|，对应的牌也将成为|复制品|。",
+        "zh-Hant": "|複製品|不能被選中。\n加入你手中的牌為|複製品|。\n如果該牌是能力牌或有|放逐|，對應的牌也將成為|複製品|。"
+      },
+      "authorText": {
+        "zh-Hans": "|复制品|不能被选中。\n加入你手中的牌为|复制品|。\n如果该牌是能力牌或有|放逐|，她的那张牌也将成为|复制品|。",
+        "zh-Hant": "|複製品|不能被選中。\n加入你手中的牌為|複製品|。\n如果該牌是能力牌或有|放逐|，她的那張牌也將成為|複製品|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpWhim",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nThey play the top {Value1} cards of their draw pile.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nElla juega las {Value1} cartas superiores de su pila de robo.",
+        "ja": "|仲間|を1人選択する。\nその仲間は山札の一番上から{Value1}枚のカードを使用する。"
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nLa |Compañera| juega las {Value1} cartas superiores de su pila de robo.",
+        "ja": "|仲間|を1人選択する。\nその仲間は山札の一番上から{Value1}枚のカードをプレイする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpDonateBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nThey gain {Block} |Block|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nElla gana {Block} de |Bloqueo|."
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nLa |Compañera| gana {Block} de |Bloqueo|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingEnemyHpScaleName"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemy health per extra player",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Vida de los enemigos por jugador adicional",
+        "ja": "追加プレイヤー1人あたりの敵のライフ"
+      },
+      "authorText": {
+        "es": "Salud de los enemigos por jugador adicional",
+        "ja": "追加プレイヤー1人あたりの敵のHP"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpInspiredBondsSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Teammate skills also give a random |Teammate| in each |Partner|'s hand |Unity|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Las habilidades de las Aliadas también otorgan |Influencia| a una |Aliada| aleatoria en la mano de cada |Compañera|.",
+        "ja": "パートナーのスキルは、各|仲間|の手札にあるランダムな|パートナー|にも|支援度|を与える。",
+        "zh-Hans": "使用同伴的主动技能或终结技时，所有|队友|手中的随机一张|同伴|也会获得|支援度|。",
+        "zh-Hant": "使用同伴的主動技能或終結技時，所有|隊友|手中的隨機一張|同伴|也會獲得|支援度|。"
+      },
+      "authorText": {
+        "es": "Las habilidades de las compañeras también otorgan |Influencia| a una |Compañera| aleatoria en la mano de cada |Aliada|.",
+        "ja": "|パートナー|のスキルは、各|仲間|の手札にあるランダムな|パートナー|にも|支援度|を与える。",
+        "zh-Hans": "使用|同伴|的|a:主动技能|或|u:终结技|时，所有|队友|手中的随机一张|同伴|获得若干点|支援度|。",
+        "zh-Hant": "使用|同伴|的|a:主動技能|或|u:終結技|時，所有|隊友|手中的隨機一張|同伴|獲得若干點|支援度|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpBladeSymphony",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Exile up to {Value1} |Throwing Knives| from the hand.\nAdd that many |Throwing Knives| with |Auto-Exile| to the top of each |Partner|'s draw pile.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Exilia hasta {Value1} |Cuchillos arrojadizos| de la mano.\nAgrega esa cantidad de |Cuchillos arrojadizos| con |Auto-Exilio| a la parte superior de la pila de robo de cada |Compañera|.",
+        "ja": "手札から|投げナイフ|を{Value1}枚まで廃棄する。\n同じ枚数の|自動廃棄|を持つ|投げナイフ|を、すべての|仲間|の山札の一番上に加える。",
+        "zh-Hans": "从手牌中放逐至多 {Value1} 张|飞刀|。\n将等量具有|自动放逐|的|飞刀|置于每名|队友|的抽牌堆顶。",
+        "zh-Hant": "從手牌中放逐至多 {Value1} 張|飛刀|。\n將等量具有|自動放逐|的|飛刀|置於每名|隊友|的抽牌堆頂。"
+      },
+      "authorText": {
+        "es": "Exilia hasta {Value1} |Cuchillos arrojadizos| de la mano.\nAgrega esa cantidad de |Cuchillos arrojadizos| con |Autoexilio| a la parte superior de la pila de robo de cada |Compañera|.",
+        "ja": "手札から|投げナイフ|を{Value1}枚まで廃棄する。\nすべての|仲間|の山札にその枚数に等しい|自動廃棄|をもつ|投げナイフ|を山札の上に追加する。",
+        "zh-Hans": "从手牌中|放逐|至多 {Value1} 张|飞刀|。\n将等量具有|自动放逐|的|飞刀|置于每名|队友|的抽牌堆顶。",
+        "zh-Hant": "從手牌中|放逐|至多 {Value1} 張|飛刀|。\n將等量具有|自動放逐|的|飛刀|置於每名|隊友|的抽牌堆頂。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpDivergingTimePeek",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nAdd 1 card from their Exile pile into your hand. It |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nAgrega 1 carta de su pila de exilio a tu mano. |Cuesta temporalmente| {Mana}, tiene |Exilio| y |Etéreo|.",
+        "ja": "|仲間|を選択する。\nその仲間の廃棄場からカードを1枚、あなたの手札に加える。それは|臨時コスト|{Mana}で|廃棄|と|虚無|を持つ。",
+        "zh-Hans": "选择一名|队友|。\n将她放逐区的 1 张卡牌加入你手中，它|暂塑|为{Mana}，具有|放逐|、|虚无|。",
+        "zh-Hant": "選擇一名|隊友|。\n將她放逐區的 1 張卡牌加入你手中，它|暫塑|為{Mana}，具有|放逐|、|虛無|。"
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nAgrega 1 carta de su pila de |Exilio| a tu mano. |Cuesta temporalmente| {Mana}, tiene |Exilio| y |Etéreo|.",
+        "ja": "|仲間|を選択する。\nその仲間の廃棄場からカードを1枚加える。それは|臨時コスト|{Mana}で|廃棄|と|虚無|を持つ。",
+        "zh-Hans": "选择一名|队友|。\n将她被|放逐|的 1 张卡牌加入手中，它|暂塑|为{Mana}，具有|放逐|、|虚无|。",
+        "zh-Hant": "選擇一名|隊友|。\n將她被|放逐|的 1 張卡牌加入手中，它|暫塑|為{Mana}，具有|放逐|、|虛無|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpSharedTechniqueSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Your next attack cards played this turn will also be played for your |Partners|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン、次にプレイする攻撃カードは、|仲間|にもプレイされる。"
+      },
+      "authorText": {
+        "ja": "このターン、次にプレイする何枚かの攻撃カードは、|仲間|にもプレイされる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ScoreboardPower"
+      ],
+      "sourceLocale": "en",
+      "source": "Power",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Energía",
+        "ja": "パワー"
+      },
+      "authorText": {
+        "es": "Energia",
+        "ja": "P"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpIceBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose any player. They can't lose life for one turn.\nThey lose all |Block|, |Barrier| and |Graze|.\nThey retain their hand this turn, and end their turn.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "任意のプレイヤーを選ぶ。そのプレイヤーは1ターンの間、ライフを失わない。\nそのプレイヤーの|ブロック|、|バリア|、|グレイズ|をすべて失わせる。\nそのプレイヤーはこのターン手札を保留し、ターンを終了する。",
+        "zh-Hans": "选择一名玩家。她一回合内不能失去生命。\n移除她所有的|格挡|、|护盾|和|闪避|。\n她保留当前的手牌一回合，并结束她的回合。",
+        "zh-Hant": "選擇一名玩家。她一回合內不能失去生命。\n移除她所有的|格擋|、|護盾|及|閃避|。\n她保留當前的手牌一回合，並結束她的回合。"
+      },
+      "authorText": {
+        "ja": "任意のプレイヤーを選ぶ。そのプレイヤーは1ターンの間、ライフを失わない。\nそのプレイヤーの|ブロック|、|バリア|、|グレイズ|をすべて失わせる。\nこのターン、そのプレイヤーの手札を保持し、そのターンを終了する。",
+        "zh-Hans": "选择一名玩家。\n她一回合内不能失去生命。\n移除她所有的|格挡|、|护盾|及|闪避|。\n她|保留|当前的手牌一回合，结束她的回合。",
+        "zh-Hant": "選擇一名玩家。\n她一回合內不能失去生命。\n移除她所有的|格擋|、|護盾|及|閃避|。\n她|保留|當前的手牌一回合，結束她的回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyChoosing"
+      ],
+      "sourceLocale": "en",
+      "source": "choosing...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "選択中…",
+        "zh-Hans": "选择中……",
+        "zh-Hant": "選擇中……"
+      },
+      "authorText": {
+        "ja": "選択中・・・",
+        "zh-Hans": "选择中⋯⋯",
+        "zh-Hant": "選擇中⋯⋯"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpMimic",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nPlay the next {Value1:plural one='card' other='% cards'} they play.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nJuega {Value1:plural one='la próxima carta' other='las próximas % cartas'} que juegue.",
+        "ja": "|仲間|を選ぶ。\nその仲間が次に使用するカード{Value1}枚を使用する。"
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nJuega la{Value1:plural one='' other='s'} próxima{Value1:plural one=' carta' other='s % cartas'} que juegue.",
+        "ja": "|仲間|を選ぶ。\nその|仲間|が次にプレイする{Value1}枚のカードをプレイする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpIceShards",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever any player deals attack damage to an enemy with |Cold|, they gain {Value1} |Frost Armor|.\nApply |Cold| to each enemy.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Cada vez que cualquier jugador inflige daño por un ataque a un enemigo con |Frío|, gana {Value1} de |Armadura de escarcha|.\nAplica |Frío| a cada enemigo.",
+        "ja": "いずれかのプレイヤーが|冷気|を持つ敵に攻撃ダメージを与える度、そのプレイヤーは|フロストアーマー|{Value1}を得る。\n敵全体に|冷気|を与える。"
+      },
+      "authorText": {
+        "es": "Cada vez que cualquier jugador inflige daño por un ataque a un enemigo con |Frío|, gana {Value1} |Armadura{Value1:plural one='' other='s'} de escarcha|.\nAplica |Frío| a cada enemigo.",
+        "ja": "いずれかのプレイヤーが|冷気|を持つ敵に攻撃ダメージを与える度、そのプレイヤーは|フロストアーマー|{Value1}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpAuraOfTranquility",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each <sprite=\"ManaSprite\" name=\"2\"> spent|: add a |Pure+| to each |Partner|'s hand.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "|Por cada <sprite=\"ManaSprite\" name=\"2\"> gastado|: Agrega una |Pureza+| a la mano de cada |Compañera|.",
+        "ja": "|<sprite=\"ManaSprite\" name=\"2\">につき|：すべての|仲間|の手札に|純粋+|を1枚加える。",
+        "zh-Hans": "|每支付<sprite=\"ManaSprite\" name=\"2\">|：将一张|纯粹+|加入每名|队友|的手中。",
+        "zh-Hant": "|每支付<sprite=\"ManaSprite\" name=\"2\">|：將一張|純粹+|加入每名|隊友|的手中。"
+      },
+      "authorText": {
+        "es": "|Por cada <sprite=\"ManaSprite\" name=\"2\"> gastado|: Agrega un |Puro+| a la mano de cada |Compañera|.",
+        "ja": "|<sprite=\"ManaSprite\" name=\"2\">を消費する度|：すべての|仲間|の手札に|純粋+|を1枚加える。",
+        "zh-Hans": "|每支付|<sprite=\"ManaSprite\" name=\"2\">：将一张|纯粹+|加入每名|队友|的手中。",
+        "zh-Hant": "|每支付|<sprite=\"ManaSprite\" name=\"2\">：將一張|純粹+|加入每名|隊友|的手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingSharedPartyPositionsName"
+      ],
+      "sourceLocale": "en",
+      "source": "Show real party positions",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Mostrar posiciones reales del grupo"
+      },
+      "authorText": {
+        "es": "Mostrar posiciones real del grupo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/ExhibitsEn.yaml",
+        "Resources/ExhibitsEs.yaml",
+        "Resources/ExhibitsJa.yaml",
+        "Resources/ExhibitsZhHans.yaml",
+        "Resources/ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "MpCrowTenguFeather",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} may ignore paths when choosing the next level, up to {Counter} times.\nGains {Value1} more charges whenever a |Partner| obtains Crow Tengu's Wing.",
+      "sourceResource": "Resources/ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "{PlayerName} puede ignorar las rutas al elegir el siguiente nivel, hasta {Counter:plural one='% vez' other='% veces'}.\nGana {Value1} cargas adicionales cada vez que una |Compañera| consigue las Alas de cuervo tengu."
+      },
+      "authorText": {
+        "es": "{PlayerName} puede ignorar las rutas que puede elegir del siguiente nivel, hasta {Counter:plural one='% vez' other='% veces'}.\nGana {Value1} cargas adicionales cada vez que una |Compañera| consigue las Alas de cuervo tengu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpCleanse",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all debuffs from all |Partners|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elimina todos los efectos negativos de todas las |Compañeras|."
+      },
+      "authorText": {
+        "es": "Elimina todos los efectos negativos de todas las |Compañeras|.\n|Escalado| {Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingReviveHpName"
+      ],
+      "sourceLocale": "en",
+      "source": "Revive health",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Vida al revivir",
+        "ja": "復活時のライフ"
+      },
+      "authorText": {
+        "es": "Salud al revivir",
+        "ja": "復活時のHP"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/JadeBoxesEn.yaml",
+        "Resources/JadeBoxesEs.yaml",
+        "Resources/JadeBoxesJa.yaml",
+        "Resources/JadeBoxesZhHans.yaml",
+        "Resources/JadeBoxesZhHant.yaml"
+      ],
+      "path": [
+        "MpAbilityPile",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The first Ability card you play each combat is also played for all your |Partners|.\nWhenever you play an Ability card after that, all Ability cards cost {Mana} more.",
+      "sourceResource": "Resources/JadeBoxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "各戦闘で最初に使用する能力カードを、すべての|仲間|も使用する。\nそれ以降に能力カードを使用するたび、すべての能力カードのコストが{Mana}増加する。",
+        "zh-Hans": "每场战斗中你打出的第一张能力牌也会被所有|队友|打出。\n此后每当你打出能力牌，所有能力牌的费用提升{Mana}。",
+        "zh-Hant": "每場戰鬥中你打出的第一張能力牌也會被所有|隊友|打出。\n此後每當你打出能力牌，所有能力牌的費用提升{Mana}。"
+      },
+      "authorText": {
+        "ja": "Act 1～2では、各戦闘で最初に使用する能力カードを、すべての|仲間|も使用する。\nAct 3～4では、各戦闘で最初に使用する2枚の能力カードを、すべての|仲間|も使用する。\nそれ以降に能力カードを使用するたび、すべての能力カードのコストが{Mana}増加する。",
+        "zh-Hans": "每场战斗中你打出的第一张能力牌也会被其他|队友|打出。\n那之后，你打出能力牌后，所有的能力牌费用提升{Mana}。",
+        "zh-Hant": "每場戰鬥中你打出的第一張能力牌也會被其他|隊友|打出。\n那之後，你打出能力牌後，所有的能力牌費用提升{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "EmoteHurryUp"
+      ],
+      "sourceLocale": "en",
+      "source": "Any day now...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "そろそろお願いします…"
+      },
+      "authorText": {
+        "ja": "そろそろお願いします・・・"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpIntrusiveThought",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nDiscard 1 card from your hand.\nThey play that card.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nDescarta 1 carta de tu mano.\nElla juega esa carta.",
+        "ja": "|仲間|を1人選択する。\n手札からカードを1枚捨てる。\nその仲間はそのカードを使用する。"
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nDescarta 1 carta de tu mano.\nLa |Compañera| juega esa carta.",
+        "ja": "|仲間|を1人選択する。\n手札からカードを1枚捨てる。\n選択された仲間はそのカードをプレイする。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpResilient",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Loses |Weak|, |Vulnerable| and |Lock On| faster, and takes less |Firepower Down|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Pierde |Débil|, |Vulnerable| y |Marcado| más rápido, y gana menos |Reducción de poder|.",
+        "ja": "|脱力|、|弱体|、|ロックオン|がより早く減少し、|火力ダウン|を受けにくくなる。"
+      },
+      "authorText": {
+        "es": "Pierde |Débil|, |Vulnerable| y |Marcado| más rápido, y gana menos |Poder reducido|.",
+        "ja": "|脱力|、|弱体|、|ロックオン|がより早く減少し、|火力低下|を受けにくくなる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingReviveHpHelp"
+      ],
+      "sourceLocale": "en",
+      "source": "How much of their max health a defeated player comes back with when the party wins the fight. Between 0 and 1 (0%-100%). Players always revive with at least 1 HP.",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Cantidad de vida máxima con la que un jugador derrotado vuelve a la partida cuando el grupo gana el combate. Entre 0 y 1 (0% - 100%). Los jugadores siempre reviven con al menos 1 de vida.",
+        "ja": "パーティーが戦闘に勝利した際、倒されたプレイヤーが最大ライフの何％で復活するかを設定します。0から1の間で指定します（0％〜100％）。プレイヤーは常に最低でもライフ1で復活します。",
+        "zh-Hans": "队伍赢得战斗后，被击败的玩家以最大生命值的多少比例复活。取值范围为 0 到 1（0%-100%）。玩家复活时至少拥有 1 点生命值。",
+        "zh-Hant": "隊伍贏得戰鬥後，被擊敗的玩家以最大生命值的多少比例復活。取值範圍為 0 到 1（0%-100%）。玩家復活時至少擁有 1 點生命值。"
+      },
+      "authorText": {
+        "es": "Cantidad de salud máxima con la que un jugador derrotado vuelve a la partida cuando el grupo gana el combate. Entre 0 y 1 (0% - 100%). Los jugadores siempre reviven con al menos 1 de vida.",
+        "ja": "パーティーが戦闘に勝利した際、倒されたプレイヤーが最大HPの何％で復活するかを設定します。",
+        "zh-Hans": "队伍获胜时，被击倒的玩家按最大生命值的多少比例复活。取值 0 到 1，且至少为 1 点生命。",
+        "zh-Hant": "隊伍獲勝時，被擊倒的玩家按最大生命值的多少比例復活。取值 0 到 1，且至少為 1 點生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "EmoteNegative"
+      ],
+      "sourceLocale": "en",
+      "source": "...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "…"
+      },
+      "authorText": {
+        "ja": "・・・"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "StatusOpeningSteamLobby"
+      ],
+      "sourceLocale": "en",
+      "source": "Opening a Steam lobby...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Abriendo una sala de Steam..."
+      },
+      "authorText": {
+        "es": "Abriendo una sala de Steam......"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpDonateBlock",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nThey gain {Block} |Block| {Value1} times.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nElla gana {Block} de |Bloqueo| {Value1} veces."
+      },
+      "authorText": {
+        "es": "Elige una |Compañera||.\nLa |Compañera| gana {Block} de |Bloqueo| {Value1} veces."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbySeed"
+      ],
+      "sourceLocale": "en",
+      "source": "Seed {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "シード値 {0}"
+      },
+      "authorText": {
+        "ja": "SEED {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ReasonProtocolMismatch"
+      ],
+      "sourceLocale": "en",
+      "source": "Version mismatch: host runs protocol {0}, you run {1}, please ensure the mod is up to date",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Versión incompatible: el anfitrión usa el protocolo {0} y tú el {1}. Asegúrate de que el mod esté actualizado."
+      },
+      "authorText": {
+        "es": "Versión incompatible: el anfitrión uso el protocolo {0} y tú el {1}. Asegúrase de que el mod esté actualizado."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ModKindExhibits"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} exhibits",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{0}個の展示品"
+      },
+      "authorText": {
+        "ja": "{0}枚の展示品"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpIceWall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All |Partners| gain |Block| equal to {PlayerName}'s |Frost Armor|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Todas las |Compañeras| ganan |Bloqueo| igual a la |Armadura de escarcha| de {PlayerName}.",
+        "ja": "すべての|仲間|は、{PlayerName}の|フロストアーマー|と同じ値の|ブロック|を得る。"
+      },
+      "authorText": {
+        "es": "Todas las |Compañeras| ganan |Armadura de escarcha| igual a tu |Armadura de escarcha| actual.",
+        "ja": "すべての|仲間|は、{PlayerName}の|フロストアーマー|と同じ値の|フロストアーマー|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpAbilityPileSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Ability cards cost more.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "能力カードのコストが増加する。",
+        "zh-Hans": "能力牌的费用提高。",
+        "zh-Hant": "能力牌的費用提高。"
+      },
+      "authorText": {
+        "ja": "能力カードのコストが{Mana}増加する。",
+        "zh-Hans": "能力牌的费用提升{Mana}。",
+        "zh-Hant": "能力牌的費用提升{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpScaled",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Costs more mana for each |Partner| present.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每有一名|队友|在场，所需法力增加。",
+        "zh-Hant": "每有一名|隊友|在場，所需法力增加。"
+      },
+      "authorText": {
+        "zh-Hans": "费用每有一名|队友|增加一次。",
+        "zh-Hant": "費用每有一名|隊友|增加一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "BoardShield"
+      ],
+      "sourceLocale": "en",
+      "source": "SHD {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "バリア {0}"
+      },
+      "authorText": {
+        "ja": "シールド {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpOvercharge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Temporary Firepower|.\n|Overdrive| {Value2}: all |Partners| gain {Value1} Temporary Firepower.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Gana {Value1} de |Poder temporal|.\n|Sobrecarga {Value2}|: Todas las |Compañeras| ganan {Value1} de Poder temporal.",
+        "ja": "|臨時火力|{Value1}を得る。\n|オーバードライブ{Value2}|：すべての|仲間|が臨時火力{Value1}を得る。",
+        "zh-Hans": "获得 {Value1} 点|暂得火力|。\n|超载 {Value2} |：所有|队友|获得 {Value1} 点暂得火力。",
+        "zh-Hant": "獲得 {Value1} 點|暫得火力|。\n|超載 {Value2} |：所有|隊友|獲得 {Value1} 點暫得火力。"
+      },
+      "authorText": {
+        "es": "Gana {Value1} de |Poder temporal|.\n|Sobrecarga| {Value2}: Todas las |Compañeras| ganan {Value1} de |Poder temporal|.",
+        "ja": "|臨時火力|{Value1}を得る。\n|オーバードライブ|{Value2}：すべての|仲間|が|臨時火力|{Value1}を得る。",
+        "zh-Hans": "获得 {Value1} 点|暂得火力|。\n|超载 {Value2} |：所有|队友|获得 {Value1} 点|暂得火力|。",
+        "zh-Hant": "獲得 {Value1} 點|暫得火力|。\n|超載 {Value2} |：所有|隊友|獲得 {Value1} 點|暫得火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpSelfControl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose: Enter |Passion| or |Serenity|.\nAt the end of {PlayerName}'s turn, all players gain {Value1} |Firepower| if she's in |Passion|, or {Value2} |Block| if she's in |Serenity|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige: entra en el estado |Pasión| o |Serenidad|.\nAl final del turno de {PlayerName}, todos los jugadores ganan {Value1} de |Poder| si {PlayerName} está en |Pasión|, o {Value2} de |Bloqueo| si está en |Serenidad|.",
+        "ja": "選択：|熱情|か|平静|に入る。\n{PlayerName}のターン終了時、{PlayerName}が|熱情|状態であればすべてのプレイヤーは|火力|{Value1}を、|平静|状態であればすべてのプレイヤーは{Value2}|ブロック|を得る。",
+        "zh-Hans": "选择：进入|热情|或|平静|。\n{PlayerName}的回合结束时：她处于|热情|则所有玩家获得 {Value1} 点|火力|；处于|平静|则所有玩家获得 {Value2} 点|格挡|。",
+        "zh-Hant": "選擇：進入|熱情|或|平靜|。\n{PlayerName}的回合結束時：她處於|熱情|則所有玩家獲得 {Value1} 點|火力|；處於|平靜|則所有玩家獲得 {Value2} 點|格擋|。"
+      },
+      "authorText": {
+        "es": "Elegir: Entrar en el estado |Pasión| o |Serenidad|.\nAl final de cada turno de {PlayerName}, todos los jugadores ganan {Value1} de |Poder| si estás en el estado |Pasión|, o {Value2} de |Bloqueo| si estás en el estado |Serenidad|.",
+        "ja": "|チョイス|: |熱情|又は|平静|に入る。\n{PlayerName}のターン終了時、\n|熱情|状態であればすべてのプレイヤーは|火力|{Value1} を得る。\n|平静|状態であればすべてのプレイヤーは{Value2}|ブロック|を得る。",
+        "zh-Hans": "|抉择|：进入|热情|或|平静|。\n{PlayerName}的回合结束时：她处于|热情|则所有玩家获得 {Value1} 点|火力|；处于|平静|则所有玩家获得 {Value2} 点|格挡|。",
+        "zh-Hant": "|抉擇|：進入|熱情|或|平靜|。\n{PlayerName}的回合結束時：她處於|熱情|則所有玩家獲得 {Value1} 點|火力|；處於|平靜|則所有玩家獲得 {Value2} 點|格擋|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ScoreboardGold"
+      ],
+      "sourceLocale": "en",
+      "source": "Gold",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Dinero",
+        "ja": "資金力"
+      },
+      "authorText": {
+        "es": "Oro",
+        "ja": "金"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyConnectedSteam"
+      ],
+      "sourceLocale": "en",
+      "source": "Connected over Steam to {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Conectado a {0} mediante Steam",
+        "zh-Hans": "已通过 Steam 连接到 {0}",
+        "zh-Hant": "已透過 Steam 連接到 {0}"
+      },
+      "authorText": {
+        "es": "Conectado mediante Steam {0}",
+        "zh-Hans": "已通过 Steam 连接到房主 {0}",
+        "zh-Hant": "已透過 Steam 連接到房主 {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingEnemyHpScaleHelp"
+      ],
+      "sourceLocale": "en",
+      "source": "Extra max HP every enemy gets for each player beyond the first.",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Vida máxima adicional que gana cada enemigo por cada jugador adicional.",
+        "ja": "1人目を超えるプレイヤー1人につき、すべての敵に追加される最大ライフの割合です。"
+      },
+      "authorText": {
+        "es": "Salud máxima adicional que gana cada enemigo por cada jugador adicional.",
+        "ja": "1人目を超えるプレイヤー1人につき、すべての敵に追加される最大HPの割合です。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpEntrust",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nGain {Value1} |Temporary Firepower|. Lose all |Firepower| and |Temporary Firepower|. They gain that much |Firepower| and |Temporary Firepower|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nGana {Value1} de |Poder temporal|. Pierde todo el |Poder| y |Poder temporal|. Ella gana esa misma cantidad de |Poder| y |Poder temporal|."
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nGana {Value1} de |Poder temporal|. Pierde toda el |Poder| y |Poder temporal|. La |Compañera| gana esa misma cantidad de |Poder| y |Poder Temporal|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "BoardLostContact"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} temporarily lost connection, reconnecting...",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "{0} ha perdido la conexión temporalmente. Reconectando...",
+        "ja": "{0}との接続が一時的に切れました。再接続しています…"
+      },
+      "authorText": {
+        "es": "Se ha perdido la conexión con {0}. Continuaremos sin él por ahora.",
+        "ja": "{0}との接続が切れました。ひとまず、そのプレイヤーなしで続行します。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ReasonTimedOut"
+      ],
+      "sourceLocale": "en",
+      "source": "Timed out connecting to {0}:{1}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "连接 {0}:{1} 超时",
+        "zh-Hant": "連接 {0}:{1} 逾時"
+      },
+      "authorText": {
+        "zh-Hans": "连接 {0}：{1} 超时",
+        "zh-Hant": "連接 {0}：{1} 逾時"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpOfferingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level:plural one='Ability card' other='% Ability cards'} played will also be played for all your |Partners|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "{Level:plural one='La siguiente carta de Habilidad que juegues también se jugará' other='Las siguientes % cartas de Habilidad que juegues también se jugarán'} para todas tus |Compañeras|.",
+        "ja": "次に使用する能力カード{Level}枚は、すべての|仲間|も使用する。"
+      },
+      "authorText": {
+        "es": "La{Level:plural one=' siguiente' other='s siguientes %'} carta{Level:plural one='' other='s'} de habilidad que juegues también se jugará para todas tus |Compañeras|.",
+        "ja": "次に使用する能力カード{Level}枚は、|仲間|全員の場でも使用される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpInspiredBonds",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Teammate|'s |a:Active Skill| or |u:Ultimate Skill| is used, a random |Teammate| in each |Partner|'s hand gains {Value1} |Unity|.\nAdd a random |e:Fairy of Light| to each |Partner|'s hand. It |temporarily costs| {Mana} and has |Ethereal|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Cada vez que se use la |a:Habilidad activa| o |u:Habilidad definitiva| de una |Aliada|, una |Aliada| aleatoria en la mano de cada |Compañera| gana {Value1} |Influencia|.\nAgrega una |e:Hada de la luz| aleatoria a la mano de cada |Compañera|. |Cuesta temporalmente| {Mana} y tiene |Etéreo|.",
+        "ja": "|パートナー|の|a:起動能力|か|u:奥義|を使用する度、すべての|仲間|の手札にあるランダムな|パートナー|は|支援度|{Value1}を得る。\nランダムな|e:三月精|を1枚、すべての|仲間|の手札に加える。それは|臨時コスト|{Mana}となり、|虚無|を持つ。"
+      },
+      "authorText": {
+        "es": "Cada vez que se use la |a:Habilidad activa| o |u:Habilidad definitiva| de una |Aliada|, una |Aliada| aleatoria en la mano de cada |Compañera| gana {Value1} |Influencia|.\nAgrega una |e:Hada de la Luz| aleatoria a la mano de cada |Compañera|. |Cuesta temporalmente| {Mana} y tiene |Etéreo|.",
+        "ja": "|パートナー|の|a:起動能力|か|u:奥義|を使用する度、すべての|仲間|の手札にあるランダムな|パートナー|は|支援度|{Value1}を得る。\nすべての|仲間|は4種の|e:三月精|からランダムな1枚を手札に加える。それは|臨時コスト|{Mana}となり、召喚されるまで|虚無|を持つ。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpFrontalDefenseTalismanSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Barrier| gained from cards also gives all |Partners| half that much |Block|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "あなたがカードから|バリア|を得るとき、すべての|仲間|はその半分に等しい|ブロック|を得る。"
+      },
+      "authorText": {
+        "ja": "プレイヤーがカードから|バリア|を得るとき、すべての|仲間|はその半分に等しい|ブロック|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpRewind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nSwap their draw pile and discard pile.\nThey draw {Value1} cards.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nIntercambia su pila de robo y su pila de descarte.\nElla roba {Value1} carta{Value1:plural one='' other='s'}."
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nIntercambia su pila de robo y su pila de descarte.\nLa |Compañera| roba {Value1} carta{Value1:plural one='' other='s'}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ModMissingFor"
+      ],
+      "sourceLocale": "en",
+      "source": "missing for {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "falta para {0}"
+      },
+      "authorText": {
+        "es": "le falta {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyHostingSteam"
+      ],
+      "sourceLocale": "en",
+      "source": "Hosting over Steam",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "已通过 Steam 创建房间",
+        "zh-Hant": "已透過 Steam 建立房間"
+      },
+      "authorText": {
+        "zh-Hans": "正在通过 Steam 主持房间",
+        "zh-Hant": "正在透過 Steam 主持房間"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "StatusSteamJoinFailed"
+      ],
+      "sourceLocale": "en",
+      "source": "Could not join that Steam lobby",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "No se ha podido entrar en esa sala de Steam"
+      },
+      "authorText": {
+        "es": "No se ha podido unir a esa sala de Steam"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpOfferingSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The next Ability cards played will also be played for your |Partners|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次に使用する能力カードは、|仲間|も使用する。",
+        "zh-Hans": "你接下来打出的能力牌同时为|队友|打出。",
+        "zh-Hant": "你接下來打出的能力牌同時為|隊友|打出。"
+      },
+      "authorText": {
+        "ja": "次の能力カード{Level}枚は|仲間|の場でも使用される。",
+        "zh-Hans": "你接下来的 {Level} 张能力牌同时为|队友|打出。",
+        "zh-Hant": "你接下來的 {Level} 張能力牌同時為|隊友|打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ModDiffersFor"
+      ],
+      "sourceLocale": "en",
+      "source": "a different version for {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "versión diferente para {0}"
+      },
+      "authorText": {
+        "es": "una versión diferente de {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpHatefulOrbs",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Yin-Yang Orbs| apply {Value1} |Weak| and |Vulnerable|.\nAdd a |Yin-Yang Orb+| to the hand.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "|陰陽玉|施加 {Value1} 回合的|虛弱|及|易傷|。\n將一張|陰陽玉+|加入手中。"
+      },
+      "authorText": {
+        "zh-Hant": "|陰陽玉|施加 {Value1} 回合的|虛弱|和|易傷|。\n將一張|陰陽玉+|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/ExhibitsEn.yaml",
+        "Resources/ExhibitsEs.yaml",
+        "Resources/ExhibitsJa.yaml",
+        "Resources/ExhibitsZhHans.yaml",
+        "Resources/ExhibitsZhHant.yaml"
+      ],
+      "path": [
+        "MpCrowTenguFeather",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crow Tengu's Feather",
+      "sourceResource": "Resources/ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Pluma de cuervo tengu"
+      },
+      "authorText": {
+        "es": "Alas de cuervo tengu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpCatalystSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Created Unstable Potions are also added to a random |Partner|'s draw pile.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "生成したポーションは、ランダムな|仲間|の山札にも追加される。",
+        "zh-Hans": "增加不稳定魔药时，也会将其洗入一名随机|队友|的抽牌堆。",
+        "zh-Hant": "增加不穩定魔藥時，也會將其洗入一名隨機|隊友|的抽牌堆。"
+      },
+      "authorText": {
+        "ja": "生成した|ポーション|は、ランダムな|仲間|の山札にも追加される。",
+        "zh-Hans": "每当{PlayerName}增加一张|不稳定魔药|，将一张|不稳定魔药|洗入一名随机|队友|的抽牌堆。",
+        "zh-Hant": "每當{PlayerName}增加一張|不穩定魔藥|，將一張|不穩定魔藥|洗入一名隨機|隊友|的抽牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyHostingDirectIp"
+      ],
+      "sourceLocale": "en",
+      "source": "Hosting over direct IP, port {0}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "直接IPでホスト中、ポート {0}",
+        "zh-Hans": "已通过直接 IP 创建房间，端口 {0}",
+        "zh-Hant": "已透過直接 IP 建立房間，連接埠 {0}"
+      },
+      "authorText": {
+        "ja": "直接IPでホスト中（ポート {0}",
+        "zh-Hans": "正在通过直接 IP 主持房间，端口 {0}",
+        "zh-Hant": "正在透過直接 IP 主持房間，連接埠 {0}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpDeepFreezeSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Stacking |Cold| on an enemy also applies |Vulnerable|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对敌人叠加|寒冷|时，也会施加|易伤|。",
+        "zh-Hant": "對敵人疊加|寒冷|時，也會施加|易傷|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当{PlayerName}对拥有|寒冷|的敌人施加|寒冷|，施加若干回合的|易伤|。",
+        "zh-Hant": "每當{PlayerName}對擁有|寒冷|的敵人施加|寒冷|，施加若干回合的|易傷|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "SettingEscalationHelp"
+      ],
+      "sourceLocale": "en",
+      "source": "Extra enemy max HP in this act, on top of the setting above. This stacks an additional time for each extra player, adding progressively more HP with more players. 0 turns it off for this act.",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Vida máxima adicional de los enemigos en este Acto, además de la establecida arriba. Este aumento se acumula una vez más por cada jugador adicional, haciendo que los enemigos obtengan progresivamente más vida cuantos más jugadores haya. 0 desactiva esta opción para este Acto.",
+        "ja": "この章では、上記の設定に加えて敵の最大ライフがさらに増加します。追加プレイヤーが1人増えるごとにこの補正が追加で適用され、プレイヤーが多いほど増加量も大きくなります。0にすると、この章では無効になります。",
+        "zh-Hans": "本章中在上一项设定之外额外增加的敌人最大生命值。每多一位额外玩家，该加成会再额外叠加一次，因此玩家越多，敌人获得的生命值越多。设为 0 则本章不启用。",
+        "zh-Hant": "本章中在上一項設定之外額外增加的敵人最大生命值。每多一位額外玩家，該加成會再額外疊加一次，因此玩家越多，敵人獲得的生命值越多。設為 0 則本章不啟用。"
+      },
+      "authorText": {
+        "es": "Salud máxima adicional de los enemigos en este Acto, además de la establecida arriba. Este aumento se acumula una vez más por cada jugador adicional, haciendo que los enemigos obtengan progresivamente más salud cuantos más jugadores haya. 0 desactiva esta opción para este Acto.",
+        "ja": "この章では、上記の設定に加えて敵の最大HPがさらに増加します。追加プレイヤーが1人増えるごとにこの補正が追加で適用され、プレイヤーが多いほど増加量も大きくなります。0にすると、この章では無効になります。",
+        "zh-Hans": "本章中在上一项设定之外额外增加的敌人最大生命值，并且会叠加：每多一位玩家，加成都比前一位多一份。设为 0.1 时，第 2 位玩家增加 +10%，第 3 位再增加 +20%，第 4 位再增加 +30%。与上一项相加，而非相乘。设为 0 则本章不启用。",
+        "zh-Hant": "本章中在上一項設定之外額外增加的敵人最大生命值，並且會疊加：每多一位玩家，加成都比前一位多一份。設為 0.1 時，第 2 位玩家增加 +10%，第 3 位再增加 +20%，第 4 位再增加 +30%。與上一項相加，而非相乘。設為 0 則本章不啟用。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyConnectedDirectIp"
+      ],
+      "sourceLocale": "en",
+      "source": "Connected over direct IP to {0}:{1}",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "已通过直接 IP 连接到 {0}:{1}",
+        "zh-Hant": "已透過直接 IP 連接到 {0}:{1}"
+      },
+      "authorText": {
+        "zh-Hans": "已通过直接 IP 连接到 {0}：{1}",
+        "zh-Hant": "已透過直接 IP 連接到 {0}：{1}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpCleanse",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all debuffs from all players.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elimina todos los efectos negativos de todos los jugadores."
+      },
+      "authorText": {
+        "es": "Elimina todos los efectos negativos de todos los jugadores.\n|Escalado| {Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpSharedTechniqueSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level:plural one='attack card' other='% attack cards'} {PlayerName} plays this turn will also be played for all |Partners|.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "{Level:plural one='La siguiente carta de ataque que juegue' other='Las siguientes % cartas de ataque que juegue'} {PlayerName} en este turno también {Level:plural one='se jugará' other='se jugarán'} para todas las |Compañeras|.",
+        "zh-Hans": "这回合内，{PlayerName}接下来打出的 {Level} 张攻击牌，也会为所有|队友|打出。",
+        "zh-Hant": "這回合內，{PlayerName}接下來打出的 {Level} 張攻擊牌，也會為所有|隊友|打出。"
+      },
+      "authorText": {
+        "es": "La{Level:plural one='' other='s'} siguiente{Level:plural one=' carta' other='s % cartas'} de ataque que {PlayerName} juegue en este turno también se jugará para todas las |Compañeras|.",
+        "zh-Hans": "这回合内，下 {Level} 张打出的攻击牌也将被所有|队友|打出。",
+        "zh-Hant": "這回合內，下 {Level} 張打出的攻擊牌也將被所有|隊友|打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/StatusEffectsEn.yaml",
+        "Resources/StatusEffectsEs.yaml",
+        "Resources/StatusEffectsJa.yaml",
+        "Resources/StatusEffectsZhHans.yaml",
+        "Resources/StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "MpScaled",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Costs more mana for each |Partner| present.",
+      "sourceResource": "Resources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每有一名|队友|在场，所需法力增加。",
+        "zh-Hant": "每有一名|隊友|在場，所需法力增加。"
+      },
+      "authorText": {
+        "zh-Hans": "费用每有一名|队友|增加一次。",
+        "zh-Hant": "費用每有一名|隊友|增加一次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "ModMismatchHelp"
+      ],
+      "sourceLocale": "en",
+      "source": "Mods that add content (such as cards) should be installed by everyone.",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Los mods que agregan contenido (como cartas) deben estar instalados por todos."
+      },
+      "authorText": {
+        "es": "Los mods que agregan contenido (como cartas) deben estar instalados para todos."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpHatefulOrbs",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Yin-Yang Orbs| apply {Value1} |Weak| and |Vulnerable|.\nAdd a |Yin-Yang Orb| to the hand.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "|陰陽玉|施加 {Value1} 回合的|虛弱|及|易傷|。\n將一張|陰陽玉|加入手中。"
+      },
+      "authorText": {
+        "zh-Hant": "|陰陽玉|施加 {Value1} 回合的|虛弱|和|易傷|。\n將一張|陰陽玉|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpIceWall",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "All players gain |Block| equal to {PlayerName}'s |Frost Armor|.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Todos los jugadores ganan |Bloqueo| igual a la |Armadura de escarcha| de {PlayerName}.",
+        "ja": "すべてのプレイヤーは、{PlayerName}の|フロストアーマー|と同じ値の|ブロック|を得る。"
+      },
+      "authorText": {
+        "es": "Todas las |Compañeras| ganan |Armadura de escarcha| igual a tu |Armadura de escarcha| actual.\nGana |Bloqueo| igual a tu |Armadura de escarcha| actual.",
+        "ja": "すべての|仲間|は、{PlayerName}の|フロストアーマー|と同じ値の|フロストアーマー|を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/CardsEn.yaml",
+        "Resources/CardsEs.yaml",
+        "Resources/CardsJa.yaml",
+        "Resources/CardsZhHans.yaml",
+        "Resources/CardsZhHant.yaml"
+      ],
+      "path": [
+        "MpTimeDilation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a |Partner|.\nThey take an extra turn.\nEnd {PlayerName}'s turn.",
+      "sourceResource": "Resources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "es": "Elige una |Compañera|.\nElla toma un turno extra.\nFinaliza el turno de {PlayerName}."
+      },
+      "authorText": {
+        "es": "Elige una |Compañera|.\nEsa |Compañera| toma un turno extra.\nFinaliza el turno de {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Ui",
+      "assembly": "LBOLMP",
+      "resources": [
+        "Resources/UiEn.yaml",
+        "Resources/UiEs.yaml",
+        "Resources/UiJa.yaml",
+        "Resources/UiZhHans.yaml",
+        "Resources/UiZhHant.yaml"
+      ],
+      "path": [
+        "LobbyHosting"
+      ],
+      "sourceLocale": "en",
+      "source": "Hosting",
+      "sourceResource": "Resources/UiEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "已创建房间",
+        "zh-Hant": "已建立房間"
+      },
+      "authorText": {
+        "zh-Hans": "主持中",
+        "zh-Hant": "主持中"
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "workshopId": "3624414633",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemyRandomizer",
+      "resources": [
+        "jadeboxEn.yaml"
+      ],
+      "path": [
+        "EnemyRandomizerJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemy Randomizer",
+      "sourceResource": "jadeboxEn.yaml",
+      "values": {
+        "zh-Hans": "随机敌人",
+        "zh-Hant": "隨機敵人",
+        "ja": "敵のランダム化",
+        "ko": "적 무작위화",
+        "es": "Enemigos al azar",
+        "fr": "Ennemis aléatoires",
+        "de": "Zufällige Feinde",
+        "uk": "Випадкові вороги",
+        "ru": "Случайные враги",
+        "hu": "Véletlen ellenfelek",
+        "pl": "Losowi wrogowie",
+        "vi": "Địch Ngẫu Nhiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "EnemyRandomizer",
+      "resources": [
+        "jadeboxEn.yaml"
+      ],
+      "path": [
+        "EnemyRandomizerJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Replaces normal and elite battle enemies with random enemies, based on act and weight value",
+      "sourceResource": "jadeboxEn.yaml",
+      "values": {
+        "zh-Hans": "根据当前幕和权重，随机替换普通战斗与精英战斗中的敌人。",
+        "zh-Hant": "根據當前幕和權重，隨機替換普通戰鬥與精英戰鬥中的敵人。",
+        "ja": "通常戦闘とエリート戦の敵を、章とウェイトに応じてランダムに入れ替える。",
+        "ko": "일반 전투와 정예 전투의 적을 현재 장과 가중치에 따라 무작위로 교체합니다.",
+        "es": "Sustituye a los enemigos de los combates normales y de élite por enemigos al azar según el acto y los valores de peso.",
+        "fr": "Remplace les ennemis des combats normaux et d’élite par des ennemis tirés au sort selon l’acte et les valeurs de poids.",
+        "de": "Ersetzt die Feinde in normalen Kämpfen und Elitekämpfen je nach Akt und Gewichtswerten durch zufällige Feinde.",
+        "uk": "Замінює ворогів у звичайних та елітних боях випадковими з урахуванням акту та значень ваги.",
+        "ru": "Заменяет врагов в обычных и элитных боях случайными с учётом акта и значений веса.",
+        "hu": "A normál és elit csaták ellenfeleit az aktuális szín és a súlyértékek alapján véletlenszerűen választott ellenfelekre cseréli.",
+        "pl": "Zastępuje wrogów w zwykłych i elitarnych walkach losowymi wrogami zależnie od aktu i wartości wag.",
+        "vi": "Thay kẻ địch trong các trận thường và trận tinh nhuệ bằng kẻ địch ngẫu nhiên dựa trên chương và trọng số."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemyRandomizer",
+      "resources": [
+        "statusEffectEn.yaml"
+      ],
+      "path": [
+        "EndOfTurnFpSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Delayed Firepower",
+      "sourceResource": "statusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "延迟火力",
+        "zh-Hant": "延遲火力",
+        "ja": "遅延火力",
+        "ko": "지연 화력",
+        "es": "Poder diferido",
+        "fr": "Puissance différée",
+        "de": "Verzögerte Feuerkraft",
+        "uk": "Відкладена сила",
+        "ru": "Отложенная огневая мощь",
+        "hu": "Késleltetett tűzerő",
+        "pl": "Opóźniona moc",
+        "vi": "Hỏa Lực Trì Hoãn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnemyRandomizer",
+      "resources": [
+        "statusEffectEn.yaml"
+      ],
+      "path": [
+        "EndOfTurnFpSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After all enemies take their turn, {OwnerName} gains {Level} |Firepower|.",
+      "sourceResource": "statusEffectEn.yaml",
+      "values": {
+        "zh-Hans": "所有敌人行动完毕后，{OwnerName}获得 {Level} 点|火力|。",
+        "zh-Hant": "所有敵人行動完畢後，{OwnerName}獲得 {Level} 點|火力|。",
+        "ja": "全ての敵のターン終了時、{OwnerName}は|火力|{Level}を得る。",
+        "ko": "모든 적의 턴이 끝나면 {OwnerName}에게 |화력|이 {Level}만큼 부여됩니다.",
+        "es": "Después de que todos los enemigos hayan terminado su turno, {OwnerName} gana {Level} de |Poder|.",
+        "fr": "Une fois que tous les ennemis ont joué leur tour, {OwnerName} gagne {Level} |Puissance{Level:plural one='' other='s'}|.",
+        "de": "{OwnerName} erhält {Level} |Feuerkraft|, nachdem alle Feinde ihren Zug beendet haben.",
+        "uk": "Після ходів усіх ворогів {OwnerName} отримує {Level} |Сили|.",
+        "ru": "Когда все враги закончат свои ходы, {OwnerName} получит {Level} |Огневой мощи|.",
+        "hu": "Miután minden ellenfél fordulója véget ér, {OwnerName} kap {Level} |Tűzerőt|.",
+        "pl": "Gdy wszyscy wrogowie zakończą swoje tury, {OwnerName} zwiększa swoją |Moc| o {Level}.",
+        "vi": "Sau khi mọi kẻ địch hành động xong, {OwnerName} nhận {Level} |Hỏa Lực|."
+      }
+    }
+  ]
+}

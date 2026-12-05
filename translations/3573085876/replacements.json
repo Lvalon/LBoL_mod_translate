@@ -1,0 +1,4146 @@
+{
+  "schema": 1,
+  "workshopId": "3573085876",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "DoremyCavalierWUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick at least {MinOrigins} card origins and at least {MinTypes} card types to form a card pool\nRandomly roll {Value1} cards from the pool. <b>The number is modified by the choices made.</b>\nGain {Mana}.\nChoose one of the rolled cards, add it to the hand. Mana of any color can be spend to pay its mana cost.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "최소 {MinOrigins}개의 카드 기원과 최소 {MinTypes}개의 카드 유형을 선택하여 카드 풀을 구성합니다.\n풀에서 무작위로 카드를 {Value1}장 뽑습니다. <b>장수는 선택에 따라 달라집니다.</b>\n{Mana}를 얻습니다.\n뽑힌 카드 중 하나를 골라 손으로 가져옵니다. 그 카드의 마나 코스트는 어떤 색의 마나로든 지불할 수 있습니다."
+      },
+      "authorText": {
+        "ko": "최소 {MinOrigins}개의 카드 기원과 최소 {MinTypes}개의 카드 유형을 선택해 카드 풀을 구성합니다.\n해당 풀에서 무작위로 {Value1}장의 카드를 뽑습니다. <b>선택에 따라 수량이 달라집니다.</b>\n{Mana}를 얻습니다.\n뽑힌 카드 중 하나를 선택하여 손에 넣습니다. 어떤 색의 마나로든 그 카드의 마나 비용을 지불할 수 있습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamBalloonFlightSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dream Balloon Flight",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "꿈의 풍선 비행"
+      },
+      "authorText": {
+        "ko": "꿈 풍선 비행"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyCatnapSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Catnap",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "고양이 낮잠"
+      },
+      "authorText": {
+        "ko": "낮잠"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySummerDaysDreamQueueSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the {OwnerName}'s turn, attempt to add {Count:plural one='a ' other=''}|duplicate{Count:plural one='' other='s'}| of {QueuedCardsDesc} to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 턴 시작 시, {QueuedCardsDesc}의 |복제본| {Count}장을 손으로 가져오기를 시도합니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 턴 시작 시, {QueuedCardsDesc}의 |복제본|을 {Count}장 손에 넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyFaintingFeint",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would deal attack damage, apply that much |Nightmare| instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 공격 피해를 주려 할 때마다, 대신 그만큼 |악몽|을 부여합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 공격 피해를 주려 할 때마다, 대신 그만큼의 |악몽|을 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DOBToptionGold",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "gain {Value1} <sprite=\"Point\" name=\"Gold\">",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "<sprite=\"Point\" name=\"Gold\">를 {Value1} 얻습니다"
+      },
+      "authorText": {
+        "ko": "<sprite=\"Point\" name=\"Gold\"> {Value1} 획득"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepParalysisYokai",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block.\nWhen this card gains {DL}, apply |Temporary Firepower Down| to each enemy equal to {DL} stacks{DreamLevelCappedDesc}, up to a maximum of {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어를 {Block} 얻습니다.\n이 카드가 {DL}을 얻을 때, 모든 적에게 {DL} 중첩 수{DreamLevelCappedDesc}만큼 |일시 화력 저하|를 줍니다. 최대 {Value1}."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.  \n이 카드가 {DL}을 얻을 때, 모든 적에게 |일시 화력 저하|를 {DL} 중첩만큼 적용합니다{DreamLevelCappedDesc}. 최대 {Value1}까지 적용됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamshield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When this card gains {DL}|: Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|이 카드가 {DL}을 얻을 때|: |방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|이 카드가 {DL}을 획득할 때|: |방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyCreepingBullet",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nApply {NM2Apply} |Nightmare|. \nFor each {DL}, {SelfName} costs {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|악몽|을 {NM2Apply} 부여합니다.\n{DL}마다 {SelfName}의 코스트가 {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n|악몽|을 {NM2Apply} 적용합니다.  \n{DL}마다 이 카드의 비용이 {Mana} 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyUniversalDreamLayer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, |Upgrade| up to {Value1} card{Value1:plural one='' other='s'} in the hand. {Value1:plural one='It' other=They} gain{Value1:plural one='s' other=''} {DL} and {Value1:plural one='is' other='are'} shuffled into the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시, 손에 있는 카드 최대 {Value1}장을 |강화|합니다.\n그 카드들은 {DL}을 얻고, 뽑을 카드 더미에 섞입니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, 손에 있는 카드 최대 {Value1}장을 |강화|합니다.  \n그 카드들은 {DL}을 얻고, 뽑을 카드 더미에 섞입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyNightmareFormSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {OwnerName} would lose life, instead apply amount of |Self Nightmare| equal to <b>twice</b> the life which would have been lost.\nEnemy attack damage is estimated to result in at least {Count} |Self Nightmare|. The estimate does not account for |Graze|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}이(가) 체력을 잃으려 할 때마다, 대신 잃을 체력의 <b>두 배</b>만큼 |자가 악몽|을 얻습니다.\n적의 공격 피해로 최소 {Count}의 |자가 악몽|을 얻을 것으로 예상됩니다. 이 예상치는 |그레이즈|를 반영하지 않습니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}가 체력을 잃을 경우, 잃을 체력의 <b>두 배</b>만큼 |자가 악몽|을 대신 적용합니다.\n적의 공격은 |자가 악몽|을 최소 {Count} 적용합니다. |그레이즈|는 반영되지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyReimu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Whenever a card is |Created|, {PlayerName} gains {Value1} |TempFirepower| and |TempSpirit|.\n{FriendP}Add an |Yin-Ying Orb| to the hand. Gain {LB}1{CC} |Fleeting Fantasy|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}카드가 |생성|될 때마다 {PlayerName}이(가) |일시 화력|과 |일시 영력|을 {Value1}씩 얻습니다.\n{FriendP}|음양옥|을 손으로 가져옵니다. |환상일중|을 {LB}1{CC} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}카드가 |생성|될 때마다, {PlayerName}는 |임시 화력| {Value1} 및 |임시 영력|을 {Value1} 얻습니다.  \n{FriendP}|음양옥|을 손에 추가합니다. |환상 일중|을 {LB}1{CC} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySumirekoLucidDreamer",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Add |{JustName}| and |{RitualName}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}|{JustName}| 및 |{RitualName}|을 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "{FriendA}|{JustName}| 및 |{RitualName}|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDejaVu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copy| the first card played {PlayerName}'s last turn, add it to the hand ({FirstLegalCardName}).\nIt |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 지난 턴에 처음 사용한 카드의 |복사본|을 손으로 가져옵니다({FirstLegalCardName}).\n그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |소멸|과 |휘발성|을 가집니다."
+      },
+      "authorText": {
+        "ko": "지난 턴에 {PlayerName}가 처음 사용한 카드를 |복사|하여 손에 넣습니다({FirstLegalCardName}).\n이 카드는 |일시적으로| 비용이 {Mana}가되며, |소멸|, |휘발성|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyLabyrinthineConfusion",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} counts itself if it was |Created|!",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}이(가) |생성된| 카드라면 자기 자신도 계산에 포함합니다!"
+      },
+      "authorText": {
+        "ko": "{SelfName}이 |생성된| 카드라면, 자신도 계산에 포함됩니다!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyFantasyExpress",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {NM2Apply} |Nightmare|. \nFor each card |Created| by {PlayerName} this combat, deal {Value2} additional damage and apply {Value2} additional |Nightmare|.\nCreated card count:{SS}{LB}{CreatedCountString}{CC}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|악몽|을 {NM2Apply} 부여합니다.\n이번 전투 중 {PlayerName}이(가) |생성|한 카드마다 추가로 피해를 {Value2} 주고 |악몽|을 {Value2} 더 부여합니다.\n생성된 카드 수:{SS}{LB}{CreatedCountString}{CC}."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n|악몽|을 {NM2Apply} 적용합니다.  \n이번 전투 중 {PlayerName}가 |생성|한 카드마다 추가로 피해를 {Value2} 주고 |악몽|을 {Value2} 더 적용합니다.  \n생성된 카드 수:{SS}{LB}{CreatedCountString}{CC}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPhantasmalKiller",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage{DoTimes}.\nApply |Nightmare| equal to the amount of unblocked damage dealt.\nThe targeted enemy loses life equal to its |Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}{DoTimes} 줍니다.\n막히지 않은 피해만큼 |악몽|을 부여합니다.\n대상 적은 자신의 |악몽|만큼 체력을 잃습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} {DoTimes} 줍니다.  \n막히지 않은 피해만큼 |악몽|을 적용합니다.  \n대상 적은 자신의 |악몽| 수치만큼 체력을 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyAgedDream",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Affected by |Lævateinn| shining exhibit.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|레바테인| 환상 전시품의 영향을 받습니다."
+      },
+      "authorText": {
+        "ko": "|레바테인| 전시품 효과에 영향을 받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamTeam",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a random |Dreamy Teammate| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 |몽환의 동료| 한 장을 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "무작위 |몽환의 동료| 한 명을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepShieldSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s |Barrier| is replenished to {Level} at the end of her turn. {SelfName} is <b>removed</b> when {OwnerName} takes life damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 턴 종료 시 |보호막|이 {Level}까지 보충됩니다. {OwnerName}이(가) 체력 피해를 받으면 {SelfName}은(는) <b>제거</b>됩니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 |보호막|이 턴 종료 시 {Level}까지 회복됩니다. {OwnerName}가 체력 피해를 받으면 {SelfName}는 <b>제거됩니다</b>."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyRecursiveDreamCatcher",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIf mana was paid to play {SelfName}, add |Recursive Dream Catcher{Plus}| to the hand.\nRemove {SelfName} from combat after playing it.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n{SelfName}을(를) 사용할 때 마나를 지불했다면 |재귀적 드림캐처{Plus}|를 손으로 가져옵니다.\n사용 후 {SelfName}을(를) 전투에서 제거합니다."
+      },
+      "authorText": {
+        "ko": "|방어| {Block}를 얻습니다.  \n이 카드를 사용할 때 마나를 지불했다면 |재귀적 드림캐처{Plus}|를 손에 추가합니다.  \n사용 후 이 카드를 전투에서 제거합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyEverWitheringMidsummerLavenderSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the next {OwnerName}'s turn, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 다음 턴 시작 시, |보호막|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "다음 {OwnerName}의 턴 시작 시, |보호막|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_SelfNightmareTooltipSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Self Nightmare",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "자가 악몽"
+      },
+      "authorText": {
+        "ko": "자가악몽"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyRestEasySE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL}, it costs {Level} random mana less this combat.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻을 때마다, 이번 전투 동안 그 카드의 코스트가 무작위 마나 {Level}만큼 감소합니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 얻을 때마다, 이번 전투 동안 해당 카드의 비용이 무작위 마나 {Level}만큼 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamblast",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nApply {NM2Apply} |Nightmare|. \nFor each {DL}, deal {Value2} additional damage and apply {Value2} additional |Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|악몽|을 {NM2Apply} 부여합니다.\n{DL}마다 추가로 피해를 {Value2} 주고, |악몽|을 {Value2} 더 부여합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n|악몽|을 {NM2Apply} 적용합니다.  \n{DL}마다 추가로 피해를 {Value2} 주고, |악몽|을 {Value2} 더 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DOBToptionMaxHp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, {BriefDesc}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 종료 시 {BriefDesc}."
+      },
+      "authorText": {
+        "ko": "전투 종료 시, {BriefDesc}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamedOnceMore",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|. \nReturn a card from the discard pile to the hand. If it has |Dream Layer|, add a |Copy| with |Exile| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n버린 카드 더미에서 카드 한 장을 손으로 되돌립니다. 그 카드에 |꿈 층|이 있다면 |소멸|이 붙은 |복사본|을 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.  \n버린 카드 더미에서 카드 한 장을 손으로 되돌립니다.  \n해당 카드에 |꿈 층|이 있다면, |소멸|이 붙은 |복사본|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyHorrifyingPotential",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL} or is |Created|, apply {Value1} |Nightmare| to a random enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻거나 |생성|될 때마다, 무작위 적에게 |악몽|을 {Value1} 부여합니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 얻거나 |생성|될 때마다, 무작위 적에게 |악몽|을 {Value1} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamBalloonFlight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "<b>Every other time</b> a card gains {DL}, draw an {LB}additional{CC} card next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 <b>두 번</b> 얻을 때마다, 다음 턴에 카드를 {LB}1장 더{CC} 뽑습니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 <b>두 번 얻을 때 마다</b>, 다음 턴에 카드를 {LB}1장{CC} 더 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyEverWitheringMidsummerLavender",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Consume |Nightmare| from ALL combatants. \nAt the start of the next {PlayerName}'s turn, gain |Barrier| equal to |e:1.5| times the |Nightmare| consumed({NMBarrierEst}).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 전투 참가자의 |악몽|을 소모합니다.\n{PlayerName}의 다음 턴 시작 시, 소모한 |악몽|의 |e:1.5|배만큼 |보호막|을 얻습니다({NMBarrierEst})."
+      },
+      "authorText": {
+        "ko": "모든 캐릭터의 |악몽|을 소모합니다.\n다음 {PlayerName}의 턴 시작 시, 소모한 |악몽|의 |e:1.5|배에 해당하는 |보호막|을 얻습니다({NMBarrierEst})."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyDoremy",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA2}Summon {LB}2{CC} completely random |Teammates|, add them to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA2}완전 무작위 |동료|를 {LB}2{CC}장 소환하여 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "완전 무작위 |동료|를 {LB}2{CC}장 소환하고 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyRunawayDreamSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After a card with |Dream Layer| is played, it gains {DL}{DoTimes}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|꿈 층|을 가진 카드를 사용한 후, 그 카드가 {DL}을 얻습니다{DoTimes}."
+      },
+      "authorText": {
+        "ko": "|꿈 층|을 가진 카드를 사용할 때마다, 해당 카드가 {DL}을 {DoTimes} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySumirekoScrySE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sumireko's passive Scry",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "스미레코의 패시브 예지"
+      },
+      "authorText": {
+        "ko": "스미레코의 미래시"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyOppressiveNightmareSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Oppressive Nightmare",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "억압적인 악몽"
+      },
+      "authorText": {
+        "ko": "공격적 악몽"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDeepDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nChoose a card in the hand, it gains |Dream Layer|.\n{DebutDesc}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n손에 있는 카드 한 장을 선택합니다. 그 카드는 |꿈 층|을 얻습니다.\n{DebutDesc}"
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.  \n손에 있는 카드 한 장을 선택하여 |꿈 층|을 부여합니다.  \n{DebutDesc}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyGatherDreams",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, shuffle up to 1 of {Value1} random cards into the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시, 무작위 카드 {Value1}장 중 최대 1장을 골라 뽑을 카드 더미에 섞어넣습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, 무작위 카드 최대 {Value1}장 중 1장을 뽑을 카드 더미에 섞어넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySeemlessVision",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {NM2Apply} |Nightmare| to each enemy. \nAll |Created| cards in the hand |temporarily cost| {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |악몽|을 {NM2Apply} 부여합니다.\n손에 있는 모든 |생성된| 카드의 코스트가 |일시적으로| {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 |악몽|을 {NM2Apply} 적용합니다.  \n손에 있는 모든 |생성된| 카드의 비용이 |일시적으로| {Mana} 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyOutCold",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} block. \nApply {Value1} |Nightmare| to a random enemy. \n|Overdraft| {Value2}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어를 {Block} 얻습니다.\n무작위 적에게 |악몽|을 {Value1} 부여합니다.\n|가불| {Value2}."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n무작위 적에게 |악몽|을 {Value1} 적용합니다.  \n|가불| {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyInfectiousNightmares",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply |Infectious Nightmares|.\nApply {NM2Apply} |Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|전염성 악몽|을 부여합니다.\n|악몽|을 {NM2Apply} 부여합니다."
+      },
+      "authorText": {
+        "ko": "|전염성 악몽|을 적용합니다.  \n|악몽|을 {NM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepingBearsWrath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy. \nFor each {DL}, deal {Value1} additional damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n{DL}마다 추가로 피해를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.  \n{DL}마다 추가로 피해를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyUniversalDreamLayerSE",
+        "UpTo"
+      ],
+      "sourceLocale": "en",
+      "source": "\n|Choose <b>up to</b> {Level} card{Level:plural one='' other='s'}|",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n|최대 <b>{Level}</b>장 선택|"
+      },
+      "authorText": {
+        "ko": "\n|최대 <b>{Level}장</b>의 카드 선택|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_SelfNightmareTooltipSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Nightmare| applied to {PlayerName}. The applied amount is never affected by positive |Nightmare| modifiers.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}에게 부여된 |악몽|입니다. 부여량은 |악몽|을 증가시키는 효과의 영향을 받지 않습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}에게 적용된 |악몽|. 적용 수치는 어떤 |악몽| 증가 효과에도 영향을 받지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySimpleDreams",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add one of |Soporific Needles|, |Soporific Shield| or |Soporific Creativity| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|수면 바늘|, |수면 방패|, |수면 창조성| 중 하나를 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "|수면 바늘|, |수면 방패|, |수면 창조성| 중 하나를 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySeemlessVision",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {NM2Apply} |Nightmare| to each enemy. \nAll |Created| cards in the hand |temporarily cost| {Value2} random mana less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |악몽|을 {NM2Apply} 부여합니다.\n손에 있는 모든 |생성된| 카드의 코스트가 |일시적으로| 무작위 마나 {Value2}만큼 감소합니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 |악몽|을 {NM2Apply} 적용합니다.  \n손에 있는 모든 |생성된| 카드의 비용이 |일시적으로| 무작위 마나 {Value2}개 만큼 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DOBToptionGold",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, {BriefDesc}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 종료 시 {BriefDesc}."
+      },
+      "authorText": {
+        "ko": "전투 종료 시, {BriefDesc}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyDoremy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Gain {Value1} |Devourer of Dreams|. When used, {SelfName} is shuffled into the draw pile.\n{FriendP}All |Dream Layer| cards in the hand, gain {DL}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}|꿈을 먹는 자|를 {Value1} 얻습니다. 사용 시 {SelfName}을(를) 뽑을 카드 더미에 섞어넣습니다.\n{FriendP}손에 있는 모든 |꿈 층| 카드가 {DL}을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}|꿈을 먹는 자|를 {Value1} 얻습니다. 사용 시 {SelfName}가 뽑을 카드 더미에 섞여 들어갑니다.\n{FriendP}손에 있는 모든 |꿈 층| 카드는 {DL}을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_ExileQueueTooltipSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add to the hand as many queued cards as the handspace allows. Remove added cards from the queue.\nAll added cards except Summoned |Teammates|, |Limited| and battle non-discoverable cards are considered to be |Created|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, 손의 빈 공간만큼 대기 중인 카드를 손으로 가져오고, 가져온 카드는 대기열에서 제거합니다.\n소환된 |동료|, |사용 제한| 카드, 전투 중 발견할 수 없는 카드를 제외한 가져온 모든 카드는 |생성된| 카드로 간주됩니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, 손에 빈 공간만큼 대기 중인 카드를 손에 넣고 대기열에서 제거합니다.\n소환된 |동료|, |사용제한| 카드, 전투 중 발견 불가능한 카드를 제외한 모든 카드는 |생성됨|으로 간주됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards. For each {DL}, draw an additional card {ExtraDrawDesc}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다. {DL}마다 카드를 1장 더 뽑습니다{ExtraDrawDesc}."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다.  \n{DL}마다 카드를 추가로 1장씩 더 뽑습니다 {ExtraDrawDesc}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDeepNavyOverdrive",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until the {PlayerName}'s next turn <b>has started</b>, all cards which were or would be |Created| |temporarily cost| {Mana}.\nAt the <b>very start</b> of {PlayerName}'s next turn, revert this |temporary cost| change.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴이 <b>시작될 때까지</b>, 이미 |생성|되었거나 생성될 모든 카드는 |일시적으로| {Mana}의 코스트를 갖습니다.\n{PlayerName}의 다음 턴 <b>맨 처음</b>에 이 |일시적인 코스트| 변경을 되돌립니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴이 <b>시작될 때까지</b>,  \n|생성되었거나 생성될| 모든 카드의 비용이 |일시적으로| {Mana}가 됩니다.  \n{PlayerName}의 다음 턴 <b>시작 시점</b>에 이 |일시적| 비용 변화가 원래대로 돌아옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyMelatoninMagic",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}. Draw {Value1} cards. If <i>positive</i> cards drawn this way have |Dream Layer| they gain {DL}, otherwise they gain |Dream Layer|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻습니다. 카드를 {Value1}장 뽑습니다. 이렇게 뽑은 <i>긍정적인</i> 카드가 |꿈 층|을 가지고 있다면 {DL}을 얻고, 그렇지 않다면 |꿈 층|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{Mana}를 얻습니다.  \n카드를 {Value1}장 뽑습니다.  \n이때 뽑은 <i>긍정적</i> 카드가 |꿈 층|을 가지고 있다면 {DL}을 얻고, 아니라면 |꿈 층|을 부여합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyFantasticalMight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Created| Cards deal {Value1} more damage and give {Value2} more |Block| and |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|생성된| 카드는 피해를 {Value1} 더 주고, |방어|와 |보호막|을 {Value2} 더 제공합니다."
+      },
+      "authorText": {
+        "ko": "|생성된| 카드는 피해를 {Value1} 더 주고, |방어| 및 |보호막|을 {Value2} 더 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_DLKwSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Card's attack damage dealt, |Block|/|Barrier| gained and |Nightmare| applied is increased by |e:{DLMulDesc}|% per {DL} stack. \n{DL} is capped at |e:10| stacks but \"on gain {DL}\" effects can still trigger at the stack limit.\n{DL} carries over to |Copies|, but |Copied| cards with {DL} apply |Self Nightmare| equal to {DL} stacks.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{DL} 1중첩마다 카드가 주는 공격 피해, 얻는 |방어|/|보호막|, 부여하는 |악몽|이 |e:{DLMulDesc}|% 증가합니다.\n{DL}은 최대 |e:10|중첩까지 쌓이지만, 최대 중첩에서도 \"{DL}을 얻을 때\" 효과는 발동합니다.\n{DL}은 |복사본|에도 유지되지만, {DL}이 있는 |복사된| 카드는 {DL} 중첩만큼 |자가 악몽|을 부여합니다."
+      },
+      "authorText": {
+        "ko": "카드가 가하는 공격 피해, 얻는 |방어| 및 |보호막|, 적용하는 |악몽|이 {DL} 1스택마다 |e:{DLMulDesc}|% 증가합니다.\n{DL}은 최대 |e:10|스택까지 쌓이지만, \"획득 시 {DL}\" 효과는 그 이상이어도 발동됩니다.\n{DL}은 |복사본|에도 유지되나, {DL}이 있는 |복사된| 카드는 |자가악몽|을 해당 수치만큼 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamTeam",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Dreamy Teammate| reactionary effects are triggered only if the teammate is summoned and in hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|몽환의 동료|의 반응 효과는 해당 동료가 소환된 상태로 손에 있을 때만 발동합니다."
+      },
+      "authorText": {
+        "ko": "|몽환의 동료|의 반응 효과는 해당 동료가 소환되고 손에 있을 경우에만 발동됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySumirekoLucidDreamer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendP}Before the draw step, |Scry| {ScryInfo}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendP}카드를 뽑기 전에 |예지| {ScryInfo}."
+      },
+      "authorText": {
+        "ko": "{FriendP}드로우 단계 전에 |예지| {ScryInfo}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamsOfABetterTomorrow",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be generated in combat and cannot be copied.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}은(는) 전투 중 생성될 수 없으며, 복사할 수 없습니다."
+      },
+      "authorText": {
+        "ko": "{SelfName}은 전투 중 생성되거나 복사될 수 없습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyExtraDrawSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s next turn, draw additional cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 다음 턴 시작 시, 카드를 추가로 뽑습니다."
+      },
+      "authorText": {
+        "ko": "다음 턴 시작 시 추가로 카드를 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyFastAsleepReworkSE",
+        "NotInExile"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} is no longer in |Exile|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{0}은(는) 더 이상 |소멸| 더미에 없습니다."
+      },
+      "authorText": {
+        "ko": "{0}는 더 이상 |소멸| 상태가 아닙니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyBorderofDreams",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL}, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻을 때마다 |방어|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 얻을 때마다, 방어를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyGatherDreamsSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the {OwnerName}'s turn, choose up to 1 of {Count} random cards to shuffle into the draw pile. Repeat {Level} time{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 턴 종료 시, 무작위 카드 {Count}장 중 최대 1장을 골라 뽑을 카드 더미에 섞어넣습니다. 이를 {Level}번 반복합니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 턴 종료 시, 무작위 카드 {Count}장 중 최대 1장을 선택하여 뽑을 카드 더미에 섞습니다. 이를 {Level}번 반복합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DOBToptionP",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, {BriefDesc}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 종료 시 {BriefDesc}."
+      },
+      "authorText": {
+        "ko": "전투 종료 시, {BriefDesc}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyEnergeticMovement",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards. \nGain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n{Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다.  \n{Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyInfectiousNightmaresSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} is defeated, a random enemy gains {SelfName} and |Nightmare| equal to the |Nightmare| the defeated enemy had. {SelfName} is considered a {UIBlue}Special{CC} effect.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}이(가) 쓰러지면 무작위 적 하나가 {SelfName}과(와) 함께, 쓰러진 적이 가지고 있던 |악몽|만큼의 |악몽|을 얻습니다. {SelfName}은(는) {UIBlue}특수{CC} 효과로 간주됩니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}가 쓰러지면, 무작위 적 하나가 {SelfName}과 함께 해당 적이 가졌던 만큼의 |악몽|을 얻습니다. {SelfName}은 {UIBlue}특수{CC} 효과로 간주됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyReimuSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} gains |Block| or |Barrier| this turn, deal {Count} damage to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이번 턴 동안 {PlayerName}이(가) |방어| 또는 |보호막|을 얻을 때마다 모든 적에게 피해를 {Count} 줍니다."
+      },
+      "authorText": {
+        "ko": "이번 턴 동안, {PlayerName}가 |방어| 또는 |보호막|을 얻을 때마다, 모든 적에게 피해를 {Count} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "DoremyCavalierWUlt",
+        "FinalChoice"
+      ],
+      "sourceLocale": "en",
+      "source": "You feel your |Power| seeping.\nThis is the point of no return.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|파워|가 새어 나가는 것을 느낍니다.\n이제 돌이킬 수 없습니다."
+      },
+      "authorText": {
+        "ko": "당신의 |힘|이 스며드는 것을 느낍니다.\n이제 되돌릴 수 없는 선택입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyFastAsleepRework",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card would be <i>shuffled into</i> the draw pile, |Exile| and |Queue| it instead. This queue always prioritizes positive cards.\nAt the end of {PlayerName}'s turn, consume {Value1} |Self Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 뽑을 카드 더미에 <i>섞여 들어가려 할 때마다</i>, 대신 그 카드를 |소멸|시키고 |대기열|에 넣습니다. 이 대기열은 항상 긍정적인 카드를 우선합니다.\n{PlayerName}의 턴 종료 시 |자가 악몽|을 {Value1} 소모합니다."
+      },
+      "authorText": {
+        "ko": "카드를 뽑을 카드 더미에 <i>섞으려 할 때마다</i>, 대신 그 카드를 |소멸|시키고 |대기열|에 넣습니다. 이 대기열은 항상 긍정적인 카드를 우선시합니다.\n{PlayerName}의 턴 종료 시 |자가 악몽|을 {Value1} 소모합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyProcrastinateSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the {PlayerName}'s turn, attempt to add {Count:plural one='a ' other=''}|cop{Count:plural one='y' other='ies'}| of {QueuedCardsDesc} to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, {QueuedCardsDesc}의 |복사본| {Count}장을 손으로 가져오기를 시도합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, {QueuedCardsDesc}의 |복사본| {Count}장을 손에 넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyHorrifyingPotentialSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Horrifying Potential",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무시무시한 가능성"
+      },
+      "authorText": {
+        "ko": "끔찍한 잠재력"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyBorderofDreamsSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL}, {OwnerName} gains {Level} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻을 때마다, {OwnerName}이(가) |방어|를 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 얻을 때마다, {OwnerName}가 |방어|를 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamBalloonFlightSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL}, increase counter by {Level}.\nAt the start of the {OwnerName}'s turn, for every |e:2| counter stacks: draw a card and reduce the counter by |2|.\n|e:{ToDraw}| card{ToDraw:plural one='' other='s'} will be drawn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻을 때마다 카운터가 {Level} 증가합니다.\n{OwnerName}의 턴 시작 시, 카운터 |e:2|마다 카드를 1장 뽑고 카운터를 |2| 줄입니다.\n카드를 |e:{ToDraw}|장 뽑을 예정입니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 얻을 때마다 카운터가 {Level}만큼 증가합니다.\n{OwnerName}의 턴 시작 시, |e:2| 스택마다: 카드 1장을 뽑고 카운터를 |2|만큼 줄입니다.\n|e:{ToDraw}|장 뽑힐 예정입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyRudeAwakening",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Fp2Apply} |Firepower|. For each {DL}, Gain {Value2} additional Firepower",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|화력|을 {Fp2Apply} 얻습니다. {DL}마다 화력을 {Value2} 추가로 얻습니다."
+      },
+      "authorText": {
+        "ko": "|화력|을 {Fp2Apply} 얻습니다.  \n{DL}마다 화력을 {Value2} 추가로 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyFantasyExpress",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nApply {NM2Apply} |Nightmare|. \nFor each card |Created| this combat, deal {Value2} additional damage and apply {Value2} additional |Nightmare|.\nCreated card count:{SS}{LB}{CreatedCountString}{CC}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|악몽|을 {NM2Apply} 부여합니다.\n이번 전투 중 |생성|된 카드 한 장마다 추가로 피해를 {Value2} 주고 |악몽|을 {Value2} 더 부여합니다.\n생성된 카드 수:{SS}{LB}{CreatedCountString}{CC}."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n|악몽|을 {NM2Apply} 적용합니다.  \n이번 전투 중 생성된 카드마다 추가로 피해를 {Value2} 주고 |악몽|을 {Value2} 더 적용합니다.  \n생성된 카드 수:{SS}{LB}{CreatedCountString}{CC}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsKo.yaml"
+      ],
+      "path": [
+        "DoremyCavalierUUlt",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Nightmare| to each enemy.\nDeal damage to each enemy equal to <b>half</b> its |Nightmare|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |악몽|을 {Value1} 부여합니다.\n각 적에게 그 적이 가진 |악몽|의 <b>절반</b>만큼 피해를 줍니다.\n|명중|"
+      },
+      "authorText": {
+        "ko": "모든 적에게 {Value1} |악몽|을 줍니다.\n각 적에게 해당 |악몽|의 <b>절반</b>에 해당하는 피해를 줍니다.\n|명중|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyNightmareForm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would lose life, instead apply amount of |Self Nightmare| equal to <b>twice</b> the life which would have been lost.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 체력을 잃으려 할 때마다, 대신 잃을 체력의 <b>두 배</b>만큼 |자가 악몽|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 체력을 잃으려 할 때마다, 대신 잃을 체력의 <b>두 배</b>만큼 |자가 악몽|을 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyMarisa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Whenever {PlayerName} plays a |Created| card, gain {LB}1{CC} |Charge|. Whenever {PlayerName} applies |Nightmare| while in |Burst|, apply twice as much |Nightmare| instead.\n{FriendP}Add an |Unstable Potion| to the draw pile and add |Astrology| to the Hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}{PlayerName}이(가) |생성된| 카드를 사용할 때마다 |충전|을 {LB}1{CC} 얻습니다. {PlayerName}이(가) |버스트| 상태에서 |악몽|을 부여할 때, 대신 두 배의 |악몽|을 부여합니다.\n{FriendP}|불안정한 물약|을 뽑을 카드 더미에 넣고, |점성술|을 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}{PlayerName}가 |생성된| 카드를 사용할 때마다 |충전|을 {LB}1{CC} 얻습니다.  \n{PlayerName}가 |버스트| 상태에서 |악몽|을 적용할 경우, 두 배로 적용됩니다.  \n{FriendP}|불안정한 물약|을 뽑을 카드 더미에 추가하고, |점성술|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPropheticVisions",
+        "NoCopyFound"
+      ],
+      "sourceLocale": "en",
+      "source": "\n|No copyable cards in the draw pile|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n|뽑을 카드 더미에 복사할 수 있는 카드가 없습니다|"
+      },
+      "authorText": {
+        "ko": "\n|복사 가능한 카드가 없습니다|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepyStrikes",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage{DoTimes}. \nAdd 1 of {Value2} random Common Attacks to the hand. It gains |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}{DoTimes} 줍니다.\n무작위 일반 등급 공격 카드 {Value2}장 중 1장을 골라 손으로 가져옵니다. 그 카드는 |소멸|과 |휘발성|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}{DoTimes} 줍니다.\n무작위 일반 공격 카드 {Value2}장 중 1장을 손에 추가합니다. 그 카드는 |소멸| 및 |휘발성|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyHypnagogicEffluvium",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} Weak and {NM2Apply} |Nightmare| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 허약을 {Value1}, |악몽|을 {NM2Apply} 부여합니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 |허약|을 {Value1} |악몽|을 {NM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamDraw",
+        "ExtraDrawTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "(|e:{TotalDraw}| in total)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "(총 |e:{TotalDraw}|장)"
+      },
+      "authorText": {
+        "ko": "(|e:총 {TotalDraw}장|)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySoporificNeedles",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage and apply |Nightmare| equal to the damage dealt.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 주고, 실제로 준 피해만큼 |악몽|을 부여합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n준 피해만큼 |악몽|을 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyNightmareFuel",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Shuffle |e:Nightmare|{TotalDesc} Status into the draw pile. Add |{Ritual1Name}| and |{Ritual2Name}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "상태 카드 |e:악몽|{TotalDesc}을(를) 뽑을 카드 더미에 섞어넣습니다. |{Ritual1Name}|과(와) |{Ritual2Name}|을(를) 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "상태카드 |e:악몽|{TotalDesc}을 뽑을 카드 더미에 섞습니다.  \n|{Ritual1Name}|과 |{Ritual2Name}|을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyProfessionalSleepboxing",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copies| of this card apply |Self Nightmare| on trigger following the {DL} rules.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이 카드의 |복사본|은 발동 시 {DL} 규칙에 따라 |자가 악몽|을 부여합니다."
+      },
+      "authorText": {
+        "ko": "|DL| 규칙에 따라, 이 카드의 |복사본|은 발동 시 |자가 악몽|을 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyMelatoninMagic",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Positive card is not a Status or |Misfortune|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "긍정적인 카드란 상태 카드나 |액운|이 아닌 카드입니다."
+      },
+      "authorText": {
+        "ko": "긍정적 카드는 상태 이상이나 |액운|이외의 카드입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyFantasticalMightSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Created| cards deal {Level} more damage and give {Count} more |Block| and |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|생성된| 카드는 피해를 {Level} 더 주고, |방어|와 |보호막|을 {Count} 더 제공합니다."
+      },
+      "authorText": {
+        "ko": "|생성된| 카드가 추가 피해를 {Level} 주고 |방어| 및 |보호막|을 추가로 {Count} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyRapidEyeMovements",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|. \nAdd {Value1} of {Value2} |Movements| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|움직임| 카드 {Value2}장 중 {Value1}장을 골라 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "방어를 {Block} 얻습니다.  \n|움직임| 카드 {Value2}장 중 {Value1}장을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamshield",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|When this card gains {DL}|: Gain {Block} |Block| and draw an {LB}additional{CC} card next turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|이 카드가 {DL}을 얻을 때|: |방어|를 {Block} 얻고, 다음 턴에 카드를 {LB}1장 더{CC} 뽑습니다."
+      },
+      "authorText": {
+        "ko": "|이 카드가 {DL}을 획득할 때|: |방어|를 {Block} 얻고, 다음 턴에 카드를 한 장 더 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_DreamLayerKeywordSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, if this card is in the hand, give it {DL} and then shuffle it into the draw pile. {SelfName} is triggered before |Ethereal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시, 이 카드가 손에 있다면 {DL}을 얻고 뽑을 카드 더미에 섞여 들어갑니다. {SelfName}은(는) |휘발성|보다 먼저 발동합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료 시, 이 카드가 손에 있다면 {DL}을 얻고 뽑을 카드 더미에 섞입니다. {SelfName}은 |휘발성|보다 먼저 발동됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyExploitFear",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Self Nightmare|.\nConsume all |Self Nightmare|.\nFor each |e:{TempFpDiv}| consumed: gain 1 |Temporary Firepower|(|e:{TempFpEst}|).\nFor each |e:{FpDiv}| consumed: gain 1 |Firepower|(|e:{FpEst}|).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|자가 악몽|을 {Value1} 얻습니다.\n모든 |자가 악몽|을 소모합니다.\n소모한 수치 |e:{TempFpDiv}|당 |일시 화력|을 1 얻습니다(|e:{TempFpEst}|).\n소모한 수치 |e:{FpDiv}|당 |화력|을 1 얻습니다(|e:{FpEst}|)."
+      },
+      "authorText": {
+        "ko": "|자가 악몽|을 {Value1} 얻습니다.\n모든 |자가 악몽|을 소모합니다.\n소모한 |자가 악몽| |e:{TempFpDiv}|당 |일시 화력|을 1 얻습니다(|e:{TempFpEst}|).\n소모한 |자가 악몽| |e:{FpDiv}|당 |화력|을 1 얻습니다(|e:{FpEst}|)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySummerDaysDreamMainSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, consume {Count} |Self Nightmare| and |Queue| {Level} |Midsummer Flower{Level:plural one='' other='s'}|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 턴 종료 시, |자가 악몽|을 {Count} 소모하고 |한여름의 꽃|을 {Level}장 |대기열|에 넣습니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 턴 종료 시, |자가 악몽|을 {Count} 소모해 |한여름의 꽃|을 {Level}개 |대기열|에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyCreativeDreaming",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a random |Ability| to the hand. It gains |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, 무작위 |능력| 카드 한 장을 손으로 가져옵니다. 그 카드는 |휘발성|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, 무작위 |능력| 카드 한 장을 손에 추가합니다.  \n그 카드는 |휘발성|을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyUndisturbedSlumber",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|. \nApply {NM2Apply} |Nightmare| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|보호막|을 {Shield} 얻습니다.\n모든 적에게 |악몽|을 {NM2Apply} 부여합니다."
+      },
+      "authorText": {
+        "ko": "|보호막|을 {Shield} 얻습니다.  \n모든 적에게 |악몽|을 {NM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DOBToptionP",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "gain {Value1} <sprite=\"Point\" name=\"Power\">",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "<sprite=\"Point\" name=\"Power\">를 {Value1} 얻습니다"
+      },
+      "authorText": {
+        "ko": "<sprite=\"Point\" name=\"Power\"> {Value1} 획득"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyRecurringNightmare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {NM2Apply} |Nightmare|.\nApply {NM2ApplySelf} |Nightmare| to {PlayerName}.\nWhenever a card which was added during the combat, is played, return {SelfName} from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|악몽|을 {NM2Apply} 부여합니다.\n{PlayerName}에게 |악몽|을 {NM2ApplySelf} 부여합니다.\n전투 중 추가된 카드를 사용할 때마다 {SelfName}을(를) 버린 카드 더미에서 손으로 되돌립니다."
+      },
+      "authorText": {
+        "ko": "|악몽|을 {NM2Apply} 적용합니다.  \n{PlayerName}에게도 |악몽|을 {NM2ApplySelf} 적용합니다.  \n전투 중 추가된 카드를 사용할 때마다, 버린 더미에 있던 {SelfName}을 손으로 되돌립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DC_TypeOption",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{CTypeDesc}\nRoll modifier: {RollModDesc}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{CTypeDesc}\n뽑기 수 보정: {RollModDesc}"
+      },
+      "authorText": {
+        "ko": "{CTypeDesc}  \n주사위 보정치: {RollModDesc}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDefensiveDaydreamingSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Defensive Daydreaming",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어적인 백일몽"
+      },
+      "authorText": {
+        "ko": "수비적 몽상"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyRunawayDreamSE",
+        "Times"
+      ],
+      "sourceLocale": "en",
+      "source": " {Level} times",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": " ({Level}회)"
+      },
+      "authorText": {
+        "ko": " {Level}회"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySumirekoScrySE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s next turn, |Scry| {ScryInfo}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 다음 턴 시작 시, |예지| {ScryInfo}."
+      },
+      "authorText": {
+        "ko": "다음 턴 {OwnerName}의 턴 시작 시, |예지| {ScryInfo}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyWhiteNoise",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a random Ability to the hand. It |temporarily costs| {Mana} and gains |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 능력 카드 한 장을 손으로 가져옵니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |휘발성|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "무작위 |능력| 카드 한 장을 손에 추가합니다.  \n해당 카드는 |일시적으로| 비용이 {Mana}가 되며 |휘발성|이 붙습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamySakuya",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Whenever a card is |Created|, {PlayerName} gains {LB}2{CC} |Time Pulse|.\n{FriendP}Add |Throwing Knifes+| with |Auto-Exile| to the hand, draw and discard piles. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}카드가 |생성|될 때마다 {PlayerName}이(가) |시간 펄스|를 {LB}2{CC} 얻습니다.\n{FriendP}|자동 소멸|이 붙은 |단검+|을 손, 뽑을 카드 더미, 버린 카드 더미에 각각 한 장씩 넣습니다."
+      },
+      "authorText": {
+        "ko": "{FriendS}카드가 |생성|될 때마다 {PlayerName}가 |타임 펄스|를 {LB}2{CC} 얻습니다.\n{FriendP}|자동 소멸|이 붙은 |투척용 단검+|을 손패, 뽑을 카드 더미, 버린 카드 더미에 1장씩 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_VanillaExTooltipSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "This card has {PlayerName} character exclusive effect!",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이 카드는 {PlayerName} 전용 효과를 가지고 있습니다!"
+      },
+      "authorText": {
+        "ko": "이 카드는 {PlayerName} 전용 효과를 갖습니다!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyRestEasy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL}, it costs {Value1} random mana less this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻을 때마다, 이번 전투 동안 그 카드의 코스트가 무작위 마나 {Value1}만큼 감소합니다."
+      },
+      "authorText": {
+        "ko": "카드를 사용할 때마다 {DL}을 얻는 카드의 비용이 이번 전투 동안 무작위 마나 {Value1}개 만큼 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyNightmareFuel",
+        "TotalTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "(|e:{0}|) ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "(|e:{0}|) "
+      },
+      "authorText": {
+        "ko": "(|e:{0}|)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepwalking",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak|. \nChoose a |Created| card, it |temporarily costs| {Mana}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|허약|을 {Value1} 줍니다.\n|생성된| 카드 한 장을 선택합니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖습니다."
+      },
+      "authorText": {
+        "ko": "|허약|을 {Value1} 적용합니다.  \n|생성된| 카드 한 장을 선택하고, 그 카드는 |일시적으로| 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySimpleDreams",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add either |Soporific Needles| or |Soporific Shield| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|수면 바늘| 또는 |수면 방패| 중 하나를 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "|수면 바늘| 또는 |수면 방패| 중 하나를 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyHorrifyingPotentialSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card gains {DL} is |Created|, apply {Level} |Nightmare| to a random enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 {DL}을 얻거나 |생성|될 때마다, 무작위 적에게 |악몽|을 {Level} 부여합니다."
+      },
+      "authorText": {
+        "ko": "카드가 {DL}을 얻거나 |생성|될 때마다, 무작위 적에게 |악몽|을 {Level} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyComatoseForm",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Status and Misfortunes do not gain {DL}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "상태 카드와 액운은 {DL}을 얻지 않습니다."
+      },
+      "authorText": {
+        "ko": "상태 이상 및 |액운|은 {DL}을 얻지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyCatnap",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "End {PlayerName}'s turn. Then, take an extra turn. |Block| is not lost at the start of that extra turn, but no cards can be played during that turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴을 종료합니다. 그 후, 추가 턴을 얻습니다.\n해당 턴 시작 시 |방어|를 잃지 않지만, 그 턴 동안 카드를 사용할 수 없습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴을 종료합니다. 그 후, 추가 턴을 얻습니다.  \n해당 턴 시작 시 |방어|를 잃지 않지만, 그 턴 동안 카드를 사용할 수 없습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamshield",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copies| of this card apply |Self Nightmare| on trigger following the {DL} rules.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이 카드의 |복사본|은 발동 시 {DL} 규칙에 따라 |자가 악몽|을 부여합니다."
+      },
+      "authorText": {
+        "ko": "이 카드의 |복사본|은 {DL} 규칙에 따라 발동 시 |자가 악몽|을 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPerfectPhantasms",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Created|, |Upgrade| it.{UpgradeDesc}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |생성|될 때마다 그 카드를 |강화|합니다.{UpgradeDesc}"
+      },
+      "authorText": {
+        "ko": "카드가 |생성|될 때마다 |강화|합니다.{UpgradeDesc}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamOn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nApply {NM2Apply} |Nightmare|. \nIf a card has been |Created| this turn, gain as much {Mana} as the mana amount spent playing {SelfName}. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|악몽|을 {NM2Apply} 부여합니다.\n이번 턴에 카드가 |생성|되었다면, {SelfName}을(를) 사용할 때 지불한 마나 수만큼 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n|악몽|을 {NM2Apply} 적용합니다.  \n이번 턴에 카드가 |생성|되었다면, {SelfName}을 사용할 때 소비한 마나 수만큼 {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySumirekoDontLoseGrazeNextTurnSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Don't lose Graze next turn",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "다음 턴 그레이즈 유지"
+      },
+      "authorText": {
+        "ko": "다음 턴에는 그레이즈를 잃지 않음"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDefensiveMovement",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|보호막|을 {Shield} 얻습니다."
+      },
+      "authorText": {
+        "ko": "보호막을 {Shield} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyPerfectPhantasmsSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Perfect Phantasms",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "완벽한 환상"
+      },
+      "authorText": {
+        "ko": "완전한 환상"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyReimu",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA2}Whenever {PlayerName} gains |Block| or |Barrier| this turn, deal {Value2} damage to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA2}이번 턴 동안 {PlayerName}이(가) |방어| 또는 |보호막|을 얻을 때마다 모든 적에게 피해를 {Value2} 줍니다."
+      },
+      "authorText": {
+        "ko": "{FriendA2}이번 턴 동안 {PlayerName}가 |방어| 또는 |보호막|을 얻을 때마다, 모든 적에게 {Value2} 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDefensiveDaydreamingReworkSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Defensive Daydreaming",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어적인 백일몽"
+      },
+      "authorText": {
+        "ko": "수비적 몽상"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyFastAsleepSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card would be added to the draw pile by |Dream Layer| effect, it is placed on top of the draw pile.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |꿈 층| 효과로 뽑을 카드 더미에 들어갈 때, 대신 뽑을 카드 더미 맨 위에 놓입니다."
+      },
+      "authorText": {
+        "ko": "|꿈 층| 효과로 카드가 뽑을 카드 더미에 섞일 때, 대신 맨 위에 올려놓습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyRunawayDreamSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Runaway Dream",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "도망치는 꿈"
+      },
+      "authorText": {
+        "ko": "달아나는 꿈"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamsOfABetterTomorrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} of 3 random |Dreams|. Gain their effects. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 |꿈| 3개 중 {Value1}개를 선택하여 그 효과를 얻습니다."
+      },
+      "authorText": {
+        "ko": "무작위 |꿈| 3개 중 {Value1}개를 선택해 그 효과를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyAgedDreamSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Aged Dream",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "오래된 꿈"
+      },
+      "authorText": {
+        "ko": "노쇠한 꿈"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_NightmareSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {SelfName} level exceeds or is equal to {OwnerName}'s life, defeat {OwnerName}.\n{Count} effective life remaining.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName} 수치가 {OwnerName}의 체력 이상이 되면 {OwnerName}을(를) 쓰러트립니다.\n남은 유효 체력: {Count}."
+      },
+      "authorText": {
+        "ko": "{SelfName} 수치가 {OwnerName}의 체력 이상이 되면 {OwnerName}가 쓰러집니다.\n효과 체력 {Count} 남음."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyComatoseFormSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When created card is played, random card in hand gain {DL}, up to {Count} times per turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "생성된 카드를 사용할 때마다 손에 있는 무작위 카드가 {DL}을 얻습니다. 턴당 최대 {Count}회."
+      },
+      "authorText": {
+        "ko": "|생성된| 카드를 사용할 때마다, 손에 있는 무작위 카드가 {DL}을 얻습니다 (턴당 최대 {Count}회)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDeepNavyOverdriveSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until the {OwnerName}'s next turn <b>has started</b>, all cards which were or would be |Created| |temporarily cost| {Mana}.\nAt the <b>very start</b> of {OwnerName}'s next turn, revert this |temporary cost| change.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 다음 턴이 <b>시작될 때까지</b>, 이미 |생성|되었거나 생성될 모든 카드는 |일시적으로| {Mana}의 코스트를 갖습니다.\n{OwnerName}의 다음 턴 <b>맨 처음</b>에 이 |일시적인 코스트| 변경을 되돌립니다."
+      },
+      "authorText": {
+        "ko": "다음 턴 {OwnerName}의 턴이 <b>시작되기 전까지</b>, 생성되었거나 생성될 카드들은 |일시적으로| 비용이 {Mana}가 됩니다.\n{OwnerName}의 다음 턴 <b>가장 처음</b>, 이 |일시 비용| 변경을 되돌립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyRestEasySE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rest Easy",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "푹 쉬어"
+      },
+      "authorText": {
+        "ko": "편히 쉬어요"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamTeamNextPage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{UIBlue}R-Click{CC} to view more |Dream Teammates|..",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{UIBlue}우클릭{CC}으로 |몽환의 동료|를 더 볼 수 있습니다."
+      },
+      "authorText": {
+        "ko": "{UIBlue}오른쪽 클릭{CC}으로 더 많은 |몽환의 동료|를 봅니다.."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DOBToptionTool",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a random Common |Tool| with |Limited【1】| to the library. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|사용 제한【1】|이 붙은 무작위 일반 등급 |도구| 카드 한 장을 덱에 추가합니다."
+      },
+      "authorText": {
+        "ko": "|사용 제한【1】|을 가진 무작위 일반 |도구| 1개를 덱에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyFaintingFeintSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever the {OwnerName} would deal attack damage, apply that much |Nightmare| instead.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}이(가) 공격 피해를 주려 할 때마다, 대신 그만큼 |악몽|을 부여합니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}가 공격 피해를 줄 때마다, 그 수치만큼 |악몽|을 대신 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_CreatedTooltipSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "A card is considered |Created| if it was added during the combat. |Created| cards have special icon to indicate them.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 중에 추가된 카드는 |생성된| 카드로 간주됩니다. |생성된| 카드에는 이를 나타내는 특별한 아이콘이 표시됩니다."
+      },
+      "authorText": {
+        "ko": "전투 중에 추가된 카드는 |생성됨|으로 간주됩니다. 생성된 카드는 이를 나타내는 특별한 아이콘을 가집니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyExtraDrawSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s next turn, draw {Level} additional card{Level:plural one='' other='s'}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 다음 턴 시작 시, 카드를 {Level}장 추가로 뽑습니다."
+      },
+      "authorText": {
+        "ko": "다음 턴 {OwnerName}의 턴 시작 시, 추가로 카드를 {Level}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPhantasmalDouble",
+        "CopyTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card in the hand to |Copy|. If it is an |Ability| or has |Exile|, the original also becomes a |Copy|.\nCopying can only occur once per combat, for each |{JustName}| in the <b>library</b>, this effect can occur an additional time (|e:{RemainingUseCount}| remaining).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에 있는 카드 한 장을 선택해 |복사본|을 만듭니다. 그 카드가 |능력| 카드이거나 |소멸|을 가지고 있다면, 원본도 |복사본|이 됩니다.\n복사는 전투당 1회만 가능하며, <b>덱</b>에 있는 |{JustName}| 한 장마다 이 효과를 1회 더 발동할 수 있습니다 (|e:{RemainingUseCount}|회 남음)."
+      },
+      "authorText": {
+        "ko": "손에 있는 카드를 선택해 |복사|합니다.  \n그 카드가 |능력|이거나 |소멸|을 가진 경우, 원본도 |복사본|이 됩니다.  \n전투당 1회만 복사할 수 있으며, <b>서고</b>에 있는 |{JustName}| 한 장당 추가로 1회 발동됩니다 (|e:{RemainingUseCount}|회 남음)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDefensiveDaydreamingRework",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Defensive Daydreaming",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어적인 백일몽"
+      },
+      "authorText": {
+        "ko": "수비적 몽상"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamTeam",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add 1 of {Value1} random |Dreamy Teammates| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 |몽환의 동료| {Value1}장 중 한 장을 골라 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "무작위 |몽환의 동료| {Value1}명 중 1명을 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySummerDaysDream",
+        "UpgradeTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "\n|Queue| |e:2| |Midsummer Flowers| immediately.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n|한여름의 꽃|을 즉시 |e:2|장 |대기열|에 넣습니다."
+      },
+      "authorText": {
+        "ko": "\n|한여름의 꽃| |e:2|장을 즉시 |대기열|에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPhantasmalDouble",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage{DoTimes}.\n{CopyDesc}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}{DoTimes} 줍니다.\n{CopyDesc}"
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} {DoTimes} 줍니다.  \n{CopyDesc}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDefensiveDaydreamingSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card |Created|, {OwnerName} gains {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |생성|될 때마다, {OwnerName}이(가) |보호막|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드가 |생성|될 때마다, {OwnerName}가 |보호막|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DC_WUltErrata",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Dream Soul| exhibit does <b>not</b> affect the cost of the |Created| card as this card is |Created| by a Spellcard.\nGame will be autosaved after this point and <sprite=\"Point\" name=\"Power\"\\> committed to this Spellcard will be lost forever. <i>Can be disabled in mod config.</i>",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|꿈의 혼| 전시품은 이 카드가 스펠 카드에 의해 |생성|된 것이므로 |생성된| 카드의 코스트에 영향을 <b>주지 않습니다</b>.\n이 시점 이후 게임이 자동 저장되며, 이 스펠 카드에 투입한 <sprite=\"Point\" name=\"Power\"\\>는 영구히 사라집니다. <i>모드 설정에서 비활성화할 수 있습니다.</i>"
+      },
+      "authorText": {
+        "ko": "|꿈의 혼| 전시품은 |스펠카드|에 의해 |생성|된 카드이므로  \n해당 카드의 비용에 영향을 <b>주지 않습니다</b>.  \n이 지점 이후 게임은 자동 저장되며, 해당 스펠카드에 소비된 <sprite=\"Point\" name=\"Power\">는 영구 소모됩니다.  \n<i>이 동작은 모드 설정에서 비활성화할 수 있습니다.</i>"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyNightmareAoE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Consume all |Nightmare| from ALL combatants.{UpgradeDesc}\nDeal {Damage} damage to each enemy.\nIncrease damage by the amount of |Nightmare| consumed(|e:{DmgEstimate}|).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 전투 참가자의 |악몽|을 전부 소모합니다.{UpgradeDesc}\n모든 적에게 피해를 {Damage} 줍니다.\n소모한 |악몽|만큼 피해량이 증가합니다(|e:{DmgEstimate}|)."
+      },
+      "authorText": {
+        "ko": "전투 중 모든 대상에게 걸린 |악몽|을 흡수합니다.{UpgradeDesc}\n적 전체에게 피해를 {Damage} 줍니다.\n흡수한 |악몽|의 수만큼 피해량이 증가합니다(|e:{DmgEstimate}|)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDiverseDreaming",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Create| random non-Rare Attack and Defense cards. They gain |Ethereal| and |Exile|.\nAdd attack, |{Ritual}| and defense to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "희귀 등급이 아닌 무작위 공격 카드와 방어 카드를 |생성|합니다. 그 카드들은 |휘발성|과 |소멸|을 얻습니다.\n공격 카드, |{Ritual}|, 방어 카드를 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "희귀 등급이 아닌 무작위 공격 및 방어 카드를 |생성|합니다.  \n해당 카드들은 |휘발성| 및 |소멸|이 붙습니다.  \n공격, |{Ritual}|, 방어 카드를 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDejaVu",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "First card which is |copyable| and was actually played by the Player.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "플레이어가 실제로 직접 사용한 카드 중 처음으로 |복사 가능|한 카드입니다."
+      },
+      "authorText": {
+        "ko": "전턴에 처음 직접 사용한 |복사 가능|한 카드 입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPropheticVisions",
+        "UpTo"
+      ],
+      "sourceLocale": "en",
+      "source": "\n|Choose <b>up to</b> {Value1} card{Value1:plural one='' other='s'}|",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n|최대 <b>{Value1}</b>장 선택|"
+      },
+      "authorText": {
+        "ko": "\n|최대 <b>{Value1}</b>장까지 선택|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySoporificSheath",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When {SelfName} enters the hand or is Exiled|: Add {Value1} |{NeedleName}| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|{SelfName}이(가) 손으로 들어오거나 소멸될 시|: |{NeedleName}|을(를) {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ko": "|{SelfName}이 손에 들어오거나 소멸될 시|: |{NeedleName}|을 {Value1}장 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyRecurringNightmare",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} effect cannot be triggered by generated {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "생성된 {SelfName}은(는) {SelfName}의 효과를 발동시킬 수 없습니다."
+      },
+      "authorText": {
+        "ko": "{SelfName} 효과는 생성된 {SelfName}에 의해 발동되지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyComatoseFormUpgradeSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Created| cards gain {Level} {DL} upon entering combat.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|생성된| 카드는 전투에 들어올 때 {DL}을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|생성된| 카드는 전투 시작 시 {DL}을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyPropheticVisions",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card{Value1:plural one='' other='s'} in the draw pile and add |Copies| of them to the hand.\nApply {SelfNM2Apply} |Self Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에서 카드를 최대 {Value1}장 선택하여 그 |복사본|을 손으로 가져옵니다.\n|자가 악몽|을 {SelfNM2Apply} 얻습니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에서 카드를 최대 {Value1}장 선택해 |복사본|을 손에 추가합니다.  \n|자가 악몽|을 {SelfNM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "DoremyCavalierWEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base. Cards unique to |Doremy| are added to the card pool.\nWhen a card is |Created| by <b>another card</b> for the <i>first time</i> each combat, the |Created| card |temporarily costs| {Mana}.\nThe effect triggers even if the |Created| card already cost {Mana} or is |Unplayable|, effectively wasting it.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |도레미|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투에서 <b>다른 카드</b>에 의해 <i>처음으로</i> 카드가 |생성|될 때, 그 |생성된| 카드는 |일시적으로| {Mana}의 코스트를 갖습니다.\n|생성된| 카드의 코스트가 이미 {Mana}이거나 |사용 불가|여도 효과가 발동하여 사실상 낭비됩니다."
+      },
+      "authorText": {
+        "ko": "마나 기반에 {BaseMana}를 추가합니다. |도레미| 전용 카드들이 카드 풀에 추가됩니다.\n전투 중 |다른 카드|에 의해 |처음으로| 카드를 |생성|할 때, 생성된 카드는 |일시적으로| 비용이 {Mana}가 됩니다.\n생성된 카드가 이미 {Mana}의 비용을 갖고 있거나 |사용 불가|여도 발동되므로, 낭비될 수 있습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyOppressiveNightmareSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever a card is played, given {DL} or a |Knife| is activated apply {Level} |Nightmare| to all enemies.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이번 턴 동안 카드를 사용하거나, 카드가 {DL}을 얻거나, |단검|이 발동될 때마다 모든 적에게 |악몽|을 {Level} 부여합니다."
+      },
+      "authorText": {
+        "ko": "이번 턴 동안, 카드 사용, {DL} 획득, |단검| 발동 시마다 모든 적에게 |악몽|을  {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyCreativeDreamingSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Creative Dreaming",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "창조적 꿈"
+      },
+      "authorText": {
+        "ko": "창조적 꿈꾸기"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamEater",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Deal additional damage equal to <b>half</b> the target's |Nightmare|. \nFor each card |Created| this turn, {SelfName} costs {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다. 대상이 가진 |악몽|의 <b>절반</b>만큼 추가 피해를 줍니다.\n이번 턴에 |생성|된 카드 한 장마다 {SelfName}의 코스트가 {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n대상의 |악몽| 절반만큼 추가 피해를 줍니다.  \n이번 턴에 |생성된| 카드마다 {SelfName}의 비용이 {Mana} 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySoporificCreativity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nApply {NM2Apply} |Nightmare| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n모든 적에게 |악몽|을 {NM2Apply} 부여합니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다.  \n모든 적에게 |악몽|을 {NM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepShieldSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s |Barrier| is replenished to {SelfName} level at the end of her turn. {SelfName} is <b>removed</b> when {OwnerName} takes life damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 턴 종료 시 |보호막|이 {SelfName} 수치까지 보충됩니다. {OwnerName}이(가) 체력 피해를 받으면 {SelfName}은(는) <b>제거</b>됩니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 |보호막|이 턴 종료 시 {SelfName}까지 회복됩니다. {OwnerName}가 체력 피해를 받으면 {SelfName}는 <b>제거됩니다</b>."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyProcrastinate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} Block. \n|Exile| and |Queue| up to {Value1} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "방어를 {Block} 얻습니다.\n카드를 최대 {Value1}장 |소멸|시키고 |대기열|에 넣습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n최대 {Value1}장의 카드를 |소멸| 및 |대기열|에 넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyCirno",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA2}Summon 3 |e:Fairies of Light|, add them to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA2}|e:삼월정|을 3장 소환하여 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "|e:삼월정|을 3장 소환하고 손에 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyKedamaTranquilizer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {NM2Apply} |Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|악몽|을 {NM2Apply} 부여합니다."
+      },
+      "authorText": {
+        "ko": "|악몽|을 {NM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDeepNavyOverdriveSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Deep Navy Overdrive",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "짙푸른 과부하"
+      },
+      "authorText": {
+        "ko": "딥 네이비 오버드라이브"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremySummerDaysDreamMainSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Summer Day's Dream",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "한여름날의 꿈"
+      },
+      "authorText": {
+        "ko": "여름날의 꿈"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyLabyrinthineConfusion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each |Created| card in {PlayerName}'s hand|:\nGain {Block} |Block| and apply {NM2Apply} |Nightmare| to each enemy.{TimesHint}",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|{PlayerName}의 손에 있는 |생성된| 카드 한 장마다|:\n|방어|를 {Block} 얻고, 모든 적에게 |악몽|을 {NM2Apply} 부여합니다.{TimesHint}"
+      },
+      "authorText": {
+        "ko": "|{PlayerName}의 손에 있는 |생성된| 카드마다|:  \n방어를 {Block} 얻고, 모든 적에게 |악몽|을 {NM2Apply} 적용합니다.{TimesHint}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyCreativeDreamingSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {OwnerName}'s turn, add {Level} random |Ability| card{Level:plural one='' other='s'} to the hand. It gains |Ethereal|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 턴 시작 시, 무작위 |능력| 카드 {Level}장을 손으로 가져옵니다. 그 카드는 |휘발성|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 턴 시작 시, 무작위 |능력| 카드 {Level}장을 손에 넣습니다. 해당 카드는 |휘발성|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyFastAsleepRework",
+        "UpgradeTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "\nCopies of <b>negative</b> cards lose |Unplayable|, gain |Exile|, and |temporarily cost| {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n<b>부정적인</b> 카드의 복사본은 |사용 불가|를 잃고 |소멸|을 얻으며, 코스트가 |일시적으로| {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "\n<b>부정적인</b> 카드의 복사본은 |사용 불가|를 잃고 |소멸| 및 |일시적으로| 비용이 {Mana}가 됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyFastAsleepReworkSE",
+        "UpgradeTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "\nDuplicates of <b>negative</b> cards lose |Unplayable|, gain |Exile|, and |temporarily cost| {Mana} less.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n<b>부정적인</b> 카드의 복제본은 |사용 불가|를 잃고 |소멸|을 얻으며, 코스트가 |일시적으로| {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "\n<b>부정적인</b> 카드의 복제본은 |사용 불가|를 잃고, |소멸|을 얻으며, |일시적으로| 비용이 {Mana} 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySleepParalysisYokai",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Copies| of this card apply |Self Nightmare| on trigger following the {DL} rules. Up to |e:{Value1}| {DL} stacks are considered.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이 카드의 |복사본|은 발동 시 {DL} 규칙에 따라 |자가 악몽|을 부여합니다. {DL}은 최대 |e:{Value1}| 중첩까지 계산됩니다."
+      },
+      "authorText": {
+        "ko": "이 카드의 |복사본|은 {DL} 규칙에 따라 발동 시 |자가 악몽|을 적용합니다. 최대 |e:{Value1}| 중첩의 {DL}까지 계산됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyUniversalDreamLayerSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Universal Dream Layer",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "만물의 꿈의 층"
+      },
+      "authorText": {
+        "ko": "보편적 꿈 층"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyCirno",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}Whenever {PlayerName} plays a |Created| card, gain {LB}2{CC} |Frost Armor|\n{FriendP}For every 3 Frost armor {PlayerName} has, gain {LB}1{CC} additional Unity ({ExtraPassive}).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendS}{PlayerName}이(가) |생성된| 카드를 사용할 때마다 |얼음 갑옷|을 {LB}2{CC} 얻습니다.\n{FriendP}{PlayerName}이(가) 가진 얼음 갑옷 3마다 지원력을 {LB}1{CC} 추가로 얻습니다 ({ExtraPassive})."
+      },
+      "authorText": {
+        "ko": "{FriendS}{PlayerName}가 |생성된| 카드를 사용할 때마다 |서리 갑옷|을 {LB}2{CC} 얻습니다.\n{FriendP}{PlayerName}의 얼음 갑옷 3개 마다 추가 |지원력|을 {LB}1{CC} 얻습니다({ExtraPassive})."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_ExileQueueTooltipSE",
+        "NotInExile"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} is no longer in battle.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{0}은(는) 더 이상 전투에 없습니다."
+      },
+      "authorText": {
+        "ko": "{0}는 전투에 더 이상 존재하지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyTranqBarrage",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {NM2Apply} |Nightmare| to a random enemy {ApplyTimes} time{ApplyTimes:plural one='' other='s'}. For each time a card has gained {DL} since the end of {PlayerName}'s previous turn, apply |Nightmare| again.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 적에게 |악몽|을 {NM2Apply}씩 {ApplyTimes}번 부여합니다. {PlayerName}의 이전 턴 종료 이후 카드가 {DL}을 얻은 횟수만큼 |악몽|을 추가로 부여합니다."
+      },
+      "authorText": {
+        "ko": "무작위 적에게 |악몽|을 {NM2Apply}씩 {ApplyTimes}번 적용합니다.  \n{PlayerName}의 이전 턴 종료 이후 카드가 {DL}을 얻은 횟수만큼 추가로 반복합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamySakuya",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA2}After the turn ends, take an extra turn. |Time Limit| {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA2}이번 턴 종료 후 추가 턴을 얻습니다. |시간 제한| {Mana}."
+      },
+      "authorText": {
+        "ko": "턴 종료 후 추가 턴을 얻습니다. |시간 제한| {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyThreeLayeredPhantasm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. \nAdd {Value1} of {Value2} random Attacks to the hand. They cost {LB}1{CC} random mana less, and gain |Ethereal| and |Exile|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n무작위 공격 카드 {Value2}장 중 {Value1}장을 골라 손으로 가져옵니다. 그 카드들은 코스트가 무작위 마나 {LB}1{CC}만큼 감소하고, |휘발성|과 |소멸|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.  \n무작위 공격 카드 {Value2}장 중 {Value1}장을 손에 추가합니다.  \n이 카드들은 무작위 마나 1개 만큼 비용이 감소하고, |휘발성| 및 |소멸|이 붙습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyForgetfulDaze",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Scry| {Scry}.\nFor each card sent to the discard pile while |Scrying|, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|예지| {Scry}.\n|예지| 중 버린 카드 더미로 보낸 카드 한 장마다 |방어|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|예지| {Scry}.  \n|예지| 중 버린 카드 한 장마다 방어를 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyInfectiousNightmaresSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {OwnerName} is defeated, a random enemy gains {SelfName} and |Nightmare| equal to the |Nightmare| the defeated enemy had.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}이(가) 쓰러지면 무작위 적 하나가 {SelfName}과(와) 함께, 쓰러진 적이 가지고 있던 |악몽|만큼의 |악몽|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{OwnerName}가 쓰러지면, 무작위 적 하나가 {SelfName}과 함께 해당 적이 가졌던 만큼의 |악몽|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyOppressiveNightmare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This turn, whenever a card is played, given {DL} or a |Throwing Knife| is activated, apply {NM2Apply} |Nightmare| to all enemies.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이번 턴 동안 카드를 사용하거나, 카드가 {DL}을 얻거나, |단검|이 발동될 때마다 모든 적에게 |악몽|을 {NM2Apply} 부여합니다."
+      },
+      "authorText": {
+        "ko": "이번 턴 동안, 카드가 사용되거나 {DL}을 얻거나 |단검|이 발동될 때마다 모든 적에게 |악몽|을 {NM2Apply} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamsOfABetterTomorrowSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the combat, {QueuedEffects}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 종료 시 {QueuedEffects}."
+      },
+      "authorText": {
+        "ko": "전투 종료 시, {QueuedEffects}를 실행합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyEverDeepeningDreams",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} of 3 random cards with |Dream Layer| to the hand. It |temporarily costs| {Mana} and enters with {Value2} stack{Value2:plural one='' other='s'} of {DL} .",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|꿈 층|을 가진 무작위 카드 3장 중 {Value1}장을 골라 손으로 가져옵니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖고, {DL}을 {Value2} 가진 채로 들어옵니다."
+      },
+      "authorText": {
+        "ko": "|꿈 층|을 가진 무작위 카드 3장 중 {Value1}장을 손에 추가합니다.  \n해당 카드는 |일시적으로| {Mana}의 비용을 가지며 {DL}을 {Value2} 가지고 들어옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyEverWitheringMidsummerLavender",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Consume |Nightmare| from ALL combatants. \nGain |Block| equal to the |Nightmare| consumed({NMBlockEst}).\nGain |Barrier| equal to |e:1.5| times the |Nightmare| consumed({NMBarrierEst}).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 전투 참가자의 |악몽|을 소모합니다.\n소모한 |악몽|만큼 |방어|를 얻습니다({NMBlockEst}).\n소모한 |악몽|의 |e:1.5|배만큼 |보호막|을 얻습니다({NMBarrierEst})."
+      },
+      "authorText": {
+        "ko": "모든 캐릭터의 |악몽|을 소모합니다.\n소모한 |악몽|만큼 |방어|를 얻습니다({NMBlockEst}).\n소모한 |악몽|의 |e:1.5|배에 해당하는 |보호막|을 얻습니다({NMBarrierEst})."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "DoremyCavalierUEx",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {BaseMana} to the mana base. Cards unique to |Doremy| are added to the card pool.\nAt the end of the {PlayerName}'s turn, if no Attack cards were played that turn, gain {Value1} |Barrier|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |도레미|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 턴 종료 시, 그 턴에 공격 카드를 사용하지 않았다면 |보호막|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "마나 기반에 {BaseMana}를 추가합니다. |도레미| 전용 카드들이 카드 풀에 추가됩니다.\n{PlayerName}의 턴 종료 시, 해당 턴에 공격 카드를 사용하지 않았다면 |보호막|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyNightmareAoE",
+        "UpgradeTxt"
+      ],
+      "sourceLocale": "en",
+      "source": "\nApply {Value1} |Vulnerable| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "\n모든 적에게 |취약|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "\n적 전체에게 |취약|을 {Value1} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyConfoundingMovement",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Temporary Firepower Down| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |일시 화력 저하|를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 |일시 화력 저하|를 {Value1} 적용합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyAgedDream",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| and |Vulnerable| to each enemy. \n|Vulnerable| enemies receive |e:{PercDesc}|% more |Nightmare|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 |허약|과 |취약|을 {Value1} 줍니다.\n|취약| 상태인 적은 |악몽|을 |e:{PercDesc}|% 더 받습니다."
+      },
+      "authorText": {
+        "ko": "적 전체에게 |허약| {Value1} 및 |취약| {Value1}을 적용합니다.\n|취약| 상태의 적은 |악몽|을 |e:{PercDesc}|% 더 받습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyCirno",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Apply |Cold| to each enemy, number of times equal to number of |Created| cards in hand ({TimesCold}).",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}손에 있는 |생성된| 카드 수만큼 모든 적에게 |빙결|을 부여합니다 ({TimesCold}회)."
+      },
+      "authorText": {
+        "ko": "{FriendA}손에 있는 |생성된| 카드 수만큼 적 전체에게 |빙결|을 적용합니다 ({TimesCold}회)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremyDreamyDoremy",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Gain {Value2} |Devourer of Dreams|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}|꿈을 먹는 자|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{FriendA}|꿈을 먹는 자| {Value2}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DoremyFastAsleepReworkSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card would be <i>shuffled into</i> the draw pile, |Exile| and |Queue| it instead. This queue always prioritizes positive cards.\nAt the start of the {OwnerName}'s turn, attempt to add {Count:plural one='a ' other=''}|duplicate{Count:plural one='' other='s'}| of {QueuedCardsDesc} to the hand.{UpgradeDesc}\nAt the end of the {OwnerName}'s turn, consume |e:{NM2ConsumeDesc}| |Self Nightmare|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 뽑을 카드 더미에 <i>섞여 들어가려 할 때마다</i>, 대신 그 카드를 |소멸|시키고 |대기열|에 넣습니다. 이 대기열은 항상 긍정적인 카드를 우선합니다.\n{OwnerName}의 턴 시작 시, {QueuedCardsDesc}의 |복제본| {Count}장을 손으로 가져오기를 시도합니다.{UpgradeDesc}\n{OwnerName}의 턴 종료 시, |자가 악몽|을 |e:{NM2ConsumeDesc}| 소모합니다."
+      },
+      "authorText": {
+        "ko": "카드가 뽑을 카드 더미에 <i>섞이려 할 때</i>, 대신 |소멸|시키고 |대기열|로 보냅니다. 이 대기열은 항상 긍정적인 카드를 우선합니다.\n{OwnerName}의 턴 시작 시, {QueuedCardsDesc}의 |복제본| {Count}장을 손에 넣습니다.{UpgradeDesc}\n{OwnerName}의 턴 종료 시, |e:{NM2ConsumeDesc}|만큼의 |자가 악몽|을 소모합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsKo.yaml"
+      ],
+      "path": [
+        "DoremySumirekoLucidDreamer",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendU}End the {PlayerName}'s turn, then take an extra turn. |Block| and |Graze| are not lost at the start of this extra turn, and only {Value2} card may be played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendU}{PlayerName}의 턴을 종료한 후 추가 턴을 얻습니다. 이 추가 턴 시작 시 |방어|와 |그레이즈|를 잃지 않으며, 카드는 {Value2}장만 사용할 수 있습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴을 종료한 후, 추가 턴을 얻습니다. 이 추가 턴의 시작 시 |방어| 및 |그레이즈|는 유지되며, 단 {Value2}장의 카드만 사용할 수 있습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsKo.yaml"
+      ],
+      "path": [
+        "DC_NightmareSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "When {SelfName} level is no less than afflicted unit's life, defeat the afflicted unit. {SelfName} is considered a {UIBlue}Special{CC} effect.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName} 수치가 대상의 체력 이상이면 대상을 쓰러트립니다. {SelfName}은(는) {UIBlue}특수{CC} 효과로 간주됩니다."
+      },
+      "authorText": {
+        "ko": "{SelfName} 수치가 대상의 체력 이상일 경우 대상을 처치합니다. {SelfName}은 {UIBlue}특수{CC} 효과로 간주됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "LBoL_Doremy",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsKo.yaml"
+      ],
+      "path": [
+        "DoremyCavalierUEx",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sweet(<i>TM</i>) Sleep Pillow",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "스위트(<i>TM</i>) 꿀잠 베개"
+      },
+      "authorText": {
+        "ko": "스위트(<i>TM</i>) 꿀잠 베게"
+      }
+    }
+  ]
+}

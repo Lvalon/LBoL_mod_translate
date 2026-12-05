@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "workshopId": "3695971322",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RustyBatteryJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce the Max Charges of your Spell Card by 1.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "スペルカードの最大チャージ数が1減少する。",
+        "ko": "스펠 카드의 최대 충전량이 1 감소합니다."
+      },
+      "authorText": {
+        "ja": "スペルカードの最大チャージ回数が1減少する。",
+        "ko": "스펠카드의 최대 충전량이 1 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "MillennialRevelationJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw cards until the hand is full during the draw step.\n{PlayerName} cannot draw cards outside of the draw step.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ドローフェイズに、手札が上限になるまでカードを引く。\n{PlayerName}はドローフェイズ以外ではカードを引けない。",
+        "ko": "카드를 뽑는 단계에서 손이 가득 찰 때까지 카드를 뽑습니다.\n{PlayerName}는 카드를 뽑는 단계 외에는 카드를 뽑을 수 없습니다."
+      },
+      "authorText": {
+        "ja": "ドローフェイズ時、手札上限に達するまでカードを引く。\n{PlayerName}はドローフェイズ以外でカードを引くことが出来ない。",
+        "ko": "턴 시작시 손이 가득 찰 때까지 카드를 뽑습니다.\n{PlayerName}는 그 턴동안 추가로 카드를 뽑을 수 없습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RustyBatteryJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rusty Battery",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "녹슨 배터리"
+      },
+      "authorText": {
+        "ko": "낡은 배터리"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "DoubleTroubleJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Double Trouble",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "이중고"
+      },
+      "authorText": {
+        "ko": "이중 불화"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "DoubleTroubleJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "In Act 3, in addition to your main boss, simultaneously fight another randomly chosen boss. Their damage is halved until one of them is defeated.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "第三章では、本来のボスに加え、ランダムに選ばれたもう1人のボスと同時に戦う。どちらかが倒されるまで、2人が与えるダメージは半分になる。",
+        "ko": "제 3장에서 기존 보스와 함께 무작위로 선택된 다른 보스가 동시에 등장합니다. 둘 중 한 명이 쓰러지기 전까지 두 보스가 주는 피해가 절반이 됩니다.",
+        "pl": "W Akcie 3, oprócz głównego bossa, walczysz jednocześnie z innym, losowo wybranym bossem. Obrażenia zadawane przez oba bossy są o połowę mniejsze, dopóki jeden z nich nie zostanie pokonany."
+      },
+      "authorText": {
+        "ja": "3章のボス戦ではマップに表示されたボスに加え、もう1人のランダムなボスとも同時に戦う。片方が倒れるまで、彼女らが与えるダメージは半分になる。",
+        "ko": "3막에서, 메인 보스 이외에 추가로, 무작위 다른 보스가 같이 등장합니다. 둘중 한명이 죽기 전까지 피해가 절반으로 줄어듭니다.",
+        "pl": "W Akcie 3, obok wylosowanego bossa, {PlayerName} równocześnie zawalczy z innym losowym bossem. Oba bossy zadają połowę obrażeń, dopóki pozostaną razem na polu walki."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "HighlanderJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards present in the library cannot appear in card rewards, event rewards and shops.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "덱에 있는 카드는 카드 보상, 이벤트 보상, 상점에 나타나지 않습니다."
+      },
+      "authorText": {
+        "ko": "덱에 존재하는 카드는 카드 보상, 이벤트 보상 및 상점에 나오지 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "ThunderlordJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PlayerName} PERMANENTLY gains {Value1} |Static Charge| per Act.\nAll enemies PERMANENTLY gain {Value2} |Static Charge| per Act.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は章ごとに|帯電|{Value1}を永続的に得る。\n全ての敵は章ごとに|帯電|{Value2}を永続的に得る。",
+        "ko": "{PlayerName}는 매 장마다 |정전기|를 영구적으로 {Value1} 얻습니다.\n모든 적은 매 장마다 |정전기|를 영구적으로 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}は現在居る章の数だけ|帯電|{Value1}を永久的に得る。\n全ての敵は現在居る章の数だけ|帯電|{Value2}を永久的に得る。",
+        "ko": "{PlayerName}가 행동할 때 마다 |정전기|를 영구적으로 {Value1} 얻습니다.\n모든 적이 행동할 때 마다 |정전기|를 영구적으로 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "RainbowCardsJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Convert the fifth mana in the mana base to {Mana}. Card rewards have {Value1} more option{Value1:plural one='' others='s'}.\nCards of all colours are added to the card pool.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤の5つ目のマナを{Mana}に変換する。カード報酬の選択肢が{Value1}つ増える。\n全ての色のカードがカードプールに追加される。",
+        "ko": "마나 풀의 다섯 번째 마나를 {Mana}로 변환합니다. 카드 보상의 선택지가 {Value1}개 늘어납니다.\n모든 색상의 카드가 카드 풀에 추가됩니다.",
+        "pl": "Piąta kula many w bazie many zostaje zamieniona na {Mana}. Nagrody za karty mają {Value1:plural one='% dodatkową opcję' few='% dodatkowe opcje' many='% dodatkowych opcji'}.\nKarty wszystkich kolorów zostają dodane do puli kart."
+      },
+      "authorText": {
+        "ja": "マナ基盤の5つ目のマナを{Mana}に変化させる。カード報酬の選択肢が{Value1}つ増加する。\n全ての色のカードがカードプールに追加される。",
+        "ko": "다섯번째 마나를 {Mana}로 바꿉니다. 카드 보상의 선택지가 {Value1}개 추가됩니다.\n모든 색상의 카드가 카드 풀에 추가됩니다.",
+        "pl": "Piąta kula many zostaje zamieniona na {Mana}. Nagrody kart za walki mają {Value1:plural one='% dodatkową opcję' few='% dodatkowe opcje' many='% dodatkowych opcji'}.\nKarty wszystkich kolorów zostają dodane do puli nagród oraz asortymentu sklepu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsPl.yaml"
+      ],
+      "path": [
+        "StrengthSuppressionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s attacks deal half damage. Removed when {OwnerName} remains the only enemy in the encounter.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{OwnerName}의 공격이 주는 피해가 절반이 됩니다. {OwnerName}가 전투에 남은 유일한 적이 되면 제거됩니다.",
+        "pl": "Ataki {OwnerName} zadają połowę obrażeń. Usuń ten efekt, kiedy {OwnerName} pozostanie ostatnim przeciwnikiem w walce."
+      },
+      "authorText": {
+        "ko": "{OwnerName}의 공격은 절반의 피해를 입힙니다. {OwnerName}가 혼자 남았다면 제거됩니다.",
+        "pl": "Ataki {OwnerName:g} zadają połowę obrażeń. Usuń ten efekt, kiedy {OwnerName} pozostanie ostatnim przeciwnikiem w walce."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "MillennialRevelationJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Millennial Revelation",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "pl": "Tysiącletnie Objawienie"
+      },
+      "authorText": {
+        "pl": "Objawienie Mileniów"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "CyanToolbox",
+      "resources": [
+        "JadeboxesEn.yaml",
+        "JadeboxesJa.yaml",
+        "JadeboxesKo.yaml",
+        "JadeboxesPl.yaml"
+      ],
+      "path": [
+        "NightOfNightmaresJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Card costs are increased by Act number while Long Night is in the hand (max 3).\nLong Night now |Exiles| after a single card is played.",
+      "sourceResource": "JadeboxesEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札に永き夜がある間、カードのコストが章の数だけ増加する(最大3)。\n永き夜はカードを1枚使用すると|廃棄|される。",
+        "ko": "기나긴 밤이 손에 있는 동안 카드의 코스트가 현재 장 수만큼 증가합니다 (최대 3).\n기나긴 밤은 카드를 한 장 사용하면 |소멸|합니다.",
+        "pl": "Koszt kart rośnie o numer Aktu, dopóki Długa Noc jest w ręce (maksymalnie 3).\nDługa Noc zostaje teraz |Wygnana| po zagraniu jednej karty."
+      },
+      "authorText": {
+        "ja": "手札に永き夜が存在する時、カードのコストは章の数だけ増加する。(最大3増加)。\n永き夜はカードを1枚使用するだけで|廃棄|されるようになる。",
+        "ko": "기나긴 밤이 패에 있을 경우 카드의 비용이 막 수 만큼 증가합니다.(최대 3)\n기나긴 밤이 카드를 한장 사용한 뒤 |소멸|합니다.",
+        "pl": "Długa Noc zostanie |Wygnana| z dłoni po zagraniu jednej karty.\nDługa Noc zwiększa koszt zagranej karty o numer Aktu (maksimum 3)."
+      }
+    }
+  ]
+}

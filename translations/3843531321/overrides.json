@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "workshopId": "3843531321",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "TrainingDummyMod",
+      "resources": [
+        "TrainingDummyMod.Resources.EnemyUnitEn.yaml",
+        "TrainingDummyMod.Resources.EnemyUnitJa.yaml",
+        "TrainingDummyMod.Resources.EnemyUnitZhHans.yaml",
+        "TrainingDummyMod.Resources.EnemyUnitZhHant.yaml"
+      ],
+      "path": [
+        "TrainingDummy",
+        "Moves",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Counterstrike",
+      "sourceResource": "TrainingDummyMod.Resources.EnemyUnitEn.yaml",
+      "values": {
+        "ko": "반격",
+        "es": "Contraataque",
+        "fr": "Contre-attaque",
+        "de": "Gegenangriff",
+        "uk": "Контрудар",
+        "ru": "Контрудар",
+        "hu": "Ellencsapás",
+        "pl": "Kontratak",
+        "vi": "Phản Kích"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "TrainingDummyMod",
+      "resources": [
+        "TrainingDummyMod.Resources.UnitModelEn.yaml",
+        "TrainingDummyMod.Resources.UnitModelJa.yaml",
+        "TrainingDummyMod.Resources.UnitModelZhHans.yaml",
+        "TrainingDummyMod.Resources.UnitModelZhHant.yaml"
+      ],
+      "path": [
+        "TrainingDummy",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Training Dummy",
+      "sourceResource": "TrainingDummyMod.Resources.UnitModelEn.yaml",
+      "values": {
+        "ko": "훈련용 허수아비",
+        "es": "Muñeco de entrenamiento",
+        "fr": "Mannequin d’entraînement",
+        "de": "Trainingspuppe",
+        "uk": "Тренувальний манекен",
+        "ru": "Тренировочный манекен",
+        "hu": "Gyakorlóbábu",
+        "pl": "Manekin treningowy",
+        "vi": "Bù Nhìn Tập Luyện"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "TrainingDummyMod",
+      "resources": [
+        "TrainingDummyMod.Resources.UnitModelEn.yaml",
+        "TrainingDummyMod.Resources.UnitModelJa.yaml",
+        "TrainingDummyMod.Resources.UnitModelZhHans.yaml",
+        "TrainingDummyMod.Resources.UnitModelZhHant.yaml"
+      ],
+      "path": [
+        "TrainingDummy",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Dummy",
+      "sourceResource": "TrainingDummyMod.Resources.UnitModelEn.yaml",
+      "values": {
+        "ko": "허수아비",
+        "es": "Muñeco",
+        "fr": "Mannequin",
+        "de": "Puppe",
+        "uk": "Манекен",
+        "ru": "Манекен",
+        "hu": "Bábu",
+        "pl": "Manekin",
+        "vi": "Bù Nhìn"
+      }
+    }
+  ]
+}

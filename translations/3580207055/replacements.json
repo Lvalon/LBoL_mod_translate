@@ -1,0 +1,3396 @@
+{
+  "schema": 1,
+  "workshopId": "3580207055",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoPunishment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nIncrease {SelfName}'s damage by {Value1} for each |Omen| on the enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n対象の|祟り|1につき、{SelfName}のダメージが{Value1}増加する。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n敌人每有1层|诅咒占卜|，{SelfName}的伤害提高 {Value1} 点。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n対象が受けている|祟り|の数値の{Value1}倍分、ダメージが増加する。",
+        "zh-Hans": "造成 {Damage} 点伤害，敌人每有一层|诅咒占卜|， 伤害提高 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Suwako| are added to the card pool.\nAt the start of combat, gain {Value1} |Amulet| and {Value2} |Ward|.\nWhenever {PlayerName} visits Takane, gain <sprite=\"Point\" name=\"Gold\"> equal to {Value3}% of her current <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|諏訪子|専用のカードが出現するようになる。\n戦闘開始時、|加護|{Value1}と|庇護|{Value2}を得る。\n{PlayerName}がショップを訪れる度、現在の<sprite=\"Point\" name=\"Gold\">の{Value3}%分の<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |스와코|의 전용 카드가 카드 풀에 추가됩니다.\n전투 시작 시 |부적|을 {Value1}, |비호|를 {Value2} 얻습니다.\n{PlayerName}가 상점을 방문할 때마다 현재 보유한 <sprite=\"Point\" name=\"Gold\">의 {Value3}%만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}，|诹访子|的专属卡牌会加入牌池。\n战斗开始时，获得 {Value1} 层|护身符|和 {Value2} 层|庇护|。\n每当{PlayerName}光顾商店时，获得相当于当前<sprite=\"Point\" name=\"Gold\"> {Value3}% 的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|諏訪子|専用のカードが出現するようになる。\n戦闘開始時に|加護|{Value1}と|庇護|{Value2}を得る。\nたかねの店に訪れる度、現在の<sprite=\"Point\" name=\"Gold\">の{Value3}%を得る。",
+        "ko": "마나 베이스에 {Mana}를 추가합니다. |스와코| 전용 카드가 카드 풀에 추가됩니다.\n전투 시작 시, |부적| {Value1}, |비호| {Value2}를 얻습니다.\n{PlayerName}가 타카네를 방문할 때마다, 현재 보유한 <sprite=\"Point\" name=\"Gold\">의 {Value3}%만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다.",
+        "zh-Hans": "提供基础法力 {Mana}，战斗开始时，获得 {Value1} 层|护身符|， {Value2} 层|庇护|。\n每次遇见商人时，获得已有<sprite=\"Point\" name=\"Gold\">的 {Value3}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoAngerSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, apply {Level} |Omen| to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、敵全体に|祟り|{Level}を与える。",
+        "zh-Hans": "{PlayerName}的回合开始时，对所有敌人施加 {Level} 层|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、敵全体に|祟り|{Level}を与える。",
+        "zh-Hans": "回合结束时，对所有敌人施加 {Level} 层|诅咒占卜|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFaithCollect",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的下回合开始时，获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "下回合开始时，获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGatheringFriendsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a random |Teammate| card to the hand. It enters the hand summoned with {Level} |Unity|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、ランダムな|パートナー|カードを1枚手札に加える。そのカードは召喚済みかつ|支援度|{Level}の状態で手札に加わる。",
+        "zh-Hans": "{PlayerName}的回合开始时，将一张随机的|同伴|牌加入手中。它处于已召唤状态，|支援度|为 {Level} 。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、ランダムな召喚済みパートナーカードを1枚|支援度|{Level}の状態で手札に加える。",
+        "zh-Hans": "{PlayerName}的回合开始时，将一张随机的已经召唤的同伴牌加入手中，支援度设置为 {Level}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoShortRest",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, gain <sprite=\"Point\" name=\"Gold\"> equal to {Value1} times the current turn count.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 종료 시, 현재 턴 수 × {Value1}만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다."
+      },
+      "authorText": {
+        "ko": "전투 종료 시, 전투가 끝난 턴 수 × {Value1}만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBeNoInjurytSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, gain {Level} life.\nRemoved after losing life.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "戦闘終了時、ライフを{Level}回復する。\nライフを失うと解除される。"
+      },
+      "authorText": {
+        "ja": "戦闘終了後、ライフを{Level}回復する。\n{PlayerName}がライフを失った場合、|賭け - 無傷|は解除される。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBlackHolyLight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nApply {Value2} |Omen| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "체력을 {Value1} 회복합니다.\n모든 적에게 |불길한 징조|를 {Value2} 줍니다.",
+        "zh-Hans": "恢复 {Value1} 点生命。\n对所有敌人施加 {Value2} 层|诅咒占卜|。"
+      },
+      "authorText": {
+        "ko": "체력을 {Value1} 얻습니다.\n모든 적에게 |불길한 징조|를 {Value2} 줍니다.",
+        "zh-Hans": "恢复 {Value1} 点生命。\n所有敌人获得 {Value2} 层|诅咒占卜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoControl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard a card.\nGain {Value1} |Fate Shift|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 한 장을 골라 버립니다.\n|운명 전환|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드를 1장 버립니다.\n|운명 전환|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCorruptTerritoryDrawSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, draw 1 card.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードが使用される度、カードを1枚引く。",
+        "zh-Hans": "每打出一张攻击牌时，抽1张牌。"
+      },
+      "authorText": {
+        "ja": "攻撃カードがプレイされるたび、スタック数に応じたカードを引く。",
+        "zh-Hans": "每打出一张攻击牌时，抽取对应层数的张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoAnger",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, apply {Value1} |Omen| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，对所有敌人施加 {Value1} 层|诅咒占卜|。"
+      },
+      "authorText": {
+        "zh-Hans": "回合结束时，对所有敌人施加 {Value1} 层|诅咒占卜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoExtraordinaryCoalesce",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower| and {Value2} |Spirit|.\n|Intervention|: Shuffle {SelfName} into the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火力|{Value1}と|霊力|{Value2}を得る。\n|ご利益|：{SelfName}を1枚捨て札に加える。",
+        "zh-Hans": "获得 {Value1} 点|火力|和 {Value2} 点|灵力|。\n|干涉|：将一张{SelfName}洗入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "|火力|{Value1}を得る。\n|霊力|{Value2}を得る。\n|ご利益|:{SelfName}を1枚捨て札に加える。",
+        "zh-Hans": "获得 {Value1} 点|火力|，{Value2} 点|灵力|。\n|干涉|:将一张{SelfName}洗入弃牌堆。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakowishSeed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add {Value1} |p:completely random| card to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, |p:완전 무작위| 카드 {Value1}장을 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, 손에 |p:완전 무작위| 카드를 {Value1}장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoExhibitA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Suwako| are added to the card pool.\nAt the start of {PlayerName}'s first |e:2| turns and whenever {PlayerName} shuffles the deck, gain {Value1} |Fate Shift|.\nWhenever {PlayerName} gains <sprite=\"Point\" name=\"Power\">, gain {Value2}% more.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|諏訪子|専用のカードが出現するようになる。\n{PlayerName}の最初の|e:2|ターンの開始時と、山札をシャッフルする度、|供物|{Value1}を得る。\n{PlayerName}が<sprite=\"Point\" name=\"Power\">を得る度、追加で{Value2}%得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |스와코|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 첫 |e:2|턴 시작 시와 카드 더미를 섞을 때마다 |운명 전환|을 {Value1} 얻습니다.\n{PlayerName}가 <sprite=\"Point\" name=\"Power\">를 얻을 때마다 {Value2}% 더 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}，|诹访子|的专属卡牌会加入牌池。\n{PlayerName}的前|e:2|个回合开始时，以及每次重洗抽牌堆时，获得 {Value1} 层|命运操控|。\n每当{PlayerName}获得<sprite=\"Point\" name=\"Power\">时，额外获得 {Value2}%。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|諏訪子|専用のカードが出現するようになる。\n{PlayerName}の2ターン目までのターン開始時に|供物|{Value1}を得る。\n敵を倒した時以外で<sprite=\"Point\" name=\"Power\">を得る場合、追加で{Value2}%得る。",
+        "ko": "마나 베이스에 {Mana}를 추가합니다. |스와코| 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 첫 |e:2|턴 시작 시, |운명 전환|을 {Value1} 얻습니다.\n카드를 섞을 때마다,|운명 전환|을 {Value1} 얻습니다\n{PlayerName}가 <sprite=\"Point\" name=\"Power\">를 얻을 때마다, 추가로 {Value2}% 더 얻습니다.",
+        "zh-Hans": "提供基础法力 {Mana}，前两个回合开始时，获得 {Value1} 层|命运操控|。\n每次洗牌时，获得 {Value1} 层|命运操控|。\n每次获得<sprite=\"Point\" name=\"Power\">时，额外获得 {Value2}%。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoShortRestMoneySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, gain <sprite=\"Point\" name=\"Gold\"> equal to {Level} times the current turn count.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗结束时，获得等同于当前回合数 {Level} 倍的<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗结束时，获得回合数 {Level} 倍的金币。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoInjectionEnergy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nGain {Value1} |Firepower|.\n|While in hand|: Whenever {PlayerName} discards a card outside of the discard step, {SelfName} costs {Mana} less this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|火力|{Value1}を得る。\n|手札効果|：ターン終了時以外で{PlayerName}がカードを捨てるたび、戦闘終了まで{SelfName}のコストを{Mana}減らす。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|화력|을 {Value1} 얻습니다.\n|손에 있을 경우|: {PlayerName}가 턴 종료 시 이외에 카드를 버릴 때마다, 이번 전투 동안 {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n获得 {Value1} 点|火力|。\n|手牌中|：{PlayerName}在弃牌阶段外每丢弃一张牌，本场战斗中{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|火力|{Value1}を得る。\n|手札効果|:手札を1枚捨てるたび、このカードの|臨時コスト|を{Mana}減らす。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|화력|을 {Value1} 얻습니다.\n|손에 있는 동안|: {PlayerName}가 턴 종료 이외에 카드를 버릴 때마다, 이번 전투 동안 {SelfName}의 비용이 {Mana}만큼 감소합니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|，对所有敌人造成 {Damage} 点伤害。\n|在手中时|:本回合主动丢弃牌，费用减少 {Mana} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUncontrollableAdmirationSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Level} |Divine Favor|.\nIncreased by 1 whenever a card is |Exiled|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|神恩|{Level}を得る。\nカードが|廃棄|される度、この値が1増加する。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Level} 点|神恩|。\n每当有牌被|放逐|时，此数值提高1。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターンの開始時、|神恩|{Level}を得る。\nカードが|廃棄|されるたび、ターンの開始時に得る|神恩|の値を1増やす。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Level} 点神恩。\n每当|放逐|牌时，本场战斗中此牌回合开始时额外获得1点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEquivalentInteraction",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard 2 cards. Gain |Barrier| equal to {Value1} times the total cost of each card discarded.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を2枚捨てる。捨てたカードのマナ総量の合計の{Value1}倍の|バリア|を得る。",
+        "ko": "손에서 카드 2장을 골라 버립니다. 버린 카드들의 총 코스트 합계의 {Value1}배만큼 |보호막|을 얻습니다.",
+        "zh-Hans": "选择两张手牌丢弃，获得等同于丢弃牌费用总数之和 {Value1} 倍的|护盾|。"
+      },
+      "authorText": {
+        "ja": "手札を2枚捨てる。\n捨てたカードの合計マナ総量の{Value1}倍の|バリア|を得る。",
+        "ko": "카드 2장을 버립니다. 버린 카드들의 총 비용 × {Value1}만큼 |보호막|을 얻습니다.",
+        "zh-Hans": "选择两张手牌丢弃，获得丢弃牌费用总和 {Value1} 倍点 |护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMiniKeepsake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{PassiveCostIcon} Apply a random debuff to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PassiveCostIcon} 모든 적에게 무작위 부정적 효과를 부여합니다.",
+        "zh-Hans": "{PassiveCostIcon}对所有敌人施加1种随机负面效果。"
+      },
+      "authorText": {
+        "ko": "{PassiveCostIcon} 모든 적에게 무작위 디버프를 줍니다.",
+        "zh-Hans": "{PassiveCostIcon}为所有敌人施加1层随机的负面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoDestiny",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDeal damage an additional time for each |Fate Shift|.\n|Intervention|: Increase {SelfName}'s damage by {Value1} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|供物|1につき、追加で1回ダメージを与える。\n|ご利益|：この戦闘中、{SelfName}のダメージを{Value1}増やす。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n每有1层|命运操控|，额外造成一次伤害。\n|干涉|：本场战斗中{SelfName}的伤害提高 {Value1} 点。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{PlayerName}が得ている|供物|の数+1回与える。\n|ご利益|:この戦闘中、このカードのダメージを{Value1}増やす。",
+        "zh-Hans": "造成 {Damage} 点伤害，每有一层|命运操控|，额外造成一次伤害。\n|干涉|:本场战斗中此牌伤害提升 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "FakeKongbaiKapai",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fake Blank Card",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "伪·空白卡牌"
+      },
+      "authorText": {
+        "zh-Hans": "伪·空白卡片"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGambleThrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower|.\nDeal {Damage} damage {Value2} times, then discard all cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火力|{Value1}を得る。\n{Damage}ダメージを{Value2}回与え、その後手札を全て捨てる。",
+        "ko": "|화력|을 {Value1} 얻습니다.\n피해를 {Damage}씩 {Value2}번 준 뒤, 손의 카드를 전부 버립니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n造成 {Damage} 点伤害 {Value2} 次，然后丢弃所有手牌。"
+      },
+      "authorText": {
+        "ja": "|火力|{Value1}を得る。\n{Damage}ダメージを{Value2}回与える。\n手札を全て捨てる。",
+        "ko": "|화력|을 {Value1} 얻습니다.\n모든 적에게 피해를 {Damage}씩 {Value2}번 준 뒤, 손의 카드를 전부 버립니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|。\n造成 {Damage} 点伤害 {Value2} 次，丢弃所有手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoReminiscence",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nReturn {Value1} random card from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n将弃牌堆中的 {Value1} 张随机牌移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n从弃牌堆中的随机 {Value1} 张牌移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoOffensiveBattleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When this character is attacked, {PlayerName} gains |Barrier| equal to this character's |Omen|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このキャラクターが攻撃された時、{PlayerName}はこのキャラクターの|祟り|に等しい|バリア|を得る。",
+        "zh-Hans": "此角色受到攻击时，{PlayerName}获得等同于此角色|诅咒占卜|层数的|护盾|。"
+      },
+      "authorText": {
+        "ja": "{OwnerName}が攻撃されたとき、{OwnerName}が受けている|祟り|の数に等しい数値の|バリア|を{PlayerName}は得る。",
+        "zh-Hans": "受到攻击时，{PlayerName}获得等同|诅咒占卜|层数点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoSidewaysBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Block} 点|格挡|。\n获得 {Value1} 点|反射|。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Block} 点|格挡|， {Value1} 点|反射|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEternalBarrier",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce incoming attack damage by the current turn count.\nThis effect does not stack.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "受ける攻撃ダメージを現在のターン数分減少させる。\nこの効果は重複しない。",
+        "zh-Hans": "受到的攻击伤害降低当前回合数点。\n此效果不可叠加。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、{PlayerName}が受ける攻撃ダメージをこのカードをプレイした時点の経過ターン数分だけ減少させる。この効果は重複しない。",
+        "zh-Hans": "{PlayerName}受到的攻击伤害降低当前回合数点，不可叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoPurificationSoul",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, remove {Value1} random debuff from {PlayerName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, {PlayerName}에게 걸린 무작위 부정적 효과 {Value1}개를 제거합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，随机移除{PlayerName}的 {Value1} 种负面效果。"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, {PlayerName}에게 걸린 무작위 디버프 {Value1}개를 제거합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，随机移除 {Value1} 种负面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFateTraction",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card from the discard pile and shuffle it into the draw pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札からカードを1枚選び、山札に加えてシャッフルする。"
+      },
+      "authorText": {
+        "ja": "捨て札からカードを1枚選んで山札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCurseThrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard any number of cards. Apply |Omen| equal to the number of cards discarded to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を任意の枚数捨てる。敵全体に捨てたカードの枚数分の|祟り|を与える。",
+        "ko": "원하는 만큼 카드를 골라 버립니다. 버린 카드 수만큼 모든 적에게 |불길한 징조|를 줍니다.",
+        "zh-Hans": "选择任意张手牌丢弃。对所有敌人施加等同于丢弃牌数的|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "手札を任意の枚数捨てる。\n敵全体に捨てたカードの枚数分の|祟り|を与える。",
+        "ko": "카드를 원하는 만큼 버립니다. 버린 카드 수만큼 모든 적에게 |불길한 징조|를 줍니다.",
+        "zh-Hans": "选择任意张手牌丢弃，所有敌人获得丢弃牌数层的|诅咒占卜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoIllegalImmigration",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "{SelfName} cannot be randomly generated in combat, and cannot be copied.\nThe transformed cards remain unchanged this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}は戦闘中にランダムに生成されず、複製もできない。\n変化したカードはこの戦闘中は変化しない。",
+        "zh-Hans": "{SelfName}不会在战斗中被随机生成，也无法被复制。\n被转化的牌在本场战斗中保持不变。"
+      },
+      "authorText": {
+        "ja": "{SelfName}は戦闘中に作成されることはなく、コピーすることもできない。\nデッキから変更したカードはその戦闘からは取り除かれない。",
+        "zh-Hans": "{SelfName}不会再战斗中被随机获得，不能成为复制效果的对象。\n牌库中被移除的牌，在本次战斗中的副本，不会被同步移除。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMod",
+        "Move",
+        3
+      ],
+      "sourceLocale": "en",
+      "source": "Attack d",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃d",
+        "ko": "공격 d"
+      },
+      "authorText": {
+        "ja": "Attack d",
+        "ko": "Attack d"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMiniKeepsake",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "en",
+      "source": "{UltimateCostIcon} Choose up to 3 of {Value2} random Rare cards to add to the hand. They |temporarily cost| {Mana} and has |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{UltimateCostIcon}{Value2}枚のランダムなレアカードから最大3枚を選んで手札に加える。それらは|臨時コスト|{Mana}となり、|虚無|を持つ。",
+        "ko": "{UltimateCostIcon} 무작위 희귀 카드 {Value2}장 중 최대 3장을 골라 손으로 가져옵니다. 그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |휘발성|을 갖습니다.",
+        "zh-Hans": "{UltimateCostIcon}从 {Value2} 张随机稀有牌中选择至多3张加入手中，它们|暂塑|为{Mana}，具有|虚无|。"
+      },
+      "authorText": {
+        "ja": "{UltimateCostIcon}{Value2}枚のランダムなレアカードから最大3枚を選んで手札に加える。それらは臨時コスト{Mana}となり、|虚無|を持つ。",
+        "ko": "{UltimateCostIcon} 무작위 희귀 카드 {Value2}장 중 최대 3장을 선택해 손에 추가합니다. 그 카드는 |일시적으로| {Mana} 비용을 가지며 |휘발성|이 붙습니다.",
+        "zh-Hans": "{UltimateCostIcon}从 {Value2} 张随机稀有牌选择至多3张加入手中，具有虚无，暂塑为 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGodPrank",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Swap the |Exile| area and the discard pile, ignoring |Exiled| Status cards.\nGain |Weak| equal to the number of cards in the discard pile.\n|Intervention|: Remove {PlayerName}'s |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄場|と捨て札を入れ替える。|廃棄|された状態異常カードは対象外。\n捨て札の枚数に等しい|脱力|を得る。\n|ご利益|：{PlayerName}の|脱力|を解除する。",
+        "ko": "|소멸된 카드 더미|와 버린 카드 더미를 맞바꾸되, |소멸|된 상태 카드는 제외합니다.\n버린 카드 더미에 있는 카드 수만큼 |허약|을 얻습니다.\n|간섭|: {PlayerName}의 |허약|을 제거합니다.",
+        "zh-Hans": "交换|放逐区|和弃牌堆，被|放逐|的状态牌除外。\n获得等同于弃牌堆牌数回合的|虚弱|。\n|干涉|：移除{PlayerName}的|虚弱|。"
+      },
+      "authorText": {
+        "ja": "|廃棄場|と捨て札にあるカードを入れ替える。|廃棄場|にある状態異常カードは移動されない。\nその後、捨て札のカード枚数に等しい数値の|脱力|を受ける。\n|ご利益|:{PlayerName}の|脱力|を解除する。",
+        "ko": "|소멸| 구역과 버린 카드 더미를 맞바꾸되, |소멸|된 상태 카드는 무시합니다.\n버린 카드 더미에 있는 카드 수만큼 |허약|을 얻습니다.\n|간섭|: {PlayerName}의 |허약|을 제거합니다.",
+        "zh-Hans": "调换放逐区和弃牌区。\n获得弃牌区牌数回合的|虚弱|，放逐区中的状态牌不再移动。\n|干涉|:移除自身|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBarrierStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Shield} |Barrier|.\n|Debut|: Add a |Splash| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|と{Shield}|バリア|を得る。\n|初見|：|水沫|を1枚手札に加える。",
+        "zh-Hans": "获得 {Block} 点|格挡|和 {Shield} 点|护盾|。\n|初见|：将一张|水花|加入手中。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{Block}|バリア|を得る。\n|初見|:|水沫|を1枚手札に加える。",
+        "zh-Hans": "获得 {Block} 点格挡， {Shield} 点|护盾|。\n|初见|:将一张|水花|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCoalesceBlock",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard up to {Value1} cards.\nGain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "选择至多 {Value1} 张手牌丢弃。\n获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "选择至多 {Value1} 张手牌丢弃，获得 {Block} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoOffensiveBattle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever this enemy is attacked, {PlayerName} gains |Barrier| equal to its |Omen|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象が攻撃を受けるたび、{PlayerName}は対象の|祟り|に等しい|バリア|を得る。",
+        "zh-Hans": "每当该敌人受到攻击时，{PlayerName}获得等同于其|诅咒占卜|层数的|护盾|。"
+      },
+      "authorText": {
+        "ja": "対象が攻撃によるダメージを受ける度、対象が受けている|祟り|の数値に等しい|バリア|を{PlayerName}は得る。\nこの効果は敵1体に対して重複しない。",
+        "zh-Hans": "当敌人受到攻击时，{PlayerName}获得等同目标|诅咒占卜|层数点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEightReincarnation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Vulnerable|.\nDiscard down to {Value2} cards, then gain |Temporary Firepower| equal to the number of cards discarded.\n|Intervention|: Remove {PlayerName}'s |Vulnerable|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|弱体|{Value1}を得る。\n手札が{Value2}枚になるまでカードを捨て、捨てた枚数に等しい|臨時火力|を得る。\n|ご利益|：{PlayerName}の|弱体|を解除する。",
+        "zh-Hans": "获得 {Value1} 回合|易伤|。\n将手牌丢弃至 {Value2} 张，获得等同于丢弃牌数的|暂得火力|。\n|干涉|：移除{PlayerName}的|易伤|。"
+      },
+      "authorText": {
+        "ja": "|弱体|{Value1}を受ける。\n手札の枚数が{Value2}枚以上の場合、\n(手札の枚数-{Value2})枚のカードを捨て、捨てた枚数と同じ数の|臨時火力アップ|を得る。\n|ご利益|:{PlayerName}の|弱体|を解除する。",
+        "zh-Hans": "获得 {Value1} 回合|易伤|。\n如果手中牌数大于 {Value2} ，选择手牌数量 -{Value2} 的手牌丢弃 ，获得弃牌数点的|暂得火力|。\n|干涉|:移除|易伤|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoPulledFate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, if {PlayerName} has less than {Value1} |Fate Shift|, increase |Fate Shift| to {Value1}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{PlayerName}の|供物|が{Value1}未満の場合、|供物|を{Value1}にする。",
+        "ko": "{PlayerName}의 턴 시작 시, {PlayerName}의 |운명 전환|이 {Value1} 미만이라면 |운명 전환|을 {Value1}로 올립니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，如果{PlayerName}的|命运操控|少于 {Value1} 层，将|命运操控|提高至 {Value1} 层。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、{PlayerName}が得ている|供物|が{Value1}より少ない場合不足分の|供物|を得る。",
+        "ko": "{PlayerName}의 턴 시작 시, |운명 전환|이 {Value1} 미만이라면 {Value1}로 올립니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，将|命运操控|补充至 {Value1} 层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUnderControl",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, if {PlayerName} has |Fate Shift|, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、{PlayerName}が|供物|を得ている場合、{Value1}|バリア|を得る。",
+        "zh-Hans": "{PlayerName}的回合结束时，如果{PlayerName}拥有|命运操控|，获得 {Value1} 点|护盾|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{PlayerName}が|供物|得ている場合、{Value1}|バリア|を得る。",
+        "zh-Hans": "回合结束时，如果{PlayerName}存在|命运操控|，则获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakowishSeedSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a |p:completely random| card to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|p:完全ランダム|なカードを1枚手札に加える。",
+        "zh-Hans": "{PlayerName}的回合开始时，将一张|p:完全随机|的牌加入手中。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、完全ランダムなカードを{Level}枚手札に加える。",
+        "zh-Hans": "{PlayerName}的回合开始时，将一张完全随机的牌加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoDisasterPool",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Applied debuffs are randomly chosen from: |Temporary Firepower Down|, |Lock On|, |Omen|, |Weak|, |Vulnerable|, |Poison|, and |Cold|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "与えるデバフは|臨時火力ダウン|、|ロックオン|、|祟り|、|脱力|、|弱体|、|毒|、|冷気|からランダムに選ばれる。",
+        "ko": "부여되는 부정적 효과는 |일시 화력 저하|, |록온|, |불길한 징조|, |허약|, |취약|, |중독|, |빙결| 중에서 무작위로 선택됩니다.",
+        "zh-Hans": "负面效果从|暂失火力|、|锁定|、|诅咒占卜|、|虚弱|、|易伤|、|中毒|、|寒冷|中随机选择。"
+      },
+      "authorText": {
+        "ja": "臨時火力ダウン|e:1|\nロックオン|e:1|\n祟り|e:1|\n脱力|e:1|\n弱体|e:1|\n毒|e:1|\n冷気から選ばれる。\nデバフ効果は重複して選ばれず、それぞれの敵に対して個別に抽選される。",
+        "ko": "부여되는 디버프는 무작위로 선택되며: |일시 화력 저하|, |록온|, |불길한 징조|, |허약|, |취약|, |중독|, |빙결| 중에서 고릅니다.",
+        "zh-Hans": "负面效果从暂失火力、锁定、诅咒占卜、虚弱、易伤、中毒、寒冷中随机。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoStealExile",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value1} card from the hand, draw pile, and discard pile, then return up to {Value1} card from |Exile| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中选择至多 {Value1} 张牌|放逐|，然后从|放逐区|中将至多 {Value1} 张牌移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "从手牌、抽牌堆和弃牌堆中选择至多 {Value1} 张牌|放逐|，然后从放逐区中将至多 {Value1} 张牌移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoLostTreasure",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} life, gain a random non-|Shining| |Exhibit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}失い、|光耀|以外のランダムな|展示品|を得る。",
+        "ko": "체력을 {Value1} 잃고, |환상| 등급이 아닌 무작위 |전시품|을 얻습니다.",
+        "zh-Hans": "失去 {Value1} 点生命，获得一个非|光耀|的随机|展品|。"
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}失い、光耀展示品以外のランダムな展示品を得る。",
+        "ko": "체력을 {Value1} 잃고, 무작위 비-|환상| |전시품|을 얻습니다.",
+        "zh-Hans": "失去 {Value1} 点生命，获得一个随机非光耀的展品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCreator",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add an |Occult| or a |Splash| to the hand.\n|Debut|: {SelfName} costs {Mana} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|怪奇|か|水沫|を1枚選んで手札に加える。\n|初見|：{SelfName}のコストを戦闘終了まで{Mana}にする。",
+        "ko": "|괴이|와 |물결| 중 1장을 골라 손으로 가져옵니다.\n|선보임|: 이번 전투 동안 {SelfName}의 코스트가 {Mana}가 됩니다.",
+        "zh-Hans": "从|灵异|和|水花|中选择一张加入手中。\n|初见|：{SelfName}的费用变为{Mana}，直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "|チョイス|：|怪奇|もしくは|水沫|を1枚手札に加える。\n|初見|:{SelfName}のコストを戦闘終了まで{Mana}にする。",
+        "ko": "손에 |괴이| 또는 |물결|을 추가합니다.\n|선보임|: {SelfName}의 비용이 이번 전투 동안 {Mana}가 됩니다.",
+        "zh-Hans": "从|灵异|和|水花|中选择一张加入手中。\n|初见|:{SelfName}的费用为 {Mana}，直到战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFrogDisguise",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Exile| a card from the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n손에서 카드 1장을 골라 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n손에서 카드 1장을 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFrogSortie",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard up to {Value1} cards.\nDeal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を最大{Value1}枚まで捨てる。\n{Damage}ダメージを与える。",
+        "zh-Hans": "选择至多 {Value1} 张手牌丢弃。\n造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n手札を最大{Value1}枚まで捨てる。",
+        "zh-Hans": "造成 {Damage} 点伤害。\n选择至多 {Value1} 张手牌丢弃。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMod",
+        "Move",
+        1
+      ],
+      "sourceLocale": "en",
+      "source": "Attack b",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃b",
+        "ko": "공격 b"
+      },
+      "authorText": {
+        "ja": "Attack b",
+        "ko": "Attack b"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFrogSortie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard {Value1} card.\nDeal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を{Value1}枚捨てる。\n{Damage}ダメージを与える。",
+        "ko": "손에서 카드 {Value1}장을 골라 버립니다.\n피해를 {Damage} 줍니다.",
+        "zh-Hans": "选择 {Value1} 张手牌丢弃。\n造成 {Damage} 点伤害。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n手札を{Value1}枚捨てる。",
+        "ko": "카드 {Value1}장을 버립니다.\n피해를 {Damage} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n选择 {Value1} 张手牌丢弃。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoReinforcement",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|, then double {PlayerName}'s |Block|.\nConvert all |Block| into |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得て、{PlayerName}の|ブロック|を2倍にする。\n全ての|ブロック|を|バリア|に変換する。",
+        "zh-Hans": "获得 {Block} 点|格挡|，然后使{PlayerName}的|格挡|翻倍。\n将所有|格挡|转化为|护盾|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}のブロックを2倍にする。\n{PlayerName}の|ブロック|を0まで減らし、減らした分を|バリア|に加える。",
+        "zh-Hans": "获得 {Block} 点格挡，使格挡翻倍。\n所有|格挡|转化成|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoTabooBlessing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card in the hand. It gains |Ethereal|. This combat, whenever that card is played, it is played twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを1枚選ぶ。そのカードは|虚無|を得る。この戦闘中、そのカードをプレイするたび、2回プレイされる。",
+        "zh-Hans": "选择一张手牌，它获得|虚无|。本场战斗中，每当打出该牌时，它会被打出两次。"
+      },
+      "authorText": {
+        "ja": "手札からカードを1枚選ぶ。選んだカードはこの戦闘中、|虚無|を得て、プレイした時の効果が2回適用される。",
+        "zh-Hans": "选择一张手牌，使它在本场战斗中，每次都会打出两次，并且获得|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGodPrank",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Swap the |Exile| area and the discard pile.\nGain |Weak| equal to the number of cards in the discard pile.\n|Intervention|: Remove {PlayerName}'s |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄場|と捨て札を入れ替える。\n捨て札の枚数に等しい|脱力|を得る。\n|ご利益|：{PlayerName}の|脱力|を解除する。",
+        "ko": "|소멸된 카드 더미|와 버린 카드 더미를 맞바꿉니다.\n버린 카드 더미에 있는 카드 수만큼 |허약|을 얻습니다.\n|간섭|: {PlayerName}의 |허약|을 제거합니다.",
+        "zh-Hans": "交换|放逐区|和弃牌堆。\n获得等同于弃牌堆牌数回合的|虚弱|。\n|干涉|：移除{PlayerName}的|虚弱|。"
+      },
+      "authorText": {
+        "ja": "|廃棄場|と捨て札にあるカードを入れ替える。\nその後、捨て札のカード枚数に等しい数値の|脱力|を受ける。\n|ご利益|:{PlayerName}の|脱力|を解除する。",
+        "ko": "|소멸| 구역과 버린 카드 더미를 맞바꿉니다.\n버린 카드 더미에 있는 카드 수만큼 |허약|을 얻습니다.\n|간섭|: {PlayerName}의 |허약|을 제거합니다.",
+        "zh-Hans": "调换放逐区和弃牌区。\n获得弃牌区牌数回合的|虚弱|。\n|干涉|:移除自身|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoTortoiseCreate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Spend {Value1} of this enemy's |Omen| to convert 1 of {PlayerName}'s |Fate Shift| into |Tortoiseshell Hell|.\nRepeat until this enemy has less than {Value1} |Omen| or {PlayerName} has no |Fate Shift|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対象の|祟り|を{Value1}消費し、{PlayerName}の|供物|1を|亀甲地獄|に変換する。\n対象の|祟り|が{Value1}未満になるか、{PlayerName}の|供物|がなくなるまで繰り返す。",
+        "zh-Hans": "消耗目标 {Value1} 层|诅咒占卜|，将{PlayerName}的1层|命运操控|转化为|龟甲地狱|。\n重复此效果，直到目标的|诅咒占卜|少于 {Value1} 层或{PlayerName}没有|命运操控|。"
+      },
+      "authorText": {
+        "ja": "対象が|祟り|{Value1}以上を持っていて{PlayerName}が|供物|を得ている場合、{PlayerName}は|供物||e:1|を失い、|亀甲地獄||e:1|を得て、対象の|祟り|{Value1}を取り除く。この効果は条件を満たさなくなるまで繰り返す。",
+        "zh-Hans": "将主角的|命运操控|转化为|龟甲地狱|，每转化一层目标失去 {Value1} 层|诅咒占卜|，直到一方剩余层数不足以转化为止。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoHarmlessTreatmentSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Misfortune| and Status cards lose |Unplayable|, gain |Exile|, and cost 0.\nWhenever a |Misfortune| or Status card is played, gain {Level} random Mana.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|厄災|と状態異常カードは|禁止|を失い、|廃棄|を得て、コストが0になる。\n|厄災|または状態異常カードが使用される度、ランダムなマナ{Level}点を得る。",
+        "zh-Hans": "|厄运|和状态牌失去|禁止|，获得|放逐|，费用变为0。\n每打出一张|厄运|或状态牌时，获得 {Level} 点随机的法力。"
+      },
+      "authorText": {
+        "ja": "厄災と状態異常が持つ|禁止|を|廃棄|に置き換え、それらのカードのコストを0にする。\nそれらのカードをプレイした後、{Value1}個のランダムなマナを得る。",
+        "zh-Hans": "所有状态卡和厄运卡获得|放逐|，移除|禁止|，并且费用调整为0。\n打出这些牌后，获得 {Level} 点随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCycleFate",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards. \nIf you draw a card with |Intervention| this way, upgrade all cards in hand until the end of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこの効果で|ご利益|を持つカードを引いた場合、手札のカードを全て戦闘終了までアップグレードする。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이 효과로 |간섭|이 있는 카드를 뽑았다면, 전투 종료 시까지 손의 모든 카드를 강화합니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n如果以此法抽到了具有|干涉|的牌，升级所有手牌直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのカードの効果で|ご利益|カードを引いた場合、手札のカード全てをこの戦闘中|アップグレード|する。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이 과정에서 |간섭| 카드를 뽑으면, 이번 전투 동안 손에 있는 모든 카드를 강화합니다.",
+        "zh-Hans": "抽 {Value1} 张牌，如果存在|干涉|的牌，升级所有手牌直到本场战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoReliefStress",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to all enemies.\nFor each enemy, you may |Exile| a card from the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n敵1体につき、手札を1枚|廃棄|してもよい。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每有一个敌人，可以选择一张手牌|放逐|。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。手札を最大(敵の数)枚|廃棄|する。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害，|放逐|至多目标数的手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUncontrollableAdmiration",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Value1} |Divine Favor|.\nWhenever a card is |Exiled|, increase this value by 1 this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|神恩|{Value1}を得る。\nこの戦闘中、カードが|廃棄|されるたび、この数値を1増やす。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Value1} 点|神恩|。\n本场战斗中，每当一张牌被|放逐|时，此数值提高1。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、|神恩|{Value1}を得る。\nカードが|廃棄|されるたび、この効果でターン開始時に得る|神恩|の値を1増やす。",
+        "zh-Hans": "{PlayerName}的回合开始时，获得 {Value1} 点|神恩|。\n每当|放逐|一牌，本场战斗中此牌回合开始时额外获得1点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoTargetLock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Apply |Omen| equal to the amount of unblocked damage dealt this way.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。ブロックされなかったダメージに等しい|祟り|を与える。",
+        "zh-Hans": "造成 {Damage} 点伤害。施加等同于未被格挡伤害数值的|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与え、与えたダメージに等しい|祟り|を与える。",
+        "zh-Hans": "造成 {Damage} 点伤害，施加等同造成的伤害层数的|诅咒占卜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoInterveneSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Activated if this card was played by the effect of |Fate Shift|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードが|供物|の効果で使用された場合に発動する。",
+        "zh-Hans": "此牌因|命运操控|的效果被打出时发动。"
+      },
+      "authorText": {
+        "ja": "このカードが捨てられて|供物|の効果が適用される場合、|ご利益|効果を追加で発動する。",
+        "zh-Hans": "|命运操控|效果额外触发本卡|干涉|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUnderControlBlockSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, if {PlayerName} has |Fate Shift|, gain {Level} |Block|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{PlayerName}が|供物|を持っている場合、|ブロック|{Level}を得る。",
+        "zh-Hans": "{PlayerName}的回合开始时，如果{PlayerName}拥有|命运操控|，获得 {Level} 点|格挡|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{PlayerName}が|供物|を得ている場合、{Level}|ブロック|を得る。",
+        "zh-Hans": "回合结束时，如果{PlayerName}存在|命运操控|，则获得 {Level} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCurseDivinationSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The character loses life whenever {PlayerName} discards a card outside of the discard step. Lose 1 |Omen| at the start of the turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がターン終了時以外でカードを捨てる度、このキャラクターはライフを失う。ターン開始時、|祟り|を1失う。",
+        "ko": "{PlayerName}가 턴 종료 이외에 카드를 버릴 때마다 이 캐릭터는 체력을 잃습니다. 턴 시작 시 |불길한 징조| 1을 잃습니다.",
+        "zh-Hans": "{PlayerName}在回合结束以外弃牌时，该角色失去生命。回合开始时，失去1层|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}がカードを 1 枚捨てるたび、ライフを失う。\n{OwnerName}のターン開始時、|祟り|の値を 1 減らす。",
+        "ko": "{PlayerName}가 턴 종료 이외에 카드를 버릴 때마다 체력을 잃습니다. 턴 시작 시 |불길한 징조| 1을 잃습니다.",
+        "zh-Hans": "{PlayerName}弃牌时，失去对应层数的生命。每回合减少一层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoTargetLock",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. Apply |Omen| equal to the amount of unblocked damage dealt this way.\nGain 1 random mana.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。ブロックされなかったダメージに等しい|祟り|を与える。\nランダムなマナを1点得る。",
+        "zh-Hans": "造成 {Damage} 点伤害。施加等同于未被格挡伤害数值的|诅咒占卜|。\n获得1点随机法力。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与え、与えたダメージに等しい|祟り|を与える。\nランダムなマナを1点得る。",
+        "zh-Hans": "造成 {Damage} 点伤害，施加等同造成的伤害层数的|诅咒占卜|。\n获得一点随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCorruptTerritoryDrawSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, draw {Level} cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードが使用される度、カードを{Level}枚引く。",
+        "zh-Hans": "每打出一张攻击牌时，抽 {Level} 张牌。"
+      },
+      "authorText": {
+        "ja": "攻撃カードがプレイされるたび、|呪われた地|の値が|e:0|の場合、|豊かな地|の効果で引くカード枚数を|e:1|増加させる。その後、カードを{Level}枚引く。",
+        "zh-Hans": "每打出一张攻击牌时，抽取 {Level} 的张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEternalBarrierSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce incoming damage by {Level}. Does not stack.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "受けるダメージを{Level}減らす。この効果は重複しない。",
+        "zh-Hans": "受到的伤害降低 {Level} 点。无法叠加。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が受ける攻撃ダメージを{Level}減少させる。\nこの効果は重複せず、複数回得られた場合、最も高い値が適用される。",
+        "zh-Hans": "{PlayerName}受到的攻击伤害降低 {Level} 点，不可叠加。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoControl",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard a card.\nGain {Value1} |Fate Shift|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 한 장을 골라 버립니다.\n|운명 전환|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드를 1장 버립니다.\n|운명 전환|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCorruptTerritory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, discard {Value1} random cards, then decrease this value by 1. If this value is negative, draw cards instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードがプレイされるたび、手札をランダムに{Value1}枚捨て、その後この数値を1減らす。この数値が負の場合、代わりにその分カードを引く。",
+        "zh-Hans": "每当打出一张攻击牌时，随机丢弃 {Value1} 张手牌，然后此数值减少1。若此数值为负，改为抽牌。"
+      },
+      "authorText": {
+        "ja": "攻撃カードがプレイされるたび、手札をランダムに{Value1}枚捨て、この効果で捨てる手札枚数を1減少させる。その後、この枚数が0未満の場合、その枚数分のカードを引く。",
+        "zh-Hans": "每打出一张攻击牌时，随机丢弃 {Value1} 张手牌。每次触发数值-1。为负时改为抽牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoIllegalImmigration",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Transform {Value1} card from the library into {Value1} other random card.\nAfter {SelfName} is played, it is removed from combat and the library.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "デッキのカード{Value1}枚を、ランダムな別のカード{Value1}枚に変化させる。\n{SelfName}はプレイ後、戦闘とデッキから取り除かれる。",
+        "zh-Hans": "将牌库中的 {Value1} 张牌转化为 {Value1} 张其他随机牌。\n打出{SelfName}后，将其从本场战斗和牌库中移除。"
+      },
+      "authorText": {
+        "ja": "デッキの中からカードを{Value1}枚選び、それらを永久にランダムな{Value1}枚の他のカードに変更する。\n{SelfName}は使用後に戦闘から取り除かれ、デッキから削除される。",
+        "zh-Hans": "从牌库选择 {Value1} 张牌，永久随机变成另外 {Value1} 张牌。打出后移除战斗和牌库。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMod",
+        "Move",
+        0
+      ],
+      "sourceLocale": "en",
+      "source": "Attack a",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃a",
+        "ko": "공격 a"
+      },
+      "authorText": {
+        "ja": "Attack a",
+        "ko": "Attack a"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoSublimationCeremony",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nA random card in the hand |temporarily costs| {Value2} random mana less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n手札のランダムなカード1枚の|臨時コスト|をランダムに{Value2}減らす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손의 무작위 카드 1장의 코스트가 |일시적으로| 무작위 마나 {Value2}개만큼 감소합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n随机一张手牌的费用|暂时降低| {Value2} 点随机的法力。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n手札のランダムなカード{Value1}枚の|臨時コスト|をランダムに{Value2}つ減らす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손의 무작위 카드 1장의 비용을 일시적으로 무작위 마나 {Value2}개 만큼 줄입니다.",
+        "zh-Hans": "获得 {Block} 点格挡。\n随机|暂时降低| {Value1} 张手牌的随机费用 {Value2} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. |Accurate|.\nGain {Value1} |Fate Shift|.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。|精准|。\n获得 {Value1} 层|命运操控|。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 伤害，获得 {Value1} 层命运操控.|精准|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoShortRest",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, gain life and <sprite=\"Point\" name=\"Gold\"> equal to {Value1} times the current turn count.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "전투 종료 시, 현재 턴 수 × {Value1}만큼 체력을 회복하고 <sprite=\"Point\" name=\"Gold\">를 얻습니다."
+      },
+      "authorText": {
+        "ko": "전투 종료 시, 현재 턴 수 × {Value1}만큼 체력과 <sprite=\"Point\" name=\"Gold\">를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoSoundWave",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value1} times.\n|Intervention|: Deal damage an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを{Value1}回与える。\n|ご利益|：追加でもう1回ダメージを与える。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。\n|干涉|：额外造成一次伤害。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを{Value1}回与える。\n|ご利益|:敵全体に{Damage}ダメージを与える。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害 {Value1} 次。\n|干涉|:额外造成1次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFateTraction",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card from the discard pile and shuffle it into the draw pile.\n|Debut|: Gain {Value1} |Fate Shift|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札からカードを1枚選び、山札に加えてシャッフルする。\n|初見|：|供物|{Value1}を得る。",
+        "zh-Hans": "从弃牌堆中选择一张牌，将它洗入抽牌堆。\n|初见|：获得 {Value1} 层|命运操控|。"
+      },
+      "authorText": {
+        "ja": "捨て札からカードを1枚選んで山札に加える。\n|初見|:|供物|{Value1}を得る。",
+        "zh-Hans": "从弃牌堆中选择一张牌，将它洗入抽牌堆。\n|初见|:获得 {Value1} 层命运操控"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEndlessMagicBottleSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would gain |Fate Shift|, she gains {Level} more.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|供物|を得る度、追加で{Level}得る。",
+        "zh-Hans": "每当{PlayerName}获得|命运操控|时，额外获得 {Level} 层。"
+      },
+      "authorText": {
+        "ja": "|供物|を得るたび、追加で|供物|{Level}を得る。",
+        "zh-Hans": "每次获得|命运操控|层数时，额外获得 {Level} 层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoClearFilthy",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "If the card's total cost has unspecified mana, gain a random mana for each.\n(Only applies to upgraded version)",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드의 총 코스트에 색이 지정되지 않은 마나가 있다면, 그 수만큼 무작위 마나를 얻습니다.\n(강화된 버전에만 적용)",
+        "zh-Hans": "若该牌的费用中有未指定颜色的法力，每有一点便获得一点随机法力。\n（仅升级后生效）"
+      },
+      "authorText": {
+        "ko": "카드의 총 비용에 특정되지 않은 마나가 있다면, 그만큼 무작위 마나를 얻습니다.\n(강화된 버전에만 적용)",
+        "zh-Hans": "卡牌费用数字部分以随机法力代替。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFateControlSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level} cards discarded outside of the discard step are immediately played.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にターン終了時以外で捨てられる{Level}枚のカードを、即座に使用する。",
+        "zh-Hans": "接下来 {Level} 张在回合结束以外被丢弃的牌会被立即打出。"
+      },
+      "authorText": {
+        "ja": "次に{Level}枚のカードを効果で捨てた場合、そのカードを使用する。(敵を対象にする効果はランダムに選ばれる。)",
+        "zh-Hans": "下 {Level} 张主动丢弃的牌，视为打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoTravelFrogSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, apply {Level} |Lock On| to each enemy.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合开始时，对所有敌人施加 {Level} 层|锁定|。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，所有人敌人获得 {Level} 层锁定"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoPulledFateSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, if {PlayerName} has less than {Level} |Fate Shift|, increase |Fate Shift| to {Level}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|供物|が{Level}未満の場合、|供物|を{Level}まで増やす。",
+        "ko": "{PlayerName}의 턴 시작 시, |운명 전환|이 {Level} 미만이라면 |운명 전환|을 {Level}로 올립니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，如果|命运操控|少于 {Level} 层，将|命运操控|提高至 {Level} 层。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、得ている|供物|が{Level}より少ない場合不足分の|供物|を得る。",
+        "ko": "{PlayerName}의 턴 시작 시, |운명 전환|이 {Level} 미만이라면 {Level}로 올립니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，将|命运操控|补充至 {Level} 层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBestowMagic",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card in the hand. Increase all |e:blue| numerical values in its text by {Value1}% this combat, rounded down.\nThen, it gains |Exile|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを1枚選ぶ。この戦闘中、その説明文の|e:青い|数値を全て{Value1}%増加させる（端数切り捨て）。\nその後、そのカードは|廃棄|を得る。",
+        "zh-Hans": "选择一张手牌。本场战斗中，使其说明中所有|e:蓝色|数值提高 {Value1}%，向下取整。\n然后，它获得|放逐|。"
+      },
+      "authorText": {
+        "ja": "手札のカードを1枚選ぶ。その説明にある数値の青い値を{Value1}%(小数点切り捨て)増加させ、|廃棄|を与える。",
+        "zh-Hans": "选择一张手牌，使它说明中的蓝色数字数值提升 {Value1}%，向下取整，并获得|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCoalesceBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard {Value1} card.\nGain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 {Value1}장을 골라 버립니다.\n|방어|를 {Block} 얻습니다.",
+        "zh-Hans": "选择 {Value1} 张手牌丢弃。\n获得 {Block} 点|格挡|。"
+      },
+      "authorText": {
+        "ko": "카드 {Value1}장을 버립니다.\n|방어|를 {Block} 얻습니다.",
+        "zh-Hans": "选择 {Value1} 张手牌丢弃，获得 {Block} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMiniKeepsake",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Applied debuffs are randomly chosen from: |Temporary Firepower Down|, |Lock On|, |Omen|, |Weak|, |Vulnerable|, |Poison|, and |Cold|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "与えるデバフは|臨時火力ダウン|、|ロックオン|、|祟り|、|脱力|、|弱体|、|毒|、|冷気|からランダムに選ばれる。",
+        "ko": "부여되는 부정적 효과는 |일시 화력 저하|, |록온|, |불길한 징조|, |허약|, |취약|, |중독|, |빙결| 중에서 무작위로 선택됩니다.",
+        "zh-Hans": "负面效果从|暂失火力|、|锁定|、|诅咒占卜|、|虚弱|、|易伤|、|中毒|、|寒冷|中随机选择。"
+      },
+      "authorText": {
+        "ja": "臨時火力ダウン|e:1|\nロックオン|e:1|\n祟り|e:1|\n脱力|e:1|\n弱体|e:1|\n毒|e:1|\n冷気から選ばれる。\nデバフ効果はそれぞれの敵に対して個別に抽選される。",
+        "ko": "부여되는 디버프는 무작위로 선택되며: |일시 화력 저하|, |록온|, |불길한 징조|, |허약|, |취약|, |중독|, |빙결| 중에서 고릅니다.",
+        "zh-Hans": "负面效果从暂失火力、锁定、诅咒占卜、虚弱、易伤、中毒、寒冷中随机。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "PlayerUnit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "PlayerUnitEn.yaml",
+        "PlayerUnitJa.yaml",
+        "PlayerUnitKo.yaml",
+        "PlayerUnitZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMod",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Epitome of Native Gods",
+      "sourceResource": "PlayerUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "土著神的顶点"
+      },
+      "authorText": {
+        "zh-Hans": "八百万神明的领导者"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoPrayer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Divine Favor|.\nDraw {Value2} card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Value1} 点|神恩|。\n抽 {Value2} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Value1} 点|神恩|，抽 {Value2} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEndlessMagicBottle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} would gain |Fate Shift|, she gains {Value1} more.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}が|供物|を得る時、追加で{Value1}得る。",
+        "zh-Hans": "每当{PlayerName}获得|命运操控|时，额外获得 {Value1} 层。"
+      },
+      "authorText": {
+        "ja": "|供物|を得るたび、追加で|供物|{Value1}を得る。",
+        "zh-Hans": "每次获得|命运操控|层数时，额外获得 {Value1} 层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMagicPocketWatch",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, gain mana equal to {PlayerName}'s current mana.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次の{PlayerName}のターン開始時、現在の{PlayerName}のマナと同じ量のマナを得る。",
+        "zh-Hans": "{PlayerName}的下回合开始时，获得等同于{PlayerName}当前法力的法力。"
+      },
+      "authorText": {
+        "ja": "現在のマナを記録する。\n次の{PlayerName}のターン開始時に、その量の追加マナを得る。",
+        "zh-Hans": "记录现在的法力值，下回合开始时额外获得这些的法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoClearFilthy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand, draw cards equal to its total cost.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 1장을 골라 |소멸|시키고, 그 카드의 총 코스트만큼 카드를 뽑습니다.",
+        "zh-Hans": "选择一张手牌|放逐|，抽等同于其费用总数的牌。"
+      },
+      "authorText": {
+        "ko": "손에서 카드 1장을 |소멸|시키고, 그 카드의 총 비용만큼 카드를 뽑습니다.",
+        "zh-Hans": "选择一张手牌|放逐|，抽取它费用总数张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGatheringFriends",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add a random |Teammate| card to the hand.\nIt enters the hand summoned with {Value1} |Unity|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、ランダムな|パートナー|カードを1枚手札に加える。\nそのカードは召喚済みかつ|支援度|{Value1}の状態で手札に加わる。",
+        "zh-Hans": "{PlayerName}的回合开始时，将一张随机的|同伴|牌加入手中。\n它处于已召唤状态，|支援度|为 {Value1} 。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、ランダムな召喚済みパートナーカードを1枚|支援度|{Value1}の状態で手札に加える。",
+        "zh-Hans": "{PlayerName}的回合开始时，将一张随机的同伴加入手中，它们处于已召唤状态，|支援度|设置为 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoEternalBarrier",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Reduce incoming attack damage by the current turn count.\nThe minimum damage reduction is {Value1}.\nThis effect does not stack.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "受ける攻撃ダメージを現在のターン数分減少させる。\n最小減少量は{Value1}。\nこの効果は重複しない。",
+        "zh-Hans": "受到的攻击伤害降低当前回合数点。\n最少降低 {Value1} 点。\n此效果不可叠加。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、{PlayerName}が受ける攻撃ダメージをこのカードをプレイした時点の経過ターン数分だけ減少させる。この効果は重複しない。\n最小減少量は{Value1}。",
+        "zh-Hans": "{PlayerName}受到的攻击伤害降低当前回合数点，不可叠加。\n最少降低 {Value1} 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoAttackDefense",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Block} |Block|.\nDraw {Value1} card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Block} 点|格挡|。\n抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害，获得 {Block} 点格挡。\n抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoNextDrawSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of next turn, draw {Level} additional cards.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次のターン開始時、カードを追加で{Level}枚引く。",
+        "zh-Hans": "下回合开始时，额外抽 {Level} 张牌。"
+      },
+      "authorText": {
+        "ja": "次の{PlayerName}のターン開始時、カードを{Level}枚追加で引く。",
+        "zh-Hans": "下回合开始时，额外抽 {Level} 张牌"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUnderControlShieldSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, if {PlayerName} has |Fate Shift|, gain {Level} |Barrier|.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{PlayerName}が|供物|を持っている場合、|バリア|{Level}を得る。",
+        "zh-Hans": "{PlayerName}的回合开始时，如果{PlayerName}拥有|命运操控|，获得 {Level} 点|护盾|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、{PlayerName}が|供物|を得ている場合、{Level}|バリア|を得る。",
+        "zh-Hans": "回合结束时，如果 PlayerName}存在|命运操控|，则获得 {Level} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMod",
+        "Move",
+        2
+      ],
+      "sourceLocale": "en",
+      "source": "Attack c",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃c",
+        "ko": "공격 c"
+      },
+      "authorText": {
+        "ja": "Attack c",
+        "ko": "Attack c"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoQualitySleep",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s |Natural Turn|, take an extra turn.\n|Block| is not lost at the start of that extra turn, and no cards can be played.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の|通常ターン|終了時、追加ターンを得る。\nその追加ターンの開始時に|ブロック|を失わず、そのターン中はカードをプレイできない。",
+        "zh-Hans": "{PlayerName}的|自然回合|结束时，进行一个额外回合。\n该额外回合开始时不会失去|格挡|，且该回合无法打出任何牌。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|通常ターン|を終了する度、追加ターンを開始する。\nこの効果で得た追加ターンでは|ブロック|を失わず、カードを使用できない。",
+        "zh-Hans": "{PlayerName}的自然回合结束时，进行一个额外的回合。\n这一回合开始时不会失去|格挡|和|闪避|，但是这个回合无法打出任何牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakowishSeed",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "These |e:alternate cards| ignore total mana, mana color and character restrictions.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|e:候補となるカード|はマナ総量、色、キャラの制限を無視する。",
+        "ko": "|e:대상 카드군|은 마나, 색상 및 소유자 제한에서 자유롭습니다.",
+        "zh-Hans": "|e:备选牌|无视法力、颜色和所有者限制。"
+      },
+      "authorText": {
+        "ja": "|e:選ばれるカード|は色やキャラの制限を無視して選ばれる。",
+        "ko": "이 |e:대체 카드|는 총 마나, 마나 색상, 캐릭터 제한을 무시합니다.",
+        "zh-Hans": "|e:備選牌|無視法力、顏色和所有者限制。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBet",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} loses life, lose that much <sprite=\"Point\" name=\"Gold\">. Whenever {PlayerName} gains life, gain {Value1} times as much <sprite=\"Point\" name=\"Gold\">.\nAt the end of combat, if {PlayerName} hasn't lost life since {SelfName} was played, gain {Value2} life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がライフを失うたび、失った数値分の<sprite=\"Point\" name=\"Gold\">を失う。{PlayerName}がライフを回復するたび、回復した数値の{Value1}倍の<sprite=\"Point\" name=\"Gold\">を得る。\n戦闘終了時、{SelfName}をプレイしてから{PlayerName}がライフを失っていない場合、ライフを{Value2}回復する。",
+        "ko": "{PlayerName}가 체력을 잃을 때마다 그만큼 <sprite=\"Point\" name=\"Gold\">를 잃습니다. {PlayerName}가 체력을 회복할 때마다 회복량의 {Value1}배만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n전투 종료 시, {SelfName} 사용 이후 {PlayerName}가 체력을 잃지 않았다면 체력을 {Value2} 회복합니다.",
+        "zh-Hans": "每当{PlayerName}失去生命时，失去等量的<sprite=\"Point\" name=\"Gold\">。每当{PlayerName}恢复生命时，获得 {Value1} 倍的<sprite=\"Point\" name=\"Gold\">。\n战斗结束时，如果打出{SelfName}后{PlayerName}未失去过生命，恢复 {Value2} 点生命。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}がライフを失うたび、失った数値分の<sprite=\"Point\" name=\"Gold\">を失う。\n{PlayerName}がライフを回復するたび、回復した数値分の{Value1}倍の<sprite=\"Point\" name=\"Gold\">を得る。\nこのカードがプレイされてから戦闘終了まで{PlayerName}のライフが失われなかった場合、戦闘終了時にライフを{Value2}回復する。",
+        "ko": "{PlayerName}가 체력을 잃을 때마다 그만큼 <sprite=\"Point\" name=\"Gold\">를 잃습니다. {PlayerName}가 체력을 얻을 때마다 {Value1}배만큼 <sprite=\"Point\" name=\"Gold\">를 얻습니다.\n전투 종료 시, {SelfName}이 사용된 뒤 {PlayerName}가 체력을 잃지 않았다면 체력 {Value2}를 얻습니다.",
+        "zh-Hans": "每次失去生命时，失去同样<sprite=\"Point\" name=\"Gold\">。\n恢复生命时，获得 {Value1} 倍的<sprite=\"Point\" name=\"Gold\">。\n{SelfName}打出后直到战斗结束未失去过生命，恢复 {Value2} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoWhispering",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nWhenever an enemy's |Omen| stack changes, return {SelfName} from the discard pile to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n敵の|祟り|の数値が変化するたび、捨て札にある{SelfName}を手札に戻す。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每当敌人的|诅咒占卜|层数变化时，将弃牌堆中的{SelfName}移回手中。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n敵の|祟り|が減少するたび、捨て札からこのカードを手札に戻す。",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n每当敌人|诅咒占卜|的层数变动时，从弃牌堆回到手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCurseDivinationSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Level} life whenever {PlayerName} discards a card outside of the discard step. Lose 1 |Omen| at the start of the turn.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}がターン終了時以外でカードを捨てる度、ライフを{Level}失う。ターン開始時、|祟り|を1失う。",
+        "zh-Hans": "{PlayerName}在回合结束以外弃牌时，失去 {Level} 点生命。回合开始时，失去1层|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}がカードを 1 枚捨てるたび、{Level}点のライフを失う。\n{OwnerName}のターン開始時、|祟り|の値を 1 減らす。",
+        "zh-Hans": "{PlayerName}弃牌时，失去 {Level} 的生命。每回合减少一层。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoClearFilthy",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand, draw cards equal to its total cost.\n|Intervention|: Gain its total cost as mana.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を1枚|廃棄|し、そのマナ総量と同じ枚数のカードを引く。\n|ご利益|：そのカードのマナ総量に等しいマナを得る。",
+        "ko": "손에서 카드 1장을 골라 |소멸|시키고, 그 카드의 총 코스트만큼 카드를 뽑습니다.\n|간섭|: 그 카드의 총 코스트만큼 마나를 얻습니다.",
+        "zh-Hans": "选择一张手牌|放逐|，抽等同于其费用总数的牌。\n|干涉|：获得等同于其费用的法力。"
+      },
+      "authorText": {
+        "ja": "手札を1枚|廃棄|し、そのマナ総量と同じ枚数のカードを引く。\n|ご利益|:|廃棄|したカードのマナ総量に等しい数のランダムなマナを得る。",
+        "ko": "손에서 카드 1장을 |소멸|시키고, 그 카드의 총 비용만큼 카드를 뽑습니다.\n|간섭|: 그 카드의 총 비용만큼 마나를 얻습니다.",
+        "zh-Hans": "选择一张手牌|放逐|，抽取它费用总数的牌。\n|干涉|:获得所|放逐|的牌费用的法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "FakeKongbaiKapai",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards of all colors can be seen in card rewards and Takane's shop.\nWhen acquired, gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "全ての色のカードがカード報酬とショップに出現するようになる。\n取得時、<sprite=\"Point\" name=\"Gold\">{Value1}を得る。",
+        "ko": "모든 색의 카드가 카드 보상과 상점에 등장할 수 있습니다.\n획득 시 <sprite=\"Point\" name=\"Gold\">를 {Value1} 얻습니다.",
+        "zh-Hans": "奖励和商店售卖的卡牌从所有颜色中随机。\n获取时，获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">。"
+      },
+      "authorText": {
+        "ja": "全ての色のカードがカードプールに追加される。\n取得時、{PlayerName}が<sprite=\"Point\" name=\"Gold\">{Value1}を得る。",
+        "ko": "모든 색의 카드가 카드 보상과 타카네의 상점에 등장할 수 있습니다. 획득시 <sprite=\"Point\" name=\"Gold\">를 {Value1} 얻습니다.",
+        "zh-Hans": "奖励和售卖的卡牌从所有颜色中随机。\n获取时，获得 {Value1} 点<sprite=\"Point\" name=\"Gold\">"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFantasyBarrier",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Apply {Value1} |Omen| to a random enemy, then increase {SelfName}'s |Omen| by {Value2} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ターン終了時|：ランダムな敵1体に|祟り|{Value1}を与え、この戦闘中{SelfName}の|祟り|を{Value2}増やす。",
+        "zh-Hans": "|回合结束时|：对随机敌人施加 {Value1} 层|诅咒占卜|，然后本场战斗中{SelfName}的|诅咒占卜|提高 {Value2} 层。"
+      },
+      "authorText": {
+        "ja": "|ターン終了時|:敵全体に|祟り|{Value1}を与え、この戦闘中このカードによって与える|祟り|の数値を{Value2}増やす。",
+        "zh-Hans": "|回合结束时|:对随机敌人添加 {Value1} 层|诅咒占卜|。\n本场战斗中此牌添加的数值增加 {Value2}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFaithCollect",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, gain {Mana} and draw {Value1} cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的下回合开始时，获得{Mana}，并抽 {Value1} 张牌。"
+      },
+      "authorText": {
+        "zh-Hans": "下回合开始时，获得 {Mana} ，并且额外抽 {Value1} 张牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoShortRestLiftSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of combat, gain life equal to {Level} times the current turn count.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "战斗结束时，恢复等同于当前回合数 {Level} 倍的生命。"
+      },
+      "authorText": {
+        "zh-Hans": "战斗结束时，获得回合数 {Level} 倍的生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoWinGamble",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nCards drawn this way |temporarily cost| {Value2} random mana less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n引いたカードの|臨時コスト|をランダムに{Value2}減らす。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이렇게 뽑은 카드는 |일시적으로| 코스트가 무작위 마나 {Value2}개만큼 감소합니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n以此法抽到的牌费用|暂时降低| {Value2} 点随机的法力。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。引いたカードの|臨時コスト|をランダムに{Value2}つ減らす。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이 방식으로 뽑은 카드는 |일시적으로| 무작위 마나 {Value2}만큼 비용이 감소합니다.",
+        "zh-Hans": "抽 {Value1} 张牌，这些牌费用随机|暂时降低| {Value2} 点法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCorruptTerritorySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an attack card is played, discard {Level} random cards. Then, lose 1 level.\nWhen triggered at 0 levels, gain 1 |Evolved Territory| instead.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "攻撃カードが使用される度、ランダムなカードを{Level}枚捨てる。その後、この値が1減少する。\n値が0の時に発動した場合、代わりに|豊かな地|1を得る。",
+        "zh-Hans": "每打出一张攻击牌时，随机丢弃 {Level} 张牌，然后失去1层。\n在0层时触发，改为获得1层|腐化领地-进化|。"
+      },
+      "authorText": {
+        "ja": "攻撃カードがプレイされるたび、手札をランダムに{Level}枚捨て、|呪われた地|の効果で捨てる手札枚数を|e:1|減少させる。\n|呪われた地|の値が初めて|e:-1|になる場合、|豊かな地||e:1|を得る。",
+        "zh-Hans": "每打出一张攻击牌时，随机丢弃 {Level} 张牌。每次触发数值-1。\n为0时再次触发时，获得 1 层|腐化领地-进化|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoFateControlSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "The next few cards discarded outside of the discard step are immediately played.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "次にターン終了時以外で捨てられる数枚のカードを、即座に使用する。",
+        "zh-Hans": "接下来几张在回合结束以外被丢弃的牌会被立即打出。"
+      },
+      "authorText": {
+        "ja": "次にカードを効果で捨てた場合、そのカードを使用する。(敵を対象にする効果はランダムに選ばれる。)",
+        "zh-Hans": "下一张主动丢弃的牌，视为打出。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoDefensivePosture",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nThe next time {PlayerName} is attacked this turn, apply {Value1} |Omen| to the attacker.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\nこのターン、次に{PlayerName}が攻撃を受けた時、攻撃した敵に|祟り|{Value1}を与える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n이번 턴에 다음으로 {PlayerName}가 공격받을 때, 공격자에게 |불길한 징조|를 {Value1} 줍니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n本回合{PlayerName}下一次受到攻击时，对攻击者施加 {Value1} 层|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n次の{PlayerName}のターン開始時までに{PlayerName}を攻撃した敵に|祟り|{Value1}を与える。",
+        "ko": "|방어|를 {Block} 얻습니다.\n이번 턴 동안 {PlayerName}가 공격받을 때마다 공격자에게 |불길한 징조|를 {Value1} 줍니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|，下回合开始前，为每次攻击{PlayerName}的敌人添加 {Value1} 层|诅咒占卜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoDefensivePostureSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next time {PlayerName} is attacked this turn, apply {Level} |Omen| to the attacker.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このターン、次に{PlayerName}が攻撃された時、攻撃者に|祟り|{Level}を与える。",
+        "ko": "이번 턴에 다음으로 {PlayerName}가 공격받을 때, 공격자에게 |불길한 징조|를 {Level} 줍니다.",
+        "zh-Hans": "本回合内{PlayerName}下一次受到攻击时，对攻击者施加 {Level} 层|诅咒占卜|。"
+      },
+      "authorText": {
+        "ja": "次のターン開始までに{PlayerName}を攻撃した敵に対して、|祟り|{Level}を与える。",
+        "ko": "이번 턴 동안 {PlayerName}가 공격받을 때마다 공격자에게 |불길한 징조| {Level}을 줍니다.",
+        "zh-Hans": "下回合开始前，为每次攻击{PlayerName}的敌人添加 {Level} 层|诅咒占卜|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGrowthDiary",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|At the end of turn|: Increase {SelfName}'s damage this combat equal to {PlayerName}'s |Fate Shift|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|保留効果|：この戦闘中、{SelfName}のダメージを{PlayerName}の|供物|の数値分増やす。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|回合结束时|：本场战斗中{SelfName}的伤害提高等同于{PlayerName}|命运操控|层数的数值。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|保留効果|:この戦闘中、このカードのダメージを{PlayerName}が得ている|供物|の数値分増やす。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次，\n|回合结束时|:若在手中，本场战斗中此牌的伤害增加当前|命运操控|层数点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBorrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} random non-{PlayerName} cards to the hand.\nThey |temporarily cost| {Mana} and have |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}専用でないランダムなカードを{Value1}枚手札に加える。\nそれらは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "{PlayerName} 전용이 아닌 무작위 카드 {Value1}장을 손으로 가져옵니다.\n그 카드는 |일시적으로| {Mana}의 코스트를 갖고, |소멸|과 |휘발성|을 갖습니다.",
+        "zh-Hans": "将 {Value1} 张随机的非{PlayerName}牌加入手中。\n它们|暂塑|为{Mana}，具有|放逐|、|虚无|。"
+      },
+      "authorText": {
+        "ja": "{Value1}枚のランダムな{PlayerName}専用でないカードを手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "{PlayerName} 전용 카드 이외의 무작위 카드 {Value1}장을 손에 추가합니다.\n그 카드는 |일시적으로| {Mana} 비용을 가지며, |소멸|과 |휘발성|이 붙습니다.",
+        "zh-Hans": "将 {Value1} 张随机的非{PlayerName}牌加入手中，它们|暂塑|为 {Mana}， 具有|放逐|，|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoAmuletBlessing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Amulet| and {Value1} |Ward|.\n|Intervention|: Repeat this effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|加護|{Value1}と|庇護|{Value1}を得る。\n|ご利益|：この効果をもう一度発動する。",
+        "ko": "|부적|을 {Value1}, |비호|를 {Value1} 얻습니다.\n|간섭|: 이 효과를 한 번 더 발동합니다.",
+        "zh-Hans": "获得 {Value1} 层|护身符|和 {Value1} 层|庇护|。\n|干涉|：重复此效果。"
+      },
+      "authorText": {
+        "ja": "|加護|{Value1}を得る。\n|庇護|{Value1}を得る。\n|ご利益|:追加で|加護|{Value1}と|庇護|{Value1}を得る。",
+        "ko": "|부적| {Value1}, |비호| {Value1}을 얻습니다.\n|간섭|: 이 효과를 한 번 더 발동합니다.",
+        "zh-Hans": "获得 {Value1} 层|护身符|和 {Value1} 层|庇护|。\n|干涉|:额外获得 {Value1} 层|护身符|和 {Value1} 层|庇护|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCycleFate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards. \nIf you draw a card with |Intervention| this way, upgrade it until the end of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nこの効果で|ご利益|を持つカードを引いた場合、そのカードを戦闘終了までアップグレードする。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이 효과로 |간섭|이 있는 카드를 뽑았다면, 전투 종료 시까지 그 카드를 강화합니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n如果以此法抽到了具有|干涉|的牌，升级它直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nこのカードの効果で|ご利益|カードを引いた場合、引いた|ご利益|カードをこの戦闘中|アップグレード|する。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n이 과정에서 |간섭| 카드를 뽑으면, 이번 전투 동안 그 카드를 강화합니다.",
+        "zh-Hans": "抽 {Value1} 张牌，如果存在|干涉|的牌，升级它们直到本场战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoShiningBrightly",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Replace this enemy's intent with 'Gain {Value1} life'.\n|At the start of combat|: Add a |Copy| of {SelfName} to the discard pile.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この敵の行動予定を「ライフを{Value1}回復する」に置き換える。\n|戦闘開始時|：{SelfName}の|複製|を1枚捨て札に加える。",
+        "zh-Hans": "将该敌人的意图替换为“恢复 {Value1} 点生命”。\n|战斗开始时|：将一张{SelfName}的|复制品|加入弃牌堆。"
+      },
+      "authorText": {
+        "ja": "このターンの対象の行動予定すべてを、「自分のライフを{Value1}回復する。」に置き換える。\n|戦闘開始時|：{SelfName}のコピーを1枚捨て札に加える。",
+        "zh-Hans": "清除目标所有意图，替换为恢复目标 {Value1} 点生命。\n战斗开始时，向弃牌堆添加一张{SelfName}的复制品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUnderControl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, if {PlayerName} has |Fate Shift|, gain {Value1} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合结束时，如果{PlayerName}拥有|命运操控|，获得 {Value1} 点|格挡|。"
+      },
+      "authorText": {
+        "zh-Hans": "回合结束时，如果{PlayerName}存在|命运操控|，则获得 {Value1} 点|格挡|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGoAdventure",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: |Exile| {SelfName}, gain {Value1} life and {Value2} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：{SelfName}を|廃棄|し、ライフを{Value1}回復し、{Value2}|バリア|を得る。",
+        "ko": "|전투 시작 시|: {SelfName}을 |소멸|시키고, 체력을 {Value1} 회복하고 |보호막|을 {Value2} 얻습니다.",
+        "zh-Hans": "|战斗开始时|：|放逐|{SelfName}，恢复 {Value1} 点生命，获得 {Value2} 点|护盾|。"
+      },
+      "authorText": {
+        "ja": "|戦闘開始時|:{SelfName}を|廃棄|し、ライフを{Value1}回復し、{Value2}|バリア|を得る。",
+        "ko": "|전투 시작 시|: {SelfName}을 |소멸|시키고, 체력 {Value1}과 |보호막| {Value2}를 얻습니다.",
+        "zh-Hans": "|战斗开始时|: |放逐|{SelfName}，恢复 {Value1} 点生命， {Value2} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoHarmlessTreatment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Misfortune| and Status cards lose |Unplayable|, gain |Exile|, and cost {Mana}.\nWhenever a |Misfortune| or Status card is played, gain {Value1} random Mana.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|厄災|カードと状態異常カードは|禁止|を失い、|廃棄|を得て、コストが{Mana}になる。\n|厄災|カードまたは状態異常カードをプレイするたび、ランダムなマナを{Value1}点得る。",
+        "ko": "|액운| 카드와 상태 카드는 |사용 불가|를 잃고, |소멸|을 얻으며, 코스트가 {Mana}가 됩니다.\n|액운| 카드나 상태 카드를 사용할 때마다 무작위 마나를 {Value1}개 얻습니다.",
+        "zh-Hans": "|厄运|牌和状态牌失去|禁止|，获得|放逐|，且费用变为{Mana}。\n每当打出|厄运|牌或状态牌时，获得 {Value1} 点随机法力。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、厄災と状態異常が持つ|禁止|を|廃棄|に置き換え、それらのカードのコストを{Mana}にする。\nそれらのカードをプレイした後、ランダムなマナを{Value1}点得る。",
+        "ko": "|액운|과 상태 카드는 |사용 불가|를 잃고, |소멸|을 얻으며, 비용이 {Mana}가 됩니다.\n|액운|이나 상태 카드를 사용할 때마다 무작위 마나 {Value1}을 얻습니다.",
+        "zh-Hans": "所有状态卡和厄运卡获得|放逐|，移除|禁止|，并且费用调整为 {Mana}。\n打出这些牌后，获得 {Value1} 点随机法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBlessingSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The next {Level} cards cost 0.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "接下来 {Level} 张牌的费用变为0。"
+      },
+      "authorText": {
+        "zh-Hans": "下 {Level} 张卡费用变为0。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoCreator",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add an |Occult| and a |Splash| to the hand.\n|Debut|: {SelfName} costs {Mana} this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|怪奇|と|水沫|を1枚ずつ手札に加える。\n|初見|：{SelfName}のコストを戦闘終了まで{Mana}にする。",
+        "ko": "|괴이|와 |물결|을 1장씩 손으로 가져옵니다.\n|선보임|: 이번 전투 동안 {SelfName}의 코스트가 {Mana}가 됩니다.",
+        "zh-Hans": "将|灵异|和|水花|各一张加入手中。\n|初见|：{SelfName}的费用变为{Mana}，直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "|怪奇|と|水沫|を1枚ずつ手札に加える。\n|初見|:{SelfName}のコストを戦闘終了まで{Mana}にする。",
+        "ko": "손에 |괴이|와 |물결|을 추가합니다.\n|선보임|: {SelfName}의 비용이 이번 전투 동안 {Mana}가 됩니다.",
+        "zh-Hans": "将|灵异|和|水花|各一张加入手中。\n|初见|:{SelfName}的费用为 {Mana}，直到战斗结束。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoGoAdventure",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of combat|: |Exile| {SelfName}, gain {Value1} life, {Value2} |Barrier|, and {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|戦闘開始時|：{SelfName}を|廃棄|し、ライフを{Value1}回復し、{Value2}|バリア|と{Mana}を得る。",
+        "ko": "|전투 시작 시|: {SelfName}을 |소멸|시키고, 체력을 {Value1} 회복하고 |보호막| {Value2}와 {Mana}를 얻습니다.",
+        "zh-Hans": "|战斗开始时|：|放逐|{SelfName}，恢复 {Value1} 点生命，获得 {Value2} 点|护盾|和{Mana}。"
+      },
+      "authorText": {
+        "ja": "|戦闘開始時|:{SelfName}を|廃棄|し、ライフを{Value1}回復し、{Value2}|バリア|と{Mana}を得る。",
+        "ko": "|전투 시작 시|: {SelfName}을 |소멸|시키고, 체력 {Value1}, |보호막| {Value2}, {Mana}를 얻습니다.",
+        "zh-Hans": "|战斗开始时|: |放逐|{SelfName}，恢复 {Value1} 点生命， {Value2} 点|护盾|，获得 {Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoWaterShoot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|Instinct|: Gain the mana spent to play this card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|直感|：このカードをプレイするために消費したマナを得る。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|直觉|：获得此牌打出时消耗的法力。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value1}回与える。\n|直観|:このカードをプレイするために消費したマナを得る。",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value1} 次。\n|直觉|:获得此牌打出时消耗的法力。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoPurificationSoulSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, remove {Level} random debuff(s).",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, 무작위 부정적 효과를 {Level}개 제거합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，随机移除 {Level} 个负面状态。"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작 시, 무작위 디버프 {Level}개를 제거합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，随机移除 {Level} 种负面效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoTravelFrog",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Lock On| to each enemy, then permanently increase this value by 1.\nAt the start of {PlayerName}'s turn, apply 1 |Lock On| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|ロックオン|{Value1}を与え、その後この数値を永久に1増やす。\n{PlayerName}のターン開始時、敵全体に|ロックオン|1を与える。",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|锁定|，然后此数值永久提高1。\n{PlayerName}的回合开始时，对所有敌人施加1层|锁定|。"
+      },
+      "authorText": {
+        "ja": "敵全体に|ロックオン|{Value1}を与える。{SelfName}をプレイした時に与える|ロックオン|値を永久に1増加させる。\n{PlayerName}のターン開始時、敵全体に|ロックオン|1を与える。",
+        "zh-Hans": "所有敌人获得 {Value1} 层锁定。\n回合开始时，所有人敌人获得一层锁定。\n打出后，{SelfName}数值永久提升 1 点。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Omen| to each enemy.",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "对所有敌人施加 {Value1} 层|诅咒占卜|。"
+      },
+      "authorText": {
+        "zh-Hans": "所有敌人获得 {Value1} 层|诅咒占卜|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoBarrierStar",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block| and {Shield} |Barrier|.\nAdd a |Splash| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|と{Shield}|バリア|を得る。\n|水沫|を1枚手札に加える。",
+        "zh-Hans": "获得 {Block} 点|格挡|和 {Shield} 点|护盾|。\n将一张|水花|加入手中。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{Block}|バリア|を得る。\n|水沫|を1枚手札に加える。",
+        "zh-Hans": "获得 {Block} 点格挡， {Shield} 点|护盾|。\n将一张|水花|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitJa.yaml",
+        "EnemyUnitKo.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoMod",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Test",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "テスト",
+        "ko": "테스트"
+      },
+      "authorText": {
+        "ja": "Test",
+        "ko": "Test"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoShiningBrightly",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Replace this enemy's intent with 'Gain {Value1} life'.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この敵の行動予定を「ライフを{Value1}回復する」に置き換える。",
+        "zh-Hans": "将该敌人的意图替换为“恢复 {Value1} 点生命”。"
+      },
+      "authorText": {
+        "ja": "このターンの対象の行動予定すべてを、「自分のライフを{Value1}回復する。」に置き換える。",
+        "zh-Hans": "清除目标所有意图，替换为恢复目标 {Value1} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "MoriyaSuwakoMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "MoriyaSuwakoSublimationCeremony",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nA random card in the hand costs {Value2} random mana less this combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n手札のランダムなカード1枚のコストを戦闘終了までランダムに{Value2}減らす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손의 무작위 카드 1장의 코스트가 이번 전투 동안 무작위 마나 {Value2}개만큼 감소합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n随机一张手牌的费用降低 {Value2} 点随机的法力，直到战斗结束。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n手札のランダムなカード{Value1}枚のマナコストを戦闘終了までランダムに{Value2}つ減らす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손의 무작위 카드 1장의 비용이 이번 전투 동안 무작위 마나 {Value2}개 만큼 줄어듭니다.",
+        "zh-Hans": "获得 {Block} 格挡。\n随机降低 {Value1} 张手牌的随机费用 {Value2} 点。"
+      }
+    }
+  ]
+}

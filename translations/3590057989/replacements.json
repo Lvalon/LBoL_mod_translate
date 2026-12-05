@@ -1,0 +1,3460 @@
+{
+  "schema": 1,
+  "workshopId": "3590057989",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HeatWave",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\nTrigger |Heat| twice without losing any |Heat| ({HeatDamage}).",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱|{Value1}を得る。\n|熱|を失わずに|熱|の効果を2回発動する。({HeatDamage})",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|작열|을 잃지 않고 |작열|의 효과를 2번 발동합니다. ({HeatDamage})"
+      },
+      "authorText": {
+        "ja": "|熱|{Value1}を得る。|熱|({HeatDamage})を失わず|熱|の2倍の効果を発動する。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|작열|이 소모되지 않고 두번 발동합니다.({HeatDamage})."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HeatVisor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIf {PlayerName} has {Value1} or more |Heat|, prevent the next time {PlayerName} would take 10 or more damage until {PlayerName}'s next turn.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 |작열|이 {Value1} 이상이라면, {PlayerName}의 다음 턴 시작 전까지 {PlayerName}이(가) 받는 10 이상의 피해를 1회 방지합니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 |작열|이 {Value1} 이상이라면, {PlayerName}의 다음 턴이 되기 전까지 {PlayerName}가 받는 10이상의 피해를 1회 방지합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Crossfeed",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Vent| for damage.\nGain {Value1} |Heat| for each card with |Mass| in the hand.\nAdd a |Dark Matter| to the hand for every {Value2} |Heat| {PlayerName} had.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|냉각|하고 그 수치만큼 피해를 줍니다.\n손에 있는 |응집| 카드 1장마다 |작열|을 {Value1} 얻습니다.\n{PlayerName}이(가) 가진 |작열| {Value2}마다 |암흑 물질|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "|냉각|하고 그 수치만큼 피해를 줍니다.\n패의 |응집|카드마다 |작열|을 {Value1} 얻습니다.\n{PlayerName}의 |작열| {Value2}마다 |암흑 물질|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EverythingBurns",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to X+2 cards from the hand.\n|For each {Mana} spent|: Deal {Damage} damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드를 최대 X+2장 |소멸|시킵니다.\n|{Mana}를 지불할 때마다|: 피해를 {Damage} 줍니다."
+      },
+      "authorText": {
+        "ko": "패의 카드를 X+2장 |소멸|시킵니다.\n{Mana}를 지불할 시: 피해를 {Damage} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "GravityWellStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Level} |Barrier| and add a |Dark Matter| to the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시 |보호막|을 {Level} 얻고 |암흑 물질|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료시 |보호막|을 {Level} 얻고 |암흑 물질|을 1장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MassDriver",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card with |Mass| is |Pulled|, deal {Value1} damage to each enemy.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|質量体|が|牽引|されるたび、敵全体に{Value1}ダメージを与える。",
+        "ko": "|응집| 카드가 |응집|될 때마다, 모든 적에게 피해를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "|質量体|が牽引されるたび、敵全体に{Value1}ダメージを与える。",
+        "ko": "|응집|될 때 마다, 모든 적에게 피해를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunlightReverie",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a random card from the draw pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札からランダムなカード1枚を|廃棄|する。",
+        "ko": "뽑을 카드 더미에서 무작위 카드 1장을 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "ランダムな山札1枚を|廃棄|する。",
+        "ko": "뽑을 카드 더미에서 1장을 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Resonance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|MultiKicker| {Mana}: Return the next card you play to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|과잉전력| {Mana}: 다음에 사용하는 카드를 손으로 되돌립니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n남은 전투동안, {SelfName}이 피해를 추가로 {Value1} 줍니다.\n{SelfName}이 |자동 소멸| 하면, 그것을 사용합니다.\n{SelfName}이외의 {PlayerName}의 카드가 |소멸|하면, {SelfName}을 패에 넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "FixedStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, choose up to {Value1} card{Value1:plural one='' other='s'} in the hand to |Retain| this turn.\nAll |Dark Matter| gain |Auto-Exile| when drawn.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、手札を{Value1}枚まで選び、このターン|保留|する。\n全ての|ダークマター|は引いた時に|自動廃棄|を得る。",
+        "ko": "{PlayerName}의 턴 종료 시, 손에서 카드를 최대 {Value1}장 골라 이번 턴 동안 |보존|합니다.\n모든 |암흑 물질|은 뽑을 때 |자동 소멸|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時、手札を{Value1}枚まで選び、1ターン|保留|する。\n全ての|ダークマター|はドローされた時|自動廃棄|を得る。",
+        "ko": "{PlayerName}의 턴 종료시, 손에서 카드를 {Value1}장 골라 이번 턴 |보존|합니다.\n모든 |암흑 물질|이 이 전투 동안 드로우 했을 경우 |자동소멸|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NuclearFusion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand.\nGain X |Heat|.\nAdd a |Nuclear Strike| to the hand.\nX is {Value1} times the cost of the card |Exiled|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札を1枚|廃棄|する。\n|熱|Xを得る。\n|ニュークリアストライク|を1枚手札に加える。\nXは|廃棄|したカードのコストの{Value1}倍に等しい。",
+        "ko": "손에서 카드 1장을 |소멸|시킵니다.\n|작열|을 X 얻습니다.\n|뉴클리어 스트라이크|를 손에 추가합니다.\nX는 |소멸|시킨 카드 비용의 {Value1}배입니다."
+      },
+      "authorText": {
+        "ja": "手札を1枚|廃棄する|。\n|熱|Xを得る。\n|熱|Xを得られる。|ニュークリアストライク|1枚を手札に加える。\nXは|廃棄|されたカードのコストの{Value1}倍に等しい。",
+        "ko": "패의 카드 한장을 |소멸|시킨다.\n|작열|을 X 얻습니다.\n|뉴클리어 스트라이크|를 패에 추가합니다.\nX는 |소멸|된 카드 비용의 {Value1}배입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "AblativeArmor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Exile| all cards with |Mass| from the hand, and gain {Value1} |Barrier| for each card |Exiled|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n손에 있는 모든 |응집| 카드를 |소멸|시키고, |소멸|시킨 카드 1장마다 |보호막|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n패의 모든 |응집|카드를 |소멸|시키고, |소멸|한 만큼 |보호막|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SpatialRend",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Long Night will not be returned from |Exile|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "永き夜は|廃棄|場から戻されない。"
+      },
+      "authorText": {
+        "ja": "永き夜は|廃棄場|から戻されない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HeatStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, lose 1 of every 5 |Heat| and deal that much damage to each enemy.\nThe keyword |Vent| removes all |Heat| and deals that much attack damage to one target.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン終了時、持っている|熱|5点ごとに1ずつ減衰し、減衰した値と同じダメージを敵全体に与える。\nキーワード|排熱|は持っている|熱|を全て消費して、同じ値の攻撃ダメージを対象1体に与える。",
+        "ko": "{OwnerName}의 턴 종료 시, |작열| 5마다 1 감소하고, 감소한 수치만큼 모든 적에게 피해를 줍니다.\n키워드 |냉각|은 |작열|을 모두 소모하고 그 수치만큼 대상 1명에게 공격 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン終了時、持っている|熱|5点ごとに|熱|が1減衰し、減衰した|熱|と同じ値のダメージを敵全体に与える。\nキーワード|排熱|は持っている|熱|を全て消費して効果を発動する。",
+        "ko": "{PlayerName}의 턴 종료시, |작열|의 20%를 소모하여 모든 적에게 그만큼 피해를 줍니다.\n|냉각|될시 한번에 전부 소모해 대상에게 그만큼 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MaintainReactionStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Retained|, gain {Level} |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが|保留|されるたび、|熱|{Level}を得る。",
+        "ko": "카드가 |보존|될 때마다, |작열|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードを|保留|するたび、|熱|{Level}を得る。",
+        "ko": "카드가 |보존|되면, |작열|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BlackHole",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: At the start of {PlayerName}'s turn, gain {Block} |Block| and discard a random card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴 시작 시 |방어|를 {Block} 얻고 무작위 카드 1장을 버립니다."
+      },
+      "authorText": {
+        "ko": "|손에 있을 경우:| {PlayerName}의 턴 시작시 |방어|를 {Block} 얻고 카드를 한장 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Intention",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "IntentionEn.yaml",
+        "IntentionJa.yaml",
+        "IntentionKo.yaml"
+      ],
+      "path": [
+        "VentIntention",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} intends to remove all of their Heat to deal damage.",
+      "sourceResource": "IntentionEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}はすべての熱を排出してダメージを与えようとしている。",
+        "ko": "{OwnerName}이(가) 모든 열을 제거하고 피해를 주려 합니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}は全ての|熱|を取り除こうとしている。",
+        "ko": "{OwnerName}가 모든 열을 제거하고 피해를 주려 합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "AlphaProtocol",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Beta Protocol| to the draw pile.\nDiscard {Value1} random cards.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에 |베타 프로토콜|을 추가합니다.\n손의 무작위 카드를 {Value1}장 버립니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에 |베타 프로토콜|을 추가합니다.\n패의 무작위 카드를 {Value1}장 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HotSpringStatus",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hot Spring",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "온천"
+      },
+      "authorText": {
+        "ko": "구 지옥 온천"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Blueshift",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|MultiKicker| {Mana}: Add a {SelfName} to the hand.\nGain {Block} |Block|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|과잉전력| {Mana}: {SelfName}을(를) 손에 추가합니다.\n|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|과잉전력| {Mana}: {SelfName}를 손으로 가져옵니다.\n|방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HighTension",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Move {Value1} random cards from the draw pile to the discard pile.\nDeal {Damage} damage.\nIncrease this damage by {Value2} for each card with |Mass| moved.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에서 무작위 카드를 {Value1}장 버린 카드 더미로 보냅니다.\n피해를 {Damage} 줍니다.\n이동한 |응집| 카드 1장마다 피해가 {Value2} 증가합니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에서 무작위 카드를 {Value1}장 버릴 카드 더미로 보냅니다.\n피해를 {Damage} 줍니다.\n|응집|한 카드 마다 피해량이 {Value2} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MegaFlare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy {Value2} times.\n|When Retained|: Decrease {SelfName}'s damage by {Value1} this combat.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを{Value2}回与える。\nこのカードが|保留|されるたびに、この戦闘中{SelfName}のダメージを{Value1}減らす。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value2}번 줍니다.\n|보존될 시|: 이번 전투 동안 {SelfName}의 피해가 {Value1} 감소합니다."
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}を{Value2}回与える。\n|保留効果|：この戦闘中{SelfName}のダメージを{Value1}減らす。",
+        "ko": "모든 적에게 피해를 {Damage}씩 {Value2}번 줍니다.\n|보존될 시|: 이 전투에서 {SelfName}의 피해 {Value1} 감소"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "FlareUp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Weak| and |Vulnerable|.\nGain {Value2} |Heat| for every 5 you have.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|脱力|{Value1}と|弱体|{Value1}を与える。\n持っている数5ごとに|熱|{Value2}を得る。",
+        "ko": "|허약|과 |취약|을 {Value1} 줍니다.\n보유한 수치 5마다 |작열|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|脱力|{Value1}と|弱体|{Value1}を与える。|熱|5ごとに|熱|{Value2}を得る。",
+        "ko": "|허약|과 |취약|을 {Value1} 줍니다.\n내가 가진 |작열| 5 마다 |작열|을 {Value2} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NightFalls",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add |Dark Matter| to the hand until it is full.\nDeal damage equal to {Value1} times the cards with |Mass| in the hand. ({Damage})",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손이 가득 찰 때까지 |암흑 물질|을 손에 추가합니다.\n손에 있는 |응집| 카드 수의 {Value1}배만큼 피해를 줍니다. ({Damage})"
+      },
+      "authorText": {
+        "ko": "패가 꽉찰때까지 |암흑 물질|을 얻습니다.\n패의 |응집|카드마다 피해를 {Value1} 줍니다. ({Damage})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "TokamakStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, gain {Level} |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴 시작 시, |작열|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시 |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "DojoStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} draws a card outside of the draw step, |Upgrade| it.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 뽑을 때마다, 그 카드를 |강화|합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 턴 시작시 이외에 카드를 뽑을 경우, 그 카드를 |강화|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "UtsuhoNews",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Lose {Value1} |Spirit|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|턴 종료 시|: |영력|을 {Value1} 잃습니다."
+      },
+      "authorText": {
+        "ko": "|턴 종료시|: |턴 종료 시|: |영력|을 {Value1} 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EternityEngine",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Playing {SelfName} has no effect other than |Exiling| it from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}을(를) 사용해도 손에서 |소멸|되는 것 외에는 아무 효과가 없습니다."
+      },
+      "authorText": {
+        "ko": "{SelfName}을 사용하면 |소멸|할 뿐입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "WasteNot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, gain {Value1} |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |소멸|될 때마다, |작열|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "자신의 카드가 |소멸|할때, |작열|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "UtsuhoNews",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bunbunmaru - Utsuho Special",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "붕붕마루 신문 - 우츠호 특집호"
+      },
+      "authorText": {
+        "ko": "붕붕마루 - 우츠호 특간호"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Tokamak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\n|Debut|: At the start of {PlayerName}'s next turn, gain {Value1} |Heat| and reduce the cost of {SelfName} by {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱|{Value1}を得る。\n|初見|：{PlayerName}の次のターン開始時、|熱|{Value1}を得て、{SelfName}のコストを{Mana}減らす。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|선보임|: {PlayerName}의 다음 턴 시작 시, |작열|을 {Value1} 얻고 {SelfName}의 비용이 {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ja": "|熱|{Value1}を得る。\n|初見|：次のターンの開始時、|熱|{Value1}を得て、このカードのコストを{Mana}減らす。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|선보임:| {PlayerName}의 다음 턴 시작시, |작열|을 {Value1} 얻고 {SelfName}의 비용을 {Mana} 줄입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Starlight",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nGain {Value1} |Heat|.\nAdd {Value2} |Dark Matter| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 {Value2}장 손에 추가합니다."
+      },
+      "authorText": {
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 {Value2}장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Crossfeed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Vent| to deal {Damage} damage.\nGain {Value1} |Heat| for each card with |Mass| in the hand.\nAdd a |Dark Matter| to the hand for every {Value2} |Heat| {PlayerName} had.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|냉각|하고 피해를 {Damage} 줍니다.\n손에 있는 |응집| 카드 1장마다 |작열|을 {Value1} 얻습니다.\n{PlayerName}이(가) 가진 |작열| {Value2}마다 |암흑 물질|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "|냉각|하고 피해를 {Damage} 줍니다.\n패의 |응집|카드마다 |작열|을 {Value1} 얻습니다.\n{PlayerName}의 |작열| {Value2}마다 |암흑 물질|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MassStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Utsuho| cards with random effects prioritize {SelfName}. When this occurs, the card is considered \"Pulled\".",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 효과를 가진 |우츠호|의 카드는 {SelfName}을 우선적으로 지정합니다. 이렇게 지정되는 것을 \"응집\"이라고 합니다."
+      },
+      "authorText": {
+        "ko": "|우츠호|의 무작위 카드 지정은 {SelfName}을 대상으로 합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "PlasmaBurnStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, the target loses life.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴 시작 시, 대상의 체력이 감소합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 다음 턴 시작시, {OwnerName}은 체력을 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "WasteNotStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, gain |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |소멸|될 때마다, |작열|을 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드가 |소멸|할때, |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Disintegrate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Expel|: Remove a card from the library.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|退治|：デッキからカードを1枚削除する。",
+        "ko": "피해를 {Damage} 줍니다.\n|퇴치|: 덱에서 카드 1장을 제거합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|退治|：デッキからカードを1枚削除する",
+        "ko": "피해를 {Damage} 줍니다.\n|퇴치|: 카드를 한장 영구히 제거합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BetaProtocol",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Gamma Protocol| to the draw pile.\n|Exile| {Value1} random cards from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에 |감마 프로토콜|을 추가합니다.\n손의 무작위 카드를 {Value1}장 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에 |감마 프로토콜|을 추가합니다.\n패의 무작위 카드를 {Value1}장 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MaintainReactionStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Retained|, gain |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードが|保留|されるたび、|熱|を得る。",
+        "ko": "카드가 |보존|될 때마다, |작열|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードを|保留|するたび、|熱|を得る。",
+        "ko": "카드가 |보존|되면, |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "CautionStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, enter |Burst| and gain |Time Limit| <sprite=\"ManaSprite\" name=\"1\">.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, |버스트|상태가 되고 |시간 제한| <sprite=\"ManaSprite\" name=\"1\">을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시, |버스트|상태가 되고 |시간 제한| <sprite=\"ManaSprite\" name=\"1\">을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Starlight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value1} |Heat|.\nAdd {Value2} |Dark Matter| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 {Value2}장 손에 추가합니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 {Value2}장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Reignition",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to {Value1} times the number of cards in |Exile|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|場にあるカードの枚数の{Value1}倍のダメージを与える。"
+      },
+      "authorText": {
+        "ja": "|廃棄場|にあるカードの枚数の{Value1}倍のダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "RadiationStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, deal damage to each enemy.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、敵全体にダメージを与える。",
+        "ko": "{PlayerName}의 턴 종료 시 모든 적에게 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "ターン終了時、敵全体にダメージを与える。",
+        "ko": "{PlayerName}의 턴 종료시 모든 적에게 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "WhiteHole",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Gain {Block} |Block| and add a |Dark Matter| to the discard pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|턴 종료 시|: |방어|를 {Block} 얻고, 버린 카드 더미에 |암흑 물질|을 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "|턴 종료시|: |방어|를 {Block}얻고, 버린 카드 더미에 |암흑 물질|을 1장 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunCrow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove {Value2} random cards from the |Battlefield|.\nFor each card removed, gain {Value1} |Heat|, or {doubleValue} if it had |Mass|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|フィールド|からランダムなカード{Value2}枚を消滅させる。\n消滅させたカード1枚ごとに|熱|{Value1}を得る。消滅させたのが|質量体|ならば代わりに{doubleValue}を得る。",
+        "ko": "|전장|의 무작위 카드를 {Value2}장 제거합니다.\n제거한 카드 1장마다 |작열|을 {Value1} 얻습니다. |응집| 카드였다면 대신 {doubleValue} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|フィールド|からランダムなカード{Value2}枚を消滅させる。\n消滅させたカード1枚ごとに|熱|{Value1}を得る、消滅させたのが|質量体|ならば2倍の|熱|を得る。",
+        "ko": "|전장|의 무작위 카드를 {Value2}장 제거합니다.\n제거된 카드마다 |작열|을 {Value1} 얻습니다. |응집|됐다면 대신 {doubleValue} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Salvo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to a random enemy {SalvoCount:plural one='% time.' other='% times.'}\nFor each other card played this turn, deal damage an additional time.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ランダムな敵に{Damage}ダメージを{SalvoCount}回与える。\nこのターンに使用した他のカード1枚につき、追加で1回ダメージを与える。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {SalvoCount}번 줍니다.\n이번 턴에 사용한 다른 카드 1장마다 피해를 1번 더 줍니다."
+      },
+      "authorText": {
+        "ja": "ランダムな敵に{Damage}ダメージを{SalvoCount}回与える。\nこのターン中使用したカード1枚につき、追加で1回ダメージを与える。",
+        "ko": "무작위 적에게 피해를 {Damage}씩 {SalvoCount}번 줍니다.\n이 턴에 사용한 다른 카드의 수만큼 추가로 반복합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "CloakStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd {Value1} |Dark Matter| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|암흑 물질|을 {Value1}장 손에 추가합니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|암흑 물질|을 {Value1}장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "DojoStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} draws a card outside of the draw step, |Upgrade| it.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 뽑을 때마다, 그 카드를 |강화|합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 턴 시작시 이외에 카드를 뽑을 경우, 그 카드를 |강화|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Tokamak",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\n|d:Debut: At the start of {PlayerName}'s next turn, gain {Value1} Heat and reduce the cost of {SelfName} by {Mana}.|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱|{Value1}を得る。\n|d:初見：{PlayerName}の次のターン開始時、熱{Value1}を得て、{SelfName}のコストを{Mana}減らす。|",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|d:선보임: {PlayerName}의 다음 턴 시작 시, 작열을 {Value1} 얻고 {SelfName}의 비용이 {Mana} 감소합니다.|"
+      },
+      "authorText": {
+        "ja": "|熱|{Value1}を得る。\n|d:初見:次のターンの開始時、|熱|{Value1}を得て、このカードのコストを{Mana}減らす。|",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|d:선보임: {PlayerName}의 다음 턴 시작시, |작열|을 {Value1} 얻고 {SelfName}의 비용을 {Mana} 줄입니다.|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "CollapsingStarStatus",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Collapsing Star",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "崩れ行く星"
+      },
+      "authorText": {
+        "ja": "崩壊する星"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SubterraneanSun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: At the start of {PlayerName}'s turn, deal {Damage} damage to a random enemy and remove a random card from the hand, draw pile and/or discard pile {RemoveCount:plural one='% time.' other='% times.'}\nRepeat this an additional time for each turn {SelfName} is |Retained|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴 시작 시 뽑을 카드 더미/버린 카드 더미/손의 무작위 카드를 {RemoveCount}장 제거하고 무작위 적에게 피해를 {Damage}씩 {RemoveCount}번 준다.\n{SelfName}이 |보존|된 턴만큼 이 효과를 추가로 반복합니다."
+      },
+      "authorText": {
+        "ko": "|손에 있을 경우:| {PlayerName}의 턴 시작시 뽑을 카드 더미/버린 카드 더미/손의 무작위 카드를 {RemoveCount}장 제거하고 무작위 적에게 피해를 {Damage}씩 {RemoveCount}번 준다.\n{SelfName}이 |보존|된 턴만큼 이 효과를 추가로 반복합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Caution",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, enter |Burst| and gain |Time Limit| <sprite=\"ManaSprite\" name=\"1\">.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, |버스트|상태가 되고 |시간 제한| <sprite=\"ManaSprite\" name=\"1\">을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시, |버스트|상태가 되고 |시간 제한| <sprite=\"ManaSprite\" name=\"1\">을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "BlackSun",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Utsuho| are added to the card pool. When the Draw pile is shuffled, deal {Value1} damage to each enemy for each card in the Discard pile.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|空|専用のカードがカードプールに加わる。山札をシャッフルするたび、捨て札1枚につき{Value1}ダメージを敵全体に与える。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |우츠호|의 전용 카드가 카드 풀에 추가됩니다. 뽑을 카드 더미를 섞을 때마다, 버린 카드 더미의 카드 1장마다 모든 적에게 피해를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|空|専用のカードが出現するようになる。山札をシャッフルするたび、捨て札にあるカードの枚数だけ{Value1}ダメージを敵全体に与える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |우츠호|의 전용 카드가 카드 풀에 추가됩니다. 뽑을 카드 더미를 섞을때마다, 섞여진 카드의 수 만큼 모든 적에게 피해를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "TokamakStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, gain {Level} |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 다음 턴 시작 시, |작열|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시 |작열|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HellGeyser",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\n|Vent| to deal {Damage} damage.\nGain half of the vented |Heat|. ({halfVent})",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n소모한 |작열|의 절반을 얻습니다. ({halfVent})"
+      },
+      "authorText": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n소모한 |작열|의 절반만큼 |작열|을 얻습니다. ({halfVent})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "CollapsingStarStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Dark Matter| is added, draw a card. Whenever {PlayerName} gains |Heat|, gain {Mana} for every 10 |Heat| gained.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ダークマター|を加えるたび、カードを1枚引く。{PlayerName}が|熱|を得るたび、得た|熱|10点ごとに{Mana}を得る。",
+        "ko": "|암흑 물질|이 추가될 때마다 카드를 1장 뽑습니다. {PlayerName}이(가) |작열|을 얻을 때마다, 얻은 |작열| 10마다 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "|ダークマター|を加えるたび、カードを1枚引く。|熱|を得るたび、得た|熱|10点ごとに{Mana}を得る。",
+        "ko": "{PlayerName}가 |암흑 물질|을 추가하면, 카드를 뽑습니다.\n{PlayerName}가 |작열|을 얻으면, 얻은 |작열| 10마다 {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "TurboFuel",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {manatype} and draw {Value1} cards, then |Exile| a random card from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, {manatype}를 얻고 카드를 {Value1}장 뽑습니다.\n그 후 손의 무작위 카드를 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시, {manatype}를 얻고 카드를 {Value1}장 뽑습니다.\n그 후 패의 무작위 카드를 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunlightReverie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Flames| to the hand.\n|Exile| a random card from the draw pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火焔|を{Value1}枚手札に加える。\n山札からランダムなカード1枚を|廃棄|する。",
+        "ko": "|화염|을 {Value1}장 손에 추가합니다.\n뽑을 카드 더미에서 무작위 카드 1장을 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "|火焔|を2枚手札に加える。\nランダムな山札1枚を|廃棄|する。",
+        "ko": "|화염| {Value1}장을 얻습니다.\n뽑을 카드 더미에서 무작위 카드를 1장 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "FixedStarStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, |Retain| up to {Level} cards this turn.\n All |Dark Matter| gain |Auto-Exile| when drawn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、このターン手札を{Level}枚まで|保留|する。\n全ての|ダークマター|は引いた時に|自動廃棄|を得る。",
+        "ko": "{PlayerName}의 턴 종료 시, 이번 턴 동안 카드를 최대 {Level}장 |보존|합니다.\n모든 |암흑 물질|은 뽑을 때 |자동 소멸|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "ターン終了時、手札を{Level}枚まで|保留|する。\nこの戦闘中、全ての|ダークマター|はドローされた時|自動廃棄|を得る。",
+        "ko": "{PlayerName}의 턴 종료시, 무작위 카드를 {Level}장 일시|보존| 합니다.\n모든 |암흑 물질|이 이 전투 동안 드로우 했을 경우 |자동소멸|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MaxPower",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| each card from the hand.\nGain {Mana}.\nDraw {Value1} cards.\nGain {Value2} |Heat|.\n|Time Limit| <sprite=\"ManaSprite\" name=\"1\">.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손의 카드를 전부 |소멸|시킵니다.\n{Mana}를 얻습니다.\n카드를 {Value1}장 뽑습니다.\n|작열|을 {Value2} 얻습니다.\n|시간 제한| <sprite=\"ManaSprite\" name=\"1\">."
+      },
+      "authorText": {
+        "ko": "손의 카드를 전부 |소멸|시킵니다.\n{Mana}를 얻습니다. 카드를 {Value1}장 뽑습니다.\n|작열|을 {Value2} 얻습니다.\n|시간 제한| <sprite=\"ManaSprite\" name=\"1\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NuclearDive",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Double {PlayerName}'s |Heat|.\n|Vent| for damage.\n|Expel|: Gain half the vented |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 |작열|이 두 배가 됩니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n|퇴치|: 소모한 |작열|의 절반을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 |작열|이 두배로 증가합니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n|퇴치|: 소모한 |작열|의 절반만큼 |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "RadiationStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, deal {Level} damage to each enemy.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、敵全体に{Level}ダメージを与える。",
+        "ko": "{PlayerName}의 턴 종료 시 모든 적에게 피해를 {Level} 줍니다."
+      },
+      "authorText": {
+        "ja": "ターン終了時、敵全体に{Level}ダメージを与える。",
+        "ko": "{PlayerName}의 턴 종료시 모든 적에게 피해를 {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "WarpShield",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nPut {Value2} random cards from the draw pile into the hand.\nGain {Value1} more |Block| for each card with |Mass| moved.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n뽑을 카드 더미에서 무작위 카드를 {Value2}장 손으로 가져옵니다.\n이동한 |응집| 카드 1장마다 |방어|를 {Value1} 추가로 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n뽑을 카드 더미의 무작위 카드를 {Value2}장 패로 가져옵니다.\n|응집|한 만큼 |방어|를 추가로 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HotSpringStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain |Radiation| which increases every turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|放射能|を得る。得られる量は毎ターン増えていく。",
+        "ko": "{PlayerName}의 턴 시작 시, |방사능|을 얻습니다. 얻는 양은 매 턴 증가합니다."
+      },
+      "authorText": {
+        "ja": "ターン開始時、|放射能|を得る。毎ターン増えていく。",
+        "ko": "{PlayerName}의 턴 시작시 |방사능|을 얻습니다. 매 턴마다 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Ultraviolet",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\n|When Pulled|:\nDraw {Value1} card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{Mana}를 얻습니다.\n|응집될 시|:\n카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "{Mana}를 얻습니다.\n|응집될 시 발동|: 카드를 {Value1}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "SunSpotStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Dark Matter| is played, trigger |Heat| {Level:plural one='% time' other='% times'}.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|암흑 물질|을 사용할 때마다, |작열|이 {Level}번 발동합니다."
+      },
+      "authorText": {
+        "ko": "|암흑 물질|을 사용할시, |작열|이 {Level}번 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HotSpring",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Value1} |Radiation|; increase by {Value2} every turn.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|放射能|{Value1}を得る。得られる量は毎ターン{Value2}ずつ増える。",
+        "ko": "{PlayerName}의 턴 시작 시, |방사능|을 {Value1} 얻습니다. 이 값은 매 턴 {Value2}씩 증가합니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、|放射能|{Value1}を得る。得られる|放射能|は毎ターン{Value2}ずつ増えていく。",
+        "ko": "{PlayerName}의 턴 시작시, |방사능|을 {Value1} 얻고 이 값이 {Value2} 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "AlphaProtocol",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Beta Protocol+| to the draw pile.\nDiscard {Value1} random cards.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에 |베타 프로토콜+|를 추가합니다.\n손의 무작위 카드를 {Value1}장 버립니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에 |베타 프로토콜+|을 추가합니다.\n패의 무작위 카드를 {Value1}장 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ShootingStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\n|When Pulled|: Gain {Block} |Block| and add a |Dark Matter| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|응집될 시|: |방어|를 {Block} 얻고 |암흑 물질|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n|응집될시 발동|: |방어|를 {Block} 얻고 |암흑 물질|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "MaintainReaction",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Maintain Reaction",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "유지 보수"
+      },
+      "authorText": {
+        "ko": "유지보수"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "PlanetaryOrbit",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Swap the draw and discard piles.\nDeal damage equal to the number of cards swapped to each enemy.\n|Pull| all cards with |Mass| that were swapped.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미와 버린 카드 더미를 바꿉니다.\n바뀐 카드 수만큼 모든 적에게 피해를 줍니다.\n바뀐 |응집| 카드를 모두 |응집|합니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미와 버린 카드 더미를 바꿉니다.\n바뀐 카드의 수의 두배 만큼 모든 적에게 피해를 줍니다.\n바뀐 카드의 모든 |응집|카드를 |응집|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "GravityWell",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Barrier| and add a |Dark Matter| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시, |보호막|을 {Value1} 얻고 |암흑 물질|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료시, |보호막|을 {Value1} 얻고 |암흑 물질|을 손에 1장 넣습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EscapeVelocity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Discard {Value2} random cards then draw {Value1} cards, or draw {Value1} cards then discard {Value2} random cards.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|선택|: 카드를 무작위로 {Value2}장 버리고 카드를 {Value1}장 뽑거나, 카드를 {Value1}장 뽑고 카드를 무작위로 {Value2}장 버립니다."
+      },
+      "authorText": {
+        "ko": "|선택|:카드를 무작위로 {Value2}장 버리고 카드를 {Value1}장 뽑거나, 카드를 {Value1}장 뽑고 카드를 무작위로 {Value2}장 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MassDriverStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card with |Mass| is |Pulled|, deal damage to each enemy.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|質量体|が|牽引|されるたび、敵全体にダメージを与える。",
+        "ko": "|응집| 카드가 |응집|될 때마다, 모든 적에게 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "|質量体|が牽引されるたび、敵全体にダメージを与える。",
+        "ko": "|암흑 물질|을 사용할 때마다, 모든 적에게 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BunkerDown",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Debut|: Gain {Shield} |Barrier| and set the cost of {SelfName} to {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|初見|：{Shield}|バリア|を得て、{SelfName}のコストを{Mana}にする。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|선보임|: |보호막|을 {Shield} 얻고 {SelfName}의 비용을 {Mana}로 설정합니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|初見|：{Shield}|バリア|を得て、このカードのコストを{Mana}にする。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|선보임:| |보호막|을 {Shield} 얻고 {SelfName}의 비용을 {Mana} 줄입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Fission",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand.\nAdd a random |Red| attack and defense card to the hand. Mana of any color can be spent to pay their mana costs.\nGain {Value1} |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 1장을 |소멸|시킵니다.\n무작위 |빨간색| 공격 카드와 방어 카드를 각각 1장씩 손에 추가합니다. 해당 카드들의 마나 비용은 어떤 색의 마나로든 지불할 수 있습니다.\n|작열|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "손에서 카드를 한장 |소멸|시킵니다.\n무작위 |빨간색| 공격과 방어카드를 얻습니다. 해당 카드의 코스트는 임의의 마나로 지불할 수 있습니다.\n|작열|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "QuantumLink",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card{Value1:plural one='' other='s'} from the draw pile and put {Value1:plural one='it' other='them'} into the hand.\nDiscard a random card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "山札から{Value1}枚までのカードを選び、手札に加える。\nランダムな手札1枚を捨てる。",
+        "ko": "뽑을 카드 더미에서 카드를 최대 {Value1}장 골라 손으로 가져옵니다.\n무작위 카드를 1장 버립니다."
+      },
+      "authorText": {
+        "ja": "山札から{Value1}枚までのカードを選び、手札に加える。\nランダムなカードを捨てる。",
+        "ko": "뽑을 카드 더미에서 카드를 {Value1}장 골라 손으로 가져옵니다.\n무작위 카드를 1장 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Blueshift",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|MultiKicker| {Mana}: Add an upgraded {SelfName} to the hand.\nGain {Block} |Block|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|과잉전력| {Mana}: 강화된 {SelfName}을(를) 손에 추가합니다.\n|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|과잉전력| {Mana}: 강화된 {SelfName}를 손으로 가져옵니다\n|방어|를 {Block} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BetaProtocol",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add a |Gamma Protocol+| to the draw pile.\n|Exile| {Value1} random cards from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미에 |감마 프로토콜+|을 추가합니다.\n손의 무작위 카드를 {Value1}장 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미에 |감마 프로토콜+|을 추가합니다.\n패의 무작위 카드를 {Value1}장 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "CollapsingStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} adds |Dark Matter| during this combat, draw {Value1:plural one='% card.' other='% cards.'}\nWhen you gain |Heat|, gain {Mana} for every 10 |Heat| gained.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中、{PlayerName}が|ダークマター|を加えるたび、カードを{Value1}枚引く。\n|熱|を得るたび、得た|熱|10点ごとに{Mana}を得る。",
+        "ko": "이번 전투 동안 {PlayerName}이(가) |암흑 물질|을 추가할 때마다 카드를 {Value1}장 뽑습니다.\n|작열|을 얻을 때마다, 얻은 |작열| 10마다 {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "|ダークマター|を加えるたび、カードを{Value1}枚引く。\n|熱|を得るたび、得た|熱|10点ごとに{Mana}を得る。",
+        "ko": "|암흑 물질|을 추가하면, 카드를 {Value1}장 뽑습니다.\n|작열|을 얻으면, 얻은 |작열| 10마다 {Mana}를 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "PlasmaBurn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\n|Vent| to deal {Damage} damage.\nAt the start of {PlayerName}'s next turn, the target loses life equal to {SelfName}'s unblocked damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱|{Value1}を得る。\n|排熱|して{Damage}ダメージを与える。\n{PlayerName}の次のターン開始時、対象は{SelfName}で防がれなかったダメージと同じだけライフを失う。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n{PlayerName}의 다음 턴 시작 시, 대상은 {SelfName}의 막히지 않은 피해만큼 체력을 잃습니다."
+      },
+      "authorText": {
+        "ja": "|熱|{Value1}を得る。\n|排熱|して{Damage}ダメージを与える。\n防がれなかったダメージを次のターン開始時にもう一回与える。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 그 수치만큼 피해를 {Damage} 줍니다.\n{PlayerName}의 다음 턴 시작시, 대상은 막히지 않은 {SelfName}의 피해만큼 체력을 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HeatStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {OwnerName}'s turn, lose 1 of every 5 |Heat| ({HeatDamage}) and deal that much damage to each enemy.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}のターン終了時、持っている|熱|5点ごとに1減衰し、減衰した値と同じダメージを敵全体に与える。({HeatDamage})",
+        "ko": "{OwnerName}의 턴 종료 시, |작열| 5마다 1 감소하고, 감소한 수치만큼 모든 적에게 피해를 줍니다. ({HeatDamage})"
+      },
+      "authorText": {
+        "ja": "{OwnerName}のターン終了時、持っている|熱|5点ごとに|熱|が1減衰し、減衰した|熱|と同じ値のダメージを敵全体に与える。({HeatDamage})\nキーワード|排熱|は持っている|熱|を全て消費して効果を発動する。",
+        "ko": "{PlayerName}의 턴 종료시, |작열|의 20%를 소모하여 모든 적에게 그만큼 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "CautionStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, enter |Burst| and gain |Time Limit| <sprite=\"ManaSprite\" name=\"1\">.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|バースト|状態になり、|時間制限|<sprite=\"ManaSprite\" name=\"1\">を得る。",
+        "ko": "{PlayerName}의 턴 시작 시, |버스트|상태가 되고 |시간 제한| <sprite=\"ManaSprite\" name=\"1\">을 얻습니다."
+      },
+      "authorText": {
+        "ja": "{ターン開始時、|バースト|状態になり、|時間制限|<sprite=\"ManaSprite\" name=\"1\">を得る。",
+        "ko": "{PlayerName}의 턴 시작시, |버스트|상태가 되고 |시간 제한| <sprite=\"ManaSprite\" name=\"1\">을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Ignition",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each {Mana} spent|:\nGain {Value1} |Heat| and add a |Dark Matter| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|{Mana}를 지불할 때마다|:\n|작열|을 {Value1} 얻고 손에 |암흑 물질|을 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "|{Mana}를 지불할 시:|\n|작열|을 {Value1} 얻고 패에 |암흑 물질|을 한장 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "RecklessGamble",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nWhen you can't draw, |Exile| a random card from the hand first.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\nカードを引けない場合、先にランダムな手札1枚を|廃棄|する。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n카드를 뽑을 수 없다면, 먼저 손의 무작위 카드 1장을 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\nカードを引けないとき、ランダムな手札1枚を|廃棄|する。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n카드를 뽑을 수 없다면, 패의 무작위 카드 1장을 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "CollapsingStarStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} adds |Dark Matter| during this combat, draw {Level:plural one='% card.' other='% cards.'}\nWhenever {PlayerName} gains |Heat|, gain {Level} {Mana} for every 10 |Heat| gained.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中、{PlayerName}が|ダークマター|を加えるたび、カードを{Level}枚引く。\n{PlayerName}が|熱|を得るたび、得た|熱|10点ごとに{Mana}を{Level}回得る。",
+        "ko": "이번 전투 동안 {PlayerName}이(가) |암흑 물질|을 추가할 때마다 카드를 {Level}장 뽑습니다.\n{PlayerName}이(가) |작열|을 얻을 때마다, 얻은 |작열| 10마다 {Mana}를 {Level}번 얻습니다."
+      },
+      "authorText": {
+        "ja": "|ダークマター|を加えるたび、カードを{Level}枚引く。\n|熱|を得るたび、得た|熱|10点ごとに{Mana}を{Level}回得る。",
+        "ko": "{PlayerName}가 |암흑 물질|을 추가하면, 카드를 {Level}장 뽑습니다.\n {PlayerName}가 |작열|을 얻으면, 얻은 |작열| 10마다 {Mana}를 {Level}번 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SpaceScanner",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Dark Matter| to the draw pile.\n|Scry| {Scry}.\nDraw {Value2} card.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ダークマター|を{Value1}枚山札に加える。\n|占術|{Scry}。\nカードを{Value2}枚引く。",
+        "ko": "뽑을 카드 더미에 |암흑 물질|을 {Value1}장 추가합니다.\n|예지| {Scry}.\n카드를 {Value2}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "|ダークマター|を{Value1}枚山札に加える。|占術|{Scry}\nカードを{Value2}枚引く。",
+        "ko": "뽑을 카드 더미에 |암흑 물질|을 {Value1}장 추가합니다.\n|예지| {Scry}. 카드를 {Value2}장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "ExhibitEn.yaml",
+        "ExhibitJa.yaml",
+        "ExhibitKo.yaml"
+      ],
+      "path": [
+        "ControlRod",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Utsuho| are added to the card pool. Whenever a card is played, gain 1 |Heat|.",
+      "sourceResource": "ExhibitEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加える。|空|専用のカードがカードプールに加わる。カードを使用するたびに、|熱|1を得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |우츠호|의 전용 카드가 카드 풀에 추가됩니다. 카드를 사용할 때마다 |작열|을 1 얻습니다."
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|空|専用のカードが出現するようになる。カードをプレイするたびに、|熱|1を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |우츠호|의 전용 카드가 카드 풀에 추가됩니다. 카드를 사용할 때 마다 |작열|을 1 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EscapeVelocity",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Discard {Value2} random cards.\nDraw {Value1} cards.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 무작위로 {Value2}장 버립니다.\n카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "카드를 무작위로 {Value2}장 버리고 카드를 {Value1} 장 뽑습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Remember",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return any number of cards from |Exile| to the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|場にあるカードを任意の枚数だけ手札に戻す。",
+        "ko": "|소멸|된 카드 중 원하는 수만큼 골라 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ja": "|廃棄場|にあるカードを任意の枚数だけ手札に戻す。",
+        "ko": "|소멸|한 카드들을 골라 패로 가져옵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HeatVisorStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Until the next turn, prevent the next {Level} time{Level:plural one='' other='s'} {PlayerName} would take 10 or more damage until {PlayerName}'s next turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は次のターンまで、10ダメージ以上のライフ喪失を{Level}回無効化する。",
+        "ko": "다음 턴이 되기 전까지 {PlayerName}이(가) 받는 10 이상의 피해를 {Level}회 방지합니다."
+      },
+      "authorText": {
+        "ja": "次のターンまで{Level}回の10ダメージ以上のライフ喪失を無効化する。",
+        "ko": "다음 턴이 되기 전까지 받는 10 이상의 피해를 {Level}회 방지합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BlackHole",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Playing {SelfName} has no effect other than |Exiling| it from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}을(를) 사용해도 손에서 |소멸|되는 것 외에는 아무 효과가 없습니다."
+      },
+      "authorText": {
+        "ko": "{SelfName}을 사용하면 |소멸|할 뿐입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ZeroPoint",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When Pulled|: Gain {Shield} |Barrier| and add a |Copy| of {SelfName} to the hand with |Ethereal|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|牽引された時|：{Shield}|バリア|を得て、|虚無|を持つ{SelfName}の|複製|を1枚手札に加える。"
+      },
+      "authorText": {
+        "ja": "|牽引された時|：{Shield}|バリア|を得て、|虚無|を持つ{SelfName}の複製を1枚手札に加える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NuclearDive",
+        "UpgradedNonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Triple {PlayerName}'s |Heat|.\n|Vent| for damage.\n|Expel|: Gain half the vented |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 |작열|이 세 배가 됩니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n|퇴치|: 소모한 |작열|의 절반을 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 |작열|이 세배로 증가합니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n|퇴치|: 소모한 |작열|의 절반만큼 |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SpatialRend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Return {Value1} random cards from |Exile| to the hand.\nDeal {Damage} damage.\nFor each card returned, deal {Value2} more damage, or {doubleValue} if it had |Mass|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|場からランダムなカード{Value1}枚を手札に戻す。\n{Damage}ダメージを与える。\n戻したカード1枚ごとに与えるダメージを{Value2}増やす、戻したのが|質量体|ならばダメージを{doubleValue}増やす。"
+      },
+      "authorText": {
+        "ja": "|廃棄場|からランダムなカード{Value1}枚を手札に戻す。\n{Damage}ダメージを与える。\n戻したカード1枚ごとに与えるダメージを{Value2}増やす、戻したのが|質量体|ならばダメージを{doubleValue}増やす。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "WarpShield",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nPut {Value2} random cards from the draw pile into the hand.\nGain {Value1} |Barrier| for each card with |Mass| moved.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n뽑을 카드 더미에서 무작위 카드를 {Value2}장 손으로 가져옵니다.\n이동한 |응집| 카드 1장마다 |보호막|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n뽑을 카드 더미의 무작위 카드를 {Value2}장 패로 가져옵니다.\n|응집|한 만큼 |보호막|을 추가로 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HellGeyser",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\n|Vent| for damage.\nGain half of the vented |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n소모한 |작열|의 절반을 얻습니다."
+      },
+      "authorText": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n소모한 |작열|의 절반만큼 |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "BunkerDown",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|d:Debut: Gain {Shield} Barrier and set the cost of {SelfName} to {Mana}.|",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|d:初見：{Shield}バリアを得て、{SelfName}のコストを{Mana}にする。|",
+        "ko": "|방어|를 {Block} 얻습니다.\n|d:선보임: 보호막을 {Shield} 얻고, {SelfName}의 비용을 {Mana}로 설정합니다.|"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|初見|：{Shield}|バリア|を得て、このカードのコストを{Mana}にする。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|d:선보임: |보호막|을 {Shield} 얻고, {SelfName}의 비용이 {Mana} 감소합니다.|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "VacuumSlash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\nDiscard a random card.\nIf you |Pulled| a card with |Mass|, deal that much damage {Value1} additional time{Value1:plural one='' other='s'}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\nランダムな手札1枚を捨てる。\n|質量体|を|牽引|した場合、同じダメージをさらに{Value1}回与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n손의 무작위 카드 1장을 버립니다.\n|응집| 카드를 |응집|했다면, 같은 피해를 {Value1}번 더 줍니다."
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\nランダムな手札1枚を捨てる。\nこのカードで|質量体|を牽引した時、追加でダメージを{Value1}回与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n패의 무작위 카드를 한장 버립니다.\n|응집|했다면, 추가로 피해를 {Value1}번 더 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "StartReactor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Value1} |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|熱|{Value1}を得る。",
+        "ko": "{PlayerName}의 턴 종료 시, |작열|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}はターン終了時|熱|{Value1}を得る。",
+        "ko": "{PlayerName}의 턴 시작시 |작열|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "PlanetaryOrbit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Swap the draw and discard piles.\nDeal damage equal to the number of cards swapped to each enemy. ({Damage})\n|Pull| all cards with |Mass| that were swapped.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미와 버린 카드 더미를 바꿉니다.\n바뀐 카드 수만큼 모든 적에게 피해를 줍니다. ({Damage})\n바뀐 |응집| 카드를 모두 |응집|합니다."
+      },
+      "authorText": {
+        "ko": "뽑을 카드 더미와 버린 카드 더미를 바꿉니다.\n바뀐 카드의 수 만큼 모든 적에게 피해를 줍니다. ({Damage})\n바뀐 카드의 모든 |응집|카드를 |응집|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MassStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Utsuho| cards with random effects prioritize {SelfName}. When this occurs, the card is considered \"Pulled\".",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "무작위 효과를 가진 |우츠호|의 카드는 {SelfName}을 우선적으로 지정합니다. 이렇게 지정되는 것을 \"응집\"이라고 합니다."
+      },
+      "authorText": {
+        "ko": "|우츠호|의 무작위 카드 지정은 {SelfName}을 대상으로 합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "ChargingStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|熱|を得る。",
+        "ko": "{PlayerName}의 턴 종료 시, |작열|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "各ターンの終了時に|熱|を得る。",
+        "ko": "{PlayerName}의 턴 종료시 |작열|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SuperGiant",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nFor each other card with |Mass| in the hand, reduce the cost of {SelfName} by {Mana}.\n|When Pulled|: Reduce the cost of {SelfName} by {Mana}.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n손에 있는 다른 |응집| 카드 1장마다 {SelfName}의 비용이 {Mana} 감소합니다.\n|응집될 시|: {SelfName}의 비용이 {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n패의 다른 |응집|카드 마다, {SelfName}의 {Mana}비용이 감소합니다.\n|응집될 시|: {SelfName}의 비용이 {Mana}만큼 감소합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunlightReverie",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Flames| to the hand.\n|Choose|: |Exile| a random card from the draw pile or the discard pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火焔|を{Value1}枚手札に加える。\n|チョイス|：山札か捨て札からランダムなカード1枚を|廃棄|する。",
+        "ko": "|화염|을 {Value1}장 손에 추가합니다.\n|선택|: 뽑을 카드 더미 또는 버린 카드 더미에서 무작위 카드 1장을 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "|火焔|を2枚手札に加える。\n|チョイス|：ランダムな捨て札1枚を|廃棄|する、もしくはランダムな山札1枚を|廃棄|する。",
+        "ko": "|화염| 2장을 얻습니다.\n|선택|: 버린 카드 더미 또는 뽑을 카드 더미에서 1장을 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Fission",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a card from the hand.\nAdd a random upgraded |Red| attack and defense card to the hand. Mana of any color can be spent to pay their mana costs.\nGain {Value1} |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손에서 카드 1장을 |소멸|시킵니다.\n무작위 강화된 |빨간색| 공격 카드와 방어 카드를 각각 1장씩 손에 추가합니다. 해당 카드들의 마나 비용은 어떤 색의 마나로든 지불할 수 있습니다.\n|작열|을 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "손에서 카드를 한장 |소멸|시킵니다.\n무작위 |강화|된 |빨간색| 공격과 방어카드를 얻습니다. 해당 카드의 코스트는 임의의 마나로 지불할 수 있습니다.\n|작열|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NuclearStrike",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Vent| for damage to each enemy.\nGain X |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|냉각|하고 그 수치만큼 모든 적에게 피해를 줍니다.\n|작열|을 X 얻습니다."
+      },
+      "authorText": {
+        "ko": "|냉각|하고 그 수치만큼 모든 적에게 피해를 줍니다.\n|작열|을 {Value1} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunlightReverie",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| a random card from the discard pile.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "捨て札からランダムなカード1枚を|廃棄|する。",
+        "ko": "버린 카드 더미에서 무작위 카드 1장을 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "ランダムな捨て札1枚を|廃棄|する。",
+        "ko": "버린 카드 더미에서 1장을 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Reignition",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal damage equal to {Value1} times the number of cards in |Exile|. ({Damage})",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|廃棄|場にあるカードの枚数の{Value1}倍のダメージを与える。({Damage})"
+      },
+      "authorText": {
+        "ja": "|廃棄場|にあるカードの枚数の{Value1}倍のダメージを与える。({Damage})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "TurboFuelStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Level} {Mana} and draw {Level} cards, then |Exile| a random card from the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}を{Level}回得て、カードを{Level}枚引く。\nその後、ランダムな手札1枚を|廃棄|する。",
+        "ko": "{PlayerName}의 턴 시작 시, {Mana}를 {Level}번 얻고 카드를 {Level}장 뽑습니다.\n그 후 손의 무작위 카드를 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "ターン開始時、{Mana}を{Level}回得てカードを{Level}枚引く。\nその後、ランダムな手札1枚を廃棄する。",
+        "ko": "{PlayerName}의 턴 시작시, {Mana}를 {Level} 얻고 카드를 {Level}장 뽑습니다.\n그 후 손의 무작위 카드를 소멸시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NuclearDive",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Triple {PlayerName}'s |Heat|.\n|Vent| to deal {Damage} damage.\n|Expel|: Gain half of the vented |Heat|. ({halfVent})",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 |작열|이 세 배가 됩니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n|퇴치|: 소모한 |작열|의 절반을 얻습니다. ({halfVent})"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 |작열|이 세배로 증가합니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n|퇴치|: 소모한 |작열|의 절반만큼 |작열|을 얻습니다.({halfVent})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MassDriverStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card with |Mass| is |Pulled|, deal {Level} damage to each enemy.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|質量体|が|牽引|されるたび、敵全体に{Level}ダメージを与える。",
+        "ko": "|응집| 카드가 |응집|될 때마다, 모든 적에게 피해를 {Level} 줍니다."
+      },
+      "authorText": {
+        "ja": "|質量体|が牽引されるたび、敵全体に{Level}ダメージを与える。",
+        "ko": "|암흑 물질|을 사용할 때마다, 모든 적에게 피해를 {Level} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "ResonanceStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Resonance| deals {Level} additional damage.\nWhenever a card is |Exiled| that isn't {SourceCardName}, add a |Resonance| to the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|共振|のダメージが{Level}増加する。\n{SourceCardName}以外のカードが|廃棄|されるたび、|共振|を1枚手札に加える。",
+        "ko": "|공명|의 피해가 {Level} 증가합니다.\n{SourceCardName} 이외의 카드가 |소멸|될 때마다, |공명|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ja": "カードを|廃棄|するたび、|共振|を1枚手札に加える。",
+        "ko": "|공명|가 피해를 추가로 {Level} 줍니다.\n|공명| 이외의 카드가 |소멸|되면, |공명|을 1장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Coolant",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Kicker| {Mana}: Gain {Value2} Firepower.\nGain {Value1} |Spirit|.\nDiscard all non-defense cards from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|キッカー|{Mana}：火力{Value2}を得る。\n|霊力|{Value1}を得る。\n防御カード以外のカードを手札からすべて捨てる。",
+        "ko": "|전력| {Mana}: 화력을 {Value2} 얻습니다.\n|영력|을 {Value1} 얻습니다.\n손에서 방어 카드가 아닌 카드를 전부 버립니다."
+      },
+      "authorText": {
+        "ja": "|キッカー|{Mana}：|火力|{Value2}を得る。\n|霊力|{Value1}を得る。\n防御カード以外のカードをすべて捨てる。",
+        "ko": "|전력| {Mana}: 화력을 {Value2} 얻습니다.\n|영력|을 {Value1} 얻습니다.\n손의 방어카드가 아닌 카드를 전부 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "MaintainReactionStatus",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Maintain Reaction",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "継続反応",
+        "ko": "유지보수"
+      },
+      "authorText": {
+        "ja": "反応継続",
+        "ko": "유지 보수"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "PlasmaBurnStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, {OwnerName} loses {Level} life.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}の次のターン開始時、{OwnerName}はライフを{Level}失う。",
+        "ko": "{PlayerName}의 다음 턴 시작 시, {OwnerName}의 체력이 {Level} 감소합니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}の次のターン開始時、ライフを{Level}失う。",
+        "ko": "{PlayerName}의 다음 턴 시작시, {OwnerName}은 체력을 {Level} 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "HeatWave",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\nTrigger |Heat| twice without losing any |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱|{Value1}を得る。\n|熱|を失わずに|熱|の効果を2回発動する。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|작열|을 잃지 않고 |작열|의 효과를 2번 발동합니다."
+      },
+      "authorText": {
+        "ja": "|熱|{Value1}を得る。|熱|を失わず|熱|の2倍の効果を発動する。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|작열|이 소모되지 않고 두번 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "AbyssNova",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage. For each card with |Mass| on the |Battlefield|, {SelfName} deals {Value1} more damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다. |전장|에 있는 |응집| 카드 1장마다 {SelfName}의 피해가 {Value1} 증가합니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다. |전장|의 |응집|카드 마다, {SelfName}가 추가로 피해를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NuclearDive",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Double {PlayerName}'s |Heat|.\n|Vent| to deal {Damage} damage.\n|Expel|: Gain half of the vented |Heat|. ({halfVent})",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 |작열|이 두 배가 됩니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n|퇴치|: 소모한 |작열|의 절반을 얻습니다. ({halfVent})"
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 |작열|이 두배로 증가합니다.\n|냉각|하고 피해를 {Damage} 줍니다.\n|퇴치|: 소모한 |작열|의 절반만큼 |작열|을 얻습니다.({halfVent})"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "FixedStarStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, |Retain| up to a certain amount of cards this turn. All |Dark Matter| gain |Auto-Exile| when drawn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、このターン手札を一定枚数まで|保留|する。全ての|ダークマター|は引いた時に|自動廃棄|を得る。",
+        "ko": "{PlayerName}의 턴 종료 시, 이번 턴 동안 카드를 일정 수만큼 |보존|합니다. 모든 |암흑 물질|은 뽑을 때 |자동 소멸|을 얻습니다."
+      },
+      "authorText": {
+        "ja": "ターン終了時、手札を指定枚数まで|保留|する。この戦闘中、全ての|ダークマター|はドローされた時|自動廃棄|を得る。",
+        "ko": "{PlayerName}의 턴 종료시, 무작위 카드를 일시|보존| 합니다.\n모든 |암흑 물질|이 이 전투 동안 드로우 했을 경우 |자동소멸|을 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "DarkMatter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When {SelfName} enters the hand|: |Retain| it this turn.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{SelfName}が手札に加わった時|：このターンの間|保留|を得る。",
+        "ko": "|{SelfName}이(가) 손에 들어올 때|: 이번 턴 동안 |보존|됩니다."
+      },
+      "authorText": {
+        "ja": "|手札に加わった時|：このターンの間|保留|を得る。",
+        "ko": "|뽑을때 발동|: 이번 턴 |보존|됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HeatVisorStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Until the next turn, prevent the next time {PlayerName} would take 10 or more damage.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}は次のターンまで、10ダメージ以上のライフ喪失を1回無効化する。",
+        "ko": "다음 턴이 되기 전까지 {PlayerName}이(가) 받는 10 이상의 피해를 1회 방지합니다."
+      },
+      "authorText": {
+        "ja": "次のターンまでの10ダメージ以上ライフ喪失を無効化する。",
+        "ko": "다음 턴이 되기 전까지 받는 10 이상의 피해를 몇회 방지합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EternityEngine",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|While in hand|: At the start of {PlayerName}'s turn, gain {Value1} |Firepower| and |Exile| a random card from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴 시작 시 |화력|을 {Value1} 얻고 손의 무작위 카드를 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ko": "|손에 있을 경우:| {PlayerName}의 턴 시작시 |화력|을 {Value1} 얻고 패의 무작위 카드를 |소멸|시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "GravityWellStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain |Barrier| and add a |Dark Matter| to the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 종료 시 |보호막|을 얻고 |암흑 물질|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 종료시 |보호막|을 얻고 |암흑 물질|을 1장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "ChargingStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of {PlayerName}'s turn, gain {Level} |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン終了時、|熱|{Level}を得る。",
+        "ko": "{PlayerName}의 턴 종료 시, |작열|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "各ターンの終了時に|熱|{Level}を得る。",
+        "ko": "{PlayerName}의 턴 종료시 |작열|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Intention",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "IntentionEn.yaml",
+        "IntentionJa.yaml",
+        "IntentionKo.yaml"
+      ],
+      "path": [
+        "PullIntention",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName} will deal additional damage based on the number of cards with |Mass| in the hand.",
+      "sourceResource": "IntentionEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{OwnerName}は手札にある|質量体|の枚数に応じて追加のダメージを与える。",
+        "ko": "{OwnerName}이(가) 손에 있는 |응집| 카드 수에 따라 추가 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "{OwnerName}はあなたの手札にある|質量体|の枚数によって追加のダメージを与える。",
+        "ko": "{OwnerName}가 손의 암흑 물질의 수를 기반으로 추가 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "PlasmaBurn",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\n|Vent| for damage.\nAt the start of {PlayerName}'s next turn, the target loses life equal to {SelfName}'s unblocked damage.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|熱|{Value1}を得る。\n|排熱|してダメージを与える。\n{PlayerName}の次のターン開始時、対象は{SelfName}で防がれなかったダメージと同じだけライフを失う。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n{PlayerName}의 다음 턴 시작 시, 대상은 {SelfName}의 막히지 않은 피해만큼 체력을 잃습니다."
+      },
+      "authorText": {
+        "ja": "|熱|{Value1}を得る。\n|排熱|してダメージを与える。\n防がれなかったダメージを次のターン開始時にもう一回与える。",
+        "ko": "|작열|을 {Value1} 얻습니다.\n|냉각|하고 그 수치만큼 피해를 줍니다.\n{PlayerName}의 다음 턴 시작시, 대상은 막히지 않은 {SelfName}의 피해만큼 체력을 잃습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "EscapeVelocity",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\nDiscard {Value2} random cards.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다.\n카드를 무작위로 {Value2}장 버립니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1} 장 뽑고 카드를 무작위로 {Value2}장 버립니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "Dojo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} draws a card outside of the draw step, |Upgrade| it.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 뽑을 때마다, 그 카드를 |강화|합니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}가 턴 시작시 이외에 카드를 뽑을 경우, 그 카드를 |강화|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "NightFalls",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Add |Dark Matter| to the hand until it is full.\nDeal damage equal to {Value1} times the cards with |Mass| in the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "손이 가득 찰 때까지 |암흑 물질|을 손에 추가합니다.\n손에 있는 |응집| 카드 수의 {Value1}배만큼 피해를 줍니다."
+      },
+      "authorText": {
+        "ko": "패가 꽉찰때까지 |암흑 물질|을 얻습니다.\n패의 |응집|카드마다 피해를 {Value1} 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "PlanetaryOrbit",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "This does not change the order of the draw and discard piles.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "뽑을 카드 더미와 버린 카드 더미의 순서는 바뀌지 않습니다."
+      },
+      "authorText": {
+        "ko": "그렇다고 해서 더미의 순서가 변경되지는 않습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "TurboFuelStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Mana}{Mana} and draw some cards, then |Exile| a random card from the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、{Mana}{Mana}を得て、カードを引く。\nその後、ランダムな手札1枚を|廃棄|する。",
+        "ko": "{PlayerName}의 턴 시작 시, {Mana}{Mana}를 얻고 카드를 뽑습니다.\n그 후 손의 무작위 카드를 |소멸|시킵니다."
+      },
+      "authorText": {
+        "ja": "ターン開始時、{Mana}{Mana}を得てカードを引く。\nその後、ランダムな手札1枚を廃棄する。",
+        "ko": "{PlayerName}의 턴 시작시, {Mana}{Mana}를 얻고 카드를 뽑습니다.\n그 후 손의 무작위 카드를 소멸시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "ResonanceStatus",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Resonance| deals additional damage.\nWhenever a card is |Exiled| that isn't |Resonance|, add a |Resonance| to the hand.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|共振|のダメージが増加する。\n|共振|以外のカードが|廃棄|されるたび、|共振|を1枚手札に加える。",
+        "ko": "|공명|의 피해가 증가합니다.\n|공명| 이외의 카드가 |소멸|될 때마다, |공명|을 손에 1장 추가합니다."
+      },
+      "authorText": {
+        "ja": "カードを|廃棄|するたび、|共振|を1枚手札に加える。",
+        "ko": "|공명|가 피해를 추가로 줍니다.\n|공명| 이외의 카드가 |소멸|되면, |공명|을 1장 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "WasteNotStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is |Exiled|, gain {Level} |Heat|.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드가 |소멸|될 때마다, |작열|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ko": "카드가 |소멸|할때, |작열|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "UltimateSkillEn.yaml",
+        "UltimateSkillJa.yaml",
+        "UltimateSkillKo.yaml"
+      ],
+      "path": [
+        "UtsuhoUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy. |Accurate|\nAdd a |Dark Matter| to the hand, draw pile and discard pile.",
+      "sourceResource": "UltimateSkillEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "모든 적에게 피해를 {Damage} 줍니다. |명중|\n손, 뽑을 카드 더미, 버린 카드 더미에 |암흑 물질|을 1장씩 추가합니다."
+      },
+      "authorText": {
+        "ko": "모든 적에게 피해를 {Damage}줍니다. |명중|\n패, 뽑을 카드 더미, 버린 카드 더미에 |암흑 물질|을 추가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunSpot",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\nAdd {Value2} |Dark Matter| to the hand.\nWhenever a |Dark Matter| is played, trigger |Heat| twice without losing any |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 손에 {Value2}장 추가합니다.\n|암흑 물질|을 사용할 때마다, |작열|을 잃지 않고 |작열|의 효과를 2번 발동합니다."
+      },
+      "authorText": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 손에 {Value2}장 추가합니다.\n|암흑 물질|을 사용할시, |작열|이 소모되지 않고 두번 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectJa.yaml",
+        "StatusEffectKo.yaml"
+      ],
+      "path": [
+        "HotSpringStatus",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, gain {Count} |Radiation|; increase by {Level} every turn.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|放射能|{Count}を得る。得られる量は毎ターン{Level}ずつ増える。",
+        "ko": "{PlayerName}의 턴 시작 시, |방사능|을 {Count} 얻습니다. 이 값은 매 턴 {Level}씩 증가합니다."
+      },
+      "authorText": {
+        "ja": "ターン開始時、|放射能|{Level}を得る。\n;毎ターン{Level}増える。。",
+        "ko": "{PlayerName}의 턴 시작시 |방사능|을 {Count}얻습니다. 매 턴마다 {Level}씩 증가합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "ExpandingBrilliance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value2} card.\nApply {Value1} |Temporary Firepower Down| to each enemy.\n|Upgrade| a card in the hand until the end of combat.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value2}장 뽑습니다.\n모든 적에게 |일시 화력 저하|를 {Value1} 부여합니다.\n이번 전투 동안 손의 카드 1장을 |강화|합니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value2}장 뽑습니다.\n모든 적에게 |일시 화력 감소|를 {Value1} 부여합니다.\n이번 전투 동안 손의 카드를 한장 |강화|합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "WhiteHole",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "Playing {SelfName} has no effect other than |Exiling| it from the hand.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{SelfName}을(를) 사용해도 손에서 |소멸|되는 것 외에는 아무 효과가 없습니다."
+      },
+      "authorText": {
+        "ko": "{SelfName}을 사용하면 |소멸|될 뿐입니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "Utsuho character mod",
+      "resources": [
+        "CardEn.yaml",
+        "CardJa.yaml",
+        "CardKo.yaml"
+      ],
+      "path": [
+        "SunSpot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Heat|.\nWhenever a |Dark Matter| is played, trigger |Heat| twice without losing any |Heat|.",
+      "sourceResource": "CardEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 사용할 때마다, |작열|을 잃지 않고 |작열|의 효과를 2번 발동합니다."
+      },
+      "authorText": {
+        "ko": "|작열|을 {Value1} 얻습니다.\n|암흑 물질|을 사용할시, |작열|이 소모되지 않고 두번 발동합니다."
+      }
+    }
+  ]
+}

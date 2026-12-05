@@ -1,0 +1,23 @@
+{
+  "Title": "翻译全部 Mod",
+  "Description": "为《东方光耀夜》工坊模组补充玩法、事件与界面的缺失译文。术语沿用游戏官方译法，补丁随游戏的语言设置载入。请与对应的原模组一起使用。\n\n覆盖随模组、字段和可用译文而异，并随原模组更新持续维护。目标语言为简体中文、繁体中文、英语、日语、韩语、西班牙语（西班牙）、法语、德语、乌克兰语、俄语、匈牙利语、波兰语和越南语。作者已有的译文和风味文本默认由原模组提供。在模组设置（Mod Options）中开启 Translation › ReplaceAuthorTranslations，可改用本补丁修订的作者已译语言；各模组的原文语言不会被改动。\n\n原模组内容与署名归各自作者。",
+  "Brief": "为已收录的工坊模组补充卡牌、展品、状态、事件和界面的缺失译文。",
+  "Changelog": [
+    "v0.2.1:\nAll supported mods updated to their 2026-12-04 Workshop versions (10 updated mods plus the new LBOL PvP), with a security rescan and a fresh owner review of each. Kanako now follows the author's own Japanese and Chinese, and its card names follow the author's new English names. New: Mokou's achievement pop-ups and Sanae's new Mystia barbecue lines are translated. Many terms now match the game's official words (Spell Card, Exhibit, Barrier and others).",
+    "v0.2.0:\nEvent narration and dialogue are now translated. All supported mods updated to their 2026-12-01 Workshop versions, including the new Konpaku Youmu and Remilia Scarlet mods, with a fresh owner review and security scan of every changed mod. Text built into mod code is now covered for more mods: Kagerou's story lines, the Electronic Cricket window, Kanako's spell names and prompts, Sanae's Kogasa lines, Youmu's delivery event and StS Stuff enemy nameplates.",
+    "v0.1.0:\nInitial release: missing-language translations for 82 Workshop mods, plus optional replacements for authors' own translations (Translation › ReplaceAuthorTranslations, off by default)."
+  ],
+  "Version": "0.2.1",
+  "Author": "Lvalon",
+  "Tags": [
+    "Translation"
+  ],
+  "PublishedFileId": 3846566641,
+  "GUID": "lbol.workshop.translate-all",
+  "Dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "neo.lbol.frameworks.entitySideloader"
+  ],
+  "AuthorId": 76561199402689541,
+  "LastUpdateTime": 1795754708
+}

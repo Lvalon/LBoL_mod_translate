@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "workshopId": "3573057404",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "FullEliteBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Full Elite",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "全员精英",
+        "zh-Hant": "全員精英",
+        "ja": "全員エリート",
+        "es": "Élite total",
+        "fr": "Tous en élite",
+        "de": "Nur Elite",
+        "uk": "Суцільна еліта",
+        "ru": "Сплошная элита",
+        "hu": "Csupa elit",
+        "pl": "Same elity",
+        "vi": "Toàn Tinh Nhuệ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "FullEliteBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All normal encounters contain an elite enemy instead. At the start of the run, draft {Value1} cards and gain {Value2} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "每场普通战斗中都会出现精英敌人。开局时选取 {Value1} 张牌，并获得 {Value2} <sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "每場普通戰鬥中都會出現精英敵人。開局時選取 {Value1} 張牌，並獲得 {Value2} <sprite=\"Point\" name=\"Power\">。",
+        "ja": "すべての通常戦闘にエリートが出現する。ゲーム開始時にカードを{Value1}枚選び、{Value2}<sprite=\"Point\" name=\"Power\">を得る。",
+        "es": "En todos los encuentros normales aparece un enemigo de élite. Al comenzar la partida, elige {Value1:plural one='% carta' other='% cartas'} y gana {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "fr": "Un ennemi d’élite apparaît dans chaque combat normal. Au début de la partie, choisissez {Value1:plural one='% carte' other='% cartes'} et gagnez {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "de": "In jeder normalen Begegnung tritt ein Elitegegner auf. Wähle zu Beginn des Durchlaufs {Value1:plural one='% Karte' other='% Karten'} und erhalte {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "uk": "У кожному звичайному бою з’являється елітний ворог. На початку забігу вибери {Value1:plural one='% карту' few='% карти' many='% карт' other='% карти'} й отримай {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "ru": "В каждом обычном бою появляется элитный враг. В начале забега выбери {Value1:plural one='% карту' few='% карты' many='% карт' other='% карты'} и получи {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "hu": "Minden normál csatában megjelenik egy elit ellenfél. A menet elején válassz {Value1} lapot, és szerezz {Value2} <sprite=\"Point\" name=\"Power\">-t.",
+        "pl": "W każdym zwykłym starciu pojawia się elitarny wróg. Na początku rozgrywki wybierz {Value1:plural one='% kartę' few='% karty' many='% kart' other='% karty'} i zyskaj {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "vi": "Kẻ địch tinh nhuệ xuất hiện trong mọi trận chiến thường. Khi bắt đầu lượt chạy, chọn {Value1} lá bài và nhận {Value2} <sprite=\"Point\" name=\"Power\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "RainbowFullEliteBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rainbow Full Elite",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "彩虹全员精英",
+        "zh-Hant": "彩虹全員精英",
+        "ja": "虹色全員エリート",
+        "es": "Élite total arcoíris",
+        "fr": "Tous en élite arc-en-ciel",
+        "de": "Nur Elite: Regenbogen",
+        "uk": "Веселкова суцільна еліта",
+        "ru": "Радужная сплошная элита",
+        "hu": "Szivárványos csupa elit",
+        "pl": "Same elity (tęczowe)",
+        "vi": "Toàn Tinh Nhuệ Cầu Vồng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "RainbowFullEliteBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All normal encounters contain an elite enemy instead. Elites of ALL acts are added to the encounter pool and are scaled appropriately (surely). At the start of the run, draft {Value1} cards and gain {Value2} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "每场普通战斗中都会出现精英敌人。各幕的精英敌人均有可能出现，强度按当前幕调整。开局时选取 {Value1} 张牌，并获得 {Value2} <sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "每場普通戰鬥中都會出現精英敵人。各幕的精英敵人均有可能出現，強度按當前幕調整。開局時選取 {Value1} 張牌，並獲得 {Value2} <sprite=\"Point\" name=\"Power\">。",
+        "ja": "すべての通常戦闘にエリートが出現する。全章のエリートが遭遇候補に加わり、出現する章に応じて強さが調整される。ゲーム開始時にカードを{Value1}枚選び、{Value2}<sprite=\"Point\" name=\"Power\">を得る。",
+        "es": "En todos los encuentros normales aparece un enemigo de élite. Pueden aparecer enemigos de élite de todos los actos y su fuerza se ajusta al acto actual. Al comenzar la partida, elige {Value1:plural one='% carta' other='% cartas'} y gana {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "fr": "Un ennemi d’élite apparaît dans chaque combat normal. Les ennemis d’élite de tous les actes peuvent apparaître. Leur force est ajustée à l’acte en cours. Au début de la partie, choisissez {Value1:plural one='% carte' other='% cartes'} et gagnez {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "de": "In jeder normalen Begegnung tritt ein Elitegegner auf. Elitegegner aus allen Akten können auftauchen. Ihre Stärke wird an den aktuellen Akt angepasst. Wähle zu Beginn des Durchlaufs {Value1:plural one='% Karte' other='% Karten'} und erhalte {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "uk": "У кожному звичайному бою з’являється елітний ворог. Можуть з’явитися елітні вороги з усіх актів. Їхня сила відповідає поточному акту. На початку забігу вибери {Value1:plural one='% карту' few='% карти' many='% карт' other='% карти'} й отримай {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "ru": "В каждом обычном бою появляется элитный враг. Возможны встречи с элитными врагами всех актов. Их сила подстраивается под текущий акт. В начале забега выбери {Value1:plural one='% карту' few='% карты' many='% карт' other='% карты'} и получи {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "hu": "Minden normál csatában megjelenik egy elit ellenfél. Az összes szín elit ellenfelei felbukkanhatnak. Erejük az aktuális színhez igazodik. A menet elején válassz {Value1} lapot, és szerezz {Value2} <sprite=\"Point\" name=\"Power\">-t.",
+        "pl": "W każdym zwykłym starciu pojawia się elitarny wróg. Elitarni wrogowie ze wszystkich aktów mogą się pojawić. Ich siła jest dostosowywana do bieżącego aktu. Na początku rozgrywki wybierz {Value1:plural one='% kartę' few='% karty' many='% kart' other='% karty'} i zyskaj {Value2} <sprite=\"Point\" name=\"Power\">.",
+        "vi": "Kẻ địch tinh nhuệ xuất hiện trong mọi trận chiến thường. Kẻ địch tinh nhuệ từ mọi chương đều có thể xuất hiện, với sức mạnh được điều chỉnh theo chương hiện tại. Khi bắt đầu lượt chạy, chọn {Value1} lá bài và nhận {Value2} <sprite=\"Point\" name=\"Power\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "StartingDraftBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "|FE Bonus| Starting Draft",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "|全员精英奖励| 抽选起始牌",
+        "zh-Hant": "|全員精英獎勵| 抽選起始牌",
+        "ja": "|全員エリートの特典| 初期カード選択",
+        "es": "|Bonificación de Élite total| Selección inicial",
+        "fr": "|Bonus Tous en élite| Sélection initiale",
+        "de": "|Nur-Elite-Bonus| Startkartenauswahl",
+        "uk": "|Бонус суцільної еліти| Вибір початкових карт",
+        "ru": "|Бонус сплошной элиты| Выбор стартовых карт",
+        "hu": "|Csupa elit bónusz| Kezdőlapok választása",
+        "pl": "|Premia Samych elit| Wybór kart początkowych",
+        "vi": "|Thưởng Toàn Tinh Nhuệ| Chọn Bài Khởi Đầu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "StartingDraftBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draft {Value1} cards before the debut.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "开局前选取 {Value1} 张牌。",
+        "zh-Hant": "開局前選取 {Value1} 張牌。",
+        "ja": "ゲーム開始前にカードを{Value1}枚選ぶ。",
+        "es": "Elige {Value1:plural one='% carta' other='% cartas'} antes de comenzar.",
+        "fr": "Choisissez {Value1:plural one='% carte' other='% cartes'} avant le début de la partie.",
+        "de": "Wähle vor Beginn {Value1:plural one='% Karte' other='% Karten'} aus.",
+        "uk": "До початку забігу вибери {Value1:plural one='% карту' few='% карти' many='% карт' other='% карти'}.",
+        "ru": "Перед началом забега выбери {Value1:plural one='% карту' few='% карты' many='% карт' other='% карты'}.",
+        "hu": "Kezdés előtt válassz {Value1} lapot.",
+        "pl": "Przed rozpoczęciem rozgrywki wybierz {Value1:plural one='% kartę' few='% karty' many='% kart' other='% karty'}.",
+        "vi": "Chọn {Value1} lá bài trước khi bắt đầu lượt chạy."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "PowerBonusBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "|FE Bonus| Extra Power",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "|全员精英奖励| 额外能量",
+        "zh-Hant": "|全員精英獎勵| 額外能量",
+        "ja": "|全員エリートの特典| 追加パワー",
+        "es": "|Bonificación de Élite total| Energía extra",
+        "fr": "|Bonus Tous en élite| Omnipotence supplémentaire",
+        "de": "|Nur-Elite-Bonus| Zusätzliche Energie",
+        "uk": "|Бонус суцільної еліти| Додаткові очки сили",
+        "ru": "|Бонус сплошной элиты| Дополнительная сила",
+        "hu": "|Csupa elit bónusz| Többleterő",
+        "pl": "|Premia Samych elit| Dodatkowa energia",
+        "vi": "|Thưởng Toàn Tinh Nhuệ| Năng Lượng Bổ Sung"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "PowerBonusBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\"> at the start of the run.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "开局时获得 {Value1} <sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "開局時獲得 {Value1} <sprite=\"Point\" name=\"Power\">。",
+        "ja": "ゲーム開始時に{Value1}<sprite=\"Point\" name=\"Power\">を得る。",
+        "es": "Gana {Value1} <sprite=\"Point\" name=\"Power\"> al comenzar la partida.",
+        "fr": "Gagnez {Value1} <sprite=\"Point\" name=\"Power\"> au début de la partie.",
+        "de": "Erhalte zu Beginn des Durchlaufs {Value1} <sprite=\"Point\" name=\"Power\">.",
+        "uk": "На початку забігу отримай {Value1} <sprite=\"Point\" name=\"Power\">.",
+        "ru": "В начале забега получи {Value1} <sprite=\"Point\" name=\"Power\">.",
+        "hu": "A menet elején szerezz {Value1} <sprite=\"Point\" name=\"Power\">-t.",
+        "pl": "Na początku rozgrywki zyskaj {Value1} <sprite=\"Point\" name=\"Power\">.",
+        "vi": "Nhận {Value1} <sprite=\"Point\" name=\"Power\"> khi bắt đầu lượt chạy."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "BlockToysBonusBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "|FE Bonus| Block Toys",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "|全员精英奖励| 积木玩具",
+        "zh-Hant": "|全員精英獎勵| 積木玩具",
+        "ja": "|全員エリートの特典| 積み木おもちゃ",
+        "es": "|Bonificación de Élite total| Bloques de juguete",
+        "fr": "|Bonus Tous en élite| Blocs Jouets",
+        "de": "|Nur-Elite-Bonus| Spielzeugblöcke",
+        "uk": "|Бонус суцільної еліти| Іграшкові Кубики",
+        "ru": "|Бонус сплошной элиты| Фигурки-блоки",
+        "hu": "|Csupa elit bónusz| Kockajáték",
+        "pl": "|Premia Samych elit| Klocki do Zabawy",
+        "vi": "|Thưởng Toàn Tinh Nhuệ| Khối đồ chơi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "BlockToysBonusBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start with |Block Toys| exhibit.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "初始持有展品|积木玩具|。",
+        "zh-Hant": "初始持有展品|積木玩具|。",
+        "ja": "展示品|積み木おもちゃ|を持った状態で始まる。",
+        "es": "Empieza con la exhibición |Bloques de juguete|.",
+        "fr": "Commencez avec la merveille |Blocs Jouets|.",
+        "de": "Beginne mit dem Ausstellungsstück |Spielzeugblöcke|.",
+        "uk": "Почни забіг із експонатом |Іграшкові Кубики|.",
+        "ru": "Начни забег с экспонатом |Фигурки-блоки|.",
+        "hu": "A |Kockajáték| kiállított tárggyal kezdesz.",
+        "pl": "Rozpoczynasz z eksponatem |Klocki do Zabawy|.",
+        "vi": "Bắt đầu với chứng vật |Khối đồ chơi|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "AllRewardExhibit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "|FE Bonus| Reward Exhibit",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "|全员精英奖励| 展品奖励",
+        "zh-Hant": "|全員精英獎勵| 展品獎勵",
+        "ja": "|全員エリートの特典| 展示品報酬",
+        "es": "|Bonificación de Élite total| Exhibición como recompensa",
+        "fr": "|Bonus Tous en élite| Merveille en récompense",
+        "de": "|Nur-Elite-Bonus| Ausstellungsstück als Belohnung",
+        "uk": "|Бонус суцільної еліти| Експонат у нагороду",
+        "ru": "|Бонус сплошной элиты| Экспонат в награду",
+        "hu": "|Csupa elit bónusz| Kiállított tárgy jutalomként",
+        "pl": "|Premia Samych elit| Eksponat w nagrodę",
+        "vi": "|Thưởng Toàn Tinh Nhuệ| Nhận Chứng Vật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "AllRewardExhibit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "All fights reward an exhibit as an elite would.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "所有战斗都像精英战一样奖励一件展品。",
+        "zh-Hant": "所有戰鬥都像精英戰一樣獎勵一件展品。",
+        "ja": "すべての戦闘で、エリート戦と同様に展示品が報酬に出る。",
+        "es": "Todos los combates dan una exhibición, como los encuentros de élite.",
+        "fr": "Tous les combats donnent une merveille en récompense, comme les combats d’élite.",
+        "de": "Jeder Kampf gewährt wie ein Elitekampf ein Ausstellungsstück als Belohnung.",
+        "uk": "За кожен бій дають експонат, як за бій з елітою.",
+        "ru": "За любой бой выдаётся экспонат, как за элитный.",
+        "hu": "Minden csatáért jár egy kiállított tárgy, akárcsak az elit csatákért.",
+        "pl": "Każda walka nagradza eksponatem, tak jak walka elitarna.",
+        "vi": "Mọi trận chiến đều thưởng một chứng vật như khi đánh kẻ địch tinh nhuệ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "DisableStartingBonuses",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "|FE Bonus| Disable starting bonuses",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "|全员精英奖励| 关闭初始奖励",
+        "zh-Hant": "|全員精英獎勵| 關閉初始獎勵",
+        "ja": "|全員エリートの特典| 初期特典なし",
+        "ko": "|정예 총 출동 보너스| 시작 보너스 비활성화",
+        "es": "|Bonificación de Élite total| Sin bonificaciones iniciales",
+        "fr": "|Bonus Tous en élite| Sans bonus de départ",
+        "de": "|Nur-Elite-Bonus| Startboni deaktivieren",
+        "uk": "|Бонус суцільної еліти| Вимкнути початкові бонуси",
+        "ru": "|Бонус сплошной элиты| Отключить стартовые бонусы",
+        "hu": "|Csupa elit bónusz| Kezdőbónuszok kikapcsolása",
+        "pl": "|Premia Samych elit| Wyłącz premie początkowe",
+        "vi": "|Thưởng Toàn Tinh Nhuệ| Tắt thưởng khởi đầu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "FullElite",
+      "resources": [
+        "FullElite.Resources.JadeboxesEn.yaml",
+        "FullElite.Resources.JadeboxesKo.yaml"
+      ],
+      "path": [
+        "DisableStartingBonuses",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Disables starting draft and Power bonuses. Only recommended if other bonuses are chosen, i.e., |Best Collection|.",
+      "sourceResource": "FullElite.Resources.JadeboxesEn.yaml",
+      "values": {
+        "zh-Hans": "关闭起始牌抽选及初始能量奖励。建议仅在选用了|精挑细选|等其他奖励时开启。",
+        "zh-Hant": "關閉起始牌抽選及初始能量獎勵。建議僅在選用了|精挑細選|等其他獎勵時開啟。",
+        "ja": "初期カード選択と追加パワーを無効にする。|選りすぐり|など、他の特典を選んだ場合のみ推奨。",
+        "ko": "초기 카드 선택과 파워 보너스를 비활성화합니다. |최고작 엄선| 등 다른 보너스를 선택한 경우에만 권장합니다.",
+        "es": "Desactiva la selección inicial de cartas y la energía extra. Solo se recomienda si has elegido otras bonificaciones, como |Mejor Colección|.",
+        "fr": "Désactive la sélection initiale de cartes et le bonus d’omnipotence. Recommandé uniquement si vous choisissez d’autres bonus, comme |Meilleure Collection|.",
+        "de": "Deaktiviert die Startkartenauswahl und den Energiebonus. Nur empfohlen, wenn du weitere Boni wie |Große Auswahl| auswählst.",
+        "uk": "Вимикає вибір початкових карт і нарахування бонусних очок сили. Рекомендовано лише за умови вибору інших бонусів, як-от |Найкраща Колекція|.",
+        "ru": "Отключает выбор стартовых карт и бонус силы. Рекомендуется только при выборе других бонусов, например |Лучшая коллекция|.",
+        "hu": "Kikapcsolja a kezdőlapok kiválasztását és az erőbónuszt. Csak akkor ajánlott, ha más bónuszt is választasz, például a |Legjobb Gyűjtemény| bónuszt.",
+        "pl": "Wyłącza wybór kart początkowych i premię do energii. Zalecane tylko po wybraniu innych premii, takich jak |Najlepsza kolekcja|.",
+        "vi": "Tắt chọn bài khởi đầu và năng lượng thưởng. Chỉ nên dùng khi đã chọn phần thưởng khác như |Lựa Chọn Cẩn Thận|."
+      }
+    }
+  ]
+}

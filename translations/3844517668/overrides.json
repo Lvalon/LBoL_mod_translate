@@ -1,0 +1,1794 @@
+{
+  "schema": 1,
+  "workshopId": "3844517668",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/ExhibitsEn.yaml",
+        "localization/ExhibitsJa.yaml",
+        "localization/ExhibitsKo.yaml",
+        "localization/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_ElectronicPet",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Electronic Pet",
+      "sourceResource": "localization/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "電子寵物",
+        "es": "Mascota electrónica",
+        "fr": "Animal de compagnie électronique",
+        "de": "Elektronisches Haustier",
+        "uk": "Електронний улюбленець",
+        "ru": "Электронный питомец",
+        "hu": "Elektronikus házi kedvenc",
+        "pl": "Elektroniczny pupil",
+        "vi": "Thú cưng điện tử"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/ExhibitsEn.yaml",
+        "localization/ExhibitsJa.yaml",
+        "localization/ExhibitsKo.yaml",
+        "localization/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_ElectronicPet",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Click this exhibit to open the \"Electronic Cricket\" debug window.\nUse the × at the top-right to close it.",
+      "sourceResource": "localization/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "點擊此展品可開啟「電子鬥蛐蛐」偵錯視窗。\n點擊右上角的 × 可關閉視窗。",
+        "es": "Haz clic en esta exhibición para abrir la ventana de depuración de «Grillo electrónico».\nPulsa la × de la esquina superior derecha para cerrarla.",
+        "fr": "Cliquez sur cette merveille pour ouvrir la fenêtre de débogage « Grillon électronique ».\nCliquez sur le × en haut à droite pour la fermer.",
+        "de": "Klicke auf dieses Ausstellungsstück, um das Debugfenster „Elektronische Grille“ zu öffnen.\nZum Schließen klicke oben rechts auf ×.",
+        "uk": "Натисніть на цей експонат, щоб відкрити вікно налагодження «Електронний цвіркун».\nЩоб закрити вікно, натисніть × у правому верхньому куті.",
+        "ru": "Нажмите на этот экспонат, чтобы открыть окно отладки «Электронный сверчок».\nЧтобы закрыть окно, нажмите × в правом верхнем углу.",
+        "hu": "Kattints erre a kiállítási tárgyra az „Elektronikus tücsök” hibakereső ablak megnyitásához.\nA jobb felső sarokban lévő × bezárja az ablakot.",
+        "pl": "Kliknij ten eksponat, aby otworzyć okno debugowania „Elektroniczny świerszcz”.\nKliknij × w prawym górnym rogu, aby je zamknąć.",
+        "vi": "Nhấp vào chứng vật này để mở cửa sổ gỡ lỗi «Dế điện tử».\nNhấp vào dấu × ở góc trên bên phải để đóng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/JadeBoxesEn.yaml",
+        "localization/JadeBoxesJa.yaml",
+        "localization/JadeBoxesKo.yaml",
+        "localization/JadeBoxesZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_ElectronicCricketJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Electronic Cricket",
+      "sourceResource": "localization/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hant": "電子鬥蛐蛐",
+        "es": "Grillo electrónico",
+        "fr": "Grillon électronique",
+        "de": "Elektronische Grille",
+        "uk": "Електронний цвіркун",
+        "ru": "Электронный сверчок",
+        "hu": "Elektronikus tücsök",
+        "pl": "Elektroniczny świerszcz",
+        "vi": "Dế điện tử"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/JadeBoxesEn.yaml",
+        "localization/JadeBoxesJa.yaml",
+        "localization/JadeBoxesKo.yaml",
+        "localization/JadeBoxesZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_ElectronicCricketJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the run, gain the exhibit |Electronic Pet|.\nClick |Electronic Pet| to open the debug window and add units to either side.",
+      "sourceResource": "localization/JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hant": "遊戲開始時，獲得展品|電子寵物|。\n點擊|電子寵物|開啟偵錯視窗，可在任一方新增單位。",
+        "es": "Al inicio de la partida, obtén la exhibición |Mascota electrónica|.\nHaz clic en |Mascota electrónica| para abrir la ventana de depuración y añadir unidades a cualquiera de los dos bandos.",
+        "fr": "Au début de la partie, obtenez la merveille |Animal de compagnie électronique|.\nCliquez sur |Animal de compagnie électronique| pour ouvrir la fenêtre de débogage et ajouter des unités dans l’un ou l’autre des camps.",
+        "de": "Erhalte zu Beginn des Durchlaufs das Ausstellungsstück |Elektronisches Haustier|.\nKlicke auf |Elektronisches Haustier|, um das Debugfenster zu öffnen und auf beiden Seiten Einheiten hinzuzufügen.",
+        "uk": "На початку гри отримайте експонат |Електронний улюбленець|.\nНатисніть |Електронний улюбленець|, щоб відкрити вікно налагодження й додавати бійців на будь-який бік.",
+        "ru": "В начале похода получите экспонат |Электронный питомец|.\nНажмите |Электронный питомец|, чтобы открыть окно отладки и добавить бойцов на любую сторону.",
+        "hu": "A menet kezdetén megkapod az |Elektronikus házi kedvenc| kiállítási tárgyat.\nKattints az |Elektronikus házi kedvenc| tárgyra a hibakereső ablak megnyitásához. Az ablakban bármelyik oldalhoz hozzáadhatsz egységeket.",
+        "pl": "Na początku gry otrzymujesz eksponat |Elektroniczny pupil|.\nKliknij |Elektroniczny pupil|, aby otworzyć okno debugowania i dodać jednostki po dowolnej stronie.",
+        "vi": "Khi bắt đầu lượt chạy, nhận chứng vật |Thú cưng điện tử|.\nNhấp vào |Thú cưng điện tử| để mở cửa sổ gỡ lỗi và thêm đơn vị vào một trong hai phe."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_SpectatorSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Electronic Spectator",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "電子觀戰",
+        "es": "Espectador electrónico",
+        "fr": "Spectateur électronique",
+        "de": "Elektronischer Zuschauer",
+        "uk": "Електронний спостерігач",
+        "ru": "Электронный зритель",
+        "hu": "Elektronikus néző",
+        "pl": "Elektroniczny widz",
+        "vi": "Khán giả điện tử"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_SpectatorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Takes no damage and does not draw cards.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "不會受到傷害，也不會抽牌。",
+        "es": "No recibe daño ni roba cartas.",
+        "fr": "Ne subit aucun dégât et ne pioche aucune carte.",
+        "de": "Erleidet keinen Schaden und zieht keine Karten.",
+        "uk": "Не отримує шкоди й не добирає карт.",
+        "ru": "Не получает урон и не берёт карты.",
+        "hu": "Nem szenved sebzést, és nem húz lapot.",
+        "pl": "Nie otrzymuje obrażeń i nie dobiera kart.",
+        "vi": "Không chịu sát thương và không bốc bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Torment",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Torment",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "折磨",
+        "es": "Tormento",
+        "fr": "Tourment",
+        "de": "Qual",
+        "uk": "Мука",
+        "ru": "Мучение",
+        "hu": "Gyötrelem",
+        "pl": "Udręka",
+        "vi": "Giày Vò"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Torment",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of its turn, take 12 damage. Cannot stack; removed when its source dies.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "其回合結束時，受到12點傷害。不可疊加，施加者陣亡時解除。",
+        "es": "Al final de su turno, recibe 12 de daño. No se acumula y se elimina cuando muere quien lo aplicó.",
+        "fr": "À la fin de son tour, subit 12 dégâts. L’effet ne se cumule pas et disparaît lorsque sa source meurt.",
+        "de": "Erleidet am Ende des eigenen Zugs 12 Schaden. Der Effekt ist nicht stapelbar und endet, wenn sein Verursacher stirbt.",
+        "uk": "Наприкінці свого ходу отримує 12 од. шкоди. Ефект не накопичується й зникає після смерті того, хто його наклав.",
+        "ru": "В конце своего хода получает 12 ед. урона. Эффект не суммируется и снимается, когда наложивший его погибает.",
+        "hu": "A saját fordulója végén 12 sebzést szenved. A hatás nem halmozódik, és megszűnik, ha az azt kiváltó egység meghal.",
+        "pl": "Na koniec swojej tury otrzymuje 12 obrażeń. Efekt się nie kumuluje i znika, gdy zginie jednostka, która go nałożyła.",
+        "vi": "Chịu 12 sát thương khi kết thúc lượt của mình. Không cộng dồn. Hiệu ứng biến mất khi đơn vị gây ra nó chết."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Wound",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wound",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "傷口",
+        "es": "Herida",
+        "fr": "Blessure",
+        "de": "Wunde",
+        "uk": "Рана",
+        "ru": "Рана",
+        "hu": "Seb",
+        "pl": "Rana",
+        "vi": "Vết Thương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Wound",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of its turn, take 12 damage. Lasts the original debuff duration; cannot stack.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "其回合結束時，受到12點傷害。持續原負面狀態的回合數，不可疊加。",
+        "es": "Al final de su turno, recibe 12 de daño. Dura lo mismo que el estado negativo original y no se acumula.",
+        "fr": "À la fin de son tour, subit 12 dégâts. Dure autant que le malus d’origine. L’effet ne se cumule pas.",
+        "de": "Erleidet am Ende des eigenen Zugs 12 Schaden. Hält so lange an wie der ursprüngliche negative Effekt und ist nicht stapelbar.",
+        "uk": "Наприкінці свого ходу отримує 12 од. шкоди. Триває стільки ж, скільки початковий негативний ефект, і не накопичується.",
+        "ru": "В конце своего хода получает 12 ед. урона. Длится столько же, сколько исходный отрицательный эффект, и не суммируется.",
+        "hu": "A saját fordulója végén 12 sebzést szenved. Az eredeti negatív hatással megegyező ideig tart, és nem halmozódik.",
+        "pl": "Na koniec swojej tury otrzymuje 12 obrażeń. Efekt trwa tyle, ile pierwotny efekt negatywny, i się nie kumuluje.",
+        "vi": "Chịu 12 sát thương khi kết thúc lượt của mình. Kéo dài bằng thời lượng hiệu ứng bất lợi ban đầu và không cộng dồn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_LarvaWing",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Larva's Flutter",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "拉爾瓦的振翅",
+        "es": "Aleteo de Larva",
+        "fr": "Battement d’ailes de Larva",
+        "de": "Larvas Flügelschlag",
+        "uk": "Змах крил Ларви",
+        "ru": "Взмах крыльев Ларвы",
+        "hu": "Lárva szárnycsapása",
+        "pl": "Trzepot skrzydeł Larvy",
+        "vi": "Cú vỗ cánh của Larva"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_LarvaWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When taking attack damage, apply 1 Poison to the damage source, if any.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "受到攻擊傷害時，若傷害有來源，對來源施加1層中毒。",
+        "es": "Al recibir daño de ataque, aplica 1 de Veneno a la fuente del daño si la hay.",
+        "fr": "En subissant des dégâts d’attaque, appliquez 1 cumul de Poison à leur source si elle existe.",
+        "de": "Belege beim Erleiden von Angriffsschaden den Verursacher mit 1 Gift, sofern es einen gibt.",
+        "uk": "Під час отримання шкоди від атаки накладіть 1 од. Отрути на її джерело, якщо воно є.",
+        "ru": "При получении урона от атаки наложите 1 ед. Яда на источник урона, если он есть.",
+        "hu": "Ha támadásból sebződsz, és a sebzésnek van forrása, az 1 Mérget kap.",
+        "pl": "Po otrzymaniu obrażeń od ataku nałóż 1 punkt Trucizny na źródło obrażeń, jeśli istnieje.",
+        "vi": "Khi chịu sát thương từ một đòn tấn công, gây 1 Nhiễm Độc lên nguồn sát thương, nếu có."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_FirepowerJustice",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Firepower is Justice!",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "火力就是正義！",
+        "es": "¡El Poder es justicia!",
+        "fr": "La Puissance, c’est la justice !",
+        "de": "Feuerkraft ist Gerechtigkeit!",
+        "uk": "Сила — це справедливість!",
+        "ru": "Огневая мощь — вот справедливость!",
+        "hu": "A Tűzerő az igazság!",
+        "pl": "Moc to sprawiedliwość!",
+        "vi": "Hỏa Lực là công lý!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_FirepowerJustice",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When an enemy on the opposite side casts a spell card, gain 1 Firepower.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "對側敵人施放符卡時，獲得1點火力。",
+        "es": "Cuando un enemigo del bando contrario lanza una Carta Mágica, gana 1 de Poder.",
+        "fr": "Lorsqu’un ennemi du camp opposé lance une Carte Sort, gagnez 1 Puissance.",
+        "de": "Erhalte 1 Feuerkraft, wenn ein Gegner auf der anderen Seite eine Zauberkarte einsetzt.",
+        "uk": "Коли ворог із протилежного боку застосовує Карту Вмінь, отримайте 1 од. Сили.",
+        "ru": "Когда враг на противоположной стороне применяет спелл-карту, получите 1 ед. Огневой мощи.",
+        "hu": "Ha a túloldalon egy ellenfél varázskártyát használ, kapsz 1 Tűzerőt.",
+        "pl": "Gdy wróg po przeciwnej stronie użyje Karty Zaklęć, zyskaj 1 punkt Mocy.",
+        "vi": "Khi kẻ địch ở phe đối diện sử dụng Bài Phép, nhận 1 Hỏa Lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Curiosity",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "I'm Curious!",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "我很好奇！",
+        "es": "¡Qué curiosidad!",
+        "fr": "Ça m’intrigue !",
+        "de": "Jetzt bin ich neugierig!",
+        "uk": "Мені цікаво!",
+        "ru": "Мне любопытно!",
+        "hu": "Kíváncsi vagyok!",
+        "pl": "Ale mnie to ciekawi!",
+        "vi": "Tôi tò mò quá!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Curiosity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When an enemy on the opposite side casts a spell card, gain 1 Firepower.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "對側敵人施放符卡時，獲得1點火力。",
+        "es": "Cuando un enemigo del bando contrario lanza una Carta Mágica, gana 1 de Poder.",
+        "fr": "Lorsqu’un ennemi du camp opposé lance une Carte Sort, gagnez 1 Puissance.",
+        "de": "Erhalte 1 Feuerkraft, wenn ein Gegner auf der anderen Seite eine Zauberkarte einsetzt.",
+        "uk": "Коли ворог із протилежного боку застосовує Карту Вмінь, отримайте 1 од. Сили.",
+        "ru": "Когда враг на противоположной стороне применяет спелл-карту, получите 1 ед. Огневой мощи.",
+        "hu": "Ha a túloldalon egy ellenfél varázskártyát használ, kapsz 1 Tűzerőt.",
+        "pl": "Gdy wróg po przeciwnej stronie użyje Karty Zaklęć, zyskaj 1 punkt Mocy.",
+        "vi": "Khi kẻ địch ở phe đối diện sử dụng Bài Phép, nhận 1 Hỏa Lực."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_FastAttack",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Speed is Unbreakable",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "唯快不破",
+        "es": "La velocidad es imbatible",
+        "fr": "La vitesse est imbattable",
+        "de": "Geschwindigkeit ist unschlagbar",
+        "uk": "Швидкість непереможна",
+        "ru": "Скорость непобедима",
+        "hu": "A gyorsaság verhetetlen",
+        "pl": "Szybkość jest nie do pokonania",
+        "vi": "Tốc độ là bất bại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_FastAttack",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "鸦天狗的回合结束时，目标受到等同于层数的伤害。初始 10 层。",
+      "sourceResource": "localization/StatusEffectsZhHans.yaml",
+      "values": {
+        "zh-Hant": "鴉天狗的回合結束時，目標受到等同於此狀態層數的傷害。初始10層。",
+        "es": "Al final del turno de la Cuerva Tengu, el objetivo recibe tanto daño como acumulaciones de este efecto. Empieza con 10 acumulaciones.",
+        "fr": "À la fin du tour du Tengu Corbeau, la cible subit des dégâts à hauteur du nombre de cumuls de ce bonus. Le bonus commence avec 10 cumuls.",
+        "de": "Wenn die Krähen-Tengu ihren Zug beendet, erleidet das Ziel Schaden in Höhe der Stapelzahl dieses Effekts. Der Effekt beginnt mit 10 Stapeln.",
+        "uk": "Наприкінці ходу Ворони Тенґу ціль отримує стільки шкоди, скільки рівнів має цей ефект. Початковий рівень — 10.",
+        "ru": "В конце хода Вороны тенгу цель получает урон, равный уровню этого эффекта. Начальный уровень — 10.",
+        "hu": "A Varjú Tengu fordulójának végén a célpont annyi sebzést szenved, ahány rétege van ennek a hatásnak. A hatás 10 réteggel indul.",
+        "pl": "Na koniec tury Wroniej Tengu cel otrzymuje obrażenia równe poziomowi tego efektu. Poziom początkowy to 10.",
+        "vi": "Khi lượt của Thiên Cẩu Quạ kết thúc, mục tiêu chịu sát thương bằng số tầng của hiệu ứng này. Hiệu ứng bắt đầu với 10 tầng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_SilverLock",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Time Lock",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "時之封鎖",
+        "es": "Bloqueo temporal",
+        "fr": "Verrou temporel",
+        "de": "Zeitsperre",
+        "uk": "Часовий замок",
+        "ru": "Замок времени",
+        "hu": "Időzár",
+        "pl": "Blokada czasu",
+        "vi": "Khóa Thời Gian"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_SilverLock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of Sakuya's turn, deal attack damage equal to this buff's level to the target. Gain 3 levels after casting a spell card.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "咲夜的回合結束時，對目標造成等同於此增益層數的攻擊傷害。施放符卡後獲得3層。",
+        "es": "Al final del turno de Sakuya, inflige al objetivo tanto daño de ataque como acumulaciones de este estado positivo. Gana 3 acumulaciones después de lanzar una Carta Mágica.",
+        "fr": "À la fin du tour de Sakuya, infligez à la cible autant de dégâts d’attaque que le nombre de cumuls de ce bonus. Gagnez 3 cumuls après avoir lancé une Carte Sort.",
+        "de": "Füge dem Ziel am Ende von Sakuyas Zug Angriffsschaden in Höhe der Stapel dieses positiven Effekts zu. Erhalte 3 Stapel, nachdem du eine Zauberkarte eingesetzt hast.",
+        "uk": "Наприкінці ходу Сакуї завдайте цілі шкоди від атаки в розмірі рівня цього позитивного ефекту. Після застосування Карти Вмінь отримайте 3 рівні ефекту.",
+        "ru": "В конце хода Сакуи нанесите цели урон от атаки, равный уровню этого положительного эффекта. Получите 3 уровня после применения спелл-карты.",
+        "hu": "Sakuya fordulójának végén okozz a célpontnak annyi támadási sebzést, ahány réteg van ebből a pozitív hatásból. Egy varázskártya használata után szerezz 3 réteget.",
+        "pl": "Na koniec tury Sakuyi zadaj celowi obrażenia od ataku równe poziomowi tego pozytywnego efektu. Zyskaj 3 poziomy po użyciu Karty Zaklęć.",
+        "vi": "Khi lượt của Sakuya kết thúc, gây sát thương tấn công lên mục tiêu bằng số tầng của hiệu ứng có lợi này. Nhận 3 tầng sau khi sử dụng Bài Phép."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Shendeng",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Long-Spouted Teapot",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "前端很長的茶壺",
+        "es": "Tetera de pico largo",
+        "fr": "Théière à long bec",
+        "de": "Teekanne mit langem Ausguss",
+        "uk": "Чайник із довгим носиком",
+        "ru": "Чайник с длинным носиком",
+        "hu": "Hosszú csőrű teáskanna",
+        "pl": "Czajniczek z długim dzióbkiem",
+        "vi": "Ấm trà vòi dài"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "ElectronicCricket",
+      "resources": [
+        "localization/StatusEffectsEn.yaml",
+        "localization/StatusEffectsJa.yaml",
+        "localization/StatusEffectsKo.yaml",
+        "localization/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "electroniccricket_Shendeng",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of Seija's turn, apply 3 stacks of Weak, Frail, or Vulnerable at random to the target.",
+      "sourceResource": "localization/StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "正邪的回合結束時，隨機對目標施加3層虛弱、脆弱或易傷。",
+        "es": "Al final del turno de Seija, aplica al objetivo 3 acumulaciones de un estado elegido al azar entre Débil, Frágil y Vulnerable.",
+        "fr": "À la fin du tour de Seija, appliquez à la cible 3 cumuls d’un malus choisi au hasard parmi Faible, Fragile et Vulnérable.",
+        "de": "Belege das Ziel am Ende von Seijas Zug mit 3 Stapeln eines zufälligen Effekts aus Schwach, Fragil und Verwundbar.",
+        "uk": "Наприкінці ходу Сейджі випадково виберіть Слабкість, Крихкість або Вразливість і накладіть на ціль 3 рівні вибраного ефекту.",
+        "ru": "В конце хода Сейжи случайно выберите Слабость, Хрупкость или Уязвимость и наложите на цель 3 уровня выбранного эффекта.",
+        "hu": "Seija fordulójának végén alkalmazz 3 réteget a célpontra a Gyengeség, a Törékenység és a Sebezhetőség közül véletlenszerűen kiválasztott hatásból.",
+        "pl": "Na koniec tury Seiji nałóż na cel 3 poziomy losowego efektu spośród Bezsilności, Kruchości i Wrażliwości.",
+        "vi": "Khi lượt của Seija kết thúc, chọn ngẫu nhiên Suy Nhược, Vụn Vỡ hoặc Dễ Tổn Hại rồi áp dụng 3 tầng hiệu ứng đó lên mục tiêu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "title"
+      ],
+      "sourceLocale": "en",
+      "source": "Electronic Cricket",
+      "values": {
+        "zh-Hant": "電子鬥蛐蛐 · Electronic Cricket",
+        "es": "Grillo electrónico · Electronic Cricket",
+        "fr": "Grillon électronique · Electronic Cricket",
+        "de": "Elektronische Grille · Electronic Cricket",
+        "uk": "Електронний цвіркун · Electronic Cricket",
+        "ru": "Электронный сверчок · Electronic Cricket",
+        "hu": "Elektronikus tücsök · Electronic Cricket",
+        "pl": "Elektroniczny świerszcz · Electronic Cricket",
+        "vi": "Dế điện tử · Electronic Cricket"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "panel.right"
+      ],
+      "sourceLocale": "en",
+      "source": "Right side (enemy side)",
+      "values": {
+        "zh-Hant": "右側（敵人側）",
+        "es": "Lado derecho (lado enemigo)",
+        "fr": "Côté droit (côté ennemi)",
+        "de": "Rechte Seite (Feindseite)",
+        "uk": "Права сторона (бік ворогів)",
+        "ru": "Правая сторона (сторона врагов)",
+        "hu": "Jobb oldal (ellenfelek oldala)",
+        "pl": "Prawa strona (strona wrogów)",
+        "vi": "Bên phải (phe kẻ địch)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "panel.left"
+      ],
+      "sourceLocale": "en",
+      "source": "Left side (player side)",
+      "values": {
+        "zh-Hant": "左側（原主角側）",
+        "es": "Lado izquierdo (lado del jugador)",
+        "fr": "Côté gauche (côté du joueur)",
+        "de": "Linke Seite (Spielerseite)",
+        "uk": "Ліва сторона (бік гравця)",
+        "ru": "Левая сторона (сторона игрока)",
+        "hu": "Bal oldal (játékos oldala)",
+        "pl": "Lewa strona (strona gracza)",
+        "vi": "Bên trái (phe người chơi)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.empty"
+      ],
+      "sourceLocale": "en",
+      "source": "empty",
+      "values": {
+        "zh-Hant": "空",
+        "es": "vacío",
+        "fr": "vide",
+        "de": "leer",
+        "uk": "порожньо",
+        "ru": "пусто",
+        "hu": "üres",
+        "pl": "puste",
+        "vi": "trống"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.0"
+      ],
+      "sourceLocale": "en",
+      "source": "R center",
+      "values": {
+        "zh-Hant": "右·中",
+        "es": "D centro",
+        "fr": "D centre",
+        "de": "R Mitte",
+        "uk": "П центр",
+        "ru": "П центр",
+        "hu": "J közép",
+        "pl": "P środek",
+        "vi": "P giữa"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.1"
+      ],
+      "sourceLocale": "en",
+      "source": "R top-left",
+      "values": {
+        "zh-Hant": "右·左上",
+        "es": "D sup. izq.",
+        "fr": "D haut gauche",
+        "de": "R oben links",
+        "uk": "П верх. лів.",
+        "ru": "П верх. лев.",
+        "hu": "J bal felső",
+        "pl": "P lewy górny",
+        "vi": "P trên trái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.2"
+      ],
+      "sourceLocale": "en",
+      "source": "R top-right",
+      "values": {
+        "zh-Hant": "右·右上",
+        "es": "D sup. der.",
+        "fr": "D haut droite",
+        "de": "R oben rechts",
+        "uk": "П верх. прав.",
+        "ru": "П верх. прав.",
+        "hu": "J jobb felső",
+        "pl": "P prawy górny",
+        "vi": "P trên phải"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.3"
+      ],
+      "sourceLocale": "en",
+      "source": "R bottom-left",
+      "values": {
+        "zh-Hant": "右·左下",
+        "es": "D inf. izq.",
+        "fr": "D bas gauche",
+        "de": "R unten links",
+        "uk": "П низ. лів.",
+        "ru": "П ниж. лев.",
+        "hu": "J bal alsó",
+        "pl": "P lewy dolny",
+        "vi": "P dưới trái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.4"
+      ],
+      "sourceLocale": "en",
+      "source": "R bottom-right",
+      "values": {
+        "zh-Hant": "右·右下",
+        "es": "D inf. der.",
+        "fr": "D bas droite",
+        "de": "R unten rechts",
+        "uk": "П низ. прав.",
+        "ru": "П ниж. прав.",
+        "hu": "J jobb alsó",
+        "pl": "P prawy dolny",
+        "vi": "P dưới phải"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.5"
+      ],
+      "sourceLocale": "en",
+      "source": "L center",
+      "values": {
+        "zh-Hant": "左·中",
+        "es": "I centro",
+        "fr": "G centre",
+        "de": "L Mitte",
+        "uk": "Л центр",
+        "ru": "Л центр",
+        "hu": "B közép",
+        "pl": "L środek",
+        "vi": "T giữa"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.6"
+      ],
+      "sourceLocale": "en",
+      "source": "L top-left",
+      "values": {
+        "zh-Hant": "左·左上",
+        "es": "I sup. izq.",
+        "fr": "G haut gauche",
+        "de": "L oben links",
+        "uk": "Л верх. лів.",
+        "ru": "Л верх. лев.",
+        "hu": "B bal felső",
+        "pl": "L lewy górny",
+        "vi": "T trên trái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.7"
+      ],
+      "sourceLocale": "en",
+      "source": "L top-right",
+      "values": {
+        "zh-Hant": "左·右上",
+        "es": "I sup. der.",
+        "fr": "G haut droite",
+        "de": "L oben rechts",
+        "uk": "Л верх. прав.",
+        "ru": "Л верх. прав.",
+        "hu": "B jobb felső",
+        "pl": "L prawy górny",
+        "vi": "T trên phải"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.8"
+      ],
+      "sourceLocale": "en",
+      "source": "L bottom-left",
+      "values": {
+        "zh-Hant": "左·左下",
+        "es": "I inf. izq.",
+        "fr": "G bas gauche",
+        "de": "L unten links",
+        "uk": "Л низ. лів.",
+        "ru": "Л ниж. лев.",
+        "hu": "B bal alsó",
+        "pl": "L lewy dolny",
+        "vi": "T dưới trái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "slot.9"
+      ],
+      "sourceLocale": "en",
+      "source": "L bottom-right",
+      "values": {
+        "zh-Hant": "左·右下",
+        "es": "I inf. der.",
+        "fr": "G bas droite",
+        "de": "L unten rechts",
+        "uk": "Л низ. прав.",
+        "ru": "Л ниж. прав.",
+        "hu": "B jobb alsó",
+        "pl": "L prawy dolny",
+        "vi": "T dưới phải"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "page.title"
+      ],
+      "sourceLocale": "en",
+      "source": "Enemies (page {0}/{1} · {2} total)",
+      "values": {
+        "zh-Hant": "選擇敵人（第 {0}/{1} 頁 · 共 {2} 個）",
+        "es": "Enemigos (página {0}/{1} · {2} en total)",
+        "fr": "Ennemis (page {0}/{1} · {2} au total)",
+        "de": "Feinde (Seite {0}/{1} · {2} insgesamt)",
+        "uk": "Вороги (сторінка {0}/{1} · усього {2})",
+        "ru": "Враги (страница {0}/{1} · всего {2})",
+        "hu": "Ellenfelek ({0}/{1}. oldal · összesen {2})",
+        "pl": "Wrogowie (strona {0}/{1} · łącznie {2})",
+        "vi": "Kẻ địch (trang {0}/{1} · tổng cộng {2})"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "page.none"
+      ],
+      "sourceLocale": "en",
+      "source": "No enemies available",
+      "values": {
+        "zh-Hant": "沒有可用的敵人",
+        "es": "No hay enemigos disponibles",
+        "fr": "Aucun ennemi disponible",
+        "de": "Keine Feinde verfügbar",
+        "uk": "Немає доступних ворогів",
+        "ru": "Нет доступных врагов",
+        "hu": "Nincs elérhető ellenfél",
+        "pl": "Brak dostępnych wrogów",
+        "vi": "Không có kẻ địch nào khả dụng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "nav.prev"
+      ],
+      "sourceLocale": "en",
+      "source": "◀ Prev",
+      "values": {
+        "zh-Hant": "◀ 上一頁",
+        "es": "◀ Atrás",
+        "fr": "◀ Précédent",
+        "de": "◀ Zurück",
+        "uk": "◀ Назад",
+        "ru": "◀ Назад",
+        "hu": "◀ Előző",
+        "pl": "◀ Cofnij",
+        "vi": "◀ Quay Lại"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "nav.next"
+      ],
+      "sourceLocale": "en",
+      "source": "Next ▶",
+      "values": {
+        "zh-Hant": "下一頁 ▶",
+        "es": "Siguiente ▶",
+        "fr": "Suivant ▶",
+        "de": "Weiter ▶",
+        "uk": "Далі ▶",
+        "ru": "Вперёд ▶",
+        "hu": "Következő ▶",
+        "pl": "Dalej ▶",
+        "vi": "Tiếp Theo ▶"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "entry.source"
+      ],
+      "sourceLocale": "en",
+      "source": " (from {0})",
+      "values": {
+        "zh-Hant": "（來自 {0}）",
+        "es": " (de {0})",
+        "fr": " (de {0})",
+        "de": " (aus {0})",
+        "uk": " (з {0})",
+        "ru": " (из {0})",
+        "hu": " (forrás: {0})",
+        "pl": " (z {0})",
+        "vi": " (từ {0})"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "tag.mod"
+      ],
+      "sourceLocale": "en",
+      "source": "[Mod]",
+      "values": {
+        "zh-Hant": "[外]",
+        "es": "[Mod]",
+        "fr": "[Mod]",
+        "de": "[Mod]",
+        "uk": "[Mod]",
+        "ru": "[Mod]",
+        "hu": "[Mod]",
+        "pl": "[Mod]",
+        "vi": "[Mod]"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "btn.focusSet"
+      ],
+      "sourceLocale": "en",
+      "source": "Focus",
+      "values": {
+        "zh-Hant": "設為集火",
+        "es": "Fijar foco",
+        "fr": "Cibler",
+        "de": "Fokus",
+        "uk": "Фокус",
+        "ru": "Фокус",
+        "hu": "Fókusz",
+        "pl": "Ustaw cel",
+        "vi": "Tập trung"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "btn.focusClear"
+      ],
+      "sourceLocale": "en",
+      "source": "Clear focus",
+      "values": {
+        "zh-Hant": "取消集火",
+        "es": "Quitar foco",
+        "fr": "Retirer cible",
+        "de": "Fokus aufheben",
+        "uk": "Зняти фокус",
+        "ru": "Снять фокус",
+        "hu": "Fókusz törlése",
+        "pl": "Wyczyść cel",
+        "vi": "Bỏ tập trung"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "btn.confirm"
+      ],
+      "sourceLocale": "en",
+      "source": "Place",
+      "values": {
+        "zh-Hant": "確認放置",
+        "es": "Colocar",
+        "fr": "Placer",
+        "de": "Platzieren",
+        "uk": "Розмістити",
+        "ru": "Разместить",
+        "hu": "Elhelyez",
+        "pl": "Umieść",
+        "vi": "Đặt"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "btn.cancel"
+      ],
+      "sourceLocale": "en",
+      "source": "Cancel",
+      "values": {
+        "zh-Hant": "取消選擇",
+        "es": "Cancelar",
+        "fr": "Annuler",
+        "de": "Abbrechen",
+        "uk": "Скасувати",
+        "ru": "Отменить",
+        "hu": "Elutasít",
+        "pl": "Anuluj",
+        "vi": "Huỷ Bỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "help"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick an enemy → pick a slot → Place. An occupied slot gets replaced. Click a slot that has a unit, then Focus, to make it the target; Clear focus resets the picked side, or both sides when no slot is picked.",
+      "values": {
+        "zh-Hant": "先點敵人 → 再點格子 →「確認放置」；格子裡已有單位會被頂替。點有單位的格子後可「設為集火」；「取消集火」選中格子清該側，未選清全部。",
+        "es": "Elige un enemigo → elige una casilla → «Colocar». Si la casilla está ocupada, se reemplaza. Pulsa una casilla con una unidad y luego «Fijar foco» para convertirla en objetivo; «Quitar foco» restablece el lado elegido, o ambos lados si no hay casilla elegida.",
+        "fr": "Choisissez un ennemi → choisissez une case → « Placer ». Une case occupée est remplacée. Cliquez sur une case occupée par une unité, puis sur « Cibler » pour en faire la cible ; « Retirer cible » réinitialise le côté choisi, ou les deux côtés si aucune case n’est choisie.",
+        "de": "Feind wählen → Feld wählen → „Platzieren“. Ein belegtes Feld wird ersetzt. Klicke ein Feld mit einer Einheit an und dann „Fokus“, um es zum Ziel zu machen; „Fokus aufheben“ setzt die gewählte Seite zurück, oder beide Seiten, wenn kein Feld gewählt ist.",
+        "uk": "Оберіть ворога → оберіть клітинку → «Розмістити». Зайняту клітинку буде замінено. Натисніть клітинку з юнітом, потім «Фокус», щоб зробити її ціллю; «Зняти фокус» скидає обрану сторону або обидві сторони, якщо клітинку не обрано.",
+        "ru": "Выберите врага → выберите клетку → «Разместить». Занятая клетка будет заменена. Нажмите на клетку с юнитом, затем «Фокус», чтобы сделать её целью; «Снять фокус» сбрасывает выбранную сторону или обе стороны, если клетка не выбрана.",
+        "hu": "Válassz ellenfelet → válassz mezőt → „Elhelyez”. A foglalt mező tartalma lecserélődik. Kattints egy egységet tartalmazó mezőre, majd a „Fókusz” gombra, hogy az legyen a célpont; a „Fókusz törlése” a kiválasztott oldalt állítja vissza, vagy mindkét oldalt, ha nincs kiválasztott mező.",
+        "pl": "Wybierz wroga → wybierz pole → „Umieść”. Zajęte pole zostanie zastąpione. Kliknij pole z jednostką, a potem „Ustaw cel”, aby uczynić je celem; „Wyczyść cel” resetuje wybraną stronę albo obie strony, jeśli nie wybrano pola.",
+        "vi": "Chọn kẻ địch → chọn ô → “Đặt”. Ô đã có đơn vị sẽ bị thay thế. Nhấn vào ô có đơn vị rồi nhấn “Tập trung” để biến ô đó thành mục tiêu; “Bỏ tập trung” đặt lại bên đã chọn, hoặc cả hai bên nếu chưa chọn ô nào."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "focus.line"
+      ],
+      "sourceLocale": "en",
+      "source": "Focus: left {0} · right {1}    (red border = focused)",
+      "values": {
+        "zh-Hant": "集火：左 {0} · 右 {1}    （紅框 = 正在被集火）",
+        "es": "Foco: izquierda {0} · derecha {1}    (borde rojo = con foco)",
+        "fr": "Cible : gauche {0} · droite {1}    (bordure rouge = ciblé)",
+        "de": "Fokus: links {0} · rechts {1}    (roter Rahmen = fokussiert)",
+        "uk": "Фокус: ліворуч {0} · праворуч {1}    (червона рамка = у фокусі)",
+        "ru": "Фокус: слева {0} · справа {1}    (красная рамка = в фокусе)",
+        "hu": "Fókusz: bal {0} · jobb {1}    (piros keret = fókuszban)",
+        "pl": "Cel: lewa {0} · prawa {1}    (czerwona ramka = cel)",
+        "vi": "Tập trung: trái {0} · phải {1}    (viền đỏ = đang bị tập trung)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "focus.default"
+      ],
+      "sourceLocale": "en",
+      "source": "default",
+      "values": {
+        "zh-Hant": "預設",
+        "es": "predeterminado",
+        "fr": "par défaut",
+        "de": "Standard",
+        "uk": "типово",
+        "ru": "по умолчанию",
+        "hu": "alapértelmezett",
+        "pl": "domyślny",
+        "vi": "mặc định"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "focus.entry"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} ({1})",
+      "values": {
+        "zh-Hant": "{0}（{1}）",
+        "es": "{0} ({1})",
+        "fr": "{0} ({1})",
+        "de": "{0} ({1})",
+        "uk": "{0} ({1})",
+        "ru": "{0} ({1})",
+        "hu": "{0} ({1})",
+        "pl": "{0} ({1})",
+        "vi": "{0} ({1})"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.selectedTarget"
+      ],
+      "sourceLocale": "en",
+      "source": "Selected: {0} (target {1}, click Place to spawn)",
+      "values": {
+        "zh-Hant": "已選中：{0}（目標 {1}，點「確認放置」執行）",
+        "es": "Elegido: {0} (destino {1}; pulsa «Colocar» para convocarlo)",
+        "fr": "Sélection : {0} (case {1}, cliquez sur « Placer » pour l’invoquer)",
+        "de": "Gewählt: {0} (Ziel {1}, klicke „Platzieren“ zum Beschwören)",
+        "uk": "Обрано: {0} (ціль {1}, натисніть «Розмістити», щоб викликати)",
+        "ru": "Выбрано: {0} (цель {1}, нажмите «Разместить», чтобы призвать)",
+        "hu": "Kiválasztva: {0} (cél: {1}, kattints az „Elhelyez” gombra az idézéshez)",
+        "pl": "Wybrano: {0} (cel {1}, kliknij „Umieść”, aby przywołać)",
+        "vi": "Đã chọn: {0} (mục tiêu {1}, nhấn “Đặt” để triệu hồi)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.selectedSlot"
+      ],
+      "sourceLocale": "en",
+      "source": "Selected: {0} (pick a slot next)",
+      "values": {
+        "zh-Hant": "已選中：{0}（再點一個格子）",
+        "es": "Elegido: {0} (ahora elige una casilla)",
+        "fr": "Sélection : {0} (choisissez ensuite une case)",
+        "de": "Gewählt: {0} (wähle als Nächstes ein Feld)",
+        "uk": "Обрано: {0} (тепер оберіть клітинку)",
+        "ru": "Выбрано: {0} (теперь выберите клетку)",
+        "hu": "Kiválasztva: {0} (most válassz mezőt)",
+        "pl": "Wybrano: {0} (teraz wybierz pole)",
+        "vi": "Đã chọn: {0} (tiếp theo hãy chọn một ô)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.slotOnly"
+      ],
+      "sourceLocale": "en",
+      "source": "Picked {0}; click Focus, or pick an enemy in the middle first.",
+      "values": {
+        "zh-Hant": "已選中 {0}；可點「設為集火」，或先在中間選敵人再「確認放置」。",
+        "es": "Casilla {0} elegida; pulsa «Fijar foco», o elige antes un enemigo en el centro.",
+        "fr": "Case {0} choisie ; cliquez sur « Cibler », ou choisissez d’abord un ennemi au centre.",
+        "de": "Feld {0} gewählt; klicke „Fokus“ oder wähle zuerst in der Mitte einen Feind.",
+        "uk": "Обрано {0}; натисніть «Фокус» або спершу оберіть ворога посередині.",
+        "ru": "Выбрано {0}; нажмите «Фокус» или сначала выберите врага в центре.",
+        "hu": "{0} kiválasztva; kattints a „Fókusz” gombra, vagy előbb válassz ellenfelet középen.",
+        "pl": "Wybrano {0}; kliknij „Ustaw cel” albo najpierw wybierz wroga pośrodku.",
+        "vi": "Đã chọn {0}; nhấn “Tập trung”, hoặc chọn kẻ địch ở giữa trước."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.slotAndEnemy"
+      ],
+      "sourceLocale": "en",
+      "source": "Picked {0} → {1}; click Place, or Focus to make this slot the target.",
+      "values": {
+        "zh-Hant": "已選擇：{0} → {1}；點「確認放置」執行，或點「設為集火」把這一格標成集火目標。",
+        "es": "Elegido {0} → {1}; pulsa «Colocar», o «Fijar foco» para convertir esta casilla en objetivo.",
+        "fr": "Choix : {0} → {1} ; cliquez sur « Placer », ou sur « Cibler » pour faire de cette case la cible.",
+        "de": "Gewählt: {0} → {1}; klicke „Platzieren“ oder „Fokus“, um dieses Feld zum Ziel zu machen.",
+        "uk": "Обрано {0} → {1}; натисніть «Розмістити» або «Фокус», щоб зробити цю клітинку ціллю.",
+        "ru": "Выбрано {0} → {1}; нажмите «Разместить» или «Фокус», чтобы сделать эту клетку целью.",
+        "hu": "Kiválasztva: {0} → {1}; kattints az „Elhelyez” gombra, vagy a „Fókusz” gombra, hogy ez a mező legyen a célpont.",
+        "pl": "Wybrano {0} → {1}; kliknij „Umieść” albo „Ustaw cel”, aby to pole stało się celem.",
+        "vi": "Đã chọn {0} → {1}; nhấn “Đặt”, hoặc “Tập trung” để biến ô này thành mục tiêu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.cancelled"
+      ],
+      "sourceLocale": "en",
+      "source": "Selection cancelled.",
+      "values": {
+        "zh-Hant": "已取消這次選擇。",
+        "es": "Selección cancelada.",
+        "fr": "Sélection annulée.",
+        "de": "Auswahl abgebrochen.",
+        "uk": "Вибір скасовано.",
+        "ru": "Выбор отменён.",
+        "hu": "Kijelölés visszavonva.",
+        "pl": "Anulowano wybór.",
+        "vi": "Đã huỷ lựa chọn."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.noBattle"
+      ],
+      "sourceLocale": "en",
+      "source": "Not in a battle.",
+      "values": {
+        "zh-Hant": "目前不在戰鬥中。",
+        "es": "No estás en combate.",
+        "fr": "Pas en combat.",
+        "de": "Kein Kampf aktiv.",
+        "uk": "Бій не триває.",
+        "ru": "Сейчас нет боя.",
+        "hu": "Nem vagy csatában.",
+        "pl": "Nie trwa walka.",
+        "vi": "Hiện không ở trong trận đấu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.pickSlotFirst"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick a slot that has a unit, then click Focus.",
+      "values": {
+        "zh-Hant": "先點一個格子（裡面要有單位），再設為集火。",
+        "es": "Elige una casilla con una unidad y luego pulsa «Fijar foco».",
+        "fr": "Choisissez une case occupée par une unité, puis cliquez sur « Cibler ».",
+        "de": "Wähle ein Feld mit einer Einheit und klicke dann „Fokus“.",
+        "uk": "Оберіть клітинку з юнітом, потім натисніть «Фокус».",
+        "ru": "Выберите клетку с юнитом, затем нажмите «Фокус».",
+        "hu": "Válassz egy egységet tartalmazó mezőt, majd kattints a „Fókusz” gombra.",
+        "pl": "Wybierz pole z jednostką, a potem kliknij „Ustaw cel”.",
+        "vi": "Hãy chọn một ô có đơn vị, rồi nhấn “Tập trung”."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.slotEmpty"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} is empty.",
+      "values": {
+        "zh-Hant": "{0} 沒有單位。",
+        "es": "La casilla {0} está vacía.",
+        "fr": "La case {0} est vide.",
+        "de": "Feld {0} ist leer.",
+        "uk": "Клітинка {0} порожня.",
+        "ru": "Клетка {0} пуста.",
+        "hu": "A(z) {0} mező üres.",
+        "pl": "Pole {0} jest puste.",
+        "vi": "Ô {0} đang trống."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.focusSet"
+      ],
+      "sourceLocale": "en",
+      "source": "Focus set on the {0} side: {1} (opposite attackers prefer this slot)",
+      "values": {
+        "zh-Hant": "已設定{0}側集火：{1}（對面的敵人會優先攻擊這個格子）",
+        "es": "Foco fijado en el lado {0}: {1} (los atacantes del lado contrario prefieren esta casilla)",
+        "fr": "Cible définie côté {0} : {1} (les attaquants d’en face visent cette case en priorité)",
+        "de": "Fokus für die {0} gesetzt: {1} (Angreifer der Gegenseite bevorzugen dieses Feld)",
+        "uk": "Фокус на {0} стороні: {1} (вороги з протилежного боку атакують цю клітинку першочергово)",
+        "ru": "Фокус на {0} стороне: {1} (враги с противоположной стороны атакуют эту клетку в первую очередь)",
+        "hu": "Fókusz beállítva a {0} oldalon: {1} (a túloldali támadók ezt a mezőt részesítik előnyben)",
+        "pl": "Ustawiono cel po {0} stronie: {1} (atakujący z przeciwnej strony wybierają to pole w pierwszej kolejności)",
+        "vi": "Đã đặt tập trung ở bên {0}: {1} (bên đối diện sẽ ưu tiên tấn công ô này)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.focusClearedSide"
+      ],
+      "sourceLocale": "en",
+      "source": "Focus cleared on the {0} side (back to lowest HP).",
+      "values": {
+        "zh-Hant": "已取消{0}側集火，恢復預設（對面目前生命值最低）。",
+        "es": "Foco quitado en el lado {0} (se vuelve a atacar a quien tenga menos vida).",
+        "fr": "Cible retirée côté {0} (retour à la cible avec le moins de points de vie).",
+        "de": "Fokus für die {0} aufgehoben (wieder niedrigstes Leben).",
+        "uk": "Фокус на {0} стороні знято (знову ціль із найменшою кількістю здоров'я).",
+        "ru": "Фокус на {0} стороне снят (снова цель с наименьшим здоровьем).",
+        "hu": "Fókusz törölve a {0} oldalon (ismét a legkevesebb életerejű a célpont).",
+        "pl": "Wyczyszczono cel po {0} stronie (znów cel z najmniejszą ilością życia).",
+        "vi": "Đã bỏ tập trung ở bên {0} (trở lại mục tiêu ít HP nhất)."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.focusClearedAll"
+      ],
+      "sourceLocale": "en",
+      "source": "Focus cleared on both sides (back to lowest HP).",
+      "values": {
+        "zh-Hant": "已取消左右兩側集火，恢復預設（對面目前生命值最低）。",
+        "es": "Foco quitado en ambos lados (se vuelve a atacar a quien tenga menos vida).",
+        "fr": "Cible retirée des deux côtés (retour à la cible avec le moins de points de vie).",
+        "de": "Fokus auf beiden Seiten aufgehoben (wieder niedrigstes Leben).",
+        "uk": "Фокус на обох сторонах знято (знову ціль із найменшою кількістю здоров'я).",
+        "ru": "Фокус на обеих сторонах снят (снова цель с наименьшим здоровьем).",
+        "hu": "Fókusz törölve mindkét oldalon (ismét a legkevesebb életerejű a célpont).",
+        "pl": "Wyczyszczono cel po obu stronach (znów cel z najmniejszą ilością życia).",
+        "vi": "Đã bỏ tập trung ở cả hai bên (trở lại mục tiêu ít HP nhất)."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.waitTurn"
+      ],
+      "sourceLocale": "en",
+      "source": "Wait for the current action to finish.",
+      "values": {
+        "zh-Hant": "等目前行動結算完再放置。",
+        "es": "Espera a que termine la acción en curso.",
+        "fr": "Attendez la fin de l’action en cours.",
+        "de": "Warte, bis die aktuelle Aktion abgeschlossen ist.",
+        "uk": "Зачекайте, доки завершиться поточна дія.",
+        "ru": "Дождитесь завершения текущего действия.",
+        "hu": "Várd meg, amíg a jelenlegi akció befejeződik.",
+        "pl": "Poczekaj, aż obecna akcja się zakończy.",
+        "vi": "Hãy chờ hành động hiện tại kết thúc."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.pickEnemy"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick an enemy in the middle first.",
+      "values": {
+        "zh-Hant": "先在中間選一個敵人。",
+        "es": "Primero elige un enemigo en el centro.",
+        "fr": "Choisissez d’abord un ennemi au centre.",
+        "de": "Wähle zuerst in der Mitte einen Feind.",
+        "uk": "Спершу оберіть ворога посередині.",
+        "ru": "Сначала выберите врага в центре.",
+        "hu": "Előbb válassz ellenfelet középen.",
+        "pl": "Najpierw wybierz wroga pośrodku.",
+        "vi": "Hãy chọn một kẻ địch ở giữa trước."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.pickSlot"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick a slot first, then click Place.",
+      "values": {
+        "zh-Hant": "先點一個格子，再點「確認放置」。",
+        "es": "Primero elige una casilla y luego pulsa «Colocar».",
+        "fr": "Choisissez d’abord une case, puis cliquez sur « Placer ».",
+        "de": "Wähle zuerst ein Feld und klicke dann „Platzieren“.",
+        "uk": "Спершу оберіть клітинку, потім натисніть «Розмістити».",
+        "ru": "Сначала выберите клетку, затем нажмите «Разместить».",
+        "hu": "Előbb válassz mezőt, majd kattints az „Elhelyez” gombra.",
+        "pl": "Najpierw wybierz pole, a potem kliknij „Umieść”.",
+        "vi": "Hãy chọn một ô trước, rồi nhấn “Đặt”."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.entityMissing"
+      ],
+      "sourceLocale": "en",
+      "source": "Entity not found: {0}",
+      "values": {
+        "zh-Hant": "找不到實體：{0}",
+        "es": "No se encontró la entidad: {0}",
+        "fr": "Entité introuvable : {0}",
+        "de": "Entität nicht gefunden: {0}",
+        "uk": "Сутність не знайдено: {0}",
+        "ru": "Сущность не найдена: {0}",
+        "hu": "Az entitás nem található: {0}",
+        "pl": "Nie znaleziono obiektu: {0}",
+        "vi": "Không tìm thấy thực thể: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.formationNotReady"
+      ],
+      "sourceLocale": "en",
+      "source": "The arena formation is not ready yet, try again.",
+      "values": {
+        "zh-Hant": "戰場陣型還沒就緒，稍後再試。",
+        "es": "La formación de la arena aún no está lista; inténtalo de nuevo.",
+        "fr": "La formation de l’arène n’est pas encore prête, réessayez.",
+        "de": "Die Arena-Aufstellung ist noch nicht bereit, versuche es erneut.",
+        "uk": "Розстановка арени ще не готова, спробуйте ще раз.",
+        "ru": "Расстановка арены ещё не готова, попробуйте снова.",
+        "hu": "Az aréna felállása még nem áll készen, próbáld újra.",
+        "pl": "Ustawienie areny nie jest jeszcze gotowe, spróbuj ponownie.",
+        "vi": "Đội hình đấu trường chưa sẵn sàng, hãy thử lại."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.noSpawner"
+      ],
+      "sourceLocale": "en",
+      "source": "No enemy available to spawn from.",
+      "values": {
+        "zh-Hant": "沒有可用於召喚的敵人。",
+        "es": "No hay ningún enemigo disponible para la invocación.",
+        "fr": "Aucun ennemi disponible pour l’invocation.",
+        "de": "Kein Feind für die Beschwörung verfügbar.",
+        "uk": "Немає ворога, придатного для виклику.",
+        "ru": "Нет врага, пригодного для призыва.",
+        "hu": "Nincs idézésre használható ellenfél.",
+        "pl": "Brak wroga, którego można użyć do przywołania.",
+        "vi": "Không có kẻ địch nào dùng được để triệu hồi."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.queuedReplace"
+      ],
+      "sourceLocale": "en",
+      "source": "Queued: replace {0} → {1}",
+      "values": {
+        "zh-Hant": "已排隊頂替 {0} → {1}",
+        "es": "En cola: reemplazar {0} → {1}",
+        "fr": "En attente : remplacer {0} → {1}",
+        "de": "Vorgemerkt: {0} ersetzen → {1}",
+        "uk": "У черзі: заміна {0} → {1}",
+        "ru": "В очереди: замена {0} → {1}",
+        "hu": "Sorban: {0} cseréje → {1}",
+        "pl": "W kolejce: zastąpienie {0} → {1}",
+        "vi": "Đã xếp hàng: thay thế {0} → {1}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.queuedPlace"
+      ],
+      "sourceLocale": "en",
+      "source": "Queued: place {0} → {1}",
+      "values": {
+        "zh-Hant": "已排隊放置 {0} → {1}",
+        "es": "En cola: colocar {0} → {1}",
+        "fr": "En attente : placer {0} → {1}",
+        "de": "Vorgemerkt: {0} platzieren → {1}",
+        "uk": "У черзі: розміщення {0} → {1}",
+        "ru": "В очереди: размещение {0} → {1}",
+        "hu": "Sorban: {0} elhelyezése → {1}",
+        "pl": "W kolejce: umieszczenie {0} → {1}",
+        "vi": "Đã xếp hàng: đặt {0} → {1}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "status.ready"
+      ],
+      "sourceLocale": "en",
+      "source": "Pick an enemy → pick a slot → Place. An occupied slot gets replaced.",
+      "values": {
+        "zh-Hant": "先選敵人 → 點格子 → 點「確認放置」；格子裡已有單位會被頂替。",
+        "es": "Elige un enemigo → elige una casilla → «Colocar». Si la casilla está ocupada, se reemplaza.",
+        "fr": "Choisissez un ennemi → choisissez une case → « Placer ». Une case occupée est remplacée.",
+        "de": "Feind wählen → Feld wählen → „Platzieren“. Ein belegtes Feld wird ersetzt.",
+        "uk": "Оберіть ворога → оберіть клітинку → «Розмістити». Зайняту клітинку буде замінено.",
+        "ru": "Выберите врага → выберите клетку → «Разместить». Занятая клетка будет заменена.",
+        "hu": "Válassz ellenfelet → válassz mezőt → „Elhelyez”. A foglalt mező tartalma lecserélődik.",
+        "pl": "Wybierz wroga → wybierz pole → „Umieść”. Zajęte pole zostanie zastąpione.",
+        "vi": "Chọn kẻ địch → chọn ô → “Đặt”. Ô đã có đơn vị sẽ bị thay thế."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "side.left"
+      ],
+      "sourceLocale": "en",
+      "source": "left",
+      "values": {
+        "zh-Hant": "左",
+        "es": "izquierdo",
+        "fr": "gauche",
+        "de": "linke Seite",
+        "uk": "лівій",
+        "ru": "левой",
+        "hu": "bal",
+        "pl": "lewej",
+        "vi": "trái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "ElectronicCricket",
+      "category": "CricketUiText",
+      "type": "ElectronicCricket.UI.CricketUiText",
+      "method": "T",
+      "path": [
+        "side.right"
+      ],
+      "sourceLocale": "en",
+      "source": "right",
+      "values": {
+        "zh-Hant": "右",
+        "es": "derecho",
+        "fr": "droit",
+        "de": "rechte Seite",
+        "uk": "правій",
+        "ru": "правой",
+        "hu": "jobb",
+        "pl": "prawej",
+        "vi": "phải"
+      }
+    }
+  ]
+}

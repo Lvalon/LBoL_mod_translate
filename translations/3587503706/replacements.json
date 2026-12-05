@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "workshopId": "3587503706",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "OpponentPlayingCard",
+      "resources": [
+        "EnemyUnitEn.yaml",
+        "EnemyUnitZhHans.yaml"
+      ],
+      "path": [
+        "ReimuR1",
+        "Move",
+        12
+      ],
+      "sourceLocale": "en",
+      "source": "Fist of the Hakurei",
+      "sourceResource": "EnemyUnitEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "博丽神拳"
+      },
+      "authorText": {
+        "zh-Hans": "博丽一拳"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OpponentPlayingCard",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ReimuR1Se",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s maximum life increase, remove {ManaWR} from the mana base, draw {Value2} less cards during the draw step.\n{OwnerName}'s AOE cards will also damage other enemies.\nWhenever an enemy is defeated, {OwnerName} gains {Value1} |Firepower| and {Value10} life.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}的最大生命值提高，基础法力减少{ManaWR}，抽牌阶段少抽 {Value2} 张牌。\n{OwnerName}的群体攻击牌也会对其他敌人造成伤害。\n每当一名敌人被击败，{OwnerName}获得 {Value1} 点|火力|，恢复 {Value10} 点生命。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}的最大生命值提高，基础法力减少{ManaWR}，抽牌阶段少抽 {Value2} 张牌。\n{OwnerName}的范围攻击牌也会对其他敌人生效。战斗开始时，{OwnerName}失去 {Value1} 点火力。\n每当一名敌人被击败，{OwnerName}获得 {Value1} 点|火力|，恢复 {Value10} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OpponentPlayingCard",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ReimuR1Se",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{OwnerName}'s maximum life increase, remove {ManaWR} from the mana base, draw {Value2} less cards during the draw step.\n{OwnerName}'s AOE cards will also damage other enemies.\nWhenever an enemy is defeated, {OwnerName} gains {Value1} |Firepower| and {Value10} life.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{OwnerName}的最大生命值提高，基础法力减少{ManaWR}，抽牌阶段少抽 {Value2} 张牌。\n{OwnerName}的群体攻击牌也会对其他敌人造成伤害。\n每当一名敌人被击败，{OwnerName}获得 {Value1} 点|火力|，恢复 {Value10} 点生命。"
+      },
+      "authorText": {
+        "zh-Hans": "{OwnerName}的最大生命值提高，基础法力减少{ManaWR}，抽牌阶段少抽 {Value2} 张牌。\n{OwnerName}的范围攻击牌也会对其他敌人生效。战斗开始时，{OwnerName}失去 {Value1} 点火力。\n每当一名敌人被击败，{OwnerName}获得 {Value1} 点|火力|，恢复 {Value10} 点生命。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OpponentPlayingCard",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "KoishiG1MoodPassionSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "While in |Passion|, {OwnerName} deals and takes {Value50}% more attack damage.\n|Passion| is a |Mental State|, of which {OwnerName} can only have one at a time.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "处于|热情|时，{OwnerName}造成和受到的攻击伤害提高 {Value50}%。\n|热情|是一种|心境|，{OwnerName}同一时间只能处于一种心境中。"
+      },
+      "authorText": {
+        "zh-Hans": "处于|热情|时，{OwnerName}造成和受到的攻击伤害提高 {Value50}% 。\n|热情|是一种|心境|，{OwnerName}只能处于一种|心境|中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OpponentPlayingCard",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ReimuR1FreeFlySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Freefly",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "自由飞行"
+      },
+      "authorText": {
+        "zh-Hans": "自由飞翔"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "OpponentPlayingCard",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "KoishiG1MoodPassionSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "While in |Passion|, {OwnerName} deals and takes {Value50}% more attack damage.\n|Passion| is a |Mental State|, of which {OwnerName} can only have one at a time.",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "处于|热情|时，{OwnerName}造成和受到的攻击伤害提高 {Value50}%。\n|热情|是一种|心境|，{OwnerName}同一时间只能处于一种心境中。"
+      },
+      "authorText": {
+        "zh-Hans": "处于|热情|时，{OwnerName}造成和受到的攻击伤害提高 {Value50}% 。\n|热情|是一种|心境|，{OwnerName}只能处于一种|心境|中。"
+      }
+    }
+  ]
+}

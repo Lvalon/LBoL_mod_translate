@@ -1,0 +1,4240 @@
+{
+  "schema": 1,
+  "workshopId": "3590450555",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAttackW",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "要石攻撃",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "要石攻擊",
+        "es": "Ataque de la piedra angular",
+        "fr": "Attaque de la Clé de Voûte",
+        "de": "Schlüsselsteinangriff",
+        "uk": "Удар Стовпа",
+        "ru": "Удар краеугольного камня",
+        "hu": "Kulcskőcsapás",
+        "pl": "Atak Filara",
+        "vi": "Đòn Yếu Thạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAttackW",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Damage} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。",
+        "es": "Inflige {Damage} de daño.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.",
+        "de": "Verursache {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди.",
+        "ru": "Наносит {Damage} урона.",
+        "hu": "{Damage} sebzést okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "Gây {Damage} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAttackR",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "要石攻撃",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "要石攻擊",
+        "es": "Ataque de la piedra angular",
+        "fr": "Attaque de la Clé de Voûte",
+        "de": "Schlüsselsteinangriff",
+        "uk": "Удар Стовпа",
+        "ru": "Удар краеугольного камня",
+        "hu": "Kulcskőcsapás",
+        "pl": "Atak Filara",
+        "vi": "Đòn Yếu Thạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAttackR",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Damage} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 點傷害。",
+        "es": "Inflige {Damage} de daño.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.",
+        "de": "Verursache {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди.",
+        "ru": "Наносит {Damage} урона.",
+        "hu": "{Damage} sebzést okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "Gây {Damage} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockB",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "要石防御",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "要石防禦",
+        "es": "Defensa de la piedra angular",
+        "fr": "Défense de la Clé de Voûte",
+        "de": "Schlüsselsteinverteidigung",
+        "uk": "Захист Стовпа",
+        "ru": "Защита краеугольного камня",
+        "hu": "Kulcskővédelem",
+        "pl": "Obrona Filara",
+        "vi": "Thủ Thế Yếu Thạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockB",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブロック|を {Block} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。",
+        "es": "Gana {Block} de |Bloqueo|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.",
+        "de": "Erhalte {Block} |Block|.",
+        "uk": "Отримуєш {Block} |Блоку|.",
+        "ru": "Даёт {Block} |Защиты|.",
+        "hu": "{Block} |Blokkolást| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.",
+        "vi": "Nhận {Block} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockU",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "要石防御",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "要石防禦",
+        "es": "Defensa de la piedra angular",
+        "fr": "Défense de la Clé de Voûte",
+        "de": "Schlüsselsteinverteidigung",
+        "uk": "Захист Стовпа",
+        "ru": "Защита краеугольного камня",
+        "hu": "Kulcskővédelem",
+        "pl": "Obrona Filara",
+        "vi": "Thủ Thế Yếu Thạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockU",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブロック|を {Block} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} 點|格擋|。",
+        "es": "Gana {Block} de |Bloqueo|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.",
+        "de": "Erhalte {Block} |Block|.",
+        "uk": "Отримуєш {Block} |Блоку|.",
+        "ru": "Даёт {Block} |Защиты|.",
+        "hu": "{Block} |Blokkolást| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.",
+        "vi": "Nhận {Block} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockAndBarrier",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "幼き心の有頂天",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "幼小的有頂天",
+        "es": "Bhavaagra a través de los ojos de una niña",
+        "fr": "Bhavaagra Vu à Travers l'Esprit d'un Enfant",
+        "de": "Bhavaagra mit Kinderaugen",
+        "uk": "Бхавааґра очима дитини",
+        "ru": "Бхавагра глазами ребёнка",
+        "hu": "Bhavaagra egy gyermek szemén keresztül",
+        "pl": "Bhavaagra oczami dziecka",
+        "vi": "Hữu Đỉnh Thiên Của Trẻ Thơ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBlockAndBarrier",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} が敗北する状況でライフを全回復する。発動後、次々のターン開始時に {PlayerName} は敗北する。\n戦闘中1回のみ発動し、展示品：紺珠の薬（所持している場合）の使用後にのみ発動する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "當{PlayerName}即將敗北時，回復全部生命。發動後，{PlayerName}在下下個回合開始時敗北。\n每場戰鬥僅能發動一次。若持有展品「紺珠之藥」，須先用掉該展品。",
+        "es": "Si {PlayerName} fuera a ser derrotada, recupera toda su vida. Tras activarse, {PlayerName} pierde la partida al inicio del turno siguiente al próximo.\nSolo se activa una vez por combate y, si tienes el elixir de orbe ultramarino, solo después de haberlo usado.",
+        "fr": "Quand {PlayerName} est sur le point d’être vaincue, elle regagne toute sa vie. Une fois l’effet activé, {PlayerName} perd la partie au début du tour qui suit le prochain.\nL’effet se déclenche une fois par combat, après l’utilisation de l’élixir d’orbe outremer si vous le possédez.",
+        "de": "Würde {PlayerName} besiegt, wird ihr Leben vollständig wiederhergestellt. Nach dem Auslösen verliert {PlayerName} das Spiel zu Beginn des übernächsten Zuges.\nDieser Effekt tritt nur einmal pro Kampf ein. Falls du das Ultramarinblaue Orb-Elixier besitzt, muss es zuerst verbraucht werden.",
+        "uk": "Якщо {PlayerName} має зазнати поразки, вона повністю відновлює здоров’я. Після спрацювання {PlayerName} програє на початку ходу після наступного.\nСпрацьовує раз за бій, і лише після використання Ультрамаринового Еліксиру, якщо він є.",
+        "ru": "Если {PlayerName} грозит поражение, она полностью восстанавливает здоровье. После срабатывания {PlayerName} проигрывает в начале хода, следующего за ближайшим.\nСрабатывает один раз за бой и только после использования Эликсира ультрамариновой сферы, если он есть.",
+        "hu": "Ha {PlayerName} vereséget szenvedne, teljesen visszanyeri életerejét. Az aktiválás után {PlayerName} a rákövetkező kör utáni kör kezdetén elveszíti a játékot.\nHarconként egyszer lép életbe. Ha nálad van az Ultramarin Gömb Elixír, előbb azt kell elhasználnod.",
+        "pl": "Gdy {PlayerName} miałaby przegrać, odzyskuje pełnię zdrowia. Po aktywacji {PlayerName} przegrywa na początku tury następującej po najbliższej turze.\nDziała raz na walkę, dopiero po zużyciu Eliksiru Ultramaryny, jeśli go posiadasz.",
+        "vi": "Khi {PlayerName} sắp bị đánh bại, hồi đầy HP. Sau khi kích hoạt, {PlayerName} thua vào đầu lượt sau lượt kế tiếp.\nChỉ có hiệu lực một lần mỗi trận. Nếu có Thuốc Ngọc Xanh, hiệu ứng chỉ kích hoạt sau khi thuốc đã được dùng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultiAttack",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "衝撃",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "震擊",
+        "es": "Impacto sísmico",
+        "fr": "Choc sismique",
+        "de": "Erschütternder Einschlag",
+        "uk": "Сейсмічний удар",
+        "ru": "Сейсмический удар",
+        "hu": "Megrázó becsapódás",
+        "pl": "Wstrząsające uderzenie",
+        "vi": "Chấn Kích"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultiAttack",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Damage} ダメージを {Value1} 回与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 傷害 {Value1} 次",
+        "es": "Inflige {Damage} de daño {Value1} veces.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.",
+        "de": "Verursache {Value1} Mal {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' many='% раз'}.",
+        "hu": "{Damage} sebzést okoz {Value1} alkalommal.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' few='% razy' many='% razy'}.",
+        "vi": "Gây {Damage} sát thương {Value1} lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAccurateAttack",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "非想の威光",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "非想的威光",
+        "es": "Resplandor de la no percepción",
+        "fr": "Rayonnement de la non-perception",
+        "de": "Glanz der Nichtwahrnehmung",
+        "uk": "Сяйво несприйняття",
+        "ru": "Сияние невосприятия",
+        "hu": "Az érzékelésen túli ragyogás",
+        "pl": "Blask niepostrzegania",
+        "vi": "Uy Quang Phi Tưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAccurateAttack",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "対象に {Damage} ダメージを与え、他の全ての敵に {Value1} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "造成 {Damage} 傷害，並對其他敵人造成 {Value1} 傷害（一半傷害）",
+        "es": "Inflige {Damage} de daño al objetivo y {Value1} de daño a cada uno de los demás enemigos.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à la cible et {Value1} dégât{Value1:plural one='' other='s'} à chaque autre ennemi.",
+        "de": "Füge dem Ziel {Damage} Schaden und allen übrigen Feinden {Value1} Schaden zu.",
+        "uk": "Завдає цілі {Damage} шкоди, а всім іншим ворогам — {Value1} шкоди.",
+        "ru": "Наносит цели {Damage} урона, а всем остальным врагам — {Value1} урона.",
+        "hu": "{Damage} sebzést okoz a célpontnak és {Value1} sebzést az összes többi ellenfélnek.",
+        "pl": "Zadaj celowi {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}, a wszystkim pozostałym wrogom {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "Gây {Damage} sát thương cho mục tiêu và {Value1} sát thương cho mỗi kẻ địch còn lại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAoeAttack",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "地震",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "地震",
+        "es": "Terremoto",
+        "fr": "Tremblement de terre",
+        "de": "Erdbeben",
+        "uk": "Землетрус",
+        "ru": "Землетрясение",
+        "hu": "Földrengés",
+        "pl": "Trzęsienie ziemi",
+        "vi": "Động Đất"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterAoeAttack",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "全ての敵に {Damage} ダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。",
+        "es": "Inflige {Damage} de daño a cada enemigo.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.",
+        "de": "Verursache an allen Feinden {Damage} Schaden.",
+        "uk": "Завдає {Damage} шкоди усім ворогам.",
+        "ru": "Наносит {Damage} урона всем врагам.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterHeal",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "期限切れ間近のドリンク",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "臨期飲料",
+        "es": "Bebida a punto de caducar",
+        "fr": "Boisson presque périmée",
+        "de": "Fast abgelaufenes Getränk",
+        "uk": "Напій на межі терміну придатності",
+        "ru": "Напиток на грани срока годности",
+        "hu": "Hamarosan lejáró ital",
+        "pl": "Napój u kresu ważności",
+        "vi": "Đồ Uống Sắp Hết Hạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterHeal",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "戦闘終了時、ライフを {Value1} 得る。\nターン終了時、ライフ獲得量を {Value2} 減らす。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "戰鬥結束時，獲得 {Value1} 生命值\n每當回合結束時，回覆的生命值減少 {Value2}",
+        "es": "Al final del combate, recupera {Value1} de vida.\nAl final de cada turno, reduce esa curación en {Value2}.",
+        "fr": "À la fin du combat, restaurez {Value1} point{Value1:plural one='' other='s'} de vie.\nÀ la fin de chaque tour, réduisez ces soins de {Value2}.",
+        "de": "Stelle am Ende des Kampfes {Value1} Leben wieder her.\nVerringere diese Heilung am Ende jedes Zuges um {Value2}.",
+        "uk": "Наприкінці бою відновлюєш {Value1} здоров’я.\nНаприкінці кожного ходу зменшуй це відновлення на {Value2}.",
+        "ru": "В конце боя восстанавливает {Value1} здоровья.\nВ конце каждого хода уменьшайте это исцеление на {Value2}.",
+        "hu": "A harc végén {Value1} életerőt gyógyít.\nMinden kör végén {Value2} ponttal csökken ez a gyógyulás.",
+        "pl": "Na koniec walki odzyskaj {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nNa koniec każdej tury zmniejsz to leczenie o {Value2}.",
+        "vi": "Hồi {Value1} HP khi trận đấu kết thúc.\nCuối mỗi lượt, giảm lượng hồi này đi {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterLoseHp",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "鹿島鎮護",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "鹿島鎮護",
+        "es": "Protección de Kashima",
+        "fr": "Protection de Kashima",
+        "de": "Schutz von Kashima",
+        "uk": "Захист Кашіми",
+        "ru": "Защита Касимы",
+        "hu": "Kashima oltalma",
+        "pl": "Ochrona Kashimy",
+        "vi": "Lộc Đảo Trấn Hộ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterLoseHp",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ライフ|を {Value1} 失う。\n|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "失去 {Value1} |生命|.\n獲得 {Shield} |護盾|.",
+        "es": "Pierde {Value1} de |vida|.\nGana {Shield} de |Barrera|.",
+        "fr": "Perdez {Value1} point{Value1:plural one='' other='s'} de |vie|.\nGagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.",
+        "de": "Verliere {Value1} |Leben|.\nErhalte {Shield} |Barriere|.",
+        "uk": "Втрачаєш {Value1} |здоров’я|.\nОтримуєш {Shield} |Бар'єру|.",
+        "ru": "Потеряйте {Value1} |здоровья|.\nДаёт {Shield} |Барьера|.",
+        "hu": "Elveszt {Value1} |életerőt|.\n{Shield} |Gátat| ad.",
+        "pl": "Strać {Value1:plural one='% punkt' few='% punkty' many='% punktów'} |życia|.\nZyskaj {Shield} |Bariery|.",
+        "vi": "Mất {Value1} |HP|.\nNhận {Shield} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterDebuff",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "緋想の剣気",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "緋想的劍氣",
+        "es": "Aura de la espada escarlata",
+        "fr": "Aura de l’épée écarlate",
+        "de": "Aura des scharlachroten Schwerts",
+        "uk": "Аура багряного меча",
+        "ru": "Аура алого меча",
+        "hu": "A bíbor kard aurája",
+        "pl": "Aura szkarłatnego miecza",
+        "vi": "Kiếm Khí Phi Tưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterDebuff",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "全ての敵に|脱力|を {Value1} 与える。\n全ての敵に|弱体|を {Value1} 与える。\n全ての敵に|臨時火力ダウン|を {Value2} 与える。\n全ての敵に|火力ダウン|を2与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "對所有敵人施加 {Value1} |虛弱|.\n對所有敵人施加 {Value1} |易傷|.\n所有敵人獲得 {Value2} |暫失火力|.\n所有敵人失去 2點|火力|.",
+        "es": "Aplica {Value1} de |Débil| a todos los enemigos.\nAplica {Value1} de |Vulnerable| a todos los enemigos.\nAplica {Value2} de |Reducción temporal de poder| a todos los enemigos.\nAplica 2 de |Reducción de poder| a todos los enemigos.",
+        "fr": "Appliquez {Value1} de |Faible| à tous les ennemis.\nAppliquez {Value1} de |Vulnérable| à tous les ennemis.\nAppliquez {Value2} de |Diminution Temporaire de Puissance| à tous les ennemis.\nAppliquez 2 de |Puissance Diminuée| à tous les ennemis.",
+        "de": "Belege alle Feinde mit {Value1} |Schwach|.\nBelege alle Feinde mit {Value1} |Verwundbar|.\nBelege alle Feinde mit {Value2} |Temporär Feuerkraft Senken|.\nBelege alle Feinde mit 2 |Feuerkraft Senken|.",
+        "uk": "Накладає на всіх ворогів {Value1} ефектів |Слабкість|.\nНакладає на всіх ворогів {Value1} ефектів |Вразливість|.\nНакладає на всіх ворогів {Value2} ефектів |Тимчасова Втрата Сили|.\nНакладає на всіх ворогів 2 ефекти |Втрата Сили|.",
+        "ru": "Наложите на всех врагов эффект «|Слабость|» ({Value1}).\nНаложите на всех врагов эффект «|Уязвимость|» ({Value1}).\nНаложите на всех врагов эффект «|Временное понижение Огневой мощи|» ({Value2}).\nНаложите на всех врагов эффект «|Понижение Огневой мощи|» (2).",
+        "hu": "Minden ellenfélre {Value1} |Gyengét| tesz.\nMinden ellenfélre {Value1} |Sebezhetőséget| tesz.\nMinden ellenfél {Value2} |Ideiglenes Csökkentett Tűzerőt| kap.\nMinden ellenfél 2 |Csökkentett Tűzerőt| kap.",
+        "pl": "Nałóż na wszystkich wrogów {Value1} |Bezsilności|.\nNałóż na wszystkich wrogów {Value1} efektu |Wrażliwy|.\nNałóż na wszystkich wrogów {Value2} |Tymczasowej Utraty Mocy|.\nNałóż na wszystkich wrogów 2 |Utraty Mocy|.",
+        "vi": "Áp dụng {Value1} |Suy Nhược| lên mọi kẻ địch.\nÁp dụng {Value1} |Dễ Tổn Hại| lên mọi kẻ địch.\nÁp dụng {Value2} |Tạm Giảm Hỏa Lực| lên mọi kẻ địch.\nÁp dụng 2 |Giảm Hỏa Lực| lên mọi kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterDraw",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "天人のような強運",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "天人般的強運",
+        "es": "La gran suerte de una celestial",
+        "fr": "La grande chance d’une céleste",
+        "de": "Das große Glück einer Himmlischen",
+        "uk": "Велика удача небожительки",
+        "ru": "Великая удача небожительницы",
+        "hu": "Egy égi lény nagy szerencséje",
+        "pl": "Wielkie szczęście niebianki",
+        "vi": "Thiên Nhân Hảo Vận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterDraw",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} のターン開始時、ランダムにドローする代わりに、ドロー数と同じ枚数のカードを|山札|から選んで手札に加える。\n|山札|にカードがない場合、残りのカードを|捨て札|と|廃棄場|から選ぶ。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，從|抽牌堆|選擇與應抽牌數等量的牌加入手牌。\n若|抽牌堆|已空，從|棄牌堆|和|放逐區|挑選剩餘的牌。",
+        "es": "Al inicio del turno de {PlayerName}, elige de la |Pila de robo| tantas cartas como robarías y añádelas a la mano.\nSi la |Pila de robo| está vacía, elige las cartas que falten del |Descarte| y del |Exilio|.",
+        "fr": "Au début du tour de {PlayerName}, choisissez dans la |Bibliothèque| autant de cartes que vous devriez en piocher et ajoutez-les à votre main.\nSi la |Bibliothèque| est vide, choisissez les cartes restantes dans la |Défausse| et la |Zone d'Exil|.",
+        "de": "Wähle zu Beginn von {PlayerName}s Zug aus dem |Ziehstapel| so viele Karten aus, wie du ziehen würdest, und nimm sie auf die Hand.\nIst der |Ziehstapel| leer, wähle die fehlenden Karten aus dem |Abwerfen| und dem |Exil|.",
+        "uk": "На початку ходу персонажа {PlayerName} вибираєш зі зони «|Стос Добору|» стільки карт, скільки мала б узяти, і додаєш їх у руку.\nКоли зона «|Стос Добору|» порожня, вибери решту карт із зон «|Стос Скиду|» і «|Вилучені Карти|».",
+        "ru": "В начале хода персонажа {PlayerName} выберите в зоне «|Стопка добора|» столько карт, сколько взяли бы, и добавьте их в руку.\nЕсли зона «|Стопка добора|» пуста, выберите оставшиеся карты из зон «|Сброс|» и «|Изгнание|».",
+        "hu": "{PlayerName} köre elején válassz a |Húzó halom| pakliból annyi kártyát, amennyit húznál, és vedd őket a kezedbe.\nHa kiürül a |Húzó halom| pakli, a hiányzó kártyákat az |Eldob| és a |Száműz| területéről válaszd ki.",
+        "pl": "Na początku tury postaci {PlayerName} wybierz ze strefy „|Stos doboru|” tyle kart, ile masz dobrać, i dodaj je do ręki.\nJeśli strefa „|Stos doboru|” jest pusta, wybierz pozostałe karty ze stref „|Stos odrzuconych|” i „|Wygnanie|”.",
+        "vi": "Đầu lượt của {PlayerName}, chọn từ |Chồng Bài Bốc| số lá bằng số lá phải bốc rồi đưa lên tay.\nNếu |Chồng Bài Bốc| trống, chọn số lá còn thiếu từ |Chồng Bài Bỏ| và |Khu Trục Xuất|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUnplayable",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "奇妙なエネルギー補充",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "奇怪的能量補充",
+        "es": "Extraña recarga de energía",
+        "fr": "Étrange recharge d’énergie",
+        "de": "Seltsamer Energieschub",
+        "uk": "Дивне поповнення енергії",
+        "ru": "Странная подпитка энергией",
+        "hu": "Különös energiapótlás",
+        "pl": "Dziwne uzupełnienie energii",
+        "vi": "Tiếp Năng Kỳ Lạ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUnplayable",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">を得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "|在手中時|: {PlayerName} 的回合結束時，獲得相當於 {Value2} 分之一的已損失生命值的<sprite=\"Point\" name=\"Power\">",
+        "es": "|En la mano|: Al final del turno de {PlayerName}, gana <sprite=\"Point\" name=\"Power\"> equivalente a 1/{Value2} de la vida que le falte.",
+        "fr": "|En main| : à la fin du tour de {PlayerName}, gagnez un montant de <sprite=\"Point\" name=\"Power\"> égal à 1/{Value2} de ses points de vie manquants.",
+        "de": "|Auf der Hand|: Erhalte am Ende von {PlayerName}s Zug <sprite=\"Point\" name=\"Power\"> in Höhe von 1/{Value2} ihres fehlenden Lebens.",
+        "uk": "|Поки в руці|: наприкінці ходу персонажа {PlayerName} отримуєш <sprite=\"Point\" name=\"Power\"> у розмірі 1/{Value2} від її відсутнього здоров’я.",
+        "ru": "|Пока в руке|: в конце хода персонажа {PlayerName} получите <sprite=\"Point\" name=\"Power\"> в размере 1/{Value2} её недостающего здоровья.",
+        "hu": "|A kézben|: {PlayerName} köre végén a hiányzó életereje 1/{Value2}-ének megfelelő <sprite=\"Point\" name=\"Power\"> pontot kap.",
+        "pl": "|W ręce|: na koniec tury postaci {PlayerName} zyskaj <sprite=\"Point\" name=\"Power\"> w ilości równej 1/{Value2} jej brakującego życia.",
+        "vi": "|Khi ở trên tay|: Cuối lượt của {PlayerName}, nhận <sprite=\"Point\" name=\"Power\"> bằng 1/{Value2} lượng HP còn thiếu của cô ấy."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultipleKeywords",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "桃子！",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "桃子！",
+        "es": "¡Durazno!",
+        "fr": "Pêche !",
+        "de": "Pfirsich!",
+        "uk": "Персик!",
+        "ru": "Персик!",
+        "hu": "Barack!",
+        "pl": "Brzoskwinia!",
+        "vi": "Quả Đào!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMultipleKeywords",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "ダメージを受けた時、ライフを {Value1} 回復する。\n戦闘中、最初の桃子！のみ有効。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "受到傷害時，回覆 {Value1} 生命值，\n每場戰鬥中，只有第一個桃子有效",
+        "es": "Cada vez que recibas daño, recupera {Value1} de vida.\nSolo surte efecto el primer «¡Durazno!» de cada combate.",
+        "fr": "Chaque fois que vous subissez des dégâts, restaurez {Value1} point{Value1:plural one='' other='s'} de vie.\nSeule la première carte « Pêche ! » fait effet durant chaque combat.",
+        "de": "Stelle jedes Mal, wenn du Schaden erleidest, {Value1} Leben wieder her.\nPro Kampf wirkt nur die erste Karte „Pfirsich!“.",
+        "uk": "Щоразу, коли отримуєш шкоду, відновлюєш {Value1} здоров’я.\nУ кожному бою діє лише перша карта «Персик!».",
+        "ru": "Каждый раз, когда получаете урон, восстановите {Value1} здоровья.\nЗа бой срабатывает только первая карта «Персик!».",
+        "hu": "Valahányszor sebzést szenvedsz, {Value1} életerőt gyógyulsz.\nHarc közben csak az első „Barack!” fejt ki hatást.",
+        "pl": "Gdy otrzymasz obrażenia, odzyskaj {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nW każdej walce działa tylko pierwsza karta „Brzoskwinia!”.",
+        "vi": "Mỗi khi chịu sát thương, hồi {Value1} HP.\nChỉ lá Quả Đào! đầu tiên có hiệu lực trong mỗi trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGainMana",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "真の天人飛翔",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "天人飛翔",
+        "es": "Vuelo celestial",
+        "fr": "Vol Céleste",
+        "de": "Himmlischer Flug",
+        "uk": "Божественний Політ",
+        "ru": "Полёт небожителя",
+        "hu": "Égi Röpte",
+        "pl": "Niebiański Lot",
+        "vi": "Thiên Nhân Phi Hành"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGainMana",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Mana} を得て、|オーバードラフト| {Value1}。\n |消耗品【{DeckCounter}】|",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Mana} ， |透支| {Value1}\n |消耗品【{DeckCounter}】|",
+        "es": "Gana {Mana}. |Sobregiro| {Value1}.\n|Limitado【{DeckCounter}】|",
+        "fr": "Gagnez {Mana}. |Découvert| {Value1}.\n|Limité【{DeckCounter}】|",
+        "de": "Erhalte {Mana}. |Überziehen| {Value1}.\n|Limitiert【{DeckCounter}】|",
+        "uk": "Отримуєш {Mana}. |Овердрафт| {Value1}.\n|Обмеження【{DeckCounter}】|",
+        "ru": "Получите {Mana}. |Перерасход| {Value1}.\n|Кол-во использований [{DeckCounter}]|",
+        "hu": "{Mana} manát kap. |Túlhúzás| {Value1}.\n|Korlátozott【{DeckCounter}】|",
+        "pl": "Zyskaj {Mana}. |Naddobór| {Value1}.\n|Limit【{DeckCounter}】|",
+        "vi": "Nhận {Mana}. |Thâm Hụt| {Value1}.\n|Hạn Mức【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "守護の要石",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "守護的要石",
+        "es": "Piedra angular protectora",
+        "fr": "Clé de Voûte protectrice",
+        "de": "Schützender Schlüsselstein",
+        "uk": "Стовп-оберіг",
+        "ru": "Охранный краеугольный камень",
+        "hu": "Védelmező kulcskő",
+        "pl": "Ochronny filar",
+        "vi": "Yếu Thạch Hộ Mệnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|天衣無縫|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} 層 |天衣無縫|.",
+        "es": "Gana {Value1} de |Perfección|.",
+        "fr": "Gagnez {Value1} en |Perfection|.",
+        "de": "Erhalte {Value1} |Makellos|.",
+        "uk": "Отримуєш {Value1} |Бездоганності|.",
+        "ru": "Получите {Value1} |Безупречности|.",
+        "hu": "{Value1} |Hibátlant| kap.",
+        "pl": "Zyskaj {Value1} |Nieskazitelnego Jedwabiu|.",
+        "vi": "Nhận {Value1} |Không Tì Vết|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterXCost",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "蓬莱山エフェクト",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "蓬萊山效應",
+        "es": "Efecto Houraisan",
+        "fr": "Effet Houraisan",
+        "de": "Houraisan-Effekt",
+        "uk": "Ефект Хорайсан",
+        "ru": "Эффект Хорайсан",
+        "hu": "Houraisan-hatás",
+        "pl": "Efekt Houraisan",
+        "vi": "Hiệu Ứng Houraisan"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterXCost",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|マナを1点消費する度|:ライフを {Value1} 失い、<sprite=\"Point\" name=\"Gold\">を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "|每花費任意法力|: 失去 {Value1} 生命值，獲得 {Value2} 點<sprite=\"Point\" name=\"Gold\">.",
+        "es": "|Por cada punto de maná gastado|: Pierde {Value1} de vida y gana {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "fr": "|Pour chaque mana dépensé| : perdez {Value1} point{Value1:plural one='' other='s'} de vie et gagnez {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "de": "|Für jedes ausgegebene Mana|: Verliere {Value1} Leben und erhalte {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "uk": "|За кожну витрачену одиницю мани|: втрачаєш {Value1} здоров’я й отримуєш {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "ru": "|За каждую потраченную единицу маны|: потеряйте {Value1} здоровья и получите {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "hu": "|Elköltött manánként|: elveszt {Value1} életerőt és kap {Value2} <sprite=\"Point\" name=\"Gold\"> érmét.",
+        "pl": "|Za każdą wydaną jednostkę many|: strać {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia i zyskaj {Value2} <sprite=\"Point\" name=\"Gold\">.",
+        "vi": "|Với mỗi điểm mana đã dùng|: Mất {Value1} HP và nhận {Value2} <sprite=\"Point\" name=\"Gold\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExtraTurn",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「大気圏は我が手中にあり」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "「大氣圈在我手中」",
+        "es": "«Tengo la atmósfera en mis manos»",
+        "fr": "« L’atmosphère est entre mes mains »",
+        "de": "„Die Atmosphäre liegt in meiner Hand“",
+        "uk": "«Атмосфера в моїх руках»",
+        "ru": "«Атмосфера в моих руках»",
+        "hu": "„A légkör a kezemben van”",
+        "pl": "„Atmosfera jest w moich rękach”",
+        "vi": "「Khí Quyển Nằm Trong Tay Ta」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExtraTurn",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} のターンを終了し、追加ターンを開始する。\nターン開始時、 {Value1} 枚のランダムなレアカードから1枚を選んで手札に加える。そのカードは|廃棄|と|虚無|を持つ。この効果は重複しない。\n|時間制限| {Mana}",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "結束 {PlayerName} 的回合，開始一個額外回合\n每個回合開始時，從 {Value1} 張隨機稀有牌中選擇一張加入手中，具有 |放逐| 、 |虛無| 。這個效果不可疊加\n|時間有限| {Mana}",
+        "es": "Termina el turno de {PlayerName} y empieza un turno adicional.\nAl inicio del turno, elige 1 de entre {Value1} cartas raras al azar y añádela a la mano. Tiene |Exilio| y |Etéreo|. Este efecto no se acumula.\n|Límite de tiempo| {Mana}",
+        "fr": "Terminez le tour de {PlayerName} et entamez un tour supplémentaire.\nAu début du tour, choisissez 1 carte parmi {Value1} cartes rares aléatoires et ajoutez-la à votre main. Elle a |Exil| et |Éthéré|. Cet effet ne se cumule pas.\n|Limite de Temps| {Mana}",
+        "de": "Beende {PlayerName}s Zug und beginne einen Extrazug.\nWähle zu Zugbeginn 1 von {Value1} zufälligen seltenen Karten und nimm sie auf die Hand. Sie erhält |Exil| und |Ätherisch|. Dieser Effekt ist nicht stapelbar.\n|Zeitlimit| {Mana}",
+        "uk": "Заверши хід персонажа {PlayerName} та почни додатковий хід.\nНа початку ходу вибери 1 карту з {Value1} випадкових рідкісних карт і додай її в руку. Карта має властивості |Знищується| та |Ефемерна|. Ефект не накопичується.\n|Часовий Ліміт| {Mana}",
+        "ru": "Завершите ход персонажа {PlayerName} и начните дополнительный ход.\nВ начале хода выберите 1 из {Value1} случайных редких карт и добавьте её в руку. Карта получает свойства |Изгнание| и |Эфирная|. Эффект не складывается.\n|Ограничение времени| {Mana}",
+        "hu": "Fejezd be {PlayerName} körét, majd kezdj egy extra kört.\nA kör elején válassz 1 lapot {Value1} véletlen ritka kártya közül, és vedd a kezedbe. A lap |Száműz| és |Éteri| tulajdonságot kap. Ez a hatás nem halmozódik.\n|Időkorlát| {Mana}",
+        "pl": "Zakończ turę postaci {PlayerName} i rozpocznij dodatkową turę.\nNa początku tury wybierz 1 spośród {Value1} losowych rzadkich kart i dodaj ją do ręki. Ma ona cechy |Wygnaj| i |Eteryczna|. Efekt się nie kumuluje.\n|Limit Czasowy| {Mana}",
+        "vi": "Kết thúc lượt của {PlayerName} rồi bắt đầu một lượt bổ sung.\nĐầu lượt, chọn 1 lá trong số {Value1} lá hiếm ngẫu nhiên để thêm lên tay. Lá đó có |Trục Xuất| và |Hư Vô|. Hiệu ứng này không cộng dồn.\n|Giới Hạn Thời Gian| {Mana}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "龍宮の使者・衣玖",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "龍宮使者衣玖",
+        "es": "Iku, emisaria del Palacio del Dragón",
+        "fr": "Iku, émissaire du Palais du Dragon",
+        "de": "Iku, Gesandte des Drachenpalasts",
+        "uk": "Іку, посланниця Палацу Дракона",
+        "ru": "Ику, посланница Дворца Дракона",
+        "hu": "Iku, a Sárkánypalota hírnöke",
+        "pl": "Iku, wysłanniczka Smoczego Pałacu",
+        "vi": "Iku, Sứ Giả Long Cung"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PassiveCostIcon}  ターン終了時、|帯電|を {Value1} 得る。（1ターン継続）",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{PassiveCostIcon}  回合結束時，獲得{Value1}層|帶電|，持續1回合。",
+        "es": "{PassiveCostIcon} Al final del turno, gana {Value1} de |Carga estática| durante 1 turno.",
+        "fr": "{PassiveCostIcon} À la fin du tour, gagnez {Value1} de |Charge Statique| pendant 1 tour.",
+        "de": "{PassiveCostIcon} Erhalte am Ende des Zuges {Value1} |Statische Aufladung| für 1 Zug.",
+        "uk": "{PassiveCostIcon} Наприкінці ходу отримуєш |Статичний Струм| ({Value1}) на 1 хід.",
+        "ru": "{PassiveCostIcon} В конце хода получите |Временный статический разряд| ({Value1}) на 1 ход.",
+        "hu": "{PassiveCostIcon} A kör végén 1 körre {Value1} |Statikus Töltést| kap.",
+        "pl": "{PassiveCostIcon} Na koniec tury zyskaj {Value1} |Ładunku Statycznego| na 1 turę.",
+        "vi": "{PassiveCostIcon} Cuối lượt, nhận {Value1} |Tích Điện| trong 1 lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PassiveCostIcon}  ターン終了時、|帯電|を {Value1} 得る。（1ターン継続）",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{PassiveCostIcon}  回合結束時，獲得{Value1}層|帶電|，持續1回合。",
+        "es": "{PassiveCostIcon} Al final del turno, gana {Value1} de |Carga estática| durante 1 turno.",
+        "fr": "{PassiveCostIcon} À la fin du tour, gagnez {Value1} de |Charge Statique| pendant 1 tour.",
+        "de": "{PassiveCostIcon} Erhalte am Ende des Zuges {Value1} |Statische Aufladung| für 1 Zug.",
+        "uk": "{PassiveCostIcon} Наприкінці ходу отримуєш |Статичний Струм| ({Value1}) на 1 хід.",
+        "ru": "{PassiveCostIcon} В конце хода получите |Временный статический разряд| ({Value1}) на 1 ход.",
+        "hu": "{PassiveCostIcon} A kör végén 1 körre {Value1} |Statikus Töltést| kap.",
+        "pl": "{PassiveCostIcon} Na koniec tury zyskaj {Value1} |Ładunku Statycznego| na 1 turę.",
+        "vi": "{PassiveCostIcon} Cuối lượt, nhận {Value1} |Tích Điện| trong 1 lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}  |グレイズ|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{ActiveCostIcon}獲得 {Value2} 層|閃避|。",
+        "es": "{ActiveCostIcon} Gana {Value2} de |Evasión|.",
+        "fr": "{ActiveCostIcon} Gagnez {Value2} en |Esquive|.",
+        "de": "{ActiveCostIcon} Erhalte {Value2} |Ausweichen|.",
+        "uk": "{ActiveCostIcon} Отримуєш {Value2} |Маневру|.",
+        "ru": "{ActiveCostIcon} Получите {Value2} |Уворота|.",
+        "hu": "{ActiveCostIcon} {Value2} |Kitérést| kap.",
+        "pl": "{ActiveCostIcon} Zyskaj {Value2} |Uniku|.",
+        "vi": "{ActiveCostIcon} Nhận {Value2} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}  |グレイズ|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{ActiveCostIcon}獲得 {Value2} 層|閃避|。",
+        "es": "{ActiveCostIcon} Gana {Value2} de |Evasión|.",
+        "fr": "{ActiveCostIcon} Gagnez {Value2} en |Esquive|.",
+        "de": "{ActiveCostIcon} Erhalte {Value2} |Ausweichen|.",
+        "uk": "{ActiveCostIcon} Отримуєш {Value2} |Маневру|.",
+        "ru": "{ActiveCostIcon} Получите {Value2} |Уворота|.",
+        "hu": "{ActiveCostIcon} {Value2} |Kitérést| kap.",
+        "pl": "{ActiveCostIcon} Zyskaj {Value2} |Uniku|.",
+        "vi": "{ActiveCostIcon} Nhận {Value2} |Né Tránh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}  |天衣無縫|を {Value4} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{UltimateCostIcon}獲得{Value4}層|天衣無縫|。",
+        "es": "{UltimateCostIcon} Gana {Value4} de |Perfección|.",
+        "fr": "{UltimateCostIcon} Gagnez {Value4} en |Perfection|.",
+        "de": "{UltimateCostIcon} Erhalte {Value4} |Makellos|.",
+        "uk": "{UltimateCostIcon} Отримуєш {Value4} |Бездоганності|.",
+        "ru": "{UltimateCostIcon} Получите {Value4} |Безупречности|.",
+        "hu": "{UltimateCostIcon} {Value4} |Hibátlant| kap.",
+        "pl": "{UltimateCostIcon} Zyskaj {Value4} |Nieskazitelnego Jedwabiu|.",
+        "vi": "{UltimateCostIcon} Nhận {Value4} |Không Tì Vết|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter19",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}  |天衣無縫|を {Value4} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{UltimateCostIcon}獲得{Value4}層|天衣無縫|。",
+        "es": "{UltimateCostIcon} Gana {Value4} de |Perfección|.",
+        "fr": "{UltimateCostIcon} Gagnez {Value4} en |Perfection|.",
+        "de": "{UltimateCostIcon} Erhalte {Value4} |Makellos|.",
+        "uk": "{UltimateCostIcon} Отримуєш {Value4} |Бездоганності|.",
+        "ru": "{UltimateCostIcon} Получите {Value4} |Безупречности|.",
+        "hu": "{UltimateCostIcon} {Value4} |Hibátlant| kap.",
+        "pl": "{UltimateCostIcon} Zyskaj {Value4} |Nieskazitelnego Jedwabiu|.",
+        "vi": "{UltimateCostIcon} Nhận {Value4} |Không Tì Vết|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter3",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "経験値+3",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "經驗+3",
+        "es": "EXP +3",
+        "fr": "EXP +3",
+        "de": "EP +3",
+        "uk": "Досвід +3",
+        "ru": "Опыт +3",
+        "hu": "TP +3",
+        "pl": "PD +3",
+        "vi": "KN +3"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter3",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブルーポイント|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} |藍點|.",
+        "es": "Gana {Value1} |punto{Value1:plural one='' other='s'} azul{Value1:plural one='' other='es'}|.",
+        "fr": "Gagnez {Value1} |point{Value1:plural one='' other='s'} bleu{Value1:plural one='' other='s'}|.",
+        "de": "Erhalte {Value1} |blaue{Value1:plural one='n' other=''} Punkt{Value1:plural one='' other='e'}|.",
+        "uk": "Отримуєш {Value1} |{Value1:plural one='синій бал' few='сині бали' many='синіх балів'}|.",
+        "ru": "Получите {Value1} |{Value1:plural one='синее очко' few='синих очка' many='синих очков'}|.",
+        "hu": "{Value1} |kék pontot| kap.",
+        "pl": "Zyskaj {Value1} |{Value1:plural one='niebieski punkt' few='niebieskie punkty' many='niebieskich punktów'}|.",
+        "vi": "Nhận {Value1} |Điểm Xanh|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "貧乏神・紫苑",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "貧乏之神紫苑",
+        "es": "Shion, diosa de la pobreza",
+        "fr": "Shion, déesse de la pauvreté",
+        "de": "Shion, Göttin der Armut",
+        "uk": "Шіон, богиня бідності",
+        "ru": "Сион, богиня бедности",
+        "hu": "Shion, a szegénység istennője",
+        "pl": "Shion, bogini ubóstwa",
+        "vi": "Shion, Thần Nghèo Đói"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。\n{PassiveCostIcon}{PlayerName} のターン終了時、<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{Indent}失去{Value2}<sprite=\"Point\" name=\"Gold\">，獲得{Shield}點|護盾|。\n{PassiveCostIcon}{PlayerName}的回合結束時，失去{Value2}<sprite=\"Point\" name=\"Gold\">，獲得{Shield}點|護盾|。",
+        "es": "{Indent}Pierde {Value2} <sprite=\"Point\" name=\"Gold\"> y gana {Shield} de |Barrera|.\n{PassiveCostIcon}Al final del turno de {PlayerName}, pierde {Value2} <sprite=\"Point\" name=\"Gold\"> y gana {Shield} de |Barrera|.",
+        "fr": "{Indent}Perdez {Value2} <sprite=\"Point\" name=\"Gold\"> et gagnez {Shield} en |Barrière|.\n{PassiveCostIcon}À la fin du tour de {PlayerName}, perdez {Value2} <sprite=\"Point\" name=\"Gold\"> et gagnez {Shield} en |Barrière|.",
+        "de": "{Indent}Verliere {Value2} <sprite=\"Point\" name=\"Gold\"> und erhalte {Shield} |Barriere|.\n{PassiveCostIcon}Verliere am Ende von {PlayerName}s Zug {Value2} <sprite=\"Point\" name=\"Gold\"> und erhalte {Shield} |Barriere|.",
+        "uk": "{Indent}Втрачаєш {Value2} <sprite=\"Point\" name=\"Gold\"> і отримуєш {Shield} |Бар’єру|.\n{PassiveCostIcon}Наприкінці ходу персонажа {PlayerName} втрачаєш {Value2} <sprite=\"Point\" name=\"Gold\"> і отримуєш {Shield} |Бар’єру|.",
+        "ru": "{Indent}Потеряйте {Value2} <sprite=\"Point\" name=\"Gold\"> и получите {Shield} |Барьера|.\n{PassiveCostIcon}В конце хода персонажа {PlayerName} потеряйте {Value2} <sprite=\"Point\" name=\"Gold\"> и получите {Shield} |Барьера|.",
+        "hu": "{Indent}Elveszt {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és {Shield} |Gátat| kap.\n{PassiveCostIcon}{PlayerName} köre végén elveszt {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és {Shield} |Gátat| kap.",
+        "pl": "{Indent}Strać {Value2} <sprite=\"Point\" name=\"Gold\"> i zyskaj {Shield} |Bariery|.\n{PassiveCostIcon}Na koniec tury postaci {PlayerName} strać {Value2} <sprite=\"Point\" name=\"Gold\"> i zyskaj {Shield} |Bariery|.",
+        "vi": "{Indent}Mất {Value2} <sprite=\"Point\" name=\"Gold\">, nhận {Shield} |Hộ Giáp|.\n{PassiveCostIcon}Cuối lượt của {PlayerName}, mất {Value2} <sprite=\"Point\" name=\"Gold\"> và nhận {Shield} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。\n{PassiveCostIcon}{PlayerName} のターン終了時、<sprite=\"Point\" name=\"Gold\"> {Value2} を失い、|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{Indent}失去{Value2}<sprite=\"Point\" name=\"Gold\">，獲得{Shield}點|護盾|。\n{PassiveCostIcon}{PlayerName}的回合結束時，失去{Value2}<sprite=\"Point\" name=\"Gold\">，獲得{Shield}點|護盾|。",
+        "es": "{Indent}Pierde {Value2} <sprite=\"Point\" name=\"Gold\"> y gana {Shield} de |Barrera|.\n{PassiveCostIcon}Al final del turno de {PlayerName}, pierde {Value2} <sprite=\"Point\" name=\"Gold\"> y gana {Shield} de |Barrera|.",
+        "fr": "{Indent}Perdez {Value2} <sprite=\"Point\" name=\"Gold\"> et gagnez {Shield} en |Barrière|.\n{PassiveCostIcon}À la fin du tour de {PlayerName}, perdez {Value2} <sprite=\"Point\" name=\"Gold\"> et gagnez {Shield} en |Barrière|.",
+        "de": "{Indent}Verliere {Value2} <sprite=\"Point\" name=\"Gold\"> und erhalte {Shield} |Barriere|.\n{PassiveCostIcon}Verliere am Ende von {PlayerName}s Zug {Value2} <sprite=\"Point\" name=\"Gold\"> und erhalte {Shield} |Barriere|.",
+        "uk": "{Indent}Втрачаєш {Value2} <sprite=\"Point\" name=\"Gold\"> і отримуєш {Shield} |Бар’єру|.\n{PassiveCostIcon}Наприкінці ходу персонажа {PlayerName} втрачаєш {Value2} <sprite=\"Point\" name=\"Gold\"> і отримуєш {Shield} |Бар’єру|.",
+        "ru": "{Indent}Потеряйте {Value2} <sprite=\"Point\" name=\"Gold\"> и получите {Shield} |Барьера|.\n{PassiveCostIcon}В конце хода персонажа {PlayerName} потеряйте {Value2} <sprite=\"Point\" name=\"Gold\"> и получите {Shield} |Барьера|.",
+        "hu": "{Indent}Elveszt {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és {Shield} |Gátat| kap.\n{PassiveCostIcon}{PlayerName} köre végén elveszt {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és {Shield} |Gátat| kap.",
+        "pl": "{Indent}Strać {Value2} <sprite=\"Point\" name=\"Gold\"> i zyskaj {Shield} |Bariery|.\n{PassiveCostIcon}Na koniec tury postaci {PlayerName} strać {Value2} <sprite=\"Point\" name=\"Gold\"> i zyskaj {Shield} |Bariery|.",
+        "vi": "{Indent}Mất {Value2} <sprite=\"Point\" name=\"Gold\">, nhận {Shield} |Hộ Giáp|.\n{PassiveCostIcon}Cuối lượt của {PlayerName}, mất {Value2} <sprite=\"Point\" name=\"Gold\"> và nhận {Shield} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|脱力|を {Value4} ターンと|臨時火力ダウン|を {Value5} 与える。戦場の敵1体につき|霊力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{ActiveCostIcon}對所有敵人施加{Value4}回合|虛弱|和{Value5}點|暫失火力|。場上每有一名敵人，獲得{Value6}點|靈力|。",
+        "es": "{ActiveCostIcon}Aplica |Débil| durante {Value4} turnos y {Value5} de |Reducción temporal de poder| a todos los enemigos. Gana {Value6} de |Espíritu| por cada enemigo en combate.",
+        "fr": "{ActiveCostIcon}Appliquez |Faible| pendant {Value4} tours et {Value5} de |Diminution Temporaire de Puissance| à chaque ennemi. Gagnez {Value6} en |Esprit| par ennemi présent.",
+        "de": "{ActiveCostIcon}Belege alle Feinde für {Value4} Züge mit |Schwach| und füge ihnen {Value5} |Temporär Feuerkraft Senken| zu. Erhalte {Value6} |Geist| pro Feind auf dem Schlachtfeld.",
+        "uk": "{ActiveCostIcon}Накладає на кожного ворога |Слабкість| на {Value4} х. і |Тимчасову Втрату Сили| ({Value5}). Отримуєш {Value6} |Духу| за кожного ворога на полі бою.",
+        "ru": "{ActiveCostIcon}Наложите на всех врагов |Слабость| на {Value4} х. и |Временное понижение Огневой мощи| ({Value5}). Получите {Value6} |Духовности| за каждого врага на поле боя.",
+        "hu": "{ActiveCostIcon}Minden ellenfél {Value4} körre |Gyengét| és {Value5} |Ideiglenes Csökkentett Tűzerőt| kap. Minden harctéri ellenfél után {Value6} |Lelket| kap.",
+        "pl": "{ActiveCostIcon}Nałóż na każdego wroga |Bezsilność| na {Value4} t. i {Value5} |Tymczasowej Utraty Mocy|. Zyskaj {Value6} |Uduchowienia| za każdego wroga na polu bitwy.",
+        "vi": "{ActiveCostIcon}Áp dụng |Suy Nhược| trong {Value4} lượt và {Value5} |Tạm Giảm Hỏa Lực| lên mọi kẻ địch. Nhận {Value6} |Linh Lực| với mỗi kẻ địch trên chiến trường."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|脱力|を {Value4} ターンと|臨時火力ダウン|を {Value5} 与える。戦場の敵1体につき|霊力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{ActiveCostIcon}對所有敵人施加{Value4}回合|虛弱|和{Value5}點|暫失火力|。場上每有一名敵人，獲得{Value6}點|靈力|。",
+        "es": "{ActiveCostIcon}Aplica |Débil| durante {Value4} turnos y {Value5} de |Reducción temporal de poder| a todos los enemigos. Gana {Value6} de |Espíritu| por cada enemigo en combate.",
+        "fr": "{ActiveCostIcon}Appliquez |Faible| pendant {Value4} tours et {Value5} de |Diminution Temporaire de Puissance| à chaque ennemi. Gagnez {Value6} en |Esprit| par ennemi présent.",
+        "de": "{ActiveCostIcon}Belege alle Feinde für {Value4} Züge mit |Schwach| und füge ihnen {Value5} |Temporär Feuerkraft Senken| zu. Erhalte {Value6} |Geist| pro Feind auf dem Schlachtfeld.",
+        "uk": "{ActiveCostIcon}Накладає на кожного ворога |Слабкість| на {Value4} х. і |Тимчасову Втрату Сили| ({Value5}). Отримуєш {Value6} |Духу| за кожного ворога на полі бою.",
+        "ru": "{ActiveCostIcon}Наложите на всех врагов |Слабость| на {Value4} х. и |Временное понижение Огневой мощи| ({Value5}). Получите {Value6} |Духовности| за каждого врага на поле боя.",
+        "hu": "{ActiveCostIcon}Minden ellenfél {Value4} körre |Gyengét| és {Value5} |Ideiglenes Csökkentett Tűzerőt| kap. Minden harctéri ellenfél után {Value6} |Lelket| kap.",
+        "pl": "{ActiveCostIcon}Nałóż na każdego wroga |Bezsilność| na {Value4} t. i {Value5} |Tymczasowej Utraty Mocy|. Zyskaj {Value6} |Uduchowienia| za każdego wroga na polu bitwy.",
+        "vi": "{ActiveCostIcon}Áp dụng |Suy Nhược| trong {Value4} lượt và {Value5} |Tạm Giảm Hỏa Lực| lên mọi kẻ địch. Nhận {Value6} |Linh Lực| với mỗi kẻ địch trên chiến trường."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} を失い、<sprite=\"Point\" name=\"Power\">を {Value8} と|天衣無縫|を49ターン得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{UltimateCostIcon}失去{Value7}<sprite=\"Point\" name=\"Gold\">，獲得{Value8}<sprite=\"Point\" name=\"Power\">和49回合|天衣無縫|。",
+        "es": "{UltimateCostIcon}Pierde {Value7} <sprite=\"Point\" name=\"Gold\">. Gana {Value8} <sprite=\"Point\" name=\"Power\"> y |Perfección| durante 49 turnos.",
+        "fr": "{UltimateCostIcon}Perdez {Value7} <sprite=\"Point\" name=\"Gold\">. Gagnez {Value8} <sprite=\"Point\" name=\"Power\"> et |Perfection| pendant 49 tours.",
+        "de": "{UltimateCostIcon}Verliere {Value7} <sprite=\"Point\" name=\"Gold\">. Erhalte {Value8} <sprite=\"Point\" name=\"Power\"> und |Makellos| für 49 Züge.",
+        "uk": "{UltimateCostIcon}Втрачаєш {Value7} <sprite=\"Point\" name=\"Gold\">. Отримуєш {Value8} <sprite=\"Point\" name=\"Power\"> і |Бездоганність| на 49 ходів.",
+        "ru": "{UltimateCostIcon}Потеряйте {Value7} <sprite=\"Point\" name=\"Gold\">. Получите {Value8} <sprite=\"Point\" name=\"Power\"> и |Безупречность| на 49 ходов.",
+        "hu": "{UltimateCostIcon}Elveszt {Value7} <sprite=\"Point\" name=\"Gold\"> érmét. Kap {Value8} <sprite=\"Point\" name=\"Power\"> pontot és 49 körre |Hibátlant|.",
+        "pl": "{UltimateCostIcon}Strać {Value7} <sprite=\"Point\" name=\"Gold\">. Zyskaj {Value8} <sprite=\"Point\" name=\"Power\"> i |Nieskazitelny Jedwab| na 49 tur.",
+        "vi": "{UltimateCostIcon}Mất {Value7} <sprite=\"Point\" name=\"Gold\">. Nhận {Value8} <sprite=\"Point\" name=\"Power\"> và |Không Tì Vết| trong 49 lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterShion",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} を失い、<sprite=\"Point\" name=\"Power\">を {Value8} と|天衣無縫|を49ターン得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{UltimateCostIcon}失去{Value7}<sprite=\"Point\" name=\"Gold\">，獲得{Value8}<sprite=\"Point\" name=\"Power\">和49回合|天衣無縫|。",
+        "es": "{UltimateCostIcon}Pierde {Value7} <sprite=\"Point\" name=\"Gold\">. Gana {Value8} <sprite=\"Point\" name=\"Power\"> y |Perfección| durante 49 turnos.",
+        "fr": "{UltimateCostIcon}Perdez {Value7} <sprite=\"Point\" name=\"Gold\">. Gagnez {Value8} <sprite=\"Point\" name=\"Power\"> et |Perfection| pendant 49 tours.",
+        "de": "{UltimateCostIcon}Verliere {Value7} <sprite=\"Point\" name=\"Gold\">. Erhalte {Value8} <sprite=\"Point\" name=\"Power\"> und |Makellos| für 49 Züge.",
+        "uk": "{UltimateCostIcon}Втрачаєш {Value7} <sprite=\"Point\" name=\"Gold\">. Отримуєш {Value8} <sprite=\"Point\" name=\"Power\"> і |Бездоганність| на 49 ходів.",
+        "ru": "{UltimateCostIcon}Потеряйте {Value7} <sprite=\"Point\" name=\"Gold\">. Получите {Value8} <sprite=\"Point\" name=\"Power\"> и |Безупречность| на 49 ходов.",
+        "hu": "{UltimateCostIcon}Elveszt {Value7} <sprite=\"Point\" name=\"Gold\"> érmét. Kap {Value8} <sprite=\"Point\" name=\"Power\"> pontot és 49 körre |Hibátlant|.",
+        "pl": "{UltimateCostIcon}Strać {Value7} <sprite=\"Point\" name=\"Gold\">. Zyskaj {Value8} <sprite=\"Point\" name=\"Power\"> i |Nieskazitelny Jedwab| na 49 tur.",
+        "vi": "{UltimateCostIcon}Mất {Value7} <sprite=\"Point\" name=\"Gold\">. Nhận {Value8} <sprite=\"Point\" name=\"Power\"> và |Không Tì Vết| trong 49 lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "疫病神・女苑",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "疫病之神女苑",
+        "es": "Joon, diosa de la peste",
+        "fr": "Joon, déesse de la peste",
+        "de": "Joon, Göttin der Seuche",
+        "uk": "Джюон, богиня пошесті",
+        "ru": "Дзёон, богиня мора",
+        "hu": "Joon, a járvány istennője",
+        "pl": "Joon, bogini zarazy",
+        "vi": "Joon, Thần Dịch Bệnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。\n{PassiveCostIcon}{PlayerName} のターン開始時、<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{Indent}獲得{Value2}<sprite=\"Point\" name=\"Gold\">，失去{Value31}點生命。\n{PassiveCostIcon}{PlayerName}的回合開始時，獲得{Value2}<sprite=\"Point\" name=\"Gold\">，失去{Value31}點生命。",
+        "es": "{Indent}Gana {Value2} <sprite=\"Point\" name=\"Gold\"> y pierde {Value31} de vida.\n{PassiveCostIcon}Al inicio del turno de {PlayerName}, gana {Value2} <sprite=\"Point\" name=\"Gold\"> y pierde {Value31} de vida.",
+        "fr": "{Indent}Gagnez {Value2} <sprite=\"Point\" name=\"Gold\"> et perdez {Value31} point{Value31:plural one='' other='s'} de vie.\n{PassiveCostIcon}Au début du tour de {PlayerName}, gagnez {Value2} <sprite=\"Point\" name=\"Gold\"> et perdez {Value31} point{Value31:plural one='' other='s'} de vie.",
+        "de": "{Indent}Erhalte {Value2} <sprite=\"Point\" name=\"Gold\"> und verliere {Value31} Leben.\n{PassiveCostIcon}Erhalte zu Beginn von {PlayerName}s Zug {Value2} <sprite=\"Point\" name=\"Gold\"> und verliere {Value31} Leben.",
+        "uk": "{Indent}Отримуєш {Value2} <sprite=\"Point\" name=\"Gold\"> і втрачаєш {Value31} здоров’я.\n{PassiveCostIcon}На початку ходу персонажа {PlayerName} отримуєш {Value2} <sprite=\"Point\" name=\"Gold\"> і втрачаєш {Value31} здоров’я.",
+        "ru": "{Indent}Получите {Value2} <sprite=\"Point\" name=\"Gold\"> и потеряйте {Value31} здоровья.\n{PassiveCostIcon}В начале хода персонажа {PlayerName} получите {Value2} <sprite=\"Point\" name=\"Gold\"> и потеряйте {Value31} здоровья.",
+        "hu": "{Indent}Kap {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és elveszt {Value31} életerőt.\n{PassiveCostIcon}{PlayerName} köre elején kap {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és elveszt {Value31} életerőt.",
+        "pl": "{Indent}Zyskaj {Value2} <sprite=\"Point\" name=\"Gold\"> i strać {Value31:plural one='% punkt' few='% punkty' many='% punktów'} życia.\n{PassiveCostIcon}Na początku tury postaci {PlayerName} zyskaj {Value2} <sprite=\"Point\" name=\"Gold\"> i strać {Value31:plural one='% punkt' few='% punkty' many='% punktów'} życia.",
+        "vi": "{Indent}Nhận {Value2} <sprite=\"Point\" name=\"Gold\"> và mất {Value31} HP.\n{PassiveCostIcon}Đầu lượt của {PlayerName}, nhận {Value2} <sprite=\"Point\" name=\"Gold\"> và mất {Value31} HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。\n{PassiveCostIcon}{PlayerName} のターン開始時、<sprite=\"Point\" name=\"Gold\"> {Value2} を得て、ライフを {Value31} 失う。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{Indent}獲得{Value2}<sprite=\"Point\" name=\"Gold\">，失去{Value31}點生命。\n{PassiveCostIcon}{PlayerName}的回合開始時，獲得{Value2}<sprite=\"Point\" name=\"Gold\">，失去{Value31}點生命。",
+        "es": "{Indent}Gana {Value2} <sprite=\"Point\" name=\"Gold\"> y pierde {Value31} de vida.\n{PassiveCostIcon}Al inicio del turno de {PlayerName}, gana {Value2} <sprite=\"Point\" name=\"Gold\"> y pierde {Value31} de vida.",
+        "fr": "{Indent}Gagnez {Value2} <sprite=\"Point\" name=\"Gold\"> et perdez {Value31} point{Value31:plural one='' other='s'} de vie.\n{PassiveCostIcon}Au début du tour de {PlayerName}, gagnez {Value2} <sprite=\"Point\" name=\"Gold\"> et perdez {Value31} point{Value31:plural one='' other='s'} de vie.",
+        "de": "{Indent}Erhalte {Value2} <sprite=\"Point\" name=\"Gold\"> und verliere {Value31} Leben.\n{PassiveCostIcon}Erhalte zu Beginn von {PlayerName}s Zug {Value2} <sprite=\"Point\" name=\"Gold\"> und verliere {Value31} Leben.",
+        "uk": "{Indent}Отримуєш {Value2} <sprite=\"Point\" name=\"Gold\"> і втрачаєш {Value31} здоров’я.\n{PassiveCostIcon}На початку ходу персонажа {PlayerName} отримуєш {Value2} <sprite=\"Point\" name=\"Gold\"> і втрачаєш {Value31} здоров’я.",
+        "ru": "{Indent}Получите {Value2} <sprite=\"Point\" name=\"Gold\"> и потеряйте {Value31} здоровья.\n{PassiveCostIcon}В начале хода персонажа {PlayerName} получите {Value2} <sprite=\"Point\" name=\"Gold\"> и потеряйте {Value31} здоровья.",
+        "hu": "{Indent}Kap {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és elveszt {Value31} életerőt.\n{PassiveCostIcon}{PlayerName} köre elején kap {Value2} <sprite=\"Point\" name=\"Gold\"> érmét, és elveszt {Value31} életerőt.",
+        "pl": "{Indent}Zyskaj {Value2} <sprite=\"Point\" name=\"Gold\"> i strać {Value31:plural one='% punkt' few='% punkty' many='% punktów'} życia.\n{PassiveCostIcon}Na początku tury postaci {PlayerName} zyskaj {Value2} <sprite=\"Point\" name=\"Gold\"> i strać {Value31:plural one='% punkt' few='% punkty' many='% punktów'} życia.",
+        "vi": "{Indent}Nhận {Value2} <sprite=\"Point\" name=\"Gold\"> và mất {Value31} HP.\n{PassiveCostIcon}Đầu lượt của {PlayerName}, nhận {Value2} <sprite=\"Point\" name=\"Gold\"> và mất {Value31} HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|弱体|を {Value4} ターン与え、各敵の|霊力|を {Value5} 減少させる。戦場の敵1体につき|火力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{ActiveCostIcon}對所有敵人施加{Value4}回合|易傷|，並使每名敵人失去{Value5}點|靈力|。場上每有一名敵人，獲得{Value6}點|火力|。",
+        "es": "{ActiveCostIcon}Aplica |Vulnerable| a todos los enemigos durante {Value4} turnos y reduce su |Espíritu| en {Value5}. Gana {Value6} de |Poder| por cada enemigo en combate.",
+        "fr": "{ActiveCostIcon}Appliquez |Vulnérable| à tous les ennemis pendant {Value4} tours et réduisez leur |Esprit| de {Value5}. Gagnez {Value6} en |Puissance| par ennemi présent.",
+        "de": "{ActiveCostIcon}Belege alle Feinde für {Value4} Züge mit |Verwundbar| und verringere ihren |Geist| um {Value5}. Erhalte {Value6} |Feuerkraft| pro Feind auf dem Schlachtfeld.",
+        "uk": "{ActiveCostIcon}Накладає на всіх ворогів |Вразливість| на {Value4} х. і зменшує їхній |Дух| на {Value5}. Отримуєш {Value6} |Сили| за кожного ворога на полі бою.",
+        "ru": "{ActiveCostIcon}Наложите на всех врагов |Уязвимость| на {Value4} х. и уменьшите их |Духовность| на {Value5}. Получите {Value6} |Огневой мощи| за каждого врага на поле боя.",
+        "hu": "{ActiveCostIcon}Minden ellenfél {Value4} körre |Sebezhetőséget| kap, és {Value5} |Lelket| veszít. Minden harctéri ellenfél után {Value6} |Tűzerőt| kap.",
+        "pl": "{ActiveCostIcon}Nałóż na każdego wroga efekt |Wrażliwy| na {Value4} t. i zmniejsz jego |Uduchowienie| o {Value5}. Zyskaj {Value6} |Mocy| za każdego wroga na polu bitwy.",
+        "vi": "{ActiveCostIcon}Áp dụng |Dễ Tổn Hại| trong {Value4} lượt lên mọi kẻ địch và giảm |Linh Lực| của chúng đi {Value5}. Nhận {Value6} |Hỏa Lực| với mỗi kẻ địch trên chiến trường."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "ja",
+      "source": "{ActiveCostIcon}全ての敵に|弱体|を {Value4} ターン与え、各敵の|霊力|を {Value5} 減少させる。戦場の敵1体につき|火力|を {Value6} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{ActiveCostIcon}對所有敵人施加{Value4}回合|易傷|，並使每名敵人失去{Value5}點|靈力|。場上每有一名敵人，獲得{Value6}點|火力|。",
+        "es": "{ActiveCostIcon}Aplica |Vulnerable| a todos los enemigos durante {Value4} turnos y reduce su |Espíritu| en {Value5}. Gana {Value6} de |Poder| por cada enemigo en combate.",
+        "fr": "{ActiveCostIcon}Appliquez |Vulnérable| à tous les ennemis pendant {Value4} tours et réduisez leur |Esprit| de {Value5}. Gagnez {Value6} en |Puissance| par ennemi présent.",
+        "de": "{ActiveCostIcon}Belege alle Feinde für {Value4} Züge mit |Verwundbar| und verringere ihren |Geist| um {Value5}. Erhalte {Value6} |Feuerkraft| pro Feind auf dem Schlachtfeld.",
+        "uk": "{ActiveCostIcon}Накладає на всіх ворогів |Вразливість| на {Value4} х. і зменшує їхній |Дух| на {Value5}. Отримуєш {Value6} |Сили| за кожного ворога на полі бою.",
+        "ru": "{ActiveCostIcon}Наложите на всех врагов |Уязвимость| на {Value4} х. и уменьшите их |Духовность| на {Value5}. Получите {Value6} |Огневой мощи| за каждого врага на поле боя.",
+        "hu": "{ActiveCostIcon}Minden ellenfél {Value4} körre |Sebezhetőséget| kap, és {Value5} |Lelket| veszít. Minden harctéri ellenfél után {Value6} |Tűzerőt| kap.",
+        "pl": "{ActiveCostIcon}Nałóż na każdego wroga efekt |Wrażliwy| na {Value4} t. i zmniejsz jego |Uduchowienie| o {Value5}. Zyskaj {Value6} |Mocy| za każdego wroga na polu bitwy.",
+        "vi": "{ActiveCostIcon}Áp dụng |Dễ Tổn Hại| trong {Value4} lượt lên mọi kẻ địch và giảm |Linh Lực| của chúng đi {Value5}. Nhận {Value6} |Hỏa Lực| với mỗi kẻ địch trên chiến trường."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "ExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}全ての敵に悪疫をかけ、次のターン終了時に倒す。影響を与えた敵1体につき、ライフを {Value7} 失い、最大ライフを20失う。（最大ライフが不足する場合、 {PlayerName} は敗北する。）",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{UltimateCostIcon}使所有敵人染上瘟疫，於下個回合結束時將其擊敗。每影響一名敵人，失去{Value7}點生命和20點最大生命。最大生命不足時，{PlayerName}敗北。",
+        "es": "{UltimateCostIcon}Contagia la peste a todos los enemigos y derrótalos al final del próximo turno. Pierde {Value7} de vida y 20 de vida máxima por cada enemigo afectado. Si la vida máxima es insuficiente, {PlayerName} pierde la partida.",
+        "fr": "{UltimateCostIcon}Infectez tous les ennemis par la peste et terrassez-les à la fin du prochain tour. Perdez {Value7} point{Value7:plural one='' other='s'} de vie et 20 points de vie maximum par ennemi touché. Si les points de vie maximum sont insuffisants, {PlayerName} perd la partie.",
+        "de": "{UltimateCostIcon}Stecke alle Feinde mit der Seuche an. Sie werden am Ende des nächsten Zuges besiegt. Verliere {Value7} Leben und 20 maximales Leben für jeden betroffenen Feind. Reicht das maximale Leben nicht aus, verliert {PlayerName} das Spiel.",
+        "uk": "{UltimateCostIcon}Заражає всіх ворогів пошестю та перемагає їх наприкінці наступного ходу. Втрачаєш {Value7} здоров’я і 20 максимального здоров’я за кожного ураженого ворога. Якщо максимального здоров’я недостатньо, {PlayerName} програє.",
+        "ru": "{UltimateCostIcon}Заразите всех врагов чумой, чтобы победить их в конце следующего хода. Потеряйте {Value7} здоровья и 20 максимального здоровья за каждого заражённого врага. Если максимального здоровья недостаточно, {PlayerName} проигрывает.",
+        "hu": "{UltimateCostIcon}Megfertőzi az összes ellenfelet pestissel, így a következő kör végén legyőzi őket. Elveszt {Value7} életerőt és 20 maximális életerőt minden megfertőzött ellenfél után. Ha nem elég a maximális életerő, {PlayerName} elveszíti a játékot.",
+        "pl": "{UltimateCostIcon}Zaraź wszystkich wrogów zarazą, która pokona ich na koniec następnej tury. Strać {Value7:plural one='% punkt' few='% punkty' many='% punktów'} życia i 20 maksymalnego życia za każdego zarażonego wroga. Jeśli maksymalne życie nie wystarczy, {PlayerName} przegrywa.",
+        "vi": "{UltimateCostIcon}Gieo dịch bệnh lên mọi kẻ địch, tiêu diệt chúng vào cuối lượt kế tiếp. Mất {Value7} HP và 20 HP tối đa với mỗi kẻ địch nhiễm bệnh. Nếu HP tối đa không đủ, {PlayerName} thua cuộc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterJyoon",
+        "UpgradedExtraDescription3"
+      ],
+      "sourceLocale": "ja",
+      "source": "{UltimateCostIcon}全ての敵に悪疫をかけ、次のターン終了時に倒す。影響を与えた敵1体につき、ライフを {Value7} 失う。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{UltimateCostIcon}令所有敵人染上絕症並在下一回合結束時死亡,每影響到一個敵人，失去 {Value7} 生命值",
+        "es": "{UltimateCostIcon}Contagia la peste a todos los enemigos y derrótalos al final del próximo turno. Pierde {Value7} de vida por cada enemigo afectado.",
+        "fr": "{UltimateCostIcon}Infectez tous les ennemis par la peste et terrassez-les à la fin du prochain tour. Perdez {Value7} point{Value7:plural one='' other='s'} de vie par ennemi touché.",
+        "de": "{UltimateCostIcon}Stecke alle Feinde mit der Seuche an. Sie werden am Ende des nächsten Zuges besiegt. Verliere {Value7} Leben für jeden betroffenen Feind.",
+        "uk": "{UltimateCostIcon}Заражає всіх ворогів пошестю та перемагає їх наприкінці наступного ходу. Втрачаєш {Value7} здоров’я за кожного ураженого ворога.",
+        "ru": "{UltimateCostIcon}Заразите всех врагов чумой, чтобы победить их в конце следующего хода. Потеряйте {Value7} здоровья за каждого заражённого врага.",
+        "hu": "{UltimateCostIcon}Megfertőzi az összes ellenfelet pestissel, így a következő kör végén legyőzi őket. Elveszt {Value7} életerőt minden megfertőzött ellenfél után.",
+        "pl": "{UltimateCostIcon}Zaraź wszystkich wrogów zarazą, która pokona ich na koniec następnej tury. Strać {Value7:plural one='% punkt' few='% punkty' many='% punktów'} życia za każdego zarażonego wroga.",
+        "vi": "{UltimateCostIcon}Gieo dịch bệnh lên mọi kẻ địch, tiêu diệt chúng vào cuối lượt kế tiếp. Mất {Value7} HP với mỗi kẻ địch nhiễm bệnh."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenshiConsider",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "臨機応変",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "隨機應變",
+        "es": "Improvisación",
+        "fr": "Improvisation",
+        "de": "Improvisieren",
+        "uk": "Імпровізація",
+        "ru": "Импровизация",
+        "hu": "Rögtönzés",
+        "pl": "Improwizacja",
+        "vi": "Tùy Cơ Ứng Biến"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenshiConsider",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "以下の3つの効果から1つをランダムに得る：\n|グレイズ|を {Value1} 得る。\n|ブロック|を {Block} 得る。\n|バリア|を {Shield} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "從以下3種效果中隨機獲得1種\n獲得 {Value1} |閃避|.\n獲得 {Block} |格擋|.\n獲得 {Shield} |護盾|.",
+        "es": "Gana 1 de estos 3 efectos al azar:\nGana {Value1} de |Evasión|.\nGana {Block} de |Bloqueo|.\nGana {Shield} de |Barrera|.",
+        "fr": "Gagnez 1 des 3 effets suivants au hasard :\nGagnez {Value1} en |Esquive|.\nGagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nGagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.",
+        "de": "Erhalte 1 der folgenden 3 Effekte per Zufall:\nErhalte {Value1} |Ausweichen|.\nErhalte {Block} |Block|.\nErhalte {Shield} |Barriere|.",
+        "uk": "Отримуєш 1 із 3 випадкових ефектів:\nОтримуєш {Value1} |Маневру|.\nОтримуєш {Block} |Блоку|.\nОтримуєш {Shield} |Бар'єру|.",
+        "ru": "Получите 1 из 3 случайных эффектов:\nПолучите {Value1} |Уворота|.\nДаёт {Block} |Защиты|.\nДаёт {Shield} |Барьера|.",
+        "hu": "Véletlenszerűen kap 1 hatást a következő 3 közül:\n{Value1} |Kitérést| kap.\n{Block} |Blokkolást| ad.\n{Shield} |Gátat| ad.",
+        "pl": "Zyskaj losowo 1 z 3 poniższych efektów:\nZyskaj {Value1} |Uniku|.\nZyskaj {Block} |Bloku|.\nZyskaj {Shield} |Bariery|.",
+        "vi": "Nhận ngẫu nhiên 1 trong 3 hiệu ứng sau:\nNhận {Value1} |Né Tránh|.\nNhận {Block} |Khiên|.\nNhận {Shield} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBuffs",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "天界の恵み",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "天界之賜",
+        "es": "Bendición celestial",
+        "fr": "Bénédiction céleste",
+        "de": "Himmlischer Segen",
+        "uk": "Небесне благословення",
+        "ru": "Небесное благословение",
+        "hu": "Égi áldás",
+        "pl": "Niebiańskie błogosławieństwo",
+        "vi": "Thiên Giới Ban Phúc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterBuffs",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|火力|、|霊力|、|神恩|を {Value1} 得る。\n全ての敵に|火力|と|霊力|を {Value2} 与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} |火力| 、 |靈力| 、 |神恩| 。\n所有敵人獲得 {Value2} |火力| 、 |靈力| 。",
+        "es": "Gana {Value1} de |Poder|, |Espíritu| y |Gracia divina|.\nTodos los enemigos ganan {Value2} de |Poder| y |Espíritu|.",
+        "fr": "Gagnez {Value1} en |Puissance|, |Esprit| et |Faveur Divine|.\nTous les ennemis gagnent {Value2} en |Puissance| et |Esprit|.",
+        "de": "Erhalte je {Value1} |Feuerkraft|, |Geist| und |Göttliche Gunst|.\nAlle Feinde erhalten je {Value2} |Feuerkraft| und |Geist|.",
+        "uk": "Отримуєш по {Value1} |Сили|, |Духу| та |Благодаті|.\nУсі вороги отримують по {Value2} |Сили| та |Духу|.",
+        "ru": "Получите по {Value1} |Огневой мощи|, |Духовности| и |Божественной милости|.\nВсе враги получают по {Value2} |Огневой мощи| и |Духовности|.",
+        "hu": "{Value1} |Tűzerőt|, |Lelket| és |Isteni Szívességet| kap.\nMinden ellenfél {Value2} |Tűzerőt| és |Lelket| kap.",
+        "pl": "Zyskaj po {Value1} |Mocy|, |Uduchowienia| i |Boskiej Przychylności|.\nWszyscy wrogowie zyskują po {Value2} |Mocy| i |Uduchowienia|.",
+        "vi": "Nhận {Value1} cho mỗi hiệu ứng: |Hỏa Lực|, |Linh Lực| và |Phước Lành|.\nMọi kẻ địch nhận {Value2} cho mỗi hiệu ứng: |Hỏa Lực| và |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenshiConsider7",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "六震-相-",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "六震-相-",
+        "es": "Seis terremotos — Presagios",
+        "fr": "Six séismes — Présages",
+        "de": "Sechs Beben – Vorzeichen",
+        "uk": "Шість землетрусів — знамення",
+        "ru": "Шесть землетрясений — знамения",
+        "hu": "Hat földrengés – Előjelek",
+        "pl": "Sześć trzęsień ziemi — zwiastuny",
+        "vi": "Lục Chấn — Điềm Báo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "TenshiConsider7",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "ランダムなバフを {Value1} 個得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "隨機獲得 {Value1} 個正面狀態",
+        "es": "Gana {Value1:plural one='% beneficio aleatorio' other='% beneficios aleatorios'}.",
+        "fr": "Gagnez {Value1:plural one='% effet positif aléatoire' other='% effets positifs aléatoires'}.",
+        "de": "Erhalte {Value1:plural one='% zufälligen positiven Effekt' other='% zufällige positive Effekte'}.",
+        "uk": "Отримуєш {Value1:plural one='% випадковий позитивний ефект' few='% випадкові позитивні ефекти' many='% випадкових позитивних ефектів'}.",
+        "ru": "Получите {Value1:plural one='% случайный положительный эффект' few='% случайных положительных эффекта' many='% случайных положительных эффектов'}.",
+        "hu": "{Value1} véletlenszerű erősítést kap.",
+        "pl": "Zyskaj {Value1:plural one='% losowe wzmocnienie' few='% losowe wzmocnienia' many='% losowych wzmocnień'}.",
+        "vi": "Nhận {Value1} hiệu ứng có lợi ngẫu nhiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze2",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "強行突破",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "硬上",
+        "es": "A la carga",
+        "fr": "Charge en avant",
+        "de": "Vorwärtssturm",
+        "uk": "Уперед напролом",
+        "ru": "Напролом",
+        "hu": "Roham előre",
+        "pl": "Szarża",
+        "vi": "Xông Lên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterGraze2",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|霊力ダウン|、|脆弱化|、|弱体|を {Value1} 得る。\n|火力|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} |失去靈力| 、 |脆弱| 、 |易傷| 。\n獲得 {Value2} |火力| 。",
+        "es": "Gana {Value1} de |Reducción de espíritu|, |Frágil| y |Vulnerable|.\nGana {Value2} de |Poder|.",
+        "fr": "Gagnez {Value1} en |Esprit Diminué|, |Fragile| et |Vulnérable|.\nGagnez {Value2} en |Puissance|.",
+        "de": "Erhalte je {Value1} |Geist Senken|, |Fragil| und |Verwundbar|.\nErhalte {Value2} |Feuerkraft|.",
+        "uk": "Отримуєш по {Value1} ефектів «|Втрата Духу|», «|Крихкість|» та «|Вразливість|».\nОтримуєш {Value2} |Сили|.",
+        "ru": "Получите по {Value1} эффектов «|Бездуховность|», «|Хрупкость|» и «|Уязвимость|».\nПолучите {Value2} |Огневой мощи|.",
+        "hu": "{Value1} |Csökkentett Lelket|, |Törékenyt| és |Sebezhetőséget| kap.\n{Value2} |Tűzerőt| kap.",
+        "pl": "Zyskaj po {Value1} efektu |Utrata Uduchowienia|, |Kruchość| i |Wrażliwy|.\nZyskaj {Value2} |Mocy|.",
+        "vi": "Nhận {Value1} cho mỗi hiệu ứng: |Giảm Linh Lực|, |Vụn Vỡ| và |Dễ Tổn Hại|.\nNhận {Value2} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC5",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "天地の圧",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "天地之壓",
+        "es": "Presión del cielo y la tierra",
+        "fr": "Pression du ciel et de la terre",
+        "de": "Druck von Himmel und Erde",
+        "uk": "Тиск неба й землі",
+        "ru": "Давление неба и земли",
+        "hu": "Ég és föld szorítása",
+        "pl": "Nacisk nieba i ziemi",
+        "vi": "Thiên Địa Chi Áp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC5",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "敵に {Damage} ダメージを与える。\n|退治|時：他の全ての敵に3倍のダメージを与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "對敵人造成 {Damage} 傷害\n|退治|時：對其他敵人造成3倍傷害.",
+        "es": "Inflige {Damage} de daño.\n|Exterminar|: Inflige el triple de daño a cada uno de los demás enemigos.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n|Extermination| : infligez trois fois ces dégâts à chaque autre ennemi.",
+        "de": "Verursache {Damage} Schaden.\n|Auslöschung|: Füge allen übrigen Feinden dreimal so viel Schaden zu.",
+        "uk": "Завдає {Damage} шкоди.\n|Страта|: завдає потрійної шкоди всім іншим ворогам.",
+        "ru": "Наносит {Damage} урона.\n|Избавление|: нанесите втрое больше урона всем остальным врагам.",
+        "hu": "{Damage} sebzést okoz.\n|Kiutasít|: Háromszor ekkora sebzést okoz az összes többi ellenfélnek.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Łowca|: Zadaj trzykrotnie większe obrażenia wszystkim pozostałym wrogom.",
+        "vi": "Gây {Damage} sát thương.\n|Diệt Trừ|: Gây sát thương gấp 3 lần cho mỗi kẻ địch còn lại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC6",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "剣技「気焔万丈の剣」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "劍技「氣焰萬丈之劍」",
+        "es": "Técnica de espada «Espada del ardor»",
+        "fr": "Technique d’épée « Épée de la fougue »",
+        "de": "Schwerttechnik „Schwert des Überschwangs“",
+        "uk": "Мистецтво меча «Меч запалу»",
+        "ru": "Искусство меча «Меч пылкого духа»",
+        "hu": "Kardtechnika: „A hevület kardja”",
+        "pl": "Technika miecza „Miecz uniesienia”",
+        "vi": "Kiếm Kỹ 「Kiếm Khí Diễm Vạn Trượng」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC6",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン終了まで、カードをプレイする度、あらゆる来源のダメージが1回倍増される。7枚目のカードをプレイした後、 {PlayerName} のターンを終了する。\n全ての敵に|火力|と|霊力|を99与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "本回合結束前，每打出一張牌，所有來源造成的傷害翻倍一次。打出第7張牌後，結束{PlayerName}的回合。\n每名敵人各獲得99點|火力|和|靈力|。",
+        "es": "Hasta el final del turno, cada vez que juegues una carta, duplica el daño infligido por todas las fuentes. Tras jugar la séptima carta, termina el turno de {PlayerName}.\nTodos los enemigos ganan 99 de |Poder| y |Espíritu|.",
+        "fr": "Jusqu’à la fin du tour, chaque carte jouée double les dégâts infligés par toutes les sources. Le tour de {PlayerName} prend fin après la 7e carte jouée.\nTous les ennemis gagnent 99 en |Puissance| et en |Esprit|.",
+        "de": "Bis zum Ende dieses Zuges verdoppelt jede ausgespielte Karte einmal den Schaden aus allen Quellen. Nach der 7. ausgespielten Karte endet {PlayerName}s Zug.\nAlle Feinde erhalten je 99 |Feuerkraft| und |Geist|.",
+        "uk": "До кінця ходу кожна зіграна карта подвоює шкоду з усіх джерел. Після 7-ї зіграної карти хід персонажа {PlayerName} закінчується.\nУсі вороги отримують по 99 |Сили| й |Духу|.",
+        "ru": "До конца хода каждая сыгранная карта удваивает урон из всех источников. После 7-й сыгранной карты ход персонажа {PlayerName} заканчивается.\nВсе враги получают по 99 |Огневой мощи| и |Духовности|.",
+        "hu": "A kör végéig minden kijátszott kártya egyszer megduplázza az összes forrásból okozott sebzést. A 7. kártya kijátszása után {PlayerName} köre véget ér.\nMinden ellenfél 99 |Tűzerőt| és |Lelket| kap.",
+        "pl": "Do końca tury każda zagrana karta podwaja obrażenia ze wszystkich źródeł. Po zagraniu 7. karty tura postaci {PlayerName} dobiega końca.\nKażdy wróg zyskuje po 99 |Mocy| i |Uduchowienia|.",
+        "vi": "Cho tới cuối lượt, mỗi lá được đánh nhân đôi một lần sát thương gây ra từ mọi nguồn. Lượt của {PlayerName} kết thúc sau khi lá thứ 7 được đánh.\nMọi kẻ địch nhận 99 |Hỏa Lực| và 99 |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC7",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "極彩の結界",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "極彩結界",
+        "es": "Barrera multicolor",
+        "fr": "Barrière multicolore",
+        "de": "Bunter Bannkreis",
+        "uk": "Барвиста межа",
+        "ru": "Яркая граница",
+        "hu": "Tarka határ",
+        "pl": "Wielobarwna granica",
+        "vi": "Kết Giới Rực Rỡ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC7",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|支払ったマナの色1種類につき|: 全ての敵に {Damage} ダメージを与え、|ブロック|を {Block} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "|每支付一種顏色的法力|：對所有敵人造成 {Damage} 點傷害，獲得 {Block} 點|格擋|。",
+        "es": "|Por cada color de maná gastado|: Inflige {Damage} de daño a cada enemigo. Gana {Block} de |Bloqueo|.",
+        "fr": "|Pour chaque couleur de mana dépensée| : Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi. Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.",
+        "de": "|Für jede ausgegebene Manafarbe|: Verursache an allen Feinden {Damage} Schaden. Erhalte {Block} |Block|.",
+        "uk": "|За кожен витрачений колір мани|: Завдає {Damage} шкоди усім ворогам. Отримуєш {Block} |Блоку|.",
+        "ru": "|За каждый из потраченных цветов маны|: Наносит {Damage} урона всем врагам. Даёт {Block} |Защиты|.",
+        "hu": "|Minden elköltött manaszín után|: {Damage} sebzést okoz minden ellenfélnek. {Block} |Blokkolást| ad.",
+        "pl": "|Za każdy kolor wydanej many|: Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom. Zyskaj {Block} |Bloku|.",
+        "vi": "|Với mỗi màu mana đã dùng|: Gây {Damage} sát thương cho từng kẻ địch. Nhận {Block} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC8",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "地震「先憂後楽の剣」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "地震「先憂後樂之劍」",
+        "es": "Terremoto «Espada del gozo tras la penuria»",
+        "fr": "Séisme « Épée de la joie après l’effort »",
+        "de": "Erdbeben „Schwert der Freude nach der Mühsal“",
+        "uk": "Землетрус «Меч радості після скрути»",
+        "ru": "Землетрясение «Меч радости после невзгод»",
+        "hu": "Földrengés: „Az ínséget követő öröm kardja”",
+        "pl": "Trzęsienie ziemi „Miecz radości po trudach”",
+        "vi": "Động Đất 「Kiếm Tiên Ưu Hậu Lạc」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC8",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|臨時火力ダウン|を {Value1} と|チャージ|を4得る。\n{PlayerName} の次のターン開始時、|チャージ|を4得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得{Value1}點|暫失火力|及4層|充能|。\n{PlayerName}的下個回合開始時，獲得4層|充能|。",
+        "es": "Gana {Value1} de |Reducción temporal de poder| y 4 de |Carga|.\nAl inicio del próximo turno de {PlayerName}, gana 4 de |Carga|.",
+        "fr": "Gagnez {Value1} en |Diminution Temporaire de Puissance| et 4 en |Charge|.\nAu début du prochain tour de {PlayerName}, gagnez 4 en |Charge|.",
+        "de": "Erhalte {Value1} |Temporär Feuerkraft Senken| und 4 |Aufladung|.\nErhalte zu Beginn von {PlayerName}s nächstem Zug 4 |Aufladung|.",
+        "uk": "Отримуєш |Тимчасову Втрату Сили| ({Value1}) і 4 |Заряду|.\nНа початку наступного ходу персонажа {PlayerName} отримуєш 4 |Заряду|.",
+        "ru": "Получите |Временное понижение Огневой мощи| ({Value1}) и 4 |Заряда|.\nВ начале следующего хода персонажа {PlayerName} получите 4 |Заряда|.",
+        "hu": "{Value1} |Ideiglenes Csökkentett Tűzerőt| és 4 |Töltést| kap.\n{PlayerName} a következő köre elején 4 |Töltést| kap.",
+        "pl": "Zyskaj {Value1} |Tymczasowej Utraty Mocy| i 4 |Ładunku|.\nNa początku kolejnej tury postaci {PlayerName} zyskaj 4 |Ładunku|.",
+        "vi": "Nhận {Value1} |Tạm Giảm Hỏa Lực| và 4 |Trữ Năng|.\nĐầu lượt sau của {PlayerName}, nhận 4 |Trữ Năng|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC9",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「全宇宙人の緋想天」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "「全宇宙人的緋想天」",
+        "es": "«Cielo de Percepción Escarlata de Todos los Seres del Espacio»",
+        "fr": "« Ciel de la Perception Écarlate de Tous les Êtres de l’Espace »",
+        "de": "„Himmel der scharlachroten Wahrnehmung aller Weltraumbewohner“",
+        "uk": "«Багряне Небо Понад Усім Космічним Людом»",
+        "ru": "«Небо алых мыслей всех обитателей космоса»",
+        "hu": "„Minden űrlakó Bíbor Érzékelésének Égboltja”",
+        "pl": "„Rapsodia Szkarłatnej Pogody Wszystkich Kosmitów”",
+        "vi": "「Phi Tưởng Thiên Của Toàn Thể Dân Vũ Trụ」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC9",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|ブロック|を {Block} 得る。\n|成長|：|ブロック|の増加量を2にし、増加量を倍にする。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Block} |格擋|\n|成長|：|格擋|效果增加2，每使用一次增加的效果翻倍一次（乘方計算）",
+        "es": "Gana {Block} de |Bloqueo|.\n|Crecimiento|: Aumenta el |Bloqueo| en 2 y luego duplica la cantidad del aumento.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\n|Croissance| : augmentez le |Bouclier| de 2, puis doublez la valeur de cette augmentation.",
+        "de": "Erhalte {Block} |Block|.\n|Wachstum|: Erhöhe den |Block| um 2 und verdopple dann die Erhöhung.",
+        "uk": "Отримуєш {Block} |Блоку|.\n|Зростання|: збільшує |Блок| на 2, а потім подвоює величину приросту.",
+        "ru": "Даёт {Block} |Защиты|.\n|Рост|: увеличьте |Защиту| на 2, затем удвойте величину прироста.",
+        "hu": "{Block} |Blokkolást| ad.\n|Növekedés|: 2-vel növeli a |Blokkolást|, majd megduplázza a növekményt.",
+        "pl": "Zyskaj {Block} |Bloku|.\n|Przyrost|: Zwiększ |Blok| o 2, a następnie podwój wielkość przyrostu.",
+        "vi": "Nhận {Block} |Khiên|.\n|Sinh Trưởng|: Tăng |Khiên| thêm 2, rồi nhân đôi lượng tăng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC10",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "因果の剣",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "因果之劍",
+        "es": "Espada del karma",
+        "fr": "Épée du karma",
+        "de": "Schwert des Karmas",
+        "uk": "Меч карми",
+        "ru": "Меч кармы",
+        "hu": "A karma kardja",
+        "pl": "Miecz karmy",
+        "vi": "Kiếm Nhân Quả"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC10",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン中、攻撃カードをプレイする度、 {PlayerName} の次のターン開始時に|臨時火力|を {Value1} と|臨時霊力|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "本回合每打出一張攻擊牌，{PlayerName}的下個回合開始時，獲得{Value1}點|暫得火力|和{Value1}點|暫得靈力|。",
+        "es": "Por cada carta de ataque que juegues este turno, gana {Value1} de |Poder temporal| y {Value1} de |Espíritu temporal| al inicio del próximo turno de {PlayerName}.",
+        "fr": "Pour chaque carte d’attaque jouée ce tour-ci, gagnez {Value1} en |Puissance Temporaire| et {Value1} en |Esprit Temporaire| au début du prochain tour de {PlayerName}.",
+        "de": "Erhalte zu Beginn von {PlayerName}s nächstem Zug für jede in diesem Zug ausgespielte Angriffskarte je {Value1} |Temporäre Feuerkraft| und |Temporärer Geist|.",
+        "uk": "За кожну карту атаки, зіграну цього ходу, на початку наступного ходу персонажа {PlayerName} отримуєш по {Value1} |Тимчасової Сили| та |Тимчасового Духу|.",
+        "ru": "За каждую карту атаки, сыгранную в этот ход, в начале следующего хода персонажа {PlayerName} получите по {Value1} |Временной Огневой мощи| и |Временной Духовности|.",
+        "hu": "Minden ebben a körben kijátszott Támadás kártyáért {PlayerName} a következő köre elején {Value1} |Ideiglenes Tűzerőt| és {Value1} |Ideiglenes Lelket| kap.",
+        "pl": "Za każdą kartę ataku zagraną w tej turze zyskaj po {Value1} |Tymczasowej Mocy| i |Tymczasowego Uduchowienia| na początku kolejnej tury postaci {PlayerName}.",
+        "vi": "Với mỗi lá Tấn Công được đánh trong lượt này, đầu lượt kế tiếp của {PlayerName} nhận {Value1} |Hỏa Lực Tạm Thời| và {Value1} |Linh Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC11",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "漬物石",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "醃菜石",
+        "es": "Piedra para encurtir",
+        "fr": "Pierre à saumure",
+        "de": "Einlegestein",
+        "uk": "Камінь для квашення",
+        "ru": "Камень для засолки",
+        "hu": "Savanyítókő",
+        "pl": "Kamień do kiszenia",
+        "vi": "Đá Nén Dưa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC11",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "防御カードをプレイする度、|ブロック|を {Value1} と|バリア|を {Value1} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "每打出一張防禦牌，獲得 {Value1} |格擋| 和 |護盾|",
+        "es": "Cada vez que juegues una carta de defensa, gana {Value1} de |Bloqueo| y {Value1} de |Barrera|.",
+        "fr": "Chaque fois que vous jouez une carte de défense, gagnez {Value1} en |Bouclier| et {Value1} en |Barrière|.",
+        "de": "Erhalte für jede ausgespielte Verteidigungskarte je {Value1} |Block| und |Barriere|.",
+        "uk": "Щоразу, коли граєш карту захисту, отримуєш {Value1} |Блоку| та {Value1} |Бар’єру|.",
+        "ru": "За каждую сыгранную карту защиты получите {Value1} |Защиты| и {Value1} |Барьера|.",
+        "hu": "Valahányszor kijátszol egy Védekezés kártyát, {Value1} |Blokkolást| és {Value1} |Gátat| kapsz.",
+        "pl": "Po zagraniu karty obrony zyskaj {Value1} |Bloku| i {Value1} |Bariery|.",
+        "vi": "Mỗi khi đánh một lá Phòng Thủ, nhận {Value1} |Khiên| và {Value1} |Hộ Giáp|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC12",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "天気「緋想天促」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "天氣「緋想天促」",
+        "es": "Tiempo «Impulso atmosférico escarlata»",
+        "fr": "Météo « Impulsion du ciel écarlate »",
+        "de": "Wetter „Scharlachroter Wetterimpuls“",
+        "uk": "Погода «Поштовх багряного неба»",
+        "ru": "Погода «Толчок алого неба»",
+        "hu": "Időjárás: „Bíbor égbolt lökése”",
+        "pl": "Pogoda „Impuls szkarłatnego nieba”",
+        "vi": "Thời Tiết 「Phi Tưởng Thiên Thúc」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC12",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "以下の状態からランダムに1つを敵に与える：\n|溺水|を {Value1}。\n|毒|を {Value2}。\n|ロックオン|を {Value3}。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "從以下3種狀態中隨機選擇1種施加給敵人\n{Value1} 層 |溺水|.\n{Value2} 層 |中毒|.\n{Value3} 層 |鎖定|.",
+        "es": "Aplica al enemigo uno de estos efectos al azar:\n{Value1} de |Ahogamiento|.\n{Value2} de |Veneno|.\n{Value3} de |Marcado|.",
+        "fr": "Appliquez à l’ennemi un effet au hasard parmi les suivants :\n{Value1} en |Noyade|.\n{Value2} en |Poison|.\n{Value3} en |Verrouillé|.",
+        "de": "Belege den Feind mit einem zufälligen der folgenden Effekte:\n{Value1} |Ertrinken|.\n{Value2} |Gift|.\n{Value3} |Anvisieren|.",
+        "uk": "Накладає на ворога один із таких випадкових ефектів:\n{Value1} |Утоплення|.\n{Value2} |Отрути|.\n{Value3} ефекту |Ціль|.",
+        "ru": "Наложите на врага один из следующих случайных эффектов:\n{Value1} |Утопления|.\n{Value2} |Яда|.\n{Value3} |Захвата|.",
+        "hu": "Az ellenfél egy véletlenszerű hatást kap az alábbiak közül:\n{Value1} |Fuldoklást|.\n{Value2} |Mérget|.\n{Value3} |Rögzítést|.",
+        "pl": "Nałóż na wroga jeden losowy efekt z poniższych:\n{Value1} |Tonięcia|.\n{Value2} |Trucizny|.\n{Value3} |Namiaru|.",
+        "vi": "Áp dụng lên kẻ địch một hiệu ứng ngẫu nhiên trong số sau:\n{Value1} |Đuối Nước|.\n{Value2} |Nhiễm Độc|.\n{Value3} |Bị Nhắm Tới|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC13",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "地精の起床",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "地精的起床",
+        "es": "El despertar de los espíritus de la tierra",
+        "fr": "Réveil des esprits de la terre",
+        "de": "Erwachen der Erdgeister",
+        "uk": "Пробудження духів землі",
+        "ru": "Пробуждение духов земли",
+        "hu": "A földszellemek ébredése",
+        "pl": "Przebudzenie duchów ziemi",
+        "vi": "Địa Linh Thức Giấc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC13",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} の次のターン開始時、|起床！|を {Value1} 枚手札に加える。 {PlayerName} のターンを終了する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的下個回合開始時，將{Value1}張|起床！|加入手中。結束{PlayerName}的回合。",
+        "es": "Al inicio del próximo turno de {PlayerName}, añade {Value1:plural one='% copia' other='% copias'} de |¡Despierta!| a la mano. Termina el turno de {PlayerName}.",
+        "fr": "Au début du prochain tour de {PlayerName}, ajoutez {Value1:plural one='% carte' other='% cartes'} |Réveille-toi !| à votre main. Terminez le tour de {PlayerName}.",
+        "de": "Füge zu Beginn von {PlayerName}s nächstem Zug {Value1} × |Wach auf!| deiner Hand hinzu. Beende {PlayerName}s Zug.",
+        "uk": "На початку наступного ходу персонажа {PlayerName} додаєш {Value1:plural one='% карту' few='% карти' many='% карт'} «|Прокидайся!|» у руку. Заверши хід персонажа {PlayerName}.",
+        "ru": "В начале следующего хода персонажа {PlayerName} добавьте {Value1:plural one='% карту' few='% карты' many='% карт'} «|Просыпайся!|» в руку. Завершите ход персонажа {PlayerName}.",
+        "hu": "{PlayerName} a következő köre elején {Value1} |Ébredj!| kártyát vesz a kezébe. Fejezd be {PlayerName} körét.",
+        "pl": "Na początku kolejnej tury postaci {PlayerName} dodaj do ręki {Value1:plural one='% kartę' few='% karty' many='% kart'} |Pobudka!|. Zakończ turę postaci {PlayerName}.",
+        "vi": "Đầu lượt sau của {PlayerName}, thêm {Value1} lá |Dậy Đi!| lên tay. Kết thúc lượt của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterToken",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "起床！",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "起床！",
+        "es": "¡Despierta!",
+        "fr": "Réveille-toi !",
+        "de": "Wach auf!",
+        "uk": "Прокидайся!",
+        "ru": "Просыпайся!",
+        "hu": "Ébredj!",
+        "pl": "Pobudka!",
+        "vi": "Dậy Đi!"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterToken",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "マナを倍にする。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "翻倍法力.",
+        "es": "Duplica el maná actual.",
+        "fr": "Doublez le mana actuel.",
+        "de": "Verdopple dein aktuelles Mana.",
+        "uk": "Подвоює наявну ману.",
+        "ru": "Удваивает имеющуюся ману.",
+        "hu": "Megduplázza a meglévő manát.",
+        "pl": "Podwój obecną manę.",
+        "vi": "Nhân đôi lượng mana hiện có."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC14",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "弱気",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "認慫",
+        "es": "Acobardarse",
+        "fr": "Perdre courage",
+        "de": "Kneifen",
+        "uk": "Злякатися",
+        "ru": "Струсить",
+        "hu": "Meghátrálás",
+        "pl": "Stchórzyć",
+        "vi": "Chùn Bước"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC14",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|火力ダウン|、|脱力|、|臨時火力ダウン|を {Value1} 得る。\n|霊力|を {Value2} 得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} |失去火力| 、 |虛弱| 、 |暫失火力| 。\n獲得 {Value2} |靈力| 。",
+        "es": "Gana {Value1} de |Reducción de poder|, |Débil| y |Reducción temporal de poder|.\nGana {Value2} de |Espíritu|.",
+        "fr": "Gagnez {Value1} en |Puissance Diminuée|, |Faible| et |Diminution Temporaire de Puissance|.\nGagnez {Value2} en |Esprit|.",
+        "de": "Erhalte je {Value1} |Feuerkraft Senken|, |Schwach| und |Temporär Feuerkraft Senken|.\nErhalte {Value2} |Geist|.",
+        "uk": "Отримуєш по {Value1} ефектів «|Втрата Сили|», «|Слабкість|» та «|Тимчасова Втрата Сили|».\nОтримуєш {Value2} |Духу|.",
+        "ru": "Получите по {Value1} эффектов «|Понижение Огневой мощи|», «|Слабость|» и «|Временное понижение Огневой мощи|».\nПолучите {Value2} |Духовности|.",
+        "hu": "{Value1} |Csökkentett Tűzerőt|, |Gyengét| és |Ideiglenes Csökkentett Tűzerőt| kap.\n{Value2} |Lelket| kap.",
+        "pl": "Zyskaj po {Value1} |Utraty Mocy|, |Bezsilności| i |Tymczasowej Utraty Mocy|.\nZyskaj {Value2} |Uduchowienia|.",
+        "vi": "Nhận {Value1} cho mỗi hiệu ứng: |Giảm Hỏa Lực|, |Suy Nhược| và |Tạm Giảm Hỏa Lực|.\nNhận {Value2} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC15",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「時の回響の剣」-動",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "「時光迴響之劍」——動",
+        "es": "«Espada del eco del tiempo» — Dinámica",
+        "fr": "« Épée de l’écho du temps » — Dynamique",
+        "de": "„Schwert des Zeitechos“ – dynamisch",
+        "uk": "«Меч відлуння часу» — рух",
+        "ru": "«Меч эха времени» — движение",
+        "hu": "„Az idővisszhang kardja” – Mozgás",
+        "pl": "„Miecz echa czasu” — ruch",
+        "vi": "「Kiếm Vọng Thời Gian」 — Động"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC15",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "{PlayerName} の次のターン開始前、ブロックされなかったダメージを与えた時、その数値分の|タイムパルス|を得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "在{PlayerName}的下個回合開始前，每次造成未被格擋的傷害時，獲得等量的|時域衝擊|。",
+        "es": "Hasta el inicio del próximo turno de {PlayerName}, cada vez que inflija daño sin bloquear, gana esa misma cantidad de |Pulso temporal|.",
+        "fr": "Jusqu’au début du prochain tour de {PlayerName}, chaque fois qu’elle inflige des dégâts non bloqués, gagnez autant d’|Impulsion Temporelle|.",
+        "de": "Erhalte bis zum Beginn von {PlayerName}s nächstem Zug für jeden von ihr verursachten ungeblockten Schaden ebenso viel |Zeitimpuls|.",
+        "uk": "До початку наступного ходу персонажа {PlayerName} за кожну завдану нею незаблоковану шкоду отримуєш стільки ж |Імпульсу Часу|.",
+        "ru": "До начала следующего хода персонажа {PlayerName} каждый раз, когда она наносит незаблокированный урон, получайте столько же |Всплеска времени|.",
+        "hu": "{PlayerName} következő körének kezdetéig valahányszor blokkolatlan sebzést okoz, ugyanannyi |Idő Impulzust| kap.",
+        "pl": "Do początku kolejnej tury postaci {PlayerName}, gdy zada nieblokowane obrażenia, zyskaj tyle samo |Pulsu Czasu|.",
+        "vi": "Trước đầu lượt sau của {PlayerName}, mỗi khi cô ấy gây sát thương không bị chặn, nhận lượng |Xung Thời Gian| tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC16",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「時の回響の剣」-静",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "「時光迴響之劍」——靜",
+        "es": "«Espada del eco del tiempo» — Estática",
+        "fr": "« Épée de l’écho du temps » — Statique",
+        "de": "„Schwert des Zeitechos“ – statisch",
+        "uk": "«Меч відлуння часу» — спокій",
+        "ru": "«Меч эха времени» — покой",
+        "hu": "„Az idővisszhang kardja” – Nyugalom",
+        "pl": "„Miecz echa czasu” — spoczynek",
+        "vi": "「Kiếm Vọng Thời Gian」 — Tĩnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC16",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|を与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "本回合結束時，對所有敵人造成相當於已損失生命值的|鎖定|",
+        "es": "Al final de este turno, aplica a todos los enemigos una cantidad de |Marcado| igual a la vida perdida.",
+        "fr": "À la fin du tour, appliquez à chaque ennemi autant de |Verrouillé| que de vie perdue.",
+        "de": "Belege am Ende dieses Zuges alle Feinde mit so viel |Anvisieren|, wie du Leben verloren hast.",
+        "uk": "Наприкінці цього ходу накладає на всіх ворогів стільки ефекту |Ціль|, скільки здоров’я втрачено.",
+        "ru": "В конце этого хода наложите на всех врагов столько |Захвата|, сколько здоровья потеряно.",
+        "hu": "A kör végén az elvesztett életerővel egyenlő |Rögzítést| tesz minden ellenfélre.",
+        "pl": "Na koniec tej tury nałóż na wszystkich wrogów tyle |Namiaru|, ile utracono życia.",
+        "vi": "Cuối lượt này, áp dụng |Bị Nhắm Tới| lên mọi kẻ địch bằng lượng HP đã mất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC17",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "忍耐の要石",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "忍耐的要石",
+        "es": "Piedra angular perseverante",
+        "fr": "Clé de Voûte tenace",
+        "de": "Standhafter Schlüsselstein",
+        "uk": "Непохитний Стовп",
+        "ru": "Стойкий краеугольный камень",
+        "hu": "Rendíthetetlen kulcskő",
+        "pl": "Niewzruszony filar",
+        "vi": "Yếu Thạch Kiên Trì"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC17",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|を失い、同額のダメージを受ける。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "每個回合開始時，獲得相當於|放逐區|卡牌數量的|火力|及|靈力|。\n每個回合結束時，失去相當於|放逐區|卡牌數量的|火力|，並受到等量傷害。",
+        "es": "Al inicio de cada turno, gana tanto |Poder| y |Espíritu| como cartas haya en la zona de |Exilio|.\nAl final de cada turno, pierde tanto |Poder| como cartas haya en la zona de |Exilio| y recibe la misma cantidad de daño.",
+        "fr": "Au début de chaque tour, gagnez autant de |Puissance| et d’|Esprit| qu’il y a de cartes dans la |Zone d'Exil|.\nÀ la fin de chaque tour, perdez autant de |Puissance| qu’il y a de cartes dans la |Zone d'Exil| et subissez autant de dégâts.",
+        "de": "Erhalte zu Beginn jedes Zuges so viel |Feuerkraft| und |Geist|, wie Karten im |Exil| liegen.\nVerliere am Ende jedes Zuges so viel |Feuerkraft|, wie Karten im |Exil| liegen, und erleide ebenso viel Schaden.",
+        "uk": "На початку кожного ходу отримуєш |Сили| та |Духу| за кількістю карт у зоні «|Вилучені Карти|».\nНаприкінці кожного ходу втрачаєш |Силу| за кількістю карт у зоні «|Вилучені Карти|» й отримуєш стільки ж шкоди.",
+        "ru": "В начале каждого хода получите |Огневой мощи| и |Духовности| по числу карт в зоне «|Изгнание|».\nВ конце каждого хода потеряйте |Огневую мощь| по числу карт в зоне «|Изгнание|» и получите столько же урона.",
+        "hu": "Minden kör elején a |Száműz| területén lévő kártyák számával egyenlő |Tűzerőt| és |Lelket| kap.\nMinden kör végén a |Száműz| területén a kártyák számával egyenlő |Tűzerőt| veszít, és ugyanennyi sebzést szenved.",
+        "pl": "Na początku każdej tury zyskaj tyle |Mocy| i |Uduchowienia|, ile kart znajduje się w strefie „|Wygnanie|”.\nNa koniec każdej tury strać tyle |Mocy|, ile kart znajduje się w strefie „|Wygnanie|”, i otrzymaj tyle samo obrażeń.",
+        "vi": "Đầu mỗi lượt, nhận |Hỏa Lực| và |Linh Lực| bằng số lá trong |Khu Trục Xuất|.\nCuối mỗi lượt, mất |Hỏa Lực| bằng số lá trong |Khu Trục Xuất| và chịu lượng sát thương tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC18",
+        "Name"
+      ],
+      "sourceLocale": "ja",
+      "source": "「蓬莱の弾の要石」",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "「蓬萊之彈的要石」",
+        "es": "«Piedras angulares de los proyectiles de Hourai»",
+        "fr": "« Clés de Voûte des projectiles de Hourai »",
+        "de": "„Schlüsselsteine der Geschosse von Hourai“",
+        "uk": "«Стовпи снарядів Хорая»",
+        "ru": "«Краеугольные камни снарядов Хорая»",
+        "hu": "„Hourai lövedékeinek kulcskövei”",
+        "pl": "„Filary pocisków Hourai”",
+        "vi": "「Yếu Thạch Đạn Bồng Lai」"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC18",
+        "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージを全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "|抽到時|：將{PlayerName}的生命設為{Value1}，獲得50%吸血直到回合結束。對所有敵人造成{Damage}點傷害，並對所有敵人額外造成相當於{PlayerName}最大生命的傷害。\n無視|光學迷彩|的效果。\n|退治|：回復全部生命。",
+        "es": "|Al robarla|: Fija la vida de {PlayerName} en {Value1} y gana un 50% de robo de vida hasta el final del turno. Inflige {Damage} de daño a cada enemigo y daño adicional igual a la vida máxima de {PlayerName} a cada enemigo.\nIgnora los efectos de |Camuflaje óptico|.\n|Exterminar|: Recupera toda la vida.",
+        "fr": "|À la pioche| : fixez la vie de {PlayerName} à {Value1} et gagnez 50% de vol de vie jusqu’à la fin du tour. Infligez {Damage} dégâts à chaque ennemi, puis des dégâts supplémentaires égaux à la vie maximale de {PlayerName} à chacun.\nIgnore les effets de |Camouflage Optique|.\n|Extermination| : restaurez toute la vie.",
+        "de": "|Beim Ziehen|: Setze {PlayerName}s Leben auf {Value1} und erhalte bis zum Ende des Zuges 50% Lebensraub. Füge allen Feinden {Damage} Schaden und zusätzlichen Schaden in Höhe von {PlayerName}s maximalem Leben zu.\nIgnoriert die Effekte von |Optische Tarnung|.\n|Auslöschung|: Stelle dein Leben vollständig wieder her.",
+        "uk": "|Під час добору|: встановлює здоров’я персонажа {PlayerName} на {Value1} і дає 50% вампіризму до кінця ходу. Завдає кожному ворогу {Damage} шкоди та додаткової шкоди в розмірі максимального здоров’я персонажа {PlayerName}.\nІгнорує дію |Оптичного Камуфляжу|.\n|Страта|: повністю відновлює здоров’я.",
+        "ru": "|При взятии|: установите здоровье персонажа {PlayerName} на {Value1} и получите 50% вампиризма до конца хода. Нанесите каждому врагу {Damage} урона и дополнительный урон, равный максимальному здоровью персонажа {PlayerName}.\nИгнорирует эффекты |Оптического камуфляжа|.\n|Избавление|: полностью восстановите здоровье.",
+        "hu": "|Húzáskor|: {PlayerName} életerejét {Value1} pontra állítja, és a kör végéig 50% életlopást ad. Minden ellenfélnek {Damage} sebzést okoz, valamint {PlayerName} maximális életerejével egyenlő további sebzést.\nFigyelmen kívül hagyja az |Optikai Álca| hatásait.\n|Kiutasít|: Teljesen helyreállítja az életerőt.",
+        "pl": "|Przy dobraniu|: ustaw życie postaci {PlayerName} na {Value1} i zyskaj 50% kradzieży życia do końca tury. Zadaj każdemu wrogowi {Damage} obrażeń oraz dodatkowe obrażenia równe maksymalnemu życiu postaci {PlayerName}.\nIgnoruje efekty |Kamuflażu Optycznego|.\n|Łowca|: Odzyskaj pełnię życia.",
+        "vi": "|Khi bốc|: Đặt HP của {PlayerName} thành {Value1}, nhận 50% hút máu đến hết lượt. Gây {Damage} sát thương và thêm sát thương bằng HP tối đa của {PlayerName} cho mỗi kẻ địch.\nBỏ qua hiệu ứng của |Ngụy Trang Quang Học|.\n|Diệt Trừ|: Hồi đầy HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitA",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "High-Spirited Sword",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "緋想劍",
+        "es": "Espada de Hisou",
+        "fr": "Épée d'Hisou",
+        "de": "Hisou-Schwert",
+        "uk": "Вогняний Меч",
+        "ru": "Меч Хисо",
+        "hu": "Hisou Kardja",
+        "pl": "Miecz Hisou",
+        "vi": "Phi Tưởng Kiếm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Tenshi| are added to the card pool. \nWhen the player is  |Tenshi| , all cards will be added to the card pool.\nWhen {PlayerName} has more buffs than the enemy, deal 25% more damage for each extra buff. \nWhen {PlayerName} has more debuffs than the enemy, take 20% less damage for each extra debuff, up to a maximum of 60%. ",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得基礎法力 {Mana} ， |比那名居天子| 的卡牌已被加入卡池。\n當玩家為 |比那名居天子| 時，所有卡牌都將被加入卡池。\n{PlayerName} 的正面狀態比敵人多時，每多一個正面狀態，造成額外 25% 傷害。\n{PlayerName} 的負面狀態比敵人多時，每多一個負面狀態，受到的傷害減少 20% ，最多減少 60%",
+        "es": "Añade {Mana} a la base de maná. Las cartas exclusivas de |Tenshi| se añaden a la reserva de cartas.\nSi juegas como |Tenshi|, se añaden todas las cartas a la reserva.\nCuando {PlayerName} tiene más beneficios que el enemigo, inflige un 25% más de daño por cada beneficio de diferencia.\nCuando tiene más perjuicios que el enemigo, recibe un 20% menos de daño por cada perjuicio de diferencia, hasta un máximo del 60%.",
+        "fr": "Ajoute {Mana} à la base de mana. Les cartes propres à |Tenshi| rejoignent la réserve de cartes.\nSi vous jouez avec |Tenshi|, toutes les cartes rejoignent la réserve.\nLorsque {PlayerName} a plus d’effets positifs que l’ennemi, elle inflige 25% de dégâts supplémentaires par effet positif d’écart.\nLorsqu’elle a plus d’effets négatifs que l’ennemi, elle subit 20% de dégâts en moins par effet négatif d’écart, jusqu’à 60%.",
+        "de": "Fügt der Manabasis {Mana} hinzu. Exklusive Karten von |Tenshi| werden dem Kartenpool hinzugefügt.\nSpielst du als |Tenshi|, werden alle Karten dem Kartenpool hinzugefügt.\nHat {PlayerName} mehr positive Effekte als der Feind, verursacht sie pro zusätzlichem Effekt 25% mehr Schaden.\nHat sie mehr negative Effekte als der Feind, erleidet sie pro zusätzlichem Effekt 20% weniger Schaden, bis zu 60%.",
+        "uk": "Додає {Mana} до бази мани. Унікальні карти персонажа |Тенші| додаються до пулу карт.\nЯкщо граєш за персонажа |Тенші|, до пулу додаються всі карти.\nЯкщо в персонажа {PlayerName} більше позитивних ефектів, ніж у ворога, вона завдає на 25% більше шкоди за кожен додатковий ефект.\nЯкщо в неї більше негативних ефектів, ніж у ворога, вона отримує на 20% менше шкоди за кожен додатковий ефект, максимум 60%.",
+        "ru": "Добавляет {Mana} к базе маны. Уникальные карты персонажа |Тэнси| добавляются в набор доступных карт.\nЕсли вы играете за персонажа |Тэнси|, все карты добавляются в набор.\nЕсли у персонажа {PlayerName} больше положительных эффектов, чем у врага, она наносит на 25% больше урона за каждый эффект разницы.\nЕсли у неё больше отрицательных эффектов, чем у врага, она получает на 20% меньше урона за каждый эффект разницы, вплоть до 60%.",
+        "hu": "{Mana} manát ad a manabázishoz. |Tenshi| egyedi kártyái bekerülnek a kártyakínálatba.\nHa |Tenshi| a játszott karakter, minden kártya bekerül a kínálatba.\nHa {PlayerName} több pozitív hatással rendelkezik, mint az ellenfél, a különbség minden hatása után 25%-kal több sebzést okoz.\nHa több negatív hatással rendelkezik az ellenfélnél, a különbség minden hatása után 20%-kal kevesebb sebzést szenved, legfeljebb 60%-ig.",
+        "pl": "Dodaje {Mana} do bazy many. Karty charakterystyczne dla postaci |Tenshi| trafiają do puli kart.\nJeśli grasz postacią |Tenshi|, wszystkie karty trafiają do puli.\nJeśli postać {PlayerName} ma więcej wzmocnień niż wróg, zadaje o 25% więcej obrażeń za każde wzmocnienie różnicy.\nJeśli ma więcej osłabień niż wróg, otrzymuje o 20% mniej obrażeń za każde osłabienie różnicy, maksymalnie o 60%.",
+        "vi": "Thêm {Mana} vào nền mana. Các lá riêng của |Tenshi| được thêm vào kho bài.\nKhi chơi |Tenshi|, mọi lá được thêm vào kho bài.\nKhi {PlayerName} có nhiều hiệu ứng có lợi hơn kẻ địch, cô ấy gây thêm 25% sát thương với mỗi hiệu ứng chênh lệch.\nKhi cô ấy có nhiều hiệu ứng bất lợi hơn kẻ địch, cô ấy chịu ít hơn 20% sát thương với mỗi hiệu ứng chênh lệch, tối đa 60%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitB",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Celestial's Peach",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "天人的桃子",
+        "es": "Durazno de la celestial",
+        "fr": "Pêche d’une céleste",
+        "de": "Pfirsich einer Himmlischen",
+        "uk": "Персик небожительки",
+        "ru": "Персик небожительницы",
+        "hu": "Egy égi lény barackja",
+        "pl": "Brzoskwinia niebianki",
+        "vi": "Đào Thiên Nhân"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Tenshi| are added to the card pool. \nWhen the player is  |Tenshi| , all cards will be added to the card pool.\n|Block| gained by {PlayerName} is transformed into an equal amount of life. ",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "在基礎法力中加入{Mana}。將|天子|的專屬牌加入牌池。\n使用|天子|遊玩時，將所有牌加入牌池。\n{PlayerName}獲得的|格擋|轉換成等量的生命。",
+        "es": "Añade {Mana} a la base de maná. Las cartas exclusivas de |Tenshi| se añaden a la reserva de cartas.\nSi juegas como |Tenshi|, se añaden todas las cartas a la reserva.\nEl |Bloqueo| que gana {PlayerName} se convierte en la misma cantidad de vida.",
+        "fr": "Ajoute {Mana} à la base de mana. Les cartes propres à |Tenshi| rejoignent la réserve de cartes.\nSi vous jouez avec |Tenshi|, toutes les cartes rejoignent la réserve.\nLe |Bouclier| gagné par {PlayerName} est converti en autant de points de vie.",
+        "de": "Fügt der Manabasis {Mana} hinzu. Exklusive Karten von |Tenshi| werden dem Kartenpool hinzugefügt.\nSpielst du als |Tenshi|, werden alle Karten dem Kartenpool hinzugefügt.\nVon {PlayerName} erhaltener |Block| wird in gleich viel Leben umgewandelt.",
+        "uk": "Додає {Mana} до бази мани. Унікальні карти персонажа |Тенші| додаються до пулу карт.\nЯкщо граєш за персонажа |Тенші|, до пулу додаються всі карти.\n|Блок|, який отримує {PlayerName}, перетворюється на стільки ж здоров’я.",
+        "ru": "Добавляет {Mana} к базе маны. Уникальные карты персонажа |Тэнси| добавляются в набор доступных карт.\nЕсли вы играете за персонажа |Тэнси|, все карты добавляются в набор.\n|Защита|, полученная персонажем {PlayerName}, превращается в такое же количество здоровья.",
+        "hu": "{Mana} manát ad a manabázishoz. |Tenshi| egyedi kártyái bekerülnek a kártyakínálatba.\nHa |Tenshi| a játszott karakter, minden kártya bekerül a kínálatba.\nA |Blokkolás|, amit {PlayerName} kap, ugyanannyi életerővé alakul.",
+        "pl": "Dodaje {Mana} do bazy many. Karty charakterystyczne dla postaci |Tenshi| trafiają do puli kart.\nJeśli grasz postacią |Tenshi|, wszystkie karty trafiają do puli.\n|Blok| zyskiwany przez postać {PlayerName} zamienia się w taką samą ilość życia.",
+        "vi": "Thêm {Mana} vào nền mana. Các lá riêng của |Tenshi| được thêm vào kho bài.\nKhi chơi |Tenshi|, mọi lá được thêm vào kho bài.\n|Khiên| mà {PlayerName} nhận được chuyển thành lượng HP tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "PlayerUnit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "PlayerUnitEn.yaml",
+        "PlayerUnitJa.yaml",
+        "PlayerUnitZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMod",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Wonderful Heaven",
+      "sourceResource": "PlayerUnitEn.yaml",
+      "values": {
+        "zh-Hant": "非想非非想天之女",
+        "ko": "비상비비상천의 아가씨",
+        "es": "Joven dama del Bhavaagra",
+        "fr": "Jeune Maîtresse de Bhavaagra",
+        "de": "Junge Herrin aus Bhavaagra",
+        "uk": "Молода Панянка Бхавааґри",
+        "ru": "Молодая госпожа Бхавагры",
+        "hu": "Bhavaagra Fiatal Szeretője",
+        "pl": "Młoda Panienka Bhavaagry",
+        "vi": "Thiếu Nữ Của Cõi Phi Tưởng Phi Phi Tưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterTurnGainSpiritSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Peach-Flavored Near-Expiry Energy Drink",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "桃子味臨期能量飲料",
+        "es": "Bebida energética de durazno a punto de caducar",
+        "fr": "Boisson énergisante à la pêche presque périmée",
+        "de": "Fast abgelaufener Pfirsich-Energydrink",
+        "uk": "Персиковий енергетик на межі терміну придатності",
+        "ru": "Персиковый энергетик на грани срока годности",
+        "hu": "Hamarosan lejáró barackos energiaital",
+        "pl": "Brzoskwiniowy energetyk u kresu ważności",
+        "vi": "Nước Tăng Lực Vị Đào Sắp Hết Hạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterTurnGainSpiritSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of the combat, gain {Level} life. At the end of the turn, reduce this life gain by {value2}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "戰鬥結束時，回復{Level}點生命。回合結束時，使此回復量減少{Count}點。",
+        "es": "Al final del combate, recupera {Level} de vida. Al final del turno, reduce esa curación en {Count}.",
+        "fr": "À la fin du combat, restaurez {Level} point{Level:plural one='' other='s'} de vie. À la fin du tour, réduisez ces soins de {Count}.",
+        "de": "Stelle am Ende des Kampfes {Level} Leben wieder her. Verringere diese Heilung am Ende des Zuges um {Count}.",
+        "uk": "Наприкінці бою відновлюєш {Level} здоров’я. Наприкінці ходу обсяг цього відновлення зменшується на {Count}.",
+        "ru": "В конце боя восстанавливает {Level} здоровья. В конце хода объём этого восстановления уменьшается на {Count}.",
+        "hu": "A harc végén {Level} életerőt állít helyre. A kör végén ez a gyógyulás {Count} ponttal csökken.",
+        "pl": "Na koniec walki odzyskaj {Level:plural one='% punkt' few='% punkty' many='% punktów'} życia. Na koniec tury zmniejsz tę wartość o {Count}.",
+        "vi": "Khi trận đấu kết thúc, hồi {Level} HP. Cuối lượt, giảm lượng hồi này đi {Count}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter315",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Final Stand",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "殘念",
+        "es": "Última resistencia",
+        "fr": "Dernier sursaut",
+        "de": "Letztes Aufbäumen",
+        "uk": "Останній опір",
+        "ru": "Последний рывок",
+        "hu": "Utolsó ellenállás",
+        "pl": "Ostatni opór",
+        "vi": "Kháng Cự Cuối Cùng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter315",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Revive after receiving fatal damage, but the Shinigami won't let you go so easily~~",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "受到致命傷害後原地復活，但死神擅長追債~~",
+        "es": "Revive tras sufrir daño letal.",
+        "fr": "Revenez à la vie après avoir subi des dégâts mortels.",
+        "de": "Stehe wieder auf, nachdem du tödlichen Schaden erlitten hast.",
+        "uk": "Воскресає після отримання смертельної шкоди.",
+        "ru": "Возрождается после получения смертельного урона.",
+        "hu": "Halálos sebzés elszenvedése után feltámad.",
+        "pl": "Odżyj po otrzymaniu śmiertelnych obrażeń.",
+        "vi": "Hồi sinh sau khi chịu sát thương chí mạng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterchoose",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Good Luck",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "強運",
+        "es": "Buena suerte",
+        "fr": "Bonne fortune",
+        "de": "Glück",
+        "uk": "Удача",
+        "ru": "Удача",
+        "hu": "Jó szerencse",
+        "pl": "Szczęście",
+        "vi": "Hảo Vận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterchoose",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the turn, choose the corresponding number of cards instead of drawing them. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "回合開始時改隨機抽卡為選擇對應數量的卡",
+        "es": "Al inicio del turno, elige tantas cartas como robarías.",
+        "fr": "Au début du tour, choisissez autant de cartes que vous devriez en piocher.",
+        "de": "Wähle zu Zugbeginn so viele Karten aus, wie du ziehen würdest.",
+        "uk": "На початку ходу вибираєш стільки карт, скільки мала б добрати.",
+        "ru": "В начале хода выберите столько карт, сколько должны были взять.",
+        "hu": "A kör elején annyi kártyát választ, amennyit húzna.",
+        "pl": "Na początku tury wybierz tyle kart, ile masz dobrać.",
+        "vi": "Đầu lượt, chọn số lá bằng số lá phải bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter353",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Celestial Peach",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "仙桃",
+        "es": "Melocotón celestial",
+        "fr": "Pêche Céleste",
+        "de": "Himmlischer Pfirsich",
+        "uk": "Небесний Персик",
+        "ru": "Небесный персик",
+        "hu": "Mennyei Barack",
+        "pl": "Rajska Brzoskwinia",
+        "vi": "Đào Tiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter353",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} takes damage, gain 3 life. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}受到傷害時，回復3點生命。",
+        "es": "Cada vez que {PlayerName} reciba daño, recupera 3 de vida.",
+        "fr": "Chaque fois que {PlayerName} subit des dégâts, elle regagne 3 points de vie.",
+        "de": "Jedes Mal, wenn {PlayerName} Schaden erleidet, stellt sie 3 Leben wieder her.",
+        "uk": "Щоразу, коли {PlayerName} отримує шкоду, вона відновлює 3 здоров’я.",
+        "ru": "Каждый раз, когда {PlayerName} получает урон, она восстанавливает 3 здоровья.",
+        "hu": "Valahányszor {PlayerName} sebzést szenved, 3 életerőt gyógyul.",
+        "pl": "Gdy postać {PlayerName} otrzyma obrażenia, odzyskuje 3 punkty życia.",
+        "vi": "Mỗi khi {PlayerName} chịu sát thương, cô ấy hồi 3 HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter355",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Celestial Peach+",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "仙桃+",
+        "es": "Melocotón celestial+",
+        "fr": "Pêche Céleste+",
+        "de": "Himmlischer Pfirsich+",
+        "uk": "Небесний Персик+",
+        "ru": "Небесный персик+",
+        "hu": "Mennyei Barack+",
+        "pl": "Rajska Brzoskwinia+",
+        "vi": "Đào Tiên+"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacter355",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} takes damage, gain 5 life. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}受到傷害時，回復5點生命。",
+        "es": "Cada vez que {PlayerName} reciba daño, recupera 5 de vida.",
+        "fr": "Chaque fois que {PlayerName} subit des dégâts, elle regagne 5 points de vie.",
+        "de": "Jedes Mal, wenn {PlayerName} Schaden erleidet, stellt sie 5 Leben wieder her.",
+        "uk": "Щоразу, коли {PlayerName} отримує шкоду, вона відновлює 5 здоров’я.",
+        "ru": "Каждый раз, когда {PlayerName} получает урон, она восстанавливает 5 здоровья.",
+        "hu": "Valahányszor {PlayerName} sebzést szenved, 5 életerőt gyógyul.",
+        "pl": "Gdy postać {PlayerName} otrzyma obrażenia, odzyskuje 5 punktów życia.",
+        "vi": "Mỗi khi {PlayerName} chịu sát thương, cô ấy hồi 5 HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterCount",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Scarlet Perception",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "緋想",
+        "es": "Percepción escarlata",
+        "fr": "Perception écarlate",
+        "de": "Scharlachrote Wahrnehmung",
+        "uk": "Багряне сприйняття",
+        "ru": "Алые мысли",
+        "hu": "Bíbor érzékelés",
+        "pl": "Szkarłatna percepcja",
+        "vi": "Phi Tưởng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterCount",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When {PlayerName} has more buffs than the enemy, deal 25% more damage for each extra buff. \nWhen {PlayerName} has more debuffs than the enemy, take 20% less damage for each extra debuff, up to a maximum of 60%. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的正面狀態比敵人多時，每多一種，造成的傷害提高25%。\n{PlayerName}的負面狀態比敵人多時，每多一種，受到的傷害降低20%，最多降低60%。",
+        "es": "Cuando {PlayerName} tiene más beneficios que el enemigo, inflige un 25% más de daño por cada beneficio de diferencia.\nCuando tiene más perjuicios que el enemigo, recibe un 20% menos de daño por cada perjuicio de diferencia, hasta un máximo del 60%.",
+        "fr": "Lorsque {PlayerName} a plus d’effets positifs que l’ennemi, elle inflige 25% de dégâts supplémentaires par effet positif d’écart.\nLorsqu’elle a plus d’effets négatifs que l’ennemi, elle subit 20% de dégâts en moins par effet négatif d’écart, jusqu’à 60%.",
+        "de": "Hat {PlayerName} mehr positive Effekte als der Feind, verursacht sie pro zusätzlichem Effekt 25% mehr Schaden.\nHat sie mehr negative Effekte als der Feind, erleidet sie pro zusätzlichem Effekt 20% weniger Schaden, bis zu 60%.",
+        "uk": "Якщо в персонажа {PlayerName} більше позитивних ефектів, ніж у ворога, вона завдає на 25% більше шкоди за кожен додатковий ефект.\nЯкщо в неї більше негативних ефектів, ніж у ворога, вона отримує на 20% менше шкоди за кожен додатковий ефект, максимум 60%.",
+        "ru": "Если у персонажа {PlayerName} больше положительных эффектов, чем у врага, она наносит на 25% больше урона за каждый эффект разницы.\nЕсли у неё больше отрицательных эффектов, чем у врага, она получает на 20% меньше урона за каждый эффект разницы, вплоть до 60%.",
+        "hu": "Ha {PlayerName} több pozitív hatással rendelkezik, mint az ellenfél, a különbség minden hatása után 25%-kal több sebzést okoz.\nHa több negatív hatással rendelkezik az ellenfélnél, a különbség minden hatása után 20%-kal kevesebb sebzést szenved, legfeljebb 60%-ig.",
+        "pl": "Jeśli postać {PlayerName} ma więcej wzmocnień niż wróg, zadaje o 25% więcej obrażeń za każde wzmocnienie różnicy.\nJeśli ma więcej osłabień niż wróg, otrzymuje o 20% mniej obrażeń za każde osłabienie różnicy, maksymalnie o 60%.",
+        "vi": "Khi {PlayerName} có nhiều hiệu ứng có lợi hơn kẻ địch, cô ấy gây thêm 25% sát thương với mỗi hiệu ứng chênh lệch.\nKhi cô ấy có nhiều hiệu ứng bất lợi hơn kẻ địch, cô ấy chịu ít hơn 20% sát thương với mỗi hiệu ứng chênh lệch, tối đa 60%."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterEX1",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Exceptional Luck",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "鴻運",
+        "es": "Suerte excepcional",
+        "fr": "Chance exceptionnelle",
+        "de": "Außergewöhnliches Glück",
+        "uk": "Виняткова удача",
+        "ru": "Исключительная удача",
+        "hu": "Kivételes szerencse",
+        "pl": "Wyjątkowe szczęście",
+        "vi": "Hồng Vận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterEX1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, choose 1 of 3 random Rare cards to add to the hand. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，從3張隨機的稀有牌中選擇1張加入手中。",
+        "es": "Al inicio del turno de {PlayerName}, elige 1 de entre 3 cartas raras al azar y añádela a la mano.",
+        "fr": "Au début du tour de {PlayerName}, choisissez 1 carte parmi 3 cartes rares aléatoires et ajoutez-la à votre main.",
+        "de": "Wähle zu Beginn von {PlayerName}s Zug 1 von 3 zufälligen seltenen Karten und nimm sie auf die Hand.",
+        "uk": "На початку ходу персонажа {PlayerName} вибираєш 1 карту з 3 випадкових рідкісних карт і додаєш її в руку.",
+        "ru": "В начале хода персонажа {PlayerName} выберите 1 из 3 случайных редких карт и добавьте её в руку.",
+        "hu": "{PlayerName} köre elején válassz 1 lapot 3 véletlen ritka kártya közül, és vedd a kezedbe.",
+        "pl": "Na początku tury postaci {PlayerName} wybierz 1 spośród 3 losowych rzadkich kart i dodaj ją do ręki.",
+        "vi": "Đầu lượt của {PlayerName}, chọn 1 lá trong số 3 lá hiếm ngẫu nhiên để thêm lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterEX2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Exceptional Luck+",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "鴻運+",
+        "es": "Suerte excepcional+",
+        "fr": "Chance exceptionnelle+",
+        "de": "Außergewöhnliches Glück+",
+        "uk": "Виняткова удача+",
+        "ru": "Исключительная удача+",
+        "hu": "Kivételes szerencse+",
+        "pl": "Wyjątkowe szczęście+",
+        "vi": "Hồng Vận+"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterEX2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, choose 1 of 5 random Rare cards to add to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的回合開始時，從5張隨機的稀有牌中選擇1張加入手中。",
+        "es": "Al inicio del turno de {PlayerName}, elige 1 de entre 5 cartas raras al azar y añádela a la mano.",
+        "fr": "Au début du tour de {PlayerName}, choisissez 1 carte parmi 5 cartes rares aléatoires et ajoutez-la à votre main.",
+        "de": "Wähle zu Beginn von {PlayerName}s Zug 1 von 5 zufälligen seltenen Karten und nimm sie auf die Hand.",
+        "uk": "На початку ходу персонажа {PlayerName} вибираєш 1 карту з 5 випадкових рідкісних карт і додаєш її в руку.",
+        "ru": "В начале хода персонажа {PlayerName} выберите 1 из 5 случайных редких карт и добавьте её в руку.",
+        "hu": "{PlayerName} köre elején válassz 1 lapot 5 véletlen ritka kártya közül, és vedd a kezedbe.",
+        "pl": "Na początku tury postaci {PlayerName} wybierz 1 spośród 5 losowych rzadkich kart i dodaj ją do ręki.",
+        "vi": "Đầu lượt của {PlayerName}, chọn 1 lá trong số 5 lá hiếm ngẫu nhiên để thêm lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC61",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sword of Ebullience",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "氣焰萬丈之劍",
+        "es": "Espada del ardor",
+        "fr": "Épée de la fougue",
+        "de": "Schwert des Überschwangs",
+        "uk": "Меч запалу",
+        "ru": "Меч пылкого духа",
+        "hu": "A hevület kardja",
+        "pl": "Miecz uniesienia",
+        "vi": "Kiếm Khí Diễm Vạn Trượng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC61",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a card is played, damage dealt from all sources is doubled once. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "本回合內每打出一張牌，下一張攻擊牌傷害翻倍",
+        "es": "Cada vez que se juega una carta, se duplica una vez el daño infligido por todas las fuentes.",
+        "fr": "Chaque fois qu’une carte est jouée, les dégâts infligés par toutes les sources sont doublés une fois.",
+        "de": "Jede ausgespielte Karte verdoppelt einmal den Schaden aus allen Quellen.",
+        "uk": "Кожна зіграна карта один раз подвоює шкоду з усіх джерел.",
+        "ru": "Каждая сыгранная карта один раз удваивает урон из всех источников.",
+        "hu": "Minden kijátszott kártya egyszer megduplázza az összes forrásból okozott sebzést.",
+        "pl": "Każda zagrana karta podwaja raz obrażenia ze wszystkich źródeł.",
+        "vi": "Mỗi lá được đánh nhân đôi một lần sát thương gây ra từ mọi nguồn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC81",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pleasure After Hardship",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "先憂後樂",
+        "es": "Gozo tras la penuria",
+        "fr": "Joie après l’effort",
+        "de": "Freude nach der Mühsal",
+        "uk": "Радість після скрути",
+        "ru": "Радость после невзгод",
+        "hu": "Az ínséget követő öröm",
+        "pl": "Radość po trudach",
+        "vi": "Tiên Ưu Hậu Lạc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC81",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, gain 4 |Charge|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的下個回合開始時，獲得4層|充能|。",
+        "es": "Al inicio del próximo turno de {PlayerName}, gana 4 de |Carga|.",
+        "fr": "Au début du prochain tour de {PlayerName}, gagnez 4 en |Charge|.",
+        "de": "Erhalte zu Beginn von {PlayerName}s nächstem Zug 4 |Aufladung|.",
+        "uk": "На початку наступного ходу персонажа {PlayerName} отримуєш 4 |Заряду|.",
+        "ru": "В начале следующего хода персонажа {PlayerName} получите 4 |Заряда|.",
+        "hu": "{PlayerName} a következő köre elején 4 |Töltést| kap.",
+        "pl": "Na początku kolejnej tury postaci {PlayerName} zyskaj 4 |Ładunku|.",
+        "vi": "Đầu lượt sau của {PlayerName}, nhận 4 |Trữ Năng|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC101",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cause and Effect",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "因果",
+        "es": "Causa y efecto",
+        "fr": "Cause et effet",
+        "de": "Ursache und Wirkung",
+        "uk": "Причина й наслідок",
+        "ru": "Причина и следствие",
+        "hu": "Ok és okozat",
+        "pl": "Przyczyna i skutek",
+        "vi": "Nhân Quả"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC101",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever an Attack card is played, gain 2 |Temporary Firepower| and |Temporary Spirit| at the start of {PlayerName}'s next turn. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "每打出一張攻擊牌，{PlayerName}的下個回合開始時，獲得2點|暫得火力|和2點|暫得靈力|。",
+        "es": "Cada vez que juegues una carta de ataque, gana 2 de |Poder temporal| y 2 de |Espíritu temporal| al inicio del próximo turno de {PlayerName}.",
+        "fr": "Pour chaque carte d’attaque jouée, gagnez 2 en |Puissance Temporaire| et 2 en |Esprit Temporaire| au début du prochain tour de {PlayerName}.",
+        "de": "Erhalte zu Beginn von {PlayerName}s nächstem Zug für jede ausgespielte Angriffskarte je 2 |Temporäre Feuerkraft| und |Temporärer Geist|.",
+        "uk": "За кожну зіграну карту атаки на початку наступного ходу персонажа {PlayerName} отримуєш по 2 |Тимчасової Сили| та |Тимчасового Духу|.",
+        "ru": "За каждую сыгранную карту атаки в начале следующего хода персонажа {PlayerName} получите по 2 |Временной Огневой мощи| и |Временной Духовности|.",
+        "hu": "Minden kijátszott Támadás kártyáért {PlayerName} a következő köre elején 2 |Ideiglenes Tűzerőt| és 2 |Ideiglenes Lelket| kap.",
+        "pl": "Za każdą zagraną kartę ataku zyskaj po 2 |Tymczasowej Mocy| i |Tymczasowego Uduchowienia| na początku kolejnej tury postaci {PlayerName}.",
+        "vi": "Với mỗi lá Tấn Công được đánh, đầu lượt kế tiếp của {PlayerName} nhận 2 |Hỏa Lực Tạm Thời| và 2 |Linh Lực Tạm Thời|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC111",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pickling Stone",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "醃菜石",
+        "es": "Piedra para encurtir",
+        "fr": "Pierre à saumure",
+        "de": "Einlegestein",
+        "uk": "Камінь для квашення",
+        "ru": "Камень для засолки",
+        "hu": "Savanyítókő",
+        "pl": "Kamień do kiszenia",
+        "vi": "Đá Nén Dưa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC111",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a Defense card is played, gain N |Block| and |Barrier|. (N is the number of stacks of this buff.)",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "每打出一張防禦牌，獲得N點|格擋|及N點|護盾|。N為此狀態的層數。",
+        "es": "Cada vez que juegues una carta de defensa, gana N de |Bloqueo| y N de |Barrera|. N es la cantidad de acumulaciones de este efecto.",
+        "fr": "Chaque fois que vous jouez une carte de défense, gagnez N en |Bouclier| et N en |Barrière|. N est le nombre de cumuls de cet effet.",
+        "de": "Erhalte für jede ausgespielte Verteidigungskarte je N |Block| und |Barriere|. N ist die Stapelzahl dieses Effekts.",
+        "uk": "Щоразу, коли граєш карту захисту, отримуєш N |Блоку| і N |Бар’єру|. N — кількість накопичень цього ефекту.",
+        "ru": "За каждую сыгранную карту защиты получите N |Защиты| и N |Барьера|. N — число зарядов этого эффекта.",
+        "hu": "Valahányszor kijátszol egy Védekezés kártyát, N |Blokkolást| és N |Gátat| kapsz. N a hatás halmainak száma.",
+        "pl": "Po zagraniu karty obrony zyskaj N |Bloku| i N |Bariery|. N to liczba ładunków tego efektu.",
+        "vi": "Mỗi khi đánh một lá Phòng Thủ, nhận N |Khiên| và N |Hộ Giáp|. N là số cộng dồn của hiệu ứng này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC131",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Awakening of the Earth Spirits",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "地精的起床",
+        "es": "El despertar de los espíritus de la tierra",
+        "fr": "Réveil des esprits de la terre",
+        "de": "Erwachen der Erdgeister",
+        "uk": "Пробудження духів землі",
+        "ru": "Пробуждение духов земли",
+        "hu": "A földszellemek ébredése",
+        "pl": "Przebudzenie duchów ziemi",
+        "vi": "Địa Linh Thức Giấc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC131",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, add 1 |Wake Up!| to the hand. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的下個回合開始時，將1張|起床！|加入手中。",
+        "es": "Al inicio del próximo turno de {PlayerName}, añade 1 copia de |¡Despierta!| a la mano.",
+        "fr": "Au début du prochain tour de {PlayerName}, ajoutez 1 carte |Réveille-toi !| à votre main.",
+        "de": "Füge zu Beginn von {PlayerName}s nächstem Zug 1 × |Wach auf!| deiner Hand hinzu.",
+        "uk": "На початку наступного ходу персонажа {PlayerName} додаєш 1 карту «|Прокидайся!|» у руку.",
+        "ru": "В начале следующего хода персонажа {PlayerName} добавьте 1 карту «|Просыпайся!|» в руку.",
+        "hu": "{PlayerName} a következő köre elején 1 |Ébredj!| kártyát vesz a kezébe.",
+        "pl": "Na początku kolejnej tury postaci {PlayerName} dodaj do ręki 1 kartę |Pobudka!|.",
+        "vi": "Đầu lượt sau của {PlayerName}, thêm 1 lá |Dậy Đi!| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC132",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Awakening of the Earth Spirits+",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "地精的起床+",
+        "es": "El despertar de los espíritus de la tierra+",
+        "fr": "Réveil des esprits de la terre+",
+        "de": "Erwachen der Erdgeister+",
+        "uk": "Пробудження духів землі+",
+        "ru": "Пробуждение духов земли+",
+        "hu": "A földszellemek ébredése+",
+        "pl": "Przebudzenie duchów ziemi+",
+        "vi": "Địa Linh Thức Giấc+"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC132",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s next turn, add 2 |Wake Up!| to the hand. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}的下個回合開始時，將2張|起床！|加入手中。",
+        "es": "Al inicio del próximo turno de {PlayerName}, añade 2 copias de |¡Despierta!| a la mano.",
+        "fr": "Au début du prochain tour de {PlayerName}, ajoutez 2 cartes |Réveille-toi !| à votre main.",
+        "de": "Füge zu Beginn von {PlayerName}s nächstem Zug 2 × |Wach auf!| deiner Hand hinzu.",
+        "uk": "На початку наступного ходу персонажа {PlayerName} додаєш 2 карти «|Прокидайся!|» у руку.",
+        "ru": "В начале следующего хода персонажа {PlayerName} добавьте 2 карты «|Просыпайся!|» в руку.",
+        "hu": "{PlayerName} a következő köre elején 2 |Ébredj!| kártyát vesz a kezébe.",
+        "pl": "Na początku kolejnej tury postaci {PlayerName} dodaj do ręki 2 karty |Pobudka!|.",
+        "vi": "Đầu lượt sau của {PlayerName}, thêm 2 lá |Dậy Đi!| lên tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC151",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dynamic Echo",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "動態迴響",
+        "es": "Eco dinámico",
+        "fr": "Écho dynamique",
+        "de": "Dynamisches Echo",
+        "uk": "Рухоме відлуння",
+        "ru": "Динамическое эхо",
+        "hu": "Mozgó visszhang",
+        "pl": "Echo dynamiczne",
+        "vi": "Vọng Động"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC151",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} deals unblocked attack damage, gain that much |Time Pulse|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "每當{PlayerName}造成未被格擋的攻擊傷害時，獲得等量的|時域衝擊|。",
+        "es": "Cada vez que {PlayerName} inflija daño de ataque sin bloquear, gana la misma cantidad de |Pulso temporal|.",
+        "fr": "Chaque fois que {PlayerName} inflige des dégâts d’attaque non bloqués, gagnez autant d’|Impulsion Temporelle|.",
+        "de": "Erhalte jedes Mal, wenn {PlayerName} ungeblockten Angriffsschaden verursacht, ebenso viel |Zeitimpuls|.",
+        "uk": "Щоразу, коли {PlayerName} завдає незаблокованої шкоди атакою, отримуєш стільки ж |Імпульсу Часу|.",
+        "ru": "Каждый раз, когда {PlayerName} наносит незаблокированный урон атакой, получайте столько же |Всплеска времени|.",
+        "hu": "Valahányszor {PlayerName} blokkolatlan támadási sebzést okoz, ugyanannyi |Idő Impulzust| kap.",
+        "pl": "Gdy postać {PlayerName} zada nieblokowane obrażenia z ataku, zyskaj tyle samo |Pulsu Czasu|.",
+        "vi": "Mỗi khi {PlayerName} gây sát thương tấn công không bị chặn, nhận lượng |Xung Thời Gian| tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC161",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Static Echo",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "靜態迴響",
+        "es": "Eco estático",
+        "fr": "Écho statique",
+        "de": "Statisches Echo",
+        "uk": "Нерухоме відлуння",
+        "ru": "Статическое эхо",
+        "hu": "Mozdulatlan visszhang",
+        "pl": "Echo statyczne",
+        "vi": "Vọng Tĩnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC161",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of this turn, apply |Lock On| equal to the amount of lost life to each enemy. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "本回合結束時，對所有敵人施加相當於已損失生命的|鎖定|。",
+        "es": "Al final de este turno, aplica a todos los enemigos una cantidad de |Marcado| igual a la vida perdida.",
+        "fr": "À la fin du tour, appliquez à chaque ennemi autant de |Verrouillé| que de vie perdue.",
+        "de": "Belege am Ende dieses Zuges alle Feinde mit so viel |Anvisieren|, wie du Leben verloren hast.",
+        "uk": "Наприкінці цього ходу накладає на всіх ворогів стільки ефекту |Ціль|, скільки здоров’я втрачено.",
+        "ru": "В конце этого хода наложите на всех врагов столько |Захвата|, сколько здоровья потеряно.",
+        "hu": "A kör végén az elvesztett életerővel egyenlő |Rögzítést| tesz minden ellenfélre.",
+        "pl": "Na koniec tej tury nałóż na wszystkich wrogów tyle |Namiaru|, ile utracono życia.",
+        "vi": "Cuối lượt này, áp dụng |Bị Nhắm Tới| lên mọi kẻ địch bằng lượng HP đã mất."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC171",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Persevering Keystone",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "忍耐的要石",
+        "es": "Piedra angular perseverante",
+        "fr": "Clé de Voûte tenace",
+        "de": "Standhafter Schlüsselstein",
+        "uk": "Непохитний Стовп",
+        "ru": "Стойкий краеугольный камень",
+        "hu": "Rendíthetetlen kulcskő",
+        "pl": "Niewzruszony filar",
+        "vi": "Yếu Thạch Kiên Trì"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC171",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area. \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area and take that much damage as well. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "每個回合開始時，獲得相當於放逐區牌數的|火力|和|靈力|。\n每個回合結束時，失去相當於放逐區牌數的|火力|，並受到等量傷害。",
+        "es": "Al inicio de cada turno, gana tanto |Poder| y |Espíritu| como cartas haya en la zona de Exilio.\nAl final de cada turno, pierde tanto |Poder| como cartas haya en esa zona y recibe la misma cantidad de daño.",
+        "fr": "Au début de chaque tour, gagnez autant de |Puissance| et d’|Esprit| qu’il y a de cartes dans la Zone d'Exil.\nÀ la fin de chaque tour, perdez autant de |Puissance| qu’il y a de cartes dans cette zone et subissez autant de dégâts.",
+        "de": "Erhalte zu Beginn jedes Zuges so viel |Feuerkraft| und |Geist|, wie Karten im Exil liegen.\nVerliere am Ende jedes Zuges so viel |Feuerkraft|, wie Karten im Exil liegen, und erleide ebenso viel Schaden.",
+        "uk": "На початку кожного ходу отримуєш |Сили| та |Духу| за кількістю карт у зоні «Вилучені Карти».\nНаприкінці кожного ходу втрачаєш |Силу| за кількістю карт у цій зоні й отримуєш стільки ж шкоди.",
+        "ru": "В начале каждого хода получите |Огневой мощи| и |Духовности| по числу карт в зоне «Изгнание».\nВ конце каждого хода потеряйте |Огневую мощь| по числу карт в этой зоне и получите столько же урона.",
+        "hu": "Minden kör elején a Száműz területén lévő kártyák számával egyenlő |Tűzerőt| és |Lelket| kap.\nMinden kör végén ugyanitt a kártyák számával egyenlő |Tűzerőt| veszít, és ugyanennyi sebzést szenved.",
+        "pl": "Na początku każdej tury zyskaj tyle |Mocy| i |Uduchowienia|, ile kart znajduje się w strefie „Wygnanie”.\nNa koniec każdej tury strać tyle |Mocy|, ile kart znajduje się w tej strefie, i otrzymaj tyle samo obrażeń.",
+        "vi": "Đầu mỗi lượt, nhận |Hỏa Lực| và |Linh Lực| bằng số lá trong Khu Trục Xuất.\nCuối mỗi lượt, mất |Hỏa Lực| bằng số lá trong khu đó và chịu lượng sát thương tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC181",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Majesty of a Celestial",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "天人的威嚴",
+        "es": "Majestad de una celestial",
+        "fr": "Majesté d’une céleste",
+        "de": "Majestät einer Himmlischen",
+        "uk": "Велич небожительки",
+        "ru": "Величие небожительницы",
+        "hu": "Egy égi lény fensége",
+        "pl": "Majestat niebianki",
+        "vi": "Uy Nghiêm Thiên Nhân"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC181",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Before the end of the turn, gain life equal to half of unblocked damage dealt. Not as scary as a vampire, but still scary nonetheless. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "回合結束前，造成未被阻擋的傷害時，恢復相當於造成的傷害一半的生命值。沒吸血鬼可怕但也很可怕了。",
+        "es": "Hasta el final del turno, recupera tanta vida como la mitad del daño sin bloquear que inflijas.",
+        "fr": "Jusqu’à la fin du tour, restaurez des points de vie à hauteur de la moitié des dégâts non bloqués que vous infligez.",
+        "de": "Stelle bis zum Ende des Zuges Leben in Höhe der Hälfte deines verursachten ungeblockten Schadens wieder her.",
+        "uk": "До кінця ходу відновлюєш здоров’я в розмірі половини завданої незаблокованої шкоди.",
+        "ru": "До конца хода восстанавливайте здоровье в размере половины нанесённого незаблокированного урона.",
+        "hu": "A kör végéig az okozott blokkolatlan sebzés felének megfelelő életerőt gyógyít.",
+        "pl": "Do końca tury odzyskuj życie w ilości równej połowie zadanych nieblokowanych obrażeń.",
+        "vi": "Đến hết lượt, hồi HP bằng một nửa sát thương gây ra không bị chặn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltA",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Sky of Scarlet",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hant": "緋想天",
+        "es": "Cielo de Percepción Escarlata",
+        "fr": "Ciel de la Perception Écarlate",
+        "de": "Himmel der scharlachroten Wahrnehmung",
+        "uk": "Багряне Небо",
+        "ru": "Небо алых мыслей",
+        "hu": "A Bíbor Érzékelés Égboltja",
+        "pl": "Rapsodia Szkarłatnej Pogody",
+        "vi": "Phi Tưởng Thiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltA",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Sky of Scarlet Perception of All Humankind",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hant": "全人類的緋想天",
+        "es": "Cielo de Percepción Escarlata de Toda la Humanidad",
+        "fr": "Ciel de la Perception Écarlate de Toute l'Humanité",
+        "de": "Himmel der scharlachroten Wahrnehmung aller Menschen",
+        "uk": "Багряне Небо Понад Усім Людством",
+        "ru": "Небо алых мыслей человечества",
+        "hu": "Egész Emberiség Bíbor Érzékelésének Égboltja",
+        "pl": "Rapsodia Szkarłatnej Pogody Całej Ludzkości",
+        "vi": "Phi Tưởng Thiên Của Toàn Nhân Loại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltA",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} to each enemy 4 times. \n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hant": "對所有人造成 {Damage} 傷害 4 次\n |精準|",
+        "es": "Inflige {Damage} de daño a cada enemigo 4 veces.\n|Certero|",
+        "fr": "Infligez 4 fois {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\n|Précis|",
+        "de": "Verursache an allen Feinden 4 Mal {Damage} Schaden.\n|Präzise|",
+        "uk": "Завдає всім ворогам {Damage} шкоди 4 рази.\n|Точна|",
+        "ru": "Наносит всем врагам {Damage} урона 4 раза.\n|Точность|",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek 4 alkalommal.\n|Pontos|",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom 4 razy.\n|Celna|",
+        "vi": "Gây {Damage} sát thương lên mỗi kẻ địch 4 lần.\n|Chuẩn Xác|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltB",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Keystone",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hant": "要石",
+        "es": "Piedra angular",
+        "fr": "Clé de Voûte",
+        "de": "Schlüsselstein",
+        "uk": "Стовп",
+        "ru": "Краеугольный камень",
+        "hu": "Kulcskő",
+        "pl": "Filar",
+        "vi": "Yếu Thạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltB",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Kaname Funnel",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hant": "要石浮游炮",
+        "es": "Cañón de piedra angular flotante",
+        "fr": "Canon de Clé de Voûte Flottante",
+        "de": "Schwebende Schlüsselsteinkanone",
+        "uk": "Гармата Летючого Стовпа",
+        "ru": "Искры летающего краеугольного камня",
+        "hu": "Lebegő Kulcskő Ágyú",
+        "pl": "Działo Lewitujących Filarów",
+        "vi": "Phễu Kaname"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove all buffs from the target, then deal {Damage} damage. \n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {
+        "zh-Hant": "移除目標的所有正面狀態，之後造成 {Damage} 傷害.\n|精準|",
+        "es": "Elimina todos los beneficios del objetivo y luego inflígele {Damage} de daño.\n|Certero|",
+        "fr": "Retirez tous les effets positifs de la cible, puis infligez-lui {Damage} dégât{Damage:plural one='' other='s'}.\n|Précis|",
+        "de": "Entferne alle positiven Effekte des Ziels und füge ihm dann {Damage} Schaden zu.\n|Präzise|",
+        "uk": "Знімає з цілі всі позитивні ефекти, після чого завдає їй {Damage} шкоди.\n|Точна|",
+        "ru": "Снимите с цели все положительные эффекты, затем нанесите ей {Damage} урона.\n|Точность|",
+        "hu": "Eltávolítja a célpont összes pozitív hatását, majd {Damage} sebzést okoz neki.\n|Pontos|",
+        "pl": "Usuń wszystkie wzmocnienia celu, a następnie zadaj mu {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Celna|",
+        "vi": "Xóa mọi hiệu ứng có lợi của mục tiêu rồi gây {Damage} sát thương cho mục tiêu đó.\n|Chuẩn Xác|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelJa.yaml",
+        "UnitModelKo.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMod",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Tenshi Hinanawi",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hant": "比那名居天子",
+        "es": "Tenshi Hinanawi",
+        "fr": "Hinanawi Tenshi",
+        "de": "Tenshi Hinanawi",
+        "uk": "Тенші Хінанаві",
+        "ru": "Тэнси Хинанави",
+        "hu": "Hinanawi Tenshi",
+        "pl": "Tenshi Hinanawi",
+        "vi": "Hinanawi Tenshi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UnitName",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "UnitModelEn.yaml",
+        "UnitModelJa.yaml",
+        "UnitModelKo.yaml",
+        "UnitModelZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterMod",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Tenshi",
+      "sourceResource": "UnitModelEn.yaml",
+      "values": {
+        "zh-Hant": "天子",
+        "es": "Tenshi",
+        "fr": "Tenshi",
+        "de": "Tenshi",
+        "uk": "Тенші",
+        "ru": "Тэнси",
+        "hu": "Tenshi",
+        "pl": "Tenshi",
+        "vi": "Tenshi"
+      }
+    }
+  ]
+}

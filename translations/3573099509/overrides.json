@@ -1,0 +1,644 @@
+{
+  "schema": 1,
+  "workshopId": "3573099509",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "CancelExplain"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} was canceled because {1} {2}.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "已取消{0}。{1}：{2}。",
+        "zh-Hant": "已取消{0}。{1}：{2}。",
+        "ja": "{0}は取り消された（{1}：{2}）。",
+        "ko": "{1}이(가) {2} 때문에 {0}이(가) 취소되었습니다.",
+        "es": "Se ha cancelado {0} porque {1} {2}.",
+        "fr": "Effet annulé : {0}. Motif : {1} {2}.",
+        "de": "{0} wurde aufgehoben. Grund: {1} {2}.",
+        "uk": "{0} скасовано. Причина: {1} {2}.",
+        "ru": "{0} отменено. Причина: {1} {2}.",
+        "hu": "{0} elmaradt. Ennek oka, hogy {1} {2}.",
+        "pl": "Anulowano {0}. Powód: {1} {2}.",
+        "vi": "Đã hủy {0} vì {1} {2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "Healing"
+      ],
+      "sourceLocale": "en",
+      "source": "Healing",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "恢复生命",
+        "zh-Hant": "恢復生命",
+        "ja": "回復",
+        "ko": "회복",
+        "es": "Curación",
+        "fr": "Soin",
+        "de": "Heilung",
+        "uk": "Зцілення",
+        "ru": "Лечение",
+        "hu": "Gyógyulás",
+        "pl": "Leczenie",
+        "vi": "Hồi HP"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "Power"
+      ],
+      "sourceLocale": "en",
+      "source": "Power gain",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "获得能量",
+        "zh-Hant": "獲得能量",
+        "ja": "パワー獲得",
+        "ko": "파워 획득",
+        "es": "Obtención de energía",
+        "fr": "Gain d’omnipotence",
+        "de": "Energiegewinn",
+        "uk": "Отримання очок сили",
+        "ru": "Получение силы",
+        "hu": "Erőszerzés",
+        "pl": "Zyskanie energii",
+        "vi": "Nhận năng lượng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "Money"
+      ],
+      "sourceLocale": "en",
+      "source": "Money gain",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "获得金钱",
+        "zh-Hant": "獲得金錢",
+        "ja": "資金力の獲得",
+        "ko": "자금 획득",
+        "es": "Obtención de dinero",
+        "fr": "Gain d’argent",
+        "de": "Geldgewinn",
+        "uk": "Отримання грошей",
+        "ru": "Получение денег",
+        "hu": "Aranyszerzés",
+        "pl": "Zdobycie złota",
+        "vi": "Nhận vàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "MaxHp"
+      ],
+      "sourceLocale": "en",
+      "source": "MaxHp gain",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "提高生命上限",
+        "zh-Hant": "提高生命上限",
+        "ja": "最大ライフ増加",
+        "ko": "최대 체력 증가",
+        "es": "Aumento de vida máxima",
+        "fr": "Augmentation de la vie maximale",
+        "de": "Erhöhung der maximalen Lebenspunkte",
+        "uk": "Збільшення максимуму здоров’я",
+        "ru": "Повышение максимума здоровья",
+        "hu": "A maximális életerő növelése",
+        "pl": "Zwiększenie maksymalnego życia",
+        "vi": "Tăng HP tối đa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "UpgradeACard"
+      ],
+      "sourceLocale": "en",
+      "source": "Deck card upgrade",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "升级牌组中的牌",
+        "zh-Hant": "升級牌組中的牌",
+        "ja": "デッキのカードをアップグレード",
+        "ko": "덱의 카드 강화",
+        "es": "Mejora de carta del mazo",
+        "fr": "Amélioration d’une carte du deck",
+        "de": "Kartenverbesserung im Deck",
+        "uk": "Покращення карти в колоді",
+        "ru": "Улучшение карты в колоде",
+        "hu": "Lap fejlesztése a pakliban",
+        "pl": "Ulepszenie karty w talii",
+        "vi": "Nâng cấp lá bài trong bộ bài"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "SeijaDmg"
+      ],
+      "sourceLocale": "en",
+      "source": "Initial final boss damage accumulation",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "累积对最终首领的开场伤害",
+        "zh-Hant": "累積對最終首領的開場傷害",
+        "ja": "最終ボスに戦闘開始時に与えるダメージの蓄積",
+        "ko": "최종 보스에게 전투 시작 시 줄 피해 누적",
+        "es": "Acumulación de daño que sufrirá el jefe final al inicio del combate",
+        "fr": "Cumul des dégâts à infliger au boss final au début du combat",
+        "de": "Ansammeln von Schaden gegen den Endboss zu Kampfbeginn",
+        "uk": "Накопичення шкоди, якої фінальний бос зазнає на початку бою",
+        "ru": "Накопление урона, который финальный босс получит в начале боя",
+        "hu": "A végső főellenfélnek a harc elején okozott sebzés felhalmozása",
+        "pl": "Gromadzenie obrażeń zadawanych końcowemu bossowi na początku walki",
+        "vi": "Tích lũy sát thương gây lên trùm cuối ở đầu trận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonMetaResourcesAlreadyProvided"
+      ],
+      "sourceLocale": "en",
+      "source": "has already provided meta resources",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "已经提供过战斗外资源",
+        "zh-Hant": "已經提供過戰鬥外資源",
+        "ja": "戦闘後も残るリソースをすでに与えた",
+        "ko": "이미 전투 외 자원을 제공했기",
+        "es": "ya ha otorgado recursos fuera del combate",
+        "fr": "a déjà donné des ressources hors combat",
+        "de": "hat bereits Ressourcen außerhalb des Kampfes gewährt",
+        "uk": "вже дала ресурси поза боєм",
+        "ru": "уже дала ресурсы вне боя",
+        "hu": "már adott harcon kívüli erőforrást",
+        "pl": "dała już zasoby poza walką",
+        "vi": "đã cho tài nguyên ngoài trận"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonCardWasAlreadyUsed"
+      ],
+      "sourceLocale": "en",
+      "source": "was already played",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "已经打出过",
+        "zh-Hant": "已經打出過",
+        "ja": "すでに使用された",
+        "ko": "이미 사용되었기",
+        "es": "ya se ha jugado",
+        "fr": "a déjà été jouée",
+        "de": "wurde bereits ausgespielt",
+        "uk": "вже була зіграна",
+        "ru": "уже была разыграна",
+        "hu": "már ki lett játszva",
+        "pl": "została już zagrana",
+        "vi": "đã được đánh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonCopySourceWasBanned"
+      ],
+      "sourceLocale": "en",
+      "source": "was copied by a banned card",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "由受限制的牌复制",
+        "zh-Hant": "由受限制的牌複製",
+        "ja": "制限対象のカードによってコピーされた",
+        "ko": "제한된 카드로 복제되었기",
+        "es": "fue copiada por una carta restringida",
+        "fr": "a été copiée par une carte restreinte",
+        "de": "wurde von einer eingeschränkten Karte kopiert",
+        "uk": "скопійована картою з обмеженням",
+        "ru": "скопирована картой с ограничением",
+        "hu": "egy korlátozott lap másolta",
+        "pl": "została skopiowana przez kartę z ograniczeniem",
+        "vi": "được sao chép bởi một lá bị hạn chế"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonCopyTargetWasBanned"
+      ],
+      "sourceLocale": "en",
+      "source": "the original copy was banned",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "是受限制的牌的复制品",
+        "zh-Hant": "是受限制的牌的複製品",
+        "ja": "コピー元が制限対象だった",
+        "ko": "복제 원본이 제한된 카드였기",
+        "es": "era una copia de una carta restringida",
+        "fr": "était une copie d’une carte restreinte",
+        "de": "war eine Kopie einer eingeschränkten Karte",
+        "uk": "була копією карти з обмеженням",
+        "ru": "была копией карты с ограничением",
+        "hu": "korlátozott lap másolata volt",
+        "pl": "była kopią karty z ograniczeniem",
+        "vi": "là bản sao của một lá bị hạn chế"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonCardWasCopied"
+      ],
+      "sourceLocale": "en",
+      "source": "was copied <b>by another card</b>",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "由<b>另一张牌</b>复制",
+        "zh-Hant": "由<b>另一張牌</b>複製",
+        "ja": "<b>別のカード</b>によってコピーされた",
+        "ko": "<b>다른 카드</b>로 복제되었기",
+        "es": "fue copiada <b>por otra carta</b>",
+        "fr": "a été copiée <b>par une autre carte</b>",
+        "de": "wurde <b>von einer anderen Karte</b> kopiert",
+        "uk": "скопійована <b>іншою картою</b>",
+        "ru": "скопирована <b>другой картой</b>",
+        "hu": "másolatát <b>egy másik lap</b> készítette",
+        "pl": "została skopiowana <b>przez inną kartę</b>",
+        "vi": "được sao chép <b>bởi lá bài khác</b>"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonCardWasGenerated"
+      ],
+      "sourceLocale": "en",
+      "source": "was created <b>by another card</b>",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "由<b>另一张牌</b>生成",
+        "zh-Hant": "由<b>另一張牌</b>生成",
+        "ja": "<b>別のカード</b>によって生成された",
+        "ko": "<b>다른 카드</b>로 생성되었기",
+        "es": "fue creada <b>por otra carta</b>",
+        "fr": "a été créée <b>par une autre carte</b>",
+        "de": "wurde <b>von einer anderen Karte</b> erzeugt",
+        "uk": "створена <b>іншою картою</b>",
+        "ru": "создана <b>другой картой</b>",
+        "hu": "<b>egy másik lap</b> hozta létre",
+        "pl": "została stworzona <b>przez inną kartę</b>",
+        "vi": "được tạo <b>bởi lá bài khác</b>"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonStatusEffectWasFake"
+      ],
+      "sourceLocale": "en",
+      "source": "effect was added by a banned card",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "由受限制的牌施加",
+        "zh-Hant": "由受限制的牌施加",
+        "ja": "制限対象のカードによって付与された",
+        "ko": "제한된 카드가 부여한 효과이기",
+        "es": "es un efecto aplicado por una carta restringida",
+        "fr": "est un effet appliqué par une carte restreinte",
+        "de": "ist ein Effekt einer eingeschränkten Karte",
+        "uk": "— ефект, накладений картою з обмеженням",
+        "ru": "— эффект, наложенный картой с ограничением",
+        "hu": "egy korlátozott lap által alkalmazott hatás",
+        "pl": "to efekt nałożony przez kartę z ograniczeniem",
+        "vi": "là hiệu ứng do một lá bài bị hạn chế áp dụng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "ReasonBannedByDefault"
+      ],
+      "sourceLocale": "en",
+      "source": "is banned by default.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "默认受限制",
+        "zh-Hant": "預設受限制",
+        "ja": "初めから制限対象だ",
+        "ko": "기본 제한 대상이기",
+        "es": "está restringida por defecto",
+        "fr": "est restreinte par défaut",
+        "de": "ist standardmäßig eingeschränkt",
+        "uk": "обмежена за замовчуванням",
+        "ru": "ограничена по умолчанию",
+        "hu": "alapértelmezetten korlátozott",
+        "pl": "jest domyślnie ograniczona",
+        "vi": "bị hạn chế theo mặc định"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "UrnAppend"
+      ],
+      "sourceLocale": "en",
+      "source": " Limited to |e:{0}| times per combat.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": " 每场战斗限 |e:{0}| 次。",
+        "zh-Hant": " 每場戰鬥限 |e:{0}| 次。",
+        "ja": " 1戦闘につき|e:{0}|回まで。",
+        "ko": " 전투당 |e:{0}|회로 제한됩니다.",
+        "es": " Limitado a |e:{0}| veces por combate.",
+        "fr": " Limité à |e:{0}| fois par combat.",
+        "de": " Auf |e:{0}| Mal pro Kampf begrenzt.",
+        "uk": " Не більше |e:{0}| разів за бій.",
+        "ru": " Не более |e:{0}| раз за бой.",
+        "hu": " Harconként legfeljebb |e:{0}| alkalommal.",
+        "pl": " Maksymalnie |e:{0}| razy w walce.",
+        "vi": " Giới hạn |e:{0}| lần mỗi trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoMoreMetaScalingLocSE",
+        "OrbAppend"
+      ],
+      "sourceLocale": "en",
+      "source": " Life gain is limited to |e:{0}| times per combat.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": " 每场战斗最多恢复生命 |e:{0}| 次。",
+        "zh-Hant": " 每場戰鬥最多恢復生命 |e:{0}| 次。",
+        "ja": " ライフを回復できるのは1戦闘につき|e:{0}|回まで。",
+        "ko": " 체력 회복은 전투당 |e:{0}|회로 제한됩니다.",
+        "es": " La recuperación de vida está limitada a |e:{0}| veces por combate.",
+        "fr": " Le gain de vie est limité à |e:{0}| fois par combat.",
+        "de": " Die Heilung ist auf |e:{0}| Mal pro Kampf begrenzt.",
+        "uk": " Здоров’я можна відновити не більше |e:{0}| разів за бій.",
+        "ru": " Здоровье можно восстановить не более |e:{0}| раз за бой.",
+        "hu": " Életerő harconként legfeljebb |e:{0}| alkalommal szerezhető.",
+        "pl": " Życie można odzyskać maksymalnie |e:{0}| razy w walce.",
+        "vi": " Chỉ có thể hồi HP tối đa |e:{0}| lần mỗi trận."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "MaxSummonsSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Summon drop limiter",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "使魔掉落限制",
+        "zh-Hant": "使魔掉落限制",
+        "ja": "使い魔のドロップ制限",
+        "ko": "사역마 드롭 제한",
+        "es": "Límite de botín de invocaciones",
+        "fr": "Limite de butin des invocations",
+        "de": "Beutebegrenzung für beschworene Gegner",
+        "uk": "Обмеження здобичі з призваних ворогів",
+        "ru": "Ограничение добычи с призванных существ",
+        "hu": "Idézett lények zsákmánykorlátja",
+        "pl": "Limit łupów z przyzwanych wrogów",
+        "vi": "Giới Hạn Vật Phẩm Rơi Từ Quân Triệu Hồi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "MaxSummonsSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Only the next {Level} summon{Level:plural one='' other='s'} will drop <sprite=\"Point\" name=\"Power\"> upon being defeated.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "只有接下来的 {Level} 个使魔被击败时才会掉落<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "只有接下來的 {Level} 個使魔被擊敗時才會掉落<sprite=\"Point\" name=\"Power\">。",
+        "ja": "これから召喚される{Level}体の使い魔だけが、倒されたときに<sprite=\"Point\" name=\"Power\">を落とす。",
+        "ko": "다음에 소환되는 사역마 {Level}마리만 쓰러졌을 때 <sprite=\"Point\" name=\"Power\">를 떨어뜨립니다.",
+        "es": "Solo {Level} {Level:plural one='invocación más soltará' other='invocaciones más soltarán'} <sprite=\"Point\" name=\"Power\"> al ser derrotada{Level:plural one='' other='s'}.",
+        "fr": "Il reste {Level} invocation{Level:plural one='' other='s'} qui {Level:plural one='lâchera' other='lâcheront'} <sprite=\"Point\" name=\"Power\"> une fois vaincue{Level:plural one='' other='s'}.",
+        "de": "Noch {Level} {Level:plural one='beschworener Gegner lässt' other='beschworene Gegner lassen'} nach der Niederlage <sprite=\"Point\" name=\"Power\"> fallen.",
+        "uk": "Кількість наступних призваних ворогів, з яких після поразки випаде <sprite=\"Point\" name=\"Power\">: {Level}.",
+        "ru": "Число следующих призванных существ, из которых при поражении выпадет <sprite=\"Point\" name=\"Power\">: {Level}.",
+        "hu": "Legyőzésekor csak a következő {Level} idézett lény dob <sprite=\"Point\" name=\"Power\">-t.",
+        "pl": "Liczba kolejnych przyzwanych wrogów, którzy po pokonaniu upuszczą <sprite=\"Point\" name=\"Power\">: {Level}.",
+        "vi": "Chỉ {Level} kẻ địch được triệu hồi tiếp theo mới rơi <sprite=\"Point\" name=\"Power\"> khi bị hạ gục."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "MaxSummonsSE",
+        "NoLevelDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Further summons won't drop any <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "后续使魔被击败时不再掉落<sprite=\"Point\" name=\"Power\">。",
+        "zh-Hant": "後續使魔被擊敗時不再掉落<sprite=\"Point\" name=\"Power\">。",
+        "ja": "以降の使い魔は<sprite=\"Point\" name=\"Power\">を落とさない。",
+        "ko": "이후 소환되는 사역마는 <sprite=\"Point\" name=\"Power\">를 떨어뜨리지 않습니다.",
+        "es": "Las invocaciones posteriores no soltarán <sprite=\"Point\" name=\"Power\">.",
+        "fr": "Les invocations suivantes ne lâcheront pas de <sprite=\"Point\" name=\"Power\">.",
+        "de": "Weitere beschworene Gegner lassen keine <sprite=\"Point\" name=\"Power\"> fallen.",
+        "uk": "Подальші призвані вороги не залишатимуть <sprite=\"Point\" name=\"Power\">.",
+        "ru": "Дальнейшие призванные существа не оставят <sprite=\"Point\" name=\"Power\">.",
+        "hu": "A további idézett lények nem dobnak <sprite=\"Point\" name=\"Power\">-t.",
+        "pl": "Kolejni przyzwani wrogowie nie upuszczą <sprite=\"Point\" name=\"Power\">.",
+        "vi": "Những kẻ địch được triệu hồi sau đó sẽ không rơi <sprite=\"Point\" name=\"Power\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoPointSummonSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "No drops",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "无掉落",
+        "zh-Hant": "無掉落",
+        "ja": "ドロップなし",
+        "ko": "드롭 없음",
+        "es": "Sin botín",
+        "fr": "Aucun butin",
+        "de": "Keine Beute",
+        "uk": "Без здобичі",
+        "ru": "Без добычи",
+        "hu": "Nincs zsákmány",
+        "pl": "Brak łupu",
+        "vi": "Không Rơi Vật Phẩm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "NoMetaScaling",
+      "resources": [
+        "fakeSEEn.yaml"
+      ],
+      "path": [
+        "NoPointSummonSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "This summon won't drop any <sprite=\"Point\" name=\"Power\"> and <sprite=\"Point\" name=\"Gold\"> upon being defeated.",
+      "sourceResource": "fakeSEEn.yaml",
+      "values": {
+        "zh-Hans": "这个使魔被击败时不会掉落<sprite=\"Point\" name=\"Power\">或<sprite=\"Point\" name=\"Gold\">。",
+        "zh-Hant": "這個使魔被擊敗時不會掉落<sprite=\"Point\" name=\"Power\">或<sprite=\"Point\" name=\"Gold\">。",
+        "ja": "この使い魔は、倒されても<sprite=\"Point\" name=\"Power\">も<sprite=\"Point\" name=\"Gold\">も落とさない。",
+        "ko": "이 사역마는 쓰러졌을 때 <sprite=\"Point\" name=\"Power\">와 <sprite=\"Point\" name=\"Gold\">를 떨어뜨리지 않습니다.",
+        "es": "Esta invocación no soltará <sprite=\"Point\" name=\"Power\"> ni <sprite=\"Point\" name=\"Gold\"> al ser derrotada.",
+        "fr": "Une fois vaincue, cette invocation ne lâchera ni <sprite=\"Point\" name=\"Power\"> ni <sprite=\"Point\" name=\"Gold\">.",
+        "de": "Dieser beschworene Gegner lässt nach seiner Niederlage weder <sprite=\"Point\" name=\"Power\"> noch <sprite=\"Point\" name=\"Gold\"> fallen.",
+        "uk": "Після поразки цей призваний ворог не залишить ні <sprite=\"Point\" name=\"Power\">, ні <sprite=\"Point\" name=\"Gold\">.",
+        "ru": "После поражения это призванное существо не оставит <sprite=\"Point\" name=\"Power\"> или <sprite=\"Point\" name=\"Gold\">.",
+        "hu": "Ez az idézett lény legyőzésekor nem dob <sprite=\"Point\" name=\"Power\">-t vagy <sprite=\"Point\" name=\"Gold\">-at.",
+        "pl": "Po pokonaniu ten przyzwany wróg nie upuści <sprite=\"Point\" name=\"Power\"> ani <sprite=\"Point\" name=\"Gold\">.",
+        "vi": "Kẻ địch được triệu hồi này không rơi <sprite=\"Point\" name=\"Power\"> hay <sprite=\"Point\" name=\"Gold\"> khi bị hạ gục."
+      }
+    }
+  ]
+}

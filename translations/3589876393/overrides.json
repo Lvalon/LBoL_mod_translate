@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "workshopId": "3589876393",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "NeutralCardReplacer",
+      "resources": [
+        "jadeboxEn.yaml"
+      ],
+      "path": [
+        "ReplacementJadebox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Neutral Card Replacer",
+      "sourceResource": "jadeboxEn.yaml",
+      "values": {
+        "zh-Hans": "中立牌替换",
+        "zh-Hant": "中立牌替換",
+        "ja": "共通カード入れ替え",
+        "ko": "중립 카드 교체",
+        "es": "Reemplazo de cartas neutrales",
+        "fr": "Remplacement des cartes neutres",
+        "de": "Neutrale Karten ersetzen",
+        "uk": "Заміна нейтральних карт",
+        "ru": "Замена нейтральных карт",
+        "hu": "Semleges kártyák cseréje",
+        "pl": "Zastępowanie neutralnych kart",
+        "vi": "Thay Thẻ Trung Lập"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "NeutralCardReplacer",
+      "resources": [
+        "jadeboxEn.yaml"
+      ],
+      "path": [
+        "ReplacementJadebox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Replaces neutral card options with non-neutral ones, in card rewards and shops (depending on config)",
+      "sourceResource": "jadeboxEn.yaml",
+      "values": {
+        "zh-Hans": "根据设置，将卡牌奖励和商店中可选的中立牌替换为非中立牌。",
+        "zh-Hant": "根據設定，將卡牌獎勵和商店中可選的中立牌替換為非中立牌。",
+        "ja": "設定に応じて、カード報酬やショップに出る共通カードを共通以外のカードに置き換える。",
+        "ko": "설정에 따라 카드 보상이나 상점에 나오는 중립 카드를 중립이 아닌 카드로 교체합니다.",
+        "es": "Según la configuración, sustituye las cartas neutrales que se ofrecen en las recompensas de cartas y en las tiendas por cartas no neutrales.",
+        "fr": "Selon les réglages, remplace les cartes neutres proposées dans les récompenses de cartes et dans les boutiques par des cartes non neutres.",
+        "de": "Ersetzt je nach Einstellungen neutrale Karten, die als Kartenbelohnung oder im Laden angeboten werden, durch nicht neutrale Karten.",
+        "uk": "Залежно від налаштувань замінює нейтральні карти серед карт винагороди та в крамницях на ненейтральні.",
+        "ru": "В зависимости от настроек заменяет нейтральные карты, предлагаемые в награду и в лавках, на ненейтральные.",
+        "hu": "A beállításoktól függően a kártyajutalomként vagy a boltban felkínált semleges kártyákat nem semleges kártyákra cseréli.",
+        "pl": "Zależnie od ustawień zastępuje neutralne karty oferowane jako nagroda lub w sklepach kartami, które nie są neutralne.",
+        "vi": "Tùy theo cài đặt, thay các thẻ trung lập được đưa ra làm phần thưởng hoặc bày bán trong cửa hàng bằng các thẻ không thuộc nhóm trung lập."
+      }
+    }
+  ]
+}

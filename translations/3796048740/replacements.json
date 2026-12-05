@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "workshopId": "3796048740",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Changzhizhen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the end of the turn|: Deal {Value1} damage to a random enemy.\n|While in hand|: Whenever {PlayerName} loses a buff, increase {SelfName}'s damage by {Value2} this combat.\n|Play|: Gain {PlayerName} |Barrier| equal the damage value.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|回合结束时|：对随机敌人造成 {Value1} 点伤害。\n|手牌中|：当{PlayerName}失去一个正面效果时，本场战斗中{SelfName}的伤害提高 {Value2} 点。\n|打出时|：{PlayerName}获得等同于伤害值的|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "|回合结束时|：对随机敌人造成 {Value1} 点伤害。\n|手牌中|：当{PlayerName}失去一个正面效果时，伤害提高 {Value2} 点。\n|打出时|：获得等同于伤害值的|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Jiangshen",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever {PlayerName} adds a card during this combat, |Upgrade| it.\nAdd a |Radiance| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本场战斗中，{PlayerName}每次获得卡牌时，将其|升级|。\n将一张|光芒|加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "本场战斗中，所有临时获得的卡牌都会|升级|。\n将一张|光芒|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SenluoJiejie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nAt the start of {PlayerName}'s next turn, deal damage equal |Barrier| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n{PlayerName}下回合开始时，对所有敌人造成等同于所拥有|护盾|值的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "获得 {Shield} 点|护盾|。\n下回合开始时，对所有敌人造成相当于|护盾|值的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "EnhanceReimu",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "TaijiLiangyiSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, add {Level:plural one='a |Yin-Yang Orb|' other='|Yin-Yang Orbs|'} to the hand.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "{PlayerName}的回合开始时，将 {Level:plural one='% 张|阴阳玉|' other='% 张|阴阳玉|'} 加入手中。"
+      },
+      "authorText": {
+        "zh-Hans": "{PlayerName}的回合开始时，将|阴阳玉|加入手中。"
+      }
+    }
+  ]
+}

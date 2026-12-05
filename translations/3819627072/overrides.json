@@ -1,0 +1,3371 @@
+{
+  "schema": 1,
+  "workshopId": "3819627072",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Enthralled",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Enthralled",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "執迷",
+        "ja": "心酔",
+        "ko": "현혹",
+        "es": "Fascinación",
+        "fr": "Fascination",
+        "de": "Bann",
+        "uk": "Зачарування",
+        "ru": "Очарование",
+        "hu": "Elbűvölve",
+        "pl": "Zauroczenie",
+        "vi": "Mê Muội"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Enthralled",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If this is in the hand, it must be played before other cards.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "如果這張牌在你的手中，你必須優先打出這張牌。",
+        "ja": "このカードが手札にあるなら、他のカードより先にプレイしなければならない。",
+        "ko": "이 카드가 손에 있으면 다른 카드보다 먼저 사용해야 합니다.",
+        "es": "Mientras esta carta esté en la mano, debes jugarla antes que las demás.",
+        "fr": "Tant que cette carte est en main, vous devez la jouer avant toute autre carte.",
+        "de": "Solange diese Karte auf der Hand ist, musst du sie vor allen anderen Karten ausspielen.",
+        "uk": "Поки ця карта в руці, її потрібно зіграти раніше за всі інші карти.",
+        "ru": "Пока эта карта в руке, её нужно сыграть раньше остальных.",
+        "hu": "Amíg ez a lap a kezedben van, minden más lap előtt ki kell játszanod.",
+        "pl": "Dopóki ta karta jest na ręce, musisz zagrać ją przed pozostałymi kartami.",
+        "vi": "Khi lá này còn trên tay, bạn phải chơi nó trước các lá khác."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Enthralled",
+        "Chat1"
+      ],
+      "sourceLocale": "en",
+      "source": "I'm blocked by |Enthralled|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "我被|執迷|所阻擋。",
+        "ja": "|心酔|に阻まれている。",
+        "ko": "|현혹| 때문에 사용할 수 없어.",
+        "es": "|Fascinación| me lo impide.",
+        "fr": "|Fascination| me bloque.",
+        "de": "|Bann| hält mich auf.",
+        "uk": "Мені заважає |Зачарування|.",
+        "ru": "Мне мешает |Очарование|.",
+        "hu": "Az |Elbűvölve| akadályoz.",
+        "pl": "Powstrzymuje mnie |Zauroczenie|.",
+        "vi": "|Mê Muội| đang cản mình."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Folly",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Folly",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "愚行",
+        "ja": "愚行",
+        "ko": "어리석음",
+        "es": "Necedad",
+        "fr": "Folie",
+        "de": "Torheit",
+        "uk": "Безглуздя",
+        "ru": "Безрассудство",
+        "hu": "Ostobaság",
+        "pl": "Głupota",
+        "vi": "Dại Dột"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Wish",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wish",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "許願",
+        "ja": "願い事",
+        "ko": "소원",
+        "es": "Deseo",
+        "fr": "Vœu",
+        "de": "Wunsch",
+        "uk": "Бажання",
+        "ru": "Желание",
+        "hu": "Kívánság",
+        "pl": "Życzenie",
+        "vi": "Điều Ước"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Wish",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} card from the draw pile and put it into the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "從抽牌堆中選擇{Value1}張牌移入手中。",
+        "ja": "山札からカードを{Value1}枚選び、手札に加える。",
+        "ko": "뽑을 카드 더미에서 카드를 {Value1}장 선택해 손으로 가져옵니다.",
+        "es": "Elige {Value1:plural one='% carta' other='% cartas'} de la pila de robo y pon en la mano las que elijas.",
+        "fr": "Choisissez {Value1:plural one='% carte' other='% cartes'} dans la pioche et mettez votre choix dans votre main.",
+        "de": "Wähle {Value1:plural one='% Karte' other='% Karten'} vom Ziehstapel und nimm die Auswahl auf die Hand.",
+        "uk": "Вибери {Value1:plural one='% карту' few='% карти' other='% карт'} зі стосу добору й візьми вибране в руку.",
+        "ru": "Выберите {Value1:plural one='% карту' few='% карты' other='% карт'} из стопки добора и возьмите выбранное в руку.",
+        "hu": "Válassz {Value1} kártyát a húzó halomból, és vedd a kezedbe a kiválasztott lapokat.",
+        "pl": "Wybierz {Value1:plural one='% kartę' few='% karty' other='% kart'} ze stosu doboru i weź wybrane karty na rękę.",
+        "vi": "Chọn {Value1} lá từ Chồng Bài Bốc rồi đưa vào tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Maul",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Maul",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "撕咬",
+        "ja": "噛み裂き",
+        "ko": "물어뜯기",
+        "es": "Dentellada",
+        "fr": "Morsure",
+        "de": "Zerfleischen",
+        "uk": "Роздирання",
+        "ru": "Растерзание",
+        "hu": "Marcangolás",
+        "pl": "Rozszarpanie",
+        "vi": "Xé Xác"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Maul",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value1} times.\nFor the rest of combat, each |Maul| deals {Value2} more damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成{Damage}點傷害{Value1}次。\n本場戰鬥中，所有的|撕咬|傷害提高{Value2}點。",
+        "ja": "{Damage}ダメージを{Value1}回与える。\nこの戦闘中、すべての|噛み裂き|のダメージが{Value2}増加する。",
+        "ko": "피해를 {Damage}씩 {Value1}번 줍니다.\n이번 전투 동안 모든 |물어뜯기|의 피해량이 {Value2} 증가합니다.",
+        "es": "Inflige {Damage} de daño {Value1:plural one='% vez' other='% veces'}.\nDurante el resto del combate, cada |Dentellada| inflige {Value2} de daño adicional.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.\nJusqu’à la fin du combat, chaque |Morsure| inflige {Value2} dégât{Value2:plural one='' other='s'} de plus.",
+        "de": "Verursache {Value1} Mal {Damage} Schaden.\nFür den Rest des Kampfes verursacht jedes |Zerfleischen| {Value2} zusätzlichen Schaden.",
+        "uk": "Завдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' other='% разів'}.\nДо кінця битви кожна карта |Роздирання| завдає на {Value2} більше шкоди.",
+        "ru": "Наносит {Damage} урона {Value1:plural one='% раз' few='% раза' other='% раз'}.\nДо конца боя каждая карта |Растерзание| наносит на {Value2} больше урона.",
+        "hu": "{Damage} sebzést okoz {Value1} alkalommal.\nA csata végéig minden |Marcangolás| {Value2} sebzéssel többet okoz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'}.\nDo końca walki każda karta |Rozszarpanie| zadaje o {Value2} obrażeń więcej.",
+        "vi": "Gây {Damage} sát thương {Value1} lần.\nTrong phần còn lại của trận đấu, mỗi lá |Xé Xác| gây thêm {Value2} sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Whistle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Whistle",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "吹哨",
+        "ja": "口笛",
+        "ko": "휘파람",
+        "es": "Silbido",
+        "fr": "Sifflement",
+        "de": "Pfiff",
+        "uk": "Свист",
+        "ru": "Свист",
+        "hu": "Fütty",
+        "pl": "Gwizd",
+        "vi": "Huýt Sáo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Whistle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Stun| the enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "造成{Damage}點傷害。\n|擊暈|該敵人。",
+        "ja": "{Damage}ダメージを与える。\n敵を|気絶|させる。",
+        "ko": "피해를 {Damage} 줍니다.\n적을 |기절|시킵니다.",
+        "es": "Inflige {Damage} de daño.\n|Aturde| al enemigo.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n|Étourdissez| l’ennemi.",
+        "de": "Verursache {Damage} Schaden.\n|Betäube| den Gegner.",
+        "uk": "Завдає {Damage} шкоди.\n|Приголомшуєш| ворога.",
+        "ru": "Наносит {Damage} урона.\n|Оглушает| противника.",
+        "hu": "{Damage} sebzést okoz.\n|Elkábítja| az ellenséget.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Ogłusz| wroga.",
+        "vi": "Gây {Damage} sát thương.\n|Làm choáng| kẻ địch."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Luminesce",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Luminesce",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "冷光",
+        "ja": "冷光",
+        "ko": "냉광",
+        "es": "Luminiscencia",
+        "fr": "Luminescence",
+        "de": "Lumineszenz",
+        "uk": "Люмінесценція",
+        "ru": "Люминесценция",
+        "hu": "Lumineszcencia",
+        "pl": "Luminescencja",
+        "vi": "Phát Quang"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Luminesce",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得{Mana}。",
+        "ja": "{Mana}を得る。",
+        "ko": "{Mana}를 얻습니다.",
+        "es": "Gana {Mana}.",
+        "fr": "Gagnez {Mana}.",
+        "de": "Erhalte {Mana}.",
+        "uk": "Отримуєш {Mana}.",
+        "ru": "Даёт {Mana}.",
+        "hu": "{Mana} manát ad.",
+        "pl": "Zyskaj {Mana}.",
+        "vi": "Nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "BrightestFlame",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Brightest Flame",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "至亮之焰",
+        "ja": "至光の炎",
+        "ko": "가장 밝은 불꽃",
+        "es": "Llama más brillante",
+        "fr": "Flamme la plus vive",
+        "de": "Hellste Flamme",
+        "uk": "Найяскравіше полум’я",
+        "ru": "Ярчайшее пламя",
+        "hu": "A legragyogóbb láng",
+        "pl": "Najjaśniejszy płomień",
+        "vi": "Ngọn Lửa Rực Sáng Nhất"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "BrightestFlame",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\nDraw {Value1} cards.\nLose {Value2} maximum life.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得{Mana}。\n抽{Value1}張牌。\n失去{Value2}點最大生命值。",
+        "ja": "{Mana}を得る。\nカードを{Value1}枚引く。\n最大ライフを{Value2}失う。",
+        "ko": "{Mana}를 얻습니다.\n카드를 {Value1}장 뽑습니다.\n최대 체력을 {Value2} 잃습니다.",
+        "es": "Gana {Mana}.\nRoba {Value1:plural one='% carta' other='% cartas'}.\nPierde {Value2} de vida máxima.",
+        "fr": "Gagnez {Mana}.\nPiochez {Value1:plural one='% carte' other='% cartes'}.\nPerdez {Value2} point{Value2:plural one='' other='s'} de vie maximum.",
+        "de": "Erhalte {Mana}.\nZiehe {Value1:plural one='% Karte' other='% Karten'}.\nVerliere {Value2} maximales Leben.",
+        "uk": "Отримуєш {Mana}.\nДобираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.\nВтрачаєш {Value2} максимального здоров’я.",
+        "ru": "Даёт {Mana}.\nВозьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\nОтнимает {Value2} максимального здоровья.",
+        "hu": "{Mana} manát ad.\nHúz {Value1} kártyát.\nElvesz {Value2} maximális életerőt.",
+        "pl": "Zyskaj {Mana}.\nDobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nStrać {Value2} maksymalnego życia.",
+        "vi": "Nhận {Mana}.\nBốc {Value1} lá.\nMất {Value2} HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Apotheosis",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Apotheosis",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "得道升仙",
+        "ja": "聖人化",
+        "ko": "득도",
+        "es": "Apoteosis",
+        "fr": "Apothéose",
+        "de": "Apotheose",
+        "uk": "Апофеоз",
+        "ru": "Апофеоз",
+        "hu": "Apoteózis",
+        "pl": "Apoteoza",
+        "vi": "Đắc Đạo Thành Tiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Apotheosis",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Upgrade all cards until the end of combat.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "升級所有牌，直到本場戰鬥結束。",
+        "ja": "戦闘終了まで、すべてのカードをアップグレードする。",
+        "ko": "전투가 끝날 때까지 모든 카드를 강화합니다.",
+        "es": "Mejora todas las cartas hasta el final del combate.",
+        "fr": "Améliorez toutes les cartes jusqu’à la fin du combat.",
+        "de": "Verbessere alle Karten bis zum Ende des Kampfes.",
+        "uk": "Покращуєш усі карти до кінця битви.",
+        "ru": "Улучшает все карты до конца боя.",
+        "hu": "A csata végéig fejleszti az összes kártyát.",
+        "pl": "Ulepsz wszystkie karty do końca walki.",
+        "vi": "Nâng Cấp tất cả các lá bài cho tới khi trận đấu kết thúc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Relax",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Relax",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "放鬆",
+        "ja": "一休み",
+        "ko": "휴식",
+        "es": "Relajación",
+        "fr": "Détente",
+        "de": "Entspannung",
+        "uk": "Перепочинок",
+        "ru": "Отдых",
+        "hu": "Pihenés",
+        "pl": "Odpoczynek",
+        "vi": "Thư Giãn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "Relax",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|。\nAt the start of {PlayerName}'s next turn, draw {Value1} cards and gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {
+        "zh-Hant": "獲得{Block}點|格擋|。\n{PlayerName}的下個回合開始時，抽{Value1}張牌並獲得{Mana}。",
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}の次のターン開始時に、カードを{Value1}枚引き、{Mana}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}의 다음 턴 시작 시, 카드를 {Value1}장 뽑고 {Mana}를 얻습니다.",
+        "es": "Gana {Block} de |Bloqueo|.\nAl comienzo del próximo turno de {PlayerName}, roba {Value1:plural one='% carta' other='% cartas'} y gana {Mana}.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nAu début du prochain tour de {PlayerName}, piochez {Value1:plural one='% carte' other='% cartes'} et gagnez {Mana}.",
+        "de": "Erhalte {Block} |Block|.\nZiehe zu Beginn des nächsten Zuges von {PlayerName} {Value1:plural one='% Karte' other='% Karten'} und erhalte {Mana}.",
+        "uk": "Отримуєш {Block} |Блоку|.\nНа початку наступного ходу {PlayerName} добираєш {Value1:plural one='% карту' few='% карти' other='% карт'} і отримуєш {Mana}.",
+        "ru": "Даёт {Block} |Защиты|.\nВ начале следующего хода {PlayerName} возьмите {Value1:plural one='% карту' few='% карты' other='% карт'} и получите {Mana}.",
+        "hu": "{Block} |Blokkolást| ad.\n{PlayerName} következő fordulója elején {Value1} kártyát húz és {Mana} manát kap.",
+        "pl": "Zyskaj {Block} |Bloku|.\nNa początku następnej tury postaci {PlayerName} dobierz {Value1:plural one='% kartę' few='% karty' other='% kart'} i zyskaj {Mana}.",
+        "vi": "Nhận {Block} |Khiên|.\nVào đầu lượt tiếp theo của {PlayerName}, bốc {Value1} lá và nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BloodSoakedRose",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blood-Soaked Rose",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "血染玫瑰",
+        "ja": "血染めの薔薇",
+        "ko": "피에 물든 장미",
+        "es": "Rosa ensangrentada",
+        "fr": "Rose ensanglantée",
+        "de": "Blutgetränkte Rose",
+        "uk": "Закривавлена троянда",
+        "ru": "Окровавленная роза",
+        "hu": "Véráztatta rózsa",
+        "pl": "Zakrwawiona róża",
+        "vi": "Hoa Hồng Đẫm Máu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BloodSoakedRose",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, add {Value1} |Enthralled| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將{Value1}張|執迷|加入牌庫。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、|心酔|を{Value1}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 |현혹|을 {Value1}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, añade {Value1:plural one='% carta' other='% cartas'} de |Fascinación| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, ajoutez {Value1:plural one='% carte' other='% cartes'} |Fascination| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge deiner Bibliothek beim Erhalt {Value1:plural one='% Exemplar' other='% Exemplare'} von |Bann| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні додай {Value1:plural one='% карту' few='% карти' other='% карт'} |Зачарування| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении добавьте {Value1:plural one='% карту' few='% карты' other='% карт'} |Очарование| в колоду.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} |Elbűvölve| kártyát ad a könyvtárhoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu dodaj {Value1:plural one='% kartę' few='% karty' other='% kart'} |Zauroczenie| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, thêm {Value1} lá |Mê Muội| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WhisperingEarring",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Whispering Earring",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "低語耳環",
+        "ja": "囁きの耳飾り",
+        "ko": "속삭이는 귀걸이",
+        "es": "Pendiente susurrante",
+        "fr": "Boucle d’oreille murmurante",
+        "de": "Flüsternder Ohrring",
+        "uk": "Сережка шепоту",
+        "ru": "Шепчущая серьга",
+        "hu": "Suttogó fülbevaló",
+        "pl": "Szepczący kolczyk",
+        "vi": "Khuyên Tai Thì Thầm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WhisperingEarring",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nVakuu plays {PlayerName}'s first turn for {PlayerName}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n瓦庫將接管{PlayerName}的第一回合。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nヴァクーが{PlayerName}に代わって最初のターンをプレイする。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n바쿠가 {PlayerName} 대신 첫 턴을 진행합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nVakuu juega el primer turno en lugar de {PlayerName}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nVakuu joue le premier tour à la place de {PlayerName}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nVakuu spielt den ersten Zug für {PlayerName}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nВакуу проводить перший хід замість персонажа {PlayerName}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВакуу проводит первый ход вместо персонажа {PlayerName}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nVakuu {PlayerName} helyett játssza le az első fordulót.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nVakuu rozgrywa pierwszą turę za postać {PlayerName}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVakuu chơi lượt đầu tiên thay cho {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Fiddle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fiddle",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "小提琴",
+        "ja": "フィドル",
+        "ko": "피들",
+        "es": "Violín",
+        "fr": "Violon",
+        "de": "Fiedel",
+        "uk": "Скрипка",
+        "ru": "Скрипка",
+        "hu": "Hegedű",
+        "pl": "Skrzypce",
+        "vi": "Vĩ Cầm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Fiddle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDraw {Value1} more card during the draw step.\n{PlayerName} may not draw cards during your turn.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n在每個回合開始時，額外抽{Value1}張牌。{PlayerName}在回合進行中不再能抽任何牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nドローフェイズに、カードを追加で{Value1}枚引く。\n{PlayerName}は自分のターン中、カードを引けない。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n카드를 뽑는 단계에서 카드를 {Value1}장 더 뽑습니다.\n{PlayerName}는 자신의 턴이 진행되는 동안 카드를 뽑을 수 없습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nRoba {Value1:plural one='% carta adicional' other='% cartas adicionales'} durante la fase de robo.\n{PlayerName} no puede robar cartas durante su turno.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nPendant l'étape de pioche, piochez {Value1:plural one='% carte supplémentaire' other='% cartes supplémentaires'}.\n{PlayerName} ne peut pas piocher de cartes pendant son tour.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nZiehe in der Ziehphase {Value1:plural one='% zusätzliche Karte' other='% zusätzliche Karten'}.\n{PlayerName} kann während des eigenen Zuges keine Karten ziehen.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа стадії добору добираєш {Value1:plural one='% додаткову карту' few='% додаткові карти' many='% додаткових карт'}.\n{PlayerName} не може добирати карти протягом свого ходу.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВо время фазы добора возьмите {Value1:plural one='% дополнительную карту' few='% дополнительные карты' many='% дополнительных карт'}.\n{PlayerName} не может брать карты во время своего хода.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA húzó lépésben {Value1} kártyával többet húzol.\n{PlayerName} nem húzhat kártyát a saját fordulója alatt.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nW fazie doboru dobierz {Value1:plural one='% dodatkową kartę' few='% dodatkowe karty' many='% dodatkowych kart'}.\n{PlayerName} nie może dobierać kart podczas swojej tury.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nBốc thêm {Value1} lá trong bước bốc bài.\n{PlayerName} không thể bốc bài trong lượt của mình."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PreservedFog",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Preserved Fog",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "醃製活霧",
+        "ja": "瓶詰めの霧",
+        "ko": "병에 담긴 안개",
+        "es": "Niebla en conserva",
+        "fr": "Brume en conserve",
+        "de": "Konservierter Nebel",
+        "uk": "Консервований туман",
+        "ru": "Консервированный туман",
+        "hu": "Tartósított köd",
+        "pl": "Konserwowana mgła",
+        "vi": "Sương Mù Đóng Lọ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PreservedFog",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, remove {Value1} cards from the library.\nAdd {Value2} |Folly| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，從牌庫中移除{Value1}張牌。將{Value2}張|愚行|加入牌庫。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、デッキからカードを{Value1}枚削除する。\n|愚行|を{Value2}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 덱에서 카드를 {Value1}장 제거합니다.\n|어리석음|을 {Value2}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, elimina {Value1:plural one='% carta' other='% cartas'} de la biblioteca.\nAgrega {Value2:plural one='% carta' other='% cartas'} de |Necedad| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, retirez {Value1:plural one='% carte' other='% cartes'} de la bibliothèque.\nAjoutez {Value2:plural one='% carte' other='% cartes'} |Folie| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nEntferne beim Erhalt {Value1:plural one='% Karte' other='% Karten'} aus der Bibliothek.\nFüge deiner Bibliothek {Value2:plural one='% Exemplar' other='% Exemplare'} von |Torheit| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nОтримавши, усуваєш {Value1:plural one='% карту' few='% карти' many='% карт'} з бібліотеки.\nДодай {Value2:plural one='% карту' few='% карти' other='% карт'} |Безглуздя| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении удалите {Value1:plural one='% карту' few='% карты' other='% карт'} из колоды.\nДобавьте в колоду {Value2:plural one='% карту' few='% карты' other='% карт'} |Безрассудство|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor, {Value1} kártyát töröl a könyvtárból.\n{Value2} |Ostobaság| kártyát tesz a könyvtárba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu usuń {Value1:plural one='% kartę' few='% karty' other='% kart'} z biblioteki.\nDodaj {Value2:plural one='% kartę' few='% karty' other='% kart'} |Głupota| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, xóa {Value1} lá bài ra khỏi thư viện.\nThêm {Value2} lá |Dại Dột| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SereTalon",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sere Talon",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "原初之爪",
+        "ja": "枯れた鉤爪",
+        "ko": "메마른 발톱",
+        "es": "Garra marchita",
+        "fr": "Serre desséchée",
+        "de": "Verdorrte Kralle",
+        "uk": "Всохлий кіготь",
+        "ru": "Иссохший коготь",
+        "hu": "Elszáradt karom",
+        "pl": "Uschnięty szpon",
+        "vi": "Vuốt Khô Héo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SereTalon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, {PlayerName} loses {Value1} maximum life.\nAdd {Value2} |Wish| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，{PlayerName}失去{Value1}點最大生命值。\n將{Value2}張|許願|加入牌庫。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、{PlayerName}は最大ライフを{Value1}失う。\n|願い事|を{Value2}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 {PlayerName}의 최대 체력이 {Value1} 감소합니다.\n|소원|을 {Value2}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, {PlayerName} pierde {Value1} de vida máxima.\nAgrega {Value2:plural one='% carta' other='% cartas'} de |Deseo| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, {PlayerName} perd {Value1} point{Value1:plural one='' other='s'} de vie maximum.\nAjoutez {Value2:plural one='% carte' other='% cartes'} |Vœu| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn dieses Ausstellungsstück gefunden wird, verliert {PlayerName} {Value1} maximales Leben.\nFüge deiner Bibliothek {Value2:plural one='% Exemplar' other='% Exemplare'} von |Wunsch| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні {PlayerName} втрачає {Value1} максимального здоров’я.\nДодай {Value2:plural one='% карту' few='% карти' other='% карт'} |Бажання| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении этого экспоната {PlayerName} теряет {Value1} максимального здоровья.\nДобавьте в колоду {Value2:plural one='% карту' few='% карты' other='% карт'} |Желание|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {PlayerName} elveszít {Value1} maximális életerőt.\n{Value2} |Kívánság| kártyát tesz a könyvtárba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu {PlayerName} traci {Value1} maksymalnego życia.\nDodaj {Value2:plural one='% kartę' few='% karty' other='% kart'} |Życzenie| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, {PlayerName} mất {Value1} HP tối đa.\nThêm {Value2} lá |Điều Ước| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DistinguishedCape",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Distinguished Cape",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "卓越斗篷",
+        "ja": "気品あるマント",
+        "ko": "품위 있는 망토",
+        "es": "Capa distinguida",
+        "fr": "Cape distinguée",
+        "de": "Vornehmer Umhang",
+        "uk": "Вишуканий плащ",
+        "ru": "Изысканный плащ",
+        "hu": "Előkelő köpeny",
+        "pl": "Dystyngowany płaszcz",
+        "vi": "Áo Choàng Thanh Lịch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DistinguishedCape",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, Add {Value1} |Misfortune| and {Value2} |Lost Raiment| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將{Value1}張隨機|厄運|和{Value2}張|遺失的羽衣|加入牌庫。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、|厄災|を{Value1}枚と|月の羽衣|を{Value2}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 |액운| 카드 {Value1}장과 |잃어버린 깃옷| {Value2}장을 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, agrega {Value1:plural one='% carta' other='% cartas'} de |Desgracia| y {Value2:plural one='% carta' other='% cartas'} de |Vestidura perdida| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, ajoutez {Value1:plural one='% carte' other='% cartes'} de |Malheur| et {Value2:plural one='% carte' other='% cartes'} |Hagoromo Perdu| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge deiner Bibliothek beim Erhalt {Value1:plural one='% Karte' other='% Karten'} der Kategorie |Unglück| und {Value2:plural one='% Exemplar' other='% Exemplare'} von |Verlorenes Gewand| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні додай до бібліотеки {Value1:plural one='% карту' few='% карти' other='% карт'} типу |Лихо| й {Value2:plural one='% карту' few='% карти' other='% карт'} |Втрачене Вбрання|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении добавьте в колоду {Value1:plural one='% карту' few='% карты' other='% карт'} категории |Несчастье| и {Value2:plural one='% карту' few='% карты' other='% карт'} |Потерянное одеяние|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} |Szerencsétlenség| kártyát és {Value2} |Elhullott Szőr| kártyát tesz a könyvtárba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu dodaj do biblioteki {Value1:plural one='% kartę' few='% karty' other='% kart'} typu |Nieszczęście| oraz {Value2:plural one='% kartę' few='% karty' other='% kart'} |Zgubione Szaty|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, thêm {Value1} lá |Vận Rủi| và {Value2} lá |Vũ Y Thất Lạc| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ChoicesParadox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Choices Paradox",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "選擇悖論",
+        "ja": "選択のパラドックス",
+        "ko": "선택의 역설",
+        "es": "Paradoja de la elección",
+        "fr": "Paradoxe du choix",
+        "de": "Paradox der Wahl",
+        "uk": "Парадокс вибору",
+        "ru": "Парадокс выбора",
+        "hu": "A választás paradoxona",
+        "pl": "Paradoks wyboru",
+        "vi": "Nghịch Lý Lựa Chọn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ChoicesParadox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of combat, add {Value2} of {Value1} random card to the hand. Add |Retain| to the chosen card.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n在每場戰鬥開始時，從{Value1}張隨機牌中選擇{Value2}張放入手牌。被選中的牌獲得|保留|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n戦闘開始時、ランダムな{Value1}枚のカードから{Value2}枚を選んで手札に加える。選んだカードは|保留|を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n전투 시작 시 무작위 카드 {Value1}장 중 {Value2}장을 골라 손에 추가합니다. 선택한 카드에 |보존|을 부여합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del combate, elige {Value2} de entre {Value1} cartas aleatorias y ponlas en la mano. Otorga |Retener| a las cartas elegidas.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du combat, choisissez {Value2:plural one='% carte' other='% cartes'} parmi {Value1:plural one='% carte aléatoire' other='% cartes aléatoires'} et ajoutez votre choix à votre main. Les cartes choisies gagnent |Retenue|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWähle zu Kampfbeginn {Value2} von {Value1} zufälligen Karten und nimm die Auswahl auf die Hand. Die gewählten Karten erhalten |Beibehalten|.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку битви вибери {Value2} з {Value1} випадкових карт і візьми вибране в руку. Вибрані карти отримують |Залишається|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале боя выберите {Value2} из {Value1} случайных карт и добавьте выбранные карты в руку. Они получают свойство |Оставляется|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA csata elején válassz {Value2} lapot {Value1} véletlen kártya közül, és vedd őket a kezedbe. A választott lapok megkapják a |Visszatart| tulajdonságot.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku walki wybierz {Value2} spośród {Value1} losowych kart i weź je na rękę. Wybrane karty otrzymują |Przetrzymaj|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi bắt đầu trận đấu, chọn {Value2} trong số {Value1} lá ngẫu nhiên và đưa vào tay. Các lá được chọn nhận |Bảo Lưu|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MusicBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Music Box",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "音樂盒",
+        "ja": "オルゴール",
+        "ko": "오르골",
+        "es": "Caja de música",
+        "fr": "Boîte à musique",
+        "de": "Spieluhr",
+        "uk": "Музична скринька",
+        "ru": "Музыкальная шкатулка",
+        "hu": "Zenélő doboz",
+        "pl": "Pozytywka",
+        "vi": "Hộp Nhạc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MusicBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nCreate {Value2} Ethereal copy of the first {InitialCounter} |Attack| {PlayerName} plays each turn.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每回合{PlayerName}最先打出的{InitialCounter}張|攻擊牌|，各複製{Value2}張虛無的複製品。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n毎ターン、{PlayerName}が最初に使用する{InitialCounter}枚の|攻撃|カードそれぞれの虚無のコピーを{Value2}枚作る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n매 턴 {PlayerName}이 처음 사용하는 |공격| 카드 {InitialCounter}장 각각에 대해 휘발성 복사본을 {Value2}장 만듭니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCrea {Value2:plural one='% copia etérea' other='% copias etéreas'} de cada una de las primeras {InitialCounter} cartas de |Ataque| que juegue {PlayerName} en cada turno.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nCréez {Value2:plural one='% copie éthérée' other='% copies éthérées'} de chacune des {InitialCounter} premières cartes d’|Attaque| jouées par {PlayerName} à chaque tour.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErstelle von den ersten {InitialCounter} |Angriffs|karten, die {PlayerName} in jedem Zug ausspielt, je {Value2} ätherische Kopien.",
+        "uk": "Додає {BaseMana} до загальної мани.\nСтвори по {Value2:plural one='% ефемерній копії' few='% ефемерні копії' other='% ефемерних копій'} кожної з перших {InitialCounter} карт типу |Атака|, які {PlayerName} грає за хід.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nСоздаёт по {Value2:plural one='% эфирной копии' few='% эфирные копии' other='% эфирных копий'} каждой из первых {InitialCounter} карт |Атаки|, сыгранных персонажем {PlayerName} за ход.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMinden fordulóban {Value2} éteri másolatot készít az első {InitialCounter} |Támadás| kártya mindegyikéről, amelyet {PlayerName} kijátszik.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nStwórz po {Value2:plural one='% eterycznej kopii' few='% eteryczne kopie' other='% eterycznych kopii'} każdej z pierwszych {InitialCounter} kart typu |Atak|, które {PlayerName} zagra w każdej turze.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nTạo {Value2} Bản Sao Hư Vô của mỗi lá trong số {InitialCounter} lá |Tấn Công| đầu tiên mà {PlayerName} chơi mỗi lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "LordsParasol",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Lord's Parasol",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "領主陽傘",
+        "ja": "領主の日傘",
+        "ko": "영주의 양산",
+        "es": "Sombrilla del señor",
+        "fr": "Ombrelle du seigneur",
+        "de": "Sonnenschirm des Fürsten",
+        "uk": "Парасоля володаря",
+        "ru": "Зонтик владыки",
+        "hu": "Az úr napernyője",
+        "pl": "Parasol możnowładcy",
+        "vi": "Dù Che Nắng Của Lãnh Chúa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "LordsParasol",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen {PlayerName} encounters Takane, immediately obtain EVERYTHING she sells.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}遇見高嶺時，立即取得她販售的所有物品。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}がたかねに出会うと、売り物をすべて即座に入手する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}이 타카네를 만나면, 타카네가 판매하는 모든 물품을 즉시 획득합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando {PlayerName} se encuentra con Takane, consigue de inmediato TODO lo que vende.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nLorsque {PlayerName} rencontre Takane, obtenez aussitôt TOUT ce qu’elle vend.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn {PlayerName} Takane antrifft, erhältst du sofort ALLES, was sie verkauft.",
+        "uk": "Додає {BaseMana} до загальної мани.\nКоли {PlayerName} зустрічає Такане, одразу отримує ВСЕ, що вона продає.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКогда {PlayerName} встречает Таканэ, сразу получает ВСЁ, что она продаёт.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nAmikor {PlayerName} találkozik Takanéval, azonnal megkap MINDENT, amit Takane árul.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nGdy {PlayerName} spotka Takane, natychmiast otrzymuje WSZYSTKO, co ona sprzedaje.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi {PlayerName} gặp Takane, lập tức nhận TẤT CẢ những gì cô ấy bán."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "JeweledMask",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Jeweled Mask",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "寶石面具",
+        "ja": "宝石の仮面",
+        "ko": "보석 가면",
+        "es": "Máscara enjoyada",
+        "fr": "Masque orné de joyaux",
+        "de": "Juwelenmaske",
+        "uk": "Інкрустована маска",
+        "ru": "Маска с самоцветами",
+        "hu": "Ékköves álarc",
+        "pl": "Maska wysadzana klejnotami",
+        "vi": "Mặt Nạ Đính Đá Quý"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "JeweledMask",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of combat, put {Value1} random Ability from the draw pile into the hand. It's free to play this combat.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n戰鬥開始時，將{Value1}張隨機能力牌從抽牌堆放入手牌。這些牌在本場戰鬥中可以免費打出。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n戦闘開始時、山札からランダムな能力カードを{Value1}枚手札に加える。この戦闘中、そのカードはコストなしでプレイできる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n전투 시작 시 뽑을 카드 더미에서 무작위 능력 카드 {Value1}장을 손으로 가져옵니다. 이번 전투에서 해당 카드를 비용 없이 사용할 수 있습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del combate, pon en la mano {Value1:plural one='% carta' other='% cartas'} de Habilidad al azar de la pila de robo. Podrás jugar esas cartas gratis durante este combate.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du combat, prenez {Value1:plural one='% carte' other='% cartes'} de Pouvoir au hasard dans la pioche et mettez-les dans votre main. Vous pouvez les jouer gratuitement pendant ce combat.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nNimm zu Kampfbeginn {Value1:plural one='% zufällige Talentkarte' other='% zufällige Talentkarten'} vom Ziehstapel auf die Hand. Diese Karten kannst du in diesem Kampf kostenlos ausspielen.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку битви візьми в руку {Value1:plural one='% випадкову карту' few='% випадкові карти' other='% випадкових карт'} типу Талант зі стосу добору. У цій битві їх можна грати безкоштовно.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале боя возьмите в руку {Value1:plural one='% случайную карту' few='% случайные карты' other='% случайных карт'} категории «Навык» из стопки добора. В этом бою их можно играть бесплатно.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA csata elején vegyél a kezedbe {Value1} véletlen Képesség kártyát a húzó halomból. Ezek a lapok ebben a csatában ingyen játszhatók ki.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku walki weź na rękę {Value1:plural one='% losową kartę' few='% losowe karty' other='% losowych kart'} typu Zdolność ze stosu doboru. W tej walce zagrywasz je za darmo.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi bắt đầu trận đấu, đưa {Value1} lá Năng Lực ngẫu nhiên từ Chồng Bài Bốc lên tay. Có thể chơi các lá này miễn phí trong trận đấu này."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Sai",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sai",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "釵",
+        "ja": "サイ",
+        "ko": "사이",
+        "es": "Sai",
+        "fr": "Saï",
+        "de": "Sai",
+        "uk": "Сай",
+        "ru": "Сай",
+        "hu": "Sai",
+        "pl": "Sai",
+        "vi": "Đinh Ba Sai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Sai",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, gain {Value1} block.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的回合開始時，獲得{Value1}點格擋。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン開始時に、{Value1}ブロックを得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 턴 시작 시, 방어를 {Value1} 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del turno de {PlayerName}, gana {Value1} de bloqueo.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du tour de {PlayerName}, gagnez {Value1} bouclier{Value1:plural one='' other='s'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte zu Beginn des Zuges von {PlayerName} {Value1} Block.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку ходу {PlayerName} отримуєш {Value1} блоку.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале хода {PlayerName} получаете {Value1} защиты.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{PlayerName} fordulója elején {Value1} blokkolást kap.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku tury postaci {PlayerName} zyskaj {Value1} bloku.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào đầu lượt của {PlayerName}, nhận {Value1} Khiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SpikedGauntlets",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spiked Gauntlets",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "帶刺手甲",
+        "ja": "棘付き手甲",
+        "ko": "가시 건틀릿",
+        "es": "Guanteletes con púas",
+        "fr": "Gantelets à pointes",
+        "de": "Stachelhandschuhe",
+        "uk": "Шиповані рукавиці",
+        "ru": "Шипастые рукавицы",
+        "hu": "Tüskés vértkesztyű",
+        "pl": "Kolczaste rękawice",
+        "vi": "Găng Tay Gai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SpikedGauntlets",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAbility costs {Mana} more.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n能力牌的耗能增加{Mana}。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n能力カードのコストが{Mana}増加する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n능력 카드의 비용이 {Mana} 증가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nLas cartas de Habilidad cuestan {Mana} más.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nLes cartes de Pouvoir coûtent {Mana} de plus.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nTalentkarten kosten {Mana} mehr.",
+        "uk": "Додає {BaseMana} до загальної мани.\nКарти типу Талант коштують на {Mana} більше.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКарты категории «Навык» стоят на {Mana} больше.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA Képesség kártyák {Mana} manával többe kerülnek.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nKarty typu Zdolność kosztują o {Mana} więcej.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nLá Năng Lực tốn thêm {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Claws",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Claws",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "利爪",
+        "ja": "鉤爪",
+        "ko": "발톱",
+        "es": "Garras",
+        "fr": "Griffes",
+        "de": "Klauen",
+        "uk": "Кігті",
+        "ru": "Когти",
+        "hu": "Karmok",
+        "pl": "Pazury",
+        "vi": "Móng Vuốt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Claws",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose up to {Value1} cards in the library. Replace them with that many |Maul|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將至多{Value1}張牌變化為|撕咬|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、デッキから最大{Value1}枚のカードを選び、同じ枚数の|噛み裂き|に置き換える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 덱에서 최대 {Value1}장의 카드를 선택해 같은 수의 |물어뜯기|로 바꿉니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, elige hasta {Value1} cartas de la biblioteca y sustitúyelas por el mismo número de copias de |Dentellada|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, choisissez jusqu’à {Value1} cartes dans la bibliothèque. Remplacez-les par autant de cartes |Morsure|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWähle beim Erhalt bis zu {Value1} Karten in der Bibliothek. Ersetze sie durch ebenso viele Exemplare von |Zerfleischen|.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні вибери до {Value1} карт у бібліотеці. Заміни їх такою самою кількістю карт |Роздирання|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении выберите до {Value1} карт в колоде. Замените их таким же числом карт |Растерзание|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor válassz legfeljebb {Value1} kártyát a könyvtárból, és cseréld őket ugyanannyi |Marcangolás| lapra.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu wybierz do {Value1} kart w bibliotece. Zastąp je taką samą liczbą kart |Rozszarpanie|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, chọn tối đa {Value1} lá trong thư viện rồi thay chúng bằng từng ấy lá |Xé Xác|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MeatCleaver",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Meat Cleaver",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "切肉刀",
+        "ja": "肉切り包丁",
+        "ko": "고기 식칼",
+        "es": "Cuchilla de carnicero",
+        "fr": "Couperet",
+        "de": "Hackbeil",
+        "uk": "Сікач для м’яса",
+        "ru": "Мясницкий тесак",
+        "hu": "Húsvágó bárd",
+        "pl": "Tasak do mięsa",
+        "vi": "Dao Chặt Thịt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MeatCleaver",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nUnlocks the ability to Purify at Gaps to remove {Value1} cards from the library and {PlayerName} gains {Value1} maximum life.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n在隙間小屋解鎖淨身，可以從牌庫移除{Value1}張牌，使{PlayerName}的最大生命值提高{Value1}點。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nスキマで「お祓い」が可能になる。デッキからカードを{Value1}枚削除し、{PlayerName}の最大ライフが{Value1}増加する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n스키마에서 정화할 수 있게 됩니다. 덱에서 카드를 {Value1}장 제거하고 {PlayerName}의 최대 체력이 {Value1} 증가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nDesbloquea la opción Purificar en las Brechas para eliminar {Value1:plural one='% carta' other='% cartas'} de la biblioteca. {PlayerName} gana {Value1} de vida máxima.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nDébloque l’option « Purifier » dans les Inter-dimensions. Retirez {Value1:plural one='% carte' other='% cartes'} de la bibliothèque et {PlayerName} gagne {Value1} point{Value1:plural one='' other='s'} de vie maximum.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nSchaltet Läutern an Spalten frei. Entferne {Value1:plural one='% Karte' other='% Karten'} aus der Bibliothek und erhöhe das maximale Leben von {PlayerName} um {Value1}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nВідкриває Очищення в Лакунах. Вилучи {Value1:plural one='% карту' few='% карти' other='% карт'} з бібліотеки, і {PlayerName} отримує {Value1} максимального здоров’я.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nОткрывает действие «Очиститься» в Разрывах. Удалите {Value1:plural one='% карту' few='% карты' other='% карт'} из колоды, и {PlayerName} получит {Value1} максимального здоровья.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA Réseknél elérhetővé teszi a „Tisztít” lehetőséget. Távolíts el {Value1} kártyát a könyvtárból, és {PlayerName} kap {Value1} maximális életerőt.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nOdblokowuje opcję „Oczyść” w Wyrwach. Usuń {Value1:plural one='% kartę' few='% karty' other='% kart'} z biblioteki, a {PlayerName} zyskuje {Value1} maksymalnego życia.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMở khóa Thanh Tẩy tại Phòng khe nứt để xóa {Value1} lá khỏi thư viện. {PlayerName} tăng {Value1} HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "MeatCleaver",
+        "CookDesc"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose {Value1} cards to cook...",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "選擇{Value1}張牌來烹飪……",
+        "ja": "調理するカードを{Value1}枚選ぶ…",
+        "ko": "요리할 카드를 {Value1}장 선택하세요…",
+        "es": "Elige {Value1:plural one='% carta' other='% cartas'} para cocinar…",
+        "fr": "Choisissez {Value1:plural one='% carte' other='% cartes'} à cuisiner…",
+        "de": "Wähle {Value1:plural one='% Karte' other='% Karten'} zum Kochen aus …",
+        "uk": "Вибери {Value1:plural one='% карту' few='% карти' other='% карт'} для приготування…",
+        "ru": "Выберите {Value1:plural one='% карту' few='% карты' other='% карт'} для готовки…",
+        "hu": "Válassz ki {Value1} kártyát a főzéshez…",
+        "pl": "Wybierz {Value1:plural one='% kartę' few='% karty' other='% kart'} do przyrządzenia…",
+        "vi": "Chọn {Value1} lá bài để nấu…"
+      },
+      "reader": "cook-prompt"
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Crossbow",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Crossbow",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "十字弓",
+        "ja": "クロスボウ",
+        "ko": "석궁",
+        "es": "Ballesta",
+        "fr": "Arbalète",
+        "de": "Armbrust",
+        "uk": "Арбалет",
+        "ru": "Арбалет",
+        "hu": "Számszeríj",
+        "pl": "Kusza",
+        "vi": "Nỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Crossbow",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, add {Value1} random Attack to the hand. It |temporarily costs| {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的回合開始時，將{Value1}張隨機|攻擊牌|加入手牌。這張牌暫塑為{Mana}。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン開始時に、ランダムな攻撃カードを{Value1}枚手札に加える。|一時的にコスト|が{Mana}になる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 턴 시작 시 무작위 공격 카드 {Value1}장을 손에 추가합니다. 이 카드의 비용이 |일시적으로| {Mana}가 됩니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del turno de {PlayerName}, añade {Value1:plural one='% carta' other='% cartas'} de Ataque al azar a la mano. |Cuesta temporalmente| {Mana}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du tour de {PlayerName}, ajoutez {Value1:plural one='% carte' other='% cartes'} d’Attaque aléatoire à votre main. Elle |coûte temporairement| {Mana}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge zu Beginn des Zuges von {PlayerName} der Hand {Value1:plural one='% zufällige Angriffskarte' other='% zufällige Angriffskarten'} hinzu. Sie |kostet temporär| {Mana}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку ходу {PlayerName} додай до руки {Value1:plural one='% випадкову карту' few='% випадкові карти' other='% випадкових карт'} типу Атака. Вона |тимчасово коштуватиме| {Mana}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале хода {PlayerName} добавьте в руку {Value1:plural one='% случайную карту' few='% случайные карты' other='% случайных карт'} категории «Атака». Их стоимость |временно становится| {Mana}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{PlayerName} fordulója elején tegyél a kezedbe {Value1} véletlen Támadás kártyát. |Ideiglenesen| {Mana} manába kerül.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku tury postaci {PlayerName} dodaj do ręki {Value1:plural one='% losową kartę' few='% losowe karty' other='% losowych kart'} typu Atak. |Tymczasowo kosztują| {Mana}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào đầu lượt của {PlayerName}, thêm {Value1} lá Tấn Công ngẫu nhiên vào tay. Nó |tạm thời tốn| {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "TanxsWhistle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tanx's Whistle",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "坦克斯的哨子",
+        "ja": "タンクスの笛",
+        "ko": "탱크스의 호루라기",
+        "es": "Silbato de Tanx",
+        "fr": "Sifflet de Tanx",
+        "de": "Tanx’ Pfeife",
+        "uk": "Свисток Танкса",
+        "ru": "Свисток Танхса",
+        "hu": "Tanx sípja",
+        "pl": "Gwizdek Tanxa",
+        "vi": "Còi Của Tanx"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "TanxsWhistle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, add {Value1} |Whisper| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將{Value1}張|吹哨|加入牌庫。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、|口笛|を{Value1}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 |휘파람|을 {Value1}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, añade {Value1:plural one='% carta' other='% cartas'} de |Silbido| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, ajoutez {Value1:plural one='% carte' other='% cartes'} |Sifflement| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge deiner Bibliothek beim Erhalt {Value1:plural one='% Exemplar' other='% Exemplare'} von |Pfiff| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні додай {Value1:plural one='% карту' few='% карти' other='% карт'} |Свист| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении добавьте {Value1:plural one='% карту' few='% карты' other='% карт'} |Свист| в колоду.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} |Fütty| kártyát ad a könyvtárhoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu dodaj {Value1:plural one='% kartę' few='% karty' other='% kart'} |Gwizd| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, thêm {Value1} lá |Huýt Sáo| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "IronClub",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Iron Club",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "鐵棒",
+        "ja": "鉄の棍棒",
+        "ko": "쇠몽둥이",
+        "es": "Garrote de hierro",
+        "fr": "Gourdin de fer",
+        "de": "Eisenkeule",
+        "uk": "Залізний кийок",
+        "ru": "Железная дубинка",
+        "hu": "Vasbuzogány",
+        "pl": "Żelazna maczuga",
+        "vi": "Chùy Sắt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "IronClub",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {Value1} cards are played, draw {Value2} cards.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每打出{Value1}張牌，就抽{Value2}張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nカードを{Value1}枚プレイするたびに、カードを{Value2}枚引く。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n카드를 {Value1}장 사용할 때마다 카드를 {Value2}장 뽑습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCada vez que se jueguen {Value1:plural one='% carta' other='% cartas'}, roba {Value2:plural one='% carta' other='% cartas'}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nToutes les {Value1:plural one='% carte jouée' other='% cartes jouées'}, piochez {Value2:plural one='% carte' other='% cartes'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nZiehe nach jeweils {Value1:plural one='% ausgespielten Karte' other='% ausgespielten Karten'} {Value2:plural one='% Karte' other='% Karten'}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПісля кожних {Value1:plural one='% зіграної карти' few='% зіграних карт' other='% зіграних карт'} добираєш {Value2:plural one='% карту' few='% карти' other='% карт'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПосле каждых {Value1:plural one='% сыгранной карты' few='% сыгранных карт' other='% сыгранных карт'} возьмите {Value2:plural one='% карту' few='% карты' other='% карт'}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMinden {Value1} kijátszott kártya után húzz {Value2} kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo zagraniu kolejnych {Value1:plural one='% karty' few='% kart' other='% kart'} dobierz {Value2:plural one='% kartę' few='% karty' other='% kart'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nCứ mỗi {Value1} lá được chơi, bốc {Value2} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ThrowingAxe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Throwing Axe",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "投斧",
+        "ja": "投げ斧",
+        "ko": "투척 도끼",
+        "es": "Hacha arrojadiza",
+        "fr": "Hache de lancer",
+        "de": "Wurfaxt",
+        "uk": "Метальна сокира",
+        "ru": "Метательный топор",
+        "hu": "Dobóbalta",
+        "pl": "Topór do rzucania",
+        "vi": "Rìu Ném"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ThrowingAxe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nThe first {InitialCounter} card {PlayerName} plays each combat is played twice.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每場戰鬥中，{PlayerName}最先打出的{InitialCounter}張牌各會打出兩次。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n各戦闘で{PlayerName}が最初にプレイする{InitialCounter}枚のカードは、それぞれ2回プレイされる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n전투마다 {PlayerName}이 처음 사용하는 카드 {InitialCounter}장은 각각 두 번 사용됩니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCada una de las primeras {InitialCounter} cartas que {PlayerName} juega en cada combate se juega dos veces.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nChacune des {InitialCounter} premières cartes jouées par {PlayerName} à chaque combat est jouée deux fois.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nDie ersten {InitialCounter} Karten, die {PlayerName} in jedem Kampf ausspielt, werden jeweils zweimal ausgespielt.",
+        "uk": "Додає {BaseMana} до загальної мани.\nКожна з перших {InitialCounter} карт, які {PlayerName} грає в кожній битві, грається двічі.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКаждая из первых {InitialCounter} карт, сыгранных персонажем {PlayerName} в каждом бою, разыгрывается дважды.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA {PlayerName} által minden csatában elsőként kijátszott {InitialCounter} lap egyenként kétszer játszódik ki.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nKażda z pierwszych {InitialCounter} kart zagranych przez {PlayerName} w każdej walce zostaje zagrana dwukrotnie.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMỗi lá trong số {InitialCounter} lá đầu tiên mà {PlayerName} chơi trong mỗi trận sẽ được chơi hai lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WarHammer",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "War Hammer",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "戰錘",
+        "ja": "戦鎚",
+        "ko": "전투 망치",
+        "es": "Martillo de guerra",
+        "fr": "Marteau de guerre",
+        "de": "Kriegshammer",
+        "uk": "Бойовий молот",
+        "ru": "Боевой молот",
+        "hu": "Harci kalapács",
+        "pl": "Młot bojowy",
+        "vi": "Búa Chiến"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WarHammer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhenever {PlayerName} beats an Elite, |Upgrade| {Value1} random cards in the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n每當{PlayerName}擊敗一名精英敵人時，隨機|升級|{Value1}張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}がエリートを倒すたびに、デッキのランダムなカードを{Value1}枚|アップグレード|する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}이 정예 적을 쓰러뜨릴 때마다 덱의 무작위 카드 {Value1}장을 |강화|합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCada vez que {PlayerName} derrota a un élite, |mejora| {Value1:plural one='% carta aleatoria' other='% cartas aleatorias'} de la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nChaque fois que {PlayerName} bat un ennemi d’élite, |améliorez| {Value1:plural one='% carte aléatoire' other='% cartes aléatoires'} de la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn {PlayerName} einen Elitegegner besiegt, |verbessere| {Value1:plural one='% zufällige Karte' other='% zufällige Karten'} in der Bibliothek.",
+        "uk": "Додає {BaseMana} до загальної мани.\nЩоразу як {PlayerName} перемагає елітного ворога, |покращуй| {Value1:plural one='% випадкову карту' few='% випадкові карти' other='% випадкових карт'} у бібліотеці.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКогда {PlayerName} побеждает элитного врага, |улучшите| {Value1:plural one='% случайную карту' few='% случайные карты' other='% случайных карт'} в колоде.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nAmikor {PlayerName} legyőz egy elit ellenfelet, |fejlessz| {Value1} véletlen kártyát a könyvtárban.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZa każdym razem, gdy {PlayerName} pokona elitarnego wroga, |ulepsz| {Value1:plural one='% losową kartę' few='% losowe karty' other='% losowych kart'} w bibliotece.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMỗi khi {PlayerName} đánh bại một kẻ địch Tinh Anh, |Nâng Cấp| {Value1} lá ngẫu nhiên trong thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ElectricSrymp",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Electric Srymp",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "放電異蝦",
+        "ja": "電撃エビ",
+        "ko": "전기 새우",
+        "es": "Camarón eléctrico",
+        "fr": "Crevette électrique",
+        "de": "Elektrogarnele",
+        "uk": "Електрична креветка",
+        "ru": "Электрокреветка",
+        "hu": "Elektromos garnéla",
+        "pl": "Elektryczna krewetka",
+        "vi": "Tôm Điện"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ElectricSrymp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose a card in the library.\nAt the start of combat, play it automatically.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，從牌庫中選擇一張防禦或技能牌。\n戰鬥開始時，自動打出這張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、デッキからカードを1枚選ぶ。\n戦闘開始時、そのカードを自動でプレイする。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 덱에서 카드를 한 장 선택합니다.\n전투 시작 시 해당 카드를 자동으로 사용합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, elige una carta de la biblioteca.\nAl comienzo del combate, juégala automáticamente.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, choisissez une carte dans la bibliothèque.\nAu début du combat, elle est jouée automatiquement.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWähle beim Erhalt eine Karte aus der Bibliothek.\nZu Kampfbeginn wird sie automatisch ausgespielt.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні вибери карту в бібліотеці.\nНа початку битви вона грається автоматично.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении выберите карту в колоде.\nВ начале боя она разыгрывается автоматически.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor válassz egy kártyát a könyvtárból.\nA csata elején automatikusan kijátssza.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu wybierz kartę w bibliotece.\nNa początku walki zostaje zagrana automatycznie.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, chọn một lá trong thư viện.\nKhi bắt đầu trận đấu, tự động chơi lá đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ElectricSrymp",
+        "ExtraDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, choose a card in the library.\nAt the start of combat, play it automatically.\nNow : |{HoldedCard}|",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，從牌庫中選擇一張防禦或技能牌。\n戰鬥開始時，自動打出這張牌。\n目前選擇：|{HoldedCard}|",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、デッキからカードを1枚選ぶ。\n戦闘開始時、そのカードを自動でプレイする。\n現在のカード：|{HoldedCard}|",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 덱에서 카드를 한 장 선택합니다.\n전투 시작 시 해당 카드를 자동으로 사용합니다.\n현재 선택한 카드: |{HoldedCard}|",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, elige una carta de la biblioteca.\nAl comienzo del combate, juégala automáticamente.\nCarta elegida: |{HoldedCard}|",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, choisissez une carte dans la bibliothèque.\nAu début du combat, elle est jouée automatiquement.\nCarte choisie : |{HoldedCard}|",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWähle beim Erhalt eine Karte aus der Bibliothek.\nZu Kampfbeginn wird sie automatisch ausgespielt.\nGewählte Karte: |{HoldedCard}|",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні вибери карту в бібліотеці.\nНа початку битви вона грається автоматично.\nВибрана карта: |{HoldedCard}|",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении выберите карту в колоде.\nВ начале боя она разыгрывается автоматически.\nВыбранная карта: |{HoldedCard}|",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor válassz egy kártyát a könyvtárból.\nA csata elején automatikusan kijátssza.\nKiválasztott kártya: |{HoldedCard}|",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu wybierz kartę w bibliotece.\nNa początku walki zostaje zagrana automatycznie.\nWybrana karta: |{HoldedCard}|",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, chọn một lá trong thư viện.\nKhi bắt đầu trận đấu, tự động chơi lá đó.\nLá đã chọn: |{HoldedCard}|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "GlassEye",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Glass Eye",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "玻璃眼珠",
+        "ja": "ガラスの義眼",
+        "ko": "유리 눈알",
+        "es": "Ojo de cristal",
+        "fr": "Œil de verre",
+        "de": "Glasauge",
+        "uk": "Скляне око",
+        "ru": "Стеклянный глаз",
+        "hu": "Üvegszem",
+        "pl": "Szklane oko",
+        "vi": "Mắt Thủy Tinh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "GlassEye",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, gain {Value1} Common, {Value2} Uncommon, and {Value3} Rare card rewards.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，獲得{Value1}組普通，{Value2}組罕見，和{Value3}組稀有卡牌獎勵。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、コモンのカード報酬を{Value1}回、アンコモンを{Value2}回、レアを{Value3}回得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 일반 카드 보상 {Value1}개, 고급 카드 보상 {Value2}개, 희귀 카드 보상 {Value3}개를 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, recibe recompensas de cartas: {Value1} de comunes, {Value2} de poco comunes y {Value3} de raras.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, obtenez des récompenses de cartes : {Value1} de cartes communes, {Value2} de cartes inhabituelles et {Value3} de cartes rares.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte beim Fund Kartenbelohnungen: {Value1} mit gewöhnlichen, {Value2} mit ungewöhnlichen und {Value3} mit seltenen Karten.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні дає винагороди з картами: {Value1} зі звичайними, {Value2} з незвичайними та {Value3} з рідкісними.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении даёт награды с картами: обычными — {Value1}, необычными — {Value2}, редкими — {Value3}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} közönséges, {Value2} különleges és {Value3} ritka kártyajutalmat ad.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu zyskaj nagrody karciane: z pospolitymi kartami — {Value1}, z niepospolitymi — {Value2}, z rzadkimi — {Value3}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, nhận {Value1} phần thưởng bài Thường, {Value2} phần thưởng bài Ít Gặp và {Value3} phần thưởng bài Hiếm."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SandCastle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sand Castle",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "沙堡",
+        "ja": "砂の城",
+        "ko": "모래성",
+        "es": "Castillo de arena",
+        "fr": "Château de sable",
+        "de": "Sandburg",
+        "uk": "Піщаний замок",
+        "ru": "Песочный замок",
+        "hu": "Homokvár",
+        "pl": "Zamek z piasku",
+        "vi": "Lâu Đài Cát"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SandCastle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, |Upgrade| {Value1} random cards.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，隨機|升級|{Value1}張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、ランダムなカードを{Value1}枚|アップグレード|する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 무작위 카드 {Value1}장을 |강화|합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, |mejora| {Value1:plural one='% carta aleatoria' other='% cartas aleatorias'}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, |améliorez| {Value1:plural one='% carte aléatoire' other='% cartes aléatoires'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\n|Verbessere| beim Erhalt {Value1:plural one='% zufällige Karte' other='% zufällige Karten'}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні |покращуй| {Value1:plural one='% випадкову карту' few='% випадкові карти' other='% випадкових карт'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении |улучшите| {Value1:plural one='% случайную карту' few='% случайные карты' other='% случайных карт'}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor |fejlessz| {Value1} véletlen kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu |ulepsz| {Value1:plural one='% losową kartę' few='% losowe karty' other='% losowych kart'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, |Nâng Cấp| {Value1} lá ngẫu nhiên."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SeaGlass",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sea Glass",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "海玻璃",
+        "ja": "シーグラス",
+        "ko": "바다 유리",
+        "es": "Vidrio marino",
+        "fr": "Verre de mer",
+        "de": "Meerglas",
+        "uk": "Морське скло",
+        "ru": "Морское стекло",
+        "hu": "Tengeri üveg",
+        "pl": "Szkło morskie",
+        "vi": "Thủy Tinh Biển"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SeaGlass",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nSee {Value1} cards from other characters. Choose any number of them to add to the Deck.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n查看{Value1}張來自其他角色的牌。從中選擇任意數量的卡牌加入牌庫。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n他のキャラクターのカードを{Value1}枚見る。その中から好きな枚数を選んでデッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n다른 캐릭터의 카드 {Value1}장을 확인합니다. 그중 원하는 만큼 선택해 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nMira {Value1:plural one='% carta' other='% cartas'} de otros personajes. Añade a la baraja cuantas quieras de entre ellas.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nRegardez {Value1:plural one='% carte' other='% cartes'} d’autres personnages. Ajoutez-en autant que vous le souhaitez à votre deck.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nSieh dir {Value1:plural one='% Karte' other='% Karten'} anderer Figuren an. Füge deinem Deck beliebig viele davon hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПереглянь {Value1:plural one='% карту' few='% карти' other='% карт'} інших персонажів. Вибери з них будь-яку кількість карт і додай їх до колоди.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПосмотрите {Value1:plural one='% карту' few='% карты' other='% карт'} других персонажей. Добавьте в колоду любое число этих карт.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nNézz meg {Value1} kártyát más karakterektől. Válassz közülük tetszőleges számú lapot, és add a paklihoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nObejrzyj {Value1:plural one='% kartę' few='% karty' other='% kart'} innych postaci. Wybierz dowolną ich liczbę i dodaj do talii.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nXem {Value1} lá của các nhân vật khác. Chọn tùy ý bao nhiêu lá trong số đó để thêm vào bộ bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "AlchemicalCoffer",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Alchemical Coffer",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "鍊金箱",
+        "ja": "錬金術の小箱",
+        "ko": "연금술 상자",
+        "es": "Cofre alquímico",
+        "fr": "Coffret alchimique",
+        "de": "Alchemistenschatulle",
+        "uk": "Алхімічна скриня",
+        "ru": "Алхимический ларец",
+        "hu": "Alkimista ládika",
+        "pl": "Alchemiczna szkatuła",
+        "vi": "Rương Giả Kim"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "AlchemicalCoffer",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nGain {Value1} |Tool| cards.\n{PlayerName}'s maximum amount of Spell Card charges is increased by {Value2}.\nGain {Value3} <sprite=\"Point\" name=\"Power\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲得{Value1}張|道具|牌。\n{PlayerName}的符卡最大充能次數增加{Value2}。\n獲得{Value3}點<sprite=\"Point\" name=\"Power\">。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n|道具|カードを{Value1}枚得る。\n{PlayerName}のスペルカードの最大チャージ数が{Value2}増える。\n<sprite=\"Point\" name=\"Power\">{Value3}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n|도구| 카드를 {Value1}장 얻습니다.\n{PlayerName}의 스펠 카드 최대 충전 횟수가 {Value2} 증가합니다.\n<sprite=\"Point\" name=\"Power\">를 {Value3} 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nConsigue {Value1:plural one='% carta' other='% cartas'} de |Herramienta|.\nLa cantidad máxima de cargas de la carta mágica de {PlayerName} aumenta en {Value2}.\nGana {Value3} <sprite=\"Point\" name=\"Power\">.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nObtenez {Value1:plural one='% carte' other='% cartes'} de type |Outil|.\nLe nombre maximal de charges de Carte de Sort de {PlayerName} augmente de {Value2}.\nGagnez {Value3} <sprite=\"Point\" name=\"Power\">.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte {Value1:plural one='% Karte' other='% Karten'} der Kategorie |Werkzeug|.\nDie maximale Anzahl der Zauberkarten-Ladungen von {PlayerName} steigt um {Value2}.\nErhalte {Value3} <sprite=\"Point\" name=\"Power\">.",
+        "uk": "Додає {BaseMana} до загальної мани.\nОтримуєш {Value1:plural one='% карту' few='% карти' other='% карт'} типу |Знаряддя|.\nМаксимальна кількість зарядів спел-карти персонажа {PlayerName} зростає на {Value2}.\nОтримуєш {Value3} <sprite=\"Point\" name=\"Power\">.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПолучите {Value1:plural one='% карту' few='% карты' other='% карт'} категории |Предмет|.\nМаксимальное число зарядов спелл-карты персонажа {PlayerName} увеличивается на {Value2}.\nПолучите {Value3} <sprite=\"Point\" name=\"Power\">.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{Value1} |Eszköz| kártyát ad.\n{PlayerName} maximális Varázskártya töltése {Value2} értékkel nő.\n{Value3} <sprite=\"Point\" name=\"Power\"> erőt ad.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZyskaj {Value1:plural one='% kartę' few='% karty' other='% kart'} typu |Narzędzie|.\nMaksymalna liczba ładunków karty zaklęcia postaci {PlayerName} wzrasta o {Value2}.\nZyskaj {Value3} <sprite=\"Point\" name=\"Power\">.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNhận {Value1} lá |Công Cụ|.\nSố cộng dồn sạc tối đa của Bài Phép mà {PlayerName} sở hữu được tăng thêm {Value2}.\nNhận {Value3} <sprite=\"Point\" name=\"Power\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "RadiantPearl",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Radiant Pearl",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "發光珍珠",
+        "ja": "輝く真珠",
+        "ko": "빛나는 진주",
+        "es": "Perla radiante",
+        "fr": "Perle rayonnante",
+        "de": "Strahlende Perle",
+        "uk": "Сяйлива перлина",
+        "ru": "Сияющая жемчужина",
+        "hu": "Ragyogó gyöngy",
+        "pl": "Lśniąca perła",
+        "vi": "Ngọc Trai Tỏa Sáng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "RadiantPearl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s first turn each combat, add {Value1} |Luminesce| to the hand.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的第一回合開始時，將{Value1}張|冷光|加入手中。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n各戦闘で{PlayerName}の最初のターン開始時に、|冷光|を{Value1}枚手札に加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n매 전투에서 {PlayerName}의 첫 턴 시작 시 |냉광|을 {Value1}장 손에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del primer turno de {PlayerName} en cada combate, añade {Value1:plural one='% carta' other='% cartas'} de |Luminiscencia| a la mano.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du premier tour de {PlayerName} à chaque combat, ajoutez {Value1:plural one='% carte' other='% cartes'} |Luminescence| à votre main.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge zu Beginn des ersten Zuges von {PlayerName} in jedem Kampf der Hand {Value1:plural one='% Exemplar' other='% Exemplare'} von |Lumineszenz| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку першого ходу {PlayerName} в кожній битві додай до руки {Value1:plural one='% карту' few='% карти' other='% карт'} |Люмінесценція|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале первого хода {PlayerName} в каждом бою добавьте в руку {Value1:plural one='% карту' few='% карты' other='% карт'} |Люминесценция|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMinden csatában {PlayerName} első fordulója elején tegyél a kezedbe {Value1} |Lumineszcencia| kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku pierwszej tury postaci {PlayerName} w każdej walce dodaj do ręki {Value1:plural one='% kartę' few='% karty' other='% kart'} |Luminescencja|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào đầu lượt đầu tiên của {PlayerName} trong mỗi trận đấu, thêm {Value1} lá |Phát Quang| vào tay."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "NutritiousSoup",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Nutritious Soup",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "營養湯",
+        "ja": "栄養スープ",
+        "ko": "영양 수프",
+        "es": "Sopa nutritiva",
+        "fr": "Soupe nutritive",
+        "de": "Nahrhafte Suppe",
+        "uk": "Поживний суп",
+        "ru": "Питательный суп",
+        "hu": "Tápláló leves",
+        "pl": "Pożywna zupa",
+        "vi": "Súp Dinh Dưỡng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "NutritiousSoup",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, all basic attack cards in the library costs {Mana}, deals {Value1} more damage, and gains |Unremovable|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，牌庫中所有基礎攻擊牌的費用變為{Mana}，造成的傷害提高{Value1}點，並獲得|無法移除|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、デッキのすべての基本攻撃カードのコストが{Mana}になり、ダメージが{Value1}増加し、|削除不可|になる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 덱의 모든 기본 공격 카드의 비용이 {Mana}가 되고, 피해가 {Value1} 증가하며 |제거 불가|를 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, todas las cartas de Ataque básicas de la biblioteca pasan a costar {Mana}, infligen {Value1} de daño adicional y ganan |Inamovible|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, toutes les cartes d’Attaque basiques de la bibliothèque coûtent {Mana}, infligent {Value1} dégât{Value1:plural one='' other='s'} de plus et gagnent |Inamovible|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nBeim Erhalt kosten alle Basis-Angriffskarten in der Bibliothek {Mana}, verursachen {Value1} zusätzlichen Schaden und erhalten |Gebunden|.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні всі базові карти типу Атака в бібліотеці коштують {Mana}, завдають на {Value1} більше шкоди й отримують властивість |Незнищенна|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении все стартовые карты категории «Атака» в колоде начинают стоить {Mana}, наносят на {Value1} больше урона и получают свойство |Неудаляемая|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor a könyvtár összes egyszerű Támadás kártyája {Mana} manába kerül, {Value1} sebzéssel többet okoz, és megkapja az |Eltávolíthatatlan| tulajdonságot.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu wszystkie podstawowe karty typu Atak w bibliotece kosztują {Mana}, zadają o {Value1} obrażeń więcej i zyskują cechę |Nieusuwalna|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, mọi lá Tấn Công Cơ Bản trong thư viện có phí {Mana}, gây thêm {Value1} sát thương và nhận |Bất Diệt|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "VeryHotCocoa",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Very Hot Cocoa",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "燙嘴可可",
+        "ja": "熱々のココア",
+        "ko": "아주 뜨거운 코코아",
+        "es": "Cacao muy caliente",
+        "fr": "Cacao brûlant",
+        "de": "Brühheißer Kakao",
+        "uk": "Дуже гаряче какао",
+        "ru": "Обжигающее какао",
+        "hu": "Tűzforró kakaó",
+        "pl": "Parzące kakao",
+        "vi": "Ca Cao Nóng Bỏng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "VeryHotCocoa",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s first turn each combat, gain {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的第一回合開始時，獲得{Mana}。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n各戦闘で{PlayerName}の最初のターン開始時に、{Mana}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n매 전투에서 {PlayerName}의 첫 턴 시작 시 {Mana}를 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del primer turno de {PlayerName} en cada combate, gana {Mana}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nLorsque {PlayerName} débute son premier tour à chaque combat, gagnez {Mana}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte zu Beginn des ersten Zuges von {PlayerName} {Mana}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку першого ходу кожної битви, {PlayerName} отримує {Mana}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nНа первом ходу битвы {PlayerName} получает {Mana}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMinden csatában, {PlayerName} első fordulója elején, kap {Mana} manát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku pierwszej tury postaci {PlayerName} w każdej walce zyskaj {Mana}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào lượt đầu tiên của {PlayerName} trong mỗi trận đấu, nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YummyCookie",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Yummy Cookie",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "美味餅乾",
+        "ja": "おいしいクッキー",
+        "ko": "맛있는 쿠키",
+        "es": "Galleta deliciosa",
+        "fr": "Biscuit délicieux",
+        "de": "Leckerer Keks",
+        "uk": "Смачне печиво",
+        "ru": "Вкусное печенье",
+        "hu": "Finom süti",
+        "pl": "Pyszne ciastko",
+        "vi": "Bánh Quy Ngon"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "YummyCookie",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, |Upgrade| {Value1} cards.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，|升級|{Value1}張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、カードを{Value1}枚|アップグレード|する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 카드를 {Value1}장 |강화|합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, |mejora| {Value1:plural one='% carta' other='% cartas'}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, |améliorez| {Value1:plural one='% carte' other='% cartes'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\n|Verbessere| beim Erhalt {Value1:plural one='% Karte' other='% Karten'}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні |покращуй| {Value1:plural one='% карту' few='% карти' other='% карт'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении |улучшите| {Value1:plural one='% карту' few='% карты' other='% карт'}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor |fejlessz| {Value1} kártyát.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu |ulepsz| {Value1:plural one='% kartę' few='% karty' other='% kart'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, |Nâng Cấp| {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BiiigHug",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Biiig Hug",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "大~抱抱",
+        "ja": "ぎゅーっとハグ",
+        "ko": "커다란 포옹",
+        "es": "Abrazo enooorme",
+        "fr": "Gros câââlin",
+        "de": "Riiiesenumarmung",
+        "uk": "Вели-и-икі обійми",
+        "ru": "Кре-е-епкие объятия",
+        "hu": "Naaagy ölelés",
+        "pl": "Wieeelkie przytulenie",
+        "vi": "Cái Ôm Thật Chặt"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BiiigHug",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, remove {Value1} cards from the library.\nDuring each shuffle, add {Value2} |Glare| to the draw pile.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，選擇牌庫中的{Value1}張牌移除。\n每次洗牌時，將{Value2}張|炫光|加入抽牌堆。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、デッキからカードを{Value1}枚削除する。\nシャッフルするたび、山札に|眩輝|を{Value2}枚加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 덱에서 카드를 {Value1}장 제거합니다.\n카드 더미를 섞을 때마다 뽑을 카드 더미에 |현광|을 {Value2}장 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, elimina {Value1:plural one='% carta' other='% cartas'} de la biblioteca.\nCada vez que se baraja, añade {Value2:plural one='% carta' other='% cartas'} de |Destello| a la pila de robo.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, retirez {Value1:plural one='% carte' other='% cartes'} de la bibliothèque.\nÀ chaque mélange, ajoutez {Value2:plural one='% carte' other='% cartes'} |Éblouissement| à la pioche.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nEntferne beim Erhalt {Value1:plural one='% Karte' other='% Karten'} aus der Bibliothek.\nFüge bei jedem Mischen dem Ziehstapel {Value2:plural one='% Exemplar' other='% Exemplare'} von |Grelles Licht| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nОтримавши, усуваєш {Value1:plural one='% карту' few='% карти' many='% карт'} з бібліотеки.\nПри кожному перемішуванні додай {Value2:plural one='% карту' few='% карти' other='% карт'} |Відблиск| до стосу добору.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении удалите {Value1:plural one='% карту' few='% карты' other='% карт'} из колоды.\nПри каждом перемешивании добавьте {Value2:plural one='% карту' few='% карты' other='% карт'} |Блик| в стопку добора.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor, {Value1} kártyát töröl a könyvtárból.\nMinden keveréskor {Value2} |Verőfény| lapot tesz a húzó halomba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu usuń {Value1:plural one='% kartę' few='% karty' other='% kart'} z biblioteki.\nPrzy każdym tasowaniu dodaj {Value2:plural one='% kartę' few='% karty' other='% kart'} |Blask| do stosu doboru.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, xóa {Value1} lá bài ra khỏi thư viện.\nMỗi lần xáo bài, thêm {Value2} lá |Chớp Lóa| vào Chồng Bài Bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Storybook",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Storybook",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "故事書",
+        "ja": "絵本",
+        "ko": "이야기책",
+        "es": "Libro de cuentos",
+        "fr": "Livre de contes",
+        "de": "Geschichtenbuch",
+        "uk": "Книжка казок",
+        "ru": "Книга сказок",
+        "hu": "Mesekönyv",
+        "pl": "Księga baśni",
+        "vi": "Sách Truyện"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "Storybook",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, add {Value1} |Brightest Flame| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將{Value1}張|至亮之焰|添加到牌庫中。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、|至光の炎|を{Value1}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 |가장 밝은 불꽃|을 {Value1}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, añade {Value1:plural one='% carta' other='% cartas'} de |Llama más brillante| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, ajoutez {Value1:plural one='% carte' other='% cartes'} |Flamme la plus vive| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge deiner Bibliothek beim Erhalt {Value1:plural one='% Exemplar' other='% Exemplare'} von |Hellste Flamme| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні додай {Value1:plural one='% карту' few='% карти' other='% карт'} |Найяскравіше полум’я| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении добавьте {Value1:plural one='% карту' few='% карты' other='% карт'} |Ярчайшее пламя| в колоду.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} |A legragyogóbb láng| kártyát ad a könyvtárhoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu dodaj {Value1:plural one='% kartę' few='% karty' other='% kart'} |Najjaśniejszy płomień| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, thêm {Value1} lá |Ngọn Lửa Rực Sáng Nhất| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ToastyMittens",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Toasty Mittens",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "烘培手套",
+        "ja": "ぬくぬくミトン",
+        "ko": "따끈한 벙어리장갑",
+        "es": "Manoplas calentitas",
+        "fr": "Moufles douillettes",
+        "de": "Kuschelige Fäustlinge",
+        "uk": "Теплі рукавиці",
+        "ru": "Тёплые варежки",
+        "hu": "Meleg egyujjas kesztyű",
+        "pl": "Ciepłe rękawiczki",
+        "vi": "Găng Tay Ấm Áp"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "ToastyMittens",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, |Exile| a card from the hand and gain {Value1} |Firepower|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的回合開始時，|放逐|手牌中的一張牌並獲得{Value1}點|火力|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン開始時に、手札を1枚|廃棄|し、{Value1}|火力|を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 턴 시작 시 손의 카드를 한 장 |소멸|시키고 |화력|을 {Value1} 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del turno de {PlayerName}, aplica |Exilio| a una carta de la mano y gana {Value1} de |Poder|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du tour de {PlayerName}, |exilez| une carte de votre main et gagnez {Value1} |Puissance{Value1:plural one='' other='s'}|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\n|Exiliere| zu Beginn des Zuges von {PlayerName} eine Handkarte und erhalte {Value1} |Feuerkraft|.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку ходу {PlayerName} |знищ| карту з руки й отримай {Value1} |Сили|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале хода {PlayerName} |изгоните| карту из руки и получите {Value1} |Огневой мощи|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{PlayerName} fordulója elején |száműzz| egy kártyát a kézből, majd kap {Value1} |Tűzerőt|.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku tury postaci {PlayerName} |wygnaj| kartę z ręki i zyskaj {Value1} |Mocy|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào đầu lượt của {PlayerName}, |Trục Xuất| một lá trên tay và nhận {Value1} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SealOfGold",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Seal of Gold",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "黃金印",
+        "ja": "黄金の印章",
+        "ko": "황금 인장",
+        "es": "Sello de oro",
+        "fr": "Sceau d’or",
+        "de": "Goldsiegel",
+        "uk": "Золота печатка",
+        "ru": "Золотая печать",
+        "hu": "Aranypecsét",
+        "pl": "Złota pieczęć",
+        "vi": "Ấn Vàng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SealOfGold",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s turn, spend {Value1}<sprite=\"Point\" name=\"Gold\"> to gain {Mana}.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的回合開始時，花費{Value1}<sprite=\"Point\" name=\"Gold\">來獲得{Mana}。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}のターン開始時に、{Value1}<sprite=\"Point\" name=\"Gold\">を支払って{Mana}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 턴 시작 시 {Value1}<sprite=\"Point\" name=\"Gold\">를 소모해 {Mana}를 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del turno de {PlayerName}, gasta {Value1}<sprite=\"Point\" name=\"Gold\"> para ganar {Mana}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du tour de {PlayerName}, dépensez {Value1}<sprite=\"Point\" name=\"Gold\"> pour gagner {Mana}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nGib zu Beginn des Zuges von {PlayerName} {Value1}<sprite=\"Point\" name=\"Gold\"> aus, um {Mana} zu erhalten.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку ходу {PlayerName} витрачаєш {Value1}<sprite=\"Point\" name=\"Gold\">, щоб отримати {Mana}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале хода {PlayerName} потратьте {Value1}<sprite=\"Point\" name=\"Gold\">, чтобы получить {Mana}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{PlayerName} fordulója elején elköltesz {Value1}<sprite=\"Point\" name=\"Gold\"> aranyat, hogy {Mana} manát kapj.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku tury postaci {PlayerName} wydaj {Value1}<sprite=\"Point\" name=\"Gold\">, aby zyskać {Mana}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào đầu lượt của {PlayerName}, tiêu {Value1}<sprite=\"Point\" name=\"Gold\"> để nhận {Mana}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BlessedAntler",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Blessed Antler",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "賜福鹿角",
+        "ja": "祝福の枝角",
+        "ko": "축복받은 사슴뿔",
+        "es": "Asta bendita",
+        "fr": "Bois de cerf béni",
+        "de": "Gesegnete Geweihstange",
+        "uk": "Благословенний оленячий ріг",
+        "ru": "Благословенный олений рог",
+        "hu": "Áldott agancs",
+        "pl": "Błogosławione poroże",
+        "vi": "Gạc Hươu Ban Phước"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BlessedAntler",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of combat, add {Value1} |Glamorous Starlight| to the draw pile.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n戰鬥開始時，將{Value1}張|璀璨星光|洗入抽牌堆。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n戦闘開始時、山札に|星の煌めき|を{Value1}枚加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n전투 시작 시 뽑을 카드 더미에 |찬란한 별빛|을 {Value1}장 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del combate, añade {Value1:plural one='% carta' other='% cartas'} de |Luz estelar glamorosa| a la pila de robo.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du combat, ajoutez {Value1:plural one='% carte' other='% cartes'} |Lumière des Étoiles Glamour| à la pioche.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge zu Kampfbeginn dem Ziehstapel {Value1:plural one='% Exemplar' other='% Exemplare'} von |Glamouröses Sternenlicht| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку битви додай {Value1:plural one='% карту' few='% карти' other='% карт'} |Сліпуче Зоряне Сяйво| до стосу добору.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале боя добавьте {Value1:plural one='% карту' few='% карты' other='% карт'} |Манящий звёздный свет| в стопку добора.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA csata elején {Value1} |Ragyogó Csillagfény| kártyát tesz a húzó halomba.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku walki dodaj {Value1:plural one='% kartę' few='% karty' other='% kart'} |Olśniewające Gwiazdy| do stosu doboru.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi bắt đầu trận đấu, thêm {Value1} lá |Ánh Sao Chói Lóa| vào Chồng Bài Bốc."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BrilliantScarf",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Brilliant Scarf",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "豔麗圍巾",
+        "ja": "華やかなスカーフ",
+        "ko": "화려한 목도리",
+        "es": "Bufanda brillante",
+        "fr": "Écharpe éclatante",
+        "de": "Prächtiger Schal",
+        "uk": "Яскравий шарф",
+        "ru": "Яркий шарф",
+        "hu": "Pompás sál",
+        "pl": "Olśniewający szalik",
+        "vi": "Khăn Choàng Rực Rỡ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "BrilliantScarf",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nThe {Value1}th card {PlayerName} plays each turn is free.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}每回合從手牌打出的第{Value1}張牌可以被免費打出。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が毎ターン{Value1}枚目にプレイするカードのコストが0になる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}이 매 턴 {Value1}번째로 사용하는 카드를 비용 없이 사용할 수 있습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nLa {Value1}.ª carta que juega {PlayerName} en cada turno es gratis.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nChaque tour, la {Value1}ᵉ carte jouée par {PlayerName} ne coûte rien.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nDie {Value1}. Karte, die {PlayerName} in jedem Zug ausspielt, ist kostenlos.",
+        "uk": "Додає {BaseMana} до загальної мани.\nКарта, яку {PlayerName} грає {Value1}-ю за хід, не має вартості.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\n{Value1}-я по счёту карта, которую {PlayerName} играет за ход, разыгрывается бесплатно.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA {Value1}. kártya, amelyet {PlayerName} minden fordulóban kijátszik, ingyenes.",
+        "pl": "Dodaje {BaseMana} do bazy many.\n{Value1}. karta zagrywana przez {PlayerName} w każdej turze jest darmowa.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMỗi lượt, lá bài thứ {Value1} mà {PlayerName} chơi không tốn phí."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DelicateFrond",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Delicate Frond",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "嬌嫩蕨草",
+        "ja": "か弱いシダの葉",
+        "ko": "여린 고사리 잎",
+        "es": "Fronda delicada",
+        "fr": "Fronde délicate",
+        "de": "Zarter Farnwedel",
+        "uk": "Ніжна вайя",
+        "ru": "Нежный лист папоротника",
+        "hu": "Zsenge páfránylevél",
+        "pl": "Delikatny liść paproci",
+        "vi": "Lá Dương Xỉ Mỏng Manh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DelicateFrond",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of combat, Fill {PlayerName}'s <sprite=\"Point\" name=\"Power\"> up.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "戰鬥開始時，將{PlayerName}的<sprite=\"Point\" name=\"Power\">充滿。",
+        "ja": "戦闘開始時に{PlayerName}の<sprite=\"Point\" name=\"Power\">を最大までチャージする。",
+        "ko": "전투 시작 시 {PlayerName}의 <sprite=\"Point\" name=\"Power\">를 가득 채웁니다.",
+        "es": "Al comienzo del combate, rellena al máximo el <sprite=\"Point\" name=\"Power\"> de {PlayerName}.",
+        "fr": "Au début du combat, remplissez au maximum la jauge de <sprite=\"Point\" name=\"Power\"> de {PlayerName}.",
+        "de": "Fülle zu Kampfbeginn die <sprite=\"Point\" name=\"Power\"> von {PlayerName} vollständig auf.",
+        "uk": "На початку битви повністю заповнює <sprite=\"Point\" name=\"Power\"> персонажа {PlayerName}.",
+        "ru": "В начале боя полностью заполняет <sprite=\"Point\" name=\"Power\"> персонажа {PlayerName}.",
+        "hu": "A csata elején teljesen feltölti {PlayerName} <sprite=\"Point\" name=\"Power\"> mérőjét.",
+        "pl": "Na początku walki uzupełnij <sprite=\"Point\" name=\"Power\"> postaci {PlayerName} do maksimum.",
+        "vi": "Khi bắt đầu trận đấu, nạp đầy <sprite=\"Point\" name=\"Power\"> của {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DiamondDiadem",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Diamond Diadem",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "鑽石頭冠",
+        "ja": "ダイヤの冠",
+        "ko": "다이아몬드 관",
+        "es": "Diadema de diamantes",
+        "fr": "Diadème de diamants",
+        "de": "Diamantdiadem",
+        "uk": "Діамантова діадема",
+        "ru": "Бриллиантовая диадема",
+        "hu": "Gyémántdiadém",
+        "pl": "Diamentowy diadem",
+        "vi": "Vương Miện Kim Cương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "DiamondDiadem",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nAt the start of {PlayerName}'s first turn each combat, gain {Value1} |Block| and {Value2} |Retain Block|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}的第一回合開始時，獲得{Value1}點|格擋|和{Value2}回合|保留格擋|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n各戦闘で{PlayerName}の最初のターン開始時に、{Value1}|ブロック|と{Value2}ターンの|ブロック保留|を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n매 전투에서 {PlayerName}의 첫 턴 시작 시 |방어|를 {Value1} 얻고 |방어 보존|을 {Value2}턴 동안 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nAl comienzo del primer turno de {PlayerName} en cada combate, gana {Value1} de |Bloqueo| y |Bloqueo conservado| durante {Value2:plural one='% turno' other='% turnos'}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nAu début du premier tour de {PlayerName} à chaque combat, gagnez {Value1} |Bouclier{Value1:plural one='' other='s'}| et |Conserver Bouclier| pendant {Value2:plural one='% tour' other='% tours'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte zu Beginn des ersten Zuges von {PlayerName} in jedem Kampf {Value1} |Block| und |Block Beibehalten| für {Value2:plural one='% Zug' other='% Züge'}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа початку першого ходу {PlayerName} в кожній битві отримуєш {Value1} |Блоку| й |Подовжений Блок| на {Value2:plural one='% хід' few='% ходи' other='% ходів'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВ начале первого хода {PlayerName} в каждом бою получаете {Value1} |Защиты| и |Оставляемую защиту| на {Value2:plural one='% ход' few='% хода' other='% ходов'}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMinden csatában {PlayerName} első fordulója elején {Value1} |Blokkolást| kap, és {Value2} fordulóra megkapja a |Maradandó Blokkolást|.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nNa początku pierwszej tury postaci {PlayerName} w każdej walce zyskaj {Value1} |Bloku| i |Przetrzymaj Blok| na {Value2:plural one='% turę' few='% tury' other='% tur'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nVào đầu lượt đầu tiên của {PlayerName} trong mỗi trận đấu, nhận {Value1} |Khiên| và |Bảo Lưu Khiên| trong {Value2} lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "JewelryBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Jewelry Box",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "珠寶盒",
+        "ja": "宝石箱",
+        "ko": "보석함",
+        "es": "Joyero",
+        "fr": "Boîte à bijoux",
+        "de": "Schmuckkasten",
+        "uk": "Скринька для прикрас",
+        "ru": "Шкатулка для украшений",
+        "hu": "Ékszerdoboz",
+        "pl": "Szkatułka na biżuterię",
+        "vi": "Hộp Trang Sức"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "JewelryBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, add {Value1} |Apotheosis| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將{Value1}張|神化|添加到牌庫中。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、|聖人化|を{Value1}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 |득도|을 {Value1}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, añade {Value1:plural one='% carta' other='% cartas'} de |Apoteosis| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, ajoutez {Value1:plural one='% carte' other='% cartes'} |Apothéose| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge deiner Bibliothek beim Erhalt {Value1:plural one='% Exemplar' other='% Exemplare'} von |Apotheose| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні додай {Value1:plural one='% карту' few='% карти' other='% карт'} |Апофеоз| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении добавьте {Value1:plural one='% карту' few='% карты' other='% карт'} |Апофеоз| в колоду.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} |Apoteózis| kártyát ad a könyvtárhoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu dodaj {Value1:plural one='% kartę' few='% karty' other='% kart'} |Apoteoza| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, thêm {Value1} lá |Đắc Đạo Thành Tiên| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SignetRing",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Signet Ring",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "圖章戒指",
+        "ja": "印章指輪",
+        "ko": "인장 반지",
+        "es": "Anillo de sello",
+        "fr": "Chevalière",
+        "de": "Siegelring",
+        "uk": "Перстень-печатка",
+        "ru": "Кольцо-печатка",
+        "hu": "Pecsétgyűrű",
+        "pl": "Sygnet",
+        "vi": "Nhẫn Ấn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "SignetRing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, gain {Value1} <sprite=\"Point\" name=\"Gold\">.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，獲得{Value1}點<sprite=\"Point\" name=\"Gold\">。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、{Value1}<sprite=\"Point\" name=\"Gold\">を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 <sprite=\"Point\" name=\"Gold\">를 {Value1} 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, gana {Value1} <sprite=\"Point\" name=\"Gold\">.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, gagnez {Value1} <sprite=\"Point\" name=\"Gold\">.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte {Value1} <sprite=\"Point\" name=\"Gold\">, nachdem dieses Ausstellungsstück gefunden wurde.",
+        "uk": "Додає {BaseMana} до загальної мани.\nОтримавши, дає {Value1} <sprite=\"Point\" name=\"Gold\">.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении даёт {Value1} <sprite=\"Point\" name=\"Gold\">.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor, {Value1} <sprite=\"Point\" name=\"Gold\"> aranyat ad.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu zyskaj {Value1} <sprite=\"Point\" name=\"Gold\">.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, nhận {Value1} <sprite=\"Point\" name=\"Gold\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "LoomingFruit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Looming Fruit",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "布質果實",
+        "ja": "迫り来る果実",
+        "ko": "다가오는 열매",
+        "es": "Fruto acechante",
+        "fr": "Fruit menaçant",
+        "de": "Drohende Frucht",
+        "uk": "Загрозливий плід",
+        "ru": "Грозный плод",
+        "hu": "Fenyegető gyümölcs",
+        "pl": "Złowieszczy owoc",
+        "vi": "Quả Đáng Ngại"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "LoomingFruit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, {PlayerName} gains {Value1} maximum life.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，{PlayerName}的最大生命值提高{Value1}點。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、{PlayerName}の最大ライフを{Value1}増加させる。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 {PlayerName}의 최대 체력이 {Value1} 증가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, {PlayerName} gana {Value1} de vida máxima.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquise, {PlayerName} gagne {Value1} point{Value1:plural one='' other='s'} de vie maximum.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nBeim Erhalt steigt das maximale Leben von {PlayerName} um {Value1}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nОтримавши, {PlayerName} отримує {Value1} до максимального здоров'я.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении этого экспоната {PlayerName} получает {Value1} максимального здоровья.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {PlayerName} kap {Value1} maximális életerőt.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu, {PlayerName} zyskuje {Value1} maksymalnego życia.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, {PlayerName} tăng {Value1} HP tối đa."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsFlesh",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Flesh",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾之肉",
+        "ja": "パエルの肉",
+        "ko": "파엘의 살점",
+        "es": "Carne de Pael",
+        "fr": "Chair de Pael",
+        "de": "Paels Fleisch",
+        "uk": "Плоть Паеля",
+        "ru": "Плоть Паэля",
+        "hu": "Pael húsa",
+        "pl": "Ciało Paela",
+        "vi": "Thịt Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsFlesh",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nGain {Mana} at the start of {PlayerName}'s {Value1}rd turn, and every turn after that.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n從{PlayerName}的第{Value1}回合開始，在回合開始時額外獲得{Mana}。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}の{Value1}ターン目以降、毎ターン開始時に{Mana}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}의 {Value1}번째 턴부터 매 턴 시작 시 {Mana}를 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nGana {Mana} al comienzo del turno número {Value1} de {PlayerName} y de cada turno posterior.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nGagnez {Mana} au début du {Value1}ᵉ tour de {PlayerName} et de chaque tour qui suit.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte {Mana} zu Beginn des {Value1}. Zuges von {PlayerName} und jedes folgenden Zuges.",
+        "uk": "Додає {BaseMana} до загальної мани.\nОтримуєш {Mana} на початку {Value1}-го ходу {PlayerName} й кожного наступного ходу.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПолучаете {Mana} в начале {Value1}-го хода {PlayerName} и каждого последующего хода.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\n{PlayerName} a {Value1}. fordulójától kezdve minden forduló elején {Mana} manát kap.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZyskaj {Mana} na początku {Value1}. tury postaci {PlayerName} i każdej kolejnej.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNhận {Mana} vào đầu lượt thứ {Value1} của {PlayerName} và mọi lượt sau đó."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsHorn",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Horn",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾之角",
+        "ja": "パエルの角",
+        "ko": "파엘의 뿔",
+        "es": "Cuerno de Pael",
+        "fr": "Corne de Pael",
+        "de": "Paels Horn",
+        "uk": "Ріг Паеля",
+        "ru": "Рог Паэля",
+        "hu": "Pael szarva",
+        "pl": "Róg Paela",
+        "vi": "Sừng Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsHorn",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nWhen acquired, add {Value1} |Relax| to the library.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n獲取時，將{Value1}張|放鬆|添加到牌庫中。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n取得時、|一休み|を{Value1}枚デッキに加える。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n획득 시 |휴식|을 {Value1}장 덱에 추가합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCuando se adquiere, añade {Value1:plural one='% carta' other='% cartas'} de |Relajación| a la biblioteca.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nUne fois acquis, ajoutez {Value1:plural one='% carte' other='% cartes'} |Détente| à la bibliothèque.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nFüge deiner Bibliothek beim Erhalt {Value1:plural one='% Exemplar' other='% Exemplare'} von |Entspannung| hinzu.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПри отриманні додай {Value1:plural one='% карту' few='% карти' other='% карт'} |Перепочинок| до бібліотеки.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nПри получении добавьте {Value1:plural one='% карту' few='% карты' other='% карт'} |Отдых| в колоду.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegszerzéskor {Value1} |Pihenés| kártyát ad a könyvtárhoz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPo otrzymaniu dodaj {Value1:plural one='% kartę' few='% karty' other='% kart'} |Odpoczynek| do biblioteki.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nKhi nhận được, thêm {Value1} lá |Thư Giãn| vào thư viện."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsTears",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Tears",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾之淚",
+        "ja": "パエルの涙",
+        "ko": "파엘의 눈물",
+        "es": "Lágrimas de Pael",
+        "fr": "Larmes de Pael",
+        "de": "Paels Tränen",
+        "uk": "Сльози Паеля",
+        "ru": "Слёзы Паэля",
+        "hu": "Pael könnyei",
+        "pl": "Łzy Paela",
+        "vi": "Nước Mắt Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsTears",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nIf {PlayerName} ends turn with unspent mana, gain {Mana} next turn.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n如果{PlayerName}在擁有未花費法力的情況下結束回合，則下個回合額外獲得{Mana}。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}が未使用のマナを残してターンを終了した場合、次のターンに{Mana}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}이 마나를 남긴 채 턴을 종료하면 다음 턴에 {Mana}를 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nSi {PlayerName} termina el turno con maná sin gastar, gana {Mana} en el siguiente turno.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nSi {PlayerName} termine son tour avec du mana non dépensé, gagnez {Mana} au tour suivant.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn {PlayerName} den Zug mit unverbrauchtem Mana beendet, erhalte im nächsten Zug {Mana}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nЯкщо {PlayerName} завершує хід із невитраченою маною, наступного ходу отримуєш {Mana}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nЕсли {PlayerName} заканчивает ход с неизрасходованной маной, на следующем ходу получаете {Mana}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nHa {PlayerName} el nem költött manával fejezi be a fordulót, a következő fordulóban {Mana} manát kap.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nJeśli {PlayerName} kończy turę z niewydaną maną, zyskaj {Mana} w następnej turze.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNếu {PlayerName} kết thúc lượt mà vẫn còn mana chưa dùng, nhận {Mana} vào lượt sau."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsWing",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Wing",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾之翼",
+        "ja": "パエルの翼",
+        "ko": "파엘의 날개",
+        "es": "Ala de Pael",
+        "fr": "Aile de Pael",
+        "de": "Paels Flügel",
+        "uk": "Крило Паеля",
+        "ru": "Крыло Паэля",
+        "hu": "Pael szárnya",
+        "pl": "Skrzydło Paela",
+        "vi": "Cánh Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsWing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nEvery {Value1} times {PlayerName} skips a card reward, gain an |Exhibit|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}每放棄卡牌{Value1}次，就能獲得一件|展品|。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}がカード報酬を{Value1}回スキップするたび、|展示品|を1つ得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}이 카드 보상을 {Value1}번 건너뛸 때마다 |전시품|을 하나 얻습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nCada vez que {PlayerName} omita {Value1:plural one='% recompensa' other='% recompensas'} de cartas, gana una |Exhibición|.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nChaque fois que {PlayerName} passe {Value1:plural one='% récompense' other='% récompenses'} de cartes, gagnez une |Merveille|.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nErhalte ein |Ausstellungsstück|, nachdem {PlayerName} jeweils {Value1:plural one='% Kartenbelohnung' other='% Kartenbelohnungen'} übersprungen hat.",
+        "uk": "Додає {BaseMana} до загальної мани.\nЩоразу, коли {PlayerName} пропускає {Value1:plural one='% винагороду' few='% винагороди' other='% винагород'} з картами, отримуєш |Експонат|.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКаждый раз, когда {PlayerName} пропускает {Value1:plural one='% награду' few='% награды' other='% наград'} с картами, получаете |Экспонат|.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nValahányszor {PlayerName} kihagy {Value1} kártyajutalmat, kap egy |Kiállítási Tárgyat|.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nZa każdym razem, gdy {PlayerName} pominie {Value1:plural one='% nagrodę' few='% nagrody' other='% nagród'} z kartami, zyskaj |Eksponat|.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nMỗi khi {PlayerName} bỏ qua {Value1} phần thưởng bài, nhận một |Chứng Vật|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsEye",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Eye",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾之眼",
+        "ja": "パエルの眼",
+        "ko": "파엘의 눈",
+        "es": "Ojo de Pael",
+        "fr": "Œil de Pael",
+        "de": "Paels Auge",
+        "uk": "Око Паеля",
+        "ru": "Глаз Паэля",
+        "hu": "Pael szeme",
+        "pl": "Oko Paela",
+        "vi": "Mắt Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsEye",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nThe first time each combat {PlayerName} ends turn without playing cards, |Exile| the hand, and take an extra turn.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n{PlayerName}在每場戰鬥中第一次沒有打出任何牌就結束回合時，|放逐|所有手牌然後進行一個額外回合。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n各戦闘で最初に{PlayerName}がカードを1枚もプレイせずにターンを終えた時、手札をすべて|廃棄|し、追加ターンを得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n매 전투에서 {PlayerName}이 카드를 한 장도 사용하지 않고 처음으로 턴을 끝내면, 손에 있는 카드를 모두 |소멸|시키고 추가 턴을 진행합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nLa primera vez en cada combate que {PlayerName} termine su turno sin jugar cartas, aplica |Exilio| a toda la mano y juega un turno adicional.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nLa première fois à chaque combat que {PlayerName} termine son tour sans jouer de carte, |exilez| toute votre main et jouez un tour supplémentaire.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nWenn {PlayerName} in einem Kampf zum ersten Mal einen Zug beendet, ohne Karten auszuspielen, |exiliere| alle Handkarten und erhalte einen Extrazug.",
+        "uk": "Додає {BaseMana} до загальної мани.\nКоли {PlayerName} вперше за битву завершує хід, не зігравши жодної карти, |знищ| усі карти в руці та отримай додатковий хід.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nКогда {PlayerName} впервые за бой заканчивает ход, не сыграв ни одной карты, |изгоните| все карты из руки и получите дополнительный ход.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nAmikor {PlayerName} egy csatában először fejez be egy fordulót lap kijátszása nélkül, |száműzd| a kézben lévő összes lapot, és játssz egy extra fordulót.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nGdy {PlayerName} po raz pierwszy w danej walce kończy turę bez zagrania ani jednej karty, |wygnaj| wszystkie karty z ręki i rozegraj dodatkową turę.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nLần đầu tiên trong mỗi trận đấu khi {PlayerName} kết thúc lượt mà chưa chơi lá nào, |Trục Xuất| toàn bộ bài trên tay và nhận một lượt bổ sung."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsBlood",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Blood",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾之血",
+        "ja": "パエルの血",
+        "ko": "파엘의 피",
+        "es": "Sangre de Pael",
+        "fr": "Sang de Pael",
+        "de": "Paels Blut",
+        "uk": "Кров Паеля",
+        "ru": "Кровь Паэля",
+        "hu": "Pael vére",
+        "pl": "Krew Paela",
+        "vi": "Máu Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsBlood",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDraw {Value1} more card during the draw step.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n抽牌階段多抽{Value1}張牌。",
+        "ja": "マナ基盤に{BaseMana}を加える。\nドロー時に、カードを追加で{Value1}枚引く。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n카드를 뽑는 단계에서 카드를 {Value1}장 더 뽑습니다.",
+        "es": "Agrega {BaseMana} al maná base.\nRoba {Value1:plural one='% carta adicional' other='% cartas adicionales'} durante la fase de robo.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nPendant la phase de pioche, piochez {Value1:plural one='% carte supplémentaire' other='% cartes supplémentaires'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nZiehe in der Ziehphase {Value1:plural one='% zusätzliche Karte' other='% zusätzliche Karten'}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nНа етапі добору добираєш {Value1:plural one='% додаткову карту' few='% додаткові карти' other='% додаткових карт'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nВо время фазы добора возьмите {Value1:plural one='% дополнительную карту' few='% дополнительные карты' other='% дополнительных карт'}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nA húzási fázisban {Value1} kártyával többet húz.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nW fazie doboru dobierz {Value1:plural one='% dodatkową kartę' few='% dodatkowe karty' other='% dodatkowych kart'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nBốc thêm {Value1} lá trong bước bốc bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsLegion",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pael's Legion",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "佩爾的士兵",
+        "ja": "パエルの軍団",
+        "ko": "파엘의 군단",
+        "es": "Legión de Pael",
+        "fr": "Légion de Pael",
+        "de": "Paels Legion",
+        "uk": "Легіон Паеля",
+        "ru": "Легион Паэля",
+        "hu": "Pael légiója",
+        "pl": "Legion Paela",
+        "vi": "Quân Đoàn Của Pael"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PaelsLegion",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {BaseMana} to the mana base.\nDoubles |Block| and |Shield| {PlayerName} gained from a card, then goes to sleep for {Value1} turns.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "提供基礎法力{BaseMana}。\n將{PlayerName}從一張卡牌中獲得的|格擋|和|護盾|翻倍，然後此遺物會休眠{Value1}回合。",
+        "ja": "マナ基盤に{BaseMana}を加える。\n{PlayerName}がカード1枚から得る|ブロック|と|バリア|が2倍になる。その後、この展示品は{Value1}ターン休眠する。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다.\n{PlayerName}이 카드 한 장으로 얻는 |방어|와 |보호막|을 두 배로 늘립니다. 이후 {Value1}턴 동안 휴면합니다.",
+        "es": "Agrega {BaseMana} al maná base.\nDuplica el |Bloqueo| y la |Barrera| que {PlayerName} obtiene de una carta. Luego queda inactivo durante {Value1:plural one='% turno' other='% turnos'}.",
+        "fr": "Ajoute {BaseMana} à la base de mana.\nDouble les |Boucliers| et les |Barrières| que {PlayerName} gagne grâce à une carte, puis se met en sommeil pendant {Value1:plural one='% tour' other='% tours'}.",
+        "de": "Fügt {BaseMana} der Manabasis hinzu.\nVerdoppelt den |Block| und die |Barriere|, die {PlayerName} durch eine Karte erhält. Ruht danach für {Value1:plural one='% Zug' other='% Züge'}.",
+        "uk": "Додає {BaseMana} до загальної мани.\nПодвоює |Блок| і |Бар’єр|, які {PlayerName} отримує від карти. Потім засинає на {Value1:plural one='% хід' few='% ходи' other='% ходів'}.",
+        "ru": "Добавляет {BaseMana} к базовой мане.\nУдваивает |Защиту| и |Барьер|, полученные персонажем {PlayerName} от одной карты. Затем засыпает на {Value1:plural one='% ход' few='% хода' other='% ходов'}.",
+        "hu": "{BaseMana} manát tesz a manabázisba.\nMegduplázza az egy kártyából kapott |Blokkolást| és |Gátat| {PlayerName} számára, majd {Value1} fordulóra elalszik.",
+        "pl": "Dodaje {BaseMana} do bazy many.\nPodwaja |Blok| i |Barierę|, które {PlayerName} otrzymuje z jednej karty, po czym uśpienie trwa {Value1:plural one='% turę' few='% tury' other='% tur'}.",
+        "vi": "Thêm {BaseMana} vào kho mana.\nNhân đôi |Khiên| và |Hộ Giáp| mà {PlayerName} nhận từ một lá bài, rồi ngủ trong {Value1} lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "JadeBoxesEn.yaml",
+        "JadeBoxesZhHans.yaml"
+      ],
+      "path": [
+        "VakuuModeJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Vakuu Mode",
+      "sourceResource": "JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hant": "瓦庫模式",
+        "ja": "ヴァクーモード",
+        "ko": "바쿠 모드",
+        "es": "Modo Vakuu",
+        "fr": "Mode Vakuu",
+        "de": "Vakuu-Modus",
+        "uk": "Режим Вакуу",
+        "ru": "Режим Вакуу",
+        "hu": "Vakuu mód",
+        "pl": "Tryb Vakuu",
+        "vi": "Chế Độ Vakuu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "JadeBoxesEn.yaml",
+        "JadeBoxesZhHans.yaml"
+      ],
+      "path": [
+        "VakuuModeJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Vakuu plays {PlayerName}'s every battle for {PlayerName}.",
+      "sourceResource": "JadeBoxesEn.yaml",
+      "values": {
+        "zh-Hant": "瓦庫將接管{PlayerName}的所有戰鬥。",
+        "ja": "ヴァクーが{PlayerName}に代わって全ての戦闘をプレイする。",
+        "ko": "바쿠가 {PlayerName} 대신 모든 전투를 진행합니다.",
+        "es": "Vakuu juega todos los combates en lugar de {PlayerName}.",
+        "fr": "Vakuu joue tous les combats à la place de {PlayerName}.",
+        "de": "Vakuu spielt jeden Kampf für {PlayerName}.",
+        "uk": "Вакуу проводить кожну битву замість персонажа {PlayerName}.",
+        "ru": "Вакуу проводит каждый бой вместо персонажа {PlayerName}.",
+        "hu": "Vakuu {PlayerName} helyett játssza le az összes csatát.",
+        "pl": "Vakuu rozgrywa każdą walkę za postać {PlayerName}.",
+        "vi": "Vakuu chơi mọi trận đấu thay cho {PlayerName}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MaulSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Maul",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "撕咬",
+        "ja": "噛み裂き",
+        "ko": "물어뜯기",
+        "es": "Dentellada",
+        "fr": "Morsure",
+        "de": "Zerfleischen",
+        "uk": "Роздирання",
+        "ru": "Растерзание",
+        "hu": "Marcangolás",
+        "pl": "Rozszarpanie",
+        "vi": "Xé Xác"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "StS2BossExhibits",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "MaulSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Maul| deals {Level} additional damage.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {
+        "zh-Hant": "|撕咬|額外造成{Level}點傷害。",
+        "ja": "|噛み裂き|のダメージが{Level}増加する。",
+        "ko": "|물어뜯기|의 피해량이 {Level} 증가합니다.",
+        "es": "|Dentellada| inflige {Level} de daño adicional.",
+        "fr": "|Morsure| inflige {Level} dégât{Level:plural one='' other='s'} de plus.",
+        "de": "|Zerfleischen| verursacht {Level} zusätzlichen Schaden.",
+        "uk": "|Роздирання| завдає на {Level} більше шкоди.",
+        "ru": "|Растерзание| наносит на {Level} больше урона.",
+        "hu": "A |Marcangolás| {Level} sebzéssel többet okoz.",
+        "pl": "|Rozszarpanie| zadaje o {Level} obrażeń więcej.",
+        "vi": "|Xé Xác| gây thêm {Level} sát thương."
+      }
+    }
+  ]
+}

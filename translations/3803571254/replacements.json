@@ -1,0 +1,374 @@
+{
+  "schema": 1,
+  "workshopId": "3803571254",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiQunxingZhizi",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you lose |Unconsciousness|, gain {Value1} |Block| for each |Unconsciousness| lost.\nWhen you don't have |Unconsciousness|, gain {Value2} |Barrier|.",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当你失去|无意识|，每失去 1 层|无意识|便获得 {Value1} 点|格挡|。\n当你没有|无意识|时，获得 {Value2} 点|护盾|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当你失去|无意识|，每失去 1 层便获得 {Value1} 点|格挡|。\n当你没有|无意识|时，获得 {Value2} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/ExhibitsEn.yaml",
+        "DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiLovelyKnife",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the base mana. Cards unique to Komeiji Koishi are added to the card pool.\nAt the start of battle, |Forge| {Value1}.",
+      "sourceResource": "DirResources/ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{Mana}。古明地恋的专属卡牌会加入牌池。\n战斗开始时，|铸造| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力 {Mana}。|古明地恋？|的专属卡牌会加入牌池。\n战斗开始时，铸造 {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiLiziqiang",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} |Unconsciousness|.\nGain {Shield} |Barrier|.\nReturn this card to your hand.",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value1} 层|无意识|。\n获得 {Shield} 点|护盾|。\n将此牌移回手中。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value1} 层|无意识|。\n获得 {Shield} 点|护盾|。\n将{SelfName}移回手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/UltimateSkillsEn.yaml",
+        "DirResources/UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiUltA",
+        "Content"
+      ],
+      "sourceLocale": "en",
+      "source": "Heart-Carving Scalpel",
+      "sourceResource": "DirResources/UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "解剖心灵"
+      },
+      "authorText": {
+        "zh-Hans": "解刨心灵"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiHuiliu",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Retain your current hand this turn.\nAt the start of the next turn, gain {Mana} and {Value1} |Unconsciousness|.",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合保留当前的手牌。\n下回合开始时，获得{Mana}和 {Value1} 层|无意识|。"
+      },
+      "authorText": {
+        "zh-Hans": "|保留|当前的手牌一回合。\n下回合开始时，获得{Mana}和 {Value1} 层|无意识|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiDuandaChengxing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Forge| {Value1} for each attack damage you dealt to that enemy this turn. ",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n本回合内，你每对该敌人造成过一次攻击伤害，|铸造| {Value1}。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n本回合内，此前前你每对该敌人造成一次攻击伤害，|铸造| {Value1}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiMingyaoDaji",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Value1} |Unconsciousness|.\nPut this card on the top to the draw pile. ",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Value1} 层|无意识|。\n将此牌置于抽牌堆顶。"
+      },
+      "authorText": {
+        "zh-Hans": "造成 {Damage} 点伤害。\n获得 {Value1} 层|无意识|。\n将{SelfName}置于抽牌堆顶。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiDaoying",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Lose {Value1} |Unconsciousness|.\nGain {Value2} |Graze|.\nGain {Value3} |Electiric| Until your next turn. ",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "失去 {Value1} 层|无意识|。\n获得 {Value2} 层|闪避|。\n直到下回合开始，获得 {Value3} 点|带电|。"
+      },
+      "authorText": {
+        "zh-Hans": "失去 {Value1} 层|无意识|。\n获得 {Value2} 层|闪避|。\n在这个回合内，获得 {Value3} 点|带电|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/StatusEffectsEn.yaml",
+        "DirResources/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiSealedThroneSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you play a card, gain |n:1| |Unconsciousness|.",
+      "sourceResource": "DirResources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当你打出一张牌，获得 |n:1| 层|无意识|。"
+      },
+      "authorText": {
+        "zh-Hans": "每当你打出一张牌，获得 {Level} 层|无意识|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/StatusEffectsEn.yaml",
+        "DirResources/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiFearRemiliaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After you play |n:7| cards each turn, your turn is forcibly ended.",
+      "sourceResource": "DirResources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每回合打出 |n:7| 张牌后，你的回合会被强制结束。"
+      },
+      "authorText": {
+        "zh-Hans": "每回合打出 |n:7| 张牌后，|蕾米莉亚|结束你的回合。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/StatusEffectsEn.yaml",
+        "DirResources/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiFearMarisaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, shuffle a |Refracted Sunlight| into your discard pile. It loses |Ethereal|.",
+      "sourceResource": "DirResources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你的回合结束时，将一张|折射日光|洗入弃牌堆，它会失去|虚无|。"
+      },
+      "authorText": {
+        "zh-Hans": "你的回合结束时，将一张|折射日光|洗入弃牌堆，|折射日光|失去|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiTianjiZuantou",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "For each {Mana} spent, deal {Damage} damage. \nIf at least {Value1} mana was spent, double this effect. ",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每支付{Mana}：造成 {Damage} 点伤害。\n总计支付费用不少于 {Value1} 点时，将此效果翻倍。"
+      },
+      "authorText": {
+        "zh-Hans": "|每支付|{Mana}：造成 {Damage} 点伤害。\n总计支付费用不少于 {Value1} 点时，将此效果翻倍。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/ExhibitsEn.yaml",
+        "DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiUnconsciousHat",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the base mana.\nAt the start of battle, gain {Value1} |Unconsciousness|.",
+      "sourceResource": "DirResources/ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "提供基础法力{Mana}。\n战斗开始时，获得 {Value1} 层|无意识|。"
+      },
+      "authorText": {
+        "zh-Hans": "提供基础法力 {Mana}。|古明地恋？|的专属卡牌会加入牌池。\n战斗开始时，获得 {Value1} 层|无意识|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/StatusEffectsEn.yaml",
+        "DirResources/StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiFearSakuyaSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Every |n:10| cards you play, you take {Level} damage (unaffected by damage modifiers).",
+      "sourceResource": "DirResources/StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每打出 |n:10| 张牌，你受到 {Level} 点伤害（不受伤害修正影响）。"
+      },
+      "authorText": {
+        "zh-Hans": "每打出 |n:10| 张牌，|十六夜咲夜|对你造成 {Level} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/CardsEn.yaml",
+        "DirResources/CardsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiZhengzhaoShangqian",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "All |Koishi's Knife| cards, including in your hand, discard pile, draw pile, and exile zone.",
+      "sourceResource": "DirResources/CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "所有|恋恋的小刀|，包括手牌、弃牌堆、抽牌堆和放逐区中的。"
+      },
+      "authorText": {
+        "zh-Hans": "所有|恋恋的小刀|，包括手牌、弃牌堆、抽牌堆和以及放逐区中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "DirResources/UltimateSkillsEn.yaml",
+        "DirResources/UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "WUKoishiUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} |Accurate| damage {Value2} times.\nGain {Value1} |Unconsciousness|.",
+      "sourceResource": "DirResources/UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "造成 {Damage} 点|精准|伤害 {Value2} 次。\n获得 {Value1} 层|无意识|。"
+      },
+      "authorText": {
+        "zh-Hans": "对指定的敌人造成 {Damage} 点|精准|伤害 {Value2} 次。\n获得 {Value1} 层|无意识|。"
+      }
+    }
+  ]
+}

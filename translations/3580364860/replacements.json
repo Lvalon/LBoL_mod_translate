@@ -1,0 +1,4649 @@
+{
+  "schema": 1,
+  "workshopId": "3580364860",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGirlOfShadeSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Status| or |Misfortune| card is |Exiled|, gain {Level} |Firepower|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|状態異常|カードまたは|厄災|カードが|廃棄|されるたび、|火力|{Level}を得る。",
+        "ko": "|상태| 또는 |액운| 카드가 |소멸|될 때마다, |화력|을 {Level} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|厄災|または|状態異常|カードを|廃棄|した時、|火力|{Level}を得る。",
+        "ko": "|상태| 또는 |액운| 카드가 |소멸|할 때, |화력|을 {Level} 얻습니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliFireSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Deal {PassiveAmount} damage to the enemy with the least life. \n|Active|: Deal {ActiveAmount} to the enemy with the least life. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:ライフが最も少ない敵に{PassiveAmount}ダメージを与える。\n|アクティブ|:ライフが最も少ない敵に{ActiveAmount}ダメージを与える。{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:ライフが最も少ない敵に{PassiveAmount}ダメージを与える。\n|アクティブ|:ライフが最も少ない敵に{ActiveAmount}ダメージを与える。{Mana}を得る。\n現在のレベル{Level}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMercuryPoisoning",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value3} |Metal Sign|.\n|Choose|: Apply {Value1} |Poison|, or Apply {Value2} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|金の印|{Value3}を|展開|する。\n|チョイス|：|毒|{Value1}を与える、もしくは|脱力|{Value2}を与える。",
+        "ko": "|금부|를 {Value3} |원소 전개|합니다.\n|선택|: |중독|을 {Value1} 줍니다; 혹은 |허약|을 {Value2} 줍니다.",
+        "zh-Hans": "|咏唱| {Value3} 个|金符|。\n|抉择|：施加 {Value1} 层|中毒|；或施加 {Value2} 回合|虚弱|。"
+      },
+      "authorText": {
+        "ja": "|金の印|{Value3}を得る。\n|チョイス|:|毒|{Value1}を与える。もしくは|脱力|{Value2}を与える。",
+        "ko": "|금부| {Value3} |원소 전개|.\n|선택|: |중독|을 {Value1} 줍니다. 또는 |허약|을 {Value2} 줍니다.    ",
+        "zh-Hans": "|咏唱| {Value3} 个|金符|。\n|抉择|：施加 {Value1} 层|中毒|；或施加 {Value2} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCircadianRhythm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Sun Sign|.\nWhen {Value2} or more |Sun| or |Moon Sign Active| effects trigger, |Spellcast| that many |Signs| of the other.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|日の印|{Value1}を|展開|する。\n{Value2}以上の|日|または|月の印のアクティブ|効果が発動した時、もう一方の|印|をその数だけ|展開|する。",
+        "ko": "|일부|를 {Value1} |원소 전개|합니다.\n{Value2} 이상의 |일| 또는 |월부 발동| 효과가 발동하면, 다른 쪽 |원소|를 그 수만큼 |원소 전개|합니다.",
+        "zh-Hans": "|咏唱| {Value1} 个|日符|。\n当 {Value2} 个或以上的|日|或|月符主动|效果触发后，|咏唱|等量的另一种|曜符|。"
+      },
+      "authorText": {
+        "ja": "|日の印|{Value1}を得る。\n{Value2}以上の|日の印|もしくは|月の印|の|アクティブ|効果が発動した場合、もう片方の|印|を|アクティブ|効果が発動した時の|印|のレベルだけ得る。",
+        "ko": "|일부| {Value1} |원소 전개|.\n{Value2} 이상의 |일부| 또는 |월부|의 |발동|효과가 발동하면, 그 만큼 다른 |원소| |원소 전개|    ",
+        "zh-Hans": "|咏唱| {Value1} 个|日符|。\n当|日符|或|月符|触发|主动|效果后，|咏唱|等量的|月符|或|日符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpringWind",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card in the hand. It gains |Echo|.\n|Boost| {BoostThreshold1}: Add {Value1} |Rainbow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value1}枚まで選び、|反復|を与える。\n|詠唱値|{BoostThreshold1}:|幻虹|を{Value1}枚手札に加える。",
+        "ko": "손의 카드를 최대 {Value1}장 고르고, |메아리|를 부여합니다.\n|증강| {BoostThreshold1}: |채홍|을 {Value1}장 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ja": "手札からカードを{Value1}枚まで選び、|反復|を与える。\n|詠唱値|{BoostThreshold1}: |幻虹|を{Value1}枚手札に加える。\n|詠唱|",
+        "ko": "손에서 카드를 {Value1}장 고르고, |메아리|를 부여합니다.\n|증강| {BoostThreshold1}: |채홍|을 {Value1}장 손에 넣습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBuryInLake",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\n|Spellcast| {Value1} |Water Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|水の印|{Value1}を|展開|する。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|수부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|水の印|{Value1}を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|수부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliEmeraldMegalith",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nIf {PlayerName} has {Value1} or more casting |Signs|, |Upgrade| {Value2} random card{Value2:plural one='' other='s'} in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}が展開中の|印|が{Value1}種類以上ある場合、手札のランダムなカード{Value2}枚を|アップグレード|する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}에게 전개된 |원소|가 {Value1}개 이상이면, 손에 있는 무작위 카드 {Value2}장을 |강화|합니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果{PlayerName}正在咏唱至少 {Value1} 种|曜符|，随机|升级| {Value2} 张手牌。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{PlayerName}が{Value1}種類以上の|印|を得ている場合、手札のランダムな{Value2}枚のカードをこの戦闘中|アップグレード|する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n{PlayerName}에게 전개된 |원소|가 {Value1}개 이상 있다면, 손의 무작위 카드를 {Value2}장 |강화|힙니다.    ",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n如果{PlayerName} 拥有至少 {Value1} 种|曜符|，选择手中至多 {Value2} 张牌赋予|保留|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTheUnmovingGreatLibrarySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Sign Active| effect triggers, gain {Level} |Intelligence|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|印のアクティブ|効果が発動するたび、|知力|{Level}を得る。",
+        "ko": "|원소 발동| 효과가 발동할 때마다, |지혜|를 {Level} 얻습니다.",
+        "zh-Hans": "每当|曜符主动|效果触发后，获得 {Level} 点|魔力|。"
+      },
+      "authorText": {
+        "ja": "|印|の|アクティブ|効果が発動するたび、|知力|{Level}を得る。",
+        "ko": "|원소|의 |발동|효과가 발동할 때 마다, |지혜|를 {Level} 얻습니다.",
+        "zh-Hans": "当一个|曜符|触发|主动|效果后，获得 {Level} 点|魔力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCircadianRhythmSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When 1 or more |Sun| or |Moon Sign Active| effects trigger, |Spellcast| that many |Signs| of the other time{Level:plural one='' other='s'} {Level}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|日の印|または|月の印のアクティブ|効果が1つ以上発動した時、その数×{Level}だけもう一方の|印|を|展開|する。",
+        "ko": "|일부| 또는 |월부의 발동| 효과가 1개 이상 발동하면, 그 수의 {Level}배만큼 다른 쪽 |원소|를 |원소 전개|합니다.",
+        "zh-Hans": "当1个或更多|日符|或|月符主动|效果触发时，|咏唱|触发数量 {Level} 倍的另一种|曜符|。"
+      },
+      "authorText": {
+        "ja": "|日の印|もしくは|月の印|の|アクティブ|効果が発動した場合、もう片方の|印|を|アクティブ|効果が発動した時の|印|のレベル×{Level}得る。",
+        "ko": "|일부| 또는 |월부|의 |발동|효과가 발동하면, 그 만큼 다른 |원소| {Level} |원소 전개|",
+        "zh-Hans": "当|日符|或|月符|触发|主动|效果后，|咏唱|等量的|月符|或|日符| {Level} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBlockU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAstronomyStudySe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of the Player's turn, if there are no |Astronomies| in the hand, add {Level} |Astronomy| to the hand. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "自分のターン開始時、手札に|天文学|がない場合、|天文学|を{Level}枚手札に加える。",
+        "ko": "내 턴 시작 시, 손에 |천문학|이 없다면 |천문학|을 {Level}장 손으로 가져옵니다.",
+        "zh-Hans": "你的回合开始时，如果手中没有|天文学|，将 {Level} 张|天文学|加入手中。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札に|天文学|が無い場合、|天文学|を{Level}枚手札に加える。",
+        "ko": "내 턴 시작시 손에 |천문학|이 없을 경우 손에 |천문학|을 {Level}장 추가합니다.",
+        "zh-Hans": "{PlayerName}的回合开始时，如果手中没有|天文学|，将 {Level} 张|天文学|加入手中。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliRingOfAgni",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|For each| {Mana} |spent and for each Boost|: Deal {Value1} additional damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|支払った|{Mana}|1つにつき、および詠唱値1につき|:追加で{Value1}ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n|지불한| {Mana} |1개 및 증강 1회당|: 추가로 피해를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|{Mana}につき|:{Value1}ダメージ増加。\n|詠唱値|1|につき|:{Value1}ダメージ増加。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n{Mana}|를 지불하거나 증강될 때 마다|: 추가로 피해를 {Value1} 줍니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGirlOfKnowledge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Intelligence|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|지혜|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|지혜|를 {Value1} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGrandIncantationSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| card is played, deal damage to the enemy with the most life equal to that card's |Boost| time{Level:plural one='' other='s'} {Level}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "每当打出一张|增幅|牌后，对生命值最高的敌人造成等同于其|增幅|层数 {Level} 倍的伤害。"
+      },
+      "authorText": {
+        "zh-Hans": "当{PlayerName}打出一张|增幅|牌后，对生命值最高的敌人造成|增幅层数| {Level} 倍的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriend",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Koakuma, Devilish Assistant",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "悪魔の助手、小悪魔"
+      },
+      "authorText": {
+        "ja": "名も無き小さな悪魔、小悪魔"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellDuplication",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card in the hand. Add {Value1} |Copy| of it to the hand.\nIt |temporarily costs| {Mana} and has |Exile| and |Ethereal|.\nIf it's a |Boost| Card, gain its |Boost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを1枚選び、その|複製|を{Value1}枚手札に加える。\nそれは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\nそれが|詠唱|カードなら、その|詠唱値|も得る。",
+        "ko": "손에 있는 카드 한 장을 골라, 그 카드의 |복사본|을 {Value1}장 얻습니다.\n복사본의 코스트는 |일시적으로| {Mana}가 되며, |소멸|과 |휘발성|을 가집니다.\n그 카드가 |증강| 카드라면 그 |증강|도 얻습니다.",
+        "zh-Hans": "选择一张手牌，将 {Value1} 张它的|复制品|加入手中。\n它|暂塑|为{Mana}，并具有|放逐|和|虚无|。\n如果它是|增幅|牌，获得其|增幅|。"
+      },
+      "authorText": {
+        "ja": "手札を1枚選び、そのカードのコピーを1枚手札に加える。\nそれは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。\n|詠唱|カードをコピーした場合、|詠唱値|もコピーする。",
+        "ko": "손의 카드를 선택합니다. 해당 카드의 |복사본|을 {Value1}장 손에 넣습니다.\n그 카드의 비용이 |일시적으로| {Mana}가 되고 |소멸|과 |휘발성|을 얻습니다.\n그것이 |증강|카드라면, 그 |증강|도 얻습니다.    ",
+        "zh-Hans": "选择一张手牌。 将它的 {Value1} 张|复制|加入手中。\n这张复制|暂塑为|{Mana}，具有|放逐|和|虚无|。\n如果这是一张|增幅|牌，获得其|增幅|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGingerDust",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\n|Spellcast| {Value1} |Metal Sign|.\n|Spellcast| {Value1} |Earth Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n|金の印|{Value1}を|展開|する。\n|土の印|{Value1}を|展開|する。",
+        "ko": "{Mana}를 얻습니다.\n|금부|를 {Value1} |원소 전개|합니다.\n|토부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|土の印|{Value1}を得る。\n|金の印|{Value1}を得る。",
+        "ko": "{Mana}를 얻습니다.\n|토부| {Value1} |원소 전개|.\n|금부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriend",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Add an |Occult| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}|괴이|를 한 장 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "{FriendA}|괴이|를 손에 넣습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTemporaryIntelligenceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Intelligence| Increases until end of turn.\n|Intelligence| increases the effectiveness of |Signs|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時まで|知力|が増加する。\n|知力|は|印|の効果を増やす。",
+        "ko": "턴 종료 시까지 |지혜|가 증가합니다.\n|지혜|는 |원소|의 효과를 증가시킵니다."
+      },
+      "authorText": {
+        "ja": "ターン終了まで知力を得る。\n知力は|印|による効果の値を増やす。マナを増やす|アクティブ|効果は知力の影響を受けない。",
+        "ko": "턴 종료시 까지 |지혜|가 증가합니다.\n|지혜|는 |원소 전개된 원소|의 효과를 증가시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriend",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}|Spellcast| {Value1} |Fire Sign|.\n{FriendP}Draw {Value1} card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}|火の印|{Value1}を|展開|する。\n{FriendP}カードを{Value1}枚引く。",
+        "ko": "{FriendS}|화부|를 {Value1} |원소 전개|합니다.\n{FriendP}카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "{FriendS}|火の印|{Value1}を得る。\n{FriendP}カードを{Value1}枚引く。",
+        "ko": "{FriendS}|화부| {Value1} |원소 전개|.\n{FriendP}카드를 {Value1}장 뽑습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMetalSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Gain {PassiveAmount} |Reflection|. \n|Active|: Gain {ActiveAmount} |Reflection|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:{PassiveAmount}|反射|を得る。\n|アクティブ|:{ActiveAmount}|反射|を得る。{Mana}を得る。",
+        "zh-Hans": "|被动|：获得 {PassiveAmount} 点|反射|。\n|主动|：获得 {ActiveAmount} 点|反射|。获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:{PassiveAmount}|反射|を得る。\n|アクティブ|:{ActiveAmount}|反射|を得る。{Mana}を得る。\n現在のレベル{Level}",
+        "zh-Hans": "|被动|：获得 {PassiveAmount} 点|反射|。\n|主动|：获得 {ActiveAmount} 点|反射|获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliWoodSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Increase this |Sign's Active| damage by {PassiveAmount}.\n|Active|: Deal {ActiveAmount} to the enemy with the most life. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:この|印のアクティブ|ダメージを{PassiveAmount}増やす。\n|アクティブ|:ライフが最も多い敵に{ActiveAmount}ダメージを与える。{Mana}を得る。",
+        "ko": "|지속|: 이 |원소의 발동| 피해가 {PassiveAmount} 증가합니다.\n|발동|: 체력이 가장 많은 적에게 피해를 {ActiveAmount} 줍니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：此|曜符的主动|效果伤害提高 {PassiveAmount} 点。\n|主动|：对生命值最高的敌人造成 {ActiveAmount} 点伤害。获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:|木の印|の|アクティブ|ダメージを{PassiveAmount}増やす。\n|アクティブ|:ライフが最も多い敵に{ActiveAmount}ダメージを与える。{Mana}を得る。\n現在のレベル{Level}",
+        "ko": "|지속|: {SelfName}의 |발동| 피해가 {PassiveAmount} 증가합니다.\n|발동|: 체력이 가장 많은 적에게 피해를 {ActiveAmount} 줍니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：|主动效果|造成的伤害提升 {PassiveAmount} 点。\n|主动|：对生命值最高的敌人造成 {ActiveAmount} 点伤害。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDiamondRing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value2} card{Value2:plural one='' other='s'}.\n|Spellcast| {Value1} |Sun Sign|.\n|Spellcast| {Value1} |Moon Sign|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value2}枚引く。\n|日の印|{Value1}を|展開|する。\n|月の印|{Value1}を|展開|する。",
+        "ko": "카드를 {Value2}장 뽑습니다.\n|일부|를 {Value1} |원소 전개|합니다.\n|월부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "カードを{Value2}枚引く。\n|日の印|{Value1}を得る。\n|月の印|{Value1}を得る。",
+        "ko": "카드를 {Value2}장 뽑습니다.\n|일부| {Value1} |원소 전개|.\n|월부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliWaterSignSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Gain 1 |Barrier|. \n|Active|: Gain 3 |Barrier|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|被动|：获得 1 点|护盾|。\n|主动|：获得 3 点|护盾|。获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "|被动|获得 1 点|护盾|。\n|主动|获得 3 点|护盾|。 获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBlockB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBuryInLake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Spellcast| {Value1} |Water Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|水の印|{Value1}を|展開|する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|수부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|水の印|{Value1}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|수부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSunSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Deal {PassiveAmount} damage to each enemy. \n|Active|: Deal {ActiveAmount} to each enemy. Gain {Mana} ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:敵全体に{PassiveAmount}ダメージを与える。\n|アクティブ|:敵全体に{ActiveAmount}ダメージを与える。{Mana}を得る。",
+        "zh-Hans": "|被动|：对所有敌人造成 {PassiveAmount} 点伤害。\n|主动|：对所有敌人造成 {ActiveAmount} 点伤害。获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:敵全体に{PassiveAmount}ダメージを与える。\n|アクティブ|:敵全体に{ActiveAmount}ダメージを与える。{Mana}を得る。\n現在のレベル{Level}",
+        "zh-Hans": "|被动|：对所有敌人造成 {PassiveAmount} 点伤害。\n|主动|对所有敌人造成 {ActiveAmount} 点伤害。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliUltU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd {Value2} |Astronomy| to the hand.\n|Boost| all the cards in the hand.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|天文学|を{Value2}枚手札に加える。\n手札のカードすべての|詠唱値|を1増やす。\n|精密|",
+        "ko": "피해를 {Damage} 줍니다.\n|천문학|을 {Value2}장 손으로 가져옵니다.\n손의 모든 카드를 |증강|합니다.\n|명중|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|天文学|を{Value2}枚手札に加える。\n手札の|詠唱|カードの|詠唱値|を1増やす。\n|精密|",
+        "ko": "피해를 {Damage} 줍니다.\n|천문학|을 {Value2}장 얻습니다.\n손의 모든 카드가 |증강|됩니다.\n|명중|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliEnigmaticMagic",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Unspent |Philosopher's Mana| {Mana} isn't lost at the end of each turn.\n|Spellcast| {Value1} |Earth Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、未使用の|彩色マナ|{Mana}を失わない。\n|土の印|{Value1}を|展開|する。",
+        "ko": "턴 종료 시 사용하지 않은 |무지갯빛 마나| {Mana}를 잃지 않습니다.\n|토부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "ターン終了時に|彩色マナ|{Mana}を失わない。\n|土の印|{Value1}を得る。",
+        "ko": "턴이 종료되어도 사용되지 않은 |무지갯빛 마나| {Mana}가 소모되지 않습니다.\n|토부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalTriangleWood",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Wood Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|木の印|{Value1}を|展開|する。",
+        "ko": "|목부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|木の印|{Value1}を得る。",
+        "ko": "|목부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationFire",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fire damage",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "火炎ダメージ"
+      },
+      "authorText": {
+        "ja": "攻撃魔法"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliObservatory",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd {Value1} |Astronomy| to the hand.\n|Boost| all the cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|天文学|を{Value1}枚手札に加える。\n手札の全てのカードの|詠唱値|を1増やす。",
+        "ko": "피해를 {Damage} 줍니다.\n|천문학|을 {Value1}장 얻습니다.\n손의 모든 카드를 |증강|합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|天文学|を{Value1}枚手札に加える。\n手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "피해를 {Damage} 줍니다.\n손에 |천문학|을 {Value1} 가져옵니다.\n손의 모든 카드를 |증강|합니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTheUnmovingGreatLibrary",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Unmoving Great Library",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "動かない大図書館"
+      },
+      "authorText": {
+        "ja": "大図書館の魔女"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliManaDrain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Boost| {BoostThreshold1}: Apply {Value1} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}：|脱力|{Value1}を与える。",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}: |허약|을 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|增幅| {BoostThreshold1}：施加 {Value1} 回合|虚弱|。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}: |脱力|{Value1}を与える。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}: |허약|을 {Value1} 줍니다.(|증강|: {Boost})    ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|增幅| {BoostThreshold1}：施加 {Value1} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAstronomyStudy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s turn, if there are no |Astronomies| in the hand, add an |Astronomy| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{PlayerName}의 턴 시작 시, 손에 |천문학|이 없다면 |천문학|을 1장 얻습니다."
+      },
+      "authorText": {
+        "ko": "{PlayerName}의 턴 시작시 손에 |천문학|이 없을 경우 손에 |천문학|을 1장 추가합니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalManipulation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} times.\n|Spellcast| {Value1} |{Sign} Sign|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|{Sign}印|{Value1}を|展開|する。",
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|{Sign}부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|{Sign}印|{Value1}を得る。",
+        "ko": "피해를 {Damage} 만큼 {Value2}번 줍니다.\n|{Sign} 부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliWaterElf",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Spellcast| {Value1} |Water Sign|.\n|Spellcast| {Value1} |Wood Sign|.\n|For each Boost|: {SelfName} costs {Mana} less to play.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|水の印|{Value1}を|展開|する。\n|木の印|{Value1}を|展開|する。\n|詠唱値1につき|：{SelfName}のコストを{Mana}減らす。",
+        "ko": "피해를 {Damage} 줍니다.\n|수부|를 {Value1} |원소 전개|합니다.\n|목부|를 {Value1} |원소 전개|합니다.\n|증강마다|: {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|咏唱| {Value1} 个|水符|。\n|咏唱| {Value1} 个|木符|。\n|每层增幅|：{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|水の印|{Value1}を得る。\n|木の印|{Value1}を得る。\n|詠唱値|1|につき|:このカードのコストを{Mana}減らす。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n|수부| {Value1} |원소 전개|.\n|목부| {Value1} |원소 전개|.\n|증강 할 때 마다|: {SelfName}의 비용이 {Mana} 감소합니다.    ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|咏唱| {Value1} 个|水符|。\n|咏唱| {Value1} 个|木符|。\n|每层增幅|：{SelfName}的费用减少{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Fire Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火の印|{Value1}を|展開|する。",
+        "ko": "|화부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|火の印|{Value1}を得る。",
+        "ko": "|화부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliFiveSeasonsSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of each turn, trigger the |Passive| effect of each |Sign| casting {Level} time(s). ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン終了時、展開中の各|印|の|パッシブ|効果を{Level}回発動する。",
+        "ko": "매 턴 종료 시, 전개 중인 각 |원소|의 |지속| 효과를 {Level}번 발동합니다.",
+        "zh-Hans": "每个回合结束时，触发每个正在咏唱的|曜符|的|被动|效果 {Level} 次。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時に、得ている|印|の|パッシブ|効果を{Level}回発動する。",
+        "ko": "턴 종료시, |원소|의 |지속| 효과를 추가로 {Level}번 발동합니다.",
+        "zh-Hans": "{PlayerName}的回合结束时，正在咏唱的|曜符|触发|被动效果| {Level} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDiamondHardness",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\nGain {Value1} |Reflection|.\n|Boost| {BoostThreshold1}: Gain {Value2} |Static Charge|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|反射|{Value1}を得る。\n|詠唱値|{BoostThreshold1}:|帯電|{Value2}を得る。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|반사|를 {Value1} 얻습니다.\n|증강| {BoostThreshold1}: |정전기|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n{Value1}|反射|を得る。\n|詠唱値|{BoostThreshold1}: |帯電|{Value2}を得る。\n|詠唱|",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|반사|를 {Value1} 얻습니다.\n|증강| {BoostThreshold1}: |정전기|를 {Value2} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAwakenedSpellbook",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fire Signs| |spellcasted| by {SelfName} doesn't trigger {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}によって|展開|した|火の印|では{SelfName}は発動しない。"
+      },
+      "authorText": {
+        "ja": "{SelfName}によって得た|火の印|で{SelfName}を発動できない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMetalSignSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Gain 3 |Reflection|. \n|Active|: Gain 5 |Reflection|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|지속|: |반사|를 3 얻습니다. \n|발동|: |반사|를 5 얻습니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：获得 3 点|反射|。\n|主动|：获得 5 点|反射|。获得{Mana}。"
+      },
+      "authorText": {
+        "ko": "|지속|: |반사|를 3 얻습니다. \n|발동|: |반사|를 5 얻습니다. <sprite=\\ManaSprite\\ name=\\1\\>를 얻습니다.",
+        "zh-Hans": "|被动|获得 3 点|反射|。\n|主动|获得 5 点|反射|。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellDuplication",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spell Duplication",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "法术复制"
+      },
+      "authorText": {
+        "zh-Hans": "法术复制器"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellPowerGrasp",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Boost| all the cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン開始時、手札の全てのカードの|詠唱値|を1増やす。",
+        "ko": "턴 시작 시, 손의 모든 카드를 |증강|합니다.",
+        "zh-Hans": "每回合开始时，|增幅|手中的所有牌。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "턴 시작시, 손의 모든 카드를 |증강|합니다.    ",
+        "zh-Hans": "{PlayerName}的回合开始时，|增幅|手中的所有牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliObservatory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nAdd {Value1} |Astronomy| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다.\n|천문학|을 {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.\n손에 |천문학|을 {Value1} 가져옵니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCounterSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "If the target enemy intends to perform this action, activate the corresponding effect. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대상 적이 이 행동을 하려는 경우, 해당 효과를 발동합니다."
+      },
+      "authorText": {
+        "ko": "대상 적이 이 행동을 하려는 경우 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriend",
+        "UpgradedExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendA}Add a |Rainbow| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "{FriendA}|채홍|을 한 장 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ko": "{FriendA}|채홍|을 손에 넣습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliFireSignSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Deal 3 Damage to the enemy with the least life. \n|Active|: Deal 5 to the enemy with the least life. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "|被动|：对生命值最低的敌人造成 3 点伤害。\n|主动|：对生命值最低的敌人造成 5 点伤害。获得{Mana}。"
+      },
+      "authorText": {
+        "zh-Hans": "|被动|对生命值最低的敌人造成 3 点伤害。\n|主动|对生命值最低的敌人造成 5 点伤害。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliEarthSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Convert {PassiveAmount} random mana into |Philosopher's Mana|.\n|Active|: Convert {ActiveAmount} random mana into |Philosopher's Mana|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:ランダムなマナ{PassiveAmount}個を|彩色|マナに変換する。\n|アクティブ|:ランダムなマナ{ActiveAmount}個を|彩色|マナに変換する。{Mana}を得る。",
+        "ko": "|지속|: 무작위 마나 {PassiveAmount}개를 |무지갯빛 마나|로 바꿉니다.\n|발동|: 무작위 마나 {ActiveAmount}개를 |무지갯빛 마나|로 바꿉니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：将 {PassiveAmount} 点随机法力转变为|彩色|。\n|主动|：将 {ActiveAmount} 点随机法力转变为|彩色|。获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:ランダムな{PassiveAmount}個のマナを|彩色|マナに変換する。\n|アクティブ|:ランダムな{ActiveAmount}個のマナを|彩色|マナに変換する。{Mana}を得る。\n現在のレベル{Level}",
+        "ko": "|지속|: 무작위 마나를 {PassiveAmount}개 |무지개색 마나|로 바꿉니다.\n|발동|: 무작위 마나를 {ActiveAmount}개 |무지개색 마나|로 바꿉니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：将 {PassiveAmount} 点随机法力转变为|彩色|。\n|主动|：将 {ActiveAmount} 点随机法力转变为彩色。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCounterspell",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Counter Attack|: Gain {Value1} |Graze|.\n|Counter Accurate Attack|: Gain {Block} Block.\n|Counter Spellcard|: Gain {Block} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|カウンター:攻撃|：|グレイズ|{Value1}を得る。\n|カウンター:精密攻撃|：{Block}ブロックを得る。\n|カウンター:スペルカード|：{Block}|バリア|を得る。",
+        "ko": "|대응 공격|: |그레이즈|를 {Value1} 얻습니다.\n|대응 명중 공격|: 방어를 {Block} 얻습니다.\n|대응 스펠 카드|: |보호막|을 {Block} 얻습니다.",
+        "zh-Hans": "|反制攻击|：获得 {Value1} 层|闪避|。\n|反制精准攻击|：获得 {Block} 点格挡。\n|反制符卡|：获得 {Block} 点|护盾|。"
+      },
+      "authorText": {
+        "ja": "|カウンター:攻撃|:|グレイズ|{Value1}を得る。\n|カウンター:精密攻撃|:{Block}ブロックを得る。\n|カウンター:スペルカード|:{Block}|バリア|を得る。",
+        "ko": "|대응 공격|: |그레이즈|를 {Value1} 얻습니다.\n|대응 명중 공격|: |방어|를 {Block} 얻습니다.\n|대응 스펠 카드|: |보호막|을 {Block} 얻습니다.    ",
+        "zh-Hans": "|反制攻击|:获得 {Value1} 层|闪避|。\n|反制精准攻击|:获得 {Block} 点|格挡|。\n|反制符卡|:获得 {Block} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBoostSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Each time a card is played while this card is in the hand, increase the card's |Boost| by 1.\nCards can be |Boosted| up to 9 times.\nCards get additional effects when |Boosted|.\n|Boost| is reset when the card is played while an additional effect has been gained. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "このカードが手札にある間、カードが使用されるたびに、このカードの|詠唱値|が1増える。\n|詠唱値|は最大9まで増える。\n|詠唱値|が一定に達したカードは追加効果を得る。\n追加効果を得た状態でカードを使用すると、|詠唱値|はリセットされる。",
+        "ko": "이 카드가 손에 있는 동안 카드를 사용할 때마다 이 카드의 |증강|이 1 증가합니다.\n카드는 최대 9회까지 |증강|될 수 있습니다.\n카드는 |증강|되면 추가 효과를 얻습니다.\n추가 효과를 얻은 상태로 카드를 사용하면 |증강|이 초기화됩니다."
+      },
+      "authorText": {
+        "ja": "このカードが手札にある状態で他のカードがプレイされるたび、カードの|詠唱値|が1増加する。\n|詠唱値|は最大9まで溜まる。\n一定の|詠唱値|が溜まった|詠唱|カードは追加効果を得る。\n追加効果を得た|詠唱|カードが使用されると|詠唱値|はリセットされる。",
+        "ko": "이 카드가 손에 있는 상태에서 다른 카드를 사용할 때마다 이 카드의 |증강|이 1 증가합니다.\n최대 9회까지 |증강| 가능합니다.\n카드는 |증강될시| 추가 효과를 얻습니다.\n추가 효과를 얻은 카드를 사용할 시 |증강|이 초기화됩니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMagicalResearch",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of {Value1} random |Boost| cards to add to the hand. It |temporarily costs| {Mana} and has |Exile| and |Ethereal|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Value1}枚のランダムな|詠唱|カードから1枚を選び、手札に加える。それは|臨時コスト|{Mana}となり、|廃棄|と|虚無|を持つ。",
+        "ko": "무작위 |증강| 카드 {Value1}장 중 하나를 골라 손으로 가져옵니다. 해당 카드는 |일시적으로| 코스트가 {Mana}로 변경되며, |소멸|과 |휘발성|을 가집니다."
+      },
+      "authorText": {
+        "ja": "{Value1}枚のランダムな一部のパチュリー専用カードから1枚選び、手札に加える。\nそれは|臨時コスト|{Mana}となり、|廃棄|、|虚無|を持つ。\nその後、手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "무작위 |증강|카드 {Value1}장 중 하나를 골라 얻습니다. 그 카드의 비용은 |일시적으로| {Mana}가 되고 |소멸|과 |휘발성|을 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCurrentConductor",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever |Water Sign| triggers, Apply or Add {Value2} |Drowning| to each enemy and trigger |Drowning|.\n|Spellcast| {Value1} |Water Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|水の印|が発動するたび、敵全体に|溺水|{Value2}を与え、その|溺水|を発動させる。\n|水の印|{Value1}を|展開|する。",
+        "ko": "|수부|가 발동할 때마다, 모든 적에게 |침수|를 {Value2} 주고 |침수|를 발동시킵니다.\n|수부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|水の印|の効果が発動するたび、|溺水|{Value2}を敵全体に与え、|溺水|の効果を発動させる。\n|水の印|{Value1}を得る。",
+        "ko": "|수부|가 발동할 때 마다, 모든 적에게 |침수|를 {Value2} 주고 |침수|의 효과를 발동한다.\n|수부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationBlock",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Shield",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "シールド"
+      },
+      "authorText": {
+        "ja": "防御魔法"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAwakenedSpellbook",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| card that has been |Boosted| {Value2} or more times is played, |Spellcast| {Value1} |Fire Sign|.\nWhenever {PlayerName} |Spellcasts|, |Boost| all the cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱値|が{Value2}以上の|詠唱|カードを使用するたび、|火の印|{Value1}を|展開|する。\n{PlayerName}が|展開|するたび、手札の全てのカードの|詠唱値|を1増やす。",
+        "ko": "{Value2}번 이상 |증강|된 |증강| 카드를 사용할 때마다, |화부|를 {Value1} |원소 전개|합니다.\n{PlayerName}이 |원소 전개|할 때마다, 손의 모든 카드를 |증강|합니다.",
+        "zh-Hans": "当打出一张|增幅|层数至少为 {Value2} 的|增幅|牌后，|咏唱| {Value1} 个|火符|。\n每当{PlayerName}|咏唱|时，|增幅|手中的所有牌。"
+      },
+      "authorText": {
+        "ja": "|詠唱値|{Value2}以上の|詠唱|カードをプレイするたび、|火の印|{Value1}を得る。\n{PlayerName}が|印|を得るたび、手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "{Value2}번 이상 |증강|된 카드를 사용할 때 마다, |화부| {Value1} |원소 전개|.\n{PlayerName}가 |원소 전개|할 시, 손의 모든 카드를 |증강|합니다.    ",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|层数至少为 {Value2} 层的|增幅|牌后，|咏唱| {Value1} 个|火符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliOneWeekGirl",
+        "DetailText"
+      ],
+      "sourceLocale": "en",
+      "source": "The |Signs| alternates in the following order:\n|Fire| -> |Water| -> |Wood| -> |Metal| -> |Earth| -> |Sun| -> |Moon|\"",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|印|は以下の順番で切り替わる：\n|火|→|水|→|木|→|金|→|土|→|日|→|月|",
+        "ko": "|원소|는 다음 순서대로 바뀝니다:\n|화| -> |수| -> |목| -> |금| -> |토| -> |일| -> |월|"
+      },
+      "authorText": {
+        "ja": "|印|の順番:\n\"|水|→|木|→|金|→|土|→|日|→|月|→|火|→|水|\"",
+        "ko": "|원소|는 다음 순서대로 바뀝니다.\n|화| -> |수| -> |목| -> |금| -> |토| -> |일| -> |월|    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliFiveSeasons",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of each turn, trigger the |Passive| effect of each |Sign| casting.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時、展開中の全ての|印|の|パッシブ|効果を発動する。",
+        "ko": "턴 종료 시, 전개된 모든 |원소|의 |지속| 효과를 발동합니다.",
+        "zh-Hans": "每回合结束时，触发所有正在咏唱的|曜符|的|被动|效果。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン終了時に、得ている|印|の|パッシブ|効果を発動させる。",
+        "ko": "턴 종료시, |원소 전개|된 |원소|의 |지속| 효과를 추가로 1번 발동합니다.    ",
+        "zh-Hans": "{PlayerName}的回合结束时，正在咏唱的|曜符|触发|被动|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTrilithonShake",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Trilithon Shake",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "トリリトンシェイク",
+        "ko": "트릴리톤 셰이크",
+        "zh-Hans": "三石塔的震动"
+      },
+      "authorText": {
+        "ja": "レイジィトリリトン",
+        "ko": "레이지 트릴리톤",
+        "zh-Hans": "慵懒三石塔"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliOneWeekGirl",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Spellcast {Value1} |Fire sign|.\nAt the start of each turn, |Spellcast| {Value1} |Water Sign|, this |Sign| alternates every turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火の印|{Value1}を展開する。\nターン開始時、|水の印|{Value1}を|展開|する。この|印|は毎ターン切り替わる。",
+        "ko": "|화부|를 {Value1} 원소 전개합니다.\n턴 시작 시, |수부|를 {Value1} |원소 전개|합니다. 이 |원소|는 매 턴 바뀝니다.",
+        "zh-Hans": "咏唱 {Value1} 个|火符|。\n每回合开始时，|咏唱| {Value1} 个|水符|，此|曜符|每回合轮替。"
+      },
+      "authorText": {
+        "ja": "|火の印|{Value1}を得る。\n{PlayerName}のターン開始時、|印|{Value1}を順番に得る。",
+        "ko": "|화부| {Value1} |원소 전개|.\n턴 시작시, |수부| {Value1} |원소 전개|, 매 턴 |원소|가 바뀝니다.    ",
+        "zh-Hans": "|咏唱| {Value1} 个|火符|。\n{PlayerName}的回合开始时，|咏唱| {Value1} 个|水符|。|曜符|的种类每回合都会切换。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSungrazerComet",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: Gain {Value1} |Graze|, or gain {Block} |Block|.\n|Boost| {BoostThreshold1}: Apply both effects instead.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|チョイス|：|グレイズ|{Value1}を得る、もしくは{Block}|ブロック|を得る。\n|詠唱値|{BoostThreshold1}：代わりに両方の効果を得る。",
+        "ko": "|선택|: |그레이즈|를 {Value1} 얻습니다; 혹은 |방어|를 {Block} 얻습니다.\n|증강| {BoostThreshold1}: 대신 두 효과를 모두 적용합니다.",
+        "zh-Hans": "|抉择|：获得 {Value1} 层|闪避|；或获得 {Block} 点|格挡|。\n|增幅| {BoostThreshold1}：改为获得两种效果。"
+      },
+      "authorText": {
+        "ja": "|チョイス|:|グレイズ|{Value1}を得る。もしくは、{Block}|ブロック|を得る。\n|詠唱値|{BoostThreshold1}: 代わりに両方の効果を適用する。\n|詠唱|",
+        "ko": "|선택|: |그레이즈|를 {Value1} 얻습니다. 또는 |방어|를 {Block} 얻습니다.\n|증강| {BoostThreshold1}: 양쪽 다 적용합니다.    ",
+        "zh-Hans": "|抉择|：获得 {Value1} 层|闪避|；或获得 {Block} 点|格挡|。\n|增幅| {BoostThreshold1}：获得两者。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMoonlitChill",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Firepower| and {Value2} |Spirit|.\n|Boost| {BoostThreshold1}: Gain {Value2} additional |Firepower|.\n|Boost| {BoostThreshold2}: Gain {Value1} additional |Spirit|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火力|{Value1}と|霊力|{Value2}を得る。\n|詠唱値|{BoostThreshold1}：追加で|火力|{Value2}を得る。\n|詠唱値|{BoostThreshold2}：追加で|霊力|{Value1}を得る。",
+        "ko": "|화력|을 {Value1} 얻고 |영력|을 {Value2} 얻습니다.\n|증강| {BoostThreshold1}: 추가로 |화력|을 {Value2} 얻습니다.\n|증강| {BoostThreshold2}: 추가로 |영력|을 {Value1} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 点|火力|和 {Value2} 点|灵力|。\n|增幅| {BoostThreshold1}：额外获得 {Value2} 点|火力|。\n|增幅| {BoostThreshold2}：额外获得 {Value1} 点|灵力|。"
+      },
+      "authorText": {
+        "ja": "|火力|{Value1}と|霊力|{Value2}を得る。\n|詠唱値|{BoostThreshold1}: 追加で|火力|{Value2}を得る。\n|詠唱値|{BoostThreshold2}: 追加で|霊力|{Value1}を得る。\n|詠唱|",
+        "ko": "|화력|을 {Value1} 얻고 |영력|을 {Value2} 얻습니다.\n|증강| {BoostThreshold1}: 추가로 |화력|을 {Value2} 얻습니다.\n|증강| {BoostThreshold2}: 추가로 |영력|을 {Value1} 얻습니다.    ",
+        "zh-Hans": "获得 {Value1} 点|火力|和 {Value2} 点|灵力|。\n|增幅| {BoostThreshold1}：额外获得 {Value2} 点 |火力|。\n|增幅| {BoostThreshold2}：额外获得 {Value1} 点|灵力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMoonSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Gain {PassiveAmount} |Block|. \n|Active|: Gain {ActiveAmount} |Block|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:{PassiveAmount}|ブロック|を得る。\n|アクティブ|:{ActiveAmount}|ブロック|を得る。{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:{PassiveAmount}|ブロック|を得る。\n|アクティブ|:{ActiveAmount}|ブロック|を得る。{Mana}を得る。\n現在のレベル{Level}"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliExhibitU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Patchouli| are added to the card pool.\nAt the start of the first turn each combat, add an |Astronomy| to the hand.\nWhenever a card that has been |Boosted| {BoostThreshold1} or more times is played, gain {Value2} Block.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|パチュリー|専用のカードが出現するようになる。\n毎戦闘の最初のターン開始時、|天文学|を手札に加える。\n|詠唱値|が{BoostThreshold1}以上のカードを使用するたび、{Value2}ブロックを得る。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |파츄리|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투 첫 턴 시작 시, |천문학|을 한 장 손으로 가져옵니다.\n{BoostThreshold1}회 이상 |증강|된 카드를 사용할 때마다, 방어를 {Value2} 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}。|帕秋莉|的专属卡牌会加入牌池。\n每场战斗的第一回合开始时，将一张|天文学|加入手中。\n每当打出一张|增幅|层数不小于 {BoostThreshold1} 的牌时，获得 {Value2} 点格挡。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|パチュリー|専用のカードが出現するようになる。\n戦闘開始時、|天文学|を手札に加える。\n|詠唱値|{BoostThreshold1}以上の|詠唱|カードを使用した場合、{Value2}|ブロック|を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |파츄리|의 전용 카드가 카드 풀에 추가됩니다.\n첫 턴 시작시 손에 |천문학|을 1장 가져옵니다.\n{BoostThreshold1}회 이상 |증강|된 카드를 사용할 시, |방어|를 {Value2} 얻습니다.",
+        "zh-Hans": "提供基础法力{Mana}。|帕秋莉|的专属卡牌会加入牌池。\n每场战斗的第一回合开始时，将一张|天文学|加入手中。\n当一张|增幅|层数不小于 {BoostThreshold1} 的牌被打出时， 获得 {Value2} 点格挡。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliPhlogisticPillar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| card is played, gain {Value1} |Barrier|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱|カードを使用するたび、{Value1}|バリア|を得る。",
+        "ko": "|증강| 카드를 사용할 때마다 |보호막|을 {Value1} 얻습니다.",
+        "zh-Hans": "当打出一张|增幅|牌后，获得 {Value1} 点|护盾|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|詠唱|カードを使用するたび、{Value1}|バリア|を得る。",
+        "ko": "|증강| 카드 사용시, |보호막|을 {Value1} 얻습니다.    ",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|牌后，获得 {Value1} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliRapidCharge",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rapid Charge",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "急速充填"
+      },
+      "authorText": {
+        "ja": "速読術"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliNegate",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Counter Attack|: Gain {Block} |Block|.\n|Counter Status|: Gain {Value1} |Ward|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|カウンター:攻撃|：{Block}|ブロック|を得る。\n|カウンター:状態異常|：|庇護|{Value1}を得る。",
+        "ko": "|대응 공격|: |방어|를 {Block} 얻습니다.\n|대응 상태이상|: |비호|를 {Value1} 얻습니다.",
+        "zh-Hans": "|反制攻击|：获得 {Block} 点|格挡|。\n|反制状态|：获得 {Value1} 层|庇护|。"
+      },
+      "authorText": {
+        "ja": "|カウンター:攻撃|: {Block}|ブロック|を得る。\n|カウンター:状態異常|: {Value1}|庇護|を得る。",
+        "ko": "|대응 공격|: |방어|를 {Block} 얻습니다.\n|대응 상태이상|: |비호|를 {Value1} 얻습니다.    ",
+        "zh-Hans": "|反制攻击|：获得 {Block} 点|格挡|。\n|反制状态|获得 {Value1} 层|庇护|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliVoile",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| cards is played, apply the following effects based on its |Boost|:\n{BoostThreshold1}: Draw {Value1} card.\n{BoostThreshold2}: Gain {Mana}.\n{BoostThreshold3}: Gain {Value1} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱|カードを使用するたび、その|詠唱値|に応じて以下の効果を得る：\n{BoostThreshold1}：カードを{Value1}枚引く。\n{BoostThreshold2}：{Mana}を得る。\n{BoostThreshold3}：|火力|{Value1}を得る。",
+        "ko": "|증강| 카드를 사용할 때마다, 그 카드의 |증강|에 따라 다음 효과를 적용합니다:\n{BoostThreshold1}: 카드를 {Value1}장 뽑습니다.\n{BoostThreshold2}: {Mana}를 얻습니다.\n{BoostThreshold3}: |화력|을 {Value1} 얻습니다.",
+        "zh-Hans": "当打出一张|增幅|牌后，根据其|增幅|层数获得以下效果：\n{BoostThreshold1} 层：抽 {Value1} 张牌。\n{BoostThreshold2} 层：获得{Mana}。\n{BoostThreshold3} 层：获得 {Value1} 点|火力|。"
+      },
+      "authorText": {
+        "ja": "プレイした|詠唱|カードに以下の効果を追加する。\n|詠唱値|{BoostThreshold1}: カードを{Value1}枚引く。\n|詠唱値|{BoostThreshold2}: {Mana}を得る。\n|詠唱値|{BoostThreshold3}: |火力|{Value1}を得る。",
+        "ko": "|증강| 카드를 사용할 때 마다, 그 카드의 |증강|을 기준으로 다음과 같은 효과를 적용합니다.\n{BoostThreshold1}: 카드를 뽑습니다.\n{BoostThreshold2}: {Mana}를 얻습니다.\n{BoostThreshold3}: |화력|을 {Value1} 얻습니다.    ",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|牌后，根据其|增幅|层数获得以下效果：\n{BoostThreshold1} 层：抽 {Value1} 张牌。\n{BoostThreshold2} 层：获得{Mana}。\n{BoostThreshold3} 层：获得 {Value1} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliArcaneWard",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Arcane Ward",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "비전 수호"
+      },
+      "authorText": {
+        "ko": "미지의 방패"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDiamondRing",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Sun Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|日の印|{Value1}を|展開|する。",
+        "ko": "|일부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|日の印|{Value1}を得る。",
+        "ko": "|일부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTeaBreak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nRemove {PlayerName}'s |Vulnerable|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ライフを{Value1}回復する。\n{PlayerName}の|弱体|を解除する。",
+        "ko": "체력을 {Value1} 회복합니다.\n{PlayerName}의 |취약|을 제거합니다."
+      },
+      "authorText": {
+        "ja": "ライフを{Value1}回復する。\n{PlayerName}の|弱体|を解除する。 ",
+        "ko": "체력을 {Value1} 회복합니다.\n{PlayerName}의 |취약|을 제거합니다.     "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliJellyfishPrincess",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|For each {ManaBlue} spent|: Deal {Damage} damage to each enemy.\n|For each {ManaBlack} spent|: |Spellcast| {Value1} |Moon Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|{ManaBlue}を支払うごとに|：敵全体に{Damage}ダメージを与える。\n|{ManaBlack}を支払うごとに|：|月の印|{Value1}を|展開|する。",
+        "ko": "|{ManaBlue}를 지불할 때마다|: 모든 적에게 피해를 {Damage} 줍니다.\n|{ManaBlack}를 지불할 때마다|: |월부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|{ManaBlue}につき|: 敵全体に{Damage}ダメージを与える。\n|{ManaBlack}につき|: |月の印|{Value1}を得る。",
+        "ko": "|{ManaBlue}를 지불할 시|: 모든 적에게 피해를 {Damage} 줍니다.\n|{ManaBlack}를 지불할 시|: |월부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSungrazerComet",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliPhlogisticPillarSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| card is played, gain {Level} |Barrier|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱|カードが使用されるたび、{Level}|バリア|を得る。",
+        "ko": "|증강| 카드를 사용할 때마다, |보호막|을 {Level} 얻습니다.",
+        "zh-Hans": "每当打出一张|增幅|牌后，获得 {Level} 点|护盾|。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}が|詠唱|カードを使用するたび、{Level}|バリア|を得る。",
+        "ko": "|증강| 카드 사용시, |보호막|을 {Level} 얻습니다.",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|牌后，获得 {Level} 点|护盾|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMercuryPoisoning",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value2} |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|脱力|{Value2}を与える。",
+        "ko": "|허약|을 {Value2} 줍니다.",
+        "zh-Hans": "施加 {Value2} 回合|虚弱|。"
+      },
+      "authorText": {
+        "ja": "|脱力|{Value2}を与える。.",
+        "ko": "|허약|을 {Value2} 줍니다.    ",
+        "zh-Hans": "施加 {Value2} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSilverDragon",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Spellcast| {Value1} |Metal Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|金の印|{Value1}を|展開|する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|금부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|金の印|{Value1}を得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|금부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreation",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nChoose {Value2} additional effect, gain their effects.\n|Boost| {BoostThreshold1}, {BoostThreshold2} and {BoostThreshold3}: Choose {Value2} additional effect, gain their effects.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n追加効果を{Value2}つ選び、その効果を得る。\n|詠唱値|{BoostThreshold1}、{BoostThreshold2}、{BoostThreshold3}：さらに追加効果を{Value2}つ選び、その効果を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n추가 효과를 {Value2}개 선택해 그 효과를 얻습니다.\n|증강| {BoostThreshold1}, {BoostThreshold2}, {BoostThreshold3}: 추가 효과를 {Value2}개 더 선택해 그 효과를 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n4枚の|魔法|から1枚まで選び、その効果を得る。\n|詠唱値|{BoostThreshold1}: 2枚まで選べる。\n|詠唱値|{BoostThreshold2}: 3枚まで選べる。\n|詠唱値|{BoostThreshold3}: 4枚まで選べる。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n추가효과를 {Value2}번 선택해 그 효과를 얻습니다.\n|증강| {BoostThreshold1}, {BoostThreshold2}, {BoostThreshold3}: 추가효과를 {Value2}번 선택해 그 효과를 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSignKeywordSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain the corresponding |Sign|.\nThe |Sign| |Passive| effect triggers when gained and at the start of each turn.\nAt the start of the Player 3rd turn after the |Sign| was gained, remove it and triggers the |Sign| |Active| effect instead. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "対応する|印|を得る。\n|印|の|パッシブ|効果は、獲得時および毎ターン開始時に発動する。\n|印|を獲得してから3回目の自分のターン開始時に、それを取り除き、代わりに|印|の|アクティブ|効果を発動する。"
+      },
+      "authorText": {
+        "ja": "対応する|印|を得る。\n|印|の|パッシブ|効果は|印|の獲得時および{PlayerName}のターンの開始時に発動する。\n|印|を獲得してから3ターン後の{PlayerName}のターン開始時に|印|の|アクティブ|効果を発動し、その|印|は取り除かれる。\n後から同じ|印|を得ても、|アクティブ|効果が発動するまでのターン数は増減しない。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliPhlogisticRain",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} times.\n|Boost| {BoostThreshold1}: Gain {Mana} and draw {Value1} card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|詠唱値|{BoostThreshold1}：{Mana}を得て、カードを{Value1}枚引く。",
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|증강| {BoostThreshold1}: {Mana}를 얻고 카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|詠唱値|{BoostThreshold1}: {Mana}を得て、カードを{Value1}枚引く。\n|詠唱|",
+        "ko": "피해를 {Damage} 만큼 {Value2}번 줍니다.\n|증강| {BoostThreshold1}: {Mana}를 얻고 카드를 {Value1}장 뽑습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellMastery",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nDraw {Value1} card{Value1:plural one='' other='s'}.\nEach |Boost| card in hand |temporarily costs| {Mana} less.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nカードを{Value1}枚引く。\n手札の全ての|詠唱|カードの|臨時コスト|を{Mana}減らす。",
+        "ko": "피해를 {Damage} 줍니다.\n카드를 {Value1}장 뽑습니다.\n손에 있는 모든 |증강| 카드의 코스트가 |일시적으로| {Mana} 감소합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n抽 {Value1} 张牌。\n手中所有|增幅|牌的费用|暂时降低|{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\nカードを{Value1}枚引く。\n手札の|詠唱|カードは|臨時コスト|が{Mana}減少する。",
+        "ko": "피해를 {Damage} 줍니다.  \n카드를 {Value1}장 뽑습니다.  \n손에 있는 각 |증강| 카드는 이번 턴 동안 비용이 {Mana} 줄어듭니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|增幅| {BoostThreshold1}：将一张|水花|放入手中。\n|增幅| {BoostThreshold2}：并将其|升级|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDiamondRing",
+        "ExtraDescription2"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Moon Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|月の印|{Value1}を|展開|する。",
+        "ko": "|월부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|月の印|{Value1}を得る。",
+        "ko": "|월부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTwinspell",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card.\n|While in hand|: When a |Boost| card is played, transform {SelfName} card into a copy of that card for the rest of combat and gain its |Boost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|手札効果|：|詠唱|カードを使用した時、戦闘終了まで{SelfName}をそのカードの複製に変化させ、その|詠唱値|を引き継ぐ。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|손에 있을 경우|: |증강| 카드를 사용하면, 이번 전투 동안 {SelfName}을 해당 카드의 복사본으로 바꾸고 그 |증강|을 얻습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n|手牌中|：当打出一张|增幅|牌后，{SelfName}在本场战斗中变形为该牌的复制，并获得其|增幅|层数。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|手札効果|:|詠唱|カードを使用した場合、戦闘終了までこのカードはその|詠唱|カードに変化する。それは|詠唱値|を引き継ぎ、|複製|を持つ。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|손에 있을 시|:|증강| 카드를 사용시, 남은 전투 동안 {SelfName}을 해당 카드의 복사본으로 바꾸고 그 |증강|도 얻습니다.    ",
+        "zh-Hans": "抽 {Value1} 张牌。    |手牌中|：当{PlayerName}打出一张|增幅|牌后，{SelfName}在本场战斗中变形为其复制，并获得其|增幅|层数。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriendSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Fire Signs| deal damage {Level} additional time{Level:plural one='' other='s'} for the rest of combat. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "この戦闘中、|火の印|は追加で{Level}回ダメージを与える。",
+        "ko": "이번 전투 동안 |화부|가 피해를 {Level}번 추가로 줍니다.",
+        "zh-Hans": "本场战斗中，|火符|额外造成 {Level} 次伤害。"
+      },
+      "authorText": {
+        "ja": "この戦闘中、|火の印|のダメージを{Level}倍分増やす。",
+        "ko": "이번 전투에서 |화부|가 피해를 추가로 {Level}번 더 줍니다.",
+        "zh-Hans": "|火符|在本场战斗中额外造成 {Level} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliLavaCromlech",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nWhenever a |Sign| is cast, {SelfName} deals {Value1} additional damage for the rest of combat.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|印|を展開するたび、この戦闘中{SelfName}のダメージが{Value1}増加する。",
+        "ko": "피해를 {Damage} 줍니다.\n|원소|가 전개될 때마다 이번 전투에서 {SelfName}의 피해량이 {Value1} 증가합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n每当咏唱一个|曜符|，本场战斗中{SelfName}的伤害提高 {Value1} 点。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|印|を得るたびに、戦闘終了までダメージ{Value1}増加。",
+        "ko": "피해를 {Damage} 줍니다.\n이 전투에서 |원소 전개|된 |원소|마다 추가로 피해를 {Value1} 줍니다.    ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n本场战斗中每|咏唱|过一个|曜符|，额外造成 {Value1} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCountersquall",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Countersquall",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대응 돌풍"
+      },
+      "authorText": {
+        "ko": "대응전투"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGirlOfShade",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Girl of Shade",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "日陰の少女"
+      },
+      "authorText": {
+        "ja": "得体の知れない魔法の元"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalTriangle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Elemental Triangle",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "엘리멘탈 트라이앵글"
+      },
+      "authorText": {
+        "ko": "엘리멘틀 트라이앵글"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Boost| {BoostThreshold1}, {BoostThreshold2} and {BoostThreshold3}: Choose {Value2} additional effect, gain their effects.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}、{BoostThreshold2}、{BoostThreshold3}：追加効果を{Value2}つ選び、その効果を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}, {BoostThreshold2}, {BoostThreshold3}: 추가 효과를 {Value2}개 선택해 그 효과를 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}: 4枚の|魔法|から1枚まで選び、その効果を得る。\n|詠唱値|{BoostThreshold2}: 2枚まで選べる。\n|詠唱値|{BoostThreshold3}: 3枚まで選べる。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}, {BoostThreshold2}, {BoostThreshold3}: 추가효과를 {Value2}번 선택해 그 효과를 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGreenStorm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|For each Boost|: Deal damage an additional time.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|詠唱値1につき|:追加でダメージを1回与える。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|증강 1회당|: 피해를 1회 추가로 줍니다.",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|每层增幅|：额外造成一次伤害。"
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|詠唱値|2:このカードのダメージを与える回数は|詠唱値|+1。\n|詠唱|",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|증강 할 때 마다|: 추가로 1회 공격합니다.    ",
+        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n|每层充能|：额外造成一次伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliFatesHand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\n|For each Boost|: {SelfName} costs {Mana} less to play.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|詠唱値1につき|：{SelfName}のコストを{Mana}減らす。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|증강마다|: {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n|每层增幅|：{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|詠唱値|1につき: このカードのコストを{Mana}減らす。\n|詠唱|",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|증강 할 때 마다|: {SelfName}의 비용이 {Mana} 감소합니다.    ",
+        "zh-Hans": "抽 {Value1} 张牌。\n|每层增幅|： {SelfName} 的费用减少{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGirlOfKnowledge",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Girl of Knowledge",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "지식의 소녀"
+      },
+      "authorText": {
+        "ko": "지혜의 소녀"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliWaterSignSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Gain {PassiveAmount} |Barrier|. \n|Active|: Gain {ActiveAmount} |Barrier|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:{PassiveAmount}|バリア|を得る。\n|アクティブ|:{ActiveAmount}|バリア|を得る。{Mana}を得る。",
+        "zh-Hans": "|被动|：获得 {PassiveAmount} 点|护盾|。\n|主动|：获得 {ActiveAmount} 点|护盾|。获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:{PassiveAmount}|バリア|を得る。\n|アクティブ|:{ActiveAmount}|バリア|を得る。{Mana}を得る。\n現在のレベル{Level}",
+        "zh-Hans": "|被动|获得 {PassiveAmount} 点|护盾|。\n|主动|获得 {ActiveAmount} 点|护盾|。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBlockB",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Moonlight Shadow",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "月光之影"
+      },
+      "authorText": {
+        "zh-Hans": "虚无精灵"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGingerDust",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ginger Dust",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ジンジャダスト",
+        "ko": "진저 더스트",
+        "zh-Hans": "生姜之尘"
+      },
+      "authorText": {
+        "ja": "ジンジャガスト",
+        "ko": "실피 호른",
+        "zh-Hans": "风灵的角笛f"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDoyouSpear",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\nGain {Mana}. \nWhen an enemy is defeated using {SelfName}, Gain {ManaDefeat}.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n{Mana}を得る。\n{SelfName}で敵を撃破した場合、{ManaDefeat}を得る。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{Mana}を得る。\n{SelfName}で敵を撃破した場合、{ManaDefeat}を得る。   "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTwinspell",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card.\n|While in hand|: When a |Boost| card is played, transform {SelfName} card into an |Upgraded| copy of that card for the rest of combat and gain its |Boost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|手札効果|：|詠唱|カードを使用した時、戦闘終了まで{SelfName}をそのカードの|アップグレード|済みの複製に変化させ、その|詠唱値|を引き継ぐ。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|손에 있을 경우|: |증강| 카드를 사용하면, 이번 전투 동안 {SelfName}을 해당 카드의 |강화된| 복사본으로 바꾸고 그 |증강|을 얻습니다.",
+        "zh-Hans": "抽 {Value1} 张牌。\n|手牌中|：当打出一张|增幅|牌后，{SelfName}在本场战斗中变形为该牌|升级|后的复制，并获得其|增幅|层数。"
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|手札効果|:|詠唱|カードを使用した場合、戦闘終了までこのカードは|アップグレード|済みのその|詠唱|カードに変化する。それは|詠唱値|を引き継ぎ、|複製|を持つ。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|손에 있을 시|: |증강| 카드를 사용시, 남은 전투 동안 {SelfName}을 해당 카드의 |강화된| 복사본으로 바꾸고 그 |증강|도 얻습니다.    ",
+        "zh-Hans": "抽 {Value1} 张牌。    |手牌中|：当{PlayerName}打出一张|增幅|牌后，{SelfName}在本场战斗中变形为其|升级|后的复制，并获得其|增幅|层数。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellPowerGrasp",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "|Boost| all the cards in hand.\nAt the start of each turn, |Boost| all the cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札の全てのカードの|詠唱値|を1増やす。\nターン開始時、手札の全てのカードの|詠唱値|を1増やす。",
+        "ko": "손의 모든 카드를 |증강|합니다.\n턴 시작 시, 손의 모든 카드를 |증강|합니다.",
+        "zh-Hans": "|增幅|手中的所有牌。\n每回合开始时，|增幅|手中的所有牌。"
+      },
+      "authorText": {
+        "ja": "手札の|詠唱|カードの|詠唱値|を1増やす。\n{PlayerName}のターン開始時、手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "손의 모든 카드를 |증강|합니다.\n턴 시작시, 손의 모든 카드를 |증강|합니다.    ",
+        "zh-Hans": "|增幅|手中的所有牌。\n{PlayerName}的回合开始时，|增幅|手中的所有牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliNoachianDeluge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n{SelfName} can be |Boosted| any number of times.\n|For each Boost|: Deal {Value1} additional damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n{SelfName}の|詠唱値|に上限はない。\n|詠唱値1につき|:追加で{Value1}ダメージを与える。",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}는 횟수 제한 없이 |증강|될 수 있습니다.\n|증강 1회당|: 추가로 피해를 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n{SelfName}の|詠唱値|上限は無い。\n|詠唱値|1|につき|: ダメージ{Value1}増加。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n{SelfName}는 몇번이고 |증강|될 수 있습니다.\n|증강 할 때 마다|: 추가로 피해를 {Value1} 줍니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliObservatory",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Observatory",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "천문대"
+      },
+      "authorText": {
+        "ko": "전망대"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAttackB",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Source of Magic",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "魔力之源"
+      },
+      "authorText": {
+        "zh-Hans": "钻石刀刃"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliEveryAngleShot",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Boost| {BoostThreshold1}: At the start of {PlayerName}'s next turn, return {SelfName} from the |Exile| pile to the hand. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}：次の{PlayerName}のターン開始時、|廃棄|された{SelfName}を手札に戻す。",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}: {PlayerName}의 다음 턴 시작 시, |소멸|된 {SelfName}을 손으로 되돌립니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|增幅| {BoostThreshold1}：{PlayerName}的下回合开始时，将被|放逐|的{SelfName}移回手中。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}: 使用して|廃棄|されたこのカードを次の{PlayerName}のターン開始時に廃棄場から手札に戻す。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}: {PlayerName}의 다음 턴 시작시, |소멸|한 {SelfName}을 손으로 가져옵니다.    ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|增幅| {BoostThreshold1}：将一张{SelfName}加入手中，它具有|放逐|和|虚无|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCounterSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "If the target enemy intends to perform this action, activate the corresponding effect. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "대상 적이 이 행동을 하려는 경우, 해당 효과를 발동합니다."
+      },
+      "authorText": {
+        "ko": "대상 적이 이 행동을 하려는 경우 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMoongazing",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd {Value1} |Astronomy| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다.\n|천문학|을 {Value1}장 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다.\n손에 |천문학|을 {Value1} 가져옵니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGrandIncantation",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| card is played, deal damage to the enemy with the most life equal to that card's |Boost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱|カードを使用するたび、ライフが最も多い敵にそのカードの|詠唱値|に等しいダメージを与える。",
+        "ko": "|증강| 카드를 사용할 때마다, 체력이 가장 많은 적에게 해당 카드의 |증강| 수치만큼 피해를 줍니다.",
+        "zh-Hans": "当打出一张|增幅|牌后，对生命值最高的敌人造成等同于其|增幅|层数的伤害。"
+      },
+      "authorText": {
+        "ja": "|詠唱|カードがプレイされるたび、最もライフの多い敵にそのカードの|詠唱値|に等しい数のダメージを与える。",
+        "ko": "|증강| 카드를 사용할 때 마다 해당 카드의 |증강|만큼 체력이 가장 많은 적에게 피해를 줍니다.    ",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|牌后，对生命值最高的敌人造成等于其|增幅|层数的伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliPhilosopherStone",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Fire Sign|.\n|Spellcast| {Value1} |Water Sign|.\n|Spellcast| {Value1} |Wood Sign|.\n|Spellcast| {Value1} |Metal Sign|.\n|Spellcast| {Value1} |Earth Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火の印|{Value1}を|展開|する。\n|水の印|{Value1}を|展開|する。\n|木の印|{Value1}を|展開|する。\n|金の印|{Value1}を|展開|する。\n|土の印|{Value1}を|展開|する。",
+        "ko": "|화부|를 {Value1} |원소 전개|합니다.\n|수부|를 {Value1} |원소 전개|합니다.\n|목부|를 {Value1} |원소 전개|합니다.\n|금부|를 {Value1} |원소 전개|합니다.\n|토부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|火の印|{Value1}を得る。\n|水の印|{Value1}を得る。\n|木の印|{Value1}を得る。\n|金の印|{Value1}を得る。\n|土の印|{Value1}を得る。",
+        "ko": "|화부| {Value1} |원소 전개|.\n|수부| {Value1} |원소 전개|.\n|목부| {Value1} |원소 전개|.\n|금부| {Value1} |원소 전개|.\n|토부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMetalFatigue",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Metal Sign|.\nApply {Value2} |Firepower Down|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|金の印|{Value1}を|展開|する。\n|火力ダウン|{Value2}を与える。",
+        "ko": "|금부|를 {Value1} |원소 전개|합니다.\n|화력 소실|을 {Value2} 줍니다.",
+        "zh-Hans": "|咏唱| {Value1} 个|金符|。\n施加 {Value2} 点|失去火力|。"
+      },
+      "authorText": {
+        "ja": "|金の印|{Value1}を得る。\n|火力ダウン|{Value2}を与える。",
+        "ko": "|금부| {Value1} |원소 전개|.\n|화력 저하|를 {Value2} 줍니다.    ",
+        "zh-Hans": "|咏唱| {Value1} 个|金符|。\n施加 {Value2} 层|失去火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "UltimateSkill",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "UltimateSkillsEn.yaml",
+        "UltimateSkillsJa.yaml",
+        "UltimateSkillsKo.yaml",
+        "UltimateSkillsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliUltB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage .\n|Spellcast| {Value1} |Moon Sign|.\n|Accurate|",
+      "sourceResource": "UltimateSkillsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|月の印|{Value1}を|展開|する。\n|精密|",
+        "ko": "피해를 {Damage} 줍니다.\n|월부|를 {Value1} |원소 전개|합니다.\n|명중|"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|月の印|{Value1}を得る。\n|精密|",
+        "ko": "피해를 {Damage} 줍니다.\n|월부| {Value1} |원소 전개| .\n|명중|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCondensedBubble",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} times.\n|For each Boost|: Deal {Value1} additional damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|詠唱値1につき|：与えるダメージが{Value1}増加する。",
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|증강마다|: 추가로 피해를 {Value1} 줍니다.",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value2} 次。\n|每层增幅|：额外造成 {Value1} 点伤害。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|詠唱値|1|につき|: 与えるダメージを{Value1}増やす。\n|詠唱|",
+        "ko": "피해를 {Damage} 만큼 {Value2}번 줍니다.\n|증강 할 때 마다|: 추가로 피해를 {Value1} 줍니다.    ",
+        "zh-Hans": "造成 {Damage} 点伤害 {Value2} 次。\n|每层增幅|额外造成 {Value1} 点伤害。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSilentSelene",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\n|Spellcast| {Value1} |Moon Sign|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|月の印|{Value1}を|展開|する。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|월부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|月の印|{Value1}を得る。  ",
+        "ko": "|방어|를 {Block} 얻습니다.\n|월부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDiamondRing",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Diamond Ring",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ダイアモンドリング"
+      },
+      "authorText": {
+        "ja": "ロイヤルダイアモンドリング"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalTriangleFire",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Fire Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火の印|{Value1}を|展開|する。",
+        "ko": "|화부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|火の印|{Value1}を得る。",
+        "ko": "|화부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTheUnmovingGreatLibrarySe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "The Unmoving Great Library",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "動かない大図書館"
+      },
+      "authorText": {
+        "ja": "大図書館の魔女"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliWoodSignSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Increase this |Sign's| |Active| damage by 4.\n|Active|: Deal 4 to the enemy with the most life. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|パッシブ|:この|印|の|アクティブ|ダメージを4増やす。\n|アクティブ|:ライフが最も多い敵に4ダメージを与える。{Mana}を得る。",
+        "ko": "|지속|: 이 |원소|의 |발동| 피해가 4 증가합니다.\n|발동|: 체력이 가장 많은 적에게 피해를 4 줍니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：使此|曜符|的|主动|效果伤害提高 4 点。\n|主动|：对生命值最高的敌人造成 4 点伤害。获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "|パッシブ|:|木の印|の|アクティブ|ダメージを4増やす。\n|アクティブ|:ライフが最も多い敵に4ダメージを与える。{Mana}を得る。",
+        "ko": "|지속|: |목부|의 |발동| 피해가 4 증가합니다.\n|발동|: 체력이 가장 많은 적에게 피해를 4 줍니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：|主动效果|造成的伤害提升 5 点。\n|主动|：对生命值最高的敌人造成 5 点伤害。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliIntelligenceSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Intelligence| increases the effectiveness of |Spellcasted Signs|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|知力|は|展開した印|の効果を増やす。",
+        "ko": "|지혜|는 |원소 전개된 원소|의 효과를 증가시킵니다."
+      },
+      "authorText": {
+        "ja": "知力を得る。\n知力は|印|による効果の値を増加させる。マナを増やす|アクティブ|効果は|知力|の影響を受けない。",
+        "ko": "|지혜|는 |원소 전개|된 |원소|의 효과를 증가시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAstronomy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card.\n|Boost| {BoostThreshold1}: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|詠唱値|{BoostThreshold1}：{Mana}を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|증강| {BoostThreshold1}: {Mana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|詠唱値|{BoostThreshold1}: {Mana}を得る。\n|詠唱|",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|증강| {BoostThreshold1}: {Mana}를 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAwakenedSpellbookSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| card that has been |Boosted| {BoostThreshold1} or more times is played, |Spellcast| {Level} |Fire Sign|.\nWhenever {PlayerName} |Spellcasts|, |Boost| all the cards in the hand time{Level:plural one='' other='s'} {Level}.",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱値|{BoostThreshold1}以上の|詠唱|カードが使用されるたび、|火の印|{Level}を|展開|する。\n{PlayerName}が|展開|するたび、手札のカードすべての|詠唱値|を{Level}増やす。",
+        "ko": "{BoostThreshold1}회 이상 |증강|된 |증강| 카드를 사용할 때마다, |화부|를 {Level} |원소 전개|합니다.\n{PlayerName}가 |원소 전개|할 때마다, 손의 모든 카드를 {Level}번 |증강|합니다.",
+        "zh-Hans": "每当打出一张|增幅|层数至少为 {BoostThreshold1} 层的|增幅|牌后，|咏唱| {Level} 个|火符|。\n每当{PlayerName}|咏唱|时，|增幅|手中的所有牌 {Level} 次。"
+      },
+      "authorText": {
+        "ja": "|詠唱値|{BoostThreshold1}以上の|詠唱|カードをプレイするたび、|火の印|{Level}を得る。\n{PlayerName}が|印|を得るたび、手札の|詠唱|カードの|詠唱値|を{Level}増やす。\n{SelfName}によって得た|火の印|で{SelfName}を発動できない。",
+        "ko": "{BoostThreshold1}번 이상 |증강|된 카드를 사용할 때 마다, |화부| {Level} |원소 전개|.",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|层数至少为 {BoostThreshold1} 层的|增幅|牌后，|咏唱| {Level} 个|火符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalTriangleWater",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Water Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|水の印|{Value1}を|展開|する。",
+        "ko": "|수부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "|水の印|{Value1}を得る。",
+        "ko": "|수부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCountersquall",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Counter Attack|: Deal {Damage} damage and Gain {Block} |Block|.\n|Counter Debuff|: Gain {Value1} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|カウンター:攻撃|：{Damage}ダメージを与え、{Block}|ブロック|を得る。\n|カウンター:デバフ|：|加護|{Value1}を得る。",
+        "ko": "|대응 공격|: 피해를 {Damage} 주고 |방어|를 {Block} 얻습니다.\n|대응 약화|: |부적|을 {Value1} 얻습니다.",
+        "zh-Hans": "|反制攻击|：造成 {Damage} 点伤害，获得 {Block} 点|格挡|。\n|反制减益|：获得 {Value1} 层|护身符|。"
+      },
+      "authorText": {
+        "ja": "|カウンター:攻撃|{Damage}ダメージを与え、{Block}|ブロック|を得る。\n|カウンター:デバフ|:{Value1}|加護|を得る。",
+        "ko": "|대응 공격|: 피해를 {Damage} 주고 |방어|를 {Block} 얻습니다.\n|대응 약화|: |부적|을 {Value1} 얻습니다.    ",
+        "zh-Hans": "|反制攻击|：造成 {Damage} 点伤害，获得 {Block} 点|格挡|。\n|反制减益|获得 {Value1} 层|护身符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliBlockU",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Midnight Studies",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "午夜研习"
+      },
+      "authorText": {
+        "zh-Hans": "北极冷风"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGirlOfShadeSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Girl of Shade",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "日陰の少女"
+      },
+      "authorText": {
+        "ja": "得体の知れない魔法の元"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalManipulation",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage {Value2} times.\n|Spellcast| {Value1} |{Sign} Sign|.\nTrigger |{Sign} Sign's| |Passive| effect.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|{Sign}印|{Value1}を|展開|する。\n|{Sign}印|の|パッシブ|効果を発動する。",
+        "ko": "피해를 {Damage}씩 {Value2}번 줍니다.\n|{Sign}부|를 {Value1} |원소 전개|합니다.\n|{Sign}부|의 |지속| 효과를 발동합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを{Value2}回与える。\n|{Sign}印|{Value1}を得る。\n|{Sign}印|の|パッシブ|効果を発動させる。",
+        "ko": "피해를 {Damage} 만큼 {Value2}번 줍니다.\n|{Sign} 부| {Value1} |원소 전개|.\n|원소 전개|된 |{Sign} 부|의 |지속| 능력을 발동합니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTeaBreak",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} life.\nRemove {PlayerName}'s |Lock On|, |Vulnerable| and |Weak|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "체력을 {Value1} 회복합니다.\n{PlayerName}의 |록온|, |취약|, |허약|을 제거합니다.",
+        "zh-Hans": "恢复 {Value1} 点生命。\n移除{PlayerName}的|锁定|、|易伤|和|虚弱|。"
+      },
+      "authorText": {
+        "ko": "체력을 {Value1} 회복합니다.\n{PlayerName}의 |취약|, |록온|, |허약|을 제거합니다.    ",
+        "zh-Hans": "恢复 {Value1} 点生命。\n移除{PlayerName}的|锁定|，|易伤|和|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliVoileSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever a |Boost| cards is played, apply the following effects based on its |Boost|:\n{BoostThreshold1}: Draw {Level} cards.\n{BoostThreshold2}: Gain {Mana}.\n{BoostThreshold3}: Gain {Level} |Firepower|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱|カードが使用されるたび、その|詠唱値|に応じて以下の効果を得る:\n{BoostThreshold1}:カードを{Level}枚引く。\n{BoostThreshold2}:{Mana}を得る。\n{BoostThreshold3}:|火力|{Level}を得る。",
+        "zh-Hans": "每当打出一张|增幅|牌后，根据其|增幅|层数触发以下效果：\n{BoostThreshold1}：抽 {Level} 张牌。\n{BoostThreshold2}：获得{Mana}。\n{BoostThreshold3}：获得 {Level} 点|火力|。"
+      },
+      "authorText": {
+        "ja": "プレイした|詠唱|カードに以下の効果を追加する。\n|詠唱値|{BoostThreshold1}:カードを{Level}枚引く。\n|詠唱値|{BoostThreshold2}:{Mana}を得る。\n|詠唱値|{BoostThreshold3}:|火力|{Level}を得る。",
+        "zh-Hans": "当{PlayerName}打出一张|增幅|牌后，根据其|增幅|层数触发以下效果：\n{BoostThreshold1}：抽 {Level} 张牌。\n{BoostThreshold2}：获得{Mana}。\n{BoostThreshold3}获得 {Level} 点|火力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAttackB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriend",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "{FriendS}|Spellcast| {Value1} |Fire Sign|.\n{FriendP}Draw {Value1} card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{FriendS}|火の印|{Value1}を|展開|する。\n{FriendP}カードを{Value1}枚引く。",
+        "ko": "{FriendS}|화부|를 {Value1} |원소 전개|합니다.\n{FriendP}카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ja": "{FriendS}|火の印|{Value1}を得る。\n{FriendP}カードを{Value1}枚引く。",
+        "ko": "{FriendS}|화부| {Value1} |원소 전개|.\n{FriendP}카드를 {Value1}장 뽑습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationDraw",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} card.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "카드를 {Value1}장 뽑습니다."
+      },
+      "authorText": {
+        "ko": "카드를 {Value1}장 뽑습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationWeak",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Calm",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "鎮静"
+      },
+      "authorText": {
+        "ja": "弱体魔法"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationWeak",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value2} |Weak| to each enemy.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|脱力|{Value2}を与える。",
+        "ko": "모든 적에게 |허약|을 {Value2} 줍니다.",
+        "zh-Hans": "对所有敌人施加 {Value2} 回合|虚弱|。"
+      },
+      "authorText": {
+        "ja": "|脱力|{Value2}を敵全体に与える。",
+        "ko": "모든 적에게 |허약|을 {Value2} 줍니다.    ",
+        "zh-Hans": "对所有敌人施加 {Value2} 层|虚弱|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSummerRed",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card in the hand, it gains |Retain| this turn.\nIf it's a |Boost| Card, |Boost| it {Value2} times.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value1}枚まで選び、このターンの間|保留|を与える。\nそれが|詠唱|カードなら、|詠唱値|を{Value2}増やす。",
+        "ko": "손의 카드를 최대 {Value1}장 고릅니다. 그 카드는 이번 턴 동안 |보존|을 얻습니다.\n그 카드가 |증강| 카드라면, {Value2}번 |증강|합니다.",
+        "zh-Hans": "选择手中至多 {Value1} 张牌，使其在本回合获得|保留|。\n如果它是|增幅|牌，|增幅|它 {Value2} 次。"
+      },
+      "authorText": {
+        "ja": "手札を{Value1}枚選び、1ターン|保留|する。\n|詠唱|カードを選んだ場合、|詠唱値|を{Value2}増やす。",
+        "ko": "손에서 카드를 {Value1}장 고르고, 이 턴 |보존|을 부여합니다.\n그 카드가 |증강|카드라면, {Value2}번 |증강|합니다.    ",
+        "zh-Hans": "选择手中的至多 {Value1} 张牌，|保留|它们一回合。\n如果选择了|增幅|牌，还会|增幅|它  {Value2} 次。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKnowledgeSeeker",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Intelligence|.\n|Boost| {BoostThreshold1}: Gain {Value2} additional |Intelligence|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|知力|{Value1}を得る。\n|詠唱値|{BoostThreshold1}:追加で|知力|{Value2}を得る。",
+        "ko": "|지혜|를 {Value1} 얻습니다.\n|증강| {BoostThreshold1}: |지혜|를 추가로 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 点|魔力|。\n|增幅| {BoostThreshold1}：额外获得 {Value2} 点|魔力|。"
+      },
+      "authorText": {
+        "ja": "|知力|{Value1}を得る。\n|詠唱値|{BoostThreshold1}: 追加で|知力|{Value2}を得る。\n|詠唱|",
+        "ko": "|지혜|를 {Value1} 얻습니다.\n|증강| {BoostThreshold1}: |지혜|를 추가로 {Value2} 얻습니다.    ",
+        "zh-Hans": "获得 {Value1} 点|魔力|。\n|增幅| {BoostThreshold1}：不会|放逐|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliCurrentConductorSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever |Water Sign| triggers, Apply or add {Level} |Drowning| to each enemy and trigger |Drowning|. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|수부|가 발동할 때마다, 모든 적에게 |침수|를 {Level} 부여하고 |침수|를 발동시킵니다."
+      },
+      "authorText": {
+        "ko": "|수부|가 발동할 때 마다, 모든 적에게 |침수|를 {Level} 주고 |침수|의 효과를 발동한다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSaintElmoPillar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Metal Sign|.\nWhenever {PlayerName}'s |Reflection| triggers, deal damage to each enemy equal to the amount of |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|金の印|{Value1}を|展開|する。\n{PlayerName}の|反射|が発動するたび、その|反射|の値に等しいダメージを敵全体に与える。",
+        "ko": "|금부|를 {Value1} |원소 전개|합니다.\n{PlayerName}의 |반사|가 발동할 때마다, 모든 적에게 |반사| 수치만큼 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "|金の印|{Value1}を得る。\n{PlayerName}の|反射|が発動した場合、発動した|反射|分に等しいダメージを敵全体に与える。",
+        "ko": "|금부| {Value1} |원소 전개|.\n{PlayerName}의 |반사|가 발동할 때 마다, 모든 적에게 |반사| 만큼 피해를 줍니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationBlock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|방어|를 {Block} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|방어|를 {Block} 얻습니다    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAutumnBlade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Boost| {BoostThreshold1}: Gain {Value1} |Ward|.\n|Boost| {BoostThreshold2}: Gain {Value2} |Amulet|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}：|庇護|{Value1}を得る。\n|詠唱値|{BoostThreshold2}：|加護|{Value2}を得る。",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}: |비호|를 {Value1} 얻습니다.\n|증강| {BoostThreshold2}: |부적|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|詠唱値|{BoostThreshold1}: |庇護|{Value1}を得る。\n|詠唱値|{BoostThreshold2}: 追加で|加護|{Value2}を得る。\n|詠唱|",
+        "ko": "피해를 {Damage} 줍니다.\n|증강| {BoostThreshold1}: |비호|를 {Value1} 얻습니다.\n|증강| {BoostThreshold2}: |부적|을 {Value2} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMoongazing",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nAdd {Value1} |Astronomy| to the hand.\n|Boost| all the cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|天文学|を{Value1}枚手札に加える。\n手札の全てのカードの|詠唱値|を1増やす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|천문학|을 {Value1}장 얻습니다.\n손의 모든 카드를 |증강|합니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n|天文学|を{Value1}枚手札に加える。\n手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "|방어|를 {Block} 얻습니다.\n손에 |천문학|을 {Value1} 가져옵니다.\n손의 모든 카드를 |증강|합니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliOneWeekGirlSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Spellcast| {Level} |Sign|, the |Sign| alternates every turn.\nNext Sign: |{NextSign} Sign| ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン開始時、|印|{Level}を|展開|する。|印|の種類は毎ターン切り替わる。\n次の印:|{NextSign}印|",
+        "ko": "매 턴 시작 시, |원소|를 {Level} |원소 전개|합니다. |원소|는 매 턴 바뀝니다.\n다음 원소: |{NextSign}부|",
+        "zh-Hans": "每个回合开始时，|咏唱| {Level} 个|曜符|，|曜符|的种类每回合切换。\n下一个：|{NextSign}符|"
+      },
+      "authorText": {
+        "ja": "次の{PlayerName}のターン開始時、|{NextSign}||印|{Level}を得る。",
+        "ko": "턴 시작시, |원소| {Level} |원소 전개|, 매 턴 |원소|가 바뀝니다.\n 다음 원소: |{NextSign}||부|",
+        "zh-Hans": "{PlayerName}的回合开始时，|咏唱| {Level} 个|曜符|，|曜符|的种类每回合都会切换。\n下一个符：|{NextSign}| |曜符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKrakenWave",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|When this card has been Boosted| {BoostThreshold1} |times|: Deal {Value1} damage to each enemy, gain {Value1} |Block|, discard {SelfName} and reset its |Boost|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱値が|{BoostThreshold1}|になった時|：敵全体に{Value1}ダメージを与え、{Value1}|ブロック|を得て、{SelfName}を捨て、その|詠唱値|をリセットする。",
+        "ko": "|이 카드가| {BoostThreshold1}|번 증강되면|: 모든 적에게 피해를 {Value1} 주고, |방어|를 {Value1} 얻고, {SelfName}을 버리고 |증강|을 초기화합니다.",
+        "zh-Hans": "|增幅| {BoostThreshold1} |次时|：对所有敌人造成 {Value1} 点伤害，获得 {Value1} 点|格挡|，丢弃{SelfName}并重置其|增幅|。"
+      },
+      "authorText": {
+        "ja": "|詠唱値|{BoostThreshold1}|になった時|: 敵全体に{Value1}ダメージを与える。\n{Value1}|ブロック|を得る。\nその後、このカードは捨てられ、|詠唱値|はリセットされる。",
+        "ko": "|이 카드가| {BoostThreshold1} |번 증강될시|: 모든 적에게 피해를 {Value1} 주고, |방어|를 {Value1} 얻고, {SelfName}를 버리고 |증강|을 초기화합니다.    ",
+        "zh-Hans": "|增幅| {BoostThreshold1} |次时|：对所有敌人造成 {Value1} 点伤害，获得 {Value1} 点|格挡|，丢弃并重置{SelfName}的|增幅|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliEarthSignSe",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "|Passive|: Convert 1 random mana into |Philosopher's Mana|.\n|Active|: Convert 2 random mana into |Philosopher's Mana|. Gain {Mana}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|지속|: 무작위 마나 1개를 |무지갯빛 마나|로 바꿉니다.\n|발동|: 무작위 마나 2개를 |무지갯빛 마나|로 바꿉니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：将 1 点随机法力转变为|彩色|。\n|主动|：将 2 点随机法力转变为|彩色|。获得{Mana}。"
+      },
+      "authorText": {
+        "ko": "|지속|: 무작위 마나를 1개 |무지개색 마나|로 바꿉니다.\n|발동|: 무작위 마나를 2개 |무지개색 마나|로 바꿉니다. {Mana}를 얻습니다.",
+        "zh-Hans": "|被动|：将 1 点随机法力转变为|彩色|。\n|主动|：将 2 点随机法力转变为彩色。获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliRapidCharge",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Trigger the |Passive| effect of each |Sign| casting.\n|Overflow|: Gain {Mana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "展開中の全ての|印|の|パッシブ|効果を発動する。\n|充填|：{Mana}を得る。",
+        "ko": "전개된 모든 |원소|의 |지속| 효과를 발동합니다.\n|충원|: {Mana}를 얻습니다.",
+        "zh-Hans": "触发所有正在咏唱的|曜符|的|被动|效果。\n|充盈|：获得{Mana}。"
+      },
+      "authorText": {
+        "ja": "得ている|印|の|パッシブ|効果を発動する。\n|充填|:{Mana}を得る。",
+        "ko": "|원소 전개|된 |원소|의 |지속| 효과를 발동합니다.\n|충원|: {Mana}를 얻습니다.    ",
+        "zh-Hans": "触发所有|曜符|的|被动|效果。\n|充盈|：获得{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTemporaryIntelligenceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Intelligence| Increases until end of turn.\n|Intelligence| increases the effectiveness of |Signs| by {Level}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "ターン終了時まで|知力|が増加する。\n|知力|は|印|の効果を{Level}増やす。",
+        "ko": "턴 종료 시까지 |지혜|가 증가합니다.\n|지혜|는 |원소|의 효과를 {Level}만큼 증가시킵니다."
+      },
+      "authorText": {
+        "ja": "ターン終了まで{Level}点の知力を得る。\n知力は|印|による効果の値を{Level}増やす。マナを増やす|アクティブ|効果は知力の影響を受けない。",
+        "ko": "턴 종료시 까지 |지혜|가 증가합니다.\n|지혜|는 |원소 전개된 원소|의 효과를 {Level} 만큼 증가시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliArcaneWard",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nGain {Value2} |Reflection|.\n|For each Boost|: Gain {Value1} additional |Block| and |Reflection|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n|反射|{Value2}を得る。\n|詠唱値1につき|：追加で|ブロック|と|反射|を{Value1}得る。",
+        "ko": "|방어|를 {Block} 얻습니다.\n|반사|를 {Value2} 얻습니다.\n|증강마다|: 추가로 |방어|와 |반사|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n{Value2}|反射|を得る。\n|詠唱値|1|につき|: 得られる|ブロック|と|反射|を{Value1}増やす。\n|詠唱|",
+        "ko": "|방어|를 {Block} 얻습니다.\n|반사|를 {Value2} 얻습니다.\n|증강 할 때 마다|: 추가로 |방어|와 |반사|를 {Value1} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAgniShine",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Spellcast| {Value1} |Fire Sign|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|火の印|{Value1}を|展開|する。",
+        "ko": "피해를 {Damage} 줍니다.\n|화부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|火の印|{Value1}を得る。 ",
+        "ko": "피해를 {Damage} 줍니다.\n|화부| {Value1} |원소 전개|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliPhotosynthesis",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Photosynthesis",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "光合成",
+        "ko": "광합성"
+      },
+      "authorText": {
+        "ja": "日光浴",
+        "ko": "포토신서시스"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTidalWave",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply or Add {Value1} |Drowning| to each enemy.\n|Boost| {BoostThreshold1}: Trigger the enemies' |Drowning|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|溺水|{Value1}を与える。\n|詠唱値|{BoostThreshold1}：敵の|溺水|を発動させる。",
+        "ko": "모든 적에게 |침수|를 {Value1} 줍니다.\n|증강| {BoostThreshold1}: 적들의 |침수|를 발동시킵니다.",
+        "zh-Hans": "对所有敌人施加 {Value1} 层|溺水|。\n|增幅| {BoostThreshold1}：触发敌人的|溺水|。"
+      },
+      "authorText": {
+        "ja": "敵全体に|溺水|{Value1}を与える、または追加する。\n|詠唱値|{BoostThreshold1}: 敵の|溺水|効果を発動させる。",
+        "ko": "모든 적에게 |침수|를 {Value1} 줍니다.\n적의 |침수| 효과를 발동합니다.\n|증강| {BoostThreshold1}: 추가로 |침수|를 {Value2} 줍니다.    ",
+        "zh-Hans": "施加 {Value1} 层|溺水|。\n触发敌人的|溺水|效果。\n|增幅| {BoostThreshold1}：额外施加 {Value2} 层|溺水|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliConcentration",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Draw {Value1} cards.\n|Boost| {BoostThreshold1} and {BoostThreshold2}: Gain {Value2} |Block|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "カードを{Value1}枚引く。\n|詠唱値|{BoostThreshold1}、{BoostThreshold2}：{Value2}|ブロック|を得る。",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|증강| {BoostThreshold1}, {BoostThreshold2}: |방어|를 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "カードを{Value1}枚引く。\n|詠唱値|{BoostThreshold1}: {Value2}|ブロック|を得る。\n|詠唱値|{BoostThreshold2}: {Value2}|ブロック|を得る。\n|詠唱|",
+        "ko": "카드를 {Value1}장 뽑습니다.\n|증강| {BoostThreshold1} 과 {BoostThreshold2}: |방어|를 {Value2} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDimensionShift",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "End {PlayerName}'s turn. Then, take an extra turn.\n|For each Boost|: {SelfName} costs {Mana} less to play.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}はターンを終了し、追加ターンを得る。\n|詠唱値1につき|：{SelfName}のコストを{Mana}減らす。",
+        "ko": "{PlayerName}의 턴을 종료하고, 턴을 한 차례 더 진행합니다.\n|증강마다|: {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "结束{PlayerName}的回合，进行一个额外的回合。\n|每层增幅|：{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}はターンを終了し、追加ターンを得る。\n|詠唱値|1|につき|:このカードのコストを{Mana}減らす。\n|詠唱|",
+        "ko": "{PlayerName}의 턴을 종료하고 추가 턴을 얻습니다.\n|증강 할 때 마다|: {SelfName}의 비용이 {Mana} 감소합니다.    ",
+        "zh-Hans": "结束{PlayerName}的回合。 然后获得一个额外的回合。\n|每层增幅|：{SelfName}的费用减少{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellCreationDraw",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Restore Magicka",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "魔力回復",
+        "ko": "마력 회복"
+      },
+      "authorText": {
+        "ja": "補助魔法",
+        "ko": "복원 마법"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliIntruderSecurity",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Block} |Block|.\nChoose up to {Value1} card from the discard pile and return it to the hand.\nEach {SelfName} can only be played once per turn.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Block}|ブロック|を得る。\n捨て札から{Value1}枚までのカードを選び、手札に戻す。\n{SelfName}は1ターンに1枚までしか使用できない。",
+        "ko": "|방어|를 {Block} 얻습니다.\n버린 카드 더미에서 카드를 최대 {Value1}장 골라 손으로 가져옵니다.\n{SelfName}은 턴마다 한 장만 사용할 수 있습니다.",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n从弃牌堆中选择至多 {Value1} 张牌移回手中。\n每回合只能打出一张{SelfName}。"
+      },
+      "authorText": {
+        "ja": "{Block}|ブロック|を得る。\n捨て札から{Value1}枚までのカードを選んで手札に戻す。",
+        "ko": "|방어|를 {Block} 얻습니다.\n버린 카드 더미에서 카드를 {Value1}장 까지 선택하여 손으로 가져옵니다.    ",
+        "zh-Hans": "获得 {Block} 点|格挡|。\n选择弃牌堆中的至多 {Value1} 张牌，将其移回手牌。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSunshineReflector",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage to each enemy.\n|Spellcast| {Value1} |Sun Sign|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|日の印|{Value1}を|展開|する。",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|일부|를 {Value1} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "敵全体に{Damage}ダメージを与える。\n|日の印|{Value1}を得る。   ",
+        "ko": "모든 적에게 피해를 {Damage} 줍니다.\n|일부| {Value1} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAttackU",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "피해를 {Damage} 줍니다."
+      },
+      "authorText": {
+        "ko": "피해를 {Damage} 줍니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliMercuryPoisoning",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Poison|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|중독|을 {Value1} 줍니다."
+      },
+      "authorText": {
+        "ko": "|중독|을 {Value1} 줍니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpellPowerGraspSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Boost| all the cards in the hand {Level} time(s). ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "毎ターン開始時、手札のカードすべての|詠唱値|を{Level}増やす。",
+        "ko": "매 턴 시작 시, 손의 모든 카드를 {Level}번 |증강|합니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}のターン開始時、手札の|詠唱|カードの|詠唱値|を{Level}増やす。",
+        "ko": "턴 시작시, 손의 모든 카드를 {Level}번 |증강| 한다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalHarvester",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Mana}.\n|Boost| {BoostThreshold1}: Gain an additional {BonusMana}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Mana}を得る。\n|詠唱値|{BoostThreshold1}：追加で{BonusMana}を得る。",
+        "ko": "{Mana}를 얻습니다.\n|증강| {BoostThreshold1}: 추가로 {BonusMana}를 얻습니다."
+      },
+      "authorText": {
+        "ja": "{Mana}を得る。\n|詠唱値|{BoostThreshold1}: 追加で{BonusMana}を得る。\n|詠唱|",
+        "ko": "{Mana}를 얻습니다.\n|증강| {BoostThreshold1}: 추가로 {BonusMana}를 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDistortionField",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Boost| all the cards in the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n手札の全てのカードの|詠唱値|を1増やす。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n손의 모든 카드를 |증강|합니다."
+      },
+      "authorText": {
+        "ja": "|グレイズ|{Value1}を得る。\n手札の|詠唱|カードの|詠唱値|を1増やす。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n패의 모든 카드를 |증강|합니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSaintElmoPillarSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever |Reflection| triggers, deal damage to each enemy equal to the amount of |Reflection| time{Level:plural one='' other='s'} {Level}.  ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|反射|が発動するたび、その|反射|の値×{Level}ダメージを敵全体に与える。",
+        "ko": "|반사|가 발동할 때마다, 모든 적에게 |반사| 수치의 {Level}배만큼 피해를 줍니다."
+      },
+      "authorText": {
+        "ja": "{PlayerName}の|反射|が発動した場合、発動した|反射|の値×{Level}ダメージを敵全体に与える。 ",
+        "ko": "|반사|가 발동할 때 마다, 모든 적에게 |반사| 만큼 {Level}번 피해를 줍니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliAgniRadiance",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Spellcast| {Value1} |Fire Sign|.\n|For each Boost|: |Spellcast| {Value2} additional |Fire Sign|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|火の印|{Value1}を|展開|する。\n|詠唱値1につき|:追加で|火の印|{Value2}を|展開|する。",
+        "ko": "|화부|를 {Value1} |원소 전개|합니다.\n|증강 1회당|: |화부|를 추가로 {Value2} |원소 전개|합니다.",
+        "zh-Hans": "|咏唱| {Value1} 个|火符|。\n|每层增幅|：额外|咏唱| {Value2} 个|火符|。"
+      },
+      "authorText": {
+        "ja": "|火の印|{Value1}を得る。\n|詠唱値|1|につき|: 追加で|火の印|{Value2}を得る。\n|詠唱|",
+        "ko": "|화부| {Value1} |원소 전개|.\n|증강 할 때 마다|: 추가로 |화부| {Value2} |원소 전개|.    ",
+        "zh-Hans": "|咏唱| {Value1} 个|火符|。\n|每层充能|：额外|咏唱| {Value2} 个|火符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliHydrogenousProminence",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Shield} |Barrier|.\n|Spellcast| {Value1} |Sun Sign|.\n|Spellcast| {Value1} |Water Sign|.\n{SelfName} costs {Mana} less for each |Sign| casting.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Shield}|バリア|を得る。\n|日の印|{Value1}を|展開|する。\n|水の印|{Value1}を|展開|する。\n展開中の|印|1種類につき、{SelfName}のコストを{Mana}減らす。",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|일부|를 {Value1} |원소 전개|합니다.\n|수부|를 {Value1} |원소 전개|합니다.\n전개된 |원소| 하나마다 {SelfName}의 코스트가 {Mana} 감소합니다."
+      },
+      "authorText": {
+        "ja": "{Shield}|バリア|を得る。\n|日の印|{Value1}を得る。\n|水の印|{Value1}を得る。\n{PlayerName}が得ている|印|の種類と等しい数だけ、このカードのコストを{Mana}減らす。  ",
+        "ko": "|보호막|을 {Shield} 얻습니다.\n|일부| {Value1} |원소 전개|.\n|수부| {Value1} |원소 전개|.\n{SelfName}의 비용은 |원소 전개|된 |원소|마다 {Mana} 감소합니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSungrazerComet",
+        "ExtraDescription1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ko": "|그레이즈|를 {Value1} 얻습니다."
+      },
+      "authorText": {
+        "ko": "|그레이즈|를 {Value1} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDimensionShift",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "End {PlayerName}'s turn. Then, take an extra turn. |Time Limit| {Mana}.\n|For each Boost|: {SelfName} costs {Mana} less to play.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}はターンを終了し、追加ターンを得る。|時間制限|{Mana}。\n|詠唱値1につき|：{SelfName}のコストを{Mana}減らす。",
+        "ko": "{PlayerName}의 턴을 종료하고, 턴을 한 차례 더 진행합니다. |시간 제한| {Mana}.\n|증강마다|: {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "结束{PlayerName}的回合，进行一个额外的回合。|时间有限|{Mana}。\n|每层增幅|：{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}はターンを終了し、追加ターンを得る。|時間制限|{Mana}。\n|詠唱値|1|につき|:このカードのコストを{Mana}減らす。\n|詠唱|",
+        "ko": "{PlayerName}의 턴을 종료하고 추가 턴을 얻습니다.\n|시간 제한| {Mana}.\n|증강 할 때 마다|: {SelfName}의 비용이 {Mana} 감소합니다.    ",
+        "zh-Hans": "结束{PlayerName}的回合。 然后获得一个额外的回合。\n|时间有限|{Mana}\n|每层增幅|：{SelfName}的费用减少{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliGirlOfShade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Add {Value1} |Shadows| to the discard pile. They have |Replenish|.\nWhenever a |Status| or |Misfortune| card is |Exiled|, gain {Value2} |Firepower|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|暗闇|を{Value1}枚捨て札に加える。それらは|補充|を持つ。\n|状態異常|カードまたは|厄災|カードが|廃棄|されるたび、|火力|{Value2}を得る。",
+        "ko": "버린 카드 더미에 |그림자|를 {Value1}장 섞어 넣습니다. 그 카드들은 |보충|을 가집니다.\n|상태| 또는 |액운| 카드가 |소멸|될 때마다, |화력|을 {Value2} 얻습니다."
+      },
+      "authorText": {
+        "ja": "|暗闇|を{Value1}枚捨て札に加える。それらは|補充|を持つ。\n|厄災|または|状態異常|カードを|廃棄|した時、|火力|{Value2}を得る。",
+        "ko": "|보충|을 가진 |그림자|를 {Value1}장 버린 카드 더미에 추가합니다.\n|상태| 또는 |액운| 카드가 |소멸|할 때, |화력|을 {Value2} 얻습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliRoyalFlare",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|At the start of the turn|: Gain {Value1} |Temporary Intelligence|.\n|While in hand|: When {PlayerName} |Spellcasts| {Value2} times, deal {Damage} damage to each enemy and discard {SelfName}.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|ターン開始時|:|臨時知力アップ|{Value1}を得る。\n|手札にある間|:{PlayerName}が{Value2}回|展開|した時、敵全体に{Damage}ダメージを与え、{SelfName}を捨てる。",
+        "ko": "|턴 시작 시|: |일시 지혜|를 {Value1} 얻습니다.\n|손에 있을 경우|: {PlayerName}가 {Value2}번 |원소 전개|하면, 모든 적에게 피해를 {Damage} 주고 {SelfName}를 버립니다."
+      },
+      "authorText": {
+        "ja": "|手札効果|:{PlayerName}のターン開始時、|臨時知力アップ|{Value1}を得る。\n|手札効果|:{PlayerName}が{Value2}回|印|を得た時、敵全体に{Damage}ダメージを与え、このカードを捨てる。",
+        "ko": "|턴 시작시|: |일시 지혜|를 {Value1} 얻습니다.\n|손에 있을 시|: {PlayerName}가 {Value2}번 |원소 전개| 할 때 마다, 모든 적에게 피해를 {Damage} 주고 {SelfName}를 버립니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliKoakumaFriendSe",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Koakuma, Devilish Assistant",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "悪魔の助手、小悪魔"
+      },
+      "authorText": {
+        "ja": "小さな悪魔の小さな補助"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliPhotosynthesis",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Exile| up to {Value2} cards in the hand.\n|Spellcast| that many |Sun Signs|.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value2}枚まで|廃棄|する。\nその枚数分の|日の印|を|展開|する。",
+        "ko": "손의 카드를 최대 {Value2}장 |소멸|시킵니다.\n그 수만큼 |일부|를 |원소 전개|합니다.",
+        "zh-Hans": "选择手中的至多 {Value2} 张牌|放逐|。\n|咏唱|等量的|日符|。"
+      },
+      "authorText": {
+        "ja": "手札のカードを{Value2}枚まで|廃棄|する。\n|廃棄|した枚数と等しい数の|日の印|を得る。  ",
+        "ko": "손의 카드를 {Value2}장 골라 소멸시킵니다.\n그 수 만큼 |일부| |원소 전개|.    ",
+        "zh-Hans": "选择手中的至多 {Value2} 张牌，将它们放逐。\n|咏唱|等量的|日符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliDistortionField",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Graze|.\n|Boost| all the cards in the hand twice.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|グレイズ|{Value1}を得る。\n手札の全てのカードの|詠唱値|を2増やす。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n손의 모든 카드를 두 번 |증강|합니다."
+      },
+      "authorText": {
+        "ja": "|グレイズ|{Value1}を得る。\n手札の|詠唱|カードの|詠唱値|を2増やす。",
+        "ko": "|그레이즈|를 {Value1} 얻습니다.\n패의 모든 카드를 두번 |증강|합니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliForestBlaze",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Deal {Damage} damage.\n|Spellcast| {Value1} |Fire Sign|.\n|Spellcast| {Value1} |Wood Sign|.\n{SelfName} costs {Mana} less for each |Sign| casting.  ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\n|火の印|{Value1}を|展開|する。\n|木の印|{Value1}を|展開|する。\n展開中の|印|1種類につき、{SelfName}のコストを{Mana}減らす。",
+        "ko": "피해를 {Damage} 줍니다.\n|화부|를 {Value1} |원소 전개|합니다.\n|목부|를 {Value1} |원소 전개|합니다.\n전개된 |원소| 하나마다 {SelfName}의 코스트가 {Mana} 감소합니다.",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|咏唱| {Value1} 个|火符|。\n|咏唱| {Value1} 个|木符|。\n每有一种正在咏唱的|曜符|，{SelfName}的费用降低{Mana}。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。\n|火の印|{Value1}を得る。\n|木の印|{Value1}を得る。\n{PlayerName}が得ている|印|の種類と等しい数だけ、このカードのコストを{Mana}減らす。",
+        "ko": "피해를 {Damage} 줍니다.\n|화부| {Value1} |원소 전개|.\n|목부| {Value1} |원소 전개|.\n{SelfName}의 비용이 전개된 |원소|마다 {Mana} 감소합니다.    ",
+        "zh-Hans": "造成 {Damage} 点伤害。\n|咏唱| {Value1} 个|火符|。\n|咏唱| {Value1} 个|木符|。\n每种正在咏唱的|曜符|使{SelfName}的费用减少{Mana}。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSpringWind",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose up to {Value1} card in the hand. It gains |Echo|.\n|Boost| {BoostThreshold1}: Add {Value1} |Vitality| to the hand.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "手札のカードを{Value1}枚まで選び、|反復|を与える。\n|詠唱値|{BoostThreshold1}:|活力|を{Value1}枚手札に加える。",
+        "ko": "손의 카드를 최대 {Value1}장 고르고, |메아리|를 부여합니다.\n|증강| {BoostThreshold1}: |활력|을 {Value1}장 손으로 가져옵니다."
+      },
+      "authorText": {
+        "ja": "手札からカードを{Value1}枚まで選び、|反復|を与える。\n|詠唱値|{BoostThreshold1}: |活力|を{Value1}枚手札に加える。\n|詠唱|",
+        "ko": "손에서 카드를 {Value1}장 고르고, |메아리|를 부여합니다.\n|증강| {BoostThreshold1}: |활력|을 {Value1}장 손에 넣습니다.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "StatusEffectsEn.yaml",
+        "StatusEffectsJa.yaml",
+        "StatusEffectsKo.yaml",
+        "StatusEffectsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliIntelligenceSe",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Intelligence| increases the effectiveness of |Spellcasted Signs| by {Level}. ",
+      "sourceResource": "StatusEffectsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|知力|は|展開した印|の効果を{Level}増やす。",
+        "ko": "|지혜|는 |원소 전개된 원소|의 효과를 {Level}만큼 증가시킵니다."
+      },
+      "authorText": {
+        "ja": "{Level} 点の知力を得る。\n知力は|印|による効果の値を増加させる。マナを増やす|アクティブ|効果は|知力|の影響を受けない。",
+        "ko": "|지혜|는 |원소 전개|된 |원소|의 효과를 {Level} 만큼 증가시킵니다."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliElementalTriangle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Choose|: |Spellcast| {Value1} |Fire|, |Water| or |Wood Sign|.\nTrigger its |Passive| effect.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|チョイス|：|火|・|水|・|木の印|のいずれか{Value1}を|展開|する。\nその|パッシブ|効果を発動する。",
+        "ko": "|선택|: |화|, |수|, |목부| 중 하나를 {Value1} |원소 전개|합니다.\n그 |지속| 효과를 발동합니다.",
+        "zh-Hans": "|抉择|：|咏唱| {Value1} 个|火|、|水|或|木符|。\n触发其|被动|效果。"
+      },
+      "authorText": {
+        "ja": "3枚の|属性魔法|から1枚を選び、その効果を得る。\nその後、その効果で得た|印|の|パッシブ|効果を発動する。",
+        "ko": "|선택|: |화부| 또는 |수부| 또는 |목부| {Value1} |원소 전개|\n고른 원소의 |지속| 효과를 발동합니다.    ",
+        "zh-Hans": "|抉择|：|咏唱| {Value1} 个|火符|，|水符|或|木符|。\n触发它的|被动|效果。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTheUnmovingGreatLibrary",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Intelligence|.\nWhenever a |Sign Active| effect triggers, gain {Value2} |Intelligence|.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|知力|{Value1}を得る。\n|印のアクティブ|効果が発動するたび、|知力|{Value2}を得る。",
+        "ko": "|지혜|를 {Value1} 얻습니다.\n|원소 발동| 효과가 발동할 때마다, |지혜|를 {Value2} 얻습니다.",
+        "zh-Hans": "获得 {Value1} 点|魔力|。\n每当|曜符主动|效果触发时，获得 {Value2} 点|魔力|。"
+      },
+      "authorText": {
+        "ja": "|知力|{Value1}を得る。\n|印|の|アクティブ|効果が発動するたび、|知力|{Value2}を得る。",
+        "ko": "|지혜|를 {Value1} 얻습니다.\n|원소|의 |발동|효과가 발동할 때 마다, |지혜|를 {Value2} 얻습니다.    ",
+        "zh-Hans": "获得 {Value1} 点|魔力|。\n当|曜符|触发|主动|效果后，获得 {Value2} 点|魔力|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliSatelliteHimawari",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Apply {Value1} |Temporary Firepower Down| to each enemy.\n|Spellcast| {Value2} |Wood Sign|. ",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "敵全体に|臨時火力ダウン|{Value1}を与える。\n|木の印|{Value2}を|展開|する。",
+        "ko": "모든 적에게 |일시 화력 저하|를 {Value1} 줍니다.\n|목부|를 {Value2} |원소 전개|합니다."
+      },
+      "authorText": {
+        "ja": "敵全体に|臨時火力ダウン|{Value1}を与える。\n|木の印|{Value2}を得る。",
+        "ko": "모든 적에게 |일시 화력 저하|를 {Value1} 줍니다.\n|목부| {Value2} |원소 전개|.    "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "ExhibitsEn.yaml",
+        "ExhibitsJa.yaml",
+        "ExhibitsKo.yaml",
+        "ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliExhibitB",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Adds {Mana} to the mana base. Cards unique to |Patchouli| are added to the card pool.\nAt the start of the Player's turn, if the Player doesn't have any |{Sign} Sign|, |Spellcast| {Value1} |{Sign} Sign|.",
+      "sourceResource": "ExhibitsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "マナ基盤に{Mana}を加え、|パチュリー|専用のカードが出現するようになる。\n自分のターン開始時、|{Sign}印|を持っていない場合、|{Sign}印|{Value1}を|展開|する。",
+        "ko": "마나 풀에 {Mana}가 추가됩니다. |파츄리|의 전용 카드가 카드 풀에 추가됩니다.\n내 턴 시작 시, |{Sign}부|를 가지고 있지 않다면 |{Sign}부|를 {Value1} |원소 전개|합니다.",
+        "zh-Hans": "提供基础法力{Mana}。|帕秋莉|的专属卡牌会加入牌池。\n你的回合开始时，如果你没有|{Sign}符|，|咏唱| {Value1} 个|{Sign}符|。"
+      },
+      "authorText": {
+        "ja": "マナ基盤に{Mana}を加え、|パチュリー|専用のカードが出現するようになる。\n{PlayerName}のターン開始時に{PlayerName}が|{Sign}印|を得ていない場合、|{Sign}印|{Value1}を得る。",
+        "ko": "마나 풀에 {BaseMana}가 추가됩니다. |파츄리|의 전용 카드가 카드 풀에 추가됩니다.\n내 턴 시작 시, |{Sign}부|를 가지고 있지 않다면, |{Sign}부| {Value1} |원소 전개|.",
+        "zh-Hans": "提供基础法力{Mana}。|帕秋莉|的专属卡牌会加入牌池。\n{PlayerName}的回合开始时，如果{PlayerName}没有|{Sign}符|，|咏唱| {Value1} 个|{Sign}符|。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "PatchouliCharacterMod",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "PatchouliTrilithonShake",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Boost| {BoostThreshold1}: Draw {Value2} card{Value2:plural one='' other='s'}.\n|Boost| {BoostThreshold2}: Trigger the |Passive| effect of each |Sign| casting.",
+      "sourceResource": "CardsEn.yaml",
+      "values": {},
+      "replace": {
+        "ja": "|詠唱値|{BoostThreshold1}：カードを{Value2}枚引く。\n|詠唱値|{BoostThreshold2}：展開中の全ての|印|の|パッシブ|効果を発動する。",
+        "ko": "|증강| {BoostThreshold1}: 카드를 {Value2}장 뽑습니다.\n|증강| {BoostThreshold2}: 전개된 모든 |원소|의 |지속| 효과를 발동합니다.",
+        "zh-Hans": "|增幅| {BoostThreshold1}：抽 {Value2} 张牌。\n|增幅| {BoostThreshold2}：触发所有正在咏唱的|曜符|的|被动|效果。"
+      },
+      "authorText": {
+        "ja": "|詠唱値|{BoostThreshold1}: カードを{Value2}枚引く。\n|詠唱値|{BoostThreshold2}: 得ている|印|の|パッシブ|効果を発動させる。",
+        "ko": "|증강| {BoostThreshold1}: 카드를 {Value2} 뽑습니다.\n|증강| {BoostThreshold2}: |원소 전개|된 |원소|들의 |지속|효과를 발동합니다.",
+        "zh-Hans": "(WIP)"
+      }
+    }
+  ]
+}

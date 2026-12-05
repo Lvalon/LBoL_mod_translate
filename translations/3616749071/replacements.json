@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "workshopId": "3616749071",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "RestlessJourneyJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "The Player no longer heals to full health when entering new acts.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "进入新的一幕时，玩家不再回复至满生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "进入新阶段时玩家不会再回复所有的生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "HeirloomJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Start with 1 Rare exhibit.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "开始时获得 1 件稀有展品。"
+      },
+      "authorText": {
+        "zh-Hans": "开始时获得一件随机稀有展品。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "DoubleBossJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Fight 2 bosses at the end of Act 3.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "第三幕结束时需要与 2 个 Boss 战斗。"
+      },
+      "authorText": {
+        "zh-Hans": "第三幕终点需要连续与两个不同的Boss战斗。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "NightTerrorsJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Drinking at gaps costs 5 max HP.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "在隙间喝茶会失去 5 点最大生命值。"
+      },
+      "authorText": {
+        "zh-Hans": "在隙间饮茶会失去5点最大生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "JadeBox",
+      "assembly": "DoubleBoss",
+      "resources": [
+        "JadeBoxEn.yaml",
+        "JadeBoxZhHans.yaml"
+      ],
+      "path": [
+        "ChimeraJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Your starting deck is a fusion of 4 characters.",
+      "sourceResource": "JadeBoxEn.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "你的初始牌组融合了 4 名角色的卡牌。"
+      },
+      "authorText": {
+        "zh-Hans": "你的初始牌组是所有角色的混合。"
+      }
+    }
+  ]
+}

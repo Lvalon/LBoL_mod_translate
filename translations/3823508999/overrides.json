@@ -1,0 +1,4302 @@
+{
+  "schema": 1,
+  "workshopId": "3823508999",
+  "entries": [
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "about.author"
+      ],
+      "sourceLocale": "en",
+      "source": "Author",
+      "values": {
+        "zh-Hant": "作者",
+        "ko": "제작자",
+        "es": "Autor",
+        "fr": "Auteur",
+        "de": "Autor",
+        "uk": "Автор",
+        "ru": "Автор",
+        "hu": "Szerző",
+        "pl": "Autor",
+        "vi": "Tác giả"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "about.contact"
+      ],
+      "sourceLocale": "en",
+      "source": "Feedback",
+      "values": {
+        "zh-Hant": "意見回饋",
+        "ko": "의견 보내기",
+        "es": "Comentarios",
+        "fr": "Retours",
+        "de": "Feedback",
+        "uk": "Відгуки",
+        "ru": "Обратная связь",
+        "hu": "Visszajelzés",
+        "pl": "Uwagi",
+        "vi": "Góp ý"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "about.intro"
+      ],
+      "sourceLocale": "en",
+      "source": "LBoL Stats — a real-time battle stats panel for Touhou: Lost Branch of Legend. Shows damage, healing, mana, cards played, buffs and more in-game, with per-battle/overall modes, multiple tabs, live refresh and data export.",
+      "values": {
+        "zh-Hant": "光耀夜戰鬥統計 ~ LBoL Stats 是《東方光耀夜 ~ Lost Branch of Legend》的即時戰鬥資料面板。它在遊戲內即時顯示傷害、治療、法力、出牌次數和狀態等統計資料，支援本場與全局模式、多個分頁、即時更新及資料匯出。",
+        "ko": "LBoL Stats는 《동방광요야 ~ Lost Branch of Legend》의 실시간 전투 통계 패널입니다. 게임에서 피해량, 회복량, 마나, 카드 사용 횟수, 상태 효과 등을 표시하며, 이번 전투와 전체 전환, 여러 탭, 실시간 갱신, 데이터 내보내기를 지원합니다.",
+        "es": "LBoL Stats muestra en tiempo real las estadísticas de combate de Touhou: Lost Branch of Legend. En el juego puedes consultar el daño, la curación, el maná, las cartas jugadas, los efectos de estado y más. Cuenta con modos de combate y general, varias pestañas, actualización en directo y exportación de datos.",
+        "fr": "LBoL Stats affiche en temps réel les statistiques de combat de Touhou: Lost Branch of Legend. Suivez en jeu les dégâts, les soins, le mana, les cartes jouées, les effets d’état et plus encore. Le panneau propose des vues par combat et globale, plusieurs onglets, une actualisation en direct et l’export des données.",
+        "de": "LBoL Stats zeigt die Kampfstatistik für Touhou: Lost Branch of Legend in Echtzeit an. Die Anzeige im Spiel erfasst Schaden, Heilung, Mana, gespielte Karten, Statuseffekte und mehr. Sie bietet eine Ansicht für den aktuellen Kampf und eine Gesamtansicht, mehrere Reiter, Live-Aktualisierung und Datenexport.",
+        "uk": "LBoL Stats — панель бойової статистики для Touhou: Lost Branch of Legend. Вона показує в грі завдану шкоду, зцілення, ману, зіграні карти, ефекти стану тощо. Доступні статистика за бій і загальна, кілька вкладок, оновлення в реальному часі та експорт даних.",
+        "ru": "LBoL Stats — панель боевой статистики для Touhou: Lost Branch of Legend. Она показывает в игре урон, лечение, ману, сыгранные карты, эффекты состояния и другие показатели. Доступны статистика за бой и общая, несколько вкладок, обновление в реальном времени и экспорт данных.",
+        "hu": "Az LBoL Stats a Touhou: Lost Branch of Legend valós idejű harci statisztikapanelje. Játék közben mutatja a sebzést, gyógyítást, manát, kijátszott lapokat, állapothatásokat és egyebeket. Több lapon érhetők el a harconkénti és összesített adatok, amelyek azonnal frissülnek és exportálhatók.",
+        "pl": "LBoL Stats to panel statystyk walki dla Touhou: Lost Branch of Legend. W grze na bieżąco pokazuje obrażenia, leczenie, manę, zagrane karty, efekty stanu i inne dane. Oferuje widok bieżącej walki oraz widok zbiorczy, kilka kart i eksport danych.",
+        "vi": "LBoL Stats là bảng thống kê chiến đấu theo thời gian thực cho Touhou: Lost Branch of Legend. Bảng hiển thị sát thương, hồi máu, mana, số lá đã đánh, hiệu ứng trạng thái và các số liệu khác ngay trong trò chơi. Bảng có nhiều thẻ, cho phép chuyển giữa trận hiện tại và số liệu tổng hợp, cập nhật trực tiếp và xuất dữ liệu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "about.name"
+      ],
+      "sourceLocale": "en",
+      "source": "Name",
+      "values": {
+        "zh-Hant": "插件名稱",
+        "ko": "플러그인 이름",
+        "es": "Nombre del complemento",
+        "fr": "Nom du module",
+        "de": "Name des Plugins",
+        "uk": "Назва плагіна",
+        "ru": "Название плагина",
+        "hu": "Bővítmény neve",
+        "pl": "Nazwa wtyczki",
+        "vi": "Tên tiện ích"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "about.version"
+      ],
+      "sourceLocale": "en",
+      "source": "Version",
+      "values": {
+        "zh-Hant": "版本",
+        "ko": "버전",
+        "es": "Versión",
+        "fr": "Version",
+        "de": "Version",
+        "uk": "Версія",
+        "ru": "Версия",
+        "hu": "Verzió",
+        "pl": "Wersja",
+        "vi": "Phiên bản"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "empty.buffGlobal"
+      ],
+      "sourceLocale": "en",
+      "source": "Buffs are not tracked in \"Overall\" mode (switch back to \"Battle\").",
+      "values": {
+        "zh-Hant": "「全局」模式不統計狀態（點擊頂部切回「本場」查看）。",
+        "ko": "전체 모드에서는 상태 효과를 집계하지 않습니다. 위쪽에서 이번 전투로 전환하세요.",
+        "es": "El modo general no registra los efectos de estado. Vuelve al modo de combate en la barra superior.",
+        "fr": "La vue globale ne comptabilise pas les effets d’état. Repassez à la vue du combat en haut du panneau.",
+        "de": "Die Gesamtansicht erfasst keine Statuseffekte. Wechsle oben zurück zum aktuellen Kampf.",
+        "uk": "У загальному режимі ефекти стану не враховуються. Перейдіть у режим поточного бою у верхній частині панелі.",
+        "ru": "В общем режиме эффекты состояния не учитываются. Переключитесь на текущий бой в верхней части панели.",
+        "hu": "Az összesített nézet nem számolja az állapothatásokat. A felső sávban válts vissza erre a harcra.",
+        "pl": "Widok zbiorczy nie uwzględnia efektów stanu. Na górnym pasku wróć do widoku bieżącej walki.",
+        "vi": "Chế độ tổng hợp không thống kê hiệu ứng trạng thái. Dùng thanh trên cùng để chuyển về trận này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "empty.noData"
+      ],
+      "sourceLocale": "en",
+      "source": "(No data this battle…)",
+      "values": {
+        "zh-Hant": "（本場暫無資料…）",
+        "ko": "(이번 전투 데이터 없음…)",
+        "es": "(Aún no hay datos de este combate…)",
+        "fr": "(Pas encore de données pour ce combat…)",
+        "de": "(Noch keine Daten für diesen Kampf…)",
+        "uk": "(Даних за цей бій поки немає…)",
+        "ru": "(Данных за этот бой пока нет…)",
+        "hu": "(Még nincs adat erről a harcról…)",
+        "pl": "(Brak danych z tej walki…)",
+        "vi": "(Chưa có dữ liệu trận này…)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "empty.noDataShort"
+      ],
+      "sourceLocale": "en",
+      "source": "(No data this battle)",
+      "values": {
+        "zh-Hant": "（本場暫無資料）",
+        "ko": "(이번 전투 데이터 없음)",
+        "es": "(Sin datos de este combate)",
+        "fr": "(Aucune donnée pour ce combat)",
+        "de": "(Keine Daten für diesen Kampf)",
+        "uk": "(Немає даних за цей бій)",
+        "ru": "(Нет данных за этот бой)",
+        "hu": "(Nincs adat erről a harcról)",
+        "pl": "(Brak danych z tej walki)",
+        "vi": "(Chưa có dữ liệu trận này)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.buff"
+      ],
+      "sourceLocale": "en",
+      "source": "── Buffs (Allies) ──",
+      "values": {
+        "zh-Hant": "── 狀態（我方） ──",
+        "ko": "── 상태 효과 (아군) ──",
+        "es": "── Estados (aliados) ──",
+        "fr": "── Effets d’état (alliés) ──",
+        "de": "── Statuseffekte (Verbündete) ──",
+        "uk": "── Ефекти стану (союзники) ──",
+        "ru": "── Эффекты состояния (союзники) ──",
+        "hu": "── Állapothatások (szövetségesek) ──",
+        "pl": "── Efekty stanu (sojusznicy) ──",
+        "vi": "── Hiệu ứng trạng thái (phe ta) ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.buffLine"
+      ],
+      "sourceLocale": "en",
+      "source": "Gained {0}  New {1}  Stacked {2}",
+      "values": {
+        "zh-Hant": "獲得 {0}  新增 {1}  疊層 {2}",
+        "ko": "획득 {0}  신규 {1}  중첩 {2}",
+        "es": "Obtenidos: {0}  Nuevos: {1}  Acumulados: {2}",
+        "fr": "Obtenus : {0}  Nouveaux : {1}  Cumulés : {2}",
+        "de": "Erhalten: {0}  Neu: {1}  Gestapelt: {2}",
+        "uk": "Отримано: {0}  Нові: {1}  Накопичено: {2}",
+        "ru": "Получено: {0}  Новые: {1}  Наложено: {2}",
+        "hu": "Szerzett: {0}  Új: {1}  Halmozott: {2}",
+        "pl": "Uzyskano: {0}  Nowe: {1}  Nałożono: {2}",
+        "vi": "Đã nhận: {0}  Mới: {1}  Cộng dồn: {2}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.cardflow"
+      ],
+      "sourceLocale": "en",
+      "source": "── Card Flow ──",
+      "values": {
+        "zh-Hant": "── 卡牌流轉 ──",
+        "ko": "── 카드 이동 ──",
+        "es": "── Flujo de cartas ──",
+        "fr": "── Mouvements de cartes ──",
+        "de": "── Kartenbewegungen ──",
+        "uk": "── Рух карт ──",
+        "ru": "── Перемещения карт ──",
+        "hu": "── Lapmozgás ──",
+        "pl": "── Ruch kart ──",
+        "vi": "── Luân chuyển bài ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.damage"
+      ],
+      "sourceLocale": "en",
+      "source": "── Damage Dealt (Allies) ──",
+      "values": {
+        "zh-Hant": "── 造成傷害（我方） ──",
+        "ko": "── 준 피해 (아군) ──",
+        "es": "── Daño infligido (aliados) ──",
+        "fr": "── Dégâts infligés (alliés) ──",
+        "de": "── Verursachter Schaden (Verbündete) ──",
+        "uk": "── Завдана шкода (союзники) ──",
+        "ru": "── Нанесённый урон (союзники) ──",
+        "hu": "── Okozott sebzés (szövetségesek) ──",
+        "pl": "── Zadane obrażenia (sojusznicy) ──",
+        "vi": "── Sát thương gây ra (phe ta) ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.flowLine"
+      ],
+      "sourceLocale": "en",
+      "source": "Drawn {0}  Discarded {1}  Exiled {2}",
+      "values": {
+        "zh-Hant": "抽牌 {0}  棄牌 {1}  放逐 {2}",
+        "ko": "뽑기 {0}  버림 {1}  소멸 {2}",
+        "es": "Robo: {0}  Descarte: {1}  Exilio: {2}",
+        "fr": "Pioche : {0}  Défausse : {1}  Exil : {2}",
+        "de": "Gezogen: {0}  Abgeworfen: {1}  Ins Exil: {2}",
+        "uk": "Добрано: {0}  Скинуто: {1}  Знищено: {2}",
+        "ru": "Взято: {0}  Сброшено: {1}  Изгнано: {2}",
+        "hu": "Húzva: {0}  Eldobva: {1}  Száműzve: {2}",
+        "pl": "Dobrano: {0}  Odrzucono: {1}  Wygnano: {2}",
+        "vi": "Đã bốc: {0}  Đã bỏ: {1}  Đã trục xuất: {2}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.heal"
+      ],
+      "sourceLocale": "en",
+      "source": "── Healing ──",
+      "values": {
+        "zh-Hant": "── 治療 ──",
+        "ko": "── 회복 ──",
+        "es": "── Curación ──",
+        "fr": "── Soins ──",
+        "de": "── Heilung ──",
+        "uk": "── Зцілення ──",
+        "ru": "── Лечение ──",
+        "hu": "── Gyógyítás ──",
+        "pl": "── Leczenie ──",
+        "vi": "── Hồi máu ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.healLine"
+      ],
+      "sourceLocale": "en",
+      "source": "Nominal {0}  Actual {1}  Overheal {2}  {3} times",
+      "values": {
+        "zh-Hant": "名義 {0}  實際 {1}  溢出 {2}  {3} 次",
+        "ko": "명목 {0}  실제 {1}  초과 {2}  {3}회",
+        "es": "Nominal: {0}  Real: {1}  Sobrante: {2}  Recuento: {3}",
+        "fr": "Théoriques : {0}  Effectifs : {1}  Excédentaires : {2}  Nombre : {3}",
+        "de": "Nominell: {0}  Effektiv: {1}  Überschuss: {2}  Anzahl: {3}",
+        "uk": "Номінальне: {0}  Фактичне: {1}  Надлишок: {2}  Кількість: {3}",
+        "ru": "Номинал: {0}  Факт: {1}  Избыток: {2}  Кол-во: {3}",
+        "hu": "Névleges: {0}  Tényleges: {1}  Többlet: {2}  {3} alkalom",
+        "pl": "Nominalne: {0}  Faktyczne: {1}  Nadmiar: {2}  Liczba: {3}",
+        "vi": "Trước giới hạn: {0}  Thực tế: {1}  Dư: {2}  {3} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.hits"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} hits",
+      "values": {
+        "zh-Hant": "命中 {0}",
+        "ko": "적중 {0}회",
+        "es": "Impactos: {0}",
+        "fr": "Touches : {0}",
+        "de": "Treffer: {0}",
+        "uk": "Влучань: {0}",
+        "ru": "Попаданий: {0}",
+        "hu": "Találatok: {0}",
+        "pl": "Trafienia: {0}",
+        "vi": "Trúng {0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.lifeloss"
+      ],
+      "sourceLocale": "en",
+      "source": "Life Loss",
+      "values": {
+        "zh-Hant": "生命流失",
+        "ko": "체력 상실",
+        "es": "Pérdida de vida",
+        "fr": "Perte de vie",
+        "de": "Lebensverlust",
+        "uk": "Втрата здоров’я",
+        "ru": "Потеря здоровья",
+        "hu": "Életvesztés",
+        "pl": "Utrata życia",
+        "vi": "Mất máu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.mana"
+      ],
+      "sourceLocale": "en",
+      "source": "── Mana ──",
+      "values": {
+        "zh-Hant": "── 法力 ──",
+        "ko": "── 마나 ──",
+        "es": "── Maná ──",
+        "fr": "── Mana ──",
+        "de": "── Mana ──",
+        "uk": "── Мана ──",
+        "ru": "── Мана ──",
+        "hu": "── Mana ──",
+        "pl": "── Mana ──",
+        "vi": "── Mana ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.mode"
+      ],
+      "sourceLocale": "en",
+      "source": "Mode: {0}",
+      "values": {
+        "zh-Hant": "模式：{0}",
+        "ko": "모드: {0}",
+        "es": "Modo: {0}",
+        "fr": "Mode : {0}",
+        "de": "Modus: {0}",
+        "uk": "Режим: {0}",
+        "ru": "Режим: {0}",
+        "hu": "Mód: {0}",
+        "pl": "Tryb: {0}",
+        "vi": "Chế độ: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.taken"
+      ],
+      "sourceLocale": "en",
+      "source": "── Damage Taken (Enemies) ──",
+      "values": {
+        "zh-Hant": "── 受到傷害（敵方來源） ──",
+        "ko": "── 받은 피해 (적군 출처) ──",
+        "es": "── Daño recibido (de enemigos) ──",
+        "fr": "── Dégâts subis (source ennemie) ──",
+        "de": "── Erlittener Schaden (durch Gegner) ──",
+        "uk": "── Отримана шкода (від ворогів) ──",
+        "ru": "── Полученный урон (от противников) ──",
+        "hu": "── Elszenvedett sebzés (ellenségtől) ──",
+        "pl": "── Otrzymane obrażenia (od wrogów) ──",
+        "vi": "── Sát thương nhận vào (từ địch) ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.time"
+      ],
+      "sourceLocale": "en",
+      "source": "Time: {0}",
+      "values": {
+        "zh-Hant": "時間：{0}",
+        "ko": "시간: {0}",
+        "es": "Hora: {0}",
+        "fr": "Date et heure : {0}",
+        "de": "Datum und Uhrzeit: {0}",
+        "uk": "Час: {0}",
+        "ru": "Время: {0}",
+        "hu": "Időpont: {0}",
+        "pl": "Czas: {0}",
+        "vi": "Thời gian: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.title"
+      ],
+      "sourceLocale": "en",
+      "source": "LBoL Stats · Battle Export",
+      "values": {
+        "zh-Hant": "光耀夜 · 戰鬥統計匯出",
+        "ko": "LBoL Stats · 전투 데이터",
+        "es": "LBoL Stats · Exportación de combate",
+        "fr": "LBoL Stats · Export de combat",
+        "de": "LBoL Stats · Kampfexport",
+        "uk": "LBoL Stats · Експорт даних бою",
+        "ru": "LBoL Stats · Экспорт данных боя",
+        "hu": "LBoL Stats · Harci adatok exportja",
+        "pl": "LBoL Stats · Eksport danych walki",
+        "vi": "LBoL Stats · Dữ liệu chiến đấu đã xuất"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.turnCount"
+      ],
+      "sourceLocale": "en",
+      "source": "Turns: {0}",
+      "values": {
+        "zh-Hant": "回合數 {0}",
+        "ko": "턴 수: {0}",
+        "es": "Turnos: {0}",
+        "fr": "Tours : {0}",
+        "de": "Zuganzahl: {0}",
+        "uk": "Ходів: {0}",
+        "ru": "Ходов: {0}",
+        "hu": "Körök száma: {0}",
+        "pl": "Liczba tur: {0}",
+        "vi": "Số lượt: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "exp.turns"
+      ],
+      "sourceLocale": "en",
+      "source": "── Turns ──",
+      "values": {
+        "zh-Hant": "── 回合 ──",
+        "ko": "── 턴 ──",
+        "es": "── Turnos ──",
+        "fr": "── Tours ──",
+        "de": "── Züge ──",
+        "uk": "── Ходи ──",
+        "ru": "── Ходы ──",
+        "hu": "── Körök ──",
+        "pl": "── Tury ──",
+        "vi": "── Lượt ──"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "flow.discard"
+      ],
+      "sourceLocale": "en",
+      "source": "Discarded",
+      "values": {
+        "zh-Hant": "棄牌",
+        "ko": "버림",
+        "es": "Descarte",
+        "fr": "Défausse",
+        "de": "Abgeworfen",
+        "uk": "Скинуто",
+        "ru": "Сброшено",
+        "hu": "Eldobva",
+        "pl": "Odrzucono",
+        "vi": "Bỏ bài"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "flow.draw"
+      ],
+      "sourceLocale": "en",
+      "source": "Drawn",
+      "values": {
+        "zh-Hant": "抽牌",
+        "ko": "뽑기",
+        "es": "Robo",
+        "fr": "Pioche",
+        "de": "Gezogen",
+        "uk": "Добрано",
+        "ru": "Взято",
+        "hu": "Húzva",
+        "pl": "Dobrano",
+        "vi": "Bốc bài"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "flow.exile"
+      ],
+      "sourceLocale": "en",
+      "source": "Exiled",
+      "values": {
+        "zh-Hant": "放逐",
+        "ko": "소멸",
+        "es": "Exilio",
+        "fr": "Exil",
+        "de": "Ins Exil geschickt",
+        "uk": "Знищено",
+        "ru": "Изгнано",
+        "hu": "Száműzve",
+        "pl": "Wygnano",
+        "vi": "Trục xuất"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.blackGreen"
+      ],
+      "sourceLocale": "en",
+      "source": "Black-Green",
+      "values": {
+        "zh-Hant": "黑綠",
+        "ko": "흑·녹",
+        "es": "Negro–verde",
+        "fr": "Noir–vert",
+        "de": "Schwarz–grün",
+        "uk": "Чорна–зелена",
+        "ru": "Чёрная–зелёная",
+        "hu": "Fekete–zöld",
+        "pl": "Czarna–zielona",
+        "vi": "Đen–lục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.blackRed"
+      ],
+      "sourceLocale": "en",
+      "source": "Black-Red",
+      "values": {
+        "zh-Hant": "黑紅",
+        "ko": "흑·적",
+        "es": "Negro–rojo",
+        "fr": "Noir–rouge",
+        "de": "Schwarz–rot",
+        "uk": "Чорна–червона",
+        "ru": "Чёрная–красная",
+        "hu": "Fekete–piros",
+        "pl": "Czarna–czerwona",
+        "vi": "Đen–đỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.blueBlack"
+      ],
+      "sourceLocale": "en",
+      "source": "Blue-Black",
+      "values": {
+        "zh-Hant": "藍黑",
+        "ko": "청·흑",
+        "es": "Azul–negro",
+        "fr": "Bleu–noir",
+        "de": "Blau–schwarz",
+        "uk": "Синя–чорна",
+        "ru": "Синяя–чёрная",
+        "hu": "Kék–fekete",
+        "pl": "Niebieska–czarna",
+        "vi": "Lam–đen"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.blueGreen"
+      ],
+      "sourceLocale": "en",
+      "source": "Blue-Green",
+      "values": {
+        "zh-Hant": "藍綠",
+        "ko": "청·녹",
+        "es": "Azul–verde",
+        "fr": "Bleu–vert",
+        "de": "Blau–grün",
+        "uk": "Синя–зелена",
+        "ru": "Синяя–зелёная",
+        "hu": "Kék–zöld",
+        "pl": "Niebieska–zielona",
+        "vi": "Lam–lục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.blueRed"
+      ],
+      "sourceLocale": "en",
+      "source": "Blue-Red",
+      "values": {
+        "zh-Hant": "藍紅",
+        "ko": "청·적",
+        "es": "Azul–rojo",
+        "fr": "Bleu–rouge",
+        "de": "Blau–rot",
+        "uk": "Синя–червона",
+        "ru": "Синяя–красная",
+        "hu": "Kék–piros",
+        "pl": "Niebieska–czerwona",
+        "vi": "Lam–đỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.redGreen"
+      ],
+      "sourceLocale": "en",
+      "source": "Red-Green",
+      "values": {
+        "zh-Hant": "紅綠",
+        "ko": "적·녹",
+        "es": "Rojo–verde",
+        "fr": "Rouge–vert",
+        "de": "Rot–grün",
+        "uk": "Червона–зелена",
+        "ru": "Красная–зелёная",
+        "hu": "Piros–zöld",
+        "pl": "Czerwona–zielona",
+        "vi": "Đỏ–lục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.whiteBlack"
+      ],
+      "sourceLocale": "en",
+      "source": "White-Black",
+      "values": {
+        "zh-Hant": "白黑",
+        "ko": "백·흑",
+        "es": "Blanco–negro",
+        "fr": "Blanc–noir",
+        "de": "Weiß–schwarz",
+        "uk": "Біла–чорна",
+        "ru": "Белая–чёрная",
+        "hu": "Fehér–fekete",
+        "pl": "Biała–czarna",
+        "vi": "Trắng–đen"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.whiteBlue"
+      ],
+      "sourceLocale": "en",
+      "source": "White-Blue",
+      "values": {
+        "zh-Hant": "白藍",
+        "ko": "백·청",
+        "es": "Blanco–azul",
+        "fr": "Blanc–bleu",
+        "de": "Weiß–blau",
+        "uk": "Біла–синя",
+        "ru": "Белая–синяя",
+        "hu": "Fehér–kék",
+        "pl": "Biała–niebieska",
+        "vi": "Trắng–lam"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.whiteGreen"
+      ],
+      "sourceLocale": "en",
+      "source": "White-Green",
+      "values": {
+        "zh-Hant": "白綠",
+        "ko": "백·녹",
+        "es": "Blanco–verde",
+        "fr": "Blanc–vert",
+        "de": "Weiß–grün",
+        "uk": "Біла–зелена",
+        "ru": "Белая–зелёная",
+        "hu": "Fehér–zöld",
+        "pl": "Biała–zielona",
+        "vi": "Trắng–lục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "hybrid.whiteRed"
+      ],
+      "sourceLocale": "en",
+      "source": "White-Red",
+      "values": {
+        "zh-Hant": "白紅",
+        "ko": "백·적",
+        "es": "Blanco–rojo",
+        "fr": "Blanc–rouge",
+        "de": "Weiß–rot",
+        "uk": "Біла–червона",
+        "ru": "Белая–красная",
+        "hu": "Fehér–piros",
+        "pl": "Biała–czerwona",
+        "vi": "Trắng–đỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.actual"
+      ],
+      "sourceLocale": "en",
+      "source": "Actual Heal",
+      "values": {
+        "zh-Hant": "實際治療",
+        "ko": "실제 회복",
+        "es": "Curación real",
+        "fr": "Soins effectifs",
+        "de": "Effektive Heilung",
+        "uk": "Фактичне зцілення",
+        "ru": "Факт. лечение",
+        "hu": "Tényleges gyógyítás",
+        "pl": "Faktyczne leczenie",
+        "vi": "Hồi máu thực tế"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.addStack"
+      ],
+      "sourceLocale": "en",
+      "source": "Gained / Stacked",
+      "values": {
+        "zh-Hant": "新增／疊層",
+        "ko": "신규 / 중첩",
+        "es": "Nuevos / acumulados",
+        "fr": "Nouveaux / cumulés",
+        "de": "Neu / gestapelt",
+        "uk": "Нові / накопичені",
+        "ru": "Новые / наложения",
+        "hu": "Új / halmozott",
+        "pl": "Nowe / nałożone",
+        "vi": "Mới / cộng dồn"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.blockAbsorb"
+      ],
+      "sourceLocale": "en",
+      "source": "Block Absorbed",
+      "values": {
+        "zh-Hant": "格擋吸收",
+        "ko": "방어 흡수",
+        "es": "Absorbido por Bloqueo",
+        "fr": "Absorbé par le Bouclier",
+        "de": "Durch Block absorbiert",
+        "uk": "Поглинуто Блоком",
+        "ru": "Поглощено Защитой",
+        "hu": "Blokkolás által elnyelt",
+        "pl": "Pochłonięte przez Blok",
+        "vi": "Khiên hấp thụ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.blocked"
+      ],
+      "sourceLocale": "en",
+      "source": "Blocked",
+      "values": {
+        "zh-Hant": "格擋",
+        "ko": "방어",
+        "es": "Bloqueo",
+        "fr": "Bouclier",
+        "de": "Block",
+        "uk": "Блок",
+        "ru": "Защита",
+        "hu": "Blokkolás",
+        "pl": "Blok",
+        "vi": "Khiên"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.count"
+      ],
+      "sourceLocale": "en",
+      "source": "Count",
+      "values": {
+        "zh-Hant": "次數",
+        "ko": "횟수",
+        "es": "Veces",
+        "fr": "Nombre",
+        "de": "Anzahl",
+        "uk": "Кількість",
+        "ru": "Число случаев",
+        "hu": "Alkalmak",
+        "pl": "Liczba",
+        "vi": "Số lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.coverage"
+      ],
+      "sourceLocale": "en",
+      "source": "Coverage",
+      "values": {
+        "zh-Hant": "覆蓋率",
+        "ko": "유지율",
+        "es": "Cobertura",
+        "fr": "Couverture",
+        "de": "Abdeckung",
+        "uk": "Частка ходів",
+        "ru": "Доля ходов",
+        "hu": "Fennállási arány",
+        "pl": "Czas działania",
+        "vi": "Tỷ lệ duy trì"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.effective"
+      ],
+      "sourceLocale": "en",
+      "source": "Effective",
+      "values": {
+        "zh-Hant": "有效傷害",
+        "ko": "실제 피해",
+        "es": "Daño efectivo",
+        "fr": "Dégâts effectifs",
+        "de": "Effektiver Schaden",
+        "uk": "Фактична шкода",
+        "ru": "Факт. урон",
+        "hu": "Tényleges sebzés",
+        "pl": "Faktyczne obrażenia",
+        "vi": "Sát thương thực tế"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.gainCount"
+      ],
+      "sourceLocale": "en",
+      "source": "Times Gained",
+      "values": {
+        "zh-Hant": "獲得次數",
+        "ko": "획득 횟수",
+        "es": "Veces obtenido",
+        "fr": "Nb. d’obtentions",
+        "de": "Erhalten (Anzahl)",
+        "uk": "Кількість отримань",
+        "ru": "Число получений",
+        "hu": "Szerzések száma",
+        "pl": "Liczba uzyskań",
+        "vi": "Số lần nhận"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.hits"
+      ],
+      "sourceLocale": "en",
+      "source": "Hits",
+      "values": {
+        "zh-Hant": "命中",
+        "ko": "적중",
+        "es": "Impactos",
+        "fr": "Touches",
+        "de": "Treffer",
+        "uk": "Влучання",
+        "ru": "Попадания",
+        "hu": "Találatok",
+        "pl": "Trafienia",
+        "vi": "Số lần trúng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.mana"
+      ],
+      "sourceLocale": "en",
+      "source": "Mana",
+      "values": {
+        "zh-Hant": "法力",
+        "ko": "마나",
+        "es": "Maná",
+        "fr": "Mana",
+        "de": "Mana",
+        "uk": "Мана",
+        "ru": "Мана",
+        "hu": "Mana",
+        "pl": "Mana",
+        "vi": "Mana"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.manaSpent"
+      ],
+      "sourceLocale": "en",
+      "source": "Mana Spent",
+      "values": {
+        "zh-Hant": "消耗法力",
+        "ko": "소모한 마나",
+        "es": "Maná gastado",
+        "fr": "Mana dépensé",
+        "de": "Verbrauchtes Mana",
+        "uk": "Витрачена мана",
+        "ru": "Потрачено маны",
+        "hu": "Elköltött mana",
+        "pl": "Zużyta mana",
+        "vi": "Mana đã dùng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.maxSingle"
+      ],
+      "sourceLocale": "en",
+      "source": "Max Single Hit",
+      "values": {
+        "zh-Hant": "單次最高",
+        "ko": "1회 최댓값",
+        "es": "Máximo de una vez",
+        "fr": "Maximum en une fois",
+        "de": "Höchster Einzelwert",
+        "uk": "Макс. за раз",
+        "ru": "Макс. за раз",
+        "hu": "Egyszeri maximum",
+        "pl": "Maks. jednorazowo",
+        "vi": "Cao nhất một lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.myIn"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage Taken",
+      "values": {
+        "zh-Hant": "我方承傷",
+        "ko": "아군이 받은 피해",
+        "es": "Daño recibido",
+        "fr": "Dégâts subis",
+        "de": "Erlittener Schaden",
+        "uk": "Отримана шкода",
+        "ru": "Полученный урон",
+        "hu": "Elszenvedett sebzés",
+        "pl": "Otrzymane obrażenia",
+        "vi": "Sát thương phe ta nhận"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.myOut"
+      ],
+      "sourceLocale": "en",
+      "source": "Your Output",
+      "values": {
+        "zh-Hant": "我方輸出",
+        "ko": "아군이 준 피해",
+        "es": "Daño infligido",
+        "fr": "Dégâts infligés",
+        "de": "Verursachter Schaden",
+        "uk": "Завдана шкода",
+        "ru": "Нанесённый урон",
+        "hu": "Okozott sebzés",
+        "pl": "Zadane obrażenia",
+        "vi": "Sát thương phe ta gây"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.nominal"
+      ],
+      "sourceLocale": "en",
+      "source": "Nominal Heal",
+      "values": {
+        "zh-Hant": "名義治療",
+        "ko": "명목 회복",
+        "es": "Curación nominal",
+        "fr": "Soins théoriques",
+        "de": "Nominelle Heilung",
+        "uk": "Номінальне зцілення",
+        "ru": "Номинальное лечение",
+        "hu": "Névleges gyógyítás",
+        "pl": "Nominalne leczenie",
+        "vi": "Hồi máu trước giới hạn"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.notEffective"
+      ],
+      "sourceLocale": "en",
+      "source": "No Effect",
+      "values": {
+        "zh-Hant": "未生效",
+        "ko": "적용되지 않음",
+        "es": "Sin efecto",
+        "fr": "Sans effet",
+        "de": "Ohne Wirkung",
+        "uk": "Без ефекту",
+        "ru": "Без эффекта",
+        "hu": "Hatástalan",
+        "pl": "Bez efektu",
+        "vi": "Không có hiệu lực"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.note"
+      ],
+      "sourceLocale": "en",
+      "source": "Note",
+      "values": {
+        "zh-Hant": "說明",
+        "ko": "설명",
+        "es": "Nota",
+        "fr": "Note",
+        "de": "Hinweis",
+        "uk": "Примітка",
+        "ru": "Примечание",
+        "hu": "Megjegyzés",
+        "pl": "Uwaga",
+        "vi": "Ghi chú"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.overheal"
+      ],
+      "sourceLocale": "en",
+      "source": "Overheal",
+      "values": {
+        "zh-Hant": "溢出治療",
+        "ko": "초과 회복",
+        "es": "Curación sobrante",
+        "fr": "Soins excédentaires",
+        "de": "Überheilung",
+        "uk": "Надлишкове зцілення",
+        "ru": "Избыточное лечение",
+        "hu": "Túlgyógyítás",
+        "pl": "Nadleczenie",
+        "vi": "Hồi máu dư"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.selfEnemy"
+      ],
+      "sourceLocale": "en",
+      "source": " (Enemy)",
+      "values": {
+        "zh-Hant": "（敵人）",
+        "ko": " (적)",
+        "es": " (enemigo)",
+        "fr": " (ennemi)",
+        "de": " (Feind)",
+        "uk": " (ворог)",
+        "ru": " (враг)",
+        "hu": " (ellenség)",
+        "pl": " (wróg)",
+        "vi": " (địch)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.selfPlayer"
+      ],
+      "sourceLocale": "en",
+      "source": " (Player)",
+      "values": {
+        "zh-Hant": "（玩家）",
+        "ko": " (플레이어)",
+        "es": " (jugador)",
+        "fr": " (joueur)",
+        "de": " (Spieler)",
+        "uk": " (гравець)",
+        "ru": " (игрок)",
+        "hu": " (játékos)",
+        "pl": " (gracz)",
+        "vi": " (người chơi)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.shield"
+      ],
+      "sourceLocale": "en",
+      "source": "Shield",
+      "values": {
+        "zh-Hant": "護盾",
+        "ko": "보호막",
+        "es": "Barrera",
+        "fr": "Barrière",
+        "de": "Barriere",
+        "uk": "Бар'єр",
+        "ru": "Барьер",
+        "hu": "Gát",
+        "pl": "Bariera",
+        "vi": "Hộ Giáp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.shieldAbsorb"
+      ],
+      "sourceLocale": "en",
+      "source": "Shield Absorbed",
+      "values": {
+        "zh-Hant": "護盾吸收",
+        "ko": "보호막 흡수",
+        "es": "Absorbido por Barrera",
+        "fr": "Absorbé par la Barrière",
+        "de": "Durch Barriere absorbiert",
+        "uk": "Поглинуто Бар’єром",
+        "ru": "Поглощено Барьером",
+        "hu": "Gát által elnyelt",
+        "pl": "Pochłonięte przez Barierę",
+        "vi": "Hộ Giáp hấp thụ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.stacks"
+      ],
+      "sourceLocale": "en",
+      "source": "Stacks",
+      "values": {
+        "zh-Hant": "目前層數",
+        "ko": "현재 중첩",
+        "es": "Acumulaciones",
+        "fr": "Cumuls actuels",
+        "de": "Aktuelle Stapel",
+        "uk": "Поточні рівні",
+        "ru": "Текущие заряды",
+        "hu": "Jelenlegi rétegek",
+        "pl": "Obecne poziomy",
+        "vi": "Số tầng hiện tại"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.toEnemy"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage to Enemy",
+      "values": {
+        "zh-Hant": "對敵輸出",
+        "ko": "적에게 준 피해",
+        "es": "Daño al enemigo",
+        "fr": "Dégâts à l’ennemi",
+        "de": "Schaden am Gegner",
+        "uk": "Шкода ворогові",
+        "ru": "Урон противнику",
+        "hu": "Ellenségnek okozott sebzés",
+        "pl": "Obrażenia zadane wrogowi",
+        "vi": "Sát thương gây lên địch"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.totalOut"
+      ],
+      "sourceLocale": "en",
+      "source": "Total Output",
+      "values": {
+        "zh-Hant": "總輸出傷害",
+        "ko": "총 피해량",
+        "es": "Daño total",
+        "fr": "Dégâts totaux",
+        "de": "Gesamtschaden",
+        "uk": "Загальна шкода",
+        "ru": "Общий урон",
+        "hu": "Összes sebzés",
+        "pl": "Łączne obrażenia",
+        "vi": "Tổng sát thương"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.type"
+      ],
+      "sourceLocale": "en",
+      "source": "Type",
+      "values": {
+        "zh-Hant": "類型",
+        "ko": "유형",
+        "es": "Tipo",
+        "fr": "Type",
+        "de": "Typ",
+        "uk": "Тип",
+        "ru": "Тип",
+        "hu": "Típus",
+        "pl": "Typ",
+        "vi": "Loại"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.uses"
+      ],
+      "sourceLocale": "en",
+      "source": "Uses",
+      "values": {
+        "zh-Hant": "出牌",
+        "ko": "카드 사용",
+        "es": "Jugadas",
+        "fr": "Cartes jouées",
+        "de": "Ausgespielt",
+        "uk": "Зіграно",
+        "ru": "Сыграно",
+        "hu": "Kijátszva",
+        "pl": "Zagrano",
+        "vi": "Đã đánh"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "label.usesCount"
+      ],
+      "sourceLocale": "en",
+      "source": "Times Used",
+      "values": {
+        "zh-Hant": "使用次數",
+        "ko": "사용 횟수",
+        "es": "Veces jugada",
+        "fr": "Nb. d’utilisations",
+        "de": "Ausgespielt (Anzahl)",
+        "uk": "Кількість розіграшів",
+        "ru": "Число применений",
+        "hu": "Kijátszások száma",
+        "pl": "Liczba zagrań",
+        "vi": "Số lần đánh"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.any"
+      ],
+      "sourceLocale": "en",
+      "source": "Any",
+      "values": {
+        "zh-Hant": "任意色",
+        "ko": "아무 색",
+        "es": "Cualquier color",
+        "fr": "Toute couleur",
+        "de": "Beliebige Farbe",
+        "uk": "Будь-який колір",
+        "ru": "Любой цвет",
+        "hu": "Bármely szín",
+        "pl": "Dowolny kolor",
+        "vi": "Màu bất kỳ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.black"
+      ],
+      "sourceLocale": "en",
+      "source": "Black",
+      "values": {
+        "zh-Hant": "黑色",
+        "ko": "흑색",
+        "es": "Negro",
+        "fr": "Noir",
+        "de": "Schwarz",
+        "uk": "Чорна",
+        "ru": "Чёрная",
+        "hu": "Fekete",
+        "pl": "Czarna",
+        "vi": "Đen"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.blue"
+      ],
+      "sourceLocale": "en",
+      "source": "Blue",
+      "values": {
+        "zh-Hant": "藍色",
+        "ko": "청색",
+        "es": "Azul",
+        "fr": "Bleu",
+        "de": "Blau",
+        "uk": "Синя",
+        "ru": "Синяя",
+        "hu": "Kék",
+        "pl": "Niebieska",
+        "vi": "Lam"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.colorless"
+      ],
+      "sourceLocale": "en",
+      "source": "Colorless",
+      "values": {
+        "zh-Hant": "無色",
+        "ko": "무색",
+        "es": "Incoloro",
+        "fr": "Incolore",
+        "de": "Farblos",
+        "uk": "Безбарвна",
+        "ru": "Бесцветная",
+        "hu": "Színtelen",
+        "pl": "Bezkolorowa",
+        "vi": "Vô Sắc"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.green"
+      ],
+      "sourceLocale": "en",
+      "source": "Green",
+      "values": {
+        "zh-Hant": "綠色",
+        "ko": "녹색",
+        "es": "Verde",
+        "fr": "Vert",
+        "de": "Grün",
+        "uk": "Зелена",
+        "ru": "Зелёная",
+        "hu": "Zöld",
+        "pl": "Zielona",
+        "vi": "Lục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.hybrid"
+      ],
+      "sourceLocale": "en",
+      "source": "Hybrid",
+      "values": {
+        "zh-Hant": "混色",
+        "ko": "혼합",
+        "es": "Híbrido",
+        "fr": "Hybride",
+        "de": "Hybrid",
+        "uk": "Змішана",
+        "ru": "Смешанная",
+        "hu": "Hibrid",
+        "pl": "Hybrydowa",
+        "vi": "Hỗn hợp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.philosophy"
+      ],
+      "sourceLocale": "en",
+      "source": "Philosophy",
+      "values": {
+        "zh-Hant": "彩色",
+        "ko": "무지갯빛 마나",
+        "es": "Maná Filosofal",
+        "fr": "Mana du Philosophe",
+        "de": "Philosophen-Mana",
+        "uk": "Філософська Мана",
+        "ru": "Мерцающая мана",
+        "hu": "Filozófus Manája",
+        "pl": "Mana Filozoficzna",
+        "vi": "Mana Đa Sắc"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.red"
+      ],
+      "sourceLocale": "en",
+      "source": "Red",
+      "values": {
+        "zh-Hant": "紅色",
+        "ko": "적색",
+        "es": "Rojo",
+        "fr": "Rouge",
+        "de": "Rot",
+        "uk": "Червона",
+        "ru": "Красная",
+        "hu": "Piros",
+        "pl": "Czerwona",
+        "vi": "Đỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mana.white"
+      ],
+      "sourceLocale": "en",
+      "source": "White",
+      "values": {
+        "zh-Hant": "白色",
+        "ko": "백색",
+        "es": "Blanco",
+        "fr": "Blanc",
+        "de": "Weiß",
+        "uk": "Біла",
+        "ru": "Белая",
+        "hu": "Fehér",
+        "pl": "Biała",
+        "vi": "Trắng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mode.battle"
+      ],
+      "sourceLocale": "en",
+      "source": "Battle",
+      "values": {
+        "zh-Hant": "本場",
+        "ko": "이번 전투",
+        "es": "Este combate",
+        "fr": "Ce combat",
+        "de": "Dieser Kampf",
+        "uk": "Цей бій",
+        "ru": "Текущий бой",
+        "hu": "Ez a harc",
+        "pl": "Ta walka",
+        "vi": "Trận này"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "mode.global"
+      ],
+      "sourceLocale": "en",
+      "source": "Overall",
+      "values": {
+        "zh-Hant": "全局",
+        "ko": "전체",
+        "es": "General",
+        "fr": "Global",
+        "de": "Gesamt",
+        "uk": "Загалом",
+        "ru": "Общая",
+        "hu": "Összesített",
+        "pl": "Zbiorczo",
+        "vi": "Tổng hợp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "model.absorbSub"
+      ],
+      "sourceLocale": "en",
+      "source": "Absorbed Subtotal",
+      "values": {
+        "zh-Hant": "吸收小計",
+        "ko": "흡수 소계",
+        "es": "Subtotal absorbido",
+        "fr": "Sous-total absorbé",
+        "de": "Absorption gesamt",
+        "uk": "Поглинуто разом",
+        "ru": "Всего поглощено",
+        "hu": "Elnyelés összesen",
+        "pl": "Łącznie pochłonięto",
+        "vi": "Tổng hấp thụ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "model.healSub"
+      ],
+      "sourceLocale": "en",
+      "source": "Healing Subtotal",
+      "values": {
+        "zh-Hant": "治療小計",
+        "ko": "회복 소계",
+        "es": "Subtotal de curación",
+        "fr": "Sous-total des soins",
+        "de": "Heilung gesamt",
+        "uk": "Зцілення разом",
+        "ru": "Всего лечения",
+        "hu": "Gyógyítás összesen",
+        "pl": "Łącznie wyleczono",
+        "vi": "Tổng hồi máu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "model.hybridPrefix"
+      ],
+      "sourceLocale": "en",
+      "source": "Hybrid·",
+      "values": {
+        "zh-Hant": "混色·",
+        "ko": "혼합 ·",
+        "es": "Híbrido ·",
+        "fr": "Hybride ·",
+        "de": "Hybrid ·",
+        "uk": "Змішана ·",
+        "ru": "Смешанная ·",
+        "hu": "Hibrid ·",
+        "pl": "Hybrydowa ·",
+        "vi": "Hỗn hợp ·"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "model.total"
+      ],
+      "sourceLocale": "en",
+      "source": "Total",
+      "values": {
+        "zh-Hant": "總計",
+        "ko": "합계",
+        "es": "Total",
+        "fr": "Total",
+        "de": "Gesamt",
+        "uk": "Усього",
+        "ru": "Итого",
+        "hu": "Összesen",
+        "pl": "Razem",
+        "vi": "Tổng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "model.turn"
+      ],
+      "sourceLocale": "en",
+      "source": "Turn {0}",
+      "values": {
+        "zh-Hant": "第 {0} 回合",
+        "ko": "{0}턴",
+        "es": "Turno {0}",
+        "fr": "Tour {0}",
+        "de": "Zug {0}",
+        "uk": "Хід {0}",
+        "ru": "Ход {0}",
+        "hu": "{0}. kör",
+        "pl": "Tura {0}",
+        "vi": "Lượt {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "model.unnamed"
+      ],
+      "sourceLocale": "en",
+      "source": "(Unnamed)",
+      "values": {
+        "zh-Hant": "（無名）",
+        "ko": "(이름 없음)",
+        "es": "(Sin nombre)",
+        "fr": "(Sans nom)",
+        "de": "(Ohne Namen)",
+        "uk": "(Без назви)",
+        "ru": "(Без названия)",
+        "hu": "(Névtelen)",
+        "pl": "(Bez nazwy)",
+        "vi": "(Không tên)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.about"
+      ],
+      "sourceLocale": "en",
+      "source": "About",
+      "values": {
+        "zh-Hant": "關於",
+        "ko": "정보",
+        "es": "Acerca de",
+        "fr": "À propos",
+        "de": "Über das Plugin",
+        "uk": "Про плагін",
+        "ru": "О плагине",
+        "hu": "Névjegy",
+        "pl": "O wtyczce",
+        "vi": "Giới thiệu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.cancel"
+      ],
+      "sourceLocale": "en",
+      "source": "Cancel",
+      "values": {
+        "zh-Hant": "取消",
+        "ko": "취소",
+        "es": "Cancelar",
+        "fr": "Annuler",
+        "de": "Abbrechen",
+        "uk": "Скасувати",
+        "ru": "Отменить",
+        "hu": "Elutasít",
+        "pl": "Anuluj",
+        "vi": "Huỷ Bỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.dirty"
+      ],
+      "sourceLocale": "en",
+      "source": "● Unsaved changes",
+      "values": {
+        "zh-Hant": "● 有未儲存的變更",
+        "ko": "● 저장하지 않은 변경 사항",
+        "es": "● Cambios sin guardar",
+        "fr": "● Modifications non enregistrées",
+        "de": "● Ungespeicherte Änderungen",
+        "uk": "● Незбережені зміни",
+        "ru": "● Несохранённые изменения",
+        "hu": "● Mentetlen módosítások",
+        "pl": "● Niezapisane zmiany",
+        "vi": "● Có thay đổi chưa lưu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.display"
+      ],
+      "sourceLocale": "en",
+      "source": "Display",
+      "values": {
+        "zh-Hant": "顯示",
+        "ko": "표시",
+        "es": "Visualización",
+        "fr": "Affichage",
+        "de": "Anzeige",
+        "uk": "Відображення",
+        "ru": "Отображение",
+        "hu": "Megjelenítés",
+        "pl": "Wyświetlanie",
+        "vi": "Hiển thị"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.draggable"
+      ],
+      "sourceLocale": "en",
+      "source": "Draggable",
+      "values": {
+        "zh-Hant": "可拖曳",
+        "ko": "드래그 허용",
+        "es": "Permitir arrastrar",
+        "fr": "Autoriser le déplacement",
+        "de": "Verschieben erlauben",
+        "uk": "Дозволити перетягування",
+        "ru": "Разрешить перетаскивание",
+        "hu": "Húzással mozgatható",
+        "pl": "Zezwól na przeciąganie",
+        "vi": "Cho phép kéo"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.export"
+      ],
+      "sourceLocale": "en",
+      "source": "Export Battle Data",
+      "values": {
+        "zh-Hant": "匯出戰鬥資料",
+        "ko": "전투 데이터 내보내기",
+        "es": "Exportar datos de combate",
+        "fr": "Exporter les données de combat",
+        "de": "Kampfdaten exportieren",
+        "uk": "Експортувати дані бою",
+        "ru": "Экспортировать данные боя",
+        "hu": "Harci adatok exportálása",
+        "pl": "Eksportuj dane walki",
+        "vi": "Xuất dữ liệu chiến đấu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.exportDone"
+      ],
+      "sourceLocale": "en",
+      "source": "Exported {0}",
+      "values": {
+        "zh-Hant": "已匯出 {0}",
+        "ko": "내보냄: {0}",
+        "es": "Archivo exportado: {0}",
+        "fr": "Fichier exporté : {0}",
+        "de": "Exportiert: {0}",
+        "uk": "Експортовано: {0}",
+        "ru": "Экспортировано: {0}",
+        "hu": "Exportálva: {0}",
+        "pl": "Wyeksportowano: {0}",
+        "vi": "Đã xuất {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.exportFailed"
+      ],
+      "sourceLocale": "en",
+      "source": "Export failed, see BepInEx log",
+      "values": {
+        "zh-Hant": "匯出失敗，詳情請見 BepInEx 日誌。",
+        "ko": "내보내기에 실패했습니다. BepInEx 로그를 확인하세요.",
+        "es": "Error al exportar. Consulta el registro de BepInEx.",
+        "fr": "Échec de l’export. Consultez le journal de BepInEx.",
+        "de": "Export fehlgeschlagen. Details stehen im BepInEx-Protokoll.",
+        "uk": "Не вдалося експортувати дані. Дивіться журнал BepInEx.",
+        "ru": "Не удалось экспортировать данные. Подробности в журнале BepInEx.",
+        "hu": "Az exportálás sikertelen. A részleteket a BepInEx naplója tartalmazza.",
+        "pl": "Nie udało się wyeksportować danych. Szczegóły znajdziesz w dzienniku BepInEx.",
+        "vi": "Không xuất được dữ liệu. Xem nhật ký BepInEx để biết chi tiết."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.font"
+      ],
+      "sourceLocale": "en",
+      "source": "Font",
+      "values": {
+        "zh-Hant": "字型",
+        "ko": "글꼴",
+        "es": "Fuente",
+        "fr": "Police",
+        "de": "Schriftart",
+        "uk": "Шрифт",
+        "ru": "Шрифт",
+        "hu": "Betűtípus",
+        "pl": "Czcionka",
+        "vi": "Phông chữ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.fontDefault"
+      ],
+      "sourceLocale": "en",
+      "source": "Default",
+      "values": {
+        "zh-Hant": "預設",
+        "ko": "기본값",
+        "es": "Predeterminada",
+        "fr": "Par défaut",
+        "de": "Standard",
+        "uk": "Типовий",
+        "ru": "По умолчанию",
+        "hu": "Alapértelmezett",
+        "pl": "Domyślna",
+        "vi": "Mặc định"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.language"
+      ],
+      "sourceLocale": "en",
+      "source": "Language",
+      "values": {
+        "zh-Hant": "語言",
+        "ko": "언어",
+        "es": "Idioma",
+        "fr": "Langue",
+        "de": "Sprache",
+        "uk": "Мова",
+        "ru": "Язык",
+        "hu": "Nyelv",
+        "pl": "Język",
+        "vi": "Ngôn ngữ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.off"
+      ],
+      "sourceLocale": "en",
+      "source": "Off",
+      "values": {
+        "zh-Hant": "關閉",
+        "ko": "끄기",
+        "es": "Apagado",
+        "fr": "Désactivé",
+        "de": "Aus",
+        "uk": "Вимк.",
+        "ru": "Выкл.",
+        "hu": "Ki",
+        "pl": "Wył.",
+        "vi": "Tắt"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.on"
+      ],
+      "sourceLocale": "en",
+      "source": "On",
+      "values": {
+        "zh-Hant": "開啟",
+        "ko": "켜기",
+        "es": "Encendido",
+        "fr": "Activé",
+        "de": "An",
+        "uk": "Увімк.",
+        "ru": "Вкл.",
+        "hu": "Be",
+        "pl": "Wł.",
+        "vi": "Bật"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.opacity"
+      ],
+      "sourceLocale": "en",
+      "source": "Opacity",
+      "values": {
+        "zh-Hant": "不透明度",
+        "ko": "불투명도",
+        "es": "Opacidad",
+        "fr": "Opacité",
+        "de": "Deckkraft",
+        "uk": "Непрозорість",
+        "ru": "Непрозрачность",
+        "hu": "Átlátszatlanság",
+        "pl": "Krycie",
+        "vi": "Độ đục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.pathFallback"
+      ],
+      "sourceLocale": "en",
+      "source": "Saved to <plugin folder>/exports",
+      "values": {
+        "zh-Hant": "檔案儲存至 <插件目錄>/exports",
+        "ko": "저장 위치: <플러그인 폴더>/exports",
+        "es": "Se guarda en <carpeta del complemento>/exports",
+        "fr": "Enregistré dans <dossier du module>/exports",
+        "de": "Speicherort: <Pluginordner>/exports",
+        "uk": "Місце збереження: <тека плагіна>/exports",
+        "ru": "Папка сохранения: <папка плагина>/exports",
+        "hu": "Mentés helye: <bővítménymappa>/exports",
+        "pl": "Miejsce zapisu: <folder wtyczki>/exports",
+        "vi": "Lưu vào <thư mục tiện ích>/exports"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.pathTo"
+      ],
+      "sourceLocale": "en",
+      "source": "Saved to {0}",
+      "values": {
+        "zh-Hant": "檔案儲存至 {0}",
+        "ko": "저장 위치: {0}",
+        "es": "Se guarda en {0}",
+        "fr": "Enregistré dans {0}",
+        "de": "Speicherort: {0}",
+        "uk": "Місце збереження: {0}",
+        "ru": "Папка сохранения: {0}",
+        "hu": "Mentés helye: {0}",
+        "pl": "Miejsce zapisu: {0}",
+        "vi": "Lưu vào {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.record"
+      ],
+      "sourceLocale": "en",
+      "source": "Record Run Data",
+      "values": {
+        "zh-Hant": "記錄對局資料",
+        "ko": "게임 데이터 기록",
+        "es": "Registrar datos de partida",
+        "fr": "Consigner les données de partie",
+        "de": "Durchlaufdaten aufzeichnen",
+        "uk": "Записувати дані проходження",
+        "ru": "Записывать данные похода",
+        "hu": "Futamadatok rögzítése",
+        "pl": "Zapisuj dane rozgrywki",
+        "vi": "Ghi dữ liệu lượt chơi"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.recordNote"
+      ],
+      "sourceLocale": "en",
+      "source": "When on, each run's battle process (damage/mana/heal/buff/flow) is auto-exported to exports/runs/",
+      "values": {
+        "zh-Hant": "開啟後，每局的戰鬥紀錄（傷害、法力、治療、狀態、卡牌流轉）會自動匯出至 exports/runs/",
+        "ko": "켜면 매 판의 전투 기록(피해·마나·회복·상태 효과·카드 이동)을 exports/runs/에 자동으로 내보냅니다.",
+        "es": "Exporta automáticamente los combates de cada partida a exports/runs/ (daño/maná/curación/estados/flujo de cartas).",
+        "fr": "Export auto des combats de chaque partie dans exports/runs/ (dégâts/mana/soins/effets d’état/mouvements de cartes).",
+        "de": "Autoexport der Kampfdaten je Durchlauf nach exports/runs/ (Schaden/Mana/Heilung/Statuseffekte/Kartenbewegungen).",
+        "uk": "Автоекспорт даних боїв кожного проходження до exports/runs/ (шкода/мана/зцілення/ефекти стану/рух карт).",
+        "ru": "Автоэкспорт боёв каждого похода в exports/runs/ (урон/мана/лечение/эффекты состояния/перемещения карт).",
+        "hu": "Harci adatok automatikus exportja futamonként az exports/runs/ alá (sebzés/mana/gyógyítás/állapothatások/lapmozgás).",
+        "pl": "Automatycznie zapisuje dane walk każdej rozgrywki w exports/runs/ (obrażenia/mana/leczenie/efekty stanu/ruch kart).",
+        "vi": "Tự xuất nhật ký chiến đấu mỗi lượt chơi vào exports/runs/ (sát thương/mana/hồi máu/hiệu ứng trạng thái/luân chuyển bài)."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.save"
+      ],
+      "sourceLocale": "en",
+      "source": "Save",
+      "values": {
+        "zh-Hant": "儲存",
+        "ko": "저장",
+        "es": "Guardar",
+        "fr": "Enregistrer",
+        "de": "Speichern",
+        "uk": "Зберегти",
+        "ru": "Сохранить",
+        "hu": "Mentés",
+        "pl": "Zapisz",
+        "vi": "Lưu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.saved"
+      ],
+      "sourceLocale": "en",
+      "source": "Saved",
+      "values": {
+        "zh-Hant": "已儲存",
+        "ko": "저장됨",
+        "es": "Guardado",
+        "fr": "Enregistré",
+        "de": "Gespeichert",
+        "uk": "Збережено",
+        "ru": "Сохранено",
+        "hu": "Mentve",
+        "pl": "Zapisano",
+        "vi": "Đã lưu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.tabSection"
+      ],
+      "sourceLocale": "en",
+      "source": "Tabs (unchecked ones are hidden; \"Settings\" is always shown)",
+      "values": {
+        "zh-Hant": "分頁（取消勾選即可隱藏。「設定」一律顯示）",
+        "ko": "탭 (선택을 해제하면 숨겨집니다. 설정은 항상 표시됩니다.)",
+        "es": "Pestañas (desmarca las que quieras ocultar. Configuración siempre está visible).",
+        "fr": "Onglets (décochez ceux à masquer. Paramètres reste visible).",
+        "de": "Reiter (Abwahl blendet den Reiter aus. Einstellungen bleibt sichtbar).",
+        "uk": "Вкладки (зніміть позначку, щоб приховати вкладку. Налаштування завжди видимі).",
+        "ru": "Вкладки (снимите отметки, чтобы скрыть вкладки. Настройки видны всегда).",
+        "hu": "Lapok (jelölés nélkül rejtve maradnak. A Beállítások mindig látható).",
+        "pl": "Karty (odznacz, aby ukryć. Ustawienia są zawsze widoczne).",
+        "vi": "Thẻ (bỏ chọn để ẩn. Thẻ Cài Đặt luôn hiển thị)."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "set.uiScale"
+      ],
+      "sourceLocale": "en",
+      "source": "UI Scale",
+      "values": {
+        "zh-Hant": "介面大小",
+        "ko": "UI 크기",
+        "es": "Escala de interfaz",
+        "fr": "Échelle de l’interface",
+        "de": "Oberflächengröße",
+        "uk": "Масштаб інтерфейсу",
+        "ru": "Масштаб интерфейса",
+        "hu": "Felület mérete",
+        "pl": "Skala interfejsu",
+        "vi": "Cỡ giao diện"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "sub.actual"
+      ],
+      "sourceLocale": "en",
+      "source": "Actual {0}",
+      "values": {
+        "zh-Hant": "實際 {0}",
+        "ko": "실제 {0}",
+        "es": "Real: {0}",
+        "fr": "Effectif : {0}",
+        "de": "Effektiv: {0}",
+        "uk": "Фактично: {0}",
+        "ru": "Факт: {0}",
+        "hu": "Tényleges: {0}",
+        "pl": "Faktyczne: {0}",
+        "vi": "Thực tế: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "sub.blocked"
+      ],
+      "sourceLocale": "en",
+      "source": "Blocked {0}",
+      "values": {
+        "zh-Hant": "格擋 {0}",
+        "ko": "방어 {0}",
+        "es": "Bloqueo: {0}",
+        "fr": "Bouclier : {0}",
+        "de": "Block: {0}",
+        "uk": "Блок: {0}",
+        "ru": "Защита: {0}",
+        "hu": "Blokkolás: {0}",
+        "pl": "Blok: {0}",
+        "vi": "Khiên: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "sub.cover"
+      ],
+      "sourceLocale": "en",
+      "source": "Cov {0}%",
+      "values": {
+        "zh-Hant": "覆蓋 {0}%",
+        "ko": "유지율 {0}%",
+        "es": "Cob. {0} %",
+        "fr": "Couv. {0} %",
+        "de": "Abd. {0} %",
+        "uk": "Дія {0}%",
+        "ru": "Доля {0}%",
+        "hu": "Arány {0}%",
+        "pl": "Czas {0}%",
+        "vi": "Duy trì {0}%"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "sub.mana"
+      ],
+      "sourceLocale": "en",
+      "source": "Mana {0}",
+      "values": {
+        "zh-Hant": "法力 {0}",
+        "ko": "마나 {0}",
+        "es": "Maná: {0}",
+        "fr": "Mana : {0}",
+        "de": "Mana: {0}",
+        "uk": "Мана: {0}",
+        "ru": "Мана: {0}",
+        "hu": "Mana: {0}",
+        "pl": "Mana: {0}",
+        "vi": "Mana: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "sub.shield"
+      ],
+      "sourceLocale": "en",
+      "source": "Shield {0}",
+      "values": {
+        "zh-Hant": "護盾 {0}",
+        "ko": "보호막 {0}",
+        "es": "Barrera: {0}",
+        "fr": "Barrière : {0}",
+        "de": "Barriere: {0}",
+        "uk": "Бар'єр: {0}",
+        "ru": "Барьер: {0}",
+        "hu": "Gát: {0}",
+        "pl": "Bariera: {0}",
+        "vi": "Hộ Giáp: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "sub.taken"
+      ],
+      "sourceLocale": "en",
+      "source": "Taken {0}",
+      "values": {
+        "zh-Hant": "承傷 {0}",
+        "ko": "받은 피해 {0}",
+        "es": "Recibido: {0}",
+        "fr": "Subis : {0}",
+        "de": "Erlitten: {0}",
+        "uk": "Отримано: {0}",
+        "ru": "Получено: {0}",
+        "hu": "Elszenvedett: {0}",
+        "pl": "Otrzymano: {0}",
+        "vi": "Đã nhận: {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.buff"
+      ],
+      "sourceLocale": "en",
+      "source": "Buffs",
+      "values": {
+        "zh-Hant": "狀態",
+        "ko": "상태 효과",
+        "es": "Estados",
+        "fr": "Effets d’état",
+        "de": "Statuseffekte",
+        "uk": "Ефекти стану",
+        "ru": "Эффекты состояния",
+        "hu": "Állapothatások",
+        "pl": "Efekty stanu",
+        "vi": "Hiệu ứng trạng thái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.cardflow"
+      ],
+      "sourceLocale": "en",
+      "source": "Card Flow",
+      "values": {
+        "zh-Hant": "卡牌流轉",
+        "ko": "카드 이동",
+        "es": "Flujo de cartas",
+        "fr": "Mouvements de cartes",
+        "de": "Kartenbewegungen",
+        "uk": "Рух карт",
+        "ru": "Перемещения карт",
+        "hu": "Lapmozgás",
+        "pl": "Ruch kart",
+        "vi": "Luân chuyển bài"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.carduse"
+      ],
+      "sourceLocale": "en",
+      "source": "Cards Played",
+      "values": {
+        "zh-Hant": "出牌次數",
+        "ko": "카드 사용 횟수",
+        "es": "Cartas jugadas",
+        "fr": "Cartes jouées",
+        "de": "Gespielte Karten",
+        "uk": "Зіграні карти",
+        "ru": "Сыгранные карты",
+        "hu": "Kijátszott lapok",
+        "pl": "Zagrane karty",
+        "vi": "Số lá đã đánh"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.curve"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage Curve",
+      "values": {
+        "zh-Hant": "回合傷害曲線",
+        "ko": "턴별 피해량",
+        "es": "Daño por turno",
+        "fr": "Dégâts par tour",
+        "de": "Schaden pro Zug",
+        "uk": "Шкода за ходами",
+        "ru": "Урон по ходам",
+        "hu": "Sebzés körönként",
+        "pl": "Obrażenia według tur",
+        "vi": "Sát thương theo lượt"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.damage"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage",
+      "values": {
+        "zh-Hant": "造成傷害",
+        "ko": "준 피해",
+        "es": "Daño infligido",
+        "fr": "Dégâts infligés",
+        "de": "Verursachter Schaden",
+        "uk": "Завдана шкода",
+        "ru": "Нанесённый урон",
+        "hu": "Okozott sebzés",
+        "pl": "Zadane obrażenia",
+        "vi": "Sát thương gây ra"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.heal"
+      ],
+      "sourceLocale": "en",
+      "source": "Healing",
+      "values": {
+        "zh-Hant": "治療量",
+        "ko": "회복량",
+        "es": "Curación",
+        "fr": "Soins",
+        "de": "Heilung",
+        "uk": "Зцілення",
+        "ru": "Лечение",
+        "hu": "Gyógyítás",
+        "pl": "Leczenie",
+        "vi": "Hồi máu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.mana"
+      ],
+      "sourceLocale": "en",
+      "source": "Mana",
+      "values": {
+        "zh-Hant": "法力消耗",
+        "ko": "마나 사용",
+        "es": "Uso de maná",
+        "fr": "Mana utilisé",
+        "de": "Manaverbrauch",
+        "uk": "Витрати мани",
+        "ru": "Расход маны",
+        "hu": "Manafelhasználás",
+        "pl": "Zużycie many",
+        "vi": "Mana đã dùng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.settings"
+      ],
+      "sourceLocale": "en",
+      "source": "Settings",
+      "values": {
+        "zh-Hant": "設定",
+        "ko": "설정",
+        "es": "Configuración",
+        "fr": "Paramètres",
+        "de": "Einstellungen",
+        "uk": "Налаштування",
+        "ru": "Настройки",
+        "hu": "Beállítások",
+        "pl": "Ustawienia",
+        "vi": "Cài Đặt"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tab.taken"
+      ],
+      "sourceLocale": "en",
+      "source": "Taken",
+      "values": {
+        "zh-Hant": "受到傷害",
+        "ko": "받은 피해",
+        "es": "Daño recibido",
+        "fr": "Dégâts subis",
+        "de": "Erlittener Schaden",
+        "uk": "Отримана шкода",
+        "ru": "Полученный урон",
+        "hu": "Elszenvedett sebzés",
+        "pl": "Otrzymane obrażenia",
+        "vi": "Sát thương nhận vào"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tabtip.current"
+      ],
+      "sourceLocale": "en",
+      "source": "(current tab)",
+      "values": {
+        "zh-Hant": "（目前分頁）",
+        "ko": "(현재 탭)",
+        "es": "(Pestaña actual)",
+        "fr": "(Onglet actuel)",
+        "de": "(Aktueller Reiter)",
+        "uk": "(Поточна вкладка)",
+        "ru": "(Текущая вкладка)",
+        "hu": "(Aktuális lap)",
+        "pl": "(Bieżąca karta)",
+        "vi": "(Thẻ hiện tại)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tabtip.switch"
+      ],
+      "sourceLocale": "en",
+      "source": "Click to switch to this tab",
+      "values": {
+        "zh-Hant": "點擊切換至此分頁",
+        "ko": "클릭하여 이 탭으로 전환",
+        "es": "Haz clic para cambiar a esta pestaña",
+        "fr": "Cliquez pour ouvrir cet onglet",
+        "de": "Klicken, um zu diesem Reiter zu wechseln",
+        "uk": "Клацніть, щоб відкрити цю вкладку",
+        "ru": "Нажмите, чтобы открыть эту вкладку",
+        "hu": "Kattints a lap megnyitásához",
+        "pl": "Kliknij, aby przejść do tej karty",
+        "vi": "Nhấp để chuyển sang thẻ này"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.ally"
+      ],
+      "sourceLocale": "en",
+      "source": "[Ally]",
+      "values": {
+        "zh-Hant": "[我方]",
+        "ko": "[아군]",
+        "es": "[Aliado]",
+        "fr": "[Allié]",
+        "de": "[Verbündet]",
+        "uk": "[Союзник]",
+        "ru": "[Союзник]",
+        "hu": "[Szövetséges]",
+        "pl": "[Sojusznik]",
+        "vi": "[Phe ta]"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.buff.coverage"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} / {1} turns ({2}%)",
+      "values": {
+        "zh-Hant": "{0} / {1} 回合（{2}%）",
+        "ko": "{0} / {1}턴 ({2}%)",
+        "es": "{0} de {1} turnos ({2} %)",
+        "fr": "{0} tours sur {1} ({2} %)",
+        "de": "{0} von {1} Zügen ({2} %)",
+        "uk": "Ходи: {0} з {1} ({2}%)",
+        "ru": "Ходы: {0} из {1} ({2}%)",
+        "hu": "{0} / {1} kör ({2}%)",
+        "pl": "Tury: {0} z {1} ({2}%)",
+        "vi": "{0} / {1} lượt ({2}%)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.buff.ineffective"
+      ],
+      "sourceLocale": "en",
+      "source": "({0} opposed, {1} neutralized)",
+      "values": {
+        "zh-Hant": "（對立 {0}，中和 {1}）",
+        "ko": " (상충 {0}, 상쇄 {1})",
+        "es": " (opuestos: {0}, neutralizados: {1})",
+        "fr": " (opposés : {0}, neutralisés : {1})",
+        "de": " (entgegengesetzt: {0}, neutralisiert: {1})",
+        "uk": " (протидія: {0}, нейтралізовано: {1})",
+        "ru": " (противодействие: {0}, нейтрализовано: {1})",
+        "hu": " (ellentétes: {0}, semlegesített: {1})",
+        "pl": " (przeciwstawne: {0}, zneutralizowane: {1})",
+        "vi": " (xung khắc: {0}, triệt tiêu: {1})"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.carduse.note1"
+      ],
+      "sourceLocale": "en",
+      "source": "Times this card was played (0-cost cards included);",
+      "values": {
+        "zh-Hant": "這張牌的打出次數（含 0 費牌）。",
+        "ko": "이 카드를 사용한 횟수입니다(비용이 0인 경우 포함).",
+        "es": "Veces que se jugó esta carta, incluidas las jugadas con coste 0.",
+        "fr": "Nombre de fois où cette carte a été jouée, même à un coût de 0.",
+        "de": "Anzahl der Einsätze dieser Karte, auch bei Kosten von 0.",
+        "uk": "Скільки разів зіграно цю карту, зокрема за 0 мани.",
+        "ru": "Сколько раз сыграли эту карту, в том числе за 0 маны.",
+        "hu": "Ennyiszer játszották ki ezt a lapot, a 0 költségű kijátszásokat is beleértve.",
+        "pl": "Ile razy zagrano tę kartę, wliczając zagrania o koszcie 0.",
+        "vi": "Số lần đánh lá này, kể cả khi tốn 0 mana."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.carduse.note2"
+      ],
+      "sourceLocale": "en",
+      "source": "Mana is the total cost spent on this card.",
+      "values": {
+        "zh-Hant": "法力為打出這張牌所消耗的總點數。",
+        "ko": "마나는 이 카드를 사용하는 데 소모한 총량입니다.",
+        "es": "El maná indica el coste total pagado por esta carta.",
+        "fr": "Le mana indique le total dépensé pour cette carte.",
+        "de": "Mana ist der Gesamtbetrag, der für diese Karte ausgegeben wurde.",
+        "uk": "Мана — це загальна кількість, витрачена на цю карту.",
+        "ru": "Мана — это общее количество маны, потраченной на эту карту.",
+        "hu": "A mana a lapra elköltött teljes mennyiség.",
+        "pl": "Mana to łączna ilość many wydanej na zagranie tej karty.",
+        "vi": "Mana là tổng số điểm đã dùng cho lá này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.curve.note"
+      ],
+      "sourceLocale": "en",
+      "source": "Accumulated per turn; damage counts toward the turn it was dealt.",
+      "values": {
+        "zh-Hant": "逐回合統計，傷害計入結算時所在的回合。",
+        "ko": "턴별로 집계합니다. 피해는 실제로 처리된 턴에 포함됩니다.",
+        "es": "Se suma por turno. El daño cuenta en el turno en que se aplica.",
+        "fr": "Les dégâts sont cumulés pour chaque tour. Ils sont comptés au tour où ils sont infligés.",
+        "de": "Der Schaden wird pro Zug erfasst. Er zählt für den Zug, in dem er abgewickelt wurde.",
+        "uk": "Шкода підраховується окремо за кожен хід і зараховується до ходу, коли її завдано.",
+        "ru": "Урон суммируется по ходам и относится к ходу, в котором он был нанесён.",
+        "hu": "A sebzést körönként összesítjük, és abba a körbe számít, amelyikben bekövetkezett.",
+        "pl": "Obrażenia są sumowane osobno dla każdej tury i liczone w turze, w której je zadano.",
+        "vi": "Thống kê riêng từng lượt. Sát thương được tính vào lượt mà nó được xử lý."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.damage.lifeloss"
+      ],
+      "sourceLocale": "en",
+      "source": "Life loss (HP loss from status cards, not a direct attack)",
+      "values": {
+        "zh-Hant": "生命流失（因狀態牌失去生命，而非受到直接攻擊）",
+        "ko": "체력 상실 (직접 공격이 아닌 상태 카드로 인한 체력 감소)",
+        "es": "Pérdida de vida (PV perdidos por cartas de estado, sin ataque directo)",
+        "fr": "Perte de vie (PV perdus à cause de cartes de statut, hors attaque directe)",
+        "de": "Lebensverlust (durch Zustandskarten, ohne direkten Angriff)",
+        "uk": "Втрата здоров’я (через карти стану, без прямої атаки)",
+        "ru": "Потеря здоровья (из-за карт состояния, вне прямой атаки)",
+        "hu": "Életvesztés (állapotlapok miatt, közvetlen támadás nélkül)",
+        "pl": "Utrata życia (przez karty stanu, bez bezpośredniego ataku)",
+        "vi": "Mất máu (do lá trạng thái, không phải do đòn tấn công trực tiếp)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.enemy"
+      ],
+      "sourceLocale": "en",
+      "source": "[Enemy]",
+      "values": {
+        "zh-Hant": "[敵方]",
+        "ko": "[적군]",
+        "es": "[Enemigo]",
+        "fr": "[Ennemi]",
+        "de": "[Gegner]",
+        "uk": "[Ворог]",
+        "ru": "[Противник]",
+        "hu": "[Ellenség]",
+        "pl": "[Wróg]",
+        "vi": "[Địch]"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.flow.desc.discard"
+      ],
+      "sourceLocale": "en",
+      "source": "Times a card moved from hand to discard pile",
+      "values": {
+        "zh-Hant": "牌從手牌移至棄牌堆的次數",
+        "ko": "카드가 손에서 버린 카드 더미로 이동한 횟수",
+        "es": "Veces que una carta pasó de la mano a la pila de descarte",
+        "fr": "Nombre de transferts d’une carte de la main à la défausse",
+        "de": "Anzahl der Karten, die von der Hand auf den Ablagestapel gelegt wurden",
+        "uk": "Скільки разів карта перемістилася з руки до стосу скиду",
+        "ru": "Сколько раз карта перемещалась из руки в стопку сброса",
+        "hu": "Ennyiszer került lap a kézből a dobó halomba",
+        "pl": "Ile razy karta trafiła z ręki na stos odrzuconych",
+        "vi": "Số lần lá bài chuyển từ tay vào Chồng Bài Bỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.flow.desc.draw"
+      ],
+      "sourceLocale": "en",
+      "source": "Times a card moved from draw pile to hand",
+      "values": {
+        "zh-Hant": "牌從抽牌堆移至手牌的次數",
+        "ko": "카드가 뽑을 카드 더미에서 손으로 이동한 횟수",
+        "es": "Veces que una carta pasó de la pila de robo a la mano",
+        "fr": "Nombre de transferts d’une carte de la pioche à la main",
+        "de": "Anzahl der Karten, die vom Ziehstapel auf die Hand genommen wurden",
+        "uk": "Скільки разів карта перемістилася зі стосу добору до руки",
+        "ru": "Сколько раз карта перемещалась из стопки добора в руку",
+        "hu": "Ennyiszer került lap a húzó halomból a kézbe",
+        "pl": "Ile razy karta trafiła ze stosu doboru na rękę",
+        "vi": "Số lần lá bài chuyển từ Chồng Bài Bốc vào tay"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.flow.desc.exile"
+      ],
+      "sourceLocale": "en",
+      "source": "Times a card was removed from this battle (exile)",
+      "values": {
+        "zh-Hant": "牌被移出本場戰鬥（放逐）的次數",
+        "ko": "카드가 이번 전투에서 제거된 횟수 (소멸)",
+        "es": "Veces que se retiró una carta de este combate (exilio)",
+        "fr": "Nombre de retraits d’une carte de ce combat (exil)",
+        "de": "Anzahl der Karten, die aus diesem Kampf entfernt wurden (Exil)",
+        "uk": "Скільки разів карту знищено й вилучено з цього бою",
+        "ru": "Сколько раз карта удалялась из этого боя (изгнание)",
+        "hu": "Ennyiszer került ki lap a harcból (száműzés)",
+        "pl": "Ile razy usunięto kartę z tej walki (wygnanie)",
+        "vi": "Số lần lá bài bị loại khỏi trận này (Trục Xuất)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.heal.absorbNote"
+      ],
+      "sourceLocale": "en",
+      "source": "Portion of enemy attacks absorbed by your {0}.",
+      "values": {
+        "zh-Hant": "敵方攻擊中被我方{0}吸收的部分。",
+        "ko": "적의 공격 중 아군이 {0} 효과로 막아 낸 양입니다.",
+        "es": "Parte del daño enemigo absorbida por tu {0}.",
+        "fr": "Part des attaques ennemies absorbée par votre {0}.",
+        "de": "Anteil gegnerischer Angriffe, den dieser Schutz absorbiert hat: {0}.",
+        "uk": "Частка шкоди від ворожих атак, поглинута цим захистом: {0}.",
+        "ru": "Часть урона от вражеских атак, поглощённая этим эффектом: {0}.",
+        "hu": "Az ellenséges támadásokból ennyit nyelt el a következő védelem: {0}.",
+        "pl": "Część obrażeń z ataków wroga pochłonięta przez efekt: {0}.",
+        "vi": "Phần đòn tấn công của địch được {0} phe ta hấp thụ."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.heal.absorbNote2"
+      ],
+      "sourceLocale": "en",
+      "source": "Absorption and healing are tracked separately, each with its own percentage.",
+      "values": {
+        "zh-Hant": "吸收量和治療量各自統計，各有自己的百分比。",
+        "ko": "흡수량과 회복량은 따로 집계하며 각각 별도의 비율로 표시합니다.",
+        "es": "La absorción y la curación se contabilizan por separado, cada una con su propio porcentaje.",
+        "fr": "L’absorption et les soins sont comptés séparément, chacun avec son propre pourcentage.",
+        "de": "Absorption und Heilung werden getrennt erfasst und haben eigene Prozentwerte.",
+        "uk": "Поглинання й зцілення підраховуються окремо, кожне зі своїм відсотком.",
+        "ru": "Поглощение и лечение учитываются отдельно, у каждого своя доля.",
+        "hu": "Az elnyelést és a gyógyítást külön számolja a panel, külön százalékértékekkel.",
+        "pl": "Pochłanianie i leczenie są liczone oddzielnie, każde z własnym udziałem procentowym.",
+        "vi": "Lượng hấp thụ và lượng hồi máu được thống kê riêng, mỗi mục có tỷ lệ riêng."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.hits.times"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} hits",
+      "values": {
+        "zh-Hant": "{0} 次",
+        "ko": "{0}회",
+        "es": "{0}×",
+        "fr": "{0} fois",
+        "de": "{0}-mal",
+        "uk": "{0}×",
+        "ru": "{0}×",
+        "hu": "{0} alkalom",
+        "pl": "{0}×",
+        "vi": "{0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.mana.any"
+      ],
+      "sourceLocale": "en",
+      "source": "Numeric cost (any color can pay)",
+      "values": {
+        "zh-Hant": "數字費用（可用任意顏色支付）",
+        "ko": "숫자 비용 (어떤 색으로든 지불 가능)",
+        "es": "Coste numérico (se puede pagar con cualquier color)",
+        "fr": "Coût numérique (payable avec n’importe quelle couleur)",
+        "de": "Zahlenkosten (mit jeder Farbe bezahlbar)",
+        "uk": "Числова вартість (можна сплатити маною будь-якого кольору)",
+        "ru": "Числовая стоимость (можно оплатить маной любого цвета)",
+        "hu": "Számmal jelölt költség (bármely színnel fizethető)",
+        "pl": "Koszt liczbowy (do opłacenia maną dowolnego koloru)",
+        "vi": "Chi phí dạng số (thanh toán bằng mana màu bất kỳ)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.mana.hybrid"
+      ],
+      "sourceLocale": "en",
+      "source": "Hybrid cost ({0} — pay with either color)",
+      "values": {
+        "zh-Hant": "混色費用（可用 {0} 中任一顏色支付）",
+        "ko": "혼합 비용 ({0} 중 어느 색으로든 지불 가능)",
+        "es": "Coste híbrido ({0}: se puede pagar con cualquiera de los dos colores)",
+        "fr": "Coût hybride ({0} : payable avec l’une ou l’autre couleur)",
+        "de": "Hybridkosten ({0}: mit einer der beiden Farben bezahlbar)",
+        "uk": "Змішана вартість ({0}: можна сплатити будь-яким із двох кольорів)",
+        "ru": "Смешанная стоимость ({0}: можно оплатить любым из двух цветов)",
+        "hu": "Hibrid költség ({0}: bármelyik színnel fizethető)",
+        "pl": "Koszt hybrydowy ({0}: można zapłacić dowolnym z tych dwóch kolorów)",
+        "vi": "Chi phí hỗn hợp ({0}: thanh toán bằng một trong hai màu)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.mana.philosophy"
+      ],
+      "sourceLocale": "en",
+      "source": "Philosophy mana (pays for any cost)",
+      "values": {
+        "zh-Hant": "彩色法力（可支付任意費用）",
+        "ko": "무지갯빛 마나 (모든 비용을 지불할 수 있음)",
+        "es": "Maná Filosofal (sirve para pagar cualquier coste)",
+        "fr": "Mana du Philosophe (peut payer n’importe quel coût)",
+        "de": "Philosophen-Mana (bezahlt beliebige Kosten)",
+        "uk": "Філософська мана (підходить для оплати будь-якої вартості)",
+        "ru": "Мерцающая мана (подходит для оплаты любой стоимости)",
+        "hu": "A Filozófus Manája (bármilyen költség kifizetésére használható)",
+        "pl": "Mana Filozoficzna (można nią opłacić dowolny koszt)",
+        "vi": "Mana Đa Sắc (thanh toán mọi chi phí)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.mana.points"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} mana",
+      "values": {
+        "zh-Hant": "{0} 點",
+        "ko": "{0} 마나",
+        "es": "{0} de maná",
+        "fr": "{0} de mana",
+        "de": "{0} Mana",
+        "uk": "{0} мани",
+        "ru": "{0} маны",
+        "hu": "{0} mana",
+        "pl": "{0} many",
+        "vi": "{0} mana"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.buff"
+      ],
+      "sourceLocale": "en",
+      "source": "Total buffs gained by your side this battle (new + stacked).",
+      "values": {
+        "zh-Hant": "本場我方獲得狀態的總次數（新增＋疊層）。",
+        "ko": "이번 전투에서 아군이 상태 효과를 얻은 총횟수입니다(신규 + 중첩).",
+        "es": "Total de veces que los aliados ganaron efectos de estado en este combate (nuevos + acumulados).",
+        "fr": "Nombre total d’effets d’état obtenus par les alliés dans ce combat (nouveaux + cumulés).",
+        "de": "Anzahl aller in diesem Kampf erhaltenen Statuseffekte der eigenen Seite (neu + gestapelt).",
+        "uk": "Скільки разів союзники отримали ефекти стану за цей бій (нові + накопичені).",
+        "ru": "Сколько раз союзники получили эффекты состояния за этот бой (новые + наложения).",
+        "hu": "A szövetségesek által e harcban szerzett állapothatások száma (újak + halmozások).",
+        "pl": "Ile razy sojusznicy otrzymali efekty stanu w tej walce (nowe + kolejne nałożenia).",
+        "vi": "Tổng số lần phe ta nhận hiệu ứng trạng thái trong trận này (mới + cộng dồn)."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.cardflow"
+      ],
+      "sourceLocale": "en",
+      "source": "Total drawn / discarded / exiled this battle.",
+      "values": {
+        "zh-Hant": "本場抽牌、棄牌及放逐的合計。",
+        "ko": "이번 전투에서 뽑기, 버림, 소멸을 합한 수입니다.",
+        "es": "Total de robos, descartes y exilios en este combate.",
+        "fr": "Total des cartes piochées, défaussées et exilées dans ce combat.",
+        "de": "Gesamtzahl der in diesem Kampf gezogenen, abgeworfenen und ins Exil geschickten Karten.",
+        "uk": "Загальна кількість доборів, скидань і знищень карт за цей бій.",
+        "ru": "Общее число взятых, сброшенных и изгнанных карт за этот бой.",
+        "hu": "A harcban húzott, eldobott és száműzött lapok száma összesen.",
+        "pl": "Suma kart dobranych, odrzuconych i wygnanych w tej walce.",
+        "vi": "Tổng số lá bốc, bỏ và trục xuất trong trận này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.carduse"
+      ],
+      "sourceLocale": "en",
+      "source": "Total cards played this battle (including 0-cost cards).",
+      "values": {
+        "zh-Hant": "本場出牌總次數（含 0 費牌）。",
+        "ko": "이번 전투에서 카드를 사용한 총횟수입니다(비용이 0인 카드 포함).",
+        "es": "Total de cartas jugadas en este combate, incluidas las de coste 0.",
+        "fr": "Nombre total de cartes jouées dans ce combat, y compris celles jouées à un coût de 0.",
+        "de": "Gesamtzahl der in diesem Kampf gespielten Karten, auch bei Kosten von 0.",
+        "uk": "Загальна кількість зіграних карт за цей бій, зокрема за 0 мани.",
+        "ru": "Общее число сыгранных карт за этот бой, в том числе за 0 маны.",
+        "hu": "A harcban kijátszott lapok száma, a 0 költségűekkel együtt.",
+        "pl": "Łączna liczba kart zagranych w tej walce, w tym zagranych za 0 many.",
+        "vi": "Tổng số lá đã đánh trong trận này, kể cả lá tốn 0 mana."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.curve"
+      ],
+      "sourceLocale": "en",
+      "source": "Total damage per turn this battle.",
+      "values": {
+        "zh-Hant": "本場各回合輸出傷害的總和。",
+        "ko": "이번 전투에서 각 턴에 준 피해를 모두 합한 값입니다.",
+        "es": "Suma del daño de todos los turnos de este combate.",
+        "fr": "Somme des dégâts de tous les tours de ce combat.",
+        "de": "Summe des Schadens aller Züge dieses Kampfes.",
+        "uk": "Сума шкоди, завданої за всі ходи цього бою.",
+        "ru": "Сумма нанесённого урона за все ходы этого боя.",
+        "hu": "A harc összes körében okozott sebzés összege.",
+        "pl": "Suma obrażeń zadanych we wszystkich turach tej walki.",
+        "vi": "Tổng sát thương gây ra qua mọi lượt trong trận này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.damage"
+      ],
+      "sourceLocale": "en",
+      "source": "Total damage dealt by your side from all sources this battle.",
+      "values": {
+        "zh-Hant": "本場我方所有來源造成的總傷害。",
+        "ko": "이번 전투에서 아군이 모든 수단으로 준 피해의 합계입니다.",
+        "es": "Daño total infligido por los aliados de todas las fuentes en este combate.",
+        "fr": "Total des dégâts infligés par les alliés, toutes sources confondues, dans ce combat.",
+        "de": "Gesamtschaden, den die eigene Seite in diesem Kampf aus allen Quellen verursacht hat.",
+        "uk": "Загальна шкода від союзників з усіх джерел за цей бій.",
+        "ru": "Общий урон от союзников из всех источников за этот бой.",
+        "hu": "A szövetségesek által e harcban okozott sebzés minden forrásból, összesen.",
+        "pl": "Łączne obrażenia zadane przez sojuszników ze wszystkich źródeł w tej walce.",
+        "vi": "Tổng sát thương phe ta gây ra từ mọi nguồn trong trận này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.footnote"
+      ],
+      "sourceLocale": "en",
+      "source": "Rows above are sorted by value; this row stays at the bottom and is not ranked.",
+      "values": {
+        "zh-Hant": "上方各列按數值由高至低排序；此列固定在底部，不列入排名。",
+        "ko": "위 행은 값이 큰 순서로 정렬됩니다. 이 행은 맨 아래에 고정되며 순위에 포함되지 않습니다.",
+        "es": "Las filas de arriba están ordenadas de mayor a menor valor. Esta fila queda al final y no entra en la clasificación.",
+        "fr": "Les lignes ci-dessus sont triées par valeur décroissante. Cette ligne reste en bas, hors classement.",
+        "de": "Die Zeilen darüber sind nach Wert absteigend sortiert. Diese Zeile bleibt ohne Rang ganz unten.",
+        "uk": "Рядки вище впорядковано за спаданням значення. Цей рядок завжди останній і не входить до рейтингу.",
+        "ru": "Строки выше отсортированы по убыванию. Эта строка всегда внизу и не участвует в рейтинге.",
+        "hu": "A fenti sorok csökkenő sorrendben vannak. Ez a sor mindig legalul marad, helyezés nélkül.",
+        "pl": "Powyższe wiersze są posortowane malejąco według wartości. Ten wiersz zawsze jest na dole i nie wchodzi do rankingu.",
+        "vi": "Các hàng trên được xếp theo giá trị giảm dần. Hàng này luôn ở cuối và không được xếp hạng."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.heal"
+      ],
+      "sourceLocale": "en",
+      "source": "Total healing + absorption (block/shield) this battle.",
+      "values": {
+        "zh-Hant": "本場治療量與吸收量（格擋及護盾）的合計。",
+        "ko": "이번 전투의 회복량과 흡수량(방어 및 보호막)을 합한 값입니다.",
+        "es": "Suma de curación y absorción (Bloqueo y Barrera) en este combate.",
+        "fr": "Total des soins et de l’absorption (Bouclier et Barrière) dans ce combat.",
+        "de": "Summe aus Heilung und Absorption (Block und Barriere) in diesem Kampf.",
+        "uk": "Сума зцілення й поглинання (Блок і Бар’єр) за цей бій.",
+        "ru": "Сумма лечения и поглощения (Защита и Барьер) за этот бой.",
+        "hu": "A harcban mért gyógyítás és elnyelés (Blokkolás és Gát) összege.",
+        "pl": "Suma leczenia i pochłaniania (Blok i Bariera) w tej walce.",
+        "vi": "Tổng lượng hồi máu và hấp thụ (Khiên và Hộ Giáp) trong trận này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.mana"
+      ],
+      "sourceLocale": "en",
+      "source": "Total mana spent this battle.",
+      "values": {
+        "zh-Hant": "本場消耗法力的總量。",
+        "ko": "이번 전투에서 소모한 마나의 총량입니다.",
+        "es": "Maná total gastado en este combate.",
+        "fr": "Total de mana dépensé dans ce combat.",
+        "de": "Gesamtes in diesem Kampf verbrauchtes Mana.",
+        "uk": "Уся мана, витрачена за цей бій.",
+        "ru": "Вся мана, потраченная за этот бой.",
+        "hu": "A harcban elköltött összes mana.",
+        "pl": "Łączna ilość many zużytej w tej walce.",
+        "vi": "Tổng mana đã dùng trong trận này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.taken"
+      ],
+      "sourceLocale": "en",
+      "source": "Total damage dealt by enemies this battle (including damage absorbed by block/shield).",
+      "values": {
+        "zh-Hant": "本場敵方造成的總傷害（含我方格擋及護盾所吸收的部分）。",
+        "ko": "이번 전투에서 적이 준 피해의 합계입니다(아군의 방어 및 보호막으로 흡수한 양 포함).",
+        "es": "Daño total infligido por los enemigos en este combate, incluido el absorbido por Bloqueo y Barrera.",
+        "fr": "Total des dégâts infligés par les ennemis dans ce combat, y compris la part absorbée par le Bouclier et la Barrière.",
+        "de": "Gesamtschaden durch Gegner in diesem Kampf, einschließlich des durch Block und Barriere absorbierten Schadens.",
+        "uk": "Сумарна шкода від ворогів за цей бій, зокрема поглинута Блоком і Бар’єром.",
+        "ru": "Общий урон от противников за этот бой, в том числе поглощённый Защитой и Барьером.",
+        "hu": "Az ellenségek által e harcban okozott összes sebzés, a Blokkolás és a Gát által elnyelt sebzéssel együtt.",
+        "pl": "Łączne obrażenia zadane przez wrogów w tej walce, wliczając obrażenia pochłonięte przez Blok i Barierę.",
+        "vi": "Tổng sát thương địch gây ra trong trận này, kể cả phần được Khiên và Hộ Giáp hấp thụ."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "tip.total.title"
+      ],
+      "sourceLocale": "en",
+      "source": "Total",
+      "values": {
+        "zh-Hant": "總計",
+        "ko": "합계",
+        "es": "Total",
+        "fr": "Total",
+        "de": "Gesamt",
+        "uk": "Усього",
+        "ru": "Итого",
+        "hu": "Összesen",
+        "pl": "Razem",
+        "vi": "Tổng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "title.battle"
+      ],
+      "sourceLocale": "en",
+      "source": "LBoL Stats · Battle",
+      "values": {
+        "zh-Hant": "光耀夜 · 戰鬥統計（本場）",
+        "ko": "LBoL Stats · 이번 전투",
+        "es": "LBoL Stats · Este combate",
+        "fr": "LBoL Stats · Ce combat",
+        "de": "LBoL Stats · Dieser Kampf",
+        "uk": "LBoL Stats · Цей бій",
+        "ru": "LBoL Stats · Текущий бой",
+        "hu": "LBoL Stats · Ez a harc",
+        "pl": "LBoL Stats · Ta walka",
+        "vi": "LBoL Stats · Trận này"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "title.global"
+      ],
+      "sourceLocale": "en",
+      "source": "LBoL Stats · Overall",
+      "values": {
+        "zh-Hant": "光耀夜 · 戰鬥統計（全局）",
+        "ko": "LBoL Stats · 전체",
+        "es": "LBoL Stats · General",
+        "fr": "LBoL Stats · Global",
+        "de": "LBoL Stats · Gesamt",
+        "uk": "LBoL Stats · Загалом",
+        "ru": "LBoL Stats · Общая",
+        "hu": "LBoL Stats · Összesített",
+        "pl": "LBoL Stats · Zbiorczo",
+        "vi": "LBoL Stats · Tổng hợp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.absorbItems"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} items total",
+      "values": {
+        "zh-Hant": "共 {0} 項",
+        "ko": "총 {0}개",
+        "es": "Total de elementos: {0}",
+        "fr": "Total d’éléments : {0}",
+        "de": "Einträge gesamt: {0}",
+        "uk": "Записів усього: {0}",
+        "ru": "Всего записей: {0}",
+        "hu": "Összesen {0} tétel",
+        "pl": "Łącznie pozycji: {0}",
+        "vi": "Tổng: {0} mục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.cards"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} cards total",
+      "values": {
+        "zh-Hant": "共 {0} 張",
+        "ko": "총 {0}장",
+        "es": "Total de cartas: {0}",
+        "fr": "Total de cartes : {0}",
+        "de": "Karten gesamt: {0}",
+        "uk": "Карт усього: {0}",
+        "ru": "Всего карт: {0}",
+        "hu": "Összesen {0} lap",
+        "pl": "Łącznie kart: {0}",
+        "vi": "Tổng: {0} lá"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.gained"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} gained",
+      "values": {
+        "zh-Hant": "獲得 {0} 次",
+        "ko": "획득 {0}회",
+        "es": "Obtenidos: {0}",
+        "fr": "Obtenus : {0}",
+        "de": "Erhalten: {0}",
+        "uk": "Отримано: {0}",
+        "ru": "Получено: {0}",
+        "hu": "Szerzett: {0}",
+        "pl": "Uzyskano: {0}",
+        "vi": "Đã nhận {0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.heals"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} heals",
+      "values": {
+        "zh-Hant": "治療 {0} 次",
+        "ko": "회복 {0}회",
+        "es": "Veces curado: {0}",
+        "fr": "Occurrences de soins : {0}",
+        "de": "Geheilt: {0}-mal",
+        "uk": "Випадків зцілення: {0}",
+        "ru": "Случаев лечения: {0}",
+        "hu": "Gyógyítás: {0} alkalom",
+        "pl": "Liczba leczeń: {0}",
+        "vi": "Hồi máu {0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.hitBy"
+      ],
+      "sourceLocale": "en",
+      "source": "Hit {0} times",
+      "values": {
+        "zh-Hant": "被擊中 {0} 次",
+        "ko": "피격 {0}회",
+        "es": "Impactos recibidos: {0}",
+        "fr": "Coups reçus : {0}",
+        "de": "Eingesteckte Treffer: {0}",
+        "uk": "Отримано ударів: {0}",
+        "ru": "Получено попаданий: {0}",
+        "hu": "Kapott találatok: {0}",
+        "pl": "Otrzymane trafienia: {0}",
+        "vi": "Bị đánh trúng {0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.hits"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} hits",
+      "values": {
+        "zh-Hant": "命中 {0} 次",
+        "ko": "적중 {0}회",
+        "es": "Impactos: {0}",
+        "fr": "Touches : {0}",
+        "de": "Treffer: {0}",
+        "uk": "Влучань: {0}",
+        "ru": "Попаданий: {0}",
+        "hu": "Találatok: {0}",
+        "pl": "Trafienia: {0}",
+        "vi": "Trúng {0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.items"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} items total",
+      "values": {
+        "zh-Hant": "共 {0} 項",
+        "ko": "총 {0}개",
+        "es": "Total de elementos: {0}",
+        "fr": "Total d’éléments : {0}",
+        "de": "Einträge gesamt: {0}",
+        "uk": "Записів усього: {0}",
+        "ru": "Всего записей: {0}",
+        "hu": "Összesen {0} tétel",
+        "pl": "Łącznie pozycji: {0}",
+        "vi": "Tổng: {0} mục"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.manaSpent"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} mana spent",
+      "values": {
+        "zh-Hant": "消耗 {0} 點法力",
+        "ko": "마나 {0} 소모",
+        "es": "Maná gastado: {0}",
+        "fr": "Mana dépensé : {0}",
+        "de": "Verbrauchtes Mana: {0}",
+        "uk": "Мани витрачено: {0}",
+        "ru": "Маны потрачено: {0}",
+        "hu": "Elköltött mana: {0}",
+        "pl": "Zużyta mana: {0}",
+        "vi": "Đã dùng {0} mana"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.turns"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} turns total",
+      "values": {
+        "zh-Hant": "共 {0} 回合",
+        "ko": "총 {0}턴",
+        "es": "Total de turnos: {0}",
+        "fr": "Total de tours : {0}",
+        "de": "Züge gesamt: {0}",
+        "uk": "Ходів усього: {0}",
+        "ru": "Всего ходов: {0}",
+        "hu": "Összesen {0} kör",
+        "pl": "Łącznie tur: {0}",
+        "vi": "Tổng: {0} lượt"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "total.uses"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} plays",
+      "values": {
+        "zh-Hant": "出牌 {0} 次",
+        "ko": "카드 사용 {0}회",
+        "es": "Jugadas: {0}",
+        "fr": "Cartes jouées : {0}",
+        "de": "Ausgespielt: {0}",
+        "uk": "Зіграно: {0}",
+        "ru": "Сыграно: {0}",
+        "hu": "Kijátszás: {0} alkalom",
+        "pl": "Zagrano: {0}",
+        "vi": "Đánh bài {0} lần"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "OverlayLabel",
+      "type": "TestPlugin.Overlay.L10n",
+      "method": "T",
+      "path": [
+        "unit.card"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} cards",
+      "values": {
+        "zh-Hant": "{0} 張",
+        "ko": "{0}장",
+        "es": "Cartas: {0}",
+        "fr": "Cartes : {0}",
+        "de": "Karten: {0}",
+        "uk": "Карт: {0}",
+        "ru": "Карт: {0}",
+        "hu": "{0} lap",
+        "pl": "Kart: {0}",
+        "vi": "{0} lá"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.blocked"
+      ],
+      "sourceLocale": "en",
+      "source": "Blocked",
+      "values": {
+        "zh-Hant": "格擋",
+        "ko": "방어",
+        "es": "Bloqueo",
+        "fr": "Bouclier",
+        "de": "Block",
+        "uk": "Блок",
+        "ru": "Защита",
+        "hu": "Blokkolás",
+        "pl": "Blok",
+        "vi": "Khiên"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.close"
+      ],
+      "sourceLocale": "en",
+      "source": "Press {0} to close",
+      "values": {
+        "zh-Hant": "按 {0} 關閉",
+        "ko": "{0} 키를 눌러 닫기",
+        "es": "Pulsa {0} para cerrar",
+        "fr": "Appuyez sur {0} pour fermer",
+        "de": "Mit {0} schließen",
+        "uk": "Натисніть {0}, щоб закрити",
+        "ru": "Нажмите {0}, чтобы закрыть",
+        "hu": "Bezárás: {0}",
+        "pl": "Naciśnij {0}, aby zamknąć",
+        "vi": "Nhấn {0} để đóng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.detail"
+      ],
+      "sourceLocale": "en",
+      "source": "Eff.",
+      "values": {
+        "zh-Hant": "有效",
+        "ko": "실제",
+        "es": "Efectivo",
+        "fr": "Effectif",
+        "de": "Effektiv",
+        "uk": "Факт.",
+        "ru": "Факт.",
+        "hu": "Tényleges",
+        "pl": "Fakt.",
+        "vi": "Thực tế"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.empty"
+      ],
+      "sourceLocale": "en",
+      "source": "Stats appear in an online battle",
+      "values": {
+        "zh-Hant": "進入連線戰鬥後開始統計",
+        "ko": "온라인 전투를 시작하면 통계가 표시됩니다.",
+        "es": "Las estadísticas aparecen al iniciar un combate en línea.",
+        "fr": "Les statistiques s’affichent au début d’un combat en ligne.",
+        "de": "Die Statistik erscheint, sobald ein Online-Kampf beginnt.",
+        "uk": "Статистика з’явиться після початку мережевого бою.",
+        "ru": "Статистика появится с началом сетевого боя.",
+        "hu": "A statisztika online harc kezdetén jelenik meg.",
+        "pl": "Statystyki pojawią się po rozpoczęciu walki sieciowej.",
+        "vi": "Thống kê xuất hiện khi bắt đầu trận trực tuyến."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.env"
+      ],
+      "sourceLocale": "en",
+      "source": "Environment/No source",
+      "values": {
+        "zh-Hant": "環境／無來源",
+        "ko": "환경 / 출처 없음",
+        "es": "Entorno / Sin fuente",
+        "fr": "Environnement / Sans source",
+        "de": "Umgebung / Keine Quelle",
+        "uk": "Довкілля / Без джерела",
+        "ru": "Окружение / Без источника",
+        "hu": "Környezet / Nincs forrás",
+        "pl": "Otoczenie / Brak źródła",
+        "vi": "Môi trường / Không có nguồn"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.healAbsorb"
+      ],
+      "sourceLocale": "en",
+      "source": "Healing & Absorb",
+      "values": {
+        "zh-Hant": "治療及吸收",
+        "ko": "회복 및 흡수",
+        "es": "Curación y absorción",
+        "fr": "Soins et absorption",
+        "de": "Heilung und Absorption",
+        "uk": "Зцілення й поглинання",
+        "ru": "Лечение и поглощение",
+        "hu": "Gyógyítás és elnyelés",
+        "pl": "Leczenie i pochłanianie",
+        "vi": "Hồi máu và hấp thụ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.hintDetail"
+      ],
+      "sourceLocale": "en",
+      "source": "Hover a row for details",
+      "values": {
+        "zh-Hant": "將滑鼠移到任一列查看詳情",
+        "ko": "행에 마우스를 올리면 세부 정보가 표시됩니다.",
+        "es": "Pasa el puntero sobre una fila para ver los detalles.",
+        "fr": "Survolez une ligne pour afficher ses détails.",
+        "de": "Bewege den Mauszeiger über eine Zeile, um Details zu sehen.",
+        "uk": "Наведіть вказівник на рядок, щоб побачити подробиці.",
+        "ru": "Наведите указатель на строку, чтобы увидеть подробности.",
+        "hu": "Vidd a mutatót egy sor fölé a részletekhez.",
+        "pl": "Najedź na wiersz, aby wyświetlić szczegóły.",
+        "vi": "Di chuột lên một hàng để xem chi tiết."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.hits"
+      ],
+      "sourceLocale": "en",
+      "source": "Hits",
+      "values": {
+        "zh-Hant": "命中",
+        "ko": "적중",
+        "es": "Impactos",
+        "fr": "Touches",
+        "de": "Treffer",
+        "uk": "Влучання",
+        "ru": "Попадания",
+        "hu": "Találatok",
+        "pl": "Trafienia",
+        "vi": "Trúng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.maxHit"
+      ],
+      "sourceLocale": "en",
+      "source": "Max hit",
+      "values": {
+        "zh-Hant": "單次最高",
+        "ko": "최대 적중",
+        "es": "Golpe máx.",
+        "fr": "Coup max.",
+        "de": "Max. Treffer",
+        "uk": "Макс. удар",
+        "ru": "Макс. удар",
+        "hu": "Max. találat",
+        "pl": "Maks. trafienie",
+        "vi": "Đòn mạnh nhất"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.more"
+      ],
+      "sourceLocale": "en",
+      "source": "…and {0} more",
+      "values": {
+        "zh-Hant": "…另有 {0} 項",
+        "ko": "…외 {0}개",
+        "es": "…y {0} más",
+        "fr": "…et {0} de plus",
+        "de": "…und {0} weitere",
+        "uk": "…і ще {0}",
+        "ru": "…и ещё {0}",
+        "hu": "…és még {0}",
+        "pl": "…i jeszcze {0}",
+        "vi": "…và {0} mục khác"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.out"
+      ],
+      "sourceLocale": "en",
+      "source": "Dealt",
+      "values": {
+        "zh-Hant": "輸出",
+        "ko": "준 피해",
+        "es": "Infligido",
+        "fr": "Infligés",
+        "de": "Verursacht",
+        "uk": "Завдано",
+        "ru": "Нанесено",
+        "hu": "Okozott",
+        "pl": "Zadano",
+        "vi": "Đã gây"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.shielded"
+      ],
+      "sourceLocale": "en",
+      "source": "Shielded",
+      "values": {
+        "zh-Hant": "護盾",
+        "ko": "보호막",
+        "es": "Barrera",
+        "fr": "Barrière",
+        "de": "Barriere",
+        "uk": "Бар'єр",
+        "ru": "Барьер",
+        "hu": "Gát",
+        "pl": "Bariera",
+        "vi": "Hộ Giáp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.title"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} · Team Damage / Effective",
+      "values": {
+        "zh-Hant": "{0} · 隊伍總傷害／有效傷害",
+        "ko": "{0} · 팀 피해 / 실제 피해",
+        "es": "{0} · Daño del equipo / efectivo",
+        "fr": "{0} · Dégâts de l’équipe / effectifs",
+        "de": "{0} · Teamschaden / effektiv",
+        "uk": "{0} · Шкода команди / фактична",
+        "ru": "{0} · Урон команды / фактический",
+        "hu": "{0} · Csapatsebzés / tényleges",
+        "pl": "{0} · Obrażenia drużyny / faktyczne",
+        "vi": "{0} · Sát thương đội / thực tế"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.took"
+      ],
+      "sourceLocale": "en",
+      "source": "Taken",
+      "values": {
+        "zh-Hant": "承傷",
+        "ko": "받은 피해",
+        "es": "Recibido",
+        "fr": "Subis",
+        "de": "Erlitten",
+        "uk": "Отримано",
+        "ru": "Получено",
+        "hu": "Elszenvedett",
+        "pl": "Otrzymano",
+        "vi": "Đã nhận"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.viewPlayer"
+      ],
+      "sourceLocale": "en",
+      "source": "{0} — Details",
+      "values": {
+        "zh-Hant": "{0} 的詳細統計",
+        "ko": "{0} 상세 통계",
+        "es": "{0} · Detalles",
+        "fr": "{0} · Détails",
+        "de": "{0} · Details",
+        "uk": "{0} · Подробиці",
+        "ru": "{0} · Подробности",
+        "hu": "{0} · Részletek",
+        "pl": "{0} · Szczegóły",
+        "vi": "{0} · Chi tiết"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.viewTotal"
+      ],
+      "sourceLocale": "en",
+      "source": "Damage (Team Totals)",
+      "values": {
+        "zh-Hant": "造成傷害（隊伍合計）",
+        "ko": "준 피해 (팀 합계)",
+        "es": "Daño (total del equipo)",
+        "fr": "Dégâts (total de l’équipe)",
+        "de": "Schaden (Team gesamt)",
+        "uk": "Шкода (загалом за команду)",
+        "ru": "Урон (итого по команде)",
+        "hu": "Sebzés (csapat összesen)",
+        "pl": "Obrażenia (suma drużyny)",
+        "vi": "Sát thương (tổng cả đội)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLStats",
+      "category": "MultiplayerLabel",
+      "type": "TestPlugin.Mp.MpL10n",
+      "method": "T",
+      "path": [
+        "panel.you"
+      ],
+      "sourceLocale": "en",
+      "source": " (you)",
+      "values": {
+        "zh-Hant": "（你）",
+        "ko": " (나)",
+        "es": " (tú)",
+        "fr": " (vous)",
+        "de": " (du)",
+        "uk": " (ви)",
+        "ru": " (вы)",
+        "hu": " (te)",
+        "pl": " (ty)",
+        "vi": " (bạn)"
+      }
+    }
+  ]
+}
