@@ -38423,6 +38423,30 @@
       "originalChinese": "当前持有 {fragments} 点，可选 {available} 个档位。"
     },
     {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "EnemyTitleDisplay",
+      "type": "FlandreTheAdventurer.Mechanics.FlandreGateMakerSwap",
+      "method": "GateMakerName",
+      "path": [
+        "GateMakerName"
+      ],
+      "sourceLocale": "en",
+      "source": "Gate Maker",
+      "values": {
+        "zh-Hant": "建門者",
+        "es": "Creador de puertas",
+        "fr": "Créateur de portes",
+        "de": "Torschöpfer",
+        "uk": "Творець брам",
+        "ru": "Создатель врат",
+        "hu": "Kapualkotó",
+        "pl": "Twórca bram",
+        "vi": "Kẻ Tạo Cổng"
+      },
+      "originalChinese": "建门者"
+    },
+    {
       "assembly": "FlandreTheAdventurer",
       "type": "FlandreTheAdventurer.Character.FlandreCharacterModel",
       "method": "LoadLocalization",
@@ -38660,6 +38684,54 @@
         "hu": "Futo",
         "pl": "Futo",
         "vi": "Futo"
+      }
+    },
+    {
+      "assembly": "FlandreTheAdventurer",
+      "type": "FlandreTheAdventurer.Enemies.FlandreGateMakerModel",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "UnitName",
+      "path": [
+        "flandretheadventurer_FlandreGateMaker",
+        "Default"
+      ],
+      "sourceLocale": "en",
+      "source": "Gate Maker",
+      "values": {
+        "zh-Hant": "建門者",
+        "es": "Creador de puertas",
+        "fr": "Créateur de portes",
+        "de": "Torschöpfer",
+        "uk": "Творець брам",
+        "ru": "Создатель врат",
+        "hu": "Kapualkotó",
+        "pl": "Twórca bram",
+        "vi": "Kẻ Tạo Cổng"
+      }
+    },
+    {
+      "assembly": "FlandreTheAdventurer",
+      "type": "FlandreTheAdventurer.Enemies.FlandreGateMakerModel",
+      "method": "LoadLocalization",
+      "kind": "direct",
+      "category": "UnitName",
+      "path": [
+        "flandretheadventurer_FlandreGateMaker",
+        "Short"
+      ],
+      "sourceLocale": "en",
+      "source": "Gate Maker",
+      "values": {
+        "zh-Hant": "建門者",
+        "es": "Creador de puertas",
+        "fr": "Créateur de portes",
+        "de": "Torschöpfer",
+        "uk": "Творець брам",
+        "ru": "Создатель врат",
+        "hu": "Kapualkotó",
+        "pl": "Twórca bram",
+        "vi": "Kẻ Tạo Cổng"
       }
     },
     {

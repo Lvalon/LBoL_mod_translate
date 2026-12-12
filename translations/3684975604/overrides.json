@@ -8438,7 +8438,7 @@
         "uk": "[Недоступно] На Всю Силу активний у Нефритовій Скриньці, неможливо замінити стартовий Експонат.",
         "ru": "[Недоступно] В нефритовой шкатулке включена полная мощность, невозможно поменять стартовый экспонат.",
         "hu": "[Érvénytelen] Teljes Erő be van kapcsolva a Jáde Dobozban, nem lehet kezdő Kiállítási Tárgyat váltani.",
-        "pl": "【Niedostępne】Nie można wymienić początkowego Eksponatu po rozpoczęciu gry z Nefrytową Szkatułką „Pełna moc”.",
+        "pl": "【Niedostępne】Nie można wymienić początkowego Eksponatu po rozpoczęciu gry z Nefrytową Szkatułką \"Pełna moc\".",
         "vi": "[Không hợp lệ] Sức Mạnh Tối Đa đã kích hoạt từ Tráp Ngọc, không thể đổi Chứng Vật Khởi Đầu"
       },
       "reader": "event-line",
@@ -8768,8 +8768,8 @@
         "uk": "\"О? Як хочеш більше експонатів, то треба платити.\"",
         "ru": "\"А? Если хочешь ещё один экспонат, за него придётся заплатить.\"",
         "hu": "\"Óh? Ha több Kiállítási Tárgyat akarsz, fizetned kell.\"",
-        "pl": "„O? Jeśli chcesz więcej eksponatów, będzie cię to kosztować.”",
-        "vi": "“Ồ? Nếu muốn có thêm Chứng Vật thì cô sẽ phải trả phí đấy.”"
+        "pl": "\"O? Jeśli chcesz więcej eksponatów, będzie cię to kosztować.\"",
+        "vi": "\"Ồ? Nếu muốn có thêm Chứng Vật thì cô sẽ phải trả phí đấy.\""
       },
       "reader": "event-line",
       "eventName": "Adventure/Debut"
@@ -9032,14 +9032,14 @@
       "sourceResource": "DirResources/en/KijinSeija_Debut.yaml",
       "values": {
         "zh-Hant": "<line-height=125%>「這裡有我趁永琳不注意偷到的藥物。」\n吃下一片|藥丸|",
-        "es": "<line-height=125%>«Aquí tienes unas medicinas que robé sin que Eirin se diera cuenta.»\nToma una |Pastilla|.",
-        "fr": "<line-height=125%>« Voici des médicaments que j’ai volés pendant qu’Eirin avait le dos tourné. »\nPrenez une |Pilule|.",
-        "de": "<line-height=125%>„Hier sind ein paar Medikamente, die ich stibitzt habe, als Eirin nicht hinsah.“\nNimm eine |Pille|.",
-        "uk": "<line-height=125%>«Ось ліки, які я поцупила, поки Ейрін не дивилася».\nОбери |Пігулку|.",
-        "ru": "<line-height=125%>«Вот лекарства, которые я стащила, пока Эйрин не смотрела».\nПримите одну |Таблетку|.",
-        "hu": "<line-height=125%>„Itt van némi orvosság. Akkor csentem el, amikor Eirin nem figyelt.”\nVegyél be egy |Pirulát|.",
-        "pl": "<line-height=125%>„Oto kilka lekarstw, które zwędziłam, kiedy Eirin nie patrzyła”.\nWeź |pigułkę|.",
-        "vi": "<line-height=125%>“Đây là ít thuốc tôi lấy trộm lúc Eirin không để ý.”\nUống một |Viên Thuốc|."
+        "es": "<line-height=125%>\"Aquí tienes unas medicinas que robé sin que Eirin se diera cuenta.\"\nToma una |Pastilla|.",
+        "fr": "<line-height=125%>\"Voici des médicaments que j’ai volés pendant qu’Eirin avait le dos tourné.\"\nPrenez une |Pilule|.",
+        "de": "<line-height=125%>\"Hier sind ein paar Medikamente, die ich stibitzt habe, als Eirin nicht hinsah.\"\nNimm eine |Pille|.",
+        "uk": "<line-height=125%>\"Ось ліки, які я поцупила, поки Ейрін не дивилася\".\nОбери |Пігулку|.",
+        "ru": "<line-height=125%>\"Вот лекарства, которые я стащила, пока Эйрин не смотрела\".\nПримите одну |Таблетку|.",
+        "hu": "<line-height=125%>\"Itt van némi orvosság. Akkor csentem el, amikor Eirin nem figyelt.\"\nVegyél be egy |Pirulát|.",
+        "pl": "<line-height=125%>\"Oto kilka lekarstw, które zwędziłam, kiedy Eirin nie patrzyła\".\nWeź |pigułkę|.",
+        "vi": "<line-height=125%>\"Đây là ít thuốc tôi lấy trộm lúc Eirin không để ý.\"\nUống một |Viên Thuốc|."
       },
       "reader": "event-line",
       "eventName": "Adventure/Debut"
@@ -9182,14 +9182,14 @@
       "sourceResource": "DirResources/en/KijinSeija_Debut.yaml",
       "values": {
         "zh-Hant": "<line-height=125%>「為了安全起見，這一件東西就放你那裡吧。」\n選擇一項|秘寶|（ Easy 難度額外加成）",
-        "es": "<line-height=125%>«Por seguridad, mejor quédate con este objeto.»\nElige un |Tesoro secreto| (bonificación de la dificultad Fácil).",
-        "fr": "<line-height=125%>« Par sécurité, gardez cet objet avec vous. »\nChoisissez un |Trésor secret| (bonus de difficulté Facile).",
-        "de": "<line-height=125%>„Zur Sicherheit behältst du diesen Gegenstand am besten bei dir.“\nWähle einen |geheimen Schatz| (Bonus der Schwierigkeitsstufe Einfach).",
-        "uk": "<line-height=125%>«Задля безпеки нехай ця річ побуде в тебе».\nВибери один із |Секретних Скарбів| (бонус Легкої складності).",
-        "ru": "<line-height=125%>«Ради безопасности пусть эта вещь побудет у тебя».\nВыберите одно |Сокровище| (бонус лёгкой сложности).",
-        "hu": "<line-height=125%>„A biztonság kedvéért legyen nálad ez a tárgy.”\nVálassz egy |Titkos Kincset| (bónusz Könnyű nehézségen).",
-        "pl": "<line-height=125%>„Na wszelki wypadek miej ten przedmiot przy sobie”.\nWybierz jeden |sekretny skarb| (premia za łatwy poziom trudności).",
-        "vi": "<line-height=125%>“Để an toàn, cô cứ giữ vật phẩm này bên mình.”\nChọn một |Bảo Vật Bí Mật| (thưởng thêm ở độ khó Easy)."
+        "es": "<line-height=125%>\"Por seguridad, mejor quédate con este objeto.\"\nElige un |Tesoro secreto| (bonificación de la dificultad Fácil).",
+        "fr": "<line-height=125%>\"Par sécurité, gardez cet objet avec vous.\"\nChoisissez un |Trésor secret| (bonus de difficulté Facile).",
+        "de": "<line-height=125%>\"Zur Sicherheit behältst du diesen Gegenstand am besten bei dir.\"\nWähle einen |geheimen Schatz| (Bonus der Schwierigkeitsstufe Einfach).",
+        "uk": "<line-height=125%>\"Задля безпеки нехай ця річ побуде в тебе\".\nВибери один із |Секретних Скарбів| (бонус Легкої складності).",
+        "ru": "<line-height=125%>\"Ради безопасности пусть эта вещь побудет у тебя\".\nВыберите одно |Сокровище| (бонус лёгкой сложности).",
+        "hu": "<line-height=125%>\"A biztonság kedvéért legyen nálad ez a tárgy.\"\nVálassz egy |Titkos Kincset| (bónusz Könnyű nehézségen).",
+        "pl": "<line-height=125%>\"Na wszelki wypadek miej ten przedmiot przy sobie\".\nWybierz jeden |sekretny skarb| (premia za łatwy poziom trudności).",
+        "vi": "<line-height=125%>\"Để an toàn, cô cứ giữ vật phẩm này bên mình.\"\nChọn một |Bảo Vật Bí Mật| (thưởng thêm ở độ khó Easy)."
       },
       "reader": "event-line",
       "eventName": "Adventure/Debut"

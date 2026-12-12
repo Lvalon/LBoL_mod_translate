@@ -1,0 +1,2594 @@
+{
+  "schema": 1,
+  "workshopId": "3854198945",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advreimuteacher",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Keine Kamishirasawa",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "上白澤慧音",
+        "ja": "上白沢慧音",
+        "ko": "카미시라사와 케이네",
+        "es": "Keine Kamishirasawa",
+        "fr": "Kamishirasawa Keine",
+        "de": "Keine Kamishirasawa",
+        "uk": "Кейне Камішірасава",
+        "ru": "Кэйнэ Камисирасава",
+        "hu": "Keine Kamishirasawa",
+        "pl": "Keine Kamishirasawa",
+        "vi": "Kamishirasawa Keine"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advreimuteacher",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "The Shrine Maiden's Review",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "巫女的複習課",
+        "ja": "巫女の復習授業",
+        "ko": "무녀의 복습 수업",
+        "es": "La clase de repaso de la sacerdotisa",
+        "fr": "Le cours de révision de la miko",
+        "de": "Die Wiederholungsstunde des Schreinmädchens",
+        "uk": "Урок повторення для жриці",
+        "ru": "Урок повторения для жрицы",
+        "hu": "A szentélylány ismétlőórája",
+        "pl": "Lekcja powtórkowa kapłanki",
+        "vi": "Buổi Ôn Bài Của Vu Nữ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advkeinemuseum",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Keine Kamishirasawa",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "上白澤慧音",
+        "ja": "上白沢慧音",
+        "ko": "카미시라사와 케이네",
+        "es": "Keine Kamishirasawa",
+        "fr": "Kamishirasawa Keine",
+        "de": "Keine Kamishirasawa",
+        "uk": "Кейне Камішірасава",
+        "ru": "Кэйнэ Камисирасава",
+        "hu": "Keine Kamishirasawa",
+        "pl": "Keine Kamishirasawa",
+        "vi": "Kamishirasawa Keine"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advkeinemuseum",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Hakutaku Archive",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "白澤檔案館",
+        "ja": "白沢の資料館",
+        "ko": "백택 기록관",
+        "es": "Archivo del Hakutaku",
+        "fr": "Archives du Hakutaku",
+        "de": "Archiv des Hakutaku",
+        "uk": "Архів Хакутаку",
+        "ru": "Архив Хакутаку",
+        "hu": "A Hakutaku-levéltár",
+        "pl": "Archiwum Hakutaku",
+        "vi": "Lưu Trữ Bạch Trạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advmeilingdojo",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Hong Meiling",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "紅美鈴",
+        "ja": "紅美鈴",
+        "ko": "홍 메이링",
+        "es": "Hong Meiling",
+        "fr": "Hong Meiling",
+        "de": "Hong Meiling",
+        "uk": "Хонґ Мейлінґ",
+        "ru": "Хон Мэйлин",
+        "hu": "Hong Meiling",
+        "pl": "Hong Meiling",
+        "vi": "Hong Meiling"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advmeilingdojo",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Scarlet Dojo",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "紅魔館道場",
+        "ja": "紅魔館の道場",
+        "ko": "홍마관 도장",
+        "es": "El dojo escarlata",
+        "fr": "Le dojo écarlate",
+        "de": "Das scharlachrote Dojo",
+        "uk": "Червоне доджо",
+        "ru": "Алое додзё",
+        "hu": "A skarlát dódzsó",
+        "pl": "Szkarłatne dojo",
+        "vi": "Đạo Trường Đỏ Thẫm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advshiningscales",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Kappa",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "河童",
+        "ja": "河童",
+        "ko": "갓파",
+        "es": "Kappa",
+        "fr": "Kappa",
+        "de": "Kappa",
+        "uk": "Каппа",
+        "ru": "Каппа",
+        "hu": "Kappa",
+        "pl": "Kappa",
+        "vi": "Hà Đồng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advshiningscales",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Balance Above the Clouds",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "雲上的天平",
+        "ja": "雲上の天秤",
+        "ko": "구름 위의 저울",
+        "es": "La balanza sobre las nubes",
+        "fr": "La balance au-dessus des nuages",
+        "de": "Die Waage über den Wolken",
+        "uk": "Терези над хмарами",
+        "ru": "Весы над облаками",
+        "hu": "Mérleg a felhők felett",
+        "pl": "Waga ponad chmurami",
+        "vi": "Cán Cân Trên Mây"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advteahousecat",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Calico Cat",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "三花貓",
+        "ja": "三毛猫",
+        "ko": "삼색 고양이",
+        "es": "Gato calicó",
+        "fr": "Chat calico",
+        "de": "Glückskatze",
+        "uk": "Триколірна кішка",
+        "ru": "Трёхцветная кошка",
+        "hu": "Háromszínű cica",
+        "pl": "Kot trójkolorowy",
+        "vi": "Mèo Tam Thể"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advteahousecat",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "The Teahouse Cat",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "茶屋的貓",
+        "ja": "茶屋の猫",
+        "ko": "찻집의 고양이",
+        "es": "El gato de la casa de té",
+        "fr": "Le chat de la maison de thé",
+        "de": "Die Teehauskatze",
+        "uk": "Кіт із чайного будинку",
+        "ru": "Кошка из чайного домика",
+        "hu": "A teaház macskája",
+        "pl": "Kot z herbaciarni",
+        "vi": "Mèo Của Quán Trà"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advforgottenbell",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Ancient Bell",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "遺忘之鐘",
+        "ja": "古鐘",
+        "ko": "고종",
+        "es": "Campana antigua",
+        "fr": "Cloche antique",
+        "de": "Uralte Glocke",
+        "uk": "Давній дзвін",
+        "ru": "Древний колокол",
+        "hu": "Ősi harang",
+        "pl": "Starożytny dzwon",
+        "vi": "Chuông Cổ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advforgottenbell",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "The Forgotten Bell",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "玄武澗古鐘",
+        "ja": "忘れられた鐘",
+        "ko": "잊혀진 종",
+        "es": "La campana olvidada",
+        "fr": "La cloche oubliée",
+        "de": "Die vergessene Glocke",
+        "uk": "Забутий дзвін",
+        "ru": "Забытый колокол",
+        "hu": "Az elfeledett harang",
+        "pl": "Zapomniany dzwon",
+        "vi": "Chiếc Chuông Bị Lãng Quên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advstarletter",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Stardust Letter",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "星塵信箋",
+        "ja": "星屑の手紙",
+        "ko": "별가루 편지",
+        "es": "Carta de polvo estelar",
+        "fr": "Lettre de poussière d'étoiles",
+        "de": "Sternenstaubbrief",
+        "uk": "Лист із зоряного пилу",
+        "ru": "Письмо из звёздной пыли",
+        "hu": "Csillagpor-levél",
+        "pl": "List z gwiezdnego pyłu",
+        "vi": "Thư Bụi Sao"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advstarletter",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "A Letter to Tomorrow",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "寄給明天的信",
+        "ja": "明日への手紙",
+        "ko": "내일에게 보내는 편지",
+        "es": "Una carta para el mañana",
+        "fr": "Une lettre pour demain",
+        "de": "Ein Brief an morgen",
+        "uk": "Лист до завтрашнього дня",
+        "ru": "Письмо в завтра",
+        "hu": "Levél a holnapnak",
+        "pl": "List do jutra",
+        "vi": "Bức Thư Gửi Ngày Mai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advmoonlantern",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Rabbit-eared Girl",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "兔耳女孩",
+        "ja": "兎耳の少女",
+        "ko": "토끼 귀 소녀",
+        "es": "Chica con orejas de conejo",
+        "fr": "Fille aux oreilles de lapin",
+        "de": "Mädchen mit Hasenohren",
+        "uk": "Дівчина з кролячими вухами",
+        "ru": "Девочка с кроличьими ушами",
+        "hu": "Nyúlfülű lány",
+        "pl": "Dziewczyna z króliczymi uszami",
+        "vi": "Cô Gái Tai Thỏ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advmoonlantern",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Moon-Viewing Lantern",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "月見燈籠",
+        "ja": "月見灯籠",
+        "ko": "달맞이 등롱",
+        "es": "Linterna para contemplar la luna",
+        "fr": "Lanterne de contemplation lunaire",
+        "de": "Mondschau-Laterne",
+        "uk": "Ліхтар для споглядання місяця",
+        "ru": "Фонарь для любования луной",
+        "hu": "Holdnéző lámpás",
+        "pl": "Latarnia do podziwiania księżyca",
+        "vi": "Đèn Lồng Ngắm Trăng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advbottlenote",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Drift Bottle",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "漂流瓶信",
+        "ja": "漂流瓶",
+        "ko": "표류병",
+        "es": "Botella a la deriva",
+        "fr": "Bouteille à la mer",
+        "de": "Treibende Flasche",
+        "uk": "Пляшка за течією",
+        "ru": "Дрейфующая бутылка",
+        "hu": "Sodródó palack",
+        "pl": "Dryfująca butelka",
+        "vi": "Chai Trôi"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advbottlenote",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Message in a Bottle",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "漂流瓶信",
+        "ja": "瓶詰めの手紙",
+        "ko": "병 속의 편지",
+        "es": "Mensaje en una botella",
+        "fr": "Message dans une bouteille",
+        "de": "Flaschenpost",
+        "uk": "Послання в пляшці",
+        "ru": "Послание в бутылке",
+        "hu": "Üzenet az üvegben",
+        "pl": "List w butelce",
+        "vi": "Thư Trong Chai"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advmirrorflower",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Mirror Lake",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "鏡中湖",
+        "ja": "鏡の湖",
+        "ko": "거울 호수",
+        "es": "Lago espejo",
+        "fr": "Lac miroir",
+        "de": "Spiegelsee",
+        "uk": "Дзеркальне озеро",
+        "ru": "Зеркальное озеро",
+        "hu": "Tükör-tó",
+        "pl": "Zwierciadlane Jezioro",
+        "vi": "Hồ Gương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Adventure",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/AdventuresEn.yaml",
+        "Plugins/DirResources/AdventuresZhHans.yaml"
+      ],
+      "path": [
+        "advmirrorflower",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Flower in the Mirror",
+      "sourceResource": "Plugins/DirResources/AdventuresEn.yaml",
+      "values": {
+        "zh-Hant": "鏡花水月",
+        "ja": "鏡花水月",
+        "ko": "경화수월",
+        "es": "La flor en el espejo",
+        "fr": "La fleur dans le miroir",
+        "de": "Blume im Spiegel",
+        "uk": "Квітка в дзеркалі",
+        "ru": "Цветок в зеркале",
+        "hu": "Virág a tükörben",
+        "pl": "Kwiat w zwierciadle",
+        "vi": "Hoa Trong Gương"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exreimucharm",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Shrine Charm",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "御守護符",
+        "ja": "神社のお守り",
+        "ko": "신사 부적",
+        "es": "Amuleto del santuario",
+        "fr": "Amulette du sanctuaire",
+        "de": "Schreinamulett",
+        "uk": "Амулет святині",
+        "ru": "Амулет святилища",
+        "hu": "Szentély-amulett",
+        "pl": "Amulet świątynny",
+        "vi": "Bùa Thần Xã"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exreimucharm",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, if {PlayerName} has no |Block|, gain {Value1} |Block|.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每回合開始時，若{PlayerName}沒有|格擋|，獲得{Value1}點|格擋|。",
+        "ja": "ターン開始時、{PlayerName}に|ブロック|がない場合、|ブロック|を{Value1}得る。",
+        "ko": "내 턴 시작 시 {PlayerName}에게 |방어|가 없으면 |방어|를 {Value1} 얻습니다.",
+        "es": "Al comienzo de cada turno, si {PlayerName} no tiene |Bloqueo|, gana {Value1} de |Bloqueo|.",
+        "fr": "Au début de chaque tour, si {PlayerName} n'a pas de |Bouclier|, gagnez {Value1} |Bouclier{Value1:plural one='' other='s'}|.",
+        "de": "Erhalte zu Beginn jedes Zuges {Value1} |Block|, falls {PlayerName} keinen |Block| hat.",
+        "uk": "На початку кожного ходу, якщо {PlayerName} не має |Блоку|, отримуєш {Value1} |Блоку|.",
+        "ru": "В начале каждого хода, если у {PlayerName} нет |Защиты|, получите {Value1} |Защиты|.",
+        "hu": "Minden forduló elején, ha nincs |Blokkolás|, {PlayerName} {Value1} |Blokkolást| kap.",
+        "pl": "Na początku każdej tury, jeżeli {PlayerName} nie ma |Bloku|, zyskaj {Value1} |Bloku|.",
+        "vi": "Vào đầu mỗi lượt, nếu {PlayerName} không có |Khiên|, nhận {Value1} |Khiên|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exkeinechronicle",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Hakutaku Chronicle",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "白澤史鑑",
+        "ja": "白沢史鑑",
+        "ko": "백택 사감",
+        "es": "Crónica del Hakutaku",
+        "fr": "Chronique du Hakutaku",
+        "de": "Chronik des Hakutaku",
+        "uk": "Хроніка Хакутаку",
+        "ru": "Хроника Хакутаку",
+        "hu": "Hakutaku krónika",
+        "pl": "Kronika Hakutaku",
+        "vi": "Sử Kính Bạch Trạch"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exkeinechronicle",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, if there are fewer than {Value1} cards in hand, draw 1 card.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每回合開始時，若手牌數少於{Value1}張，抽 1 張牌。",
+        "ja": "ターン開始時、手札が{Value1}枚より少ない場合、カードを1枚引く。",
+        "ko": "내 턴 시작 시 손에 있는 카드가 {Value1}장보다 적으면 카드를 1장 뽑습니다.",
+        "es": "Al comienzo de cada turno, si hay menos de {Value1} cartas en la mano, roba 1 carta.",
+        "fr": "Au début de chaque tour, s'il y a moins de {Value1} cartes en main, piochez 1 carte.",
+        "de": "Ziehe zu Beginn jedes Zuges 1 Karte, falls weniger als {Value1} Karten auf deiner Hand sind.",
+        "uk": "На початку кожного ходу, якщо кількість карт у руці менша за {Value1}, добираєш 1 карту.",
+        "ru": "В начале каждого хода, если карт в руке меньше {Value1}, возьмите 1 карту.",
+        "hu": "Minden forduló elején, ha kevesebb mint {Value1} kártya van a kézben, 1 kártyát húz.",
+        "pl": "Na początku każdej tury, jeżeli w ręce jest mniej niż {Value1} kart, dobierz 1 kartę.",
+        "vi": "Vào đầu mỗi lượt, nếu trên tay có ít hơn {Value1} lá, bốc 1 lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exmeilingsash",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ribbon Sash",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "綵帶腰帶",
+        "ja": "リボンの帯",
+        "ko": "리본 허리띠",
+        "es": "Faja de cintas",
+        "fr": "Ceinture de rubans",
+        "de": "Bandschärpe",
+        "uk": "Стрічковий пояс",
+        "ru": "Ленточный пояс",
+        "hu": "Szalagöv",
+        "pl": "Szarfa z wstążek",
+        "vi": "Đai Lụa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exmeilingsash",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After the first |Attack| card you play each combat, gain {Value1} |Firepower|.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每場戰鬥中打出的第一張|攻擊|牌後，獲得{Value1}層|火力|。",
+        "ja": "各戦闘で最初に|攻撃|カードを使用した後、|火力|を{Value1}得る。",
+        "ko": "전투마다 처음으로 |공격| 카드를 사용한 후 |화력|을 {Value1} 얻습니다.",
+        "es": "Tras jugar la primera carta de |Ataque| de cada combate, gana {Value1} de |Poder|.",
+        "fr": "Après avoir joué votre première carte d'|Attaque| de chaque combat, gagnez {Value1} |Puissance{Value1:plural one='' other='s'}|.",
+        "de": "Erhalte {Value1} |Feuerkraft|, nachdem du in jedem Kampf deine erste |Angriff|-Karte gespielt hast.",
+        "uk": "Після розіграшу першої карти |Атаки| в кожній битві отримуєш {Value1} |Сили|.",
+        "ru": "После первой сыгранной в каждой битве карты |Атаки| даёт {Value1} |Огневой мощи|.",
+        "hu": "Minden csatában az első |Támadás| kártya kijátszása után {Value1} |Tűzerőt| ad.",
+        "pl": "Po zagraniu pierwszej karty |Ataku| w każdej walce zyskaj {Value1} |Mocy|.",
+        "vi": "Sau khi chơi lá |Tấn Công| đầu tiên trong mỗi trận đấu, nhận {Value1} |Hỏa Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exscaleweight",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Scale Weight",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "天平砝碼",
+        "ja": "天秤の分銅",
+        "ko": "저울추",
+        "es": "Pesa de balanza",
+        "fr": "Poids de balance",
+        "de": "Waagengewicht",
+        "uk": "Тягарець терезів",
+        "ru": "Гиря весов",
+        "hu": "Mérlegsúly",
+        "pl": "Odważnik wagi",
+        "vi": "Quả Cân"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exscaleweight",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the end of your turn, if you played no |Attack| cards, gain {Value1} |Spirit|.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "回合結束時，若本回合未打出|攻擊|牌，獲得{Value1}層|靈力|。",
+        "ja": "ターン終了時、このターンに|攻撃|カードを使用していない場合、|霊力|を{Value1}得る。",
+        "ko": "내 턴 종료 시 이번 턴에 |공격| 카드를 사용하지 않았다면 |영력|을 {Value1} 얻습니다.",
+        "es": "Al final de tu turno, si no jugaste cartas de |Ataque|, gana {Value1} de |Espíritu|.",
+        "fr": "À la fin de votre tour, si vous n'avez joué aucune carte d'|Attaque|, gagnez {Value1} |Esprit|.",
+        "de": "Erhalte am Ende deines Zuges {Value1} |Geist|, falls du keine |Angriff|-Karten gespielt hast.",
+        "uk": "Наприкінці ходу, якщо не розіграно жодної карти |Атаки|, отримуєш {Value1} |Духу|.",
+        "ru": "В конце хода, если вы не сыграли ни одной карты |Атаки|, даёт {Value1} |Духовности|.",
+        "hu": "A köröd végén, ha nem játszottál ki |Támadás| kártyát, {Value1} |Lelket| ad.",
+        "pl": "Na końcu tury, jeżeli nie zagrano żadnej karty |Ataku|, zyskaj {Value1} |Uduchowienia|.",
+        "vi": "Khi kết thúc lượt, nếu bạn không chơi lá |Tấn Công| nào, nhận {Value1} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "excatbell",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cat Bell",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "貓鈴鐺",
+        "ja": "猫の鈴",
+        "ko": "고양이 방울",
+        "es": "Cascabel de gato",
+        "fr": "Clochette de chat",
+        "de": "Katzenglöckchen",
+        "uk": "Котячий дзвіночок",
+        "ru": "Кошачий бубенчик",
+        "hu": "Macskacsengő",
+        "pl": "Dzwoneczek kota",
+        "vi": "Chuông Mèo"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "excatbell",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Every {Value1} cards played, draw 1 card.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每打出{Value1}張牌，抽 1 張牌。",
+        "ja": "カードを{Value1}枚使用するごとに、カードを1枚引く。",
+        "ko": "카드를 {Value1}장 사용할 때마다 카드를 1장 뽑습니다.",
+        "es": "Cada vez que juegues {Value1} cartas, roba 1 carta.",
+        "fr": "Toutes les {Value1} cartes jouées, piochez 1 carte.",
+        "de": "Ziehe für je {Value1} gespielte Karten 1 Karte.",
+        "uk": "Щоразу після розіграшу {Value1} карт добираєш 1 карту.",
+        "ru": "За каждые {Value1} сыгранных карт возьмите 1 карту.",
+        "hu": "Minden {Value1} kijátszott kártya után 1 kártyát húz.",
+        "pl": "Za każde {Value1} zagranych kart dobierz 1 kartę.",
+        "vi": "Cứ mỗi {Value1} lá bài đã chơi, bốc 1 lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exbelljade",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bell Jade",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "鍾靈玉",
+        "ja": "鐘霊玉",
+        "ko": "종령옥",
+        "es": "Jade de la campana",
+        "fr": "Jade de la cloche",
+        "de": "Glockenjade",
+        "uk": "Нефрит дзвону",
+        "ru": "Нефрит колокола",
+        "hu": "Harangjade",
+        "pl": "Nefryt dzwonu",
+        "vi": "Ngọc Chuông"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exbelljade",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of {PlayerName}'s first turn each combat, gain {Value1} extra <sprite=\"ManaSprite\" name=\"C\">.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每場戰鬥的{PlayerName}第一回合開始時，額外獲得{Value1}點<sprite=\"ManaSprite\" name=\"C\">法力。",
+        "ja": "各戦闘の{PlayerName}の最初のターン開始時、追加で<sprite=\"ManaSprite\" name=\"C\">を{Value1}得る。",
+        "ko": "각 전투에서 {PlayerName}의 첫 턴 시작 시 추가로 <sprite=\"ManaSprite\" name=\"C\">를 {Value1} 얻습니다.",
+        "es": "Al comienzo del primer turno de {PlayerName} en cada combate, gana {Value1} <sprite=\"ManaSprite\" name=\"C\"> extra.",
+        "fr": "Au début du premier tour de {PlayerName} à chaque combat, gagnez {Value1} <sprite=\"ManaSprite\" name=\"C\"> supplémentaire{Value1:plural one='' other='s'}.",
+        "de": "Erhalte zu Beginn des ersten Zuges von {PlayerName} in jedem Kampf zusätzlich {Value1} <sprite=\"ManaSprite\" name=\"C\">.",
+        "uk": "На початку першого ходу кожної битви {PlayerName} додатково отримує {Value1} <sprite=\"ManaSprite\" name=\"C\">.",
+        "ru": "В начале первого хода каждой битвы {PlayerName} дополнительно получает {Value1} <sprite=\"ManaSprite\" name=\"C\">.",
+        "hu": "Minden csata első fordulójának elején extra {Value1} <sprite=\"ManaSprite\" name=\"C\"> manát ad {PlayerName} számára.",
+        "pl": "Na początku pierwszej tury każdej walki {PlayerName} zyskuje dodatkowe {Value1} <sprite=\"ManaSprite\" name=\"C\">.",
+        "vi": "Vào đầu lượt đầu tiên của {PlayerName} trong mỗi trận đấu, nhận thêm {Value1} <sprite=\"ManaSprite\" name=\"C\">."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exstarletter",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Stardust Letter",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "星塵信箋",
+        "ja": "星屑の手紙",
+        "ko": "별가루 편지",
+        "es": "Carta de polvo estelar",
+        "fr": "Lettre de poussière d'étoiles",
+        "de": "Sternenstaubbrief",
+        "uk": "Лист із зоряного пилу",
+        "ru": "Письмо из звёздной пыли",
+        "hu": "Csillagpor-levél",
+        "pl": "List z gwiezdnego pyłu",
+        "vi": "Thư Bụi Sao"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exstarletter",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, |Scry| {Value1}.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每回合開始時，|占卜|{Value1}。",
+        "ja": "ターン開始時、|占術|{Value1}。",
+        "ko": "내 턴 시작 시 |예지| {Value1}.",
+        "es": "Al comienzo de cada turno, |Explora| {Value1}.",
+        "fr": "Au début de chaque tour, |Sonde| {Value1}.",
+        "de": "Zu Beginn jedes Zuges: |Hellsicht| {Value1}.",
+        "uk": "На початку кожного ходу |Прогноз| {Value1}.",
+        "ru": "В начале каждого хода |Предскажите| {Value1:plural one='% карту' few='% карты' many='% карт'}.",
+        "hu": "Minden forduló elején |Jósol| {Value1} kártyát.",
+        "pl": "Na początku każdej tury |Przewidź| {Value1}.",
+        "vi": "Vào đầu mỗi lượt, |Tiên Đoán| {Value1}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exmoonlantern",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Moon-Viewing Lantern",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "月見燈籠",
+        "ja": "月見灯籠",
+        "ko": "달맞이 등롱",
+        "es": "Linterna para contemplar la luna",
+        "fr": "Lanterne de contemplation lunaire",
+        "de": "Mondschau-Laterne",
+        "uk": "Ліхтар для споглядання місяця",
+        "ru": "Фонарь для любования луной",
+        "hu": "Holdnéző lámpás",
+        "pl": "Latarnia do podziwiania księżyca",
+        "vi": "Đèn Lồng Ngắm Trăng"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exmoonlantern",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of each turn, gain {Value1} |Spirit|.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每回合開始時，獲得{Value1}層|靈力|。",
+        "ja": "ターン開始時、|霊力|を{Value1}得る。",
+        "ko": "내 턴 시작 시 |영력|을 {Value1} 얻습니다.",
+        "es": "Al comienzo de cada turno, gana {Value1} de |Espíritu|.",
+        "fr": "Au début de chaque tour, gagnez {Value1} |Esprit|.",
+        "de": "Erhalte zu Beginn jedes Zuges {Value1} |Geist|.",
+        "uk": "На початку кожного ходу отримуєш {Value1} |Духу|.",
+        "ru": "В начале каждого хода даёт {Value1} |Духовности|.",
+        "hu": "Minden forduló elején {Value1} |Lelket| ad.",
+        "pl": "Na początku każdej tury zyskaj {Value1} |Uduchowienia|.",
+        "vi": "Vào đầu mỗi lượt, nhận {Value1} |Linh Lực|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exbottlememory",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Bottle of Memories",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "瓶中回憶",
+        "ja": "瓶詰めの思い出",
+        "ko": "병 속의 추억",
+        "es": "Botella de recuerdos",
+        "fr": "Bouteille de souvenirs",
+        "de": "Flasche der Erinnerungen",
+        "uk": "Пляшка спогадів",
+        "ru": "Бутылка воспоминаний",
+        "hu": "Emlékek üvege",
+        "pl": "Butelka wspomnień",
+        "vi": "Chai Ký Ức"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exbottlememory",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After the first |Skill| card you play each combat, draw {Value1} card.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每場戰鬥中打出的第一張|技能|牌後，抽{Value1}張牌。",
+        "ja": "各戦闘で最初に|スキル|カードを使用した後、カードを{Value1}枚引く。",
+        "ko": "전투마다 처음으로 |스킬| 카드를 사용한 후 카드를 {Value1}장 뽑습니다.",
+        "es": "Tras jugar la primera carta de |Técnica| de cada combate, roba {Value1:plural one='% carta' other='% cartas'}.",
+        "fr": "Après avoir joué votre première carte de |Talent| de chaque combat, piochez {Value1:plural one='% carte' other='% cartes'}.",
+        "de": "Ziehe {Value1:plural one='% Karte' other='% Karten'}, nachdem du in jedem Kampf deine erste |Fähigkeit|-Karte gespielt hast.",
+        "uk": "Після розіграшу першої карти |Уміння| в кожній битві добираєш {Value1:plural one='% карту' few='% карти' many='% карт'}.",
+        "ru": "После первой сыгранной в каждой битве карты |Умения| возьмите {Value1:plural one='% карту' few='% карты' many='% карт'}.",
+        "hu": "Minden csatában az első |Készség| kártya kijátszása után {Value1} kártyát húz.",
+        "pl": "Po zagraniu pierwszej karty |Biegłości| w każdej walce dobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.",
+        "vi": "Sau khi chơi lá |Kỹ Năng| đầu tiên trong mỗi trận đấu, bốc {Value1} lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exmirrorpin",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Mirror-Flower Hairpin",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "鏡花簪",
+        "ja": "鏡花の簪",
+        "ko": "경화 비녀",
+        "es": "Horquilla de la flor del espejo",
+        "fr": "Épingle de la fleur du miroir",
+        "de": "Spiegelblumen-Haarnadel",
+        "uk": "Шпилька дзеркальної квітки",
+        "ru": "Шпилька зеркального цветка",
+        "hu": "Tükörvirág hajtű",
+        "pl": "Szpilka kwiatu w zwierciadle",
+        "vi": "Trâm Kính Hoa"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Exhibit",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/ExhibitsEn.yaml",
+        "Plugins/DirResources/ExhibitsZhHans.yaml"
+      ],
+      "path": [
+        "exmirrorpin",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Whenever you gain |Graze| with {Value1} or more stacks, draw 1 card.",
+      "sourceResource": "Plugins/DirResources/ExhibitsEn.yaml",
+      "values": {
+        "zh-Hant": "每當獲得|閃避|且層數達到{Value1}時，抽 1 張牌。",
+        "ja": "{Value1}層以上の|グレイズ|を得るたび、カードを1枚引く。",
+        "ko": "|그레이즈|를 {Value1} 이상 얻을 때마다 카드를 1장 뽑습니다.",
+        "es": "Cada vez que ganes |Evasión| con {Value1} o más cargas, roba 1 carta.",
+        "fr": "Chaque fois que vous gagnez de l'|Esquive| avec {Value1} charges ou plus, piochez 1 carte.",
+        "de": "Ziehe 1 Karte, wenn du |Ausweichen| mit mindestens {Value1} Stapeln erhältst.",
+        "uk": "Щоразу, коли отримуєш |Маневр| у кількості {Value1} або більше, добираєш 1 карту.",
+        "ru": "Каждый раз, когда вы получаете |Уворот| в количестве {Value1} или больше, возьмите 1 карту.",
+        "hu": "Valahányszor |Kitérést| szerzel {Value1} vagy több jelzővel, 1 kártyát húzol.",
+        "pl": "Za każdym razem, gdy zyskasz |Unik| z {Value1} lub więcej ładunkami, dobierz 1 kartę.",
+        "vi": "Mỗi khi nhận |Né Tránh| với từ {Value1} tầng trở lên, bốc 1 lá."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advbottlenote",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advbottlenoteEn.yaml",
+        "Plugins/DirResources/advbottlenoteZhHans.yaml"
+      ],
+      "path": [
+        "line:advbottlenote.yarn-advbottlenote-0"
+      ],
+      "sourceLocale": "en",
+      "source": "A glass bottle bobs along the rapids of Xuanwu Ravine - inside, a yellowed letter sealed with wax bearing an unfamiliar crest.",
+      "sourceResource": "Plugins/DirResources/advbottlenoteEn.yaml",
+      "values": {
+        "zh-Hant": "玄武澗的急流裡漂來一隻玻璃瓶，瓶中塞著一封發黃的信，封口的火漆上刻著陌生的家紋。",
+        "ja": "玄武の沢の急流に、ガラス瓶が一つ流れてきた。中には黄ばんだ手紙が入っており、封蝋には見知らぬ家紋が押されている。",
+        "ko": "현무의 계곡의 급류를 따라 유리병 하나가 떠내려옵니다. 병 안에는 낯선 문장이 새겨진 밀랍으로 봉한, 누렇게 바랜 편지가 들어 있습니다.",
+        "es": "Una botella de cristal flota por los rápidos del barranco Genbu; dentro hay una carta amarillenta sellada con lacre que lleva un escudo desconocido.",
+        "fr": "Une bouteille de verre flotte sur les rapides du Ravin Genbu. À l'intérieur, une lettre jaunie, scellée à la cire et marquée d'un blason inconnu.",
+        "de": "Eine Glasflasche treibt auf den Stromschnellen der Genbu-Schlucht. Darin steckt ein vergilbter Brief, versiegelt mit Wachs und einem unbekannten Wappen.",
+        "uk": "Рапідами яру Ґенбу пливе скляна пляшка. Усередині лежить пожовклий лист, запечатаний воском із невідомим гербом.",
+        "ru": "По порогам Долины Гэмбу плывёт стеклянная бутылка. Внутри лежит пожелтевшее письмо, запечатанное воском с незнакомым гербом.",
+        "hu": "Egy üvegpalack sodródik a Genbu szurdok sebes vizén. Benne egy megsárgult levél, ismeretlen címerű viaszpecséttel lezárva.",
+        "pl": "Szklana butelka kołysze się na bystrzach Wąwozu Genbu. W środku leży pożółkły list zapieczętowany woskiem z nieznanym herbem.",
+        "vi": "Một chiếc chai thủy tinh trôi theo dòng xiết của Đầm Huyền Vũ. Bên trong là một bức thư ố vàng, niêm phong bằng sáp có gia huy lạ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advbottlenote",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advbottlenoteEn.yaml",
+        "Plugins/DirResources/advbottlenoteZhHans.yaml"
+      ],
+      "path": [
+        "line:advbottlenote.yarn-advbottlenote-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Open it] Read a memory that isn't yours (gain \"Bottle of Memories\"; wisdom inside: upgrade 1 card; old grudge attached: 6 damage)",
+      "sourceResource": "Plugins/DirResources/advbottlenoteEn.yaml",
+      "values": {
+        "zh-Hant": "【拆信】讀一段不屬於你的回憶（獲得展品「瓶中回憶」，信中夾著智慧：升級 1 張牌；但附有舊怨：生命 -6）",
+        "ja": "【封を切る】自分のものではない記憶を読む（展示品「瓶詰めの思い出」を獲得。手紙に込められた知恵：カードを1枚アップグレード。古い恨みも付いている：6ダメージ）",
+        "ko": "[편지를 연다] 내 것이 아닌 기억을 읽습니다 (\"병 속의 추억\"을 얻고, 편지에 담긴 지혜로 카드 1장을 강화합니다. 하지만 오래된 원한이 깃들어 있습니다: 피해 6)",
+        "es": "[Abrirla] Lee un recuerdo que no es tuyo (gana \"Botella de recuerdos\"; sabiduría en su interior: mejora 1 carta; rencor antiguo adjunto: 6 de daño)",
+        "fr": "[L'ouvrir] Lire un souvenir qui n'est pas le vôtre (gagnez \"Bouteille de souvenirs\" ; sagesse contenue : améliorez 1 carte ; vieille rancune attachée : 6 dégâts)",
+        "de": "[Öffnen] Lies eine Erinnerung, die nicht deine ist (erhalte \"Flasche der Erinnerungen\"; Weisheit darin: verbessere 1 Karte; alter Groll haftet daran: 6 Schaden)",
+        "uk": "[Відкрити] Прочитати спогад, що не належить тобі (отримуєш \"Пляшку спогадів\"; мудрість усередині: покращуєш 1 карту; але додається давня образа: 6 шкоди)",
+        "ru": "[Вскрыть] Прочесть чужое воспоминание (получить \"Бутылку воспоминаний\"; мудрость внутри: улучшить 1 карту; к ней прилагается старая обида: 6 урона)",
+        "hu": "[Felbontás] Olvass el egy emléket, ami nem a tiéd (megkapod az \"Emlékek üvege\" tárgyat; a levélben rejlő bölcsesség: 1 kártya felfejlesztése; ódon harag is tapad hozzá: 6 sebzés)",
+        "pl": "[Otwórz] Przeczytaj wspomnienie, które nie należy do ciebie (zyskaj \"Butelkę wspomnień\"; mądrość w środku: ulepsz 1 kartę; dołączona dawna uraza: 6 obrażeń)",
+        "vi": "[Mở thư] Đọc một ký ức không thuộc về bạn (nhận \"Chai Ký Ức\"; trí tuệ trong thư: nâng cấp 1 lá; kèm theo mối hận cũ: 6 sát thương)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advbottlenote",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advbottlenoteEn.yaml",
+        "Plugins/DirResources/advbottlenoteZhHans.yaml"
+      ],
+      "path": [
+        "line:advbottlenote.yarn-advbottlenote-2"
+      ],
+      "sourceLocale": "en",
+      "source": "The letter was written home by a traveler. At the moving part, your fingertips sting - the wax seal's curse burns you, yet the words' wisdom seeps into your cards.",
+      "sourceResource": "Plugins/DirResources/advbottlenoteEn.yaml",
+      "values": {
+        "zh-Hant": "信是一位旅行者寫給故鄉的。讀到動情處，指尖忽然一陣刺痛——火漆上的咒怨灼向你，但那字句中的閱歷也化進了你的牌裡。",
+        "ja": "手紙は、ある旅人が故郷に宛てて書いたものだった。胸を打つ一節に差しかかったとき、指先に鋭い痛みが走る。封蝋の呪いが身を焼いたのだ。それでも、言葉に宿る知恵は、あなたのカードに染み込んでいく。",
+        "ko": "편지는 한 나그네가 고향에 보내려고 쓴 것입니다. 마음을 울리는 대목을 읽을 때 손끝이 따끔하게 아파옵니다. 밀랍에 깃든 저주가 당신을 태웠지만, 글귀에 담긴 지혜는 당신의 카드에 스며듭니다.",
+        "es": "La carta la escribió un viajero para su tierra natal. En el pasaje más conmovedor, las yemas de los dedos te pican: la maldición del sello de lacre te quema, pero la sabiduría de las palabras se filtra en tus cartas.",
+        "fr": "La lettre a été écrite par un voyageur à destination de son pays. Au passage le plus émouvant, le bout de vos doigts picote : la malédiction du sceau de cire vous brûle, mais la sagesse des mots s'infiltre dans vos cartes.",
+        "de": "Der Brief wurde von einem Reisenden an seine Heimat geschrieben. An der rührendsten Stelle stechen deine Fingerspitzen: Der Fluch des Wachssiegels verbrennt dich, doch die Weisheit der Worte sickert in deine Karten.",
+        "uk": "Лист написав мандрівник до рідного краю. На зворушливому місці кінчики пальців пронизує біль: прокляття воскової печатки обпікає тебе, але мудрість слів просочується у твої карти.",
+        "ru": "Письмо написал странник, обращаясь к родному краю. На самом трогательном месте кончики пальцев пронзает боль: проклятие восковой печати обжигает вас, но мудрость слов проникает в ваши карты.",
+        "hu": "A levelet egy utazó írta a szülőföldjének. A legmegindítóbb résznél megcsípi az ujjbegyed a fájdalom: a viaszpecsét átka megéget, de a szavak bölcsessége átszivárog a kártyáidba.",
+        "pl": "List napisał podróżnik do rodzinnych stron. Przy najbardziej wzruszającym fragmencie czubki palców zaczynają boleć: klątwa woskowej pieczęci cię parzy, lecz mądrość słów wsiąka w twoje karty.",
+        "vi": "Bức thư do một lữ khách viết gửi về quê nhà. Đến đoạn xúc động nhất, đầu ngón tay bạn nhói lên: lời nguyền trên dấu sáp thiêu đốt bạn, nhưng trí tuệ trong từng câu chữ lại thấm vào các lá bài của bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advbottlenote",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advbottlenoteEn.yaml",
+        "Plugins/DirResources/advbottlenoteZhHans.yaml"
+      ],
+      "path": [
+        "line:advbottlenote.yarn-advbottlenote-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Return it to the water] Let the longing drift on (ancient coins fall out: gain 25 <sprite=\"Point\" name=\"Gold\">)",
+      "sourceResource": "Plugins/DirResources/advbottlenoteEn.yaml",
+      "values": {
+        "zh-Hant": "【扔回水裡】讓思念繼續漂流（瓶中掉出古錢：獲得 25 點<sprite=\"Point\" name=\"Gold\">）",
+        "ja": "【水に戻す】想いをそのまま流れに任せる（瓶から古い銭貨がこぼれ落ちる：<sprite=\"Point\" name=\"Gold\">を25獲得）",
+        "ko": "[물에 되돌린다] 그리움이 계속 떠내려가게 둡니다 (병에서 고대 동전이 떨어집니다: <sprite=\"Point\" name=\"Gold\"> 25 획득)",
+        "es": "[Devolverla al agua] Deja que la añoranza siga a la deriva (caen monedas antiguas de la botella: gana 25 <sprite=\"Point\" name=\"Gold\">)",
+        "fr": "[La rendre à l'eau] Laisser la nostalgie poursuivre sa dérive (des pièces anciennes tombent de la bouteille : gagnez 25 <sprite=\"Point\" name=\"Gold\">)",
+        "de": "[Zurück ins Wasser] Lass die Sehnsucht weitertreiben (alte Münzen fallen aus der Flasche: erhalte 25 <sprite=\"Point\" name=\"Gold\">)",
+        "uk": "[Кинути назад у воду] Нехай туга пливе далі (з пляшки випадають давні монети: отримуєш 25 <sprite=\"Point\" name=\"Gold\">)",
+        "ru": "[Бросить обратно в воду] Пусть тоска плывёт дальше (из бутылки выпадают древние монеты: получить 25 <sprite=\"Point\" name=\"Gold\">)",
+        "hu": "[Vissza a vízbe] Hagyd, hogy a sóvárgás tovább sodródjon (ősi érmék hullanak ki az üvegből: kapsz 25 <sprite=\"Point\" name=\"Gold\">)",
+        "pl": "[Wrzuć z powrotem do wody] Niech tęsknota płynie dalej (ze środka wypadają starożytne monety: zyskaj 25 <sprite=\"Point\" name=\"Gold\">)",
+        "vi": "[Thả lại xuống nước] Để nỗi nhớ tiếp tục trôi (vài đồng tiền cổ rơi ra từ chai: nhận 25 <sprite=\"Point\" name=\"Gold\">)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advbottlenote",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advbottlenoteEn.yaml",
+        "Plugins/DirResources/advbottlenoteZhHans.yaml"
+      ],
+      "path": [
+        "line:advbottlenote.yarn-advbottlenote-4"
+      ],
+      "sourceLocale": "en",
+      "source": "You set the bottle gently back into the current. As it sinks, a few ancient coins tumble from its mouth into your palm.",
+      "sourceResource": "Plugins/DirResources/advbottlenoteEn.yaml",
+      "values": {
+        "zh-Hant": "你把瓶子輕輕放回水流。它下沉的一瞬，幾枚古老的金幣從瓶口滾落入你手心。",
+        "ja": "あなたは瓶をそっと流れに戻した。瓶が沈んでいくとき、その口から古い銭貨が数枚、あなたの手のひらにこぼれ落ちた。",
+        "ko": "당신은 병을 조심스레 물살에 되돌려 놓습니다. 병이 가라앉는 순간, 병 입구에서 고대 동전 몇 닢이 당신의 손바닥으로 굴러 떨어집니다.",
+        "es": "Devuelves con cuidado la botella a la corriente. Mientras se hunde, unas cuantas monedas antiguas ruedan desde su boca hasta tu palma.",
+        "fr": "Vous remettez doucement la bouteille dans le courant. Alors qu'elle coule, quelques pièces anciennes roulent de son goulot jusque dans votre paume.",
+        "de": "Du setzt die Flasche behutsam zurück in die Strömung. Als sie sinkt, kullern ein paar alte Münzen aus ihrem Hals in deine Handfläche.",
+        "uk": "Ти обережно повертаєш пляшку в течію. Щойно вона занурюється, з її горлечка в твою долоню викочується кілька давніх монет.",
+        "ru": "Вы осторожно возвращаете бутылку течению. В миг, когда она тонет, из горлышка вам в ладонь выкатываются несколько древних монет.",
+        "hu": "Óvatosan visszahelyezed az üveget az áramlatba. Ahogy elsüllyed, néhány ősi érme gurul ki a nyakán a tenyeredbe.",
+        "pl": "Delikatnie odkładasz butelkę z powrotem w nurt. Gdy tonie, z jej szyjki wytaczają się na twoją dłoń starożytne monety.",
+        "vi": "Bạn nhẹ nhàng đặt chiếc chai trở lại dòng nước. Khi nó chìm xuống, vài đồng tiền cổ lăn ra từ miệng chai vào lòng bàn tay bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advforgottenbell",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advforgottenbellEn.yaml",
+        "Plugins/DirResources/advforgottenbellZhHans.yaml"
+      ],
+      "path": [
+        "line:advforgottenbell.yarn-advforgottenbell-0"
+      ],
+      "sourceLocale": "en",
+      "source": "Deep in Xuanwu Ravine hangs an ancient bell covered in moss, etched with unreadable script. Tolling it seems to demand \"memories\" as the price.",
+      "sourceResource": "Plugins/DirResources/advforgottenbellEn.yaml",
+      "values": {
+        "zh-Hant": "玄武澗深處懸著一口布滿青苔的古鐘，鐘身刻著看不懂的古文。敲響它，似乎要付出「記憶」為代價。",
+        "ja": "玄武の沢の奥深くに、苔むした古い鐘が吊るされている。鐘身には読めない古い文字が刻まれており、打ち鳴らすには「記憶」を代価に差し出さなければならないらしい。",
+        "ko": "현무의 계곡 깊은 곳에 이끼로 뒤덮인 오래된 종이 걸려 있습니다. 종에는 읽을 수 없는 고문자가 새겨져 있고, 종을 울리려면 \"기억\"을 대가로 치러야 하는 듯합니다.",
+        "es": "En lo más profundo del barranco Genbu cuelga una campana antigua cubierta de musgo, grabada con una escritura indescifrable. Hacerla sonar parece exigir \"recuerdos\" como precio.",
+        "fr": "Au fond du Ravin Genbu pend une cloche antique couverte de mousse, gravée d'une écriture indéchiffrable. La faire sonner semble exiger des \"souvenirs\" en guise de prix.",
+        "de": "Tief in der Genbu-Schlucht hängt eine uralte, moosbewachsene Glocke mit unlesbarer Schrift. Sie zu läuten scheint \"Erinnerungen\" als Preis zu fordern.",
+        "uk": "Глибоко в яру Ґенбу висить давній дзвін, вкритий мохом і списаний нерозбірливими письменами. Здається, щоб ударити в нього, треба заплатити \"спогадами\".",
+        "ru": "Глубоко в Долине Гэмбу висит древний колокол, поросший мхом и покрытый неразборчивыми письменами. Чтобы позвонить в него, похоже, нужно заплатить \"воспоминаниями\".",
+        "hu": "A Genbu szurdok mélyén egy mohával borított ősi harang lóg, olvashatatlan írásjelekkel vésve. Úgy tűnik, megkongatásáért \"emlékekkel\" kell fizetni.",
+        "pl": "W głębi Wąwozu Genbu wisi omszały starożytny dzwon, pokryty nieczytelnym pismem. Wygląda na to, że uderzenie w niego wymaga zapłaty \"wspomnieniami\".",
+        "vi": "Sâu trong Đầm Huyền Vũ treo một chiếc chuông cổ phủ đầy rêu, khắc những dòng chữ cổ không đọc nổi. Muốn gõ chuông dường như phải trả giá bằng \"ký ức\"."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advforgottenbell",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advforgottenbellEn.yaml",
+        "Plugins/DirResources/advforgottenbellZhHans.yaml"
+      ],
+      "path": [
+        "line:advforgottenbell.yarn-advforgottenbell-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Toll the bell] Sacrifice a memory (remove 1 card, gain the exhibit \"Bell Jade\", Max HP +5)",
+      "sourceResource": "Plugins/DirResources/advforgottenbellEn.yaml",
+      "values": {
+        "zh-Hant": "【敲響古鐘】獻祭一段記憶（移除 1 張牌，獲得展品「鍾靈玉」，最大生命 +5）",
+        "ja": "【鐘を鳴らす】記憶を一つ捧げる（カードを1枚除去し、展示品「鐘霊玉」を獲得、最大ライフ+5）",
+        "ko": "[종을 울린다] 기억 하나를 제물로 바칩니다 (카드 1장을 제거하고, \"종령옥\"을 얻고, 최대 체력 +5)",
+        "es": "[Tocar la campana] Sacrifica un recuerdo (elimina 1 carta, gana la exhibición \"Jade de la campana\", vida máxima +5)",
+        "fr": "[Sonner la cloche] Sacrifier un souvenir (retirez 1 carte, gagnez la merveille \"Jade de la cloche\", points de vie maximum +5)",
+        "de": "[Die Glocke läuten] Opfere eine Erinnerung (entferne 1 Karte, erhalte das Ausstellungsstück \"Glockenjade\", maximales Leben +5)",
+        "uk": "[Вдарити в дзвін] Принести в жертву спогад (видаляєш 1 карту, отримуєш Експонат \"Нефрит дзвону\", максимальне здоров'я +5)",
+        "ru": "[Ударить в колокол] Принести в жертву воспоминание (удалить 1 карту, получить экспонат \"Нефрит колокола\", максимальное здоровье +5)",
+        "hu": "[Megkongatni a harangot] Áldozz fel egy emléket (eltávolítasz 1 kártyát, megkapod a \"Harangjade\" Kiállítási Tárgyat, maximális életerő +5)",
+        "pl": "[Uderz w dzwon] Poświęć wspomnienie (usuń 1 kartę, zyskaj eksponat \"Nefryt dzwonu\", maksymalne życie +5)",
+        "vi": "[Gõ chuông] Hiến tế một ký ức (xóa 1 lá, nhận Chứng Vật \"Ngọc Chuông\", HP tối đa +5)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advforgottenbell",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advforgottenbellEn.yaml",
+        "Plugins/DirResources/advforgottenbellZhHans.yaml"
+      ],
+      "path": [
+        "line:advforgottenbell.yarn-advforgottenbell-2"
+      ],
+      "sourceLocale": "en",
+      "source": "The toll rings long and far. You remember some things, and forget others. A warm jade piece now rests in your palm.",
+      "sourceResource": "Plugins/DirResources/advforgottenbellEn.yaml",
+      "values": {
+        "zh-Hant": "鐘聲悠遠綿長。你想起了一些事，又忘掉了一些事。掌心多了一枚溫潤的玉。",
+        "ja": "鐘の音は遠く長く響き渡る。あなたはいくつかのことを思い出し、またいくつかを忘れた。手のひらには、温かな玉が一つ残されている。",
+        "ko": "종소리가 멀리, 길게 울려 퍼집니다. 당신은 몇 가지를 떠올리고, 또 몇 가지를 잊습니다. 손바닥에는 온기가 도는 옥 한 조각이 놓여 있습니다.",
+        "es": "El tañido resuena largo y lejano. Recuerdas algunas cosas y olvidas otras. Ahora una pieza de jade tibio descansa en tu palma.",
+        "fr": "Le glas résonne longuement, au loin. Vous vous souvenez de certaines choses, et en oubliez d'autres. Un morceau de jade tiède repose maintenant dans votre paume.",
+        "de": "Der Klang hallt lang und weit. Du erinnerst dich an manches und vergisst anderes. In deiner Handfläche liegt nun ein warmes Stück Jade.",
+        "uk": "Дзвін довго й далеко лунає. Ти згадуєш дещо, а дещо забуваєш. У твоїй долоні тепер лежить тепла нефритова пластинка.",
+        "ru": "Звон долго и далеко разносится вокруг. Вы вспоминаете одно и забываете другое. В вашей ладони теперь лежит тёплый кусочек нефрита.",
+        "hu": "A harang hangja hosszan, messzire cseng. Valamire emlékezni kezdesz, valamit meg elfelejtesz. A tenyeredben most egy meleg jadedarab pihen.",
+        "pl": "Dźwięk dzwonu niesie się długo i daleko. Coś sobie przypominasz, a coś zapominasz. W twojej dłoni spoczywa teraz ciepły kawałek nefrytu.",
+        "vi": "Tiếng chuông ngân dài và vọng xa. Bạn nhớ ra vài điều, rồi lại quên đi vài điều khác. Trong lòng bàn tay giờ đây là một mảnh ngọc ấm áp."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advforgottenbell",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advforgottenbellEn.yaml",
+        "Plugins/DirResources/advforgottenbellZhHans.yaml"
+      ],
+      "path": [
+        "line:advforgottenbell.yarn-advforgottenbell-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Pass by] No tolling needed (gain 15 <sprite=\"Point\" name=\"Gold\">)",
+      "sourceResource": "Plugins/DirResources/advforgottenbellEn.yaml",
+      "values": {
+        "zh-Hant": "【繞道離開】不敲鐘也能撿到香火錢（獲得 15 點<sprite=\"Point\" name=\"Gold\">）",
+        "ja": "【素通りする】鐘は鳴らさない（<sprite=\"Point\" name=\"Gold\">を15獲得）",
+        "ko": "[그냥 지나간다] 종을 울릴 필요는 없습니다 (<sprite=\"Point\" name=\"Gold\"> 15 획득)",
+        "es": "[Pasar de largo] No hace falta tocar la campana (gana 15 <sprite=\"Point\" name=\"Gold\">)",
+        "fr": "[Passer son chemin] Inutile de sonner (gagnez 15 <sprite=\"Point\" name=\"Gold\">)",
+        "de": "[Vorbeigehen] Kein Läuten nötig (erhalte 15 <sprite=\"Point\" name=\"Gold\">)",
+        "uk": "[Пройти повз] Дзвонити не потрібно (отримуєш 15 <sprite=\"Point\" name=\"Gold\">)",
+        "ru": "[Пройти мимо] Звонить не нужно (получить 15 <sprite=\"Point\" name=\"Gold\">)",
+        "hu": "[Elmenni mellette] Nem kell megkongatni (kapsz 15 <sprite=\"Point\" name=\"Gold\">)",
+        "pl": "[Przejdź obok] Bez uderzania w dzwon (zyskaj 15 <sprite=\"Point\" name=\"Gold\">)",
+        "vi": "[Đi vòng qua] Không cần gõ chuông (nhận 15 <sprite=\"Point\" name=\"Gold\">)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advforgottenbell",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advforgottenbellEn.yaml",
+        "Plugins/DirResources/advforgottenbellZhHans.yaml"
+      ],
+      "path": [
+        "line:advforgottenbell.yarn-advforgottenbell-4"
+      ],
+      "sourceLocale": "en",
+      "source": "You find unclaimed offering money on the altar beneath the bell. Taking it should be... fine, right?",
+      "sourceResource": "Plugins/DirResources/advforgottenbellEn.yaml",
+      "values": {
+        "zh-Hant": "你在鐘下香案上發現一些無人認領的香火錢。拿走應該……沒關係吧。",
+        "ja": "鐘の下の香案に、持ち主のいない賽銭が置かれているのを見つけた。持っていっても……構わないよね。",
+        "ko": "종 아래 제단 위에서 주인 없는 시줏돈을 발견합니다. 가져가도… 괜찮겠죠?",
+        "es": "Encuentras unas ofrendas sin dueño en el altar bajo la campana. Llevártelas debería estar... bien, ¿no?",
+        "fr": "Vous trouvez sur l'autel, sous la cloche, de l'argent d'offrande sans propriétaire. Le prendre devrait être... acceptable, non ?",
+        "de": "Auf dem Altar unter der Glocke findest du herrenloses Opfergeld. Es mitzunehmen sollte ... in Ordnung sein, oder?",
+        "uk": "На вівтарі під дзвоном ти знаходиш безхазяйні пожертви. Забрати їх, мабуть, можна... так?",
+        "ru": "На алтаре под колоколом вы находите ничьи пожертвования. Забрать их, наверное... ничего страшного, да?",
+        "hu": "A harang alatti oltáron gazdátlan adományokat találsz. Elvinni őket nem lehet nagy baj... ugye?",
+        "pl": "Na ołtarzu pod dzwonem znajdujesz niczyje datki. Zabranie ich chyba... nie zaszkodzi, prawda?",
+        "vi": "Dưới chuông, trên bàn thờ, bạn thấy ít tiền cúng không ai nhận. Lấy đi chắc cũng... không sao đâu nhỉ."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advkeinemuseum",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advkeinemuseumEn.yaml",
+        "Plugins/DirResources/advkeinemuseumZhHans.yaml"
+      ],
+      "path": [
+        "line:advkeinemuseum.yarn-advkeinemuseum-0"
+      ],
+      "sourceLocale": "en",
+      "source": "Deep in the archive, a faintly glowing page slips off a shelf - a record of tomorrow.",
+      "sourceResource": "Plugins/DirResources/advkeinemuseumEn.yaml",
+      "values": {
+        "zh-Hant": "檔案館深處，一頁泛著微光的史紙從書架上滑落——那是關於明天的記錄。",
+        "ja": "資料館の奥で、微かに光る一枚の史書が棚から滑り落ちた。それは明日についての記録だった。",
+        "ko": "기록관 깊은 곳에서 희미하게 빛나는 사료 한 장이 선반에서 미끄러져 떨어집니다. 내일에 대한 기록입니다.",
+        "es": "En lo más profundo del archivo, una página que brilla tenuemente se desliza de un estante: un registro del mañana.",
+        "fr": "Au fond des archives, une page faiblement lumineuse glisse d'une étagère : le récit de demain.",
+        "de": "Tief im Archiv rutscht eine schwach leuchtende Seite von einem Regal: eine Aufzeichnung des Morgens.",
+        "uk": "Глибоко в архіві зі стелажа зісковзує сторінка, що ледь світиться: запис про завтрашній день.",
+        "ru": "В глубине архива с полки соскальзывает слабо светящаяся страница: запись о завтрашнем дне.",
+        "hu": "A levéltár mélyén egy halványan derengő lap csúszik le egy polcról: a holnap feljegyzése.",
+        "pl": "W głębi archiwum z półki zsuwa się słabo jarząca się strona: zapis jutra.",
+        "vi": "Sâu trong kho lưu trữ, một trang sử tỏa ánh sáng mờ nhạt trượt khỏi kệ: đó là bản ghi về ngày mai."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advkeinemuseum",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advkeinemuseumEn.yaml",
+        "Plugins/DirResources/advkeinemuseumZhHans.yaml"
+      ],
+      "path": [
+        "line:advkeinemuseum.yarn-advkeinemuseum-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Transcribe the future] Gain the exhibit, and study history: upgrade 1 card",
+      "sourceResource": "Plugins/DirResources/advkeinemuseumEn.yaml",
+      "values": {
+        "zh-Hant": "【抄錄未來】將未來史抄進史鑑（獲得展品，並精研歷史：升級 1 張牌）",
+        "ja": "【未来を書き写す】展示品を獲得し、歴史を学ぶ：カードを1枚アップグレード",
+        "ko": "[미래를 베껴 적는다] 전시품을 얻고, 역사를 깊이 연구해 카드 1장을 강화합니다",
+        "es": "[Transcribir el futuro] Gana la exhibición y estudia la historia: mejora 1 carta",
+        "fr": "[Transcrire le futur] Gagnez la merveille et étudiez l'histoire : améliorez 1 carte",
+        "de": "[Die Zukunft abschreiben] Erhalte das Ausstellungsstück und studiere die Geschichte: verbessere 1 Karte",
+        "uk": "[Переписати майбутнє] Отримуєш Експонат і вивчаєш історію: покращуєш 1 карту",
+        "ru": "[Переписать будущее] Получить экспонат и изучить историю: улучшить 1 карту",
+        "hu": "[A jövő lemásolása] Megkapod a Kiállítási Tárgyat, és a történelmet tanulmányozod: 1 kártya felfejlesztése",
+        "pl": "[Przepisz przyszłość] Zyskaj eksponat i zgłęb historię: ulepsz 1 kartę",
+        "vi": "[Chép lại tương lai] Nhận Chứng Vật và nghiên cứu lịch sử: nâng cấp 1 lá"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advkeinemuseum",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advkeinemuseumEn.yaml",
+        "Plugins/DirResources/advkeinemuseumZhHans.yaml"
+      ],
+      "path": [
+        "line:advkeinemuseum.yarn-advkeinemuseum-2"
+      ],
+      "sourceLocale": "en",
+      "source": "You spend the night transcribing that page of the future. The knowledge of history becomes power.",
+      "sourceResource": "Plugins/DirResources/advkeinemuseumEn.yaml",
+      "values": {
+        "zh-Hant": "你連夜將那頁未來抄錄成冊。歷史的知識化作力量。",
+        "ja": "あなたは一晩かけて、その未来の一頁を書き写した。歴史の知識が力へと変わっていく。",
+        "ko": "당신은 밤을 새워 그 미래의 한 장을 베껴 적습니다. 역사에 대한 지식이 힘이 됩니다.",
+        "es": "Pasas la noche transcribiendo esa página del futuro. El conocimiento de la historia se convierte en poder.",
+        "fr": "Vous passez la nuit à transcrire cette page du futur. Le savoir de l'histoire devient puissance.",
+        "de": "Du verbringst die Nacht damit, diese Seite der Zukunft abzuschreiben. Das Wissen der Geschichte wird zu Kraft.",
+        "uk": "Ти цілу ніч переписуєш цю сторінку майбутнього. Знання історії перетворюється на силу.",
+        "ru": "Вы всю ночь переписываете эту страницу будущего. Знание истории превращается в силу.",
+        "hu": "Egész éjjel másolod ezt a jövőbeli lapot. A történelem tudása erővé válik.",
+        "pl": "Całą noc przepisujesz tę stronę przyszłości. Wiedza o historii zamienia się w siłę.",
+        "vi": "Bạn thức trắng đêm chép lại trang sử của tương lai. Tri thức lịch sử hóa thành sức mạnh."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advkeinemuseum",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advkeinemuseumEn.yaml",
+        "Plugins/DirResources/advkeinemuseumZhHans.yaml"
+      ],
+      "path": [
+        "line:advkeinemuseum.yarn-advkeinemuseum-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Seal the page] Some futures should stay unseen (gain the exhibit and 30 <sprite=\"Point\" name=\"Gold\">)",
+      "sourceResource": "Plugins/DirResources/advkeinemuseumEn.yaml",
+      "values": {
+        "zh-Hant": "【封存史頁】有些未來不該被看到（獲得展品，慧音贈予謝禮 30 點<sprite=\"Point\" name=\"Gold\">）",
+        "ja": "【史書を封じる】見ない方がいい未来もある（展示品と<sprite=\"Point\" name=\"Gold\">を30獲得）",
+        "ko": "[사료를 봉인한다] 보지 않는 편이 나은 미래도 있습니다 (전시품과 <sprite=\"Point\" name=\"Gold\"> 30 획득)",
+        "es": "[Sellar la página] Hay futuros que es mejor no ver (gana la exhibición y 30 <sprite=\"Point\" name=\"Gold\">)",
+        "fr": "[Sceller la page] Certains futurs doivent rester invisibles (gagnez la merveille et 30 <sprite=\"Point\" name=\"Gold\">)",
+        "de": "[Die Seite versiegeln] Manche Zukunft sollte ungesehen bleiben (erhalte das Ausstellungsstück und 30 <sprite=\"Point\" name=\"Gold\">)",
+        "uk": "[Запечатати сторінку] Деякого майбутнього краще не бачити (отримуєш Експонат і 30 <sprite=\"Point\" name=\"Gold\">)",
+        "ru": "[Запечатать страницу] Некоторое будущее лучше не видеть (получить экспонат и 30 <sprite=\"Point\" name=\"Gold\">)",
+        "hu": "[Az oldal lezárása] Van jövő, amit nem szabad látni (megkapod a Kiállítási Tárgyat és 30 <sprite=\"Point\" name=\"Gold\">)",
+        "pl": "[Zapieczętuj stronę] Niektóra przyszłość powinna pozostać niewidziana (zyskaj eksponat i 30 <sprite=\"Point\" name=\"Gold\">)",
+        "vi": "[Niêm phong trang sử] Có những tương lai không nên nhìn thấy (nhận Chứng Vật và 30 <sprite=\"Point\" name=\"Gold\">)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advkeinemuseum",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advkeinemuseumEn.yaml",
+        "Plugins/DirResources/advkeinemuseumZhHans.yaml"
+      ],
+      "path": [
+        "line:advkeinemuseum.yarn-advkeinemuseum-4"
+      ],
+      "sourceLocale": "en",
+      "source": "\"A cautious choice. This page stays with me.\" Keine nods with satisfaction and hands you a small pouch of thanks.",
+      "sourceResource": "Plugins/DirResources/advkeinemuseumEn.yaml",
+      "values": {
+        "zh-Hant": "「謹慎的選擇。這頁歷史由我保管。」慧音滿意地點頭，遞來一小袋謝禮。",
+        "ja": "「慎重な選択ね。この頁は私が預かっておくわ」慧音は満足そうにうなずき、ささやかなお礼の小袋を差し出した。",
+        "ko": "\"신중한 선택이군. 이 쪽은 내가 보관하지.\" 케이네는 흡족한 듯 고개를 끄덕이며 작은 사례 주머니를 건넵니다.",
+        "es": "\"Una elección prudente. Esta página se queda conmigo\". Keine asiente satisfecha y te entrega una pequeña bolsa en agradecimiento.",
+        "fr": "\"Un choix prudent. Cette page reste avec moi.\" Keine hoche la tête, satisfaite, et vous tend une petite bourse de remerciement.",
+        "de": "\"Eine vorsichtige Wahl. Diese Seite bleibt bei mir.\" Keine nickt zufrieden und reicht dir einen kleinen Beutel als Dank.",
+        "uk": "\"Обережний вибір. Ця сторінка залишиться в мене.\" Кейне задоволено киває і простягає тобі невеличкий мішечок на знак подяки.",
+        "ru": "\"Осторожный выбор. Эта страница останется у меня.\" Кэйнэ довольно кивает и протягивает вам небольшой мешочек в знак благодарности.",
+        "hu": "\"Óvatos döntés. Ez a lap nálam marad.\" Keine elégedetten bólint, és átnyújt egy kis zacskót hálája jeléül.",
+        "pl": "\"Ostrożny wybór. Ta strona zostanie u mnie.\" Keine kiwa głową z zadowoleniem i wręcza ci mały woreczek w podziękowaniu.",
+        "vi": "\"Lựa chọn thận trọng đấy. Trang này cứ để tôi giữ.\" Keine hài lòng gật đầu, rồi đưa cho bạn một túi nhỏ làm quà cảm ơn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmeilingdojo",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmeilingdojoEn.yaml",
+        "Plugins/DirResources/advmeilingdojoZhHans.yaml"
+      ],
+      "path": [
+        "line:advmeilingdojo.yarn-advmeilingdojo-0"
+      ],
+      "sourceLocale": "en",
+      "source": "In a bamboo clearing, Meiling is doing her morning drills. She folds her fists: \"Perfect timing! Spar with me - let's exchanged pointers on Chinese kung fu!\"",
+      "sourceResource": "Plugins/DirResources/advmeilingdojoEn.yaml",
+      "values": {
+        "zh-Hant": "竹林空地上，美鈴正在晨練。她收勢抱拳：「來得正好！陪我過兩招，切磋切磋中華功夫！」",
+        "ja": "竹林の空き地で、美鈴が朝の鍛錬をしている。彼女は構えを解き、拳を合わせた。「ちょうどいいところに！ 手合わせしましょう。中華拳法で腕比べよ！」",
+        "ko": "대나무 숲 공터에서 메이링이 아침 수련을 하고 있습니다. 그녀는 자세를 풀고 포권을 합니다. \"마침 잘 왔네요! 저랑 한 수 겨뤄 봐요. 중화 무술로 실력을 겨뤄 보자고요!\"",
+        "es": "En un claro del bosque de bambú, Meiling hace sus ejercicios matutinos. Recoge la postura y junta el puño con la palma: \"¡Llegas justo a tiempo! Practica conmigo: ¡intercambiemos técnicas de kung fu chino!\"",
+        "fr": "Dans une clairière de bambous, Meiling fait ses exercices du matin. Elle relâche sa garde et salue, poing dans la paume : \"Vous tombez à pic ! Venez vous battre un peu avec moi : échangeons quelques coups de kung-fu chinois !\"",
+        "de": "Auf einer Bambuslichtung absolviert Meiling ihr Morgentraining. Sie beendet ihre Übung und legt Faust und Handfläche aneinander: \"Genau zur rechten Zeit! Trainiere mit mir und lass uns unser chinesisches Kung-Fu messen!\"",
+        "uk": "На бамбуковій галявині Мейлінґ робить ранкове тренування. Вона розслабляє стійку й вітає тебе, притиснувши кулак до долоні: \"Саме вчасно! Позмагайся зі мною, обміняймося прийомами китайського кунґ-фу!\"",
+        "ru": "На бамбуковой поляне Мэйлин делает утреннюю зарядку. Она выходит из стойки и складывает кулак в ладонь: \"Как раз вовремя! Потренируйся со мной, давай обменяемся приёмами китайского кунг-фу!\"",
+        "hu": "Egy bambuszos tisztáson Meiling a reggeli gyakorlatait végzi. Kilép az állásból, és összezárja öklét a tenyerével: \"Pont jókor jöttél! Gyere, gyakorolj velem, cseréljünk kung-fu fogásokat!\"",
+        "pl": "Na bambusowej polanie Meiling odbywa poranny trening. Wychodzi z postawy i składa pięść w dłoni: \"Akurat w porę! Poćwicz ze mną, wymieńmy się chińskim kung-fu!\"",
+        "vi": "Trên bãi đất trống trong rừng tre, Meiling đang luyện võ buổi sáng. Cô thu thế, chắp quyền chào: \"Đến đúng lúc lắm! Đấu với tôi vài chiêu đi, cùng trao đổi công phu Trung Hoa nào!\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmeilingdojo",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmeilingdojoEn.yaml",
+        "Plugins/DirResources/advmeilingdojoZhHans.yaml"
+      ],
+      "path": [
+        "line:advmeilingdojo.yarn-advmeilingdojo-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Spar one round] Give it your all (gain the exhibit, training has a cost: Max HP -3)",
+      "sourceResource": "Plugins/DirResources/advmeilingdojoEn.yaml",
+      "values": {
+        "zh-Hant": "【切磋一回合】全力以赴（獲得展品，但訓練有代價：最大生命 -3）",
+        "ja": "【一勝負する】全力で挑む（展示品を獲得。ただし修行には代償がある：最大ライフ-3）",
+        "ko": "[한 판 겨룬다] 전력을 다합니다 (전시품을 얻지만, 수련에는 대가가 따릅니다: 최대 체력 -3)",
+        "es": "[Un asalto] Da todo lo que tienes (gana la exhibición, pero el entrenamiento tiene un precio: vida máxima -3)",
+        "fr": "[Un round d'entraînement] Donnez tout ce que vous avez (gagnez la merveille, mais l'entraînement a un prix : points de vie maximum -3)",
+        "de": "[Eine Runde sparren] Gib alles (erhalte das Ausstellungsstück, doch das Training hat seinen Preis: maximales Leben -3)",
+        "uk": "[Один раунд] Викластися на повну (отримуєш Експонат, але тренування має ціну: максимальне здоров'я -3)",
+        "ru": "[Провести спарринг] Выложиться по полной (получить экспонат, но у тренировки есть цена: максимальное здоровье -3)",
+        "hu": "[Egy menet] Mindent beleadsz (megkapod a Kiállítási Tárgyat, de az edzésnek ára van: maximális életerő -3)",
+        "pl": "[Jedna runda sparingu] Daj z siebie wszystko (zyskaj eksponat, ale trening ma swoją cenę: maksymalne życie -3)",
+        "vi": "[Đấu một hiệp] Dốc toàn lực (nhận Chứng Vật, nhưng luyện tập phải trả giá: HP tối đa -3)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmeilingdojo",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmeilingdojoEn.yaml",
+        "Plugins/DirResources/advmeilingdojoZhHans.yaml"
+      ],
+      "path": [
+        "line:advmeilingdojo.yarn-advmeilingdojo-2"
+      ],
+      "sourceLocale": "en",
+      "source": "Blow after blow - a clean spinning kick catches your ribs. Meiling helps you up and ties a colorful sash around your waist: \"Not bad. You've earned the right to wear this.\"",
+      "sourceResource": "Plugins/DirResources/advmeilingdojoEn.yaml",
+      "values": {
+        "zh-Hant": "拳來腳往，你被一記漂亮的迴旋踢掃中肋下。美鈴把你扶起來，繫了條綵帶在你腰上：「不錯，有資格繫上它了。」",
+        "ja": "拳と脚が交差するなか、見事な回し蹴りが脇腹を捉えた。美鈴はあなたを助け起こし、色鮮やかな帯をあなたの腰に結んだ。「悪くないわ。これを締める資格はあるわよ」",
+        "ko": "주먹과 발이 오가는 사이, 멋진 돌려차기가 옆구리에 꽂힙니다. 메이링은 당신을 일으켜 세우고 알록달록한 띠를 허리에 둘러 줍니다. \"나쁘지 않네요. 이걸 맬 자격이 있어요.\"",
+        "es": "Entre golpe y golpe, una patada giratoria limpia te alcanza las costillas. Meiling te ayuda a levantarte y te ata a la cintura una faja de colores: \"Nada mal. Te has ganado el derecho a llevarla\".",
+        "fr": "Les coups s'enchaînent, puis un beau coup de pied tournant vous cueille aux côtes. Meiling vous aide à vous relever et noue une ceinture colorée autour de votre taille : \"Pas mal. Vous avez gagné le droit de la porter.\"",
+        "de": "Schlag um Schlag trifft dich ein sauberer Drehkick in die Rippen. Meiling hilft dir auf und bindet dir eine bunte Schärpe um die Taille: \"Gar nicht schlecht. Du hast dir das Recht verdient, sie zu tragen.\"",
+        "uk": "Удар за ударом, і чіткий круговий удар ногою влучає тобі під ребра. Мейлінґ допомагає тобі підвестися й пов'язує на твоїй талії барвистий пояс: \"Непогано. Ти заслужив право носити його.\"",
+        "ru": "Удар за ударом, и чистый круговой удар ногой попадает вам под рёбра. Мэйлин помогает вам подняться и повязывает вам на талию разноцветный пояс: \"Неплохо. Вы заслужили право носить его.\"",
+        "hu": "Ütés ütés után egy tiszta forgórúgás találja el a bordáidat. Meiling felsegít, és egy színes övet köt a derekadra: \"Nem rossz. Kiérdemelted a jogot, hogy viseld.\"",
+        "pl": "Cios za ciosem, aż czyste kopnięcie z obrotu trafia cię w żebra. Meiling pomaga ci wstać i wiąże ci w pasie kolorową szarfę: \"Nieźle. Zasłużyłeś, żeby ją nosić.\"",
+        "vi": "Đòn qua đòn lại, một cú đá xoay gọn gàng trúng sườn bạn. Meiling đỡ bạn dậy và thắt một dải đai nhiều màu quanh eo bạn: \"Không tệ. Bạn xứng đáng được đeo nó.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmeilingdojo",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmeilingdojoEn.yaml",
+        "Plugins/DirResources/advmeilingdojoZhHans.yaml"
+      ],
+      "path": [
+        "line:advmeilingdojo.yarn-advmeilingdojo-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Observe] Take notes on the forms (gain the exhibit, and Meiling treats you to tea: heal 5 HP)",
+      "sourceResource": "Plugins/DirResources/advmeilingdojoEn.yaml",
+      "values": {
+        "zh-Hant": "【在旁觀摩】記下招式要點（獲得展品，美鈴請你喝茶：回覆 5 生命）",
+        "ja": "【見学する】型の要点を書き留める（展示品を獲得。美鈴がお茶をごちそうしてくれる：ライフを5回復）",
+        "ko": "[곁에서 구경한다] 자세의 요점을 기록합니다 (전시품을 얻고, 메이링이 차를 대접해 줍니다: 체력 5 회복)",
+        "es": "[Observar] Toma notas sobre las formas (gana la exhibición, y Meiling te invita a té: cura 5 de vida)",
+        "fr": "[Observer] Prenez des notes sur les postures (gagnez la merveille, et Meiling vous offre le thé : regagnez 5 points de vie)",
+        "de": "[Zuschauen] Mach dir Notizen zu den Formen (erhalte das Ausstellungsstück, und Meiling lädt dich zum Tee ein: heile 5 Leben)",
+        "uk": "[Спостерігати] Занотувати основи прийомів (отримуєш Експонат, а Мейлінґ пригощає тебе чаєм: відновлюєш 5 здоров'я)",
+        "ru": "[Понаблюдать] Записать основные моменты стоек (получить экспонат, а Мэйлин угощает вас чаем: восстановить 5 здоровья)",
+        "hu": "[Megfigyelés] Jegyezd fel a formák lényegét (megkapod a Kiállítási Tárgyat, és Meiling teával kínál: 5 életerő gyógyul)",
+        "pl": "[Obserwuj] Zanotuj najważniejsze elementy form (zyskaj eksponat, a Meiling częstuje cię herbatą: ulecz 5 punktów życia)",
+        "vi": "[Quan sát] Ghi chép các điểm mấu chốt của chiêu thức (nhận Chứng Vật, và Meiling mời bạn trà: hồi 5 HP)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmeilingdojo",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmeilingdojoEn.yaml",
+        "Plugins/DirResources/advmeilingdojoZhHans.yaml"
+      ],
+      "path": [
+        "line:advmeilingdojo.yarn-advmeilingdojo-4"
+      ],
+      "sourceLocale": "en",
+      "source": "You study every technique closely. Meiling happily hands you hot tea, along with a training sash.",
+      "sourceResource": "Plugins/DirResources/advmeilingdojoEn.yaml",
+      "values": {
+        "zh-Hant": "你認真記下每一式發力技巧，美鈴欣慰地遞來一杯熱茶，還附贈了一條練功綵帶。",
+        "ja": "あなたは一つ一つの技を注意深く観察した。美鈴は嬉しそうに熱いお茶を差し出し、稽古用の帯まで添えてくれた。",
+        "ko": "당신은 하나하나의 기술을 꼼꼼히 살핍니다. 메이링은 흐뭇하게 뜨거운 차를 건네고, 수련용 띠까지 덤으로 얹어 줍니다.",
+        "es": "Estudias cada técnica de cerca. Meiling, encantada, te ofrece té caliente y además te regala una faja de entrenamiento.",
+        "fr": "Vous étudiez chaque technique de près. Ravie, Meiling vous tend un thé chaud et y ajoute une ceinture d'entraînement.",
+        "de": "Du betrachtest jede Technik genau. Meiling reicht dir erfreut heißen Tee und legt noch eine Trainingsschärpe dazu.",
+        "uk": "Ти уважно вивчаєш кожен прийом. Мейлінґ із радістю подає тобі гарячий чай і додає ще й тренувальний пояс.",
+        "ru": "Вы внимательно изучаете каждый приём. Мэйлин с радостью протягивает вам горячий чай и в придачу тренировочный пояс.",
+        "hu": "Figyelmesen tanulmányozol minden technikát. Meiling boldogan nyújt át egy forró teát, és mellé egy edzőövet is ad.",
+        "pl": "Uważnie studiujesz każdą technikę. Meiling z radością podaje ci gorącą herbatę, a do tego treningową szarfę.",
+        "vi": "Bạn chăm chú quan sát từng chiêu thức. Meiling vui vẻ đưa cho bạn tách trà nóng, kèm theo cả một dải đai luyện tập."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmirrorflower",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmirrorflowerEn.yaml",
+        "Plugins/DirResources/advmirrorflowerZhHans.yaml"
+      ],
+      "path": [
+        "line:advmirrorflower.yarn-advmirrorflower-0"
+      ],
+      "sourceLocale": "en",
+      "source": "The still lake is clear as a mirror. Suddenly, the \"you\" in the reflection looks up and waves.",
+      "sourceResource": "Plugins/DirResources/advmirrorflowerEn.yaml",
+      "values": {
+        "zh-Hant": "靜止的湖面澄澈如鏡。倒影裡的「你」忽然抬起頭，朝你招了招手。",
+        "ja": "静まり返った湖面は鏡のように澄んでいる。突然、水に映ったあなたが顔を上げ、手を振った。",
+        "ko": "잔잔한 호수는 거울처럼 맑습니다. 그때 물에 비친 \"당신\"이 갑자기 고개를 들고 손을 흔듭니다.",
+        "es": "El lago en calma está claro como un espejo. De pronto, el \"tú\" del reflejo levanta la cabeza y te saluda con la mano.",
+        "fr": "Le lac immobile est limpide comme un miroir. Soudain, le \"vous\" du reflet lève la tête et vous fait signe.",
+        "de": "Der stille See ist klar wie ein Spiegel. Plötzlich blickt das \"Du\" im Spiegelbild auf und winkt dir zu.",
+        "uk": "Нерухоме озеро чисте, як дзеркало. Раптом \"ти\" у відображенні підводить голову й махає тобі рукою.",
+        "ru": "Неподвижное озеро чисто, как зеркало. Вдруг \"вы\" в отражении поднимает голову и машет вам рукой.",
+        "hu": "A mozdulatlan tó tiszta, mint a tükör. Egyszer csak a tükörképedben látható \"te\" felemeli a fejét, és integet neked.",
+        "pl": "Spokojne jezioro jest czyste jak zwierciadło. Nagle \"ty\" w odbiciu podnosi głowę i macha do ciebie ręką.",
+        "vi": "Mặt hồ tĩnh lặng trong như gương. Bỗng nhiên \"bạn\" trong hình phản chiếu ngẩng đầu lên, vẫy tay với bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmirrorflower",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmirrorflowerEn.yaml",
+        "Plugins/DirResources/advmirrorflowerZhHans.yaml"
+      ],
+      "path": [
+        "line:advmirrorflower.yarn-advmirrorflower-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Touch the reflection] Trade places with the mirror-self (gain \"Mirror-Flower Hairpin\", the price of crossing: 8 damage)",
+      "sourceResource": "Plugins/DirResources/advmirrorflowerEn.yaml",
+      "values": {
+        "zh-Hant": "【觸碰倒影】與鏡中人互換位置（獲得展品「鏡花簪」，穿越鏡面的代價：生命 -8）",
+        "ja": "【倒影に触れる】鏡の中の自分と入れ替わる（展示品「鏡花の簪」を獲得。鏡を渡る代償：8ダメージ）",
+        "ko": "[물에 비친 모습을 만진다] 거울 속의 나와 자리를 바꿉니다 (\"경화 비녀\"를 얻고, 거울을 건너는 대가로 피해 8)",
+        "es": "[Tocar el reflejo] Intercambia tu lugar con el yo del espejo (gana \"Horquilla de la flor del espejo\"; el precio de cruzar: 8 de daño)",
+        "fr": "[Toucher le reflet] Échangez votre place avec celui du miroir (gagnez \"Épingle de la fleur du miroir\" ; le prix de la traversée : 8 dégâts)",
+        "de": "[Das Spiegelbild berühren] Tausche den Platz mit deinem Spiegel-Ich (erhalte \"Spiegelblumen-Haarnadel\"; der Preis fürs Überqueren: 8 Schaden)",
+        "uk": "[Торкнутися відображення] Помінятися місцями з тим, хто в дзеркалі (отримуєш \"Шпильку дзеркальної квітки\"; ціна за перехід крізь дзеркало: 8 шкоди)",
+        "ru": "[Коснуться отражения] Поменяться местами с зеркальным собой (получить \"Шпильку зеркального цветка\"; цена за переход сквозь зеркало: 8 урона)",
+        "hu": "[Megérinteni a tükörképet] Cserélj helyet a tükörbeli éneddel (megkapod a \"Tükörvirág hajtű\" tárgyat; a tükör átlépésének ára: 8 sebzés)",
+        "pl": "[Dotknij odbicia] Zamień się miejscami z lustrzanym sobą (zyskaj \"Szpilkę kwiatu w zwierciadle\"; cena za przekroczenie lustra: 8 obrażeń)",
+        "vi": "[Chạm vào bóng phản chiếu] Đổi chỗ với bản thể trong gương (nhận \"Trâm Kính Hoa\"; cái giá của việc xuyên qua gương: 8 sát thương)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmirrorflower",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmirrorflowerEn.yaml",
+        "Plugins/DirResources/advmirrorflowerZhHans.yaml"
+      ],
+      "path": [
+        "line:advmirrorflower.yarn-advmirrorflower-2"
+      ],
+      "sourceLocale": "en",
+      "source": "The instant your fingertip touches the water, the mirror-you tosses a hairpin out of the surface, then sinks away. Holding it, you can't quite tell which side you're from.",
+      "sourceResource": "Plugins/DirResources/advmirrorflowerEn.yaml",
+      "values": {
+        "zh-Hant": "指尖觸水的剎那，倒影中的「你」將一枚髮簪擲出水面，隨後沉入湖底。你握著簪子，恍惚間分不清自己來自哪一側。",
+        "ja": "指先が水に触れた瞬間、水面の中のあなたが簪を水面へ放り投げ、そのまま湖の底へ沈んでいった。簪を握りしめたあなたは、自分がどちら側から来たのか、すっかり分からなくなってしまった。",
+        "ko": "손끝이 물에 닿는 순간, 거울 속의 \"당신\"이 비녀 하나를 수면 밖으로 던지고는 호수 밑으로 가라앉습니다. 비녀를 쥔 당신은 어느 쪽에서 왔는지 아득해집니다.",
+        "es": "En cuanto tu dedo toca el agua, el \"tú\" del espejo lanza una horquilla fuera de la superficie y se hunde. Con ella en la mano, ya no sabes de qué lado vienes.",
+        "fr": "À l'instant où votre doigt touche l'eau, le \"vous\" du miroir jette une épingle hors de la surface, puis s'enfonce. L'épingle en main, vous ne savez plus très bien de quel côté vous venez.",
+        "de": "In dem Moment, in dem deine Fingerspitze das Wasser berührt, wirft dein Spiegel-Ich eine Haarnadel aus der Oberfläche und versinkt. Mit der Nadel in der Hand weißt du nicht mehr genau, von welcher Seite du kommst.",
+        "uk": "Щойно кінчик пальця торкається води, \"ти\" з відображення викидає шпильку з поверхні й занурюється на дно. Тримаючи шпильку, ти вже не певен, з якого боку ти прийшов.",
+        "ru": "В миг, когда кончик пальца касается воды, \"вы\" из отражения выбрасывает шпильку на поверхность и погружается на дно. Сжимая шпильку, вы уже не можете понять, с какой вы стороны.",
+        "hu": "Abban a pillanatban, ahogy az ujjhegyed a vízhez ér, a tükörbeli éned egy hajtűt dob ki a felszínre, majd elmerül. A hajtűvel a kezedben már nem tudod pontosan, melyik oldalról jöttél.",
+        "pl": "W chwili gdy czubek palca dotyka wody, \"ty\" z odbicia wyrzuca szpilkę ponad powierzchnię i zanurza się na dno. Ze szpilką w dłoni nie potrafisz już powiedzieć, po której stronie jesteś.",
+        "vi": "Khoảnh khắc đầu ngón tay chạm mặt nước, \"bạn\" trong gương ném một chiếc trâm lên khỏi mặt hồ rồi chìm xuống. Cầm chiếc trâm trong tay, bạn chẳng còn phân biệt nổi mình đến từ phía nào."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmirrorflower",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmirrorflowerEn.yaml",
+        "Plugins/DirResources/advmirrorflowerZhHans.yaml"
+      ],
+      "path": [
+        "line:advmirrorflower.yarn-advmirrorflower-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Strike a pose] Just a mirror check (gain \"Mirror-Flower Hairpin\"; a kappa pops up for a \"photo fee\": lose 20 <sprite=\"Point\" name=\"Gold\">)",
+      "sourceResource": "Plugins/DirResources/advmirrorflowerEn.yaml",
+      "values": {
+        "zh-Hant": "【只照照鏡子】擺個姿勢（獲得展品「鏡花簪」，河童突然冒出收「拍照費」：失去 20 點<sprite=\"Point\" name=\"Gold\">）",
+        "ja": "【ポーズを決める】鏡で身なりを確認するだけ（展示品「鏡花の簪」を獲得。河童が突然現れて「撮影料」を請求する：<sprite=\"Point\" name=\"Gold\">を20失う）",
+        "ko": "[포즈를 취한다] 거울을 보며 매무새만 확인합니다 (\"경화 비녀\"를 얻고, 갓파가 불쑥 나타나 \"촬영비\"를 받아 갑니다: <sprite=\"Point\" name=\"Gold\"> 20 상실)",
+        "es": "[Posar] Solo un vistazo al espejo (gana \"Horquilla de la flor del espejo\"; aparece un kappa que cobra una \"tarifa de foto\": pierde 20 <sprite=\"Point\" name=\"Gold\">)",
+        "fr": "[Prendre la pose] Juste un coup d'œil au miroir (gagnez \"Épingle de la fleur du miroir\" ; un kappa surgit pour réclamer des \"frais de photo\" : perdez 20 <sprite=\"Point\" name=\"Gold\">)",
+        "de": "[Eine Pose einnehmen] Nur ein Blick in den Spiegel (erhalte \"Spiegelblumen-Haarnadel\"; ein Kappa taucht auf und verlangt eine \"Fotogebühr\": verliere 20 <sprite=\"Point\" name=\"Gold\">)",
+        "uk": "[Позувати] Просто глянути в дзеркало (отримуєш \"Шпильку дзеркальної квітки\"; з'являється каппа й вимагає \"плату за фото\": втрачаєш 20 <sprite=\"Point\" name=\"Gold\">)",
+        "ru": "[Принять позу] Просто взглянуть в зеркало (получить \"Шпильку зеркального цветка\"; внезапно появляется каппа и требует \"плату за фото\": потерять 20 <sprite=\"Point\" name=\"Gold\">)",
+        "hu": "[Pózolás] Csak egy pillantás a tükörbe (megkapod a \"Tükörvirág hajtű\" tárgyat; egy kappa bukkan fel \"fotódíjat\" követelve: elveszítesz 20 <sprite=\"Point\" name=\"Gold\">)",
+        "pl": "[Przyjmij pozę] Tylko spojrzenie w lustro (zyskaj \"Szpilkę kwiatu w zwierciadle\"; pojawia się kappa i żąda \"opłaty za zdjęcie\": strać 20 <sprite=\"Point\" name=\"Gold\">)",
+        "vi": "[Tạo dáng] Chỉ soi gương một chút (nhận \"Trâm Kính Hoa\"; một con hà đồng bỗng nhảy ra đòi \"phí chụp ảnh\": mất 20 <sprite=\"Point\" name=\"Gold\">)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmirrorflower",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmirrorflowerEn.yaml",
+        "Plugins/DirResources/advmirrorflowerZhHans.yaml"
+      ],
+      "path": [
+        "line:advmirrorflower.yarn-advmirrorflower-4"
+      ],
+      "sourceLocale": "en",
+      "source": "The lake splashes - a kappa surfaces with a camera: \"Click! Photos ready - that's 20 <sprite=\"Point\" name=\"Gold\">, no bargaining!\"",
+      "sourceResource": "Plugins/DirResources/advmirrorflowerEn.yaml",
+      "values": {
+        "zh-Hant": "湖面突然濺起水花，一隻河童舉著相機浮出水面：「喀嚓！照片洗好了——收費 20 點<sprite=\"Point\" name=\"Gold\">，謝絕還價！」",
+        "ja": "湖面に水しぶきが上がり、河童がカメラを構えて浮かび上がった。「カシャッ！ 写真ができたよ。20<sprite=\"Point\" name=\"Gold\">、値切りは受け付けないからね！」",
+        "ko": "호수에서 물방울이 튀더니 갓파가 카메라를 들고 수면 위로 떠오릅니다. \"찰칵! 사진 다 나왔어. 20 <sprite=\"Point\" name=\"Gold\">야, 깎아 주는 건 사절!\"",
+        "es": "El lago salpica y un kappa emerge con una cámara: \"¡Clic! Las fotos están listas: son 20 <sprite=\"Point\" name=\"Gold\">, ¡y nada de regatear!\"",
+        "fr": "Le lac éclabousse : un kappa émerge avec un appareil photo. \"Clic ! Vos photos sont prêtes, ça fera 20 <sprite=\"Point\" name=\"Gold\">, et pas de marchandage !\"",
+        "de": "Der See spritzt auf: Ein Kappa taucht mit einer Kamera auf. \"Klick! Die Fotos sind fertig, das macht 20 <sprite=\"Point\" name=\"Gold\">, und Feilschen gibt's nicht!\"",
+        "uk": "Озеро сплескує бризками, і каппа випливає з фотоапаратом: \"Клац! Фото готові: це 20 <sprite=\"Point\" name=\"Gold\">, торгуватися не дозволяється!\"",
+        "ru": "Озеро вдруг расплёскивается, и из воды всплывает каппа с фотоаппаратом: \"Щёлк! Фото готовы, с вас 20 <sprite=\"Point\" name=\"Gold\">, и никаких торгов!\"",
+        "hu": "A tó vize felcsapódik, és egy kappa bukkan fel egy fényképezőgéppel: \"Klik! Kész a fotó, az 20 <sprite=\"Point\" name=\"Gold\">, alkudozás nincs!\"",
+        "pl": "Jezioro chlapie i wynurza się kappa z aparatem: \"Pstryk! Zdjęcia gotowe, to będzie 20 <sprite=\"Point\" name=\"Gold\">, bez targowania się!\"",
+        "vi": "Mặt hồ bắn tung nước, một con hà đồng nổi lên cầm máy ảnh: \"Tách! Ảnh rửa xong rồi, 20 <sprite=\"Point\" name=\"Gold\">, không mặc cả nhé!\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmoonlantern",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmoonlanternEn.yaml",
+        "Plugins/DirResources/advmoonlanternZhHans.yaml"
+      ],
+      "path": [
+        "line:advmoonlantern.yarn-advmoonlantern-0"
+      ],
+      "sourceLocale": "en",
+      "source": "At a night-market stall under the harvest moon, a rabbit-eared girl is selling jade-rabbit lanterns. She seems to have kept watch all night.",
+      "sourceResource": "Plugins/DirResources/advmoonlanternEn.yaml",
+      "values": {
+        "zh-Hant": "中秋夜的路邊攤上，一位兔耳女孩在賣玉兔燈籠。她看起來已經守了一整晚。",
+        "ja": "中秋の夜の屋台で、兎耳の少女が玉兎の灯籠を売っている。一晩中、店番をしていたようだ。",
+        "ko": "추석 보름달이 뜬 밤, 노점에서 토끼 귀 소녀가 옥토끼 등롱을 팔고 있습니다. 밤새 자리를 지킨 듯합니다.",
+        "es": "En un puesto del mercado nocturno bajo la luna de la cosecha, una chica con orejas de conejo vende linternas de conejo de jade. Parece que ha montado guardia toda la noche.",
+        "fr": "Sur l'étal d'un marché nocturne, sous la lune des moissons, une fille aux oreilles de lapin vend des lanternes en forme de lapin de jade. Elle semble avoir veillé toute la nuit.",
+        "de": "An einem Stand des Nachtmarkts unter dem Erntemond verkauft ein Mädchen mit Hasenohren Jadehasen-Laternen. Sie scheint die ganze Nacht Wache gehalten zu haben.",
+        "uk": "На нічному ринку під місяцем свята врожаю дівчина з кролячими вухами торгує ліхтарями у вигляді нефритових кроликів. Схоже, вона вартувала всю ніч.",
+        "ru": "В ночной лавке под луной праздника урожая девочка с кроличьими ушами продаёт фонари в виде нефритовых кроликов. Похоже, она караулила всю ночь.",
+        "hu": "Az aratási hold alatt, egy éjszakai piac standján egy nyúlfülű lány jáde nyuszis lámpásokat árul. Úgy tűnik, egész éjjel őrködött.",
+        "pl": "Na stoisku nocnego targu pod księżycem święta żniw dziewczyna z króliczymi uszami sprzedaje lampiony w kształcie nefrytowych królików. Wygląda na to, że czuwała całą noc.",
+        "vi": "Ở một quầy hàng chợ đêm dưới trăng trung thu, một cô gái tai thỏ đang bán đèn lồng thỏ ngọc. Trông cô đã canh quầy suốt cả đêm."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmoonlantern",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmoonlanternEn.yaml",
+        "Plugins/DirResources/advmoonlanternZhHans.yaml"
+      ],
+      "path": [
+        "line:advmoonlantern.yarn-advmoonlantern-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Buy a lantern] Pay 30 <sprite=\"Point\" name=\"Gold\"> (gain the exhibit \"Moon-Viewing Lantern\")",
+      "sourceResource": "Plugins/DirResources/advmoonlanternEn.yaml",
+      "values": {
+        "zh-Hant": "【買下燈籠】支付 30 點<sprite=\"Point\" name=\"Gold\">（獲得展品「月見燈籠」）",
+        "ja": "【灯籠を買う】<sprite=\"Point\" name=\"Gold\">を30支払う（展示品「月見灯籠」を獲得）",
+        "ko": "[등롱을 산다] <sprite=\"Point\" name=\"Gold\"> 30 지불 (\"달맞이 등롱\" 획득)",
+        "es": "[Comprar una linterna] Paga 30 <sprite=\"Point\" name=\"Gold\"> (gana la exhibición \"Linterna para contemplar la luna\")",
+        "fr": "[Acheter une lanterne] Payez 30 <sprite=\"Point\" name=\"Gold\"> (gagnez la merveille \"Lanterne de contemplation lunaire\")",
+        "de": "[Eine Laterne kaufen] Zahle 30 <sprite=\"Point\" name=\"Gold\"> (erhalte das Ausstellungsstück \"Mondschau-Laterne\")",
+        "uk": "[Купити ліхтар] Сплати 30 <sprite=\"Point\" name=\"Gold\"> (отримуєш Експонат \"Ліхтар для споглядання місяця\")",
+        "ru": "[Купить фонарь] Заплатить 30 <sprite=\"Point\" name=\"Gold\"> (получить экспонат \"Фонарь для любования луной\")",
+        "hu": "[Lámpás vásárlása] Fizetsz 30 <sprite=\"Point\" name=\"Gold\"> (megkapod a \"Holdnéző lámpás\" Kiállítási Tárgyat)",
+        "pl": "[Kup lampion] Zapłać 30 <sprite=\"Point\" name=\"Gold\"> (zyskaj eksponat \"Latarnia do podziwiania księżyca\")",
+        "vi": "[Mua đèn lồng] Trả 30 <sprite=\"Point\" name=\"Gold\"> (nhận Chứng Vật \"Đèn Lồng Ngắm Trăng\")"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmoonlantern",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmoonlanternEn.yaml",
+        "Plugins/DirResources/advmoonlanternZhHans.yaml"
+      ],
+      "path": [
+        "line:advmoonlantern.yarn-advmoonlantern-2"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Thank you kindly - the first sale of the night, and the last.\" She hands you the lantern; soft moonlight glows through its face.",
+      "sourceResource": "Plugins/DirResources/advmoonlanternEn.yaml",
+      "values": {
+        "zh-Hant": "「謝謝惠顧——今晚的第一單，也是最後一單。」她把燈籠遞給你，月色的柔光透過燈面。",
+        "ja": "「毎度あり。今夜の最初のお客さんで、最後のお客さんよ」彼女は灯籠を差し出す。灯籠の面を透かして、柔らかな月明かりが灯っていた。",
+        "ko": "\"감사합니다. 오늘 밤 첫 손님이자 마지막 손님이네요.\" 그녀는 등롱을 건넵니다. 등롱 면을 투과한 부드러운 달빛이 은은하게 번집니다.",
+        "es": "\"Muchas gracias: la primera venta de la noche, y la última\". Te entrega la linterna; una suave luz de luna brilla a través de su cara.",
+        "fr": "\"Merci beaucoup, la première vente de la nuit, et la dernière.\" Elle vous tend la lanterne ; une douce lumière de lune filtre à travers sa face.",
+        "de": "\"Vielen Dank, der erste Verkauf der Nacht und zugleich der letzte.\" Sie reicht dir die Laterne; ein sanftes Mondlicht scheint durch ihre Seite.",
+        "uk": "\"Дякую, що завітав: перший продаж цієї ночі й водночас останній.\" Вона простягає тобі ліхтар; м'яке місячне світло просвічує крізь його бік.",
+        "ru": "\"Спасибо за покупку: первая продажа этой ночи и она же последняя.\" Она протягивает вам фонарь; мягкий лунный свет сочится сквозь его стенки.",
+        "hu": "\"Köszönöm szépen, az éjszaka első eladása, és egyben az utolsó is.\" Átnyújtja a lámpást; lágy holdfény ragyog át az oldalán.",
+        "pl": "\"Dziękuję serdecznie, pierwsza sprzedaż tej nocy i zarazem ostatnia.\" Podaje ci lampion; przez jego ściankę przebija miękkie światło księżyca.",
+        "vi": "\"Cảm ơn quý khách nhiều, đơn đầu tiên của đêm nay, cũng là đơn cuối cùng.\" Cô đưa đèn lồng cho bạn; ánh trăng dịu nhẹ tỏa qua mặt đèn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmoonlantern",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmoonlanternEn.yaml",
+        "Plugins/DirResources/advmoonlanternZhHans.yaml"
+      ],
+      "path": [
+        "line:advmoonlantern.yarn-advmoonlantern-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Help pack up] Lend a hand (gain \"Moon-Viewing Lantern\", dropped crate on your foot: 3 damage)",
+      "sourceResource": "Plugins/DirResources/advmoonlanternEn.yaml",
+      "values": {
+        "zh-Hant": "【幫她收攤】搭把手（獲得展品「月見燈籠」，搬貨箱砸到了腳：生命 -3）",
+        "ja": "【片付けを手伝う】手を貸す（展示品「月見灯籠」を獲得。荷箱が足に落ちた：3ダメージ）",
+        "ko": "[노점 정리를 돕는다] 일손을 보탭니다 (\"달맞이 등롱\"을 얻고, 짐 상자에 발을 찧어 피해 3)",
+        "es": "[Ayudar a recoger] Echa una mano (gana \"Linterna para contemplar la luna\"; una caja te cae en el pie: 3 de daño)",
+        "fr": "[Aider à ranger] Donnez un coup de main (gagnez \"Lanterne de contemplation lunaire\" ; une caisse vous tombe sur le pied : 3 dégâts)",
+        "de": "[Beim Abbau helfen] Hilf mit (erhalte \"Mondschau-Laterne\"; eine Kiste fällt dir auf den Fuß: 3 Schaden)",
+        "uk": "[Допомогти зібратися] Допомогти (отримуєш \"Ліхтар для споглядання місяця\"; скриня падає тобі на ногу: 3 шкоди)",
+        "ru": "[Помочь собраться] Протянуть руку помощи (получить \"Фонарь для любования луной\"; ящик падает вам на ногу: 3 урона)",
+        "hu": "[Segítés a pakolásban] Segíts neki (megkapod a \"Holdnéző lámpás\" tárgyat; egy láda a lábadra esik: 3 sebzés)",
+        "pl": "[Pomóż się spakować] Pomóż jej (zyskaj \"Latarnię do podziwiania księżyca\"; skrzynia spada ci na stopę: 3 obrażenia)",
+        "vi": "[Giúp dọn quầy] Phụ một tay (nhận \"Đèn Lồng Ngắm Trăng\"; thùng hàng rơi trúng chân: 3 sát thương)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advmoonlantern",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advmoonlanternEn.yaml",
+        "Plugins/DirResources/advmoonlanternZhHans.yaml"
+      ],
+      "path": [
+        "line:advmoonlantern.yarn-advmoonlantern-4"
+      ],
+      "sourceLocale": "en",
+      "source": "While packing up, a crate lands on your foot. Sorry for the trouble, the girl presses her brightest lantern into your arms.",
+      "sourceResource": "Plugins/DirResources/advmoonlanternEn.yaml",
+      "values": {
+        "zh-Hant": "收攤時你不小心被貨箱砸中腳背。兔耳女孩過意不去，把最亮的那盞燈籠塞進你懷裡。",
+        "ja": "片付けの最中、荷箱が足の上に落ちてしまった。申し訳なさそうな兎耳の少女は、いちばん明るい灯籠をあなたの腕に押しつけた。",
+        "ko": "정리하다가 짐 상자가 발등 위로 떨어집니다. 미안해진 토끼 귀 소녀는 가장 밝은 등롱을 당신의 품에 안겨 줍니다.",
+        "es": "Mientras recogéis, una caja te cae en el pie. Avergonzada por las molestias, la chica te planta en los brazos su linterna más brillante.",
+        "fr": "Pendant que vous rangez, une caisse vous tombe sur le pied. Confuse de vous avoir causé des ennuis, la fille vous met dans les bras sa lanterne la plus lumineuse.",
+        "de": "Beim Abbauen fällt dir eine Kiste auf den Fuß. Entschuldigend drückt dir das Mädchen ihre hellste Laterne in die Arme.",
+        "uk": "Під час збору скриня падає тобі на ногу. Вибачаючись за клопіт, дівчина притискає до твоїх рук свій найяскравіший ліхтар.",
+        "ru": "Во время сборов ящик падает вам на ногу. Извиняясь за хлопоты, девочка суёт вам в руки самый яркий фонарь.",
+        "hu": "Pakolás közben egy láda a lábadra esik. A lány, bocsánatot kérve a kellemetlenségért, a karodba nyomja a legfényesebb lámpását.",
+        "pl": "Podczas pakowania skrzynia spada ci na stopę. Przepraszając za kłopot, dziewczyna wciska ci w ramiona swój najjaśniejszy lampion.",
+        "vi": "Trong lúc dọn dẹp, một thùng hàng rơi trúng chân bạn. Áy náy vì làm phiền bạn, cô gái nhét chiếc đèn lồng sáng nhất vào lòng bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advreimuteacher",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advreimuteacherEn.yaml",
+        "Plugins/DirResources/advreimuteacherZhHans.yaml"
+      ],
+      "path": [
+        "line:advreimuteacher.yarn-advreimuteacher-0"
+      ],
+      "sourceLocale": "en",
+      "source": "Keine blocks your way at the schoolhouse gate: \"Perfect timing. The history quiz needs an invigilator, and you're not slipping away this time.\"",
+      "sourceResource": "Plugins/DirResources/advreimuteacherEn.yaml",
+      "values": {
+        "zh-Hant": "慧音站在寺子屋門口攔住了你：「正好，寺子屋的歷史測驗缺一位監考，你就別想溜了。」",
+        "ja": "慧音が寺子屋の門であなたの前に立ちはだかる。「ちょうどいいところに。歴史のテストの試験監督が足りなくてね。今度は逃がさないわよ」",
+        "ko": "케이네가 서당 문 앞에서 당신의 앞길을 막아섭니다. \"마침 잘 왔다. 역사 시험에 감독관이 부족하거든. 이번에는 못 빠져나간다.\"",
+        "es": "Keine te corta el paso en la puerta de la escuela: \"Justo a tiempo. El examen de historia necesita un vigilante, y esta vez no te escapas\".",
+        "fr": "Keine vous barre le chemin à la porte de l'école : \"Vous tombez bien. L'examen d'histoire a besoin d'un surveillant, et cette fois vous ne vous échapperez pas.\"",
+        "de": "Keine versperrt dir am Schultor den Weg: \"Genau im richtigen Moment. Für den Geschichtstest fehlt noch eine Aufsichtsperson, und diesmal entkommst du mir nicht.\"",
+        "uk": "Кейне перегороджує тобі шлях біля шкільної брами: \"Саме вчасно. На історичному тесті бракує наглядача, і цього разу ти не втечеш.\"",
+        "ru": "Кэйнэ преграждает вам путь у ворот школы: \"Как раз вовремя. На историческом тесте не хватает наблюдающего, и в этот раз вы от меня не улизнёте.\"",
+        "hu": "Keine elállja az utad az iskola kapujában: \"Pont jókor. A történelemteszthez hiányzik egy felügyelő, és most nem úszod meg.\"",
+        "pl": "Keine zagradza ci drogę przy bramie szkoły: \"Akurat w porę. Na teście z historii brakuje nadzorcy i tym razem mi nie uciekniesz.\"",
+        "vi": "Keine chặn đường bạn ở cổng trường: \"Đến đúng lúc lắm. Bài kiểm tra lịch sử đang thiếu người coi thi, lần này đừng hòng trốn.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advreimuteacher",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advreimuteacherEn.yaml",
+        "Plugins/DirResources/advreimuteacherZhHans.yaml"
+      ],
+      "path": [
+        "line:advreimuteacher.yarn-advreimuteacher-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Pay the tuition] Pay 15 <sprite=\"Point\" name=\"Gold\"> and sit through a proper lesson",
+      "sourceResource": "Plugins/DirResources/advreimuteacherEn.yaml",
+      "values": {
+        "zh-Hant": "【交學費聽課】支付 15 點<sprite=\"Point\" name=\"Gold\">，認真聽完一節課",
+        "ja": "【授業料を払う】<sprite=\"Point\" name=\"Gold\">を15支払い、授業をきちんと最後まで受ける",
+        "ko": "[수업료를 낸다] <sprite=\"Point\" name=\"Gold\"> 15를 지불하고 수업을 제대로 끝까지 듣습니다",
+        "es": "[Pagar la matrícula] Paga 15 <sprite=\"Point\" name=\"Gold\"> y asiste a una lección en condiciones",
+        "fr": "[Payer les frais de scolarité] Payez 15 <sprite=\"Point\" name=\"Gold\"> et suivez une vraie leçon jusqu'au bout",
+        "de": "[Das Schulgeld zahlen] Zahle 15 <sprite=\"Point\" name=\"Gold\"> und sitze eine richtige Unterrichtsstunde ab",
+        "uk": "[Заплатити за навчання] Сплати 15 <sprite=\"Point\" name=\"Gold\"> і сумлінно відсидь урок",
+        "ru": "[Заплатить за обучение] Заплатить 15 <sprite=\"Point\" name=\"Gold\"> и честно высидеть урок",
+        "hu": "[Tandíj kifizetése] Fizetsz 15 <sprite=\"Point\" name=\"Gold\">, és rendesen végigülöd az órát",
+        "pl": "[Zapłać czesne] Zapłać 15 <sprite=\"Point\" name=\"Gold\"> i porządnie wysiedź lekcję",
+        "vi": "[Đóng học phí] Trả 15 <sprite=\"Point\" name=\"Gold\"> và ngồi nghe trọn một tiết học tử tế"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advreimuteacher",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advreimuteacherEn.yaml",
+        "Plugins/DirResources/advreimuteacherZhHans.yaml"
+      ],
+      "path": [
+        "line:advreimuteacher.yarn-advreimuteacher-2"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Splendid! Now that's the spirit of sponsoring education!\"",
+      "sourceResource": "Plugins/DirResources/advreimuteacherEn.yaml",
+      "values": {
+        "zh-Hant": "「很好，這就是贊助教育的覺悟！」",
+        "ja": "「素晴らしい！ それでこそ、教育を支援する心意気よ！」",
+        "ko": "\"훌륭하다! 바로 그것이 교육을 후원하는 마음가짐이지!\"",
+        "es": "\"¡Espléndido! ¡Ese es el espíritu de quien patrocina la educación!\"",
+        "fr": "\"Excellent ! Voilà l'esprit de celui qui finance l'éducation !\"",
+        "de": "\"Ausgezeichnet! Das ist der Geist eines Förderers der Bildung!\"",
+        "uk": "\"Чудово! Ось він, дух спонсорства освіти!\"",
+        "ru": "\"Прекрасно! Вот он, дух спонсорства образования!\"",
+        "hu": "\"Kiváló! Ez az igazi oktatástámogató lelkület!\"",
+        "pl": "\"Wspaniale! Oto duch sponsorowania edukacji!\"",
+        "vi": "\"Tuyệt vời! Đó mới là tinh thần tài trợ cho giáo dục!\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advreimuteacher",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advreimuteacherEn.yaml",
+        "Plugins/DirResources/advreimuteacherZhHans.yaml"
+      ],
+      "path": [
+        "line:advreimuteacher.yarn-advreimuteacher-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Slip away] The wise choice (nothing happens)",
+      "sourceResource": "Plugins/DirResources/advreimuteacherEn.yaml",
+      "values": {
+        "zh-Hant": "【趁亂溜走】明智之舉（無事發生）",
+        "ja": "【こっそり逃げる】賢い選択（何も起きない）",
+        "ko": "[몰래 빠져나간다] 현명한 선택입니다 (아무 일도 일어나지 않습니다)",
+        "es": "[Escabullirte] La elección sabia (no pasa nada)",
+        "fr": "[Filer en douce] Le choix judicieux (rien ne se passe)",
+        "de": "[Sich davonschleichen] Die kluge Wahl (nichts passiert)",
+        "uk": "[Втекти непомітно] Мудрий вибір (нічого не відбувається)",
+        "ru": "[Улизнуть] Мудрый выбор (ничего не происходит)",
+        "hu": "[Eloson] A bölcs döntés (nem történik semmi)",
+        "pl": "[Wymknij się] Mądry wybór (nic się nie dzieje)",
+        "vi": "[Lẻn đi] Lựa chọn sáng suốt (không có gì xảy ra)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advreimuteacher",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advreimuteacherEn.yaml",
+        "Plugins/DirResources/advreimuteacherZhHans.yaml"
+      ],
+      "path": [
+        "line:advreimuteacher.yarn-advreimuteacher-4"
+      ],
+      "sourceLocale": "en",
+      "source": "You wave her off and slip away, leaving Keine glaring at empty air.",
+      "sourceResource": "Plugins/DirResources/advreimuteacherEn.yaml",
+      "values": {
+        "zh-Hant": "你擺了擺袖子，留下慧音在原地乾瞪眼。",
+        "ja": "あなたは手を振って断り、こっそり立ち去った。慧音は空っぽの空間をにらみつけるばかりだった。",
+        "ko": "당신은 손사래를 치며 몰래 자리를 뜹니다. 케이네는 텅 빈 허공만 노려봅니다.",
+        "es": "Te despides con un gesto y te escabulles, dejando a Keine fulminando el aire vacío con la mirada.",
+        "fr": "Vous la congédiez d'un geste et filez, laissant Keine fusiller du regard le vide.",
+        "de": "Du winkst ab und schleichst dich davon. Keine funkelt nur noch die leere Luft an.",
+        "uk": "Ти відмахуєшся й тихо зникаєш, залишаючи Кейне сердито дивитися в порожнечу.",
+        "ru": "Вы отмахиваетесь и тихо исчезаете, оставляя Кэйнэ сверлить взглядом пустоту.",
+        "hu": "Elhárítóan intesz, és elosonsz, Keinét pedig a levegőbe meredve hagyod ott.",
+        "pl": "Machasz ręką i się wymykasz, zostawiając Keine piorunującą wzrokiem pustkę.",
+        "vi": "Bạn xua tay rồi lẻn đi, bỏ lại Keine trừng mắt nhìn khoảng không."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advreimuteacher",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advreimuteacherEn.yaml",
+        "Plugins/DirResources/advreimuteacherZhHans.yaml"
+      ],
+      "path": [
+        "line:advreimuteacher.yarn-advreimuteacher-5"
+      ],
+      "sourceLocale": "en",
+      "source": "\"...Next quiz, you won't get away.\"",
+      "sourceResource": "Plugins/DirResources/advreimuteacherEn.yaml",
+      "values": {
+        "zh-Hant": "「……下次測驗，你可跑不掉了。」",
+        "ja": "「……次のテストでは、逃がさないからね」",
+        "ko": "\"……다음 시험에는 절대 못 빠져나갈 줄 알아라.\"",
+        "es": "\"...En el próximo examen no te escaparás\".",
+        "fr": "\"... Au prochain examen, vous ne m'échapperez pas.\"",
+        "de": "\"... Beim nächsten Test entkommst du mir nicht.\"",
+        "uk": "\"...На наступному тесті ти не втечеш.\"",
+        "ru": "\"...На следующем тесте вы от меня не уйдёте.\"",
+        "hu": "\"...A következő teszten nem úszod meg.\"",
+        "pl": "\"...Na następnym teście mi nie uciekniesz.\"",
+        "vi": "\"...Bài kiểm tra tới, đừng hòng thoát.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advshiningscales",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advshiningscalesEn.yaml",
+        "Plugins/DirResources/advshiningscalesZhHans.yaml"
+      ],
+      "path": [
+        "line:advshiningscales.yarn-advshiningscales-0"
+      ],
+      "sourceLocale": "en",
+      "source": "Above the Bamboo Forest of the Lost, a kappa has set up a floating balance scale, hawking \"Equivalent exchange, fair for all!\"",
+      "sourceResource": "Plugins/DirResources/advshiningscalesEn.yaml",
+      "values": {
+        "zh-Hant": "迷途竹林上空，河童架起了一座浮空天平，吆喝著「等價交換，童叟無欺」。",
+        "ja": "迷いの竹林の上空に、河童が宙に浮かぶ天秤を据え、「等価交換、誰にも公平！」と声を張り上げている。",
+        "ko": "미혹의 죽림 상공에 갓파가 떠 있는 저울을 설치하고 \"등가 교환, 누구에게나 공평합니다!\" 하고 외치고 있습니다.",
+        "es": "Sobre el Bosque de bambú de los perdidos, un kappa ha montado una balanza flotante y pregona: \"¡Intercambio equivalente, justo para todos!\"",
+        "fr": "Au-dessus de la Forêt de Bambous des Disparus, un kappa a installé une balance flottante et vante son commerce : \"Échange équivalent, équitable pour tous !\"",
+        "de": "Über dem Bambuswald der Verirrten hat ein Kappa eine schwebende Waage aufgebaut und preist an: \"Gleichwertiger Tausch, fair für alle!\"",
+        "uk": "Над Бамбуковим лісом Загублених каппа встановила терези, що ширяють у повітрі, і вигукує: \"Рівноцінний обмін, справедливий для всіх!\"",
+        "ru": "Над Пропащим бамбуковым лесом каппа установила парящие в воздухе весы и зазывает: \"Равноценный обмен, справедливый для всех!\"",
+        "hu": "Az elveszettek bambuszerdeje felett egy kappa lebegő mérleget állított fel, és azt kiabálja: \"Egyenértékű csere, mindenkinek tisztességes!\"",
+        "pl": "Nad Bambusowym Lasem Zagubionych kappa ustawiła unoszącą się w powietrzu wagę i woła: \"Równowartościowa wymiana, uczciwa dla wszystkich!\"",
+        "vi": "Phía trên Rừng Tre Lạc Lối, một con hà đồng dựng lên cán cân lơ lửng và rao: \"Trao đổi ngang giá, công bằng cho mọi người!\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advshiningscales",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advshiningscalesEn.yaml",
+        "Plugins/DirResources/advshiningscalesZhHans.yaml"
+      ],
+      "path": [
+        "line:advshiningscales.yarn-advshiningscales-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Stake your life] Lose 5 Max HP in exchange for 60 <sprite=\"Point\" name=\"Gold\">",
+      "sourceResource": "Plugins/DirResources/advshiningscalesEn.yaml",
+      "values": {
+        "zh-Hant": "【押上生命】失去 5 點最大生命，換來 60 點<sprite=\"Point\" name=\"Gold\">",
+        "ja": "【命を賭ける】最大ライフを5失い、<sprite=\"Point\" name=\"Gold\">を60得る",
+        "ko": "[목숨을 건다] 최대 체력을 5 잃고 <sprite=\"Point\" name=\"Gold\"> 60을 얻습니다",
+        "es": "[Apostar tu vida] Pierde 5 de vida máxima a cambio de 60 <sprite=\"Point\" name=\"Gold\">",
+        "fr": "[Miser votre vie] Perdez 5 points de vie maximum en échange de 60 <sprite=\"Point\" name=\"Gold\">",
+        "de": "[Dein Leben setzen] Verliere 5 maximales Leben im Tausch gegen 60 <sprite=\"Point\" name=\"Gold\">",
+        "uk": "[Поставити життя] Втрачаєш 5 максимального здоров'я в обмін на 60 <sprite=\"Point\" name=\"Gold\">",
+        "ru": "[Поставить жизнь] Потерять 5 максимального здоровья в обмен на 60 <sprite=\"Point\" name=\"Gold\">",
+        "hu": "[Az életed felajánlása] Elveszítesz 5 maximális életerőt 60 <sprite=\"Point\" name=\"Gold\"> ellenében",
+        "pl": "[Postaw życie] Strać 5 maksymalnego życia w zamian za 60 <sprite=\"Point\" name=\"Gold\">",
+        "vi": "[Đặt cược mạng sống] Mất 5 HP tối đa để đổi lấy 60 <sprite=\"Point\" name=\"Gold\">"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advshiningscales",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advshiningscalesEn.yaml",
+        "Plugins/DirResources/advshiningscalesZhHans.yaml"
+      ],
+      "path": [
+        "line:advshiningscales.yarn-advshiningscales-2"
+      ],
+      "sourceLocale": "en",
+      "source": "\"Life is the most valuable currency in the universe!\" The kappa's eyes gleam as they push a hefty pouch of gold toward you.",
+      "sourceResource": "Plugins/DirResources/advshiningscalesEn.yaml",
+      "values": {
+        "zh-Hant": "「生命是宇宙間最貴重的籌碼！」河童眼睛發亮，把一袋沉甸甸的金幣推給你。",
+        "ja": "「命こそ、この宇宙で最も貴い賭け金だ！」河童は目を輝かせ、ずっしり重い金貨の袋をあなたの方へ押しやった。",
+        "ko": "\"생명이야말로 우주에서 가장 귀한 판돈이지!\" 갓파는 눈을 반짝이며 묵직한 금화 주머니를 당신 쪽으로 밀어 줍니다.",
+        "es": "\"¡La vida es la moneda más valiosa del universo!\" Al kappa le brillan los ojos mientras empuja hacia ti una pesada bolsa de oro.",
+        "fr": "\"La vie est la monnaie la plus précieuse de l'univers !\" Les yeux du kappa brillent tandis qu'il pousse vers vous une lourde bourse d'or.",
+        "de": "\"Das Leben ist die kostbarste Währung des Universums!\" Die Augen des Kappa leuchten, während er dir einen prall gefüllten Goldbeutel zuschiebt.",
+        "uk": "\"Життя — найцінніша валюта у Всесвіті!\" Очі каппи спалахують, і вона підсуває до тебе важкий мішечок із золотом.",
+        "ru": "\"Жизнь — самая ценная валюта во вселенной!\" Глаза каппы вспыхивают, и она подталкивает к вам тяжёлый мешочек с золотом.",
+        "hu": "\"Az élet a világegyetem legértékesebb fizetőeszköze!\" A kappa szeme felcsillan, ahogy egy súlyos aranyzacskót tol feléd.",
+        "pl": "\"Życie to najcenniejsza waluta we wszechświecie!\" Oczy kappy błyszczą, gdy przesuwa w twoją stronę ciężki woreczek ze złotem.",
+        "vi": "\"Mạng sống là đồng tiền quý giá nhất vũ trụ!\" Mắt con hà đồng sáng rực, đẩy về phía bạn một túi vàng nặng trĩu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advshiningscales",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advshiningscalesEn.yaml",
+        "Plugins/DirResources/advshiningscalesZhHans.yaml"
+      ],
+      "path": [
+        "line:advshiningscales.yarn-advshiningscales-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Stake your money] Pay 40 <sprite=\"Point\" name=\"Gold\"> for the weight (gain the exhibit \"Scale Weight\")",
+      "sourceResource": "Plugins/DirResources/advshiningscalesEn.yaml",
+      "values": {
+        "zh-Hant": "【押上金錢】投入 40 點<sprite=\"Point\" name=\"Gold\">換取砝碼（獲得展品「天平砝碼」）",
+        "ja": "【金を賭ける】<sprite=\"Point\" name=\"Gold\">を40払って分銅を手に入れる（展示品「天秤の分銅」を獲得）",
+        "ko": "[돈을 건다] <sprite=\"Point\" name=\"Gold\"> 40을 내고 저울추를 얻습니다 (\"저울추\" 획득)",
+        "es": "[Apostar dinero] Paga 40 <sprite=\"Point\" name=\"Gold\"> por la pesa (gana la exhibición \"Pesa de balanza\")",
+        "fr": "[Miser votre argent] Payez 40 <sprite=\"Point\" name=\"Gold\"> pour le poids (gagnez la merveille \"Poids de balance\")",
+        "de": "[Dein Geld setzen] Zahle 40 <sprite=\"Point\" name=\"Gold\"> für das Gewicht (erhalte das Ausstellungsstück \"Waagengewicht\")",
+        "uk": "[Поставити гроші] Сплати 40 <sprite=\"Point\" name=\"Gold\"> за тягарець (отримуєш Експонат \"Тягарець терезів\")",
+        "ru": "[Поставить деньги] Заплатить 40 <sprite=\"Point\" name=\"Gold\"> за гирю (получить экспонат \"Гиря весов\")",
+        "hu": "[A pénzed felajánlása] Fizetsz 40 <sprite=\"Point\" name=\"Gold\"> a súlyért (megkapod a \"Mérlegsúly\" Kiállítási Tárgyat)",
+        "pl": "[Postaw pieniądze] Zapłać 40 <sprite=\"Point\" name=\"Gold\"> za odważnik (zyskaj eksponat \"Odważnik wagi\")",
+        "vi": "[Đặt cược tiền] Trả 40 <sprite=\"Point\" name=\"Gold\"> để lấy quả cân (nhận Chứng Vật \"Quả Cân\")"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advshiningscales",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advshiningscalesEn.yaml",
+        "Plugins/DirResources/advshiningscalesZhHans.yaml"
+      ],
+      "path": [
+        "line:advshiningscales.yarn-advshiningscales-4"
+      ],
+      "sourceLocale": "en",
+      "source": "The kappa takes your money and solemnly presses an antique brass weight into your palm: \"Fairness has weight.\"",
+      "sourceResource": "Plugins/DirResources/advshiningscalesEn.yaml",
+      "values": {
+        "zh-Hant": "河童收起錢，鄭重其事地把一枚古舊的銅砝碼放進你手心：「公平，是有重量的。」",
+        "ja": "河童は金を受け取ると、厳かな顔で古びた真鍮の分銅をあなたの手のひらに置いた。「公平には、重みがあるんだ」",
+        "ko": "갓파는 돈을 거두고 엄숙한 얼굴로 낡은 놋쇠 추 하나를 당신의 손바닥에 올려놓습니다. \"공평함에는 무게가 있는 법이야.\"",
+        "es": "El kappa guarda tu dinero y te coloca solemnemente en la palma una antigua pesa de latón: \"La justicia tiene peso\".",
+        "fr": "Le kappa empoche votre argent et glisse solennellement un vieux poids de laiton dans votre paume : \"L'équité a du poids.\"",
+        "de": "Der Kappa nimmt dein Geld und legt dir feierlich ein altes Messinggewicht in die Hand: \"Fairness hat Gewicht.\"",
+        "uk": "Каппа забирає гроші й урочисто кладе тобі на долоню старовинний мідний тягарець: \"Справедливість має вагу.\"",
+        "ru": "Каппа забирает деньги и торжественно кладёт вам на ладонь старинную медную гирю: \"У справедливости есть вес.\"",
+        "hu": "A kappa elteszi a pénzed, és ünnepélyesen egy régi sárgaréz súlyt helyez a tenyeredbe: \"A tisztességnek súlya van.\"",
+        "pl": "Kappa chowa twoje pieniądze i uroczyście kładzie ci na dłoni stary mosiężny odważnik: \"Uczciwość ma swój ciężar.\"",
+        "vi": "Con hà đồng nhận tiền, nghiêm trang đặt vào lòng bàn tay bạn một quả cân đồng thau cổ: \"Công bằng là có trọng lượng đấy.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advstarletter",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advstarletterEn.yaml",
+        "Plugins/DirResources/advstarletterZhHans.yaml"
+      ],
+      "path": [
+        "line:advstarletter.yarn-advstarletter-0"
+      ],
+      "sourceLocale": "en",
+      "source": "A letter dusted with stardust drifts down from the night sky and lands at your feet. Signed: \"Tomorrow's you.\"",
+      "sourceResource": "Plugins/DirResources/advstarletterEn.yaml",
+      "values": {
+        "zh-Hant": "一封綴著星屑的信箋從夜空飄落在你腳邊。署名處寫著：「明天的你」。",
+        "ja": "星屑をまとった一通の手紙が夜空から舞い降り、足もとに落ちた。差出人の欄には「明日のあなた」と書かれている。",
+        "ko": "별가루가 내려앉은 편지 한 통이 밤하늘에서 날아와 발치에 떨어집니다. 서명란에는 \"내일의 너\"라고 적혀 있습니다.",
+        "es": "Una carta cubierta de polvo estelar baja flotando desde el cielo nocturno y cae a tus pies. Está firmada: \"El tú de mañana\".",
+        "fr": "Une lettre saupoudrée de poussière d'étoiles descend du ciel nocturne et atterrit à vos pieds. Elle est signée : \"Le vous de demain.\"",
+        "de": "Ein mit Sternenstaub bestäubter Brief schwebt vom Nachthimmel und landet vor deinen Füßen. Unterzeichnet ist er mit: \"Dein Ich von morgen.\"",
+        "uk": "Лист, посипаний зоряним пилом, злітає з нічного неба й падає тобі до ніг. Підписано: \"Ти завтрашній.\"",
+        "ru": "Письмо, усыпанное звёздной пылью, слетает с ночного неба и падает вам к ногам. Подпись гласит: \"Вы завтрашний.\"",
+        "hu": "Egy csillagporral beszórt levél leng alá az éjszakai égboltról, és a lábad elé hull. Az aláírás: \"A holnapi éned.\"",
+        "pl": "List przyprószony gwiezdnym pyłem opada z nocnego nieba i ląduje u twoich stóp. Podpis głosi: \"Ty z jutra.\"",
+        "vi": "Một bức thư lấm tấm bụi sao từ bầu trời đêm bay xuống, rơi dưới chân bạn. Phần ký tên ghi: \"Bạn của ngày mai.\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advstarletter",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advstarletterEn.yaml",
+        "Plugins/DirResources/advstarletterZhHans.yaml"
+      ],
+      "path": [
+        "line:advstarletter.yarn-advstarletter-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Read the letter] Pay 5 <sprite=\"Point\" name=\"Gold\"> \"postage\" (gain the exhibit \"Stardust Letter\")",
+      "sourceResource": "Plugins/DirResources/advstarletterEn.yaml",
+      "values": {
+        "zh-Hant": "【拆信閱讀】支付 5 點<sprite=\"Point\" name=\"Gold\">「郵資」（獲得展品「星塵信箋」）",
+        "ja": "【手紙を読む】<sprite=\"Point\" name=\"Gold\">を5「郵便代」として支払う（展示品「星屑の手紙」を獲得）",
+        "ko": "[편지를 읽는다] <sprite=\"Point\" name=\"Gold\"> 5를 \"우편 요금\"으로 지불합니다 (\"별가루 편지\" 획득)",
+        "es": "[Leer la carta] Paga 5 <sprite=\"Point\" name=\"Gold\"> de \"franqueo\" (gana la exhibición \"Carta de polvo estelar\")",
+        "fr": "[Lire la lettre] Payez 5 <sprite=\"Point\" name=\"Gold\"> d'\"affranchissement\" (gagnez la merveille \"Lettre de poussière d'étoiles\")",
+        "de": "[Den Brief lesen] Zahle 5 <sprite=\"Point\" name=\"Gold\"> \"Porto\" (erhalte das Ausstellungsstück \"Sternenstaubbrief\")",
+        "uk": "[Прочитати лист] Сплати 5 <sprite=\"Point\" name=\"Gold\"> як \"поштові витрати\" (отримуєш Експонат \"Лист із зоряного пилу\")",
+        "ru": "[Прочитать письмо] Заплатить 5 <sprite=\"Point\" name=\"Gold\"> \"почтовых\" (получить экспонат \"Письмо из звёздной пыли\")",
+        "hu": "[A levél elolvasása] Fizetsz 5 <sprite=\"Point\" name=\"Gold\"> \"postaköltséget\" (megkapod a \"Csillagpor-levél\" Kiállítási Tárgyat)",
+        "pl": "[Przeczytaj list] Zapłać 5 <sprite=\"Point\" name=\"Gold\"> \"opłaty pocztowej\" (zyskaj eksponat \"List z gwiezdnego pyłu\")",
+        "vi": "[Đọc thư] Trả 5 <sprite=\"Point\" name=\"Gold\"> \"cước bưu\" (nhận Chứng Vật \"Thư Bụi Sao\")"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advstarletter",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advstarletterEn.yaml",
+        "Plugins/DirResources/advstarletterZhHans.yaml"
+      ],
+      "path": [
+        "line:advstarletter.yarn-advstarletter-2"
+      ],
+      "sourceLocale": "en",
+      "source": "The handwriting is exactly like yours. As you finish the last word, the letter scatters into stardust, leaving only a corner of the page in your hand.",
+      "sourceResource": "Plugins/DirResources/advstarletterEn.yaml",
+      "values": {
+        "zh-Hant": "信紙上的字跡與你的一模一樣。讀完最後一個字，信化作了漫天星塵，只餘一角箋紙留在手中。",
+        "ja": "便箋の筆跡は、あなたのものとそっくりだった。最後の一文字を読み終えると、手紙は星屑となって散り、紙の端が一枚、手の中に残るだけだった。",
+        "ko": "편지지의 필적은 당신의 것과 똑같습니다. 마지막 글자까지 읽자 편지는 별가루가 되어 흩어지고, 종이 한 귀퉁이만 손에 남습니다.",
+        "es": "La letra del papel es idéntica a la tuya. Al terminar la última palabra, la carta se deshace en polvo estelar y solo te queda en la mano una esquina de la hoja.",
+        "fr": "L'écriture est exactement la vôtre. Quand vous lisez le dernier mot, la lettre se disperse en poussière d'étoiles, ne laissant dans votre main qu'un coin de la page.",
+        "de": "Die Handschrift ist genau wie deine. Als du das letzte Wort gelesen hast, zerstäubt der Brief zu Sternenstaub, und nur eine Ecke des Blattes bleibt in deiner Hand.",
+        "uk": "Почерк на аркуші точнісінько як твій. Щойно ти дочитуєш останнє слово, лист розсипається зоряним пилом, і в руці залишається лише куточок сторінки.",
+        "ru": "Почерк на листке в точности как ваш. Когда вы дочитываете последнее слово, письмо рассыпается звёздной пылью, и в руке остаётся лишь уголок страницы.",
+        "hu": "A kézírás pontosan olyan, mint a tiéd. Ahogy végigolvasod az utolsó szót, a levél csillagporrá hull szét, és csak a lap egy sarka marad a kezedben.",
+        "pl": "Pismo na kartce jest identyczne z twoim. Gdy czytasz ostatnie słowo, list rozsypuje się w gwiezdny pył, a w dłoni zostaje ci tylko róg kartki.",
+        "vi": "Nét chữ trên giấy giống hệt của bạn. Khi đọc xong chữ cuối cùng, bức thư tan thành bụi sao, chỉ còn lại một góc giấy trong tay bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advstarletter",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advstarletterEn.yaml",
+        "Plugins/DirResources/advstarletterZhHans.yaml"
+      ],
+      "path": [
+        "line:advstarletter.yarn-advstarletter-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Burn it] The future can wait (upgrade 1 card, tempered by stardust fire)",
+      "sourceResource": "Plugins/DirResources/advstarletterEn.yaml",
+      "values": {
+        "zh-Hant": "【付之一炬】未來的事未來再說（升級 1 張牌，星火淬鍊當下）",
+        "ja": "【燃やす】未来のことは未来に任せる（カードを1枚アップグレード。星屑の炎が今を鍛え上げる）",
+        "ko": "[불태운다] 미래의 일은 미래에 맡깁니다 (카드 1장을 강화합니다. 별가루의 불꽃이 현재를 단련합니다)",
+        "es": "[Quemarla] El futuro puede esperar (mejora 1 carta, templada por el fuego de polvo estelar)",
+        "fr": "[La brûler] Le futur peut attendre (améliorez 1 carte, trempée par le feu de poussière d'étoiles)",
+        "de": "[Verbrennen] Die Zukunft kann warten (verbessere 1 Karte, gehärtet durch Sternenstaubfeuer)",
+        "uk": "[Спалити] Майбутнє зачекає (покращуєш 1 карту, загартовану вогнем зоряного пилу)",
+        "ru": "[Сжечь] Будущее подождёт (улучшить 1 карту, закалённую огнём звёздной пыли)",
+        "hu": "[Elégetés] A jövő várhat (1 kártya felfejlesztése, megedzve a csillagpor tüzében)",
+        "pl": "[Spal] Przyszłość może poczekać (ulepsz 1 kartę, zahartowaną ogniem gwiezdnego pyłu)",
+        "vi": "[Đốt đi] Chuyện tương lai để tương lai tính (nâng cấp 1 lá, được tôi luyện bởi lửa bụi sao)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advstarletter",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advstarletterEn.yaml",
+        "Plugins/DirResources/advstarletterZhHans.yaml"
+      ],
+      "path": [
+        "line:advstarletter.yarn-advstarletter-4"
+      ],
+      "sourceLocale": "en",
+      "source": "The moment the flames rise, stardust spirals above your deck and lights up a card.",
+      "sourceResource": "Plugins/DirResources/advstarletterEn.yaml",
+      "values": {
+        "zh-Hant": "火光騰起的一瞬，星屑在牌組上空盤旋，點亮了一張卡牌。",
+        "ja": "炎が立ちのぼった瞬間、星屑があなたの山札の上空で渦を巻き、一枚のカードを照らし出した。",
+        "ko": "불길이 솟아오르는 순간, 별가루가 덱 위에서 소용돌이치며 카드 한 장을 밝혀 줍니다.",
+        "es": "En cuanto se alzan las llamas, el polvo estelar gira en espiral sobre tu mazo e ilumina una carta.",
+        "fr": "Au moment où les flammes s'élèvent, la poussière d'étoiles tournoie au-dessus de votre deck et illumine une carte.",
+        "de": "In dem Moment, in dem die Flammen aufsteigen, wirbelt Sternenstaub über deinem Deck und lässt eine Karte aufleuchten.",
+        "uk": "Щойно здіймається полум'я, зоряний пил закручується над твоєю колодою й освітлює одну карту.",
+        "ru": "В миг, когда вспыхивает пламя, звёздная пыль кружится над вашей колодой и освещает одну карту.",
+        "hu": "Abban a pillanatban, ahogy a lángok feltámadnak, a csillagpor spirálisan kavarog a paklid fölött, és megvilágít egy kártyát.",
+        "pl": "W chwili gdy wznoszą się płomienie, gwiezdny pył wiruje nad twoją talią i rozjaśnia jedną kartę.",
+        "vi": "Khoảnh khắc ngọn lửa bùng lên, bụi sao xoáy tròn trên bộ bài của bạn và thắp sáng một lá bài."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advteahousecat",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advteahousecatEn.yaml",
+        "Plugins/DirResources/advteahousecatZhHans.yaml"
+      ],
+      "path": [
+        "line:advteahousecat.yarn-advteahousecat-0"
+      ],
+      "sourceLocale": "en",
+      "source": "Under the eaves of a lakeside teahouse, a calico cat is dozing in the sun. Legend says it fetches treasures lost by guests.",
+      "sourceResource": "Plugins/DirResources/advteahousecatEn.yaml",
+      "values": {
+        "zh-Hant": "霧之湖畔的茶屋簷下，一隻三花貓正眯眼曬太陽。據說它常叼來客人遺落的寶物。",
+        "ja": "湖畔の茶屋の軒下で、三毛猫が日向ぼっこをして居眠りしている。客が落とした宝物を拾ってくるという言い伝えがある。",
+        "ko": "안개의 호수 기슭 찻집 처마 밑에서 삼색 고양이가 햇볕을 쬐며 졸고 있습니다. 손님이 잃어버린 보물을 물어다 준다는 전설이 있습니다.",
+        "es": "Bajo el alero de una casa de té a orillas del Lago de la Niebla, un gato calicó dormita al sol. Cuenta la leyenda que trae los tesoros que pierden los clientes.",
+        "fr": "Sous l'avant-toit d'une maison de thé au bord du Lac de Brume, un chat calico somnole au soleil. La légende dit qu'il rapporte les trésors perdus par les clients.",
+        "de": "Unter dem Dachvorsprung eines Teehauses am Ufer des Nebelsees döst eine Glückskatze in der Sonne. Der Legende nach bringt sie Schätze zurück, die Gäste verloren haben.",
+        "uk": "Під стріхою чайного будинку на березі Туманного озера дрімає на сонці триколірна кішка. Кажуть, вона приносить скарби, загублені відвідувачами.",
+        "ru": "Под навесом чайного домика на берегу Туманного озера дремлет на солнце трёхцветная кошка. Говорят, она приносит сокровища, потерянные посетителями.",
+        "hu": "A Ködös-tó partján álló teaház ereszalatt egy háromszínű cica szundikál a napon. A legenda szerint a vendégek elvesztett kincseit hozza vissza.",
+        "pl": "Pod okapem herbaciarni nad brzegiem Mglistego Jeziora drzemie w słońcu kot trójkolorowy. Podobno przynosi skarby zgubione przez gości.",
+        "vi": "Dưới mái hiên quán trà bên bờ Hồ Sương Mù, một con mèo tam thể đang ngủ gà ngủ gật dưới nắng. Tương truyền nó hay tha về những báu vật khách đánh rơi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advteahousecat",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advteahousecatEn.yaml",
+        "Plugins/DirResources/advteahousecatZhHans.yaml"
+      ],
+      "path": [
+        "line:advteahousecat.yarn-advteahousecat-1"
+      ],
+      "sourceLocale": "en",
+      "source": "[Pet the cat] Pure feline joy (gain the exhibit \"Cat Bell\", but get scratched: 4 damage)",
+      "sourceResource": "Plugins/DirResources/advteahousecatEn.yaml",
+      "values": {
+        "zh-Hant": "【伸手擼貓】貓牌快樂（獲得展品「貓鈴鐺」，被貓抓了一下：生命 -4）",
+        "ja": "【猫を撫でる】猫好きの喜び（展示品「猫の鈴」を獲得。ただし引っかかれる：4ダメージ）",
+        "ko": "[고양이를 쓰다듬는다] 순수한 냥이 행복 (\"고양이 방울\"을 얻지만 할퀴입니다: 피해 4)",
+        "es": "[Acariciar al gato] Pura alegría felina (gana la exhibición \"Cascabel de gato\", pero te arañan: 4 de daño)",
+        "fr": "[Caresser le chat] Pure joie féline (gagnez la merveille \"Clochette de chat\", mais vous vous faites griffer : 4 dégâts)",
+        "de": "[Die Katze streicheln] Reine Katzenfreude (erhalte das Ausstellungsstück \"Katzenglöckchen\", wirst aber gekratzt: 4 Schaden)",
+        "uk": "[Погладити кішку] Чиста котяча радість (отримуєш Експонат \"Котячий дзвіночок\", але тебе дряпають: 4 шкоди)",
+        "ru": "[Погладить кошку] Чистая кошачья радость (получить экспонат \"Кошачий бубенчик\", но вас оцарапают: 4 урона)",
+        "hu": "[A macska megsimogatása] Tiszta macskaöröm (megkapod a \"Macskacsengő\" Kiállítási Tárgyat, de megkarmol: 4 sebzés)",
+        "pl": "[Pogłaszcz kota] Czysta kocia radość (zyskaj eksponat \"Dzwoneczek kota\", ale zostaniesz podrapany: 4 obrażenia)",
+        "vi": "[Vuốt ve mèo] Niềm vui thuần túy của mèo (nhận Chứng Vật \"Chuông Mèo\", nhưng bị cào: 4 sát thương)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advteahousecat",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advteahousecatEn.yaml",
+        "Plugins/DirResources/advteahousecatZhHans.yaml"
+      ],
+      "path": [
+        "line:advteahousecat.yarn-advteahousecat-2"
+      ],
+      "sourceLocale": "en",
+      "source": "As you lean in, a lightning-fast paw smacks the back of your hand. The cat trots off, bell jingling - until the bell drops right at your feet.",
+      "sourceResource": "Plugins/DirResources/advteahousecatEn.yaml",
+      "values": {
+        "zh-Hant": "你剛湊近，貓爪閃電般拍在你手背上。它甩甩尾巴跑開，脖子上叮鈴作響——鈴鐺掉在了你腳邊。",
+        "ja": "身を乗り出した途端、稲妻のような猫の前足が手の甲をぴしゃりと叩いた。猫は鈴を鳴らしながら走り去る。……と思ったら、その鈴があなたの足もとに落ちた。",
+        "ko": "몸을 숙이는 순간, 번개 같은 고양이 앞발이 손등을 찰싹 때립니다. 고양이는 방울 소리를 딸랑이며 달아나다가, 그 방울이 당신의 발치에 떨어집니다.",
+        "es": "Apenas te inclinas, una zarpa rapidísima te golpea el dorso de la mano. El gato se aleja trotando, tintineando, hasta que el cascabel cae justo a tus pies.",
+        "fr": "À peine vous êtes-vous penché qu'une patte fulgurante vous claque le dos de la main. Le chat s'éloigne au trot en tintant, jusqu'à ce que la clochette tombe juste à vos pieds.",
+        "de": "Kaum beugst du dich vor, klatscht dir eine blitzschnelle Pfote auf den Handrücken. Die Katze trabt klingelnd davon, bis das Glöckchen direkt vor deinen Füßen herunterfällt.",
+        "uk": "Щойно ти нахиляєшся, блискавична лапа вдаряє тебе по тильному боці долоні. Кішка тюпає геть, подзвонюючи, аж доки дзвіночок не падає просто тобі до ніг.",
+        "ru": "Едва вы наклоняетесь, молниеносная лапа шлёпает вас по тыльной стороне ладони. Кошка убегает, позвякивая, пока бубенчик не падает прямо вам под ноги.",
+        "hu": "Ahogy közelebb hajolsz, egy villámgyors mancs csap a kézfejedre. A macska csilingelve elüget, míg a csengő éppen a lábad elé nem esik.",
+        "pl": "Gdy tylko się pochylasz, błyskawiczna łapa uderza cię w grzbiet dłoni. Kot odbiega, pobrzękując, aż dzwoneczek spada wprost pod twoje stopy.",
+        "vi": "Bạn vừa cúi xuống, một cú vả nhanh như chớp giáng vào mu bàn tay. Con mèo chạy đi, leng keng, cho đến khi chiếc chuông rơi ngay dưới chân bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advteahousecat",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advteahousecatEn.yaml",
+        "Plugins/DirResources/advteahousecatZhHans.yaml"
+      ],
+      "path": [
+        "line:advteahousecat.yarn-advteahousecat-3"
+      ],
+      "sourceLocale": "en",
+      "source": "[Buy dried fish] Spend 20 <sprite=\"Point\" name=\"Gold\"> to please the cat (gain \"Cat Bell\", unscathed)",
+      "sourceResource": "Plugins/DirResources/advteahousecatEn.yaml",
+      "values": {
+        "zh-Hant": "【買些魚乾】花 20 點<sprite=\"Point\" name=\"Gold\">討好貓主（獲得展品「貓鈴鐺」，平安無事）",
+        "ja": "【干し魚を買う】<sprite=\"Point\" name=\"Gold\">を20払って猫のご機嫌を取る（展示品「猫の鈴」を獲得。無傷）",
+        "ko": "[말린 생선을 산다] <sprite=\"Point\" name=\"Gold\"> 20을 내고 고양이의 환심을 삽니다 (\"고양이 방울\"을 얻고, 무사합니다)",
+        "es": "[Comprar pescado seco] Gasta 20 <sprite=\"Point\" name=\"Gold\"> para complacer al gato (gana \"Cascabel de gato\", sin un rasguño)",
+        "fr": "[Acheter du poisson séché] Dépensez 20 <sprite=\"Point\" name=\"Gold\"> pour amadouer le chat (gagnez \"Clochette de chat\", sans une égratignure)",
+        "de": "[Trockenfisch kaufen] Gib 20 <sprite=\"Point\" name=\"Gold\"> aus, um die Katze zu besänftigen (erhalte \"Katzenglöckchen\", unversehrt)",
+        "uk": "[Купити сушеної риби] Витрать 20 <sprite=\"Point\" name=\"Gold\">, щоб улестити кішку (отримуєш \"Котячий дзвіночок\", неушкоджений)",
+        "ru": "[Купить сушёной рыбы] Потратить 20 <sprite=\"Point\" name=\"Gold\">, чтобы умилостивить кошку (получить \"Кошачий бубенчик\", без единой царапины)",
+        "hu": "[Szárított hal vásárlása] Elköltesz 20 <sprite=\"Point\" name=\"Gold\"> a macska kedvéért (megkapod a \"Macskacsengő\" tárgyat, sértetlenül)",
+        "pl": "[Kup suszoną rybę] Wydaj 20 <sprite=\"Point\" name=\"Gold\">, by przypodobać się kotu (zyskaj \"Dzwoneczek kota\", bez szwanku)",
+        "vi": "[Mua cá khô] Tốn 20 <sprite=\"Point\" name=\"Gold\"> để lấy lòng mèo (nhận \"Chuông Mèo\", không bị thương)"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "advteahousecat",
+      "assembly": "KeineEvents",
+      "resources": [
+        "Plugins/DirResources/advteahousecatEn.yaml",
+        "Plugins/DirResources/advteahousecatZhHans.yaml"
+      ],
+      "path": [
+        "line:advteahousecat.yarn-advteahousecat-4"
+      ],
+      "sourceLocale": "en",
+      "source": "Her feline majesty elegantly finishes the dried fish, then drops a little bell at your feet as a reward.",
+      "sourceResource": "Plugins/DirResources/advteahousecatEn.yaml",
+      "values": {
+        "zh-Hant": "貓主子優雅地吃完魚乾，把一顆小鈴鐺叼到你面前，算是賞賜。",
+        "ja": "猫の主様は優雅に干し魚を平らげると、ご褒美とばかりに小さな鈴をあなたの足もとに置いた。",
+        "ko": "고양이님은 우아하게 말린 생선을 다 먹고는, 상이라는 듯 작은 방울 하나를 당신 앞에 물어다 놓습니다.",
+        "es": "Su majestad felina termina elegantemente el pescado seco y deja un cascabelito a tus pies a modo de recompensa.",
+        "fr": "Sa majesté féline termine avec élégance le poisson séché, puis laisse tomber une petite clochette à vos pieds en guise de récompense.",
+        "de": "Ihre Katzenmajestät verspeist den Trockenfisch elegant und lässt zur Belohnung ein kleines Glöckchen vor deine Füße fallen.",
+        "uk": "Її котяча величність витончено доїдає сушену рибу й на знак винагороди кладе тобі до ніг маленький дзвіночок.",
+        "ru": "Её кошачье величество изящно доедает сушёную рыбу и в награду роняет к вашим ногам маленький бубенчик.",
+        "hu": "Őfelsége, a macska elegánsan befejezi a szárított halat, majd jutalmul egy kis csengőt ejt a lábad elé.",
+        "pl": "Jej kocia wysokość z gracją kończy suszoną rybę, po czym w nagrodę upuszcza u twoich stóp mały dzwoneczek.",
+        "vi": "Bệ hạ mèo thanh nhã ăn hết cá khô, rồi thả một chiếc chuông nhỏ trước chân bạn như phần thưởng."
+      }
+    }
+  ]
+}

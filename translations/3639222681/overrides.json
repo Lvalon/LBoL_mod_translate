@@ -1474,10 +1474,10 @@
         "es": "Pierde {Value1} de vida.\nGana {Value2} de |Evasión|.",
         "fr": "Perdez {Value1} point{Value1:plural one='' other='s'} de vie.\nGagnez {Value2} |Esquive{Value2:plural one='' other='s'}|.",
         "de": "Verliere {Value1} Leben.\nErhalte {Value2} |Ausweichen|.",
-        "uk": "Втрачаєш {Value1} здоров’я.\nОтримуєш {Value2} од. |Маневр|.",
-        "ru": "Теряет {Value1} здоровья.\nДаёт {Value2} ед. |Уворот|.",
-        "hu": "{Value1} életerőt veszít.\n{Value2} pont |Kitérés| jár.",
-        "pl": "Strać {Value1} PŻ.\nZyskaj {Value2} pkt. |Unik|.",
+        "uk": "Втрачаєш {Value1} здоров'я.\nОтримуєш {Value2} |Маневру|.",
+        "ru": "Отнимает {Value1} здоровья.\nДаёт {Value2} |Уворота|.",
+        "hu": "Elvesz {Value1} életet.\n{Value2} |Kitérést| ad.",
+        "pl": "Strać {Value1:plural one='% punkt' few='% punkty' many='% punktów'} życia.\nZyskaj {Value2} |Uniku|.",
         "vi": "Mất {Value1} HP.\nNhận {Value2} |Né Tránh|."
       }
     },

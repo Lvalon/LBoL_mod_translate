@@ -107,30 +107,6 @@
         "CardsZhHant.yaml"
       ],
       "path": [
-        "TianziScarletExecution",
-        "ExtraDescription1"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "造成 {Damage} 点伤害。\n|奇偶数|：本回合内，下 {Value1} 张牌伤害翻倍；\n|d:抽 {Value2} 张牌。|\n|凝聚 {GatherValue} |：|奇偶|效果数值增加一点。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{Damage}ダメージを与える。\n|奇偶数|：奇数ならこのターン中、次の{Value1}枚のカードのダメージが2倍になる。\n|d:偶数ならカードを{Value2}枚引く。|\n|凝集{GatherValue}|：|奇偶数|効果の数値が1増加する。"
-      },
-      "authorText": {
-        "ja": "{Damage}ダメージを与える。\n|奇偶数[奇数]|：このターン中、次に使用する{Value1}枚の攻撃カードのダメージが2倍になる。\n|d:奇偶数[偶数]：カードを{Value2}枚引く。|\n|凝集{GatherValue}|：|奇偶数|効果の数値が1増加する。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
         "TianziPeachTalisman",
         "Name"
       ],
@@ -193,6 +169,30 @@
       },
       "authorText": {
         "ja": "マナ基盤に{Mana}を加え、|天子|専用のカードが出現するようになる。\n{PlayerName}のターン終了時、敵全体に{Value1}ダメージと|臨時火力ダウン|{Value1}を与える。\n各ターンで{PlayerName}が初めて敵にデバフを与えた時、追加で|脱力|{Value1}を与える。（展示品によるデバフ付与ではこの効果を誘発しない。）\n対象の敵が既に|脱力|を受けている場合、代わりに|弱体|{Value1}を与える。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "CardsJa.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "TianziHeavenThrone",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "{PlayerName}的回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。",
+      "sourceResource": "CardsZhHans.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{PlayerName}のターン開始時、|ブロック|と同量の|絶壁|を得る。この効果は上限を無視する。\n{PlayerName}のターン開始時、{Mana}を得る。"
+      },
+      "authorText": {
+        "ja": "{PlayerName}的回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。"
       }
     },
     {
@@ -1759,6 +1759,30 @@
     },
     {
       "kind": "yaml",
+      "category": "Card",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "CardsJa.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "TianziScarletFlameWheel",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "每有一个敌人，对所有敌人造成 {Damage} 点伤害。\n如果只有一个敌人，造成双倍伤害。",
+      "sourceResource": "CardsZhHans.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "每有一個敵人，對所有敵人造成 {Damage} 點傷害。\n如果只有一個敵人，造成雙倍傷害。"
+      },
+      "authorText": {
+        "zh-Hant": "每有一個敵人，對所有敵人造成 {Damage} 點傷害。"
+      }
+    },
+    {
+      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -1899,30 +1923,6 @@
       },
       "authorText": {
         "ja": "敵を倒すたびにライフを回復し、マナを得て、カードを引く。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
-        "TianziScarletExecution",
-        "ExtraDescription2"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "造成 {Damage} 点伤害。\n|奇偶数|：|d:本回合内，下 {Value1} 张牌伤害翻倍；|\n抽 {Value2} 张牌。\n|凝聚 {GatherValue} |：|奇偶|效果数值增加一点。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{Damage}ダメージを与える。\n|奇偶数|：|d:奇数ならこのターン中、次の{Value1}枚のカードのダメージが2倍になる。|\n偶数ならカードを{Value2}枚引く。\n|凝集{GatherValue}|：|奇偶数|効果の数値が1増加する。"
-      },
-      "authorText": {
-        "ja": "{Damage}ダメージを与える。\n|d:奇偶数[奇数]：このターン中、次に使用する{Value1}枚の攻撃カードのダメージが2倍になる。|\n|奇偶数[偶数]|：カードを{Value2}枚引く。\n|凝集{GatherValue}|：|奇偶数|効果の数値が1増加する。"
       }
     },
     {
@@ -2139,54 +2139,6 @@
       },
       "authorText": {
         "ja": "「こんなものより、酒のおかわりは無いの？」"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "ExhibitsJa.yaml",
-        "ExhibitsZhHans.yaml",
-        "ExhibitsZhHant.yaml"
-      ],
-      "path": [
-        "TianziGoldenCudgel",
-        "ExtraDescription"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "战斗开始时，获得 {Value1} 点|绝壁|。\n{PlayerName}免疫于|脆弱|，但永远具有|脆弱|效果。\n每当{PlayerName}获得|暂得火力|时，转换为|绝壁|。\n精英敌人卡牌奖励选择数量加一张必定为<color=#d7567b>比那名居天子</color>的罕见牌。\n可以刷新卡牌奖励，限 {Value2} 次。（剩余 {Counter} 次）\n可以在隙间小屋|冥想|，重置刷新次数。",
-      "sourceResource": "ExhibitsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "戦闘開始時、|絶壁|{Value1}を得る。\n{PlayerName}は|脆弱化|を受けないが、常に|脆弱化|の効果を受ける。\n{PlayerName}が|臨時火力|を得るたび、それを|絶壁|に変換する。\nエリート戦のカード報酬の選択肢が1つ増え、そのカードは必ず<color=#d7567b>比那名居天子</color>のアンコモンカードになる。\nカード報酬を{Value2}回まで更新できる。（残り{Counter}回）\nスキマで|瞑想|を選ぶと、更新回数がリセットされる。"
-      },
-      "authorText": {
-        "ja": "戦闘開始時、|絶壁|{Value1}を得る。\n{PlayerName}免疫于|脆弱|，但永远具有|脆弱|效果。\n{PlayerName}が|臨時火力|を得る場合、代わりに同量の|絶壁|を得る。\nエリート戦のカード報酬の選択肢が1つ増え、そのカードは必ず<color=#d7567b>天子</color>専用のアンコモンカードになる。\nカード報酬を{Value2}回まで再抽選できる。（残り{Counter}回）\nスキマで、カード報酬再抽選回数をリセットする|瞑想|が選択できる。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "ExhibitsJa.yaml",
-        "ExhibitsZhHans.yaml",
-        "ExhibitsZhHant.yaml"
-      ],
-      "path": [
-        "TianziExhibitA",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "提供基础法力{BaseMana}，|天子|的专属卡牌会加入牌池。\n每场战斗的第一回合开始时多抽一张牌，并额外获得{Mana2}。\n如果下一效果未被触发 {MaxTriggers} 次，每回合结束时，获得 {Value1} 点<sprite=\"Point\" name=\"Power\">。\n每当{PlayerName}受到未被阻挡的伤害时，恢复 {Value2} 点生命（每场战斗至多 {MaxTriggers} 次）。",
-      "sourceResource": "ExhibitsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "マナ基盤に{BaseMana}を加え、|天子|専用のカードがカードプールに追加される。\n各戦闘の最初のターン開始時、カードを1枚多く引き、{Mana2}を得る。\n次の効果が{MaxTriggers}回発動するまで、各ターン終了時に{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{PlayerName}がブロックされていないダメージを受けるたび、ライフを{Value2}回復する。（1戦闘につき最大{MaxTriggers}回）"
-      },
-      "authorText": {
-        "ja": "マナ基盤に{Mana}を加え、|天子|専用のカードが出現するようになる。\n戦闘開始時、カードを|e:1|枚多く引き、{Mana2}を得る。\n次の効果が{MaxTriggers}回発動するまで、{PlayerName}のターン終了時に{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{PlayerName}がライフに影響するダメージを受けるたび、ライフを{Value2}回復する。（1戦闘につき最大{MaxTriggers}回まで）。"
       }
     },
     {
@@ -2870,30 +2822,6 @@
         "CardsZhHant.yaml"
       ],
       "path": [
-        "TianziHeavenlyWriting",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "选择一张手牌|放逐|并指定|因果|效果。\n抽 {Value1} 张牌。\n|·攻击|：对随机一名敌人施加 {Value2} 回合|易伤|。\n|·防御|：对随机一名敌人施加 {Value2} 回合|虚弱|。\n|·技能|：抽一张牌。\n|·能力|：获得 {Value1} 层|庇护|。\n|状态·厄运|：将一张|光芒|加入手中。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "手札を1枚選んで|廃棄|し、|因果|効果を指定する。\nカードを{Value1}枚引く。\n|因果[攻撃]|：ランダムな敵1体に|弱体|{Value2}を与える。\n|因果[防御]|：ランダムな敵1体に|脱力|{Value2}を与える。\n|因果[スキル]|：カードを1枚引く。\n|因果[能力]|：|庇護|{Value1}を得る。\n|因果[状態異常・厄災]|：|光明|を1枚手札に加える。"
-      },
-      "authorText": {
-        "ja": "手札を|e:1|枚|廃棄|し、|廃棄|したカードの種類に応じた|因果|効果を発動する。\nカードを{Value1}枚引く。\n|因果[攻撃]|：ランダムな敵1体に|弱体|{Value2}を与える。\n|因果[防御]|：ランダムな敵1体に|脱力|{Value2}を与える。\n|因果[スキル]|：カードを1枚引く。\n|因果[能力]|：|庇護|{Value1}を得る。\n|因果[状態異常・厄災]|：|光明|を1枚手札に加える。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
         "TianziSecondSlash",
         "Description"
       ],
@@ -2906,6 +2834,32 @@
       },
       "authorText": {
         "ja": "{Damage}ダメージを与える。\n対象がデバフを受けている場合、{SelfName}の元々のダメージが|e:2|倍になる。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "EnemyUnit",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "EnemiesUnitJa.yaml",
+        "EnemiesUnitZhHans.yaml",
+        "EnemiesUnitZhHant.yaml"
+      ],
+      "path": [
+        "TianziChapterBoss",
+        "Title"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "御驾亲征的有顶天大小姐",
+      "sourceResource": "EnemiesUnitZhHans.yaml",
+      "values": {},
+      "replace": {
+        "ja": "親征する有頂天の御令嬢",
+        "zh-Hant": "御駕親征的有頂天大小姐"
+      },
+      "authorText": {
+        "ja": "比那名居天子",
+        "zh-Hant": "比那名居天子"
       }
     },
     {
@@ -3641,11 +3595,11 @@
         "Brief"
       ],
       "sourceLocale": "zh-Hans",
-      "source": "回合开始时，获得相当于|格挡|值的|绝壁|。\n{PlayerName}的回合开始时，获得{Mana}。",
+      "source": "回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。",
       "sourceResource": "StatusEffectsZhHans.yaml",
       "values": {},
       "replace": {
-        "ja": "ターン開始時、|ブロック|と同量の|絶壁|を得る。\n{PlayerName}のターン開始時、{Mana}を得る。"
+        "ja": "ターン開始時、|ブロック|と同量の|絶壁|を得る。この効果は上限を無視する。\n{PlayerName}のターン開始時、{Mana}を得る。"
       },
       "authorText": {
         "ja": "ターン開始時、|ブロック|を|絶壁|に変換する。ターン開始時にマナを得る。"
@@ -3744,30 +3698,6 @@
       },
       "authorText": {
         "ja": "複数の|凝集|効果が同時に条件を満たした場合、|チョイス|が発動し、条件を満たす中から1つだけ効果を選ぶ。\n「山札のカードを1枚選んで使用する。」を選んだ場合に山札の枚数が0枚の場合、捨て札を山札に加えてシャッフルを1回行う。そのシャッフル後も山札が0枚の場合は|凝集|の発動が取り消され、|絶壁|は消費されずに効果処理を終了する。\n{SelfName}の効果で|禁止|を持つカードを使用した場合、そのカードは|廃棄|される。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "ExhibitsJa.yaml",
-        "ExhibitsZhHans.yaml",
-        "ExhibitsZhHant.yaml"
-      ],
-      "path": [
-        "TianziGoldenCudgel",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "<color=#d7567b>比那名居天子</color>初始自带该展品。\n战斗开始时，获得 {Value1} 点|绝壁|。\n{PlayerName}免疫于|脆弱|，但永远具有|脆弱|效果。\n每当{PlayerName}获得|暂得火力|时，转换为|绝壁|。\n精英敌人卡牌奖励选择数量加一张必定为<color=#d7567b>比那名居天子</color>的罕见牌。\n可以刷新卡牌奖励，限 {Value2} 次。\n可以在隙间小屋|冥想|，重置刷新次数。",
-      "sourceResource": "ExhibitsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "<color=#d7567b>比那名居天子</color>が初期状態で所持している展示品。\n戦闘開始時、|絶壁|{Value1}を得る。\n{PlayerName}は|脆弱化|を受けないが、常に|脆弱化|の効果を受ける。\n{PlayerName}が|臨時火力|を得るたび、それを|絶壁|に変換する。\nエリート戦のカード報酬の選択肢が1つ増え、そのカードは必ず<color=#d7567b>比那名居天子</color>のアンコモンカードになる。\nカード報酬を{Value2}回まで更新できる。\nスキマで|瞑想|を選ぶと、更新回数がリセットされる。"
-      },
-      "authorText": {
-        "ja": "<color=#d7567b>比那名居天子</color>が初期状態で所持している展示品。\n戦闘開始時、|絶壁|{Value1}を得る。\n{PlayerName}免疫于|脆弱|，但永远具有|脆弱|效果。\n{PlayerName}が|臨時火力|を得る場合、代わりに同量の|絶壁|を得る。\nエリート戦のカード報酬の選択肢が1つ増え、そのカードは必ず<color=#d7567b>天子</color>専用のアンコモンカードになる。\nカード報酬を{Value2}回まで再抽選できる。\nスキマで、カード報酬再抽選回数をリセットする|瞑想|が選択できる。"
       }
     },
     {
@@ -4007,30 +3937,6 @@
       },
       "authorText": {
         "ja": "{Damage}ダメージを与える。\n|脱力|{Value1}を与える。\nカードを{Value1}枚引く。\n次の{PlayerName}のターン開始時、{Mana}を得る。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
-        "TianziScarletExecution",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "造成 {Damage} 点伤害。\n|奇偶数|：本回合内，下 {Value1} 张牌伤害翻倍；\n抽 {Value2} 张牌。\n|凝聚 {GatherValue} |：|奇偶|效果数值增加一点。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{Damage}ダメージを与える。\n|奇偶数|：奇数ならこのターン中、次の{Value1}枚のカードのダメージが2倍になる。\n偶数ならカードを{Value2}枚引く。\n|凝集{GatherValue}|：|奇偶数|効果の数値が1増加する。"
-      },
-      "authorText": {
-        "ja": "{Damage}ダメージを与える。\n|奇偶数[奇数]|：このターン中、次に使用する{Value1}枚の攻撃カードのダメージが2倍になる。\n|奇偶数[偶数]|：カードを{Value2}枚引く。\n|凝集{GatherValue}|：|奇偶数|効果の数値が1増加する。"
       }
     },
     {
@@ -5787,6 +5693,30 @@
     },
     {
       "kind": "yaml",
+      "category": "Card",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "CardsJa.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "TianziGrowingBraver",
+        "Description"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "造成 {Damage} 点伤害。\n造成未被阻挡的伤害时，|升级|{SelfName}。",
+      "sourceResource": "CardsZhHans.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{Damage}ダメージを与える。\nこの効果で対象のライフを減らした場合、{SelfName}を|アップグレード|する。"
+      },
+      "authorText": {
+        "ja": "{Damage}ダメージを与える。"
+      }
+    },
+    {
+      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -5991,14 +5921,14 @@
         "Description"
       ],
       "sourceLocale": "zh-Hans",
-      "source": "回合开始时，获得相当于|格挡|值的|绝壁|。\n{PlayerName}的回合开始时，获得{Mana}。",
+      "source": "回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。",
       "sourceResource": "StatusEffectsZhHans.yaml",
       "values": {},
       "replace": {
-        "ja": "ターン開始時、|ブロック|と同量の|絶壁|を得る。\n{PlayerName}のターン開始時、{Mana}を得る。"
+        "ja": "ターン開始時、|ブロック|と同量の|絶壁|を得る。この効果は上限を無視する。\n{PlayerName}のターン開始時、{Mana}を得る。"
       },
       "authorText": {
-        "ja": "{OwnerName}のターン開始時に|ブロック|を全て|絶壁|に変換する。\n{OwnerName}のターン開始時、{Mana}を得る。\n展示品の|月扇|や|ブロック保留|による|ブロック|の持ち越しは、|絶壁|への変換とは別に処理される。"
+        "ja": "回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。"
       }
     },
     {

@@ -831,7 +831,7 @@
       "sourceResource": "CardEn.yaml",
       "values": {
         "zh-Hant": "獲得 {Value1} 點|火力|和|靈力|。",
-        "ja": "{Value1}点の|火力|と|霊力|を得る。",
+        "ja": "|火力|{Value1}と|霊力|{Value1}を得る。",
         "ko": "|화력|과 |영력|을 {Value1} 얻습니다.",
         "es": "Gana {Value1} de |Poder| y |Espíritu|.",
         "fr": "Gagnez {Value1} |Puissance{Value1:plural one='' other='s'}| et |Esprit{Value1:plural one='' other='s'}|.",
@@ -3566,7 +3566,7 @@
       "sourceResource": "HearthStoneEn.yaml",
       "values": {
         "zh-Hant": "【開包】 支付 {0} 點<sprite=\"Point\" name=\"Gold\">, 從一包卡包中選擇並獲得一張卡牌。",
-        "ja": "【パックを開ける】 {0} <sprite=\"Point\" name=\"Gold\">を支払い、パックからカードを1枚選んで入手する。",
+        "ja": "【パックを開ける】{0} <sprite=\"Point\" name=\"Gold\">を支払い、パックからカードを1枚選んで入手する。",
         "ko": "[팩 열기] {0} <sprite=\"Point\" name=\"Gold\">를 지불하고 팩에서 카드 한 장을 골라 얻습니다.",
         "es": "[Abrir un sobre] Paga {0} <sprite=\"Point\" name=\"Gold\"> y elige una carta del sobre.",
         "fr": "[Ouvrir un paquet] Payez {0} <sprite=\"Point\" name=\"Gold\"> et choisissez une carte du paquet.",
@@ -3594,7 +3594,7 @@
       "sourceResource": "HearthStoneEn.yaml",
       "values": {
         "zh-Hant": "【無效】 <sprite=\"Point\" name=\"Gold\">不足",
-        "ja": "【選択不可】 <sprite=\"Point\" name=\"Gold\">が足りない。",
+        "ja": "【選択不可】<sprite=\"Point\" name=\"Gold\">が足りない。",
         "ko": "[선택 불가] <sprite=\"Point\" name=\"Gold\">가 부족합니다.",
         "es": "[No disponible] <sprite=\"Point\" name=\"Gold\"> insuficiente.",
         "fr": "[Indisponible] Pas assez de <sprite=\"Point\" name=\"Gold\">.",
@@ -3650,7 +3650,7 @@
       "sourceResource": "HearthStoneEn.yaml",
       "values": {
         "zh-Hant": "【休憩】 恢復 {0} 點生命。",
-        "ja": "【ひと休みする】 ライフを{0}回復する。",
+        "ja": "【ひと休みする】ライフを{0}回復する。",
         "ko": "[자리에 앉기] 체력을 {0} 회복합니다.",
         "es": "[Tomar asiento] Recupera {0} de vida.",
         "fr": "[Prendre place] Récupérez {0} PV.",

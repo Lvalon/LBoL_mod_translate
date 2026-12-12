@@ -1,0 +1,306 @@
+{
+  "schema": 1,
+  "workshopId": "3853743472",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "_Plugin",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rotating Win Streak",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "轮换连胜",
+        "zh-Hant": "輪換連勝",
+        "ko": "순환 연승",
+        "es": "Racha de victorias rotativa",
+        "fr": "Série de victoires tournante",
+        "de": "Rotierende Siegesserie",
+        "uk": "Ротаційна серія перемог",
+        "ru": "Ротационная серия побед",
+        "hu": "Forgó győzelmi sorozat",
+        "pl": "Rotacyjna seria zwycięstw",
+        "vi": "Chuỗi Thắng Luân Phiên"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "_Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Character Rotation",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "角色轮换",
+        "zh-Hant": "角色輪換",
+        "ko": "캐릭터 순환",
+        "es": "Rotación de personajes",
+        "fr": "Rotation des personnages",
+        "de": "Charakterrotation",
+        "uk": "Ротація персонажів",
+        "ru": "Ротация персонажей",
+        "hu": "Karakterforgatás",
+        "pl": "Rotacja postaci",
+        "vi": "Luân phiên nhân vật"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "RosterMode",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Roster mode",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "阵容模式",
+        "zh-Hant": "陣容模式",
+        "ko": "편성 모드",
+        "es": "Modo de plantilla",
+        "fr": "Mode de liste",
+        "de": "Aufstellungsmodus",
+        "uk": "Режим складу",
+        "ru": "Режим состава",
+        "hu": "Névsor módja",
+        "pl": "Tryb składu",
+        "vi": "Chế độ danh sách"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "RosterMode",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Use the built-in five-character roster or enter a custom roster below.",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "使用内置的五人阵容，或在下方输入自定义阵容。",
+        "zh-Hant": "使用內建的五人陣容，或在下方輸入自訂陣容。",
+        "ko": "기본 제공되는 5인 캐릭터 편성을 사용하거나, 아래에 사용자 지정 편성을 입력하세요.",
+        "es": "Usa la plantilla integrada de cinco personajes o introduce una personalizada más abajo.",
+        "fr": "Utilisez la liste intégrée de cinq personnages ou saisissez une liste personnalisée ci-dessous.",
+        "de": "Verwende die integrierte Aufstellung mit fünf Charakteren oder gib unten eine eigene Aufstellung ein.",
+        "uk": "Використовуйте вбудований склад із п'яти персонажів або введіть власний нижче.",
+        "ru": "Используйте встроенный состав из пяти персонажей или введите свой ниже.",
+        "hu": "Használd a beépített ötkarakteres névsort, vagy adj meg egy egyénit lent.",
+        "pl": "Użyj wbudowanego składu pięciu postaci albo wpisz własny poniżej.",
+        "vi": "Dùng danh sách năm nhân vật có sẵn hoặc nhập danh sách tùy chỉnh bên dưới."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "RosterMode",
+        "Choices",
+        "Vanilla"
+      ],
+      "sourceLocale": "en",
+      "source": "Vanilla",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "原版",
+        "zh-Hant": "原版",
+        "ko": "기본",
+        "es": "Base",
+        "fr": "Base",
+        "de": "Standard",
+        "uk": "Стандартний",
+        "ru": "Стандартный",
+        "hu": "Alap",
+        "pl": "Standardowy",
+        "vi": "Gốc"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "RosterMode",
+        "Choices",
+        "Custom"
+      ],
+      "sourceLocale": "en",
+      "source": "Custom",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "自定义",
+        "zh-Hant": "自訂",
+        "ko": "사용자 지정",
+        "es": "Personalizado",
+        "fr": "Personnalisé",
+        "de": "Benutzerdefiniert",
+        "uk": "Власний",
+        "ru": "Пользовательский",
+        "hu": "Egyéni",
+        "pl": "Własny",
+        "vi": "Tùy chỉnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "CharacterIds",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Custom character roster",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "自定义角色名单",
+        "zh-Hant": "自訂角色名單",
+        "ko": "사용자 지정 캐릭터 목록",
+        "es": "Lista de personajes personalizada",
+        "fr": "Liste de personnages personnalisée",
+        "de": "Eigene Charakterliste",
+        "uk": "Власний список персонажів",
+        "ru": "Свой список персонажей",
+        "hu": "Egyéni karakterlista",
+        "pl": "Własna lista postaci",
+        "vi": "Danh sách nhân vật tùy chỉnh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "CharacterIds",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Only used when Roster mode is Custom. Enter comma-separated character IDs in rotation order. Include IDs from enabled character mods. Changing the effective roster resets streak progress.",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "仅在阵容模式为「自定义」时生效。请按轮换顺序输入以英文逗号分隔的角色 ID，可包含已启用角色模组的 ID。更改实际生效的阵容会重置连胜进度。",
+        "zh-Hant": "僅在陣容模式為「自訂」時生效。請依輪換順序輸入以逗號分隔的角色 ID，可包含已啟用角色模組的 ID。變更實際生效的陣容會重置連勝進度。",
+        "ko": "편성 모드가 '사용자 지정'일 때만 사용됩니다. 순환 순서대로 캐릭터 ID를 쉼표로 구분해 입력하세요. 활성화된 캐릭터 모드의 ID도 넣을 수 있습니다. 실제 적용되는 편성을 바꾸면 연승 진행도가 초기화됩니다.",
+        "es": "Solo se usa cuando el modo de plantilla es Personalizado. Introduce los ID de personaje separados por comas, en el orden de rotación. Incluye los ID de los mods de personajes activados. Cambiar la plantilla efectiva reinicia el progreso de la racha.",
+        "fr": "Utilisé uniquement lorsque le mode de liste est Personnalisé. Saisissez les identifiants de personnage séparés par des virgules, dans l'ordre de rotation. Incluez les identifiants des mods de personnages activés. Modifier la liste effective réinitialise la progression de la série.",
+        "de": "Wird nur verwendet, wenn der Aufstellungsmodus Benutzerdefiniert ist. Gib die Charakter-IDs in Rotationsreihenfolge durch Kommas getrennt ein. Nimm auch IDs aktivierter Charakter-Mods auf. Eine Änderung der tatsächlichen Aufstellung setzt den Serienfortschritt zurück.",
+        "uk": "Використовується лише коли режим складу — Власний. Введіть ID персонажів через кому в порядку ротації. Додайте ID з увімкнених модів персонажів. Зміна фактичного складу скидає прогрес серії.",
+        "ru": "Используется только в режиме состава «Пользовательский». Введите ID персонажей через запятую в порядке ротации. Добавьте ID из включённых модов персонажей. Изменение действующего состава сбрасывает прогресс серии.",
+        "hu": "Csak akkor érvényes, ha a névsor módja Egyéni. Add meg vesszővel elválasztva a karakterazonosítókat a forgatás sorrendjében. Szerepeltesd a bekapcsolt karakter-modok azonosítóit is. A ténylegesen érvényes névsor módosítása nullázza a sorozat előrehaladását.",
+        "pl": "Używane tylko wtedy, gdy tryb składu to Własny. Wpisz identyfikatory postaci oddzielone przecinkami w kolejności rotacji. Uwzględnij identyfikatory z włączonych modów postaci. Zmiana faktycznego składu resetuje postęp serii.",
+        "vi": "Chỉ dùng khi chế độ danh sách là Tùy chỉnh. Nhập ID nhân vật cách nhau bằng dấu phẩy theo thứ tự luân phiên, gồm cả ID từ các mod nhân vật đang bật. Đổi danh sách đang áp dụng sẽ đặt lại tiến độ chuỗi."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "RequirePerfectResolution",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Require Perfect resolution",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "要求完美解决",
+        "zh-Hant": "要求完美解決",
+        "ko": "완벽한 해결 필수",
+        "es": "Exigir resolución perfecta",
+        "fr": "Exiger une résolution parfaite",
+        "de": "Perfekte Lösung erforderlich",
+        "uk": "Вимагати ідеального вирішення",
+        "ru": "Требовать идеального разрешения",
+        "hu": "Tökéletes megoldás megkövetelése",
+        "pl": "Wymagaj perfekcyjnego rozwiązania",
+        "vi": "Yêu cầu giải quyết triệt để"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RotatingWinStreak",
+      "resources": [
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+        "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsJa.yaml"
+      ],
+      "path": [
+        "Rotation",
+        "RequirePerfectResolution",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When enabled, only a True End counts as a win. A normal ending, including losing at Seija, ends the Perfect-resolution streak.",
+      "sourceResource": "RotatingWinStreak.Resources.Localization.ConfigPanel.ModConfigsEn.yaml",
+      "values": {
+        "zh-Hans": "启用后，只有真结局才算胜利。普通结局（包括败给鬼人正邪）会终止「完美解决」连胜。",
+        "zh-Hant": "啟用後，只有真結局才算勝利。普通結局（包括敗給鬼人正邪）會終止「完美解決」連勝。",
+        "ko": "활성화하면 트루 엔딩만 승리로 인정됩니다. 키진 세이자에게 패배하는 경우를 포함한 일반 엔딩은 완벽한 해결 연승을 끝냅니다.",
+        "es": "Si se activa, solo el Final verdadero cuenta como victoria. Un final normal, incluida una derrota ante Seija, termina la racha de resolución perfecta.",
+        "fr": "Si cette option est activée, seule la vraie fin compte comme une victoire. Une fin normale, y compris une défaite face à Kijin Seija, met fin à la série de résolutions parfaites.",
+        "de": "Wenn aktiviert, zählt nur das wahre Ende als Sieg. Ein normales Ende, auch eine Niederlage gegen Seija, beendet die Serie perfekter Lösungen.",
+        "uk": "Якщо ввімкнено, перемогою вважається лише справжня кінцівка. Звичайна кінцівка, зокрема поразка від Сейджі, перериває серію ідеальних вирішень.",
+        "ru": "Если включено, победой считается только истинная концовка. Обычная концовка, включая поражение от Сэйдзи, прерывает серию идеальных разрешений.",
+        "hu": "Bekapcsolva csak a valódi befejezés számít győzelemnek. A normál befejezés, beleértve a Seijától elszenvedett vereséget is, megszakítja a tökéletes megoldások sorozatát.",
+        "pl": "Gdy włączone, tylko prawdziwe zakończenie liczy się jako zwycięstwo. Zwykłe zakończenie, także porażka z Seiją, przerywa serię perfekcyjnych rozwiązań.",
+        "vi": "Khi bật, chỉ Kết thúc thật mới được tính là thắng. Kết thúc thường, kể cả thua trước Seija, sẽ chấm dứt chuỗi giải quyết triệt để."
+      }
+    }
+  ]
+}

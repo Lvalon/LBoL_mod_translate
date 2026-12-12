@@ -700,32 +700,6 @@
     },
     {
       "kind": "yaml",
-      "category": "UltimateSkill",
-      "assembly": "SanaeMod",
-      "resources": [
-        "UltimateSkillsEn.yaml",
-        "UltimateSkillsJa.yaml",
-        "UltimateSkillsZhHans.yaml"
-      ],
-      "path": [
-        "SanaeFrogSign",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Consume up to {FaithCostCap} |Faith|, then deal 5+X damage (X is the |Faith| consumed). ({Damage})\nGain {DisplayShield} |Barrier|.\nAdd a |Kagura| to the hand - its values equal half the |Faith| consumed by this Ultimate Skill.\n|Accurate|",
-      "sourceResource": "UltimateSkillsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "最大{FaithCostCap}|信仰値|を消費し、5+Xダメージ（Xは消費した|信仰値|）を与える。（{Damage}）\n{DisplayShield}|バリア|を得る。\n手札に|御神楽|を1枚加える――その数値はこのスペルカードで消費した|信仰値|の半分に等しい。\n|精密|",
-        "zh-Hans": "消耗最多 {FaithCostCap} 点|信仰值|，造成 5 + X 点伤害（X为消耗的|信仰值|） ({Damage})。\n获得 {DisplayShield} 点|护盾|。\n将一张|御神乐|加入手中 —— 它的数值为你使用本次符卡消耗的|信仰值|的一半。\n|精准|"
-      },
-      "authorText": {
-        "ja": "最大{FaithCostCap}|信仰値|を消費し、5+Xダメージ（Xは消費した|信仰値|）を与える。（{Damage}）\n{DisplayShield}|バリア|を得る。\n手札に|御神楽|を1枚加える――その数値はこの符卡で消費した|信仰値|の半分に等しい。\n|精密|",
-        "zh-Hans": "消耗最多 {FaithCostCap} 点|信仰值|，造成 5 + X 点伤害（X为消耗的|信仰值|） ({Damage})。\n获得 {DisplayShield} 点|护盾|。\n将一张 御神乐 加入手中 —— 它的数值为你释放本次符卡消耗的|信仰值|的一半。\n|精准|"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "Card",
       "assembly": "SanaeMod",
       "resources": [
@@ -798,32 +772,6 @@
       },
       "authorText": {
         "ja": "風符「星の落下」"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "SanaeMod",
-      "resources": [
-        "CardsEn.yaml",
-        "CardsJa.yaml",
-        "CardsZhHans.yaml"
-      ],
-      "path": [
-        "SanaeMiracleFestival",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {RitualMana}.\nChoose 1 card from {Value1} |p:perfect card| and add it to the hand; it is already |Upgrade|d.",
-      "sourceResource": "CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{RitualMana}を得る。\n{Value1}枚の|p:完璧なカード|から1枚選んで手札に加える。それは既に|アップグレード|されている。",
-        "zh-Hans": "获得{RitualMana}。\n从 {Value1} 张|p:完美的卡牌|中选择一张加入手中，它已|升级|。"
-      },
-      "authorText": {
-        "ja": "{RitualMana}を得る。\n{Value1}枚の|p:完璧なカード|から1枚選んで手札に加える。それは既にアップグレードされている。",
-        "zh-Hans": "获得 {RitualMana}。\n从 {Value1} 张|p:完美的卡牌|中选择一张加入手中，它已|升级|。"
       }
     },
     {
@@ -1482,12 +1430,10 @@
       "sourceResource": "CardsEn.yaml",
       "values": {},
       "replace": {
-        "ja": "|天衣無縫|{Value1}を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
-        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|，在每个回合开始时随机切换当前的|天气|。这个效果不会叠加。"
+        "ja": "|天衣無縫|{Value1}を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。"
       },
       "authorText": {
-        "ja": "{Value1}ターン|天衣無縫|を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
-        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|。\n在每个回合开始时，随机切换当前的|天气|。\n这个效果不会叠加。"
+        "ja": "{Value1}ターン|天衣無縫|を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。"
       }
     },
     {
@@ -2430,30 +2376,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "SanaeMod",
-      "resources": [
-        "CardsEn.yaml",
-        "CardsJa.yaml",
-        "CardsZhHans.yaml"
-      ],
-      "path": [
-        "SanaeLakeFrog",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\">.\nGain {Value1} |Faith|.",
-      "sourceResource": "CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "<sprite=\"Point\" name=\"Power\">{Value1}を得る。\n|信仰値|{Value1}を得る。"
-      },
-      "authorText": {
-        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{Value1}|信仰値|を得る。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "SanaeMod",
       "resources": [
@@ -3114,12 +3036,10 @@
       "sourceResource": "CardsEn.yaml",
       "values": {},
       "replace": {
-        "ja": "|天衣無縫|{Value1}を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
-        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|，在每个回合开始时随机切换当前的|天气|。这个效果不会叠加。"
+        "ja": "|天衣無縫|{Value1}を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。"
       },
       "authorText": {
-        "ja": "{Value1}ターン|天衣無縫|を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。",
-        "zh-Hans": "获得 {Value1} 回合|天衣无缝|。\n获得|天气|。\n在每个回合开始时，随机切换当前的|天气|。\n这个效果不会叠加。"
+        "ja": "{Value1}ターン|天衣無縫|を得る。\n|天気|を得る。各ターン開始時、現在の|天気|をランダムに切り替える。この効果は重複しない。"
       }
     },
     {
@@ -3790,30 +3710,6 @@
       },
       "authorText": {
         "ja": "{Damage}ダメージを与える。\n{Value1}|毒|を与える。\n|d:初見：{Value2}点の信仰値を得る。|"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "SanaeMod",
-      "resources": [
-        "CardsEn.yaml",
-        "CardsJa.yaml",
-        "CardsZhHans.yaml"
-      ],
-      "path": [
-        "SanaeLakeFrog",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Value1} <sprite=\"Point\" name=\"Power\">.\nGain {Value1} |Faith|.",
-      "sourceResource": "CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "<sprite=\"Point\" name=\"Power\">{Value1}を得る。\n|信仰値|{Value1}を得る。"
-      },
-      "authorText": {
-        "ja": "{Value1}<sprite=\"Point\" name=\"Power\">を得る。\n{Value1}|信仰値|を得る。"
       }
     },
     {
