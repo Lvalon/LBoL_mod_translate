@@ -24,7 +24,7 @@
         "es": "Meiling",
         "fr": "Meiling",
         "de": "Meiling",
-        "uk": "Мейлін",
+        "uk": "Мейлінґ",
         "ru": "Мэйлин",
         "hu": "Meiling",
         "pl": "Meiling",
@@ -5824,7 +5824,7 @@
         "es": "Meiling, la guardiana perezosa",
         "fr": "Meiling, gardienne paresseuse",
         "de": "Meiling, faule Torwächterin",
-        "uk": "Мейлін, лінива брамниця",
+        "uk": "Мейлінґ, лінива брамниця",
         "ru": "Мэйлин, ленивая привратница",
         "hu": "Meiling, a lusta kapuőr",
         "pl": "Meiling, leniwa strażniczka bramy",
@@ -6227,14 +6227,14 @@
       "sourceResource": "localization/CardsEn.yaml",
       "values": {
         "zh-Hant": "不動的圖書館帕秋莉",
-        "es": "Patchouli, la Gran Biblioteca Inmóvil",
-        "fr": "Patchouli, la Grande Bibliothèque immobile",
-        "de": "Patchouli, die Unbewegliche Große Bibliothek",
-        "uk": "Пачіюлі, Нерухома велика бібліотека",
-        "ru": "Пачули, Неподвижная великая колода",
-        "hu": "Patchouli, a Mozdulatlan Nagy Könyvtár",
-        "pl": "Patchouli, Nieruchoma Wielka Biblioteka",
-        "vi": "Patchouli, Đại Thư Viện Bất Động"
+        "es": "Patchouli, la Gran biblioteca inamovible",
+        "fr": "Patchouli, la Grande Bibliothèque Immobile",
+        "de": "Patchouli, die Große unbewegliche Bibliothek",
+        "uk": "Пачіюлі, Нерухома Велична Бібліотека",
+        "ru": "Пачули, Великая неподвижная библиотека",
+        "hu": "Patchouli, a Mozdulatlan Nagyszerű Könyvtár",
+        "pl": "Patchouli, Wielka Nieruchoma Biblioteka",
+        "vi": "Patchouli, Thư Viện Khổng Lồ Bất Động"
       }
     },
     {
@@ -6376,7 +6376,7 @@
         "fr": "{FriendU}Ajoutez 1 carte |Grande Bibliothèque Immobile| à votre main. Elle |coûte temporairement| <sprite=\"ManaSprite\" name=\"0\">.",
         "de": "{FriendU}Füge deiner Hand 1 Karte |Große unbewegliche Bibliothek| hinzu. Sie |kostet vorübergehend| <sprite=\"ManaSprite\" name=\"0\">.",
         "uk": "{FriendU}Додай 1 карту |Нерухома Велична Бібліотека| в руку. Вона |тимчасово коштує| <sprite=\"ManaSprite\" name=\"0\">.",
-        "ru": "{FriendU}Добавь 1 карту |Великая неподвижная колода| в руку. Она |временно стоит| <sprite=\"ManaSprite\" name=\"0\">.",
+        "ru": "{FriendU}Добавь 1 карту |Великая неподвижная библиотека| в руку. Она |временно стоит| <sprite=\"ManaSprite\" name=\"0\">.",
         "hu": "{FriendU}Tegyél a kezedbe 1 |A Mozdulatlan Nagyszerű Könyvtár| kártyát. A kártya |ideiglenesen ennyibe kerül:| <sprite=\"ManaSprite\" name=\"0\">.",
         "pl": "{FriendU}Dodaj 1 kartę |Wielka Nieruchoma Biblioteka| na rękę. Jej |tymczasowy koszt| wynosi <sprite=\"ManaSprite\" name=\"0\">.",
         "vi": "{FriendU}Thêm 1 lá |Thư Viện Khổng Lồ Bất Động| vào tay. Lá đó |tạm thời tốn| <sprite=\"ManaSprite\" name=\"0\">."
@@ -6405,7 +6405,7 @@
         "fr": "{FriendU}Ajoutez 1 carte |Grande Bibliothèque Immobile| améliorée à la main. Elle |coûte temporairement| <sprite=\"ManaSprite\" name=\"0\">.",
         "de": "{FriendU}Füge deiner Hand 1 aufgewertete Karte |Große unbewegliche Bibliothek| hinzu. Sie |kostet vorübergehend| <sprite=\"ManaSprite\" name=\"0\">.",
         "uk": "{FriendU}Додай 1 покращену карту |Нерухома Велична Бібліотека| в руку. Вона |тимчасово коштує| <sprite=\"ManaSprite\" name=\"0\">.",
-        "ru": "{FriendU}Добавь 1 улучшенную карту |Великая неподвижная колода| в руку. Она |временно стоит| <sprite=\"ManaSprite\" name=\"0\">.",
+        "ru": "{FriendU}Добавь 1 улучшенную карту |Великая неподвижная библиотека| в руку. Она |временно стоит| <sprite=\"ManaSprite\" name=\"0\">.",
         "hu": "{FriendU}Tegyél a kezedbe 1 fejlesztett |A Mozdulatlan Nagyszerű Könyvtár| kártyát. A kártya |ideiglenesen ennyibe kerül:| <sprite=\"ManaSprite\" name=\"0\">.",
         "pl": "{FriendU}Dodaj na rękę 1 ulepszoną kartę |Wielka Nieruchoma Biblioteka|. Jej |tymczasowy koszt| wynosi <sprite=\"ManaSprite\" name=\"0\">.",
         "vi": "{FriendU}Thêm 1 lá |Thư Viện Khổng Lồ Bất Động| đã nâng cấp vào tay. Lá đó |tạm thời tốn| <sprite=\"ManaSprite\" name=\"0\">."
@@ -9710,7 +9710,7 @@
         "es": "Los combates contra Meiling y Larva no cuentan como combates de élite.\nAparece en: Actos 1–3.\nCondición de aparición: Ninguna.\nLímite de completado: Sin límite.",
         "fr": "Les combats contre Meiling et Larva ne comptent pas comme des combats d’élite.\nApparaît dans : Actes 1–3.\nCondition d’apparition : Aucune.\nLimite d’accomplissement : Sans limite.",
         "de": "Kämpfe gegen Meiling und Larva zählen nicht als Elitekämpfe.\nErscheint in: Akte 1–3.\nVoraussetzung: Keine.\nAbschlusslimit: Unbegrenzt.",
-        "uk": "Бої проти цих супротивниць не вважаються елітними: Мейлін і Ларва.\nЗ’являється: Акти 1–3.\nУмова появи: Немає.\nЛіміт виконання: Без обмежень.",
+        "uk": "Бої проти цих супротивниць не вважаються елітними: Мейлінґ і Ларва.\nЗ’являється: Акти 1–3.\nУмова появи: Немає.\nЛіміт виконання: Без обмежень.",
         "ru": "Бои против этих соперниц не считаются элитными: Мэйлин и Ларва.\nПоявляется: Акты 1–3.\nУсловие появления: Нет.\nЛимит выполнения: Без ограничений.",
         "hu": "A Meiling és Larva elleni harcok nem számítanak elit harcnak.\nMegjelenés: 1–3. felvonás.\nMegjelenés feltétele: Nincs.\nTeljesítési korlát: Korlátlan.",
         "pl": "Walki z tymi postaciami nie liczą się jako walki elitarne: Meiling i Larva.\nPojawia się: Akty 1–3.\nWarunek pojawienia się: Brak.\nLimit ukończeń: Bez limitu.",
@@ -17540,7 +17540,7 @@
         "es": "Al llegar a 0 las cargas de Desafío, Meiling abandona el combate.\nDesafío pierde 1 carga cada turno.",
         "fr": "Quand les charges de Défi tombent à 0, Meiling quitte le combat.\nDéfi perd 1 charge par tour.",
         "de": "Sobald Herausforderung 0 Stapel erreicht, verlässt Meiling den Kampf.\nHerausforderung verliert jeden Zug 1 Stapel.",
-        "uk": "Коли кількість зарядів «Виклик» падає до 0, Мейлін виходить із бою.\n«Виклик» втрачає 1 заряд щохідно.",
+        "uk": "Коли кількість зарядів «Виклик» падає до 0, Мейлінґ виходить із бою.\n«Виклик» втрачає 1 заряд щохідно.",
         "ru": "Когда число зарядов «Вызов» доходит до 0, Мэйлин покидает бой.\n«Вызов» теряет 1 заряд за ход.",
         "hu": "Ha a Kihívás jelzői elfogynak, Meiling elhagyja a harcot.\nA Kihívás körönként 1 jelzőt veszít.",
         "pl": "Gdy liczba ładunków Wyzwania spadnie do 0, Meiling opuszcza walkę.\nWyzwanie traci 1 ładunek co turę.",
@@ -17569,7 +17569,7 @@
         "es": "Al llegar a 0 las cargas de Desafío, Meiling abandona el combate.\nDesafío pierde 1 carga cada turno.",
         "fr": "Quand les charges de Défi tombent à 0, Meiling quitte le combat.\nDéfi perd 1 charge par tour.",
         "de": "Sobald Herausforderung 0 Stapel erreicht, verlässt Meiling den Kampf.\nHerausforderung verliert jeden Zug 1 Stapel.",
-        "uk": "Коли кількість зарядів «Виклик» падає до 0, Мейлін виходить із бою.\n«Виклик» втрачає 1 заряд щохідно.",
+        "uk": "Коли кількість зарядів «Виклик» падає до 0, Мейлінґ виходить із бою.\n«Виклик» втрачає 1 заряд щохідно.",
         "ru": "Когда число зарядов «Вызов» доходит до 0, Мэйлин покидает бой.\n«Вызов» теряет 1 заряд за ход.",
         "hu": "Ha a Kihívás jelzői elfogynak, Meiling elhagyja a harcot.\nA Kihívás körönként 1 jelzőt veszít.",
         "pl": "Gdy liczba ładunków Wyzwania spadnie do 0, Meiling opuszcza walkę.\nWyzwanie traci 1 ładunek co turę.",
@@ -22064,7 +22064,7 @@
         "es": "Refuerzo carmesí (Meiling)",
         "fr": "Bonus cramoisi (Meiling)",
         "de": "Karmesinrote Stärkung (Meiling)",
-        "uk": "Багряне посилення (Мейлін)",
+        "uk": "Багряне посилення (Мейлінґ)",
         "ru": "Багровое усиление (Мэйлин)",
         "hu": "Karmazsin erősítés (Meiling)",
         "pl": "Karmazynowe wzmocnienie (Meiling)",
@@ -27961,6 +27961,33 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreShopVisitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:0b7014f"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre has arrived at the shop. What should she do now?",
+      "values": {
+        "zh-Hant": "芙蘭到了商店，她現在應該做什麼呢？",
+        "es": "Flandre ha llegado a la tienda. ¿Qué debería hacer ahora?",
+        "fr": "Flandre est arrivée à la boutique. Que devrait-elle faire maintenant ?",
+        "de": "Flandre ist im Laden angekommen. Was soll sie jetzt tun?",
+        "uk": "Фландр прибула до крамниці. Що ж їй тепер робити?",
+        "ru": "Фландр пришла в лавку. Что же ей теперь делать?",
+        "hu": "Flandre megérkezett a boltba. Mit tegyen most?",
+        "pl": "Flandre dotarła do sklepu. Co powinna teraz zrobić?",
+        "vi": "Flandre đã đến cửa hàng. Giờ cô bé nên làm gì đây?"
+      },
+      "originalChinese": "芙兰到了商店，她现在应该做什么呢？",
+      "runners": [
+        "flandretheadventurer_FlandreShopVisit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreShopVisitDialog",
       "method": "MakeScript",
@@ -28069,6 +28096,87 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreShopVisitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:bb6f970"
+      ],
+      "sourceLocale": "en",
+      "source": "Won't you play with me anymore~",
+      "values": {
+        "zh-Hant": "不陪我玩了嘛~",
+        "es": "¿Ya no quieres jugar más conmigo~?",
+        "fr": "Tu ne veux plus jouer avec moi~",
+        "de": "Spielst du etwa nicht mehr mit mir~",
+        "uk": "Ти більше не гратимешся зі мною~",
+        "ru": "Ты больше не будешь со мной играть~",
+        "hu": "Már nem játszol velem~",
+        "pl": "Już się ze mną nie pobawisz~",
+        "vi": "Không chơi với tớ nữa sao~"
+      },
+      "originalChinese": "不陪我玩了嘛~",
+      "runners": [
+        "flandretheadventurer_FlandreShopVisit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreShopVisitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:eb6fe29"
+      ],
+      "sourceLocale": "en",
+      "source": "Attacking a merchant?! You have been blacklisted.",
+      "values": {
+        "zh-Hant": "商人也敢攻擊！你被加入黑名單了。",
+        "es": "¡¿Atacar a un comerciante?! Has entrado en la lista negra.",
+        "fr": "Attaquer un marchand ?! Tu es sur la liste noire.",
+        "de": "Einen Händler angreifen?! Du stehst jetzt auf der schwarzen Liste.",
+        "uk": "Напасти на торговця?! Тебе внесено до чорного списку.",
+        "ru": "Напасть на торговца?! Ты в чёрном списке.",
+        "hu": "Egy kereskedőt megtámadni?! Feketelistára kerültél.",
+        "pl": "Atakować kupca?! Trafiasz na czarną listę.",
+        "vi": "Dám tấn công cả thương nhân?! Ngươi đã bị đưa vào sổ đen."
+      },
+      "originalChinese": "商人也敢攻击！你被加入黑名单了。",
+      "runners": [
+        "flandretheadventurer_FlandreShopVisit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:4aea05c"
+      ],
+      "sourceLocale": "en",
+      "source": "Found you at last! It's dangerous out there. The young mistress wants you home right this instant.",
+      "values": {
+        "zh-Hant": "終於找到你了！外面危險，大小姐希望你能立刻馬上回家。",
+        "es": "¡Por fin la encuentro! Ahí fuera es peligroso. La señora quiere que vuelva a casa ahora mismo.",
+        "fr": "Enfin, je vous trouve ! C’est dangereux dehors. Mademoiselle veut que vous rentriez immédiatement.",
+        "de": "Endlich habe ich Sie gefunden! Draußen ist es gefährlich. Die junge Herrin will, dass Sie sofort nach Hause kommen.",
+        "uk": "Нарешті я вас знайшла! Там небезпечно. Пані хоче, щоб ви негайно повернулися додому.",
+        "ru": "Наконец-то я вас нашла! Снаружи опасно. Госпожа хочет, чтобы вы сию же минуту вернулись домой.",
+        "hu": "Végre megtaláltam! Odakint veszélyes. Az Úrnő azt akarja, hogy azonnal hazajöjjön.",
+        "pl": "Nareszcie panienkę znalazłam! Na zewnątrz jest niebezpiecznie. Milady chce, żeby panienka natychmiast wróciła do domu.",
+        "vi": "Cuối cùng cũng tìm thấy nhị tiểu thư rồi! Bên ngoài nguy hiểm lắm. Đại tiểu thư muốn cô về nhà ngay lập tức."
+      },
+      "originalChinese": "终于找到你了！外面危险，大小姐希望你能立刻马上回家。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
       "method": "MakeScript",
@@ -28082,7 +28190,7 @@
         "es": "[Ven a jugar conmigo] Añade |Meiling, la guardiana perezosa| a la biblioteca. Pierde 10 de vida.",
         "fr": "[Viens jouer avec moi] Ajoutez |Meiling, gardienne paresseuse| à la bibliothèque. Perdez 10 points de vie.",
         "de": "[Spiel mit mir] Füge |Meiling, faule Torwächterin| deiner Bibliothek hinzu. Verliere 10 Leben.",
-        "uk": "[Пограй зі мною] Додай |Мейлін, лінива брамниця| до бібліотеки. Втрачаєш 10 од. життя.",
+        "uk": "[Пограй зі мною] Додай |Мейлінґ, лінива брамниця| до бібліотеки. Втрачаєш 10 од. життя.",
         "ru": "[Поиграй со мной] Добавь |Мэйлин, ленивая привратница| в колоду. Теряешь 10 ед. здоровья.",
         "hu": "[Játssz velem] Tedd a könyvtáradba ezt a kártyát: |Meiling, a lusta kapuőr|. Veszítesz 10 életerőt.",
         "pl": "[Pobaw się ze mną] Dodaj |Meiling, leniwa strażniczka bramy| do biblioteki. Strać 10 pkt. życia.",
@@ -28136,13 +28244,175 @@
         "es": "[Juego danmaku] Empieza un combate. Rival: Meiling.",
         "fr": "[Jeu de danmaku] Lance un combat. Adversaire : Meiling.",
         "de": "[Danmaku-Spiel] Beginne einen Kampf. Gegner: Meiling.",
-        "uk": "[Гра в данмаку] Починається бій. Суперник: Мейлін.",
+        "uk": "[Гра в данмаку] Починається бій. Суперник: Мейлінґ.",
         "ru": "[Игра в данмаку] Начинается бой. Противник: Мэйлин.",
         "hu": "[Danmaku-játék] Harc kezdődik. Ellenfél: Meiling.",
         "pl": "[Zabawa w danmaku] Rozpoczyna walkę. Przeciwnik: Meiling.",
         "vi": "[Trò chơi đạn mạc] Bắt đầu trận đấu. Đối thủ: Meiling."
       },
       "originalChinese": "【弹幕游戏】进入与美铃的战斗",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:0ae9a10"
+      ],
+      "sourceLocale": "en",
+      "source": "If it's that dangerous~ then you escort me, Meiling~",
+      "values": {
+        "zh-Hant": "既然這麼危險~那美鈴你來護送我吧~",
+        "es": "Si es tan peligroso~ entonces escóltame tú, Meiling~",
+        "fr": "Si c’est si dangereux~ alors escorte-moi, Meiling~",
+        "de": "Wenn es so gefährlich ist~ dann begleite du mich doch, Meiling~",
+        "uk": "Якщо там так небезпечно~ то супроводжуй мене, Мейлінґ~",
+        "ru": "Раз уж так опасно~ тогда ты меня и сопровождай, Мэйлин~",
+        "hu": "Ha ennyire veszélyes~ akkor kísérj el te, Meiling~",
+        "pl": "Skoro jest tak niebezpiecznie~ to ty mnie eskortuj, Meiling~",
+        "vi": "Nếu nguy hiểm thế~ thì Meiling hộ tống tớ đi~"
+      },
+      "originalChinese": "既然这么危险~那美铃你来护送我吧~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:1ae9ba3"
+      ],
+      "sourceLocale": "en",
+      "source": "The young mistress is going to scold me again... TaT",
+      "values": {
+        "zh-Hant": "又要被大小姐責怪了TaT",
+        "es": "La señora me va a regañar otra vez... TaT",
+        "fr": "Mademoiselle va encore me gronder... TaT",
+        "de": "Die junge Herrin wird mich wieder ausschimpfen... TaT",
+        "uk": "Пані знову мене сваритиме... TaT",
+        "ru": "Госпожа опять будет меня ругать... TaT",
+        "hu": "Az Úrnő megint meg fog szidni... TaT",
+        "pl": "Milady znowu mnie zbeszta... TaT",
+        "vi": "Lại sắp bị đại tiểu thư mắng rồi... TaT"
+      },
+      "originalChinese": "又要被大小姐责怪了TaT",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:2ae9d36"
+      ],
+      "sourceLocale": "en",
+      "source": "Meiling joined as a companion!",
+      "values": {
+        "zh-Hant": "美鈴 成為了 同伴！",
+        "es": "¡Meiling se ha unido como compañera!",
+        "fr": "Meiling rejoint l’équipe en tant qu’alliée !",
+        "de": "Meiling schließt sich als Gefährtin an!",
+        "uk": "Мейлінґ приєдналася як супутниця!",
+        "ru": "Мэйлин присоединилась как спутница!",
+        "hu": "Meiling társként csatlakozott!",
+        "pl": "Meiling dołączyła jako towarzyszka!",
+        "vi": "Meiling đã gia nhập làm bạn đồng hành!"
+      },
+      "originalChinese": "美铃 成为了 同伴！",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:3ae9ec9"
+      ],
+      "sourceLocale": "en",
+      "source": "Look, a flying saucer over there!",
+      "values": {
+        "zh-Hant": "那裏有飛碟！",
+        "es": "¡Mira, un platillo volante allí!",
+        "fr": "Regarde, une soucoupe volante, là-bas !",
+        "de": "Schau mal, da drüben ist eine fliegende Untertasse!",
+        "uk": "Дивись, там літаюча тарілка!",
+        "ru": "Смотри, там летающая тарелка!",
+        "hu": "Nézd, ott egy repülő csészealj!",
+        "pl": "Patrz, tam jest latający talerz!",
+        "vi": "Nhìn kìa, ở đằng kia có đĩa bay!"
+      },
+      "originalChinese": "那里有飞碟！",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:caeacf4"
+      ],
+      "sourceLocale": "en",
+      "source": "Huh? (looks behind her)",
+      "values": {
+        "zh-Hant": "啊？（向後看）",
+        "es": "¿Eh? (mira hacia atrás)",
+        "fr": "Hein ? (regarde derrière elle)",
+        "de": "Hä? (dreht sich um)",
+        "uk": "Га? (озирається)",
+        "ru": "А? (оглядывается)",
+        "hu": "Mi? (hátranéz)",
+        "pl": "Hę? (ogląda się za siebie)",
+        "vi": "Hả? (quay ra sau nhìn)"
+      },
+      "originalChinese": "啊？（向后看）",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:daeae87"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre slipped away quickly, using her usual trick.",
+      "values": {
+        "zh-Hant": "芙蘭朵露使用老辦法快速溜走了。",
+        "es": "Flandre se escabulló rápidamente con su truco de siempre.",
+        "fr": "Flandre s’est vite éclipsée grâce à son tour habituel.",
+        "de": "Mit ihrem üblichen Trick schlich sich Flandre schnell davon.",
+        "uk": "Фландр швидко вислизнула, скориставшись своїм звичним трюком.",
+        "ru": "Фландр быстро ускользнула, воспользовавшись своим обычным трюком.",
+        "hu": "Flandre a szokásos trükkjével gyorsan elillant.",
+        "pl": "Flandre szybko się wymknęła swoim zwykłym sposobem.",
+        "vi": "Flandre dùng chiêu cũ lẻn đi thật nhanh."
+      },
+      "originalChinese": "芙兰朵露使用老办法快速溜走了。",
       "runners": [
         "Adventure/flandretheadventurer_FlandreFindFlan"
       ]
@@ -28172,6 +28442,87 @@
       "originalChinese": "【真好玩喵】获得 50 点<sprite=\"Point\" name=\"Gold\">，获得 75 点贤者之石碎片",
       "runners": [
         "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:fe8d07a"
+      ],
+      "sourceLocale": "en",
+      "source": "It seems the young lady has grown a lot. I shall take my leave now. (Getting beaten up should still count as a report, right?)",
+      "values": {
+        "zh-Hant": "看來妹妹大人已經成長了許多，那麼我就先行告退了。（被揍了一頓也是可以交差的吧？）",
+        "es": "Parece que la señorita ha crecido mucho. Entonces me retiro. (Que me hayan dado una paliza también cuenta como informe, ¿no?)",
+        "fr": "On dirait que la petite demoiselle a beaucoup grandi. Je vais donc prendre congé. (Me faire tabasser, ça compte quand même comme un rapport, non ?)",
+        "de": "Die kleine Herrin ist wohl ganz schön gewachsen. Dann ziehe ich mich jetzt zurück. (Verprügelt zu werden zählt doch auch als Bericht, oder?)",
+        "uk": "Схоже, юна пані дуже виросла. Тоді я, мабуть, відкланяюся. (Те, що мене відлупцювали, теж зійде за звіт, правда ж?)",
+        "ru": "Похоже, юная госпожа сильно повзрослела. Что ж, позвольте откланяться. (То, что меня отлупили, ведь тоже сойдёт за отчёт, да?)",
+        "hu": "Úgy tűnik, a kisasszony sokat fejlődött. Akkor én most távozom. (Az is beszámolónak számít, hogy elagyabugyáltak, ugye?)",
+        "pl": "Wygląda na to, że panienka bardzo dorosła. W takim razie się oddalę. (To, że dostałam lanie, też się liczy jako raport, prawda?)",
+        "vi": "Có vẻ nhị tiểu thư đã trưởng thành nhiều rồi. Vậy tôi xin cáo lui trước. (Bị đánh một trận chắc cũng coi như báo cáo được nhỉ?)"
+      },
+      "originalChinese": "看来妹妹大人已经成长了许多，那么我就先行告退了。（被揍了一顿也是可以交差的吧？）",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreFindFlanDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:ee8cee7"
+      ],
+      "sourceLocale": "en",
+      "source": "Come play with me more from now on~",
+      "values": {
+        "zh-Hant": "以後多陪我玩哦~",
+        "es": "A partir de ahora, ven a jugar más conmigo~",
+        "fr": "À partir de maintenant, viens jouer plus souvent avec moi~",
+        "de": "Spiel ab jetzt öfter mit mir~",
+        "uk": "Відтепер частіше грайся зі мною~",
+        "ru": "Отныне играй со мной почаще~",
+        "hu": "Mostantól játssz velem többet~",
+        "pl": "Od teraz baw się ze mną częściej~",
+        "vi": "Sau này chơi với tớ nhiều hơn nhé~"
+      },
+      "originalChinese": "以后多陪我玩哦~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreFindFlan"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:b54594d"
+      ],
+      "sourceLocale": "en",
+      "source": "Now now, young mistress, no more playing around~ Go home, or I will have to discipline you properly~",
+      "values": {
+        "zh-Hant": "好了妹妹大人，不可以貪玩了哦~快回家，不然就要好好調教你了~",
+        "es": "Vamos, vamos, señorita, se acabó el juego~ Vuelva a casa o tendré que disciplinarla como es debido~",
+        "fr": "Allons, allons, petite demoiselle, fini de jouer~ Rentrez à la maison, ou je devrai vous discipliner comme il se doit~",
+        "de": "Na, na, kleine Herrin, jetzt wird nicht mehr herumgespielt~ Gehen Sie nach Hause, sonst muss ich Sie ordentlich erziehen~",
+        "uk": "Ну-ну, юна пані, досить бавитися~ Ідіть додому, бо інакше мені доведеться як слід вас приборкати~",
+        "ru": "Ну-ну, юная госпожа, хватит баловаться~ Идите домой, а не то мне придётся как следует вас воспитать~",
+        "hu": "Nana, kisasszony, elég a játszadozásból~ Menjen haza, különben alaposan meg kell nevelnem~",
+        "pl": "No już, panienko, koniec zabawy~ Proszę wracać do domu, bo inaczej będę musiała panienkę porządnie wychować~",
+        "vi": "Thôi nào nhị tiểu thư, không được ham chơi nữa đâu~ Mau về nhà đi, không thì em phải dạy dỗ cô một trận ra trò đấy~"
+      },
+      "originalChinese": "好了妹妹大人，不可以贪玩了哦~快回家，不然就要好好调教你了~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
       ]
     },
     {
@@ -28258,6 +28609,168 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:7545301"
+      ],
+      "sourceLocale": "en",
+      "source": "Big sister is wandering around outside too, you know. Rather than going home, let us go find her together~",
+      "values": {
+        "zh-Hant": "明明姐姐大人也在外面晃盪呢。比起回家不如一起去找那傢伙吧~",
+        "es": "Mi hermana también anda vagando por ahí fuera, ¿sabes? En vez de volver a casa, vamos a buscarla juntas~",
+        "fr": "Ma grande sœur aussi se balade dehors, tu sais. Plutôt que de rentrer, allons la chercher ensemble~",
+        "de": "Meine große Schwester treibt sich doch auch draußen herum. Statt nach Hause zu gehen, suchen wir sie lieber zusammen~",
+        "uk": "Сестричка теж никає десь надворі, знаєш. Ніж іти додому, ходімо краще разом її пошукаємо~",
+        "ru": "Сестрица ведь тоже где-то снаружи шатается. Чем идти домой, давай лучше вместе её поищем~",
+        "hu": "A nővérkém is odakint kóborol ám. Hazamenés helyett inkább keressük meg együtt~",
+        "pl": "Siostrzyczka też przecież włóczy się gdzieś na zewnątrz. Zamiast wracać do domu, chodźmy jej razem poszukać~",
+        "vi": "Chị hai cũng đang lang thang ngoài kia mà. Thay vì về nhà, cùng đi tìm chị ấy đi~"
+      },
+      "originalChinese": "明明姐姐大人也在外面晃荡呢。比起回家不如一起去找那家伙吧~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:654516e"
+      ],
+      "sourceLocale": "en",
+      "source": "Well, that is not a bad idea either~",
+      "values": {
+        "zh-Hant": "也不是不行呢~",
+        "es": "Bueno, tampoco es mala idea~",
+        "fr": "Eh bien, ce n’est pas une mauvaise idée non plus~",
+        "de": "Na ja, auch keine schlechte Idee~",
+        "uk": "Ну, теж непогана ідея~",
+        "ru": "Что ж, тоже неплохая идея~",
+        "hu": "Hát, ez sem rossz ötlet~",
+        "pl": "Cóż, to też niezły pomysł~",
+        "vi": "Ừm, vậy cũng được~"
+      },
+      "originalChinese": "也不是不行呢~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:5544fdb"
+      ],
+      "sourceLocale": "en",
+      "source": "Koakuma joined as a companion!",
+      "values": {
+        "zh-Hant": "小惡魔 成為了 同伴！",
+        "es": "¡Koakuma se ha unido como compañera!",
+        "fr": "Koakuma rejoint l’équipe en tant qu’alliée !",
+        "de": "Koakuma schließt sich als Gefährtin an!",
+        "uk": "Коакума приєдналася як супутниця!",
+        "ru": "Коакума присоединилась как спутница!",
+        "hu": "Koakuma társként csatlakozott!",
+        "pl": "Koakuma dołączyła jako towarzyszka!",
+        "vi": "Koakuma đã gia nhập làm bạn đồng hành!"
+      },
+      "originalChinese": "小恶魔 成为了 同伴！",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:4544e48"
+      ],
+      "sourceLocale": "en",
+      "source": "Oh no! The Philosopher's Stone resonance shows that Patchy is having an acute asthma attack and needs help right away! Let us hurry back~",
+      "values": {
+        "zh-Hant": "壞了！賢者之石共振結果顯示，帕琪目前得了緊急哮喘，急需搶救！我們快回去吧~",
+        "es": "¡Oh, no! ¡La resonancia de la piedra filosofal indica que Patchy está sufriendo un ataque de asma agudo y necesita ayuda urgente! Volvamos rápido~",
+        "fr": "Oh non ! La résonance de la pierre philosophale indique que Patchy fait une crise d’asthme aiguë et a besoin d’aide immédiatement ! Rentrons vite~",
+        "de": "Oh nein! Die Resonanz des Steins der Weisen zeigt, dass Patchy einen akuten Asthmaanfall hat und sofort Hilfe braucht! Schnell zurück~",
+        "uk": "Ой лишенько! Резонанс філософського каменя показує, що в Пачі гострий напад астми й їй негайно потрібна допомога! Мерщій назад~",
+        "ru": "Ой-ой! Резонанс философского камня показывает, что у Патти острый приступ астмы и ей срочно нужна помощь! Скорее назад~",
+        "hu": "Jaj, ne! A bölcsek kövének rezonanciája szerint Patchynek heves asztmarohama van, és azonnal segítség kell neki! Siessünk vissza~",
+        "pl": "O nie! Rezonans kamienia filozoficznego pokazuje, że Patchy ma ostry atak astmy i natychmiast potrzebuje pomocy! Wracajmy szybko~",
+        "vi": "Chết rồi! Cộng hưởng của Đá Hiền Triết cho thấy Patchy đang lên cơn hen cấp, cần cấp cứu ngay! Chúng ta mau quay về thôi~"
+      },
+      "originalChinese": "坏了！贤者之石共振结果显示，帕琪目前得了紧急哮喘，急需抢救！我们快回去吧~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:3544cb5"
+      ],
+      "sourceLocale": "en",
+      "source": "Lady Patchouli, hold on! I am coming to save you~~~~~~ (flies off at light speed)",
+      "values": {
+        "zh-Hant": "帕秋莉大人挺住！我來救你了~~~~~~（以光速飛走）",
+        "es": "¡Aguante, señora Patchouli! Ya voy a salvarla~~~~~~ (se va volando a la velocidad de la luz)",
+        "fr": "Tenez bon, Dame Patchouli ! J’arrive pour vous sauver~~~~~~ (s’envole à la vitesse de la lumière)",
+        "de": "Halten Sie durch, Lady Patchouli! Ich komme Sie retten~~~~~~ (fliegt mit Lichtgeschwindigkeit davon)",
+        "uk": "Пані Пачіюлі, тримайтеся! Я лечу вас рятувати~~~~~~ (відлітає зі швидкістю світла)",
+        "ru": "Госпожа Пачули, держитесь! Я лечу вас спасать~~~~~~ (улетает со скоростью света)",
+        "hu": "Tartson ki, Patchouli úrnő! Jövök megmenteni~~~~~~ (fénysebességgel elrepül)",
+        "pl": "Pani Patchouli, proszę wytrzymać! Lecę na ratunek~~~~~~ (odlatuje z prędkością światła)",
+        "vi": "Cô Patchouli ơi, cố lên! Em đến cứu cô đây~~~~~~ (bay đi với tốc độ ánh sáng)"
+      },
+      "originalChinese": "帕秋莉大人挺住！我来救你了~~~~~~（以光速飞走）",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:2544b22"
+      ],
+      "sourceLocale": "en",
+      "source": "With no one to bother her, Flandre can keep on adventuring.",
+      "values": {
+        "zh-Hant": "沒人干擾，芙蘭朵露又可以繼續探險了。",
+        "es": "Sin nadie que la moleste, Flandre puede seguir con su aventura.",
+        "fr": "Sans personne pour la déranger, Flandre peut poursuivre son aventure.",
+        "de": "Ohne Störenfriede kann Flandre ihr Abenteuer fortsetzen.",
+        "uk": "Тепер ніхто не заважає, і Фландр може продовжити свої пригоди.",
+        "ru": "Теперь никто не мешает, и Фландр может продолжить приключения.",
+        "hu": "Mivel senki sem zavarja, Flandre folytathatja a kalandozást.",
+        "pl": "Skoro nikt jej nie przeszkadza, Flandre może dalej przeżywać przygody.",
+        "vi": "Không còn ai quấy rầy, Flandre lại có thể tiếp tục phiêu lưu."
+      },
+      "originalChinese": "没人干扰，芙兰朵露又可以继续探险了。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
       "method": "MakeScript",
@@ -28280,6 +28793,87 @@
       "originalChinese": "【真好玩喵】获得 1 个随机稀有展品，获得 75 点贤者之石碎片",
       "runners": [
         "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:dc5cfd1"
+      ],
+      "sourceLocale": "en",
+      "source": "Stop, stop, I surrender~",
+      "values": {
+        "zh-Hant": "別打了我認輸~",
+        "es": "Basta, basta, me rindo~",
+        "fr": "Arrêtez, arrêtez, je me rends~",
+        "de": "Aufhören, aufhören, ich gebe auf~",
+        "uk": "Годі, годі, я здаюся~",
+        "ru": "Хватит, хватит, я сдаюсь~",
+        "hu": "Elég, elég, megadom magam~",
+        "pl": "Dość, dość, poddaję się~",
+        "vi": "Đừng đánh nữa, em chịu thua~"
+      },
+      "originalChinese": "别打了我认输~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMagicDetectorDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:ac5cb18"
+      ],
+      "sourceLocale": "en",
+      "source": "Is that all you have got~? You should work out more with Patchy♂.",
+      "values": {
+        "zh-Hant": "這就不行了嘛~你還是跟著帕琪多鍛鍊♂一下吧。",
+        "es": "¿Eso es todo lo que tienes~? Deberías entrenar♂ más con Patchy.",
+        "fr": "C’est tout ce que tu as~ ? Tu devrais t’entraîner♂ plus avec Patchy.",
+        "de": "Ist das schon alles~? Du solltest mehr mit Patchy trainieren♂.",
+        "uk": "Це все, на що ти здатна~? Тобі варто більше тренуватися♂ з Пачі.",
+        "ru": "И это всё, на что ты способна~? Тебе стоит побольше тренироваться♂ с Патти.",
+        "hu": "Ennyit tudsz~? Többet kéne edzened♂ Patchyvel.",
+        "pl": "To wszystko, na co cię stać~? Powinnaś więcej trenować♂ z Patchy.",
+        "vi": "Chỉ có thế thôi sao~? Cậu nên rèn luyện♂ thêm với Patchy đi."
+      },
+      "originalChinese": "这就不行了嘛~你还是跟着帕琪多锻炼♂一下吧。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreMagicDetector"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:4795475"
+      ],
+      "sourceLocale": "en",
+      "source": "What is the meaning of this? How can you be so carefree?",
+      "values": {
+        "zh-Hant": "怎麼回事，你怎麼會如此的悠閒？",
+        "es": "¿Qué significa esto? ¿Cómo puedes estar tan tranquila?",
+        "fr": "Qu’est-ce que cela signifie ? Comment peux-tu être aussi insouciante ?",
+        "de": "Was hat das zu bedeuten? Wie kannst du nur so sorglos sein?",
+        "uk": "Що це означає? Як ти можеш бути такою безтурботною?",
+        "ru": "Что это значит? Как ты можешь быть такой беззаботной?",
+        "hu": "Mit jelentsen ez? Hogy lehetsz ilyen gondtalan?",
+        "pl": "Co to ma znaczyć? Jak możesz być tak beztroska?",
+        "vi": "Chuyện gì thế này? Sao ngươi lại có thể nhàn nhã đến vậy?"
+      },
+      "originalChinese": "怎么回事，你怎么会如此的悠闲？",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
       ]
     },
     {
@@ -28366,6 +28960,222 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:0794e29"
+      ],
+      "sourceLocale": "en",
+      "source": "I'm investigating an incident~ Want to come along~?",
+      "values": {
+        "zh-Hant": "我在調查異變哦~要不要一起來~",
+        "es": "Estoy investigando un incidente~ ¿Quieres venir~?",
+        "fr": "J’enquête sur un incident~ Tu veux venir~ ?",
+        "de": "Ich untersuche einen Vorfall~ Willst du mitkommen~?",
+        "uk": "Я розслідую інцидент~ Хочеш зі мною~?",
+        "ru": "Я расследую инцидент~ Хочешь со мной~?",
+        "hu": "Egy probléma ügyében nyomozok~ Velem tartasz~?",
+        "pl": "Badam incydent~ Chcesz iść ze mną~?",
+        "vi": "Tớ đang điều tra dị biến đó~ Có muốn đi cùng không~?"
+      },
+      "originalChinese": "我在调查异变哦~要不要一起来~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:f794c96"
+      ],
+      "sourceLocale": "en",
+      "source": "The sage has time to spare. But first, let me see whether you have the potential.",
+      "values": {
+        "zh-Hant": "賢者閒著呢。不過先讓我看看你有沒有這份潛質。",
+        "es": "Esta sabia tiene tiempo libre. Pero primero, déjame ver si tienes potencial.",
+        "fr": "La sage a du temps libre. Mais d’abord, voyons si tu as du potentiel.",
+        "de": "Die Weise hat Zeit übrig. Aber zuerst will ich sehen, ob du das Zeug dazu hast.",
+        "uk": "Мудриня має вільний час. Але спершу погляну, чи є в тебе потенціал.",
+        "ru": "Мудрец как раз свободен. Но сперва посмотрим, есть ли в тебе потенциал.",
+        "hu": "A bölcsnek van ideje. De előbb hadd lássam, megvan-e benned a képesség.",
+        "pl": "Mędrczyni akurat ma wolną chwilę. Ale najpierw zobaczmy, czy masz potencjał.",
+        "vi": "Hiền giả đang rảnh đây. Nhưng trước hết, để ta xem ngươi có tố chất đó không."
+      },
+      "originalChinese": "贤者闲着呢。不过先让我看看你有没有这份潜质。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:e794b03"
+      ],
+      "sourceLocale": "en",
+      "source": "Matara sent Flandre through the door as a test, and Flandre settled the fight in no time.",
+      "values": {
+        "zh-Hant": "摩多羅讓芙蘭進入門扉進行測試，芙蘭很快就解決了戰鬥。",
+        "es": "Matara envió a Flandre a través de la puerta para ponerla a prueba, y Flandre resolvió el combate en un santiamén.",
+        "fr": "Matara a fait passer la porte à Flandre pour la mettre à l’épreuve, et Flandre a réglé le combat en un rien de temps.",
+        "de": "Matara schickte Flandre zur Prüfung durch die Tür, und Flandre entschied den Kampf im Handumdrehen.",
+        "uk": "Матара відправила Фландр крізь двері на випробування, і Фландр миттю завершила бій.",
+        "ru": "Матара отправила Фландр через дверь на испытание, и Фландр мигом закончила бой.",
+        "hu": "Matara próbaképp átküldte Flandre-t az ajtón, Flandre pedig pillanatok alatt lezárta a harcot.",
+        "pl": "Matara wysłała Flandre przez drzwi na próbę, a Flandre błyskawicznie rozstrzygnęła walkę.",
+        "vi": "Matara cho Flandre đi qua cánh cửa để thử thách, và Flandre đã nhanh chóng kết thúc trận đấu."
+      },
+      "originalChinese": "摩多罗让芙兰进入门扉进行测试，芙兰很快就解决了战斗。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:d794970"
+      ],
+      "sourceLocale": "en",
+      "source": "There were only two small fry behind the door~ Is that all it takes?",
+      "values": {
+        "zh-Hant": "門裏是兩條雜魚呢~這樣就好了嘛？",
+        "es": "Detrás de la puerta solo había dos debiluchos~ ¿Con eso basta?",
+        "fr": "Derrière la porte, il n’y avait que deux minables~ C’est tout ?",
+        "de": "Hinter der Tür waren nur zwei kleine Fische~ Das reicht schon?",
+        "uk": "За дверима була лише парочка слабаків~ І це все?",
+        "ru": "За дверью было всего две мелкие сошки~ И это всё?",
+        "hu": "Az ajtó mögött csak két kis hal volt~ Ennyi elég is?",
+        "pl": "Za drzwiami były tylko dwie płotki~ To wystarczy?",
+        "vi": "Sau cánh cửa chỉ có hai đứa tép riu thôi~ Vậy là xong rồi à?"
+      },
+      "originalChinese": "门里是两条杂鱼呢~这样就好了嘛？",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:c79610d"
+      ],
+      "sourceLocale": "en",
+      "source": "You pass! Allow me to give you a few pointers. (So my two attendants are small fry...?)",
+      "values": {
+        "zh-Hant": "你過關！就讓我來稍稍為你指點一二吧。（我的兩位童子居然是雜魚麼...）",
+        "es": "¡Has aprobado! Permíteme darte algunos consejos. (¿Así que mis dos ayudantes son unos debiluchos...?)",
+        "fr": "Tu as réussi ! Permets-moi de te donner quelques conseils. (Alors mes deux servantes sont des minables... ?)",
+        "de": "Bestanden! Erlaube mir, dir ein paar Ratschläge zu geben. (Meine beiden Gehilfinnen sind also kleine Fische...?)",
+        "uk": "Ти пройшла! Дозволь дати тобі кілька порад. (Отже, мої двоє слуг — слабаки...?)",
+        "ru": "Ты прошла! Позволь дать тебе пару наставлений. (Значит, двое моих прислужников — мелкие сошки...?)",
+        "hu": "Átmentél! Hadd adjak néhány tanácsot. (Szóval a két szolgám csak kis hal...?)",
+        "pl": "Zdałaś! Pozwól, że dam ci kilka wskazówek. (Więc moje dwie pomocnice to płotki...?)",
+        "vi": "Ngươi qua rồi! Để ta chỉ điểm cho ngươi đôi chút. (Hai đồng tử của ta mà lại là tép riu sao...?)"
+      },
+      "originalChinese": "你过关！就让我来稍稍为你指点一二吧。（我的两位童子居然是杂鱼么...）",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:b795f7a"
+      ],
+      "sourceLocale": "en",
+      "source": "What did the original Divine Spirit World ever do to you?",
+      "values": {
+        "zh-Hant": "原始的神靈界怎麼你了？",
+        "es": "¿Qué te ha hecho a ti el Mundo de los Espíritus Divinos original?",
+        "fr": "Qu’est-ce que le Monde des esprits divins originel t’a fait ?",
+        "de": "Was hat dir die ursprüngliche Welt der Göttlichen Geister denn getan?",
+        "uk": "Що тобі заподіяв первісний Світ божественних духів?",
+        "ru": "Чем тебе не угодил изначальный Мир божественных духов?",
+        "hu": "Mit ártott neked az eredeti Isteni Szellemek Világa?",
+        "pl": "Co ci zrobił pierwotny Świat Boskich Duchów?",
+        "vi": "Thần Linh Giới nguyên thủy đã làm gì ngươi chứ?"
+      },
+      "originalChinese": "原始的神灵界怎么你了？",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:9fd6096"
+      ],
+      "sourceLocale": "en",
+      "source": "It seems this conversation cannot continue. I shall go back to searching for disciples.",
+      "values": {
+        "zh-Hant": "看來對話無法繼續了呢。我還是繼續去搜尋弟子吧。",
+        "es": "Parece que esta conversación no puede continuar. Volveré a buscar discípulos.",
+        "fr": "On dirait que cette conversation ne peut pas continuer. Je vais retourner chercher des disciples.",
+        "de": "Dieses Gespräch kann wohl nicht weitergehen. Ich suche wieder nach Schülern.",
+        "uk": "Схоже, ця розмова не може тривати. Піду далі шукати учнів.",
+        "ru": "Похоже, этот разговор не может продолжаться. Пойду дальше искать учеников.",
+        "hu": "Úgy tűnik, ez a beszélgetés nem folytatható. Visszatérek a tanítványok kereséséhez.",
+        "pl": "Wygląda na to, że ta rozmowa nie może być kontynuowana. Wracam do szukania uczniów.",
+        "vi": "Xem ra cuộc nói chuyện này không thể tiếp tục được rồi. Ta vẫn nên tiếp tục đi tìm đệ tử thôi."
+      },
+      "originalChinese": "看来对话无法继续了呢。我还是继续去搜寻弟子吧。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:afd6229"
+      ],
+      "sourceLocale": "en",
+      "source": "Makes sense.",
+      "values": {
+        "zh-Hant": "說的道理。",
+        "es": "Tiene sentido.",
+        "fr": "Ça se tient.",
+        "de": "Klingt logisch.",
+        "uk": "Слушно.",
+        "ru": "Логично.",
+        "hu": "Logikus.",
+        "pl": "Ma sens.",
+        "vi": "Nói có lý."
+      },
+      "originalChinese": "说的道理。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
       "method": "MakeScript",
@@ -28388,6 +29198,114 @@
       "originalChinese": "【真好玩喵】获得 1 个随机稀有展品，获得 100 点贤者之石碎片",
       "runners": [
         "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:8fd5f03"
+      ],
+      "sourceLocale": "en",
+      "source": "That warm-up was enough. Keep moving forward.",
+      "values": {
+        "zh-Hant": "熱身足夠了，繼續前進吧。",
+        "es": "Con ese calentamiento basta. Sigue adelante.",
+        "fr": "Cet échauffement suffit. Continue d’avancer.",
+        "de": "Das Aufwärmen hat gereicht. Geh weiter voran.",
+        "uk": "Розминки досить. Рухайся далі.",
+        "ru": "Разминки достаточно. Иди дальше.",
+        "hu": "Ennyi bemelegítés elég. Haladj tovább.",
+        "pl": "Ta rozgrzewka wystarczy. Idź dalej.",
+        "vi": "Khởi động vậy là đủ rồi. Tiếp tục tiến lên đi."
+      },
+      "originalChinese": "热身足够了，继续前进吧。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreBossRecruitDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:dfd66e2"
+      ],
+      "sourceLocale": "en",
+      "source": "You won't keep playing with me? QaQ",
+      "values": {
+        "zh-Hant": "不陪我繼續玩嘛QaQ。",
+        "es": "¿No vas a seguir jugando conmigo? QaQ",
+        "fr": "Tu ne vas pas continuer à jouer avec moi ? QaQ",
+        "de": "Spielst du nicht weiter mit mir? QaQ",
+        "uk": "Ти більше не гратимешся зі мною? QaQ",
+        "ru": "Ты не будешь больше со мной играть? QaQ",
+        "hu": "Nem játszol tovább velem? QaQ",
+        "pl": "Nie pobawisz się ze mną dalej? QaQ",
+        "vi": "Không chơi tiếp với tớ nữa à? QaQ"
+      },
+      "originalChinese": "不陪我继续玩嘛QaQ。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreBossRecruit"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreDanmakuTrainingDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:6e115b7"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre arrives at the Danmaku Training Ground! Everyone here is an incident-resolution expert.",
+      "values": {
+        "zh-Hant": "芙蘭來到了彈幕訓練場！來到這裏的人全都是異變解決專家。",
+        "es": "¡Flandre llega al campo de entrenamiento danmaku! Todas las presentes son expertas en resolver incidentes.",
+        "fr": "Flandre arrive au terrain d’entraînement au danmaku ! Tout le monde ici est expert en résolution d’incidents.",
+        "de": "Flandre erreicht den Danmaku-Trainingsplatz! Alle hier sind Expertinnen im Lösen von Vorfällen.",
+        "uk": "Фландр прибуває на полігон данмаку! Тут усі — експерти з вирішення інцидентів.",
+        "ru": "Фландр прибывает на полигон данмаку! Все здесь — специалисты по разрешению инцидентов.",
+        "hu": "Flandre megérkezik a danmaku-gyakorlótérre! Itt mindenki a problémák megoldásának szakértője.",
+        "pl": "Flandre przybywa na poligon danmaku! Każda osoba tutaj to ekspert od rozwiązywania incydentów.",
+        "vi": "Flandre đến Sân Tập Đạn Mạc! Ai ở đây cũng là chuyên gia giải quyết dị biến."
+      },
+      "originalChinese": "芙兰来到了弹幕训练场！来到这里的人全都是异变解决专家。",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreDanmakuTraining"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreDanmakuTrainingDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:5e11424"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre may challenge one of them and earn a reward~ or she can slip away down this little path. What will she choose~?",
+      "values": {
+        "zh-Hant": "芙蘭可以選擇挑戰她們中的一名，從而獲得獎勵~也可以走此小道溜走。芙蘭應該如何選擇呢~",
+        "es": "Flandre puede desafiar a una de ellas y ganar una recompensa~ o escabullirse por este sendero. ¿Qué elegirá~?",
+        "fr": "Flandre peut défier l’une d’entre elles et gagner une récompense~ ou s’éclipser par ce petit sentier. Que va-t-elle choisir~ ?",
+        "de": "Flandre kann eine von ihnen herausfordern und eine Belohnung verdienen~ oder sich über diesen kleinen Pfad davonschleichen. Wofür wird sie sich entscheiden~?",
+        "uk": "Фландр може кинути виклик одній із них і здобути нагороду~ або вислизнути цією стежкою. Що ж вона обере~?",
+        "ru": "Фландр может бросить вызов одной из них и получить награду~ или улизнуть по этой тропинке. Что же она выберет~?",
+        "hu": "Flandre kihívhatja egyiküket, és jutalmat szerezhet~ vagy elillanhat ezen a kis ösvényen. Mit fog választani~?",
+        "pl": "Flandre może wyzwać jedną z nich i zdobyć nagrodę~ albo wymknąć się tą ścieżką. Co wybierze~?",
+        "vi": "Flandre có thể thách đấu một người trong số họ để nhận phần thưởng~ hoặc lẻn đi theo lối nhỏ này. Cô bé sẽ chọn gì đây~?"
+      },
+      "originalChinese": "芙兰可以选择挑战她们中的一名，从而获得奖励~也可以走此小道溜走。芙兰应该如何选择呢~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreDanmakuTraining"
       ]
     },
     {
@@ -28523,6 +29441,88 @@
       "originalChinese": "【真好玩喵】获得 1 个随机稀有展品与 75 点贤者之石碎片",
       "runners": [
         "Adventure/flandretheadventurer_FlandreDanmakuTraining"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreDanmakuTrainingDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:3e110fe"
+      ],
+      "sourceLocale": "en",
+      "source": "Everyone at the training ground is a small fry~ I'll take the reward~",
+      "values": {
+        "zh-Hant": "訓練場的大家都是雜魚呢~獎勵收下了哦~",
+        "es": "En el campo de entrenamiento son todas unas debiluchas~ Me quedo con la recompensa~",
+        "fr": "Au terrain d’entraînement, ce ne sont que des minables~ Je prends la récompense~",
+        "de": "Auf dem Trainingsplatz sind alle nur kleine Fische~ Die Belohnung nehme ich~",
+        "uk": "На полігоні всі — слабаки~ Нагороду я забираю~",
+        "ru": "На полигоне все — мелкие сошки~ Награду я забираю~",
+        "hu": "A gyakorlótéren mindenki csak kis hal~ A jutalmat elviszem~",
+        "pl": "Na poligonie same płotki~ Biorę nagrodę~",
+        "vi": "Ở sân tập toàn là tép riu thôi~ Phần thưởng tớ nhận nhé~"
+      },
+      "originalChinese": "训练场的大家都是杂鱼呢~奖励收下了哦~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreDanmakuTraining"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreDanmakuTrainingDialog",
+      "method": "MakeScript",
+      "path": [
+        "line:ee1091f"
+      ],
+      "sourceLocale": "en",
+      "source": "No time today~ Let's play another day~",
+      "values": {
+        "zh-Hant": "今天沒時間了~改天再玩吧~",
+        "es": "Hoy no hay tiempo~ Juguemos otro día~",
+        "fr": "Pas le temps aujourd’hui~ Jouons un autre jour~",
+        "de": "Heute keine Zeit~ Lass uns ein andermal spielen~",
+        "uk": "Сьогодні ніколи~ Пограймося іншим разом~",
+        "ru": "Сегодня некогда~ Поиграем в другой раз~",
+        "hu": "Ma nincs időm~ Majd máskor játszunk~",
+        "pl": "Dziś nie mam czasu~ Pobawmy się innym razem~",
+        "vi": "Hôm nay hết giờ rồi~ Hôm khác chơi tiếp nhé~"
+      },
+      "originalChinese": "今天没时间了~改天再玩吧~",
+      "runners": [
+        "Adventure/flandretheadventurer_FlandreDanmakuTraining"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreEliteMenu",
+      "method": "Lines",
+      "path": [
+        "flandre_elite:narrator"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre can feel magic stirring within her. She may awaken her magical-girl potential, and see something different.",
+      "values": {
+        "zh-Hant": "芙蘭能夠感受到魔力在湧動。她可以選擇激發自己的魔法少女潛能，從而看到不一樣的東西。",
+        "es": "Flandre siente cómo la magia se agita en su interior. Puede despertar su potencial de chica mágica y ver algo diferente.",
+        "fr": "Flandre sent la magie s’agiter en elle. Elle peut éveiller son potentiel de magical girl et voir quelque chose de différent.",
+        "de": "Flandre spürt, wie sich Magie in ihr regt. Sie kann ihr Magical-Girl-Potenzial erwecken und etwas anderes zu sehen bekommen.",
+        "uk": "Фландр відчуває, як у ній вирує магія. Вона може пробудити свій потенціал дівчини-чарівниці й побачити щось інше.",
+        "ru": "Фландр чувствует, как в ней бурлит магия. Она может пробудить свой потенциал девочки-волшебницы и увидеть нечто иное.",
+        "hu": "Flandre érzi, ahogy a varázserő megmozdul benne. Felébresztheti varázslány-képességeit, és valami mást láthat.",
+        "pl": "Flandre czuje, jak budzi się w niej magia. Może przebudzić potencjał magicznej dziewczyny i zobaczyć coś innego.",
+        "vi": "Flandre cảm nhận được ma lực đang cuộn trào bên trong. Cô bé có thể khơi dậy tiềm năng Thiếu Nữ Phép Thuật của mình để thấy một điều khác biệt."
+      },
+      "originalChinese": "芙兰能够感受到魔力在涌动。她可以选择激发自己的魔法少女潜能，从而看到不一样的东西。",
+      "runners": [
+        "Adventure/Debut",
+        "flandretheadventurer_FlandreActStartMenu"
       ]
     },
     {
@@ -28698,6 +29698,35 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRuneMenu",
+      "method": "Lines",
+      "path": [
+        "flandre_rune:narrator"
+      ],
+      "sourceLocale": "en",
+      "source": "Drawing on her magical-girl power, Flandre can now condense an enhancement rune. Which one should she choose?",
+      "values": {
+        "zh-Hant": "通過運用魔法少女的力量，芙蘭現在能夠凝結一個強化符文。選擇哪一個好呢？",
+        "es": "Gracias a su poder de chica mágica, Flandre puede condensar una runa de refuerzo. ¿Cuál debería elegir?",
+        "fr": "Grâce à son pouvoir de magical girl, Flandre peut désormais condenser une rune d’amélioration. Laquelle devrait-elle choisir ?",
+        "de": "Mit ihrer Magical-Girl-Kraft kann Flandre nun eine Verstärkungsrune verdichten. Welche soll sie wählen?",
+        "uk": "Скориставшись силою дівчини-чарівниці, Фландр тепер може згустити підсилювальну руну. Яку ж обрати?",
+        "ru": "Используя силу девочки-волшебницы, Фландр теперь может сгустить руну усиления. Какую же выбрать?",
+        "hu": "Varázslány-erejére támaszkodva Flandre most sűríthet egy erősítő rúnát. Melyiket válassza?",
+        "pl": "Korzystając z mocy magicznej dziewczyny, Flandre może teraz skondensować runę wzmocnienia. Którą powinna wybrać?",
+        "vi": "Vận dụng sức mạnh Thiếu Nữ Phép Thuật, Flandre giờ có thể ngưng kết một Phù Văn Cường Hóa. Nên chọn cái nào đây?"
+      },
+      "originalChinese": "通过运用魔法少女的力量，芙兰现在能够凝结一个强化符文。选择哪一个好呢？",
+      "runners": [
+        "Adventure/Debut",
+        "flandretheadventurer_FlandreActStartMenu",
+        "flandretheadventurer_FlandreRuneMenu"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreRuneMenu",
       "method": "Lines",
@@ -28804,6 +29833,114 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHatateInterviewDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hatate:hatate1"
+      ],
+      "sourceLocale": "en",
+      "source": "How can solving an incident be \"just for fun\"? All of Gensokyo's burdens rest on your shoulders!",
+      "values": {
+        "zh-Hant": "解決異變怎麼能夠是好玩呢？幻想鄉的重擔都在你身上啊！",
+        "es": "¿Cómo va a ser resolver un incidente algo \"con tal de divertirse\"? ¡Todo el peso de Gensokyo recae sobre tus hombros!",
+        "fr": "Comment résoudre un incident pourrait-il être \"juste pour s’amuser\" ? Tout le fardeau de Gensokyo repose sur tes épaules !",
+        "de": "Wie kann man beim Lösen eines Vorfalls nach dem Motto \"Hauptsache Spaß\" vorgehen? Die ganze Last Gensokyos ruht auf deinen Schultern!",
+        "uk": "Як вирішення інциденту може бути \"заради розваги\"? На твоїх плечах увесь тягар Ґенсокьо!",
+        "ru": "Как разрешение инцидента может быть \"ради забавы\"? На твоих плечах лежит всё бремя Гэнсокё!",
+        "hu": "Hogy lehetne egy probléma megoldása \"csak szórakozás\"? Egész Gensokyo terhe a te válladon nyugszik!",
+        "pl": "Jak rozwiązywanie incydentu może być \"tylko dla zabawy\"? Cały ciężar Gensokyo spoczywa na twoich barkach!",
+        "vi": "Giải quyết dị biến sao có thể \"vui là được\" chứ? Gánh nặng của cả Ảo Tưởng Hương đều đặt trên vai cậu đấy!"
+      },
+      "originalChinese": "解决异变怎么能够是好玩呢？幻想乡的重担都在你身上啊！",
+      "runners": [
+        "Adventure/HatateInterview"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHatateInterviewDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hatate:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "It's nothing hard~ Solving incidents like this is just like playing to me~ How about I show you my newest invention, the [Secret Danmaku]?",
+      "values": {
+        "zh-Hant": "沒什麼難的~解決這種異變對我來說就和玩一樣哦~要不給你展示下我最新發明的【秘彈】？",
+        "es": "No es nada difícil~ Para mí, resolver incidentes así es como jugar~ ¿Y si te enseño mi nuevo invento, el [Danmaku Secreto]?",
+        "fr": "Ce n’est pas difficile~ Résoudre ce genre d’incident, c’est comme jouer pour moi~ Et si je te montrais ma toute nouvelle invention, le [Danmaku secret] ?",
+        "de": "Das ist doch nicht schwer~ Solche Vorfälle zu lösen ist für mich wie Spielen~ Soll ich dir meine neueste Erfindung zeigen, das [Geheime Danmaku]?",
+        "uk": "Нічого складного~ Вирішувати такі інциденти для мене — як гратися~ Може, показати тобі мій новий винахід, [Таємне данмаку]?",
+        "ru": "Ничего сложного~ Разрешать такие инциденты для меня — всё равно что играть~ Может, показать тебе моё новейшее изобретение, [Тайное данмаку]?",
+        "hu": "Nem nehéz~ Az ilyen problémák megoldása nekem olyan, mint a játék~ Megmutassam a legújabb találmányomat, a [Titkos danmaku] nevűt?",
+        "pl": "To nic trudnego~ Rozwiązywanie takich incydentów to dla mnie jak zabawa~ Może pokażę ci mój najnowszy wynalazek, [Sekretne danmaku]?",
+        "vi": "Có gì khó đâu~ Giải quyết mấy dị biến kiểu này với tớ cũng như chơi thôi~ Hay để tớ cho chị xem phát minh mới nhất của tớ, [Bí Đạn] nhé?"
+      },
+      "originalChinese": "没什么难的~解决这种异变对我来说就和玩一样哦~要不给你展示下我最新发明的【秘弹】？",
+      "runners": [
+        "Adventure/HatateInterview"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHatateInterviewDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hatate:hatate2"
+      ],
+      "sourceLocale": "en",
+      "source": "All right, Flan-chan, that's enough — at this rate our platform is going to get torn down TaT",
+      "values": {
+        "zh-Hant": "好的芙蘭妹妹，夠了，再這樣下去我們的平台就要被拆了TaT",
+        "es": "Vale, Flan-chan, ya basta — a este paso nos van a destrozar la plataforma TaT",
+        "fr": "D’accord, Flan-chan, ça suffit — à ce rythme, notre plateforme va être démolie TaT",
+        "de": "Schon gut, Flan-chan, das reicht — so wird unsere Plattform noch abgerissen TaT",
+        "uk": "Гаразд, Флан-тян, досить — так нашу платформу просто рознесуть TaT",
+        "ru": "Ладно, Флан-тян, хватит — так от нашей платформы ничего не останется TaT",
+        "hu": "Rendben, Flan-chan, elég lesz — ha így megy tovább, szétszedik a platformunkat TaT",
+        "pl": "Dobrze, Flan-chan, wystarczy — w tym tempie rozniosą nam platformę TaT",
+        "vi": "Được rồi Flan-chan, đủ rồi — cứ thế này thì nền tảng của bọn chị bị dỡ mất TaT"
+      },
+      "originalChinese": "好的芙兰妹妹，够了，再这样下去我们的平台就要被拆了TaT",
+      "runners": [
+        "Adventure/HatateInterview"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHatateInterviewDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hatate:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "Then I'll let you off for now~",
+      "values": {
+        "zh-Hant": "那就先放過你吧~",
+        "es": "Entonces te perdono por ahora~",
+        "fr": "Bon, je te laisse tranquille pour cette fois~",
+        "de": "Dann lasse ich dich für dieses Mal davonkommen~",
+        "uk": "Тоді поки що відпущу тебе~",
+        "ru": "Тогда пока что я тебя отпущу~",
+        "hu": "Akkor most megkíméllek~",
+        "pl": "To na razie ci odpuszczę~",
+        "vi": "Vậy tạm tha cho chị đấy~"
+      },
+      "originalChinese": "那就先放过你吧~",
+      "runners": [
+        "Adventure/HatateInterview"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreHecatiaTshirtDialog",
       "method": "InjectLines",
@@ -28824,6 +29961,87 @@
         "vi": "[Lấy cái nhỏ hơn] Nhận |Áo Thần Tượng (Cỡ Nhỏ)|."
       },
       "originalChinese": "【来件小的】获得|偶像T恤（小号）|",
+      "runners": [
+        "Adventure/HecatiaTshirt"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHecatiaTshirtDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hecatia:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "These clothes are all too big. Is there anything that fits me?",
+      "values": {
+        "zh-Hant": "這些衣服都太大了，有沒有適合我穿的？",
+        "es": "Esta ropa es toda demasiado grande. ¿Hay algo de mi talla?",
+        "fr": "Ces vêtements sont tous trop grands. Il n’y a rien à ma taille ?",
+        "de": "Die Sachen sind alle zu groß. Gibt es etwas in meiner Größe?",
+        "uk": "Цей одяг завеликий. Чи є щось мого розміру?",
+        "ru": "Вся эта одежда слишком большая. Есть что-нибудь моего размера?",
+        "hu": "Ezek a ruhák mind túl nagyok. Van valami az én méretemben?",
+        "pl": "Te ubrania są za duże. Jest coś w moim rozmiarze?",
+        "vi": "Mấy bộ quần áo này to quá. Có cái nào vừa với tớ không?"
+      },
+      "originalChinese": "这些衣服都太大了，有没有适合我穿的？",
+      "runners": [
+        "Adventure/HecatiaTshirt"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHecatiaTshirtDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hecatia:hecatia1"
+      ],
+      "sourceLocale": "en",
+      "source": "There is, little sister, there is. Come on, let's cheer for Kaguya-chan together~",
+      "values": {
+        "zh-Hant": "有的，妹妹有的。一起來應援輝夜醬吧~",
+        "es": "Sí que hay, pequeña, sí que hay. Vamos, apoyemos juntas a Kaguya-chan~",
+        "fr": "Il y en a, petite sœur, il y en a. Allez, soutenons Kaguya-chan ensemble~",
+        "de": "Gibt es, Kleine, gibt es. Komm schon, lass uns Kaguya-chan gemeinsam unterstützen~",
+        "uk": "Є, сестричко, є. Ну-бо, підтримаймо Каґую-чян разом~",
+        "ru": "Есть, сестрёнка, есть. Ну же, давай вместе поддержим Кагую-чан~",
+        "hu": "Van, kishúgom, van. Gyerünk, támogassuk együtt Kaguya-chant~",
+        "pl": "Jest, siostrzyczko, jest. Dalej, wspólnie wesprzyjmy Kaguyę-chan~",
+        "vi": "Có chứ em gái, có chứ. Nào, cùng nhau ủng hộ Kaguya-chan nhé~"
+      },
+      "originalChinese": "有的，妹妹有的。一起来应援辉夜酱吧~",
+      "runners": [
+        "Adventure/HecatiaTshirt"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreHecatiaTshirtDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_hecatia:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "One day, I hope I can become a popular magical girl too~",
+      "values": {
+        "zh-Hant": "哪天我也可以成為人氣魔法少女就好了呢~",
+        "es": "Ojalá algún día yo también pueda ser una chica mágica popular~",
+        "fr": "J’espère qu’un jour, moi aussi, je deviendrai une magical girl populaire~",
+        "de": "Ich hoffe, eines Tages werde ich auch ein beliebtes Magical Girl~",
+        "uk": "Сподіваюся, колись і я стану популярною дівчиною-чарівницею~",
+        "ru": "Надеюсь, когда-нибудь и я стану популярной девочкой-волшебницей~",
+        "hu": "Remélem, egyszer én is népszerű varázslány leszek~",
+        "pl": "Mam nadzieję, że kiedyś też zostanę popularną magiczną dziewczyną~",
+        "vi": "Ước gì một ngày nào đó tớ cũng trở thành Thiếu Nữ Phép Thuật nổi tiếng~"
+      },
+      "originalChinese": "哪天我也可以成为人气魔法少女就好了呢~",
       "runners": [
         "Adventure/HecatiaTshirt"
       ]
@@ -28885,6 +30103,60 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreJunkoDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_junko:win_junko"
+      ],
+      "sourceLocale": "en",
+      "source": "Such pure power! The people of the earth have piqued my interest, just a little.",
+      "values": {
+        "zh-Hant": "如此純粹的力量！地上人讓我略微地感興趣了呢。",
+        "es": "¡Qué poder tan puro! La gente de la superficie ha despertado un poco mi interés.",
+        "fr": "Quelle puissance pure ! Les gens de la surface ont un peu éveillé mon intérêt.",
+        "de": "Was für eine reine Kraft! Die Menschen auf der Oberfläche haben mein Interesse ein wenig geweckt.",
+        "uk": "Яка чиста сила! Люди на поверхні трохи мене зацікавили.",
+        "ru": "Какая чистая сила! Жители поверхности меня немного заинтересовали.",
+        "hu": "Micsoda tiszta erő! A felszín népe kissé felkeltette az érdeklődésemet.",
+        "pl": "Cóż za czysta moc! Lud powierzchni odrobinę mnie zainteresował.",
+        "vi": "Sức mạnh thuần túy đến thế! Người trên mặt đất khiến ta có chút hứng thú rồi đấy."
+      },
+      "originalChinese": "如此纯粹的力量！地上人让我略微地感兴趣了呢。",
+      "runners": [
+        "Adventure/JunkoColorless"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreJunkoDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_junko:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "Let's play again some other time~",
+      "values": {
+        "zh-Hant": "之後再找你玩哦~",
+        "es": "Volvamos a jugar en otra ocasión~",
+        "fr": "On rejouera une autre fois~",
+        "de": "Lass uns ein andermal wieder spielen~",
+        "uk": "Пограймося ще якось іншим разом~",
+        "ru": "Поиграем ещё как-нибудь~",
+        "hu": "Máskor is játsszunk~",
+        "pl": "Pobawmy się jeszcze kiedyś~",
+        "vi": "Lần sau lại chơi nhé~"
+      },
+      "originalChinese": "之后再找你玩哦~",
+      "runners": [
+        "Adventure/JunkoColorless"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreKagerouDuelDialog",
       "method": "InjectLines",
@@ -28932,6 +30204,60 @@
         "vi": "[Vui quá, meo!] Nhận 1 Vật Trưng Bày không phổ biến ngẫu nhiên và 50 Mảnh Đá Hiền Triết."
       },
       "originalChinese": "【真好玩喵】获得 1 个随机罕见展品，获得 50 点贤者之石碎片",
+      "runners": [
+        "Adventure/AssistKagerou"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKagerouDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_kagerou:win_kagerou"
+      ],
+      "sourceLocale": "en",
+      "source": "After that danmaku warm-up, my fur really has thinned out.",
+      "values": {
+        "zh-Hant": "彈幕熱身過後，毛髮果然變少了",
+        "es": "Tras ese calentamiento danmaku, se me ha caído un montón de pelo.",
+        "fr": "Après cet échauffement au danmaku, mes poils se sont vraiment clairsemés.",
+        "de": "Nach dem Danmaku-Aufwärmen ist mein Fell wirklich dünner geworden.",
+        "uk": "Після тієї розминки з данмаку моєї шерсті й справді поменшало.",
+        "ru": "После этой разминки в данмаку шерсти у меня и правда поубавилось.",
+        "hu": "A danmaku-bemelegítés után tényleg megritkult a bundám.",
+        "pl": "Po tej danmakowej rozgrzewce naprawdę przerzedziło mi się futro.",
+        "vi": "Sau màn khởi động đạn mạc, lông quả nhiên rụng bớt rồi."
+      },
+      "originalChinese": "弹幕热身过后，毛发果然变少了",
+      "runners": [
+        "Adventure/AssistKagerou"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKagerouDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_kagerou:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "I crushed all your fur for you~",
+      "values": {
+        "zh-Hant": "我幫你把毛髮全部捏碎了哦~",
+        "es": "Te he aplastado todo el pelo~",
+        "fr": "J’ai écrasé tous tes poils pour toi~",
+        "de": "Ich habe dein ganzes Fell für dich zerquetscht~",
+        "uk": "Я розчавила всю твою шерсть~",
+        "ru": "Я раздавила всю твою шерсть~",
+        "hu": "Az összes szőrödet szétmorzsoltam neked~",
+        "pl": "Zmiażdżyłam ci całe futro~",
+        "vi": "Tớ bóp nát hết lông giúp cậu rồi nhé~"
+      },
+      "originalChinese": "我帮你把毛发全部捏碎了哦~",
       "runners": [
         "Adventure/AssistKagerou"
       ]
@@ -28993,6 +30319,114 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKaguyaVersusMokouDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_bamboo:mokou1"
+      ],
+      "sourceLocale": "en",
+      "source": "You really gave Kaguya a beating for me, so here — take this as a thank-you.",
+      "values": {
+        "zh-Hant": "幫我狠狠地揍了輝夜呢，作為謝禮就把這個送你吧。",
+        "es": "Le diste una buena paliza a Kaguya por mí, así que toma, esto es mi agradecimiento.",
+        "fr": "Tu as bien rossé Kaguya pour moi, alors tiens — prends ça en remerciement.",
+        "de": "Du hast Kaguya für mich ordentlich verprügelt, also hier — nimm das als Dankeschön.",
+        "uk": "Ти добряче віддубасила Каґую замість мене, тож ось — прийми це як подяку.",
+        "ru": "Ты здорово отделала Кагую за меня, так что вот — прими это в знак благодарности.",
+        "hu": "Jól elagyabugyáltad helyettem Kaguyát, szóval tessék — fogadd ezt köszönetképp.",
+        "pl": "Porządnie sprałaś Kaguyę za mnie, więc proszę — weź to w podziękowaniu.",
+        "vi": "Đã giúp ta đánh Kaguya một trận ra trò, vậy cái này coi như quà cảm ơn nhé."
+      },
+      "originalChinese": "帮我狠狠地揍了辉夜呢，作为谢礼就把这个送你吧。",
+      "runners": [
+        "Adventure/KaguyaVersusMokou"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKaguyaVersusMokouDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_bamboo:kaguya1"
+      ],
+      "sourceLocale": "en",
+      "source": "And you, Hourai person over there — you got a beating too, didn't you? Now then, Flandre dear, take this charm; may your investigation go well.",
+      "values": {
+        "zh-Hant": "那邊的蓬萊人，你不也被修理了一頓嘛。好了芙蘭妹妹，這個御守送你，望異變調查進展順利。",
+        "es": "Y tú, la inmortal de Hourai de ahí — a ti también te dieron una paliza, ¿no? Bueno, querida Flandre, toma este amuleto; que te vaya bien en la investigación.",
+        "fr": "Et toi, l’immortelle de Hourai là-bas — tu t’es fait rosser aussi, non ? Bon, chère Flandre, prends ce talisman ; que ton enquête se passe bien.",
+        "de": "Und du da drüben, Unsterbliche von Hourai — du hast doch auch Prügel bezogen, oder? Nun denn, liebe Flandre, nimm dieses Amulett; möge deine Untersuchung gut verlaufen.",
+        "uk": "А ти, безсмертна з Хоураю, — тобі ж теж перепало, хіба ні? Ну що ж, люба Фландр, візьми цей оберіг; хай твоє розслідування йде вдало.",
+        "ru": "А ты, бессмертная из Хорая, — тебе ведь тоже досталось, не так ли? Ну что ж, милая Фландр, возьми этот оберег; пусть твоё расследование идёт успешно.",
+        "hu": "És te ott, hourai halhatatlan — téged is elpáholtak, nem igaz? Nos, kedves Flandre, fogadd el ezt az amulettet; járjon sikerrel a nyomozásod.",
+        "pl": "A ty, nieśmiertelna z Hourai — ciebie też sprali, prawda? No cóż, droga Flandre, weź ten amulet; niech twoje śledztwo idzie pomyślnie.",
+        "vi": "Còn ngươi, người Bồng Lai đằng kia — chẳng phải cũng bị cho một trận sao? Được rồi, Flandre bé nhỏ, tặng em lá bùa hộ mệnh này, mong việc điều tra dị biến thuận lợi."
+      },
+      "originalChinese": "那边的蓬莱人，你不也被修理了一顿嘛。好了芙兰妹妹，这个御守送你，望异变调查进展顺利。",
+      "runners": [
+        "Adventure/KaguyaVersusMokou"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKaguyaVersusMokouDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_bamboo:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "Thanks for the presents, big brother and big sister~ We played so long and it's still night~ Looks like I can play to my heart's content today~",
+      "values": {
+        "zh-Hant": "謝謝大哥哥大姐姐的禮物哦~玩了這麼久，居然還是晚上呢~看來今天可以玩個盡興了~",
+        "es": "Gracias por los regalos, hermanote y hermanota~ Jugamos tanto y todavía es de noche~ Parece que hoy podré jugar todo lo que quiera~",
+        "fr": "Merci pour les cadeaux, grand frère et grande sœur~ On a joué si longtemps et il fait encore nuit~ On dirait qu’aujourd’hui je pourrai jouer autant que je veux~",
+        "de": "Danke für die Geschenke, großer Bruder und große Schwester~ Wir haben so lange gespielt und es ist immer noch Nacht~ Heute kann ich wohl nach Herzenslust spielen~",
+        "uk": "Дякую за подарунки, старший братику й старша сестричко~ Ми так довго гралися, а досі ніч~ Схоже, сьогодні я награюся досхочу~",
+        "ru": "Спасибо за подарки, старший братик и старшая сестрица~ Мы так долго играли, а всё ещё ночь~ Похоже, сегодня я наиграюсь вдоволь~",
+        "hu": "Köszi az ajándékokat, bátyus és nővérke~ Olyan sokáig játszottunk, és még mindig éjszaka van~ Úgy tűnik, ma kedvemre játszhatok~",
+        "pl": "Dzięki za prezenty, starszy braciszku i starsza siostrzyczko~ Bawiliśmy się tak długo, a wciąż jest noc~ Chyba dziś pobawię się do woli~",
+        "vi": "Cảm ơn quà của anh trai với chị gái nhé~ Chơi lâu thế mà vẫn còn là ban đêm~ Xem ra hôm nay tớ được chơi thỏa thích rồi~"
+      },
+      "originalChinese": "谢谢大哥哥大姐姐的礼物哦~玩了这么久，居然还是晚上呢~看来今天可以玩个尽兴了~",
+      "runners": [
+        "Adventure/KaguyaVersusMokou"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKaguyaVersusMokouDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_bamboo:mokou2"
+      ],
+      "sourceLocale": "en",
+      "source": "Big brother? You mean me...? That stings...",
+      "values": {
+        "zh-Hant": "大哥哥？是說我嘛...備受打擊...",
+        "es": "¿Hermanote? ¿Lo dices por mí...? Eso duele...",
+        "fr": "Grand frère ? Tu parles de moi... ? Ça fait mal...",
+        "de": "Großer Bruder? Meinst du etwa mich...? Das tut weh...",
+        "uk": "Старший братик? Це ти про мене...? Аж прикро...",
+        "ru": "Старший братик? Это ты про меня...? Как обидно...",
+        "hu": "Bátyus? Rám gondolsz...? Ez fáj...",
+        "pl": "Starszy braciszek? Masz na myśli mnie...? To boli...",
+        "vi": "Anh trai? Là nói ta sao...? Đau lòng quá..."
+      },
+      "originalChinese": "大哥哥？是说我嘛...备受打击...",
+      "runners": [
+        "Adventure/KaguyaVersusMokou"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreKosuzuBookstoreDialog",
       "method": "InjectLines",
@@ -29003,16 +30437,124 @@
       "source": "[Drop Patchy On You] Remove 1 |Patchouli, Unmoving Great Library| from your deck, preferring the un-upgraded copy",
       "values": {
         "zh-Hant": "【丟你帕琪】從牌庫中移除 1 張|不動的圖書館帕秋莉|，未已升級優先",
-        "es": "[Ahí va Patchy] Retira 1 |Patchouli, la Gran Biblioteca Inmóvil| de la biblioteca, dando prioridad a una copia sin mejorar.",
-        "fr": "[Je te laisse Patchy] Retirez 1 |Patchouli, la Grande Bibliothèque immobile| de votre bibliothèque, en privilégiant la copie non améliorée.",
-        "de": "[Hier, fang Patchy!] Entferne 1 |Patchouli, die Unbewegliche Große Bibliothek| aus deiner Bibliothek. Nicht aufgewertete Exemplare haben Vorrang.",
-        "uk": "[Тримай Пачі] Вилучи 1 карту |Пачіюлі, Нерухома велика бібліотека| зі своєї бібліотеки. Перевага за непокращеною копією.",
-        "ru": "[Лови Патти] Удали 1 карту |Пачули, Неподвижная великая колода| из колоды. Неулучшенная копия имеет приоритет.",
-        "hu": "[Nesze, itt van Patchy] Távolíts el 1 |Patchouli, a Mozdulatlan Nagy Könyvtár| kártyát a könyvtáradból, elsősorban a fejlesztetlen példányt.",
-        "pl": "[Łap Patchy] Usuń 1 kartę |Patchouli, Nieruchoma Wielka Biblioteka| z biblioteki, w pierwszej kolejności kopię bez ulepszenia.",
-        "vi": "[Ném Patchy Cho Cậu] Xóa 1 lá |Patchouli, Đại Thư Viện Bất Động| khỏi thư viện, ưu tiên bản chưa nâng cấp."
+        "es": "[Ahí va Patchy] Retira 1 |Patchouli, la Gran biblioteca inamovible| de la biblioteca, dando prioridad a una copia sin mejorar.",
+        "fr": "[Je te laisse Patchy] Retirez 1 |Patchouli, la Grande Bibliothèque Immobile| de votre bibliothèque, en privilégiant la copie non améliorée.",
+        "de": "[Hier, fang Patchy!] Entferne 1 |Patchouli, die Große unbewegliche Bibliothek| aus deiner Bibliothek. Nicht aufgewertete Exemplare haben Vorrang.",
+        "uk": "[Тримай Пачі] Вилучи 1 карту |Пачіюлі, Нерухома Велична Бібліотека| зі своєї бібліотеки. Перевага за непокращеною копією.",
+        "ru": "[Лови Патти] Удали 1 карту |Пачули, Великая неподвижная библиотека| из колоды. Неулучшенная копия имеет приоритет.",
+        "hu": "[Nesze, itt van Patchy] Távolíts el 1 |Patchouli, a Mozdulatlan Nagyszerű Könyvtár| kártyát a könyvtáradból, elsősorban a fejlesztetlen példányt.",
+        "pl": "[Łap Patchy] Usuń 1 kartę |Patchouli, Wielka Nieruchoma Biblioteka| z biblioteki, w pierwszej kolejności kopię bez ulepszenia.",
+        "vi": "[Ném Patchy Cho Cậu] Xóa 1 lá |Patchouli, Thư Viện Khổng Lồ Bất Động| khỏi thư viện, ưu tiên bản chưa nâng cấp."
       },
       "originalChinese": "【丢你帕琪】从牌库中移除 1 张|不动的图书馆帕秋莉|，未升级版优先",
+      "runners": [
+        "Adventure/KosuzuBookstore"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKosuzuBookstoreDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_kosuzu:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "I don't have a book to return... Oh right, we keep an Unmoving Great Library at home, want her~",
+      "values": {
+        "zh-Hant": "沒有書可還...對了，我家有一隻不動的大圖書館，要不要~",
+        "es": "No tengo ningún libro que devolver... ¡Ah, sí! En casa tenemos una Gran biblioteca inamovible, ¿la quieres~?",
+        "fr": "Je n’ai pas de livre à rendre... Ah, mais oui ! On a une Grande Bibliothèque Immobile à la maison, tu la veux~ ?",
+        "de": "Ich habe kein Buch zum Zurückgeben... Ach ja, wir haben zu Hause eine Große unbewegliche Bibliothek, willst du sie~?",
+        "uk": "У мене немає книжки, щоб повернути... А, точно, у нас удома є Нерухома Велична Бібліотека, хочеш її~?",
+        "ru": "Мне нечего вернуть... А, точно, у нас дома есть Великая неподвижная библиотека, хочешь её~?",
+        "hu": "Nincs visszahoznivaló könyvem... Ja, igaz, otthon van egy Mozdulatlan Nagyszerű Könyvtárunk, kéred~?",
+        "pl": "Nie mam żadnej książki do oddania... A, właśnie, w domu mamy Wielką Nieruchomą Bibliotekę, chcesz ją~?",
+        "vi": "Tớ chẳng có sách nào để trả... À đúng rồi, nhà tớ có một Thư Viện Khổng Lồ Bất Động đấy, có lấy không~?"
+      },
+      "originalChinese": "没有书可还...对了，我家有一只不动的大图书馆，要不要~",
+      "runners": [
+        "Adventure/KosuzuBookstore"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKosuzuBookstoreDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_kosuzu:kosuzu"
+      ],
+      "sourceLocale": "en",
+      "source": "Oh my, isn't this Lady Patchouli~ A few days apart, and how did you end up like this?",
+      "values": {
+        "zh-Hant": "哎呀這不是帕秋莉大人嘛~數日未見，何以落魄至此？",
+        "es": "Vaya, pero si es la señora Patchouli~ Unos días sin verla, ¿y cómo ha acabado así?",
+        "fr": "Oh là là, mais c’est Dame Patchouli~ Quelques jours sans vous voir, et comment en êtes-vous arrivée là ?",
+        "de": "Oh, ist das nicht Lady Patchouli~ Ein paar Tage nicht gesehen, und wie ist es nur so weit mit Ihnen gekommen?",
+        "uk": "Ой, та це ж пані Пачіюлі~ Кілька днів не бачилися, і як ви дійшли до такого?",
+        "ru": "Ой, да это же госпожа Пачули~ Всего несколько дней не виделись, как же вы до такого докатились?",
+        "hu": "Nahát, hiszen ez Patchouli úrnő~ Néhány napig nem láttuk egymást, és hogy jutott ide?",
+        "pl": "Ojej, czyż to nie pani Patchouli~ Kilka dni się nie widziałyśmy, a jak pani do tego doszła?",
+        "vi": "Ái chà, đây chẳng phải cô Patchouli sao~ Mới mấy ngày không gặp, sao lại ra nông nỗi này?"
+      },
+      "originalChinese": "哎呀这不是帕秋莉大人嘛~数日未见，何以落魄至此？",
+      "runners": [
+        "Adventure/KosuzuBookstore"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKosuzuBookstoreDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_kosuzu:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "Then I'll leave her in your care for a few days~",
+      "values": {
+        "zh-Hant": "那就先把她丟給你保管幾天啦~",
+        "es": "Entonces te la dejo a tu cuidado unos días~",
+        "fr": "Alors je te la confie pour quelques jours~",
+        "de": "Dann lasse ich sie ein paar Tage bei dir in Obhut~",
+        "uk": "Тоді залишу її в тебе на кілька днів~",
+        "ru": "Тогда оставлю её у тебя на пару дней~",
+        "hu": "Akkor néhány napra rád bízom~",
+        "pl": "To zostawię ją pod twoją opieką na kilka dni~",
+        "vi": "Vậy gửi cô ấy cho cậu giữ mấy hôm nhé~"
+      },
+      "originalChinese": "那就先把她丢给你保管几天啦~",
+      "runners": [
+        "Adventure/KosuzuBookstore"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreKosuzuBookstoreDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_kosuzu:patchouli"
+      ],
+      "sourceLocale": "en",
+      "source": "Free at last. Following Flandre around nearly wore me out, TaT",
+      "values": {
+        "zh-Hant": "終於解放了，跟著芙蘭快把我累死了TaT",
+        "es": "Por fin libre. Seguir a Flandre a todas partes casi acaba conmigo, TaT",
+        "fr": "Enfin libre. Suivre Flandre partout m’a presque achevée, TaT",
+        "de": "Endlich frei. Flandre überallhin zu folgen, hat mich fast umgebracht, TaT",
+        "uk": "Нарешті свобода. Ходити всюди за Фландр мене майже доконало, TaT",
+        "ru": "Наконец-то свобода. Таскаться повсюду за Фландр меня чуть не доконало, TaT",
+        "hu": "Végre szabad vagyok. Flandre nyomában járni majdnem kikészített, TaT",
+        "pl": "Nareszcie wolna. Łażenie wszędzie za Flandre prawie mnie wykończyło, TaT",
+        "vi": "Cuối cùng cũng được giải thoát. Đi theo Flandre suýt nữa làm tôi mệt chết, TaT"
+      },
+      "originalChinese": "终于解放了，跟着芙兰快把我累死了TaT",
       "runners": [
         "Adventure/KosuzuBookstore"
       ]
@@ -29074,6 +30616,33 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreLarvaDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_larva:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "Where did this stinky moth come from, disgusting~",
+      "values": {
+        "zh-Hant": "哪裏來的臭蛾子，噁心心~",
+        "es": "¿De dónde ha salido esta polilla apestosa? Qué asquito~",
+        "fr": "D’où sort ce papillon de nuit puant ? Beurk~",
+        "de": "Wo kommt denn diese stinkende Motte her, igitt~",
+        "uk": "Звідки взявся цей смердючий нічний метелик, гидота~",
+        "ru": "Откуда взялся этот вонючий мотылёк, фу-у~",
+        "hu": "Honnan került elő ez a büdös moly, fúj~",
+        "pl": "Skąd się wzięła ta śmierdząca ćma, fuj~",
+        "vi": "Con bướm đêm hôi hám này ở đâu ra vậy, ghê quá~"
+      },
+      "originalChinese": "哪里来的臭蛾子，恶心心~",
+      "runners": [
+        "Adventure/EternityAscension"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreMikoDialog",
       "method": "InjectLines",
@@ -29128,6 +30697,114 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMikoDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miko:lose1"
+      ],
+      "sourceLocale": "en",
+      "source": "Hold it right there! Once I become the Grand Leader of Gensokyo, how about I make you a Grand Marshal?",
+      "values": {
+        "zh-Hant": "就此打住！等我當上了幻想鄉大統領，給你個大元帥如何？",
+        "es": "¡Alto ahí! Cuando sea la Gran Líder de Gensokyo, ¿qué te parece si te nombro Gran Mariscal?",
+        "fr": "Arrête-toi là ! Quand je serai la Grande Dirigeante de Gensokyo, que dirais-tu de devenir Grand Maréchal ?",
+        "de": "Halt, genug! Sobald ich die Große Anführerin von Gensokyo bin, wie wäre es, wenn ich dich zur Großmarschallin mache?",
+        "uk": "Стривай! Коли я стану Великою Очільницею Ґенсокьо, як щодо того, щоб я зробила тебе Великим маршалом?",
+        "ru": "Остановись! Когда я стану Великим Вождём Гэнсокё, как насчёт того, чтобы сделать тебя Великим Маршалом?",
+        "hu": "Állj! Ha Gensokyo Nagyvezére leszek, mit szólnál, ha nagymarsallá tennélek?",
+        "pl": "Ani kroku dalej! Kiedy zostanę Wielką Przywódczynią Gensokyo, może mianuję cię Wielkim Marszałkiem?",
+        "vi": "Dừng tay! Đợi ta trở thành Đại Thống Lĩnh của Ảo Tưởng Hương, phong cho ngươi làm Đại Nguyên Soái thì sao?"
+      },
+      "originalChinese": "就此打住！等我当上了幻想乡大统领，给你个大元帅如何？",
+      "runners": [
+        "Adventure/MikoDonation"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMikoDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miko:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "I don't get it~ I just want this shiny card on the table~",
+      "values": {
+        "zh-Hant": "聽不懂哦~只想要桌上這個亮閃閃卡片呢~",
+        "es": "No lo entiendo~ Solo quiero esta carta brillante de la mesa~",
+        "fr": "Je comprends rien~ Je veux juste cette carte brillante sur la table~",
+        "de": "Versteh ich nicht~ Ich will nur diese glänzende Karte auf dem Tisch~",
+        "uk": "Не розумію~ Я просто хочу цю блискучу карту на столі~",
+        "ru": "Не понимаю~ Я просто хочу эту блестящую карту со стола~",
+        "hu": "Nem értem~ Csak ezt a csillogó kártyát akarom az asztalról~",
+        "pl": "Nie rozumiem~ Chcę tylko tę błyszczącą kartę ze stołu~",
+        "vi": "Chẳng hiểu gì cả~ Tớ chỉ muốn lá bài lấp lánh trên bàn này thôi~"
+      },
+      "originalChinese": "听不懂哦~只想要桌上这个亮闪闪卡片呢~",
+      "runners": [
+        "Adventure/MikoDonation"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMikoDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miko:lose2"
+      ],
+      "sourceLocale": "en",
+      "source": "No more words, then. Do it quickly.",
+      "values": {
+        "zh-Hant": "再無話說，請速動手。",
+        "es": "Entonces no hay más que decir. Hazlo rápido.",
+        "fr": "Alors je n’ai plus rien à dire. Fais vite.",
+        "de": "Dann gibt es nichts mehr zu sagen. Bring es schnell hinter dich.",
+        "uk": "Тоді більше немає що казати. Роби це швидко.",
+        "ru": "Тогда мне больше нечего сказать. Действуй быстрее.",
+        "hu": "Akkor nincs több mondanivalóm. Végezz gyorsan.",
+        "pl": "W takim razie nie ma o czym mówić. Zrób to szybko.",
+        "vi": "Vậy thì không còn gì để nói. Ra tay nhanh đi."
+      },
+      "originalChinese": "再无话说，请速动手。",
+      "runners": [
+        "Adventure/MikoDonation"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMikoDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miko:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "Playing that same old script again. I'm out of here~",
+      "values": {
+        "zh-Hant": "又在演老掉牙的劇本了。我可溜了~",
+        "es": "Otra vez con el mismo guion de siempre. Yo me largo~",
+        "fr": "Encore ce vieux scénario rebattu. Moi, je me tire~",
+        "de": "Schon wieder dasselbe alte Drehbuch. Ich bin dann mal weg~",
+        "uk": "Знову той самий заяложений сценарій. Я звідси тікаю~",
+        "ru": "Опять этот избитый сценарий. А я сбегаю~",
+        "hu": "Megint ugyanaz az elcsépelt forgatókönyv. Én leléptem~",
+        "pl": "Znowu ten sam oklepany scenariusz. Spadam stąd~",
+        "vi": "Lại diễn cái kịch bản cũ rích. Tớ chuồn đây~"
+      },
+      "originalChinese": "又在演老掉牙的剧本了。我可溜了~",
+      "runners": [
+        "Adventure/MikoDonation"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreMiyoiBartenderDialog",
       "method": "InjectLines",
@@ -29148,6 +30825,87 @@
         "vi": "[Uống Thứ Khác] Nhận 5 sinh lực tối đa và 25 Mảnh Đá Hiền Triết."
       },
       "originalChinese": "【喝点别的】获得 5 点最大生命值，获得 25 点贤者之石碎片",
+      "runners": [
+        "Adventure/MiyoiBartender"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMiyoiBartenderDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miyoi:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "I don't drink~ Is there anything else good to drink?~ (stares)",
+      "values": {
+        "zh-Hant": "不喝酒呢~有沒有別的什麼好喝的~（盯）",
+        "es": "Yo no bebo alcohol~ ¿Hay alguna otra cosa rica para beber?~ (mirada fija)",
+        "fr": "Je ne bois pas d’alcool~ Il y a autre chose de bon à boire ?~ (fixe du regard)",
+        "de": "Ich trinke keinen Alkohol~ Gibt es noch etwas anderes Leckeres zu trinken?~ (starrt)",
+        "uk": "Я не п’ю алкоголь~ Є щось інше смачненьке попити?~ (пильно дивиться)",
+        "ru": "Я не пью алкоголь~ Есть что-нибудь другое вкусненькое попить?~ (пристально смотрит)",
+        "hu": "Én nem iszom alkoholt~ Van valami más finom innivaló?~ (bámul)",
+        "pl": "Nie piję alkoholu~ Jest coś innego dobrego do picia?~ (wpatruje się)",
+        "vi": "Tớ không uống rượu đâu~ Có thứ gì khác ngon để uống không?~ (nhìn chằm chằm)"
+      },
+      "originalChinese": "不喝酒呢~有没有别的什么好喝的~（盯）",
+      "runners": [
+        "Adventure/MiyoiBartender"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMiyoiBartenderDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miyoi:miyoi1"
+      ],
+      "sourceLocale": "en",
+      "source": "For a vampire... ah, right. Earlier a dungeon explorer brought back a pile of red bottles from who-knows-where. I think they were called [Blood Brew] - they should suit you well.",
+      "values": {
+        "zh-Hant": "吸血鬼的話...對了，之前有地牢探險家從不知什麼地方搞來了一堆紅瓶子，好像叫【血釀】什麼的，感覺很適合你。",
+        "es": "Para una vampira... ¡ah, claro! Hace poco, un explorador de mazmorras trajo un montón de botellas rojas de quién sabe dónde. Creo que se llamaban [Brebaje de sangre] - seguro que te van bien.",
+        "fr": "Pour une vampire... ah, c’est vrai. Il y a peu, un explorateur de donjons a rapporté un tas de bouteilles rouges d’on ne sait où. Je crois qu’elles s’appelaient [Breuvage de sang] - ça devrait te convenir.",
+        "de": "Für einen Vampir... ach ja. Neulich hat ein Dungeon-Erkunder einen Haufen roter Flaschen von wer weiß woher mitgebracht. Ich glaube, sie hießen [Blutgebräu] - das sollte gut zu dir passen.",
+        "uk": "Для вампірки... а, точно. Нещодавно один дослідник підземель приніс купу червоних пляшок казна-звідки. Здається, вони називалися [Кривавий напій] - тобі якраз підійдуть.",
+        "ru": "Для вампира... а, точно. Недавно один исследователь подземелий притащил кучу красных бутылок невесть откуда. Кажется, они назывались [Кровавый напиток] - тебе должно подойти.",
+        "hu": "Egy vámpírnak... ja, igen. Nemrég egy kazamatakutató hozott egy rakás piros üveget, ki tudja, honnan. Azt hiszem, [Vérfőzet] volt a nevük - biztosan jól illik hozzád.",
+        "pl": "Dla wampirzycy... a, właśnie. Niedawno pewien eksplorator lochów przyniósł skądś mnóstwo czerwonych butelek. Chyba nazywały się [Krwawy wywar] - powinny ci pasować.",
+        "vi": "Ma cà rồng à... À phải rồi. Trước đây có một nhà thám hiểm hầm ngục mang về một đống chai đỏ từ đâu không biết. Hình như gọi là [Huyết Nhưỡng] gì đó - chắc hợp với em lắm."
+      },
+      "originalChinese": "吸血鬼的话...对了，之前有地牢探险家从不知什么地方搞来了一堆红瓶子，好像叫【血酿】什么的，感觉很适合你。",
+      "runners": [
+        "Adventure/MiyoiBartender"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMiyoiBartenderDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_miyoi:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "Then let me have a bottle~ Put it on Remilia's tab~",
+      "values": {
+        "zh-Hant": "給我來一瓶吧~錢記在蕾米莉亞帳上哦~",
+        "es": "Entonces ponme una botella~ Apúntalo en la cuenta de Remilia~",
+        "fr": "Alors donne-m’en une bouteille~ Mets ça sur l’ardoise de Remilia~",
+        "de": "Dann gib mir eine Flasche~ Schreib es auf Remilias Rechnung~",
+        "uk": "Тоді дай мені пляшечку~ Запиши на рахунок Ремілії~",
+        "ru": "Тогда дай мне бутылочку~ Запиши на счёт Ремилии~",
+        "hu": "Akkor kérek egy üveggel~ Írd Remilia számlájára~",
+        "pl": "To poproszę butelkę~ Zapisz na rachunek Remilii~",
+        "vi": "Vậy cho tớ một chai đi~ Tính tiền vào sổ của Remilia nhé~"
+      },
+      "originalChinese": "给我来一瓶吧~钱记在蕾米莉亚账上哦~",
       "runners": [
         "Adventure/MiyoiBartender"
       ]
@@ -29182,6 +30940,141 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMystiaBbqDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_mystia:line1"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre struck a fighting pose, and the customers who had come for barbecue scattered and fled.",
+      "values": {
+        "zh-Hant": "芙蘭擺出了戰鬥架勢，前來吃燒烤的顧客紛紛四散逃離",
+        "es": "Flandre adoptó una postura de combate, y los clientes que habían venido a por la barbacoa huyeron despavoridos.",
+        "fr": "Flandre prit une posture de combat, et les clients venus pour le barbecue s’enfuirent dans tous les sens.",
+        "de": "Flandre nahm Kampfhaltung ein, und die Gäste, die zum Grillen gekommen waren, stoben in alle Richtungen davon.",
+        "uk": "Фландр стала в бойову стійку, і відвідувачі, що прийшли на шашлики, кинулися врозтіч.",
+        "ru": "Фландр встала в боевую стойку, и посетители, пришедшие на шашлыки, бросились врассыпную.",
+        "hu": "Flandre harci pózba vágta magát, a grillezni érkezett vendégek pedig szanaszét menekültek.",
+        "pl": "Flandre przyjęła bojową postawę, a klienci, którzy przyszli na grilla, rozpierzchli się w popłochu.",
+        "vi": "Flandre thủ thế chiến đấu, khách đến ăn đồ nướng liền chạy tán loạn."
+      },
+      "originalChinese": "芙兰摆出了战斗架势，前来吃烧烤的顾客纷纷四散逃离",
+      "runners": [
+        "Adventure/MystiaBbq"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMystiaBbqDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_mystia:line2"
+      ],
+      "sourceLocale": "en",
+      "source": "Spare me! TaT Don't wreck my shop—I'll do anything!",
+      "values": {
+        "zh-Hant": "饒命啊TaT，不要拆了我的店，我什麼都會做的。",
+        "es": "¡Piedad! TaT No destroces mi puesto, ¡haré lo que sea!",
+        "fr": "Pitié ! TaT Ne démolis pas ma boutique, je ferai tout ce que tu veux !",
+        "de": "Verschone mich! TaT Mach meinen Laden nicht kaputt – ich mache alles!",
+        "uk": "Помилуй! TaT Не руйнуй мою крамничку — я зроблю що завгодно!",
+        "ru": "Пощади! TaT Не громи мою лавку — я сделаю что угодно!",
+        "hu": "Kegyelem! TaT Ne tedd tönkre a boltomat, bármit megteszek!",
+        "pl": "Litości! TaT Nie niszcz mi budki — zrobię wszystko!",
+        "vi": "Tha cho tôi! TaT Đừng phá quán của tôi, tôi làm gì cũng được!"
+      },
+      "originalChinese": "饶命啊TaT，不要拆了我的店，我什么都会做的。",
+      "runners": [
+        "Adventure/MystiaBbq"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMystiaBbqDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_mystia:line3"
+      ],
+      "sourceLocale": "en",
+      "source": "Trembling, Mystia handed over the day's takings.",
+      "values": {
+        "zh-Hant": "米斯蒂婭顫顫巍巍地交出了今天的營業額。",
+        "es": "Temblando, Mystia entregó la recaudación del día.",
+        "fr": "Tremblante, Mystia remit la recette de la journée.",
+        "de": "Zitternd übergab Mystia die Tageseinnahmen.",
+        "uk": "Тремтячи, Містія віддала денну виручку.",
+        "ru": "Дрожа, Мистия отдала дневную выручку.",
+        "hu": "Mystia remegve átadta a napi bevételt.",
+        "pl": "Drżąc, Mystia oddała dzisiejszy utarg.",
+        "vi": "Mystia run rẩy giao ra doanh thu của ngày hôm nay."
+      },
+      "originalChinese": "米斯蒂娅颤颤巍巍地交出了今天的营业额。",
+      "runners": [
+        "Adventure/MystiaBbq"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMystiaBbqDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_mystia:line4"
+      ],
+      "sourceLocale": "en",
+      "source": "I came here to play, not to rob you~ But I'll let you off today~",
+      "values": {
+        "zh-Hant": "我是來玩的，不是來打劫的~不過今天就放過你好了~",
+        "es": "He venido a jugar, no a robarte~ Pero por hoy te perdono~",
+        "fr": "Je suis venue pour jouer, pas pour te dépouiller~ Mais pour aujourd’hui, je te laisse tranquille~",
+        "de": "Ich bin zum Spielen hier, nicht um dich auszurauben~ Aber heute lasse ich dich davonkommen~",
+        "uk": "Я прийшла гратися, а не грабувати тебе~ Але сьогодні я тебе відпущу~",
+        "ru": "Я пришла поиграть, а не грабить тебя~ Но сегодня я тебя отпущу~",
+        "hu": "Játszani jöttem, nem kirabolni~ De ma megkíméllek~",
+        "pl": "Przyszłam się pobawić, a nie cię okraść~ Ale dziś ci odpuszczę~",
+        "vi": "Tớ đến để chơi chứ có phải đến cướp đâu~ Nhưng hôm nay tha cho cậu đấy~"
+      },
+      "originalChinese": "我是来玩的，不是来打劫的~不过今天就放过你好了~",
+      "runners": [
+        "Adventure/MystiaBbq"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreMystiaBbqDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_mystia:line5"
+      ],
+      "sourceLocale": "en",
+      "source": "A certain tengu caught the scene on camera, and Flandre made the headlines. Yet with numbers so few, how could they ever rest easy?",
+      "values": {
+        "zh-Hant": "某位天狗拍下了這一幕，芙蘭因此登上了新聞頭條。不過，它們以區區之數，又何以自安？",
+        "es": "Cierta tengu captó la escena con su cámara y Flandre acabó en los titulares. Pero, siendo tan pocos, ¿cómo podrían quedarse tranquilos?",
+        "fr": "Une certaine tengu a pris la scène en photo, et Flandre a fait la une. Mais, si peu nombreux, comment pourraient-ils dormir sur leurs deux oreilles ?",
+        "de": "Eine gewisse Tengu hielt die Szene mit der Kamera fest, und Flandre landete in den Schlagzeilen. Doch wie könnten sie, so wenige an der Zahl, je ruhig schlafen?",
+        "uk": "Одна тенґу зняла цю сцену на камеру, і Фландр потрапила в заголовки новин. Але як їм, таким нечисленним, бути спокійними?",
+        "ru": "Одна тэнгу запечатлела эту сцену на камеру, и Фландр попала в заголовки. Но как же им, столь немногочисленным, спать спокойно?",
+        "hu": "Egy bizonyos tengu lefényképezte a jelenetet, és Flandre a címlapokra került. De ily kevesen hogyan lehetnének valaha is nyugodtak?",
+        "pl": "Pewna tengu uchwyciła tę scenę aparatem i Flandre trafiła na pierwsze strony gazet. Lecz jak oni, tak nieliczni, mogliby kiedykolwiek spać spokojnie?",
+        "vi": "Một thiên cẩu nọ đã chụp lại cảnh này, và Flandre lên trang nhất. Thế nhưng, chúng chỉ có chừng ấy, làm sao mà yên lòng được?"
+      },
+      "originalChinese": "某位天狗拍下了这一幕，芙兰因此登上了新闻头条。不过，它们以区区之数，又何以自安？",
+      "runners": [
+        "Adventure/MystiaBbq"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreNarumiWorshipDialog",
       "method": "InjectLines",
@@ -29202,6 +31095,60 @@
         "vi": "[Trò chơi đạn mạc] Sao chép mọi lá trong thư viện trừ Bài Thám Hiểm. Mất toàn bộ <sprite=\"Point\" name=\"Power\">."
       },
       "originalChinese": "【弹幕游戏】复制牌组中的所有牌，失去所有<sprite=\"Point\" name=\"Power\">（不能复制【探险卡】）",
+      "runners": [
+        "Adventure/NarumiOfferCard"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreNarumiWorshipDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_narumi:narrator"
+      ],
+      "sourceLocale": "en",
+      "source": "Flan gave it a light squeeze, and the little Jizo crumbled to dust in an instant. The cards once offered now come raining down from the sky, fluttering everywhere.",
+      "values": {
+        "zh-Hant": "芙蘭輕輕一捏，小小地藏頃刻化為塵土。曾經供奉的卡牌而今從天而降，漫天飛舞。",
+        "es": "Flan lo apretó suavemente y el pequeño Jizo se convirtió en polvo al instante. Las cartas que antes le ofrecían ahora llueven del cielo y revolotean por todas partes.",
+        "fr": "Flan l’a légèrement pressé, et le petit Jizo est tombé en poussière en un instant. Les cartes autrefois offertes pleuvent désormais du ciel et virevoltent partout.",
+        "de": "Flan drückte leicht zu, und der kleine Jizo zerfiel augenblicklich zu Staub. Die einst geopferten Karten regnen nun vom Himmel und flattern überall umher.",
+        "uk": "Флан легенько стиснула, і маленька Джідзо вмить розсипалася на порох. Карти, колись піднесені їй, тепер падають з неба й кружляють усюди.",
+        "ru": "Флан слегка сжала, и маленькая Дзидзо мгновенно рассыпалась в прах. Карты, некогда поднесённые ей, теперь сыплются с неба и кружатся повсюду.",
+        "hu": "Flan finoman megszorította, és a kis Jizo egy pillanat alatt porrá omlott. Az egykor felajánlott kártyák most az égből hullanak, és mindenfelé szállingóznak.",
+        "pl": "Flan lekko ścisnęła i małe Jizo w mgnieniu oka rozsypało się w pył. Ofiarowane niegdyś karty spadają teraz z nieba i wirują wszędzie.",
+        "vi": "Flan bóp nhẹ một cái, tượng Địa Tạng nhỏ lập tức hóa thành tro bụi. Những lá bài từng được cúng dường giờ từ trên trời rơi xuống, bay lả tả khắp nơi."
+      },
+      "originalChinese": "芙兰轻轻一捏，小小地藏顷刻化为尘土。曾经供奉的卡牌而今从天而降，漫天飞舞。",
+      "runners": [
+        "Adventure/NarumiOfferCard"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreNarumiWorshipDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_narumi:flan"
+      ],
+      "sourceLocale": "en",
+      "source": "The old thing's coughing up coins~",
+      "values": {
+        "zh-Hant": "老東西爆金幣嘍~",
+        "es": "La vieja suelta monedas~",
+        "fr": "La vieille crache des pièces~",
+        "de": "Das alte Ding spuckt Münzen aus~",
+        "uk": "Старушенція сипле монетами~",
+        "ru": "Старушенция сыплет монетами~",
+        "hu": "Az öreg csak úgy hullatja az érméket~",
+        "pl": "Staruszka sypie monetami~",
+        "vi": "Bà già rơi tiền rồi~"
+      },
+      "originalChinese": "老东西爆金币喽~",
       "runners": [
         "Adventure/NarumiOfferCard"
       ]
@@ -29263,6 +31210,60 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreNazrinDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_nazrin:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "Ratty's coughing up gold coins~",
+      "values": {
+        "zh-Hant": "鼠鼠爆金幣嘍~",
+        "es": "La ratita suelta monedas de oro~",
+        "fr": "La petite souris crache des pièces d’or~",
+        "de": "Das Mäuschen spuckt Goldmünzen aus~",
+        "uk": "Мишка сипле золотими монетами~",
+        "ru": "Мышка сыплет золотыми монетами~",
+        "hu": "Az egérke csak úgy hullatja az aranyat~",
+        "pl": "Myszka sypie złotymi monetami~",
+        "vi": "Chuột nhắt rơi tiền vàng rồi~"
+      },
+      "originalChinese": "鼠鼠爆金币喽~",
+      "runners": [
+        "Adventure/NazrinDetect"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreNazrinDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_nazrin:win_nazrin"
+      ],
+      "sourceLocale": "en",
+      "source": "How can anyone rob a poor mouse in broad daylight, TaT! I'm telling Enma on you.",
+      "values": {
+        "zh-Hant": "怎麼會有光天化日之下強搶鼠鼠的啊TaT，我要去閻羅那裏告你的狀。",
+        "es": "¡¿Cómo se puede robar a un pobre ratón a plena luz del día?! TaT Voy a denunciarte ante la yama.",
+        "fr": "Comment peut-on dévaliser une pauvre souris en plein jour, TaT ! Je vais me plaindre de toi à la yama.",
+        "de": "Wie kann man eine arme Maus am helllichten Tag ausrauben, TaT! Ich verpetze dich beim Yama.",
+        "uk": "Як можна серед білого дня грабувати бідну мишку, TaT! Я поскаржуся на тебе владиці Ямі.",
+        "ru": "Как можно средь бела дня грабить бедную мышку, TaT! Я пожалуюсь на тебя владыке Яме.",
+        "hu": "Hogy lehet fényes nappal kirabolni egy szegény egeret, TaT! Beárullak a yamánál.",
+        "pl": "Jak można w biały dzień okradać biedną myszkę, TaT! Poskarżę się na ciebie yamie.",
+        "vi": "Sao lại có kẻ giữa ban ngày ban mặt cướp của chuột nhắt thế này, TaT! Ta sẽ đi tố cáo ngươi với diêm ma."
+      },
+      "originalChinese": "怎么会有光天化日之下强抢鼠鼠的啊TaT，我要去阎罗那里告你的状。",
+      "runners": [
+        "Adventure/NazrinDetect"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreParseeDuelDialog",
       "method": "InjectLines",
@@ -29317,6 +31318,60 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreParseeDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_parsee:win_parsee"
+      ],
+      "sourceLocale": "en",
+      "source": "You have so many exhibits and will not even spare me one. How jealous I am!!",
+      "values": {
+        "zh-Hant": "展品這麼多也不願分我一個，好嫉妒啊！！",
+        "es": "Tienes tantos objetos y no me das ni uno. ¡Qué envidia me das!!",
+        "fr": "Tu as tant d’objets et tu refuses de m’en donner un seul. Que je suis jalouse !!",
+        "de": "Du hast so viele Ausstellungsstücke und gibst mir nicht ein einziges ab. Wie neidisch ich bin!!",
+        "uk": "У тебе стільки експонатів, а ти не поділишся навіть одним. Як же я заздрю!!",
+        "ru": "У тебя столько экспонатов, а ты не хочешь поделиться даже одним. Как же я завидую!!",
+        "hu": "Ennyi ereklyéd van, és egyet sem adsz nekem. Annyira irigyellek!!",
+        "pl": "Masz tyle eksponatów i nie oddasz mi nawet jednego. Ależ ci zazdroszczę!!",
+        "vi": "Có nhiều Vật Trưng Bày thế mà không chịu chia cho ta một cái. Ghen tị quá đi mất!!"
+      },
+      "originalChinese": "展品这么多也不愿分我一个，好嫉妒啊！！",
+      "runners": [
+        "Adventure/ParseeJealousy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreParseeDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_parsee:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "Nobody seemed to want it, so I just picked it up~",
+      "values": {
+        "zh-Hant": "俺看沒人要俺拾嘞~",
+        "es": "Como nadie parecía quererlo, lo he recogido~",
+        "fr": "Personne n’en voulait, alors je l’ai ramassé~",
+        "de": "Keiner schien es zu wollen, also hab ich’s halt aufgehoben~",
+        "uk": "Ніхто, здається, не хотів, то я й підібрала~",
+        "ru": "Вроде никому не нужно было, вот я и подобрала~",
+        "hu": "Úgy tűnt, senkinek sem kell, hát felvettem~",
+        "pl": "Nikt chyba tego nie chciał, to podniosłam~",
+        "vi": "Thấy không ai lấy nên tớ nhặt luôn~"
+      },
+      "originalChinese": "俺看没人要俺拾嘞~",
+      "runners": [
+        "Adventure/ParseeJealousy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
       "method": "InjectLines",
@@ -29327,16 +31382,178 @@
       "source": "[Barrage Game] Add |Patchouli, Unmoving Great Library| to the library.",
       "values": {
         "zh-Hant": "【彈幕遊戲】將|不動的圖書館帕秋莉|加入牌庫",
-        "es": "[Juego danmaku] Añade |Patchouli, la Gran Biblioteca Inmóvil| a la biblioteca.",
-        "fr": "[Jeu de danmaku] Ajoutez |Patchouli, la Grande Bibliothèque immobile| à la bibliothèque.",
-        "de": "[Danmaku-Spiel] Füge |Patchouli, die Unbewegliche Große Bibliothek| deiner Bibliothek hinzu.",
-        "uk": "[Гра в данмаку] Додай |Пачіюлі, Нерухома велика бібліотека| до бібліотеки.",
-        "ru": "[Игра в данмаку] Добавь |Пачули, Неподвижная великая колода| в колоду.",
-        "hu": "[Danmaku-játék] Tedd a könyvtáradba ezt a kártyát: |Patchouli, a Mozdulatlan Nagy Könyvtár|.",
-        "pl": "[Zabawa w danmaku] Dodaj |Patchouli, Nieruchoma Wielka Biblioteka| do biblioteki.",
-        "vi": "[Trò chơi đạn mạc] Thêm |Patchouli, Đại Thư Viện Bất Động| vào thư viện."
+        "es": "[Juego danmaku] Añade |Patchouli, la Gran biblioteca inamovible| a la biblioteca.",
+        "fr": "[Jeu de danmaku] Ajoutez |Patchouli, la Grande Bibliothèque Immobile| à la bibliothèque.",
+        "de": "[Danmaku-Spiel] Füge |Patchouli, die Große unbewegliche Bibliothek| deiner Bibliothek hinzu.",
+        "uk": "[Гра в данмаку] Додай |Пачіюлі, Нерухома Велична Бібліотека| до бібліотеки.",
+        "ru": "[Игра в данмаку] Добавь |Пачули, Великая неподвижная библиотека| в колоду.",
+        "hu": "[Danmaku-játék] Tedd a könyvtáradba ezt a kártyát: |Patchouli, a Mozdulatlan Nagyszerű Könyvtár|.",
+        "pl": "[Zabawa w danmaku] Dodaj |Patchouli, Wielka Nieruchoma Biblioteka| do biblioteki.",
+        "vi": "[Trò chơi đạn mạc] Thêm |Patchouli, Thư Viện Khổng Lồ Bất Động| vào thư viện."
       },
       "originalChinese": "【弹幕游戏】将|不动的图书馆帕秋莉|加入牌库",
+      "runners": [
+        "Adventure/PatchouliPhilosophy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_patchouli:line1"
+      ],
+      "sourceLocale": "en",
+      "source": "I don't have time to play with you today, Flandre.",
+      "values": {
+        "zh-Hant": "今天沒空陪你玩，芙蘭。",
+        "es": "Hoy no tengo tiempo para jugar contigo, Flandre.",
+        "fr": "Je n’ai pas le temps de jouer avec toi aujourd’hui, Flandre.",
+        "de": "Heute habe ich keine Zeit, mit dir zu spielen, Flandre.",
+        "uk": "Сьогодні в мене немає часу гратися з тобою, Фландр.",
+        "ru": "Сегодня у меня нет времени с тобой играть, Фландр.",
+        "hu": "Ma nincs időm veled játszani, Flandre.",
+        "pl": "Dziś nie mam czasu się z tobą bawić, Flandre.",
+        "vi": "Hôm nay tôi không rảnh chơi với em đâu, Flandre."
+      },
+      "originalChinese": "今天没空陪你玩，芙兰。",
+      "runners": [
+        "Adventure/PatchouliPhilosophy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_patchouli:line2"
+      ],
+      "sourceLocale": "en",
+      "source": "Fine then, I'll go mess with Koakuma with Four of a Kind~",
+      "values": {
+        "zh-Hant": "好吧，那我開四重存在去調教小惡魔了~",
+        "es": "Vale, entonces iré a fastidiar a Koakuma con Cuatro de uno mismo~",
+        "fr": "Bon, alors je vais embêter Koakuma avec Quadruplication~",
+        "de": "Na gut, dann ärgere ich Koakuma eben mit Vierling~",
+        "uk": "Ну гаразд, тоді піду допікати Коакумі з Четверо на Одне Лице~",
+        "ru": "Ну ладно, тогда пойду донимать Коакуму с помощью Каре~",
+        "hu": "Jól van, akkor megyek, és a Négy az Egyben-nel szekálom Koakumát~",
+        "pl": "No dobrze, to pójdę podręczyć Koakumę Karetą~",
+        "vi": "Thôi được, vậy tớ dùng Tứ Quý đi trêu Koakuma đây~"
+      },
+      "originalChinese": "好吧，那我开四重存在去调教小恶魔了~",
+      "runners": [
+        "Adventure/PatchouliPhilosophy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_patchouli:line3"
+      ],
+      "sourceLocale": "en",
+      "source": "Leave that child alone, QaQ. I'd do anything for her, TaT",
+      "values": {
+        "zh-Hant": "放過那孩子吧QaQ，為了她我什麼都會做的TaT",
+        "es": "Deja en paz a esa niña, QaQ. Haría cualquier cosa por ella, TaT",
+        "fr": "Laisse cette enfant tranquille, QaQ. Je ferais n’importe quoi pour elle, TaT",
+        "de": "Lass das Kind in Ruhe, QaQ. Für sie würde ich alles tun, TaT",
+        "uk": "Дай тій дитині спокій, QaQ. Я заради неї що завгодно зроблю, TaT",
+        "ru": "Оставь бедняжку в покое, QaQ. Ради неё я сделаю что угодно, TaT",
+        "hu": "Hagyd békén azt a gyereket, QaQ. Bármit megtennék érte, TaT",
+        "pl": "Zostaw to dziecko w spokoju, QaQ. Zrobię dla niej wszystko, TaT",
+        "vi": "Tha cho con bé đi mà QaQ, vì nó tôi làm gì cũng được TaT"
+      },
+      "originalChinese": "放过那孩子吧QaQ，为了她我什么都会做的TaT",
+      "runners": [
+        "Adventure/PatchouliPhilosophy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_patchouli:line4"
+      ],
+      "sourceLocale": "en",
+      "source": "Then let's go~",
+      "values": {
+        "zh-Hant": "那就走吧~",
+        "es": "Entonces, vámonos~",
+        "fr": "Alors, on y va~",
+        "de": "Dann los~",
+        "uk": "Тоді ходімо~",
+        "ru": "Тогда пошли~",
+        "hu": "Akkor gyerünk~",
+        "pl": "To chodźmy~",
+        "vi": "Vậy đi thôi~"
+      },
+      "originalChinese": "那就走吧~",
+      "runners": [
+        "Adventure/PatchouliPhilosophy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_patchouli:line5"
+      ],
+      "sourceLocale": "en",
+      "source": "Slow down, Flandre, cough cough—my asthma is acting up X_X",
+      "values": {
+        "zh-Hant": "慢點啊芙蘭咳咳，哮喘要犯了X_X",
+        "es": "Más despacio, Flandre, cof, cof... que me da el asma X_X",
+        "fr": "Ralentis, Flandre, kof kof — mon asthme se réveille X_X",
+        "de": "Langsamer, Flandre, hust hust – mein Asthma meldet sich X_X",
+        "uk": "Повільніше, Фландр, кхе-кхе — у мене починається астма X_X",
+        "ru": "Помедленнее, Фландр, кхе-кхе — у меня астма начинается X_X",
+        "hu": "Lassabban, Flandre, khm-khm — rám jön az asztma X_X",
+        "pl": "Wolniej, Flandre, kaszl kaszl — zaraz dostanę ataku astmy X_X",
+        "vi": "Chậm thôi Flandre, khụ khụ, hen suyễn sắp lên cơn rồi X_X"
+      },
+      "originalChinese": "慢点啊芙兰咳咳，哮喘要犯了X_X",
+      "runners": [
+        "Adventure/PatchouliPhilosophy"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePatchouliPhilosophyDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_patchouli:line6"
+      ],
+      "sourceLocale": "en",
+      "source": "Patchouli joined as a companion!",
+      "values": {
+        "zh-Hant": "帕秋莉 成為了 同伴！",
+        "es": "¡Patchouli se ha unido como compañera!",
+        "fr": "Patchouli rejoint l’équipe en tant qu’alliée !",
+        "de": "Patchouli schließt sich als Gefährtin an!",
+        "uk": "Пачіюлі приєдналася як супутниця!",
+        "ru": "Пачули присоединилась как спутница!",
+        "hu": "Patchouli társként csatlakozott!",
+        "pl": "Patchouli dołączyła jako towarzyszka!",
+        "vi": "Patchouli đã gia nhập làm bạn đồng hành!"
+      },
+      "originalChinese": "帕秋莉 成为了 同伴！",
       "runners": [
         "Adventure/PatchouliPhilosophy"
       ]
@@ -29391,6 +31608,33 @@
         "vi": "[Vui quá, meo!] Xóa một lá khỏi thư viện. Nhận 50 Mảnh Đá Hiền Triết."
       },
       "originalChinese": "【真好玩喵】选择牌库中的一张牌移除，获得 50 点贤者之石碎片",
+      "runners": [
+        "Adventure/PrismriverChaos"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandrePrismriverChaosDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_prismriver:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "My big sister likes to fiddle with instruments like these too~ but she is way more elegant than you~",
+      "values": {
+        "zh-Hant": "姐姐大人平常也喜歡擺弄這些樂器呢~不過比你們優雅多了哦~",
+        "es": "Mi hermana también suele trastear con instrumentos como estos~ pero es mucho más elegante que vosotras~",
+        "fr": "Ma grande sœur aime aussi tripoter ce genre d’instruments~ mais elle est bien plus élégante que vous~",
+        "de": "Meine große Schwester spielt auch gern mit solchen Instrumenten herum~ aber sie ist viel eleganter als ihr~",
+        "uk": "Моя сестричка теж любить бавитися з такими інструментами~ але вона куди елегантніша за вас~",
+        "ru": "Сестрица тоже любит возиться с такими инструментами~ но она куда элегантнее вас~",
+        "hu": "A nővérkém is szeret ilyen hangszerekkel babrálni~ de ő sokkal elegánsabb nálatok~",
+        "pl": "Moja siostrzyczka też lubi bawić się takimi instrumentami~ ale jest o wiele bardziej elegancka od was~",
+        "vi": "Chị hai tớ cũng hay nghịch mấy nhạc cụ này lắm~ nhưng chị ấy thanh lịch hơn các người nhiều~"
+      },
+      "originalChinese": "姐姐大人平常也喜欢摆弄这些乐器呢~不过比你们优雅多了哦~",
       "runners": [
         "Adventure/PrismriverChaos"
       ]
@@ -29533,6 +31777,303 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:remilia1"
+      ],
+      "sourceLocale": "en",
+      "source": "Flandre? What are you doing here? I've been looking all over for you.",
+      "values": {
+        "zh-Hant": "芙蘭？你怎麼在這裏，虧我好一頓找。",
+        "es": "¿Flandre? ¿Qué haces aquí? Te he estado buscando por todas partes.",
+        "fr": "Flandre ? Qu’est-ce que tu fais ici ? Je t’ai cherchée partout.",
+        "de": "Flandre? Was machst du hier? Ich habe dich überall gesucht.",
+        "uk": "Фландр? Що ти тут робиш? Я тебе всюди шукала.",
+        "ru": "Фландр? Что ты здесь делаешь? Я тебя повсюду искала.",
+        "hu": "Flandre? Mit csinálsz itt? Mindenhol kerestelek.",
+        "pl": "Flandre? Co tu robisz? Wszędzie cię szukałam.",
+        "vi": "Flandre? Em làm gì ở đây vậy? Chị tìm em khắp nơi đấy."
+      },
+      "originalChinese": "芙兰？你怎么在这里，亏我好一顿找。",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "You get to wander around outside, but I'm not allowed out to play, sis~? I'll bite you.",
+      "values": {
+        "zh-Hant": "姐姐大人自己外面亂逛就不讓我出來玩嘛~咬你哦。",
+        "es": "Tú sí puedes andar por ahí fuera, ¿pero yo no puedo salir a jugar, hermana~? Te voy a morder.",
+        "fr": "Toi, tu as le droit de te balader dehors, mais moi, je n’ai pas le droit de sortir jouer, grande sœur~ ? Je vais te mordre.",
+        "de": "Du darfst draußen herumstreunen, aber ich darf nicht zum Spielen raus, Schwesterherz~? Ich beiß dich gleich.",
+        "uk": "Тобі можна никати надворі, а мені не можна вийти погратися, сестричко~? Я тебе вкушу.",
+        "ru": "Тебе можно шататься снаружи, а мне нельзя выйти поиграть, сестрица~? Я тебя укушу.",
+        "hu": "Te kóborolhatsz odakint, de én nem mehetek ki játszani, nővérkém~? Megharaplak.",
+        "pl": "Ty możesz się włóczyć na zewnątrz, a mnie nie wolno wyjść się pobawić, siostrzyczko~? Ugryzę cię.",
+        "vi": "Chị thì được lang thang bên ngoài, còn em thì không được ra ngoài chơi sao~? Em cắn chị đấy."
+      },
+      "originalChinese": "姐姐大人自己外面乱逛就不让我出来玩嘛~咬你哦。",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:remilia2"
+      ],
+      "sourceLocale": "en",
+      "source": "You actually snuck my Gungnir out of the house! Give it back right now (▼……▼)",
+      "values": {
+        "zh-Hant": "你居然把我的岡格尼爾偷出來了！快還給我(▼……▼)",
+        "es": "¡Te has llevado mi Gungnir a escondidas! Devuélvemela ahora mismo (▼……▼)",
+        "fr": "Tu as osé sortir ma Gungnir en douce ! Rends-la-moi tout de suite (▼……▼)",
+        "de": "Du hast tatsächlich meinen Gungnir aus dem Haus geschmuggelt! Gib ihn sofort zurück (▼……▼)",
+        "uk": "Ти таки потайки винесла мій Ґунґнір із дому! Негайно поверни (▼……▼)",
+        "ru": "Ты и правда тайком вынесла из дома мой Гунгнир! Немедленно верни (▼……▼)",
+        "hu": "Tényleg kicsempészted a Güngniremet a házból! Azonnal add vissza (▼……▼)",
+        "pl": "Naprawdę wyniosłaś po kryjomu mój Gungnir z domu! Oddawaj go natychmiast (▼……▼)",
+        "vi": "Em dám lén mang Gungnir của chị ra ngoài! Trả lại ngay cho chị (▼……▼)"
+      },
+      "originalChinese": "你居然把我的冈格尼尔偷出来了！快还给我(▼……▼)",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "You want it back~? Play with me and it's yours~",
+      "values": {
+        "zh-Hant": "想要嘛~陪我玩就給你~",
+        "es": "¿La quieres de vuelta~? Juega conmigo y es tuya~",
+        "fr": "Tu la veux~ ? Joue avec moi et elle est à toi~",
+        "de": "Du willst ihn zurück~? Spiel mit mir, dann gehört er dir~",
+        "uk": "Хочеш його назад~? Пограйся зі мною — і він твій~",
+        "ru": "Хочешь его обратно~? Поиграй со мной — и он твой~",
+        "hu": "Vissza akarod~? Játssz velem, és a tiéd~",
+        "pl": "Chcesz go z powrotem~? Pobaw się ze mną, to będzie twój~",
+        "vi": "Muốn lấy lại à~? Chơi với em thì em trả cho~"
+      },
+      "originalChinese": "想要嘛~陪我玩就给你~",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:remilia3"
+      ],
+      "sourceLocale": "en",
+      "source": "Ah, you're a sly one. Tell you what — I'll give you back Lævateinn and play with you for a little while.",
+      "values": {
+        "zh-Hant": "啊，好狡猾。這樣吧，我把萊瓦汀還你，稍微陪你玩一會哦。",
+        "es": "Ah, qué astuta eres. Hagamos esto: te devuelvo Lævateinn y juego un ratito contigo.",
+        "fr": "Ah, quelle petite rusée. Écoute — je te rends Lævateinn et je joue un peu avec toi.",
+        "de": "Ach, bist du gerissen. Weißt du was — ich gebe dir Lævateinn zurück und spiele ein Weilchen mit dir.",
+        "uk": "Ох, яка ж ти хитра. Давай так — я поверну тобі Леватейн і трохи з тобою пограюся.",
+        "ru": "Ах, какая хитрюга. Давай так — я верну тебе Лаватейн и немного с тобой поиграю.",
+        "hu": "Ó, de ravasz vagy. Tudod mit — visszaadom a Levatint, és játszom veled egy kicsit.",
+        "pl": "Ach, ale z ciebie spryciara. Wiesz co — oddam ci Lævateinn i trochę się z tobą pobawię.",
+        "vi": "Á, ranh mãnh thật. Thế này nhé — chị trả Lævateinn cho em, rồi chơi với em một lát."
+      },
+      "originalChinese": "啊，好狡猾。这样吧，我把莱瓦汀还你，稍微陪你玩一会哦。",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:flan3"
+      ],
+      "sourceLocale": "en",
+      "source": "It's been so long since I got to play happily with you like this, sis~",
+      "values": {
+        "zh-Hant": "很久都沒有這樣和姐姐大人開心地玩耍了呢~",
+        "es": "Hacía tanto que no jugaba tan feliz contigo, hermana~",
+        "fr": "Ça faisait si longtemps que je n’avais pas joué aussi joyeusement avec toi, grande sœur~",
+        "de": "Es ist so lange her, dass ich so fröhlich mit dir spielen konnte, Schwesterherz~",
+        "uk": "Так давно я не гралася з тобою так весело, сестричко~",
+        "ru": "Так давно я не играла с тобой так весело, сестрица~",
+        "hu": "Olyan régen játszottam már veled ilyen vidáman, nővérkém~",
+        "pl": "Tak dawno nie bawiłam się z tobą tak wesoło, siostrzyczko~",
+        "vi": "Lâu lắm rồi mới được vui vẻ chơi với chị như thế này~"
+      },
+      "originalChinese": "很久都没有这样和姐姐大人开心地玩耍了呢~",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:flan4"
+      ],
+      "sourceLocale": "en",
+      "source": "Never mind you, sis. I'm going off to play on my own~",
+      "values": {
+        "zh-Hant": "不管你了姐姐，我要自己一個人去玩了~",
+        "es": "Olvídalo, hermana. Me voy a jugar yo sola~",
+        "fr": "Laisse tomber, grande sœur. Je vais jouer toute seule~",
+        "de": "Vergiss es, Schwesterherz. Ich gehe allein spielen~",
+        "uk": "Та ну тебе, сестричко. Піду гратися сама~",
+        "ru": "Ну и ладно, сестрица. Пойду играть одна~",
+        "hu": "Hagyjuk, nővérkém. Megyek játszani egyedül~",
+        "pl": "Nieważne, siostrzyczko. Idę bawić się sama~",
+        "vi": "Mặc kệ chị đấy. Em tự đi chơi một mình~"
+      },
+      "originalChinese": "不管你了姐姐，我要自己一个人去玩了~",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:remilia4"
+      ],
+      "sourceLocale": "en",
+      "source": "I'll be standing in your way later on.",
+      "values": {
+        "zh-Hant": "之後我會攔著你的。",
+        "es": "Más adelante me interpondré en tu camino.",
+        "fr": "Plus tard, je me dresserai sur ton chemin.",
+        "de": "Später werde ich mich dir in den Weg stellen.",
+        "uk": "Згодом я стану в тебе на шляху.",
+        "ru": "Позже я встану у тебя на пути.",
+        "hu": "Később az utadba fogok állni.",
+        "pl": "Później stanę ci na drodze.",
+        "vi": "Sau này chị sẽ chặn đường em đấy."
+      },
+      "originalChinese": "之后我会拦着你的。",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:flan5"
+      ],
+      "sourceLocale": "en",
+      "source": "So this is all the strength you have, sis~?",
+      "values": {
+        "zh-Hant": "這就是姐姐大人全部的實力了嘛~",
+        "es": "¿Así que esta es toda tu fuerza, hermana~?",
+        "fr": "Alors c’est toute ta force, grande sœur~ ?",
+        "de": "Das ist also deine ganze Kraft, Schwesterherz~?",
+        "uk": "То це вся твоя сила, сестричко~?",
+        "ru": "Так это вся твоя сила, сестрица~?",
+        "hu": "Szóval ennyi az összes erőd, nővérkém~?",
+        "pl": "Więc to cała twoja siła, siostrzyczko~?",
+        "vi": "Đây là toàn bộ thực lực của chị sao~?"
+      },
+      "originalChinese": "这就是姐姐大人全部的实力了嘛~",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:remilia6"
+      ],
+      "sourceLocale": "en",
+      "source": "I was only humouring you for a bit — I never went all out. Still, it looks like you really have grown, Flandre.",
+      "values": {
+        "zh-Hant": "只是陪你稍微玩一會哦，並沒有使出全力呢。現在看來，芙蘭你確實成長了許多。",
+        "es": "Solo estaba jugando un poco contigo — no me he empleado a fondo. Aun así, parece que de verdad has crecido, Flandre.",
+        "fr": "Je ne faisais que jouer un peu avec toi — je n’ai jamais donné tout ce que j’avais. Cela dit, on dirait que tu as vraiment grandi, Flandre.",
+        "de": "Ich habe nur ein bisschen mit dir gespielt — ich habe nie alles gegeben. Trotzdem scheinst du wirklich gewachsen zu sein, Flandre.",
+        "uk": "Я лише трохи з тобою бавилася — зовсім не на повну силу. Втім, схоже, ти справді виросла, Фландр.",
+        "ru": "Я лишь немного тебе подыграла — вовсе не в полную силу. Но, похоже, ты и правда выросла, Фландр.",
+        "hu": "Csak egy kicsit játszadoztam veled — egyáltalán nem adtam bele mindent. Azért úgy tűnik, tényleg felnőttél, Flandre.",
+        "pl": "Tylko trochę się z tobą bawiłam — wcale nie walczyłam na serio. Mimo to wygląda na to, że naprawdę dorosłaś, Flandre.",
+        "vi": "Chị chỉ chơi với em một chút thôi — chưa dùng hết sức đâu. Nhưng xem ra em thật sự đã trưởng thành rồi, Flandre."
+      },
+      "originalChinese": "只是陪你稍微玩一会哦，并没有使出全力呢。现在看来，芙兰你确实成长了许多。",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRemiliaMeetDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_remilia:flan6"
+      ],
+      "sourceLocale": "en",
+      "source": "Away three days and one must look again with new eyes! Dear sister, how slow you are to see it~",
+      "values": {
+        "zh-Hant": "士別三日，即當刮目相待。大姐何見事之晚乎~",
+        "es": "¡Tras tres días de ausencia, hay que mirar con otros ojos! Querida hermana, qué lenta eres para darte cuenta~",
+        "fr": "Après trois jours d’absence, il faut regarder d’un œil neuf ! Chère grande sœur, comme tu es lente à t’en apercevoir~",
+        "de": "Nach drei Tagen der Trennung muss man mit neuen Augen hinsehen! Liebe Schwester, wie spät du das bemerkst~",
+        "uk": "Після трьох днів розлуки слід дивитися новими очима! Люба сестро, як же пізно ти це помітила~",
+        "ru": "После трёх дней разлуки следует взглянуть новыми глазами! Дорогая сестра, как же поздно ты это заметила~",
+        "hu": "Három nap távollét után új szemmel kell nézni! Drága nővérem, milyen későn veszed észre~",
+        "pl": "Po trzech dniach rozłąki trzeba spojrzeć nowymi oczami! Droga siostro, jakże późno to dostrzegasz~",
+        "vi": "Xa nhau ba ngày, phải nhìn bằng con mắt khác! Đại tỷ sao nhận ra muộn thế~"
+      },
+      "originalChinese": "士别三日，即当刮目相待。大姐何见事之晚乎~",
+      "runners": [
+        "Adventure/RemiliaMeet"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreRumiaDuelDialog",
       "method": "InjectLines",
@@ -29580,6 +32121,33 @@
         "vi": "[Vui quá, meo!] Nhận 150 <sprite=\"Point\" name=\"Gold\"> và 50 Mảnh Đá Hiền Triết."
       },
       "originalChinese": "【真好玩喵】获得 150 点<sprite=\"Point\" name=\"Gold\">，获得 50 点贤者之石碎片",
+      "runners": [
+        "Adventure/RumiaDriving"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreRumiaDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_rumia:win"
+      ],
+      "sourceLocale": "en",
+      "source": "Youkai extermination is such fun, meow~",
+      "values": {
+        "zh-Hant": "妖怪退治，真好玩喵~",
+        "es": "Exterminar youkais es muy divertido, miau~",
+        "fr": "L’extermination de youkai, c’est trop amusant, miaou~",
+        "de": "Youkai-Vernichtung macht so viel Spaß, miau~",
+        "uk": "Винищувати йокаїв так весело, няв~",
+        "ru": "Истреблять ёкаев так весело, мяу~",
+        "hu": "A youkaiirtás olyan szórakoztató, miau~",
+        "pl": "Tępienie youkai to świetna zabawa, miau~",
+        "vi": "Trừ yêu quái vui thật đấy, meo~"
+      },
+      "originalChinese": "妖怪退治，真好玩喵~",
       "runners": [
         "Adventure/RumiaDriving"
       ]
@@ -29641,6 +32209,87 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreShinmyoumaruDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_shinmyoumaru:lose1"
+      ],
+      "sourceLocale": "en",
+      "source": "You can't keep bullying the weak, TaT... Seija, help me~",
+      "values": {
+        "zh-Hant": "你不能夠再欺負弱者了TaT，正邪救我~",
+        "es": "No puedes seguir abusando de los débiles, TaT... Seija, ayúdame~",
+        "fr": "Tu ne peux pas continuer à t’en prendre aux faibles, TaT... Seija, à l’aide~",
+        "de": "Du kannst nicht ständig die Schwachen schikanieren, TaT... Seija, hilf mir~",
+        "uk": "Не можна й далі кривдити слабших, TaT... Сейджя, рятуй~",
+        "ru": "Нельзя и дальше обижать слабых, TaT... Сэйдзя, спаси~",
+        "hu": "Nem bánthatod tovább a gyengéket, TaT... Seija, segíts~",
+        "pl": "Nie możesz dalej gnębić słabszych, TaT... Seija, ratunku~",
+        "vi": "Không được bắt nạt kẻ yếu nữa, TaT... Seija ơi, cứu tớ~"
+      },
+      "originalChinese": "你不能够再欺负弱者了TaT，正邪救我~",
+      "runners": [
+        "Adventure/ShinmyoumaruForge"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreShinmyoumaruDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_shinmyoumaru:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "I just wanted to have a little fun~",
+      "values": {
+        "zh-Hant": "只是想玩一玩而已啦~",
+        "es": "Solo quería divertirme un poquito~",
+        "fr": "Je voulais juste m’amuser un peu~",
+        "de": "Ich wollte doch nur ein bisschen Spaß haben~",
+        "uk": "Я лише хотіла трохи розважитися~",
+        "ru": "Я просто хотела немного повеселиться~",
+        "hu": "Csak egy kicsit szórakozni akartam~",
+        "pl": "Chciałam się tylko trochę zabawić~",
+        "vi": "Tớ chỉ muốn chơi một chút thôi mà~"
+      },
+      "originalChinese": "只是想玩一玩而已啦~",
+      "runners": [
+        "Adventure/ShinmyoumaruForge"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreShinmyoumaruDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_shinmyoumaru:lose2"
+      ],
+      "sourceLocale": "en",
+      "source": "That's too mean, TaT... treating a serious danmaku duel like a game~ The strong are terrifying~",
+      "values": {
+        "zh-Hant": "太過分了TaT，居然把正經的彈幕決鬥當做玩樂~強者太恐怖了~",
+        "es": "Eso es muy cruel, TaT... tratar un duelo danmaku serio como un juego~ Los fuertes dan miedo~",
+        "fr": "C’est trop méchant, TaT... traiter un vrai duel de danmaku comme un jeu~ Les forts sont terrifiants~",
+        "de": "Das ist zu gemein, TaT... ein ernstes Danmaku-Duell wie ein Spiel zu behandeln~ Die Starken sind furchterregend~",
+        "uk": "Це занадто, TaT... ставитися до серйозної дуелі данмаку як до гри~ Сильні такі страшні~",
+        "ru": "Это уже слишком, TaT... относиться к серьёзной дуэли данмаку как к игре~ Сильные такие страшные~",
+        "hu": "Ez túl gonosz, TaT... egy komoly danmaku-párbajt játéknak tekinteni~ Az erősek ijesztőek~",
+        "pl": "To zbyt okrutne, TaT... traktować poważny pojedynek danmaku jak zabawę~ Silni są przerażający~",
+        "vi": "Quá đáng lắm, TaT... coi trận quyết đấu đạn mạc nghiêm túc như trò chơi~ Kẻ mạnh đáng sợ quá~"
+      },
+      "originalChinese": "太过分了TaT，居然把正经的弹幕决斗当做玩乐~强者太恐怖了~",
+      "runners": [
+        "Adventure/ShinmyoumaruForge"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreTewiDuelDialog",
       "method": "InjectLines",
@@ -29695,6 +32344,60 @@
     {
       "kind": "table",
       "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreTewiDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_tewi:win_tewi"
+      ],
+      "sourceLocale": "en",
+      "source": "Time to scram! Money is just worldly stuff, staying alive comes first!",
+      "values": {
+        "zh-Hant": "溜了溜了，錢乃身外之物，保命要緊！",
+        "es": "¡Hora de largarse! El dinero no es más que algo material, ¡lo primero es seguir con vida!",
+        "fr": "Je me tire ! L’argent, ce n’est que matériel, rester en vie passe avant tout !",
+        "de": "Nichts wie weg! Geld ist nur weltlicher Kram, am Leben bleiben geht vor!",
+        "uk": "Тікаю, тікаю! Гроші — то дрібниця, головне — вціліти!",
+        "ru": "Пора сматываться! Деньги — дело наживное, главное — шкуру спасти!",
+        "hu": "Lelépek! A pénz csak földi hívság, az életben maradás az első!",
+        "pl": "Zmywam się! Pieniądze to tylko doczesne sprawy, najważniejsze to przeżyć!",
+        "vi": "Chuồn thôi chuồn thôi! Tiền bạc là vật ngoài thân, giữ mạng mới quan trọng!"
+      },
+      "originalChinese": "溜了溜了，钱乃身外之物，保命要紧！",
+      "runners": [
+        "Adventure/TewiThreat"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreTewiDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_tewi:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "Hey, why did you escape through a burrow~",
+      "values": {
+        "zh-Hant": "誒，怎麼鑽洞逃跑了~",
+        "es": "Eh, ¿por qué te escapas por una madriguera~?",
+        "fr": "Hé, pourquoi tu t’enfuis par un terrier~ ?",
+        "de": "He, warum flüchtest du durch einen Bau~",
+        "uk": "Гей, чого це ти втекла через нору~",
+        "ru": "Эй, зачем ты сбежала через нору~",
+        "hu": "Hé, miért egy üregen át menekültél~",
+        "pl": "Hej, czemu uciekłaś przez norę~",
+        "vi": "Ơ, sao lại chui hang chạy mất rồi~"
+      },
+      "originalChinese": "诶，怎么钻洞逃跑了~",
+      "runners": [
+        "Adventure/TewiThreat"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
       "category": "YarnOption",
       "type": "FlandreTheAdventurer.Adventures.FlandreToyohimeDuelDialog",
       "method": "InjectLines",
@@ -29742,6 +32445,87 @@
         "vi": "[Vui quá, meo!] Nhận 12 sinh lực tối đa và 75 Mảnh Đá Hiền Triết."
       },
       "originalChinese": "【真好玩喵】获得 12 点最大生命值与 75 点贤者之石碎片",
+      "runners": [
+        "Adventure/WatatsukiPurify"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreToyohimeDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_toyohime:win_flan"
+      ],
+      "sourceLocale": "en",
+      "source": "You're amazing, big sister~ You might even be stronger than my own big sister~",
+      "values": {
+        "zh-Hant": "大姐姐好厲害~好像比我家老姐還要強呢~",
+        "es": "Eres increíble, hermana mayor~ Puede que seas aún más fuerte que mi propia hermana~",
+        "fr": "T’es géniale, grande sœur~ Tu es peut-être même plus forte que ma propre grande sœur~",
+        "de": "Du bist toll, große Schwester~ Vielleicht bist du sogar stärker als meine eigene große Schwester~",
+        "uk": "Ти неймовірна, старша сестричко~ Можливо, ти навіть сильніша за мою рідну сестру~",
+        "ru": "Ты потрясающая, старшая сестрица~ Может, ты даже сильнее моей родной сестры~",
+        "hu": "Elképesztő vagy, nővérke~ Talán még az én nővéremnél is erősebb vagy~",
+        "pl": "Jesteś niesamowita, starsza siostrzyczko~ Może nawet silniejsza od mojej własnej siostry~",
+        "vi": "Đại tỷ tỷ giỏi quá~ Hình như còn mạnh hơn cả bà chị nhà tớ nữa~"
+      },
+      "originalChinese": "大姐姐好厉害~好像比我家老姐还要强呢~",
+      "runners": [
+        "Adventure/WatatsukiPurify"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreToyohimeDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_toyohime:win_toyohime_1"
+      ],
+      "sourceLocale": "en",
+      "source": "You attacked without a word, so I merely used a little trick. Remember this from now on: as an incident-investigation assistant, do not lash out at friend and foe alike.",
+      "values": {
+        "zh-Hant": "只是你不由分說便攻了過來，略施小計而已。以後記住，作為異變調查助手，不要敵我不分地胡亂攻擊。",
+        "es": "Me atacaste sin mediar palabra, así que solo usé un pequeño truco. Recuerda esto de ahora en adelante: como ayudante en la investigación del incidente, no ataques sin distinguir entre amigos y enemigos.",
+        "fr": "Tu as attaqué sans un mot, alors j’ai simplement usé d’une petite ruse. Souviens-t’en désormais : en tant qu’assistante d’enquête sur l’incident, ne frappe pas à l’aveugle amis comme ennemis.",
+        "de": "Du hast ohne ein Wort angegriffen, also habe ich bloß einen kleinen Trick angewandt. Merk dir das von nun an: Als Assistentin bei der Untersuchung des Vorfalls darfst du nicht wahllos Freund und Feind angreifen.",
+        "uk": "Ти напала без жодного слова, тож я лише вдалася до маленької хитрості. Запам’ятай надалі: як помічниця в розслідуванні інциденту, не нападай без розбору і на друзів, і на ворогів.",
+        "ru": "Ты напала без единого слова, так что я лишь прибегла к маленькой хитрости. Запомни на будущее: как помощница в расследовании инцидента, не нападай без разбору и на друзей, и на врагов.",
+        "hu": "Szó nélkül támadtál, így csak egy kis trükkhöz folyamodtam. Jegyezd meg mostantól: a probléma kivizsgálásában segédkezőként ne támadj ész nélkül barátra és ellenségre egyaránt.",
+        "pl": "Zaatakowałaś bez słowa, więc jedynie użyłam małej sztuczki. Zapamiętaj na przyszłość: jako asystentka w badaniu incydentu nie atakuj na oślep przyjaciół i wrogów.",
+        "vi": "Chỉ là ngươi không nói không rằng đã lao vào tấn công, ta mới dùng chút mẹo nhỏ thôi. Sau này nhớ kỹ, là trợ thủ điều tra dị biến thì đừng tấn công bừa bãi không phân biệt địch ta."
+      },
+      "originalChinese": "只是你不由分说便攻了过来，略施小计而已。以后记住，作为异变调查助手，不要敌我不分地胡乱攻击。",
+      "runners": [
+        "Adventure/WatatsukiPurify"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreToyohimeDuelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_toyohime:win_toyohime_2"
+      ],
+      "sourceLocale": "en",
+      "source": "Still, it brought back a few old memories. Back when your sister Remilia attacked the moon, she could trade a few blows with us as well.",
+      "values": {
+        "zh-Hant": "不過讓我稍微回想起了陳年往事呢。當年你姐蕾米莉亞進攻月球時，也是能和我們過兩招的。",
+        "es": "Aun así, me ha traído algunos viejos recuerdos. Cuando tu hermana Remilia atacó la luna, también fue capaz de intercambiar algunos golpes con nosotras.",
+        "fr": "Cela dit, ça m’a rappelé quelques vieux souvenirs. À l’époque où ta sœur Remilia a attaqué la lune, elle aussi a pu échanger quelques coups avec nous.",
+        "de": "Trotzdem hat es ein paar alte Erinnerungen geweckt. Als deine Schwester Remilia damals den Mond angriff, konnte auch sie ein paar Schläge mit uns austauschen.",
+        "uk": "Утім, це навіяло деякі давні спогади. Колись, коли твоя сестра Ремілія напала на Місяць, вона теж могла обмінятися з нами кількома ударами.",
+        "ru": "Впрочем, это навеяло старые воспоминания. Когда твоя сестра Ремилия напала на Луну, она тоже могла обменяться с нами парой ударов.",
+        "hu": "Azért felidézett néhány régi emléket. Amikor a nővéred, Remilia megtámadta a Holdat, ő is váltott velünk néhány csapást.",
+        "pl": "Mimo to przypomniało mi to dawne czasy. Kiedy twoja siostra Remilia zaatakowała księżyc, też potrafiła wymienić z nami kilka ciosów.",
+        "vi": "Có điều, nó khiến ta nhớ lại chuyện xưa. Năm đó khi chị ngươi là Remilia tấn công mặt trăng, cũng có thể đỡ được vài chiêu của bọn ta."
+      },
+      "originalChinese": "不过让我稍微回想起了陈年往事呢。当年你姐蕾米莉亚进攻月球时，也是能和我们过两招的。",
       "runners": [
         "Adventure/WatatsukiPurify"
       ]
@@ -29823,6 +32607,168 @@
         "vi": "[Rời đi] Không có chuyện gì xảy ra."
       },
       "originalChinese": "【离开】无事发生",
+      "runners": [
+        "Adventure/YorigamiSisters"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreYorigamiJewelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_jewel:flan1"
+      ],
+      "sourceLocale": "en",
+      "source": "I don't like jewelry~ Got any sparkly gems~?",
+      "values": {
+        "zh-Hant": "不喜歡珠寶~有閃亮亮的寶石嘛~",
+        "es": "No me gustan las joyas~ ¿Tenéis gemas brillantes~?",
+        "fr": "J’aime pas les bijoux~ Vous avez des gemmes étincelantes~ ?",
+        "de": "Ich mag keinen Schmuck~ Habt ihr funkelnde Edelsteine~?",
+        "uk": "Не люблю прикраси~ Є блискучі самоцвіти~?",
+        "ru": "Не люблю украшения~ А блестящие самоцветы есть~?",
+        "hu": "Nem szeretem az ékszereket~ Vannak csillogó drágaköveitek~?",
+        "pl": "Nie lubię biżuterii~ Macie błyszczące klejnoty~?",
+        "vi": "Không thích trang sức~ Có Bảo Thạch lấp lánh không~?"
+      },
+      "originalChinese": "不喜欢珠宝~有闪亮亮的宝石嘛~",
+      "runners": [
+        "Adventure/YorigamiSisters"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreYorigamiJewelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_jewel:jyoon1"
+      ],
+      "sourceLocale": "en",
+      "source": "Oh? Little girl, of course we have gems aplenty. As long as you want to buy, there is nothing we cannot sell.",
+      "values": {
+        "zh-Hant": "哦？小妹妹，當然，寶石也是大把地有，只要你想買，沒有我們不能賣的。",
+        "es": "¿Oh? Pequeña, claro que tenemos gemas de sobra. Mientras quieras comprar, no hay nada que no podamos venderte.",
+        "fr": "Oh ? Petite, bien sûr qu’on a des gemmes à revendre. Tant que tu veux acheter, il n’y a rien qu’on ne puisse te vendre.",
+        "de": "Oh? Kleine, natürlich haben wir Edelsteine in Hülle und Fülle. Solange du kaufen willst, gibt es nichts, was wir nicht verkaufen können.",
+        "uk": "О? Мала, звісно, самоцвітів у нас хоч греблю гати. Аби ти хотіла купити — немає нічого, чого ми не продамо.",
+        "ru": "О? Малышка, конечно, самоцветов у нас навалом. Если хочешь купить — нет ничего, чего мы не можем продать.",
+        "hu": "Ó? Kislány, persze hogy rengeteg drágakövünk van. Amíg vásárolni akarsz, nincs olyan, amit ne tudnánk eladni.",
+        "pl": "Och? Mała, oczywiście, klejnotów mamy pod dostatkiem. Jeśli tylko chcesz kupić, nie ma rzeczy, której nie możemy sprzedać.",
+        "vi": "Ồ? Cô bé, đương nhiên rồi, Bảo Thạch thì bọn ta có cả đống. Chỉ cần em muốn mua, không có gì bọn ta không bán được."
+      },
+      "originalChinese": "哦？小妹妹，当然，宝石也是大把地有，只要你想买，没有我们不能卖的。",
+      "runners": [
+        "Adventure/YorigamiSisters"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreYorigamiJewelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_jewel:jyoon2"
+      ],
+      "sourceLocale": "en",
+      "source": "You have a good eye~ This gem suits you perfectly.",
+      "values": {
+        "zh-Hant": "眼光真不錯~這個寶石很適合你呢。",
+        "es": "Tienes buen ojo~ Esta gema te queda perfecta.",
+        "fr": "Tu as l’œil~ Cette gemme te va à merveille.",
+        "de": "Du hast ein gutes Auge~ Dieser Edelstein passt perfekt zu dir.",
+        "uk": "У тебе гарний смак~ Цей самоцвіт тобі ідеально пасує.",
+        "ru": "У тебя хороший вкус~ Этот самоцвет тебе идеально подходит.",
+        "hu": "Jó a szemed~ Ez a drágakő tökéletesen illik hozzád.",
+        "pl": "Masz dobre oko~ Ten klejnot idealnie do ciebie pasuje.",
+        "vi": "Mắt nhìn tốt đấy~ Viên Bảo Thạch này rất hợp với em."
+      },
+      "originalChinese": "眼光真不错~这个宝石很适合你呢。",
+      "runners": [
+        "Adventure/YorigamiSisters"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreYorigamiJewelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_jewel:jyoon3"
+      ],
+      "sourceLocale": "en",
+      "source": "From now on there will be an auction every night. Be sure to come again tomorrow.",
+      "values": {
+        "zh-Hant": "以後的每天晚上都會是拍賣會，明天一定要再來哦。",
+        "es": "A partir de ahora habrá una subasta todas las noches. No dejes de volver mañana.",
+        "fr": "Désormais, il y aura une vente aux enchères chaque soir. Reviens demain sans faute.",
+        "de": "Ab jetzt gibt es jeden Abend eine Auktion. Komm morgen unbedingt wieder.",
+        "uk": "Відтепер щовечора буде аукціон. Неодмінно приходь і завтра.",
+        "ru": "Отныне каждый вечер будет аукцион. Обязательно приходи завтра.",
+        "hu": "Mostantól minden este árverés lesz. Holnap mindenképp gyere vissza.",
+        "pl": "Od teraz co wieczór będzie aukcja. Koniecznie przyjdź jutro.",
+        "vi": "Từ nay mỗi tối đều có đấu giá, mai nhớ đến nữa nhé."
+      },
+      "originalChinese": "以后的每天晚上都会是拍卖会，明天一定要再来哦。",
+      "runners": [
+        "Adventure/YorigamiSisters"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreYorigamiJewelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_jewel:shion1"
+      ],
+      "sourceLocale": "en",
+      "source": "Finally... I won't have to go hungry...",
+      "values": {
+        "zh-Hant": "終於...可以不用挨餓了...",
+        "es": "Por fin... ya no tendré que pasar hambre...",
+        "fr": "Enfin... je n’aurai plus à avoir faim...",
+        "de": "Endlich... muss ich nicht mehr hungern...",
+        "uk": "Нарешті... не доведеться голодувати...",
+        "ru": "Наконец-то... не придётся голодать...",
+        "hu": "Végre... nem kell többé éheznem...",
+        "pl": "Nareszcie... nie będę musiała głodować...",
+        "vi": "Cuối cùng... cũng không phải nhịn đói nữa..."
+      },
+      "originalChinese": "终于...可以不用挨饿了...",
+      "runners": [
+        "Adventure/YorigamiSisters"
+      ]
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "YarnLine",
+      "type": "FlandreTheAdventurer.Adventures.FlandreYorigamiJewelDialog",
+      "method": "InjectLines",
+      "path": [
+        "flandre_jewel:flan2"
+      ],
+      "sourceLocale": "en",
+      "source": "Bye bye, you two weird big sisters~",
+      "values": {
+        "zh-Hant": "那兩位奇怪的大姐姐，下次見啦~",
+        "es": "Adiós, par de hermanas mayores raras~",
+        "fr": "Bye bye, les deux grandes sœurs bizarres~",
+        "de": "Tschüss, ihr zwei komischen großen Schwestern~",
+        "uk": "Бувайте, дві дивні старші сестрички~",
+        "ru": "Пока-пока, две странные старшие сестрички~",
+        "hu": "Pá-pá, ti két furcsa nővérke~",
+        "pl": "Pa, pa, dwie dziwne starsze siostrzyczki~",
+        "vi": "Tạm biệt hai bà chị kỳ quặc nhé~"
+      },
+      "originalChinese": "那两位奇怪的大姐姐，下次见啦~",
       "runners": [
         "Adventure/YorigamiSisters"
       ]
@@ -38447,6 +41393,102 @@
       "originalChinese": "建门者"
     },
     {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "SpeakerName",
+      "type": "FlandreTheAdventurer.Adventures.FlandreSpeaker",
+      "method": "BuildSpeakerNames",
+      "path": [
+        "Meiling"
+      ],
+      "sourceLocale": "en",
+      "source": "Meiling",
+      "values": {
+        "zh-Hant": "美鈴",
+        "es": "Meiling",
+        "fr": "Meiling",
+        "de": "Meiling",
+        "uk": "Мейлінґ",
+        "ru": "Мэйлин",
+        "hu": "Meiling",
+        "pl": "Meiling",
+        "vi": "Meiling"
+      },
+      "originalChinese": "美铃"
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "SpeakerName",
+      "type": "FlandreTheAdventurer.Adventures.FlandreSpeaker",
+      "method": "BuildSpeakerNames",
+      "path": [
+        "Flan"
+      ],
+      "sourceLocale": "en",
+      "source": "Flan",
+      "values": {
+        "zh-Hant": "芙蘭",
+        "es": "Flan",
+        "fr": "Flan",
+        "de": "Flan",
+        "uk": "Флан",
+        "ru": "Флан",
+        "hu": "Flan",
+        "pl": "Flan",
+        "vi": "Flan"
+      },
+      "originalChinese": "芙兰"
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "SpeakerName",
+      "type": "FlandreTheAdventurer.Adventures.FlandreSpeaker",
+      "method": "BuildSpeakerNames",
+      "path": [
+        "Koakuma"
+      ],
+      "sourceLocale": "en",
+      "source": "Koakuma",
+      "values": {
+        "zh-Hant": "小惡魔",
+        "es": "Koakuma",
+        "fr": "Koakuma",
+        "de": "Koakuma",
+        "uk": "Коакума",
+        "ru": "Коакума",
+        "hu": "Koakuma",
+        "pl": "Koakuma",
+        "vi": "Koakuma"
+      },
+      "originalChinese": "小恶魔"
+    },
+    {
+      "kind": "table",
+      "assembly": "FlandreTheAdventurer",
+      "category": "SpeakerName",
+      "type": "FlandreTheAdventurer.Adventures.FlandreSpeaker",
+      "method": "BuildSpeakerNames",
+      "path": [
+        "Matara"
+      ],
+      "sourceLocale": "en",
+      "source": "Matara",
+      "values": {
+        "zh-Hant": "摩多羅",
+        "es": "Matara",
+        "fr": "Matara",
+        "de": "Matara",
+        "uk": "Матара",
+        "ru": "Матара",
+        "hu": "Matara",
+        "pl": "Matara",
+        "vi": "Matara"
+      },
+      "originalChinese": "摩多罗"
+    },
+    {
       "assembly": "FlandreTheAdventurer",
       "type": "FlandreTheAdventurer.Character.FlandreCharacterModel",
       "method": "LoadLocalization",
@@ -39231,7 +42273,7 @@
         "es": "Hong Meiling",
         "fr": "Hong Meiling",
         "de": "Hong Meiling",
-        "uk": "Хонґ Мейлін",
+        "uk": "Хонґ Мейлінґ",
         "ru": "Хун Мэйлин",
         "hu": "Hong Meiling",
         "pl": "Hong Meiling",
@@ -39255,7 +42297,7 @@
         "es": "Meiling",
         "fr": "Meiling",
         "de": "Meiling",
-        "uk": "Мейлін",
+        "uk": "Мейлінґ",
         "ru": "Мэйлин",
         "hu": "Meiling",
         "pl": "Meiling",

@@ -341,13 +341,13 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Block} tanto de |Bloqueo| como de |Barrera|.\nSi algún enemigo tiene intención de atacar, aplica {Value2} de |Reducción temporal de poder| a todos los enemigos.",
-        "fr": "Gagnez {Block} de |Bouclier| et {Block} de |Barrière|.\nSi un ennemi a l’intention d’attaquer, appliquez {Value2} |Diminution Temporaire de Puissance| à tous les ennemis.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}| et {Block} |Barrière{Block:plural one='' other='s'}|.\nSi un ennemi a l’intention d’attaquer, appliquez {Value2} |Diminution Temporaire de Puissance| à tous les ennemis.",
         "de": "Erhalte je {Block} |Block| und |Barriere|.\nWenn mindestens ein Feind angreifen will: Wende {Value2} |Temporär Feuerkraft Senken| bei allen Feinden an.",
-        "uk": "Отримуєш по {Block} од. |Блок| і |Бар'єр|.\nЯкщо хтось із ворогів готується атакувати, накладаєш {Value2} од. |Тимчасова Втрата Сили| на всіх ворогів.",
-        "ru": "Даёт по {Block} ед. |Защита| и |Барьер|.\nЕсли хотя бы один враг намерен атаковать, накладывает {Value2} ед. |Временное понижение Огневой мощи| на всех врагов.",
-        "hu": "{Block} pont |Blokkolás| és |Gát| jár.\nHa bármelyik ellenfél támadni készül, {Value2} pont |Ideiglenesen Csökkentett Tűzerő| kerül minden ellenfélre.",
-        "pl": "Zyskaj po {Block} pkt. |Blok| oraz |Bariera|.\nJeśli któryś wróg zamierza zaatakować, nałóż {Value2} pkt. |Tymczasowa Utrata Mocy| na wszystkich wrogów.",
-        "vi": "Nhận {Block} |Khiên| và |Hộ Giáp|.\nNếu có kẻ địch định tấn công, gây {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
+        "uk": "Отримуєш по {Block} |Блоку| і |Бар'єру|.\nЯкщо хтось із ворогів готується атакувати, накладаєш {Value2} |Тимчасової Втрати Сили| на всіх ворогів.",
+        "ru": "Даёт по {Block} |Защиты| и |Барьера|.\nЕсли хотя бы один враг намерен атаковать, накладывает {Value2} |Временного понижения Огневой мощи| на всех врагов.",
+        "hu": "{Block} |Blokkolást| és ugyanennyi |Gátat| ad.\nHa bármelyik ellenfél támadni készül, {Value2} |Ideiglenes Tűzerőcsökkentést| tesz minden ellenfélre.",
+        "pl": "Zyskaj po {Block} |Bloku| oraz |Bariery|.\nJeśli któryś wróg zamierza zaatakować, nałóż {Value2} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
+        "vi": "Nhận {Block} |Khiên| và |Hộ Giáp|.\nNếu có kẻ địch định tấn công, yểm {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
       }
     },
     {
@@ -405,7 +405,7 @@
         "ru": "Наносит {Damage} урона всем врагам.\nНакладывает |Иней| на каждого врага {Value1:plural one='% раз' few='% раза' other='% раз'}.",
         "hu": "{Damage} sebzést okoz minden ellenfélnek.\nMinden ellenfélre {Value1} alkalommal |Dér| hatás kerül.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż |Szron| {Value1:plural one='% raz' few='% razy' many='% razy'} na każdego wroga.",
-        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây |Sương Giá| {Value1} lần lên từng kẻ địch."
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nYểm |Sương Giá| {Value1} lần lên từng kẻ địch."
       }
     },
     {
@@ -457,12 +457,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Pierde {Value1} de vida.\nGana {Value2} de |Armadura de escarcha| y {Value3} de |Reflejo|.",
-        "fr": "Perdez {Value1} PV.\nGagnez {Value2} |Armure de Glace| et {Value3} |Réflexion|.",
+        "fr": "Perdez {Value1} PV.\nGagnez {Value2} |Armure de Glace| et {Value3} |Réflexion{Value3:plural one='' other='s'}|.",
         "de": "Verliere {Value1} Leben.\nErhalte {Value2} |Eisrüstung| und {Value3} |Reflektion|.",
-        "uk": "Втрачаєш {Value1} здоров’я.\nОтримуєш {Value2} од. |Крижана Броня| і {Value3} од. |Відбиття|.",
-        "ru": "Теряет {Value1} здоровья.\nДаёт {Value2} ед. |Ледяная броня| и {Value3} ед. |Отражение|.",
-        "hu": "{Value1} életerőt veszít.\n{Value2} pont |Fagypáncél| és {Value3} pont |Tükröződés| jár.",
-        "pl": "Strać {Value1} PŻ.\nZyskaj {Value2} pkt. |Zbroja z Lodu| i {Value3} pkt. |Odbicie|.",
+        "uk": "Втрачаєш {Value1} здоров’я.\nОтримуєш {Value2} |Крижаної Броні| і {Value3} |Відбиття|.",
+        "ru": "Теряет {Value1} здоровья.\nДаёт {Value2} |Ледяной брони| и {Value3} |Отражения|.",
+        "hu": "{Value1} életerőt veszít.\n{Value2} |Fagypáncélt| és {Value3} |Tükröződést| ad.",
+        "pl": "Strać {Value1} PŻ.\nZyskaj {Value2} |Zbroi z Lodu| i {Value3} |Odbicia|.",
         "vi": "Mất {Value1} HP.\nNhận {Value2} |Giáp Băng| và {Value3} |Phản Kích|."
       }
     },
@@ -517,11 +517,11 @@
         "es": "Aplica |Escarcha| a todos los enemigos.\nAplica |Débil| y |Vulnerable| durante {Value1:plural one='% turno' other='% turnos'} a todos los enemigos.\nAplica {Value2} de |Reducción temporal de poder| a todos los enemigos.",
         "fr": "Appliquez |Givre| à tous les ennemis.\nAppliquez |Faible| et |Vulnérable| pendant {Value1:plural one='% tour' other='% tours'} à tous les ennemis.\nAppliquez {Value2} |Diminution Temporaire de Puissance| à tous les ennemis.",
         "de": "Wende |Frost| bei allen Feinden an.\nWende |Schwach| und |Verwundbar| für {Value1:plural one='% Zug' other='% Züge'} bei allen Feinden an.\nWende {Value2} |Temporär Feuerkraft Senken| bei allen Feinden an.",
-        "uk": "Накладаєш |Паморозь| на всіх ворогів.\nНакладаєш |Слабкість| і |Вразливість| на {Value1:plural one='% хід' few='% ходи' other='% ходів'} на всіх ворогів.\nНакладаєш {Value2} од. |Тимчасова Втрата Сили| на всіх ворогів.",
-        "ru": "Накладывает |Иней| на всех врагов.\nНакладывает |Слабость| и |Уязвимость| на {Value1:plural one='% ход' few='% хода' other='% ходов'} на всех врагов.\nНакладывает {Value2} ед. |Временное понижение Огневой мощи| на всех врагов.",
-        "hu": "|Dér| kerül minden ellenfélre.\n{Value1} forduló időre |Gyenge| és |Sebezhetőség| kerül minden ellenfélre.\n{Value2} pont |Ideiglenesen Csökkentett Tűzerő| kerül minden ellenfélre.",
-        "pl": "Nałóż |Szron| na wszystkich wrogów.\nNałóż |Bezsilność| i |Wrażliwy| na {Value1:plural one='% turę' few='% tury' many='% tur'} na wszystkich wrogów.\nNałóż {Value2} pkt. |Tymczasowa Utrata Mocy| na wszystkich wrogów.",
-        "vi": "Gây |Sương Giá| lên tất cả kẻ địch.\nGây |Suy Nhược| và |Dễ Tổn Hại| trong {Value1} lượt lên tất cả kẻ địch.\nGây {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
+        "uk": "Накладаєш |Паморозь| на всіх ворогів.\nНакладаєш |Слабкість| і |Вразливість| на {Value1:plural one='% хід' few='% ходи' other='% ходів'} на всіх ворогів.\nНакладаєш {Value2} |Тимчасової Втрати Сили| на всіх ворогів.",
+        "ru": "Накладывает |Иней| на всех врагов.\nНакладывает |Слабость| и |Уязвимость| на {Value1:plural one='% ход' few='% хода' other='% ходов'} на всех врагов.\nНакладывает {Value2} |Временного понижения Огневой мощи| на всех врагов.",
+        "hu": "|Dér| kerül minden ellenfélre.\n{Value1} forduló időre |Gyenge| és |Sebezhetőség| kerül minden ellenfélre.\n{Value2} |Ideiglenes Tűzerőcsökkentést| tesz minden ellenfélre.",
+        "pl": "Nałóż |Szron| na wszystkich wrogów.\nNałóż |Bezsilność| i |Wrażliwy| na {Value1:plural one='% turę' few='% tury' many='% tur'} na wszystkich wrogów.\nNałóż {Value2} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
+        "vi": "Yểm |Sương Giá| lên tất cả kẻ địch.\nYểm |Suy Nhược| và |Dễ Tổn Hại| trong {Value1} lượt lên tất cả kẻ địch.\nYểm {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
       }
     },
     {
@@ -608,7 +608,7 @@
         "ru": "Наносит {Damage} урона.\nВозьмите {Value1:plural one='% карту' few='% карты' other='% карт'}.\nНакладывает |Иней| {Value2:plural one='% раз' few='% раза' other='% раз'}.",
         "hu": "{Damage} sebzést okoz.\nHúz {Value1} kártyát.\n{Value2} alkalommal |Dér| hatást alkalmaz.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nDobierz {Value1:plural one='% kartę' few='% karty' many='% kart'}.\nNałóż |Szron| {Value2:plural one='% raz' few='% razy' many='% razy'}.",
-        "vi": "Gây {Damage} sát thương.\nBốc {Value1} lá.\nGây |Sương Giá| {Value2} lần."
+        "vi": "Gây {Damage} sát thương.\nBốc {Value1} lá.\nYểm |Sương Giá| {Value2} lần."
       }
     },
     {
@@ -662,11 +662,11 @@
         "es": "Gana {Value1} de |Condensación de escarcha|.",
         "fr": "Gagnez {Value1} |Condensation de Givre|.",
         "de": "Erhalte {Value1} |Frostkondensation|.",
-        "uk": "Отримуєш {Value1} рів. |Конденсація паморозі|.",
-        "ru": "Даёт {Value1} ур. |Конденсация инея|.",
-        "hu": "{Value1} réteg |Dérsűrítés| jár.",
-        "pl": "Zyskaj {Value1} poz. |Kondensacja Szronu|.",
-        "vi": "Nhận {Value1} tầng |Ngưng Tụ Sương Giá|."
+        "uk": "Отримуєш {Value1} |Конденсації паморозі|.",
+        "ru": "Даёт {Value1} |Конденсации инея|.",
+        "hu": "{Value1} |Dérsűrítést| ad.",
+        "pl": "Zyskaj {Value1} |Kondensacji Szronu|.",
+        "vi": "Nhận {Value1} |Ngưng Tụ Sương Giá|."
       }
     },
     {
@@ -718,13 +718,13 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Value1} de |Poder temporal|.\nAplica {Value2} de |Reducción temporal de poder| a todos los enemigos.",
-        "fr": "Gagnez {Value1} |Puissance Temporaire|.\nAppliquez {Value2} |Diminution Temporaire de Puissance| à tous les ennemis.",
+        "fr": "Gagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}|.\nAppliquez {Value2} |Diminution Temporaire de Puissance| à tous les ennemis.",
         "de": "Erhalte {Value1} |Temporäre Feuerkraft|.\nWende {Value2} |Temporär Feuerkraft Senken| bei allen Feinden an.",
-        "uk": "Отримуєш {Value1} од. |Тимчасова Сила|.\nНакладаєш {Value2} од. |Тимчасова Втрата Сили| на всіх ворогів.",
-        "ru": "Даёт {Value1} ед. |Временная Огневая мощь|.\nНакладывает {Value2} ед. |Временное понижение Огневой мощи| на всех врагов.",
-        "hu": "{Value1} pont |Ideiglenes Tűzerő| jár.\n{Value2} pont |Ideiglenesen Csökkentett Tűzerő| kerül minden ellenfélre.",
-        "pl": "Zyskaj {Value1} pkt. |Tymczasowa Moc|.\nNałóż {Value2} pkt. |Tymczasowa Utrata Mocy| na wszystkich wrogów.",
-        "vi": "Nhận {Value1} |Hỏa Lực Tạm Thời|.\nGây {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
+        "uk": "Отримуєш {Value1} |Тимчасової Сили|.\nНакладаєш {Value2} |Тимчасової Втрати Сили| на всіх ворогів.",
+        "ru": "Даёт {Value1} |Временной Огневой мощи|.\nНакладывает {Value2} |Временного понижения Огневой мощи| на всех врагов.",
+        "hu": "{Value1} |Ideiglenes Tűzerőt| ad.\n{Value2} |Ideiglenes Tűzerőcsökkentést| tesz minden ellenfélre.",
+        "pl": "Zyskaj {Value1} |Tymczasowej Mocy|.\nNałóż {Value2} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
+        "vi": "Nhận {Value1} |Hỏa Lực Tạm Thời|.\nYểm {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
       }
     },
     {
@@ -952,11 +952,11 @@
         "es": "Gana |Lágrimas de hielo|.\nGana {Value1} de |Escarcha extrema|.",
         "fr": "Gagnez |Larmes de Glace|.\nGagnez {Value1} |Givre Extrême|.",
         "de": "Erhalte |Eistränen|.\nErhalte {Value1} |Extremer Frost|.",
-        "uk": "Отримуєш |Крижані сльози|.\nОтримуєш {Value1} рів. |Люта паморозь|.",
-        "ru": "Даёт |Ледяные слёзы|.\nДаёт {Value1} ур. |Лютый иней|.",
-        "hu": "|Jégkönnyek| jár.\n{Value1} réteg |Zord Dér| jár.",
-        "pl": "Zyskaj |Lodowe Łzy|.\nZyskaj {Value1} poz. |Srogi Szron|.",
-        "vi": "Nhận |Nước Mắt Băng|.\nNhận {Value1} tầng |Sương Giá Cực Độ|."
+        "uk": "Отримуєш |Крижані сльози|.\nОтримуєш {Value1} |Лютої паморозі|.",
+        "ru": "Даёт |Ледяные слёзы|.\nДаёт {Value1} |Лютого инея|.",
+        "hu": "|Jégkönnyeket| ad.\n{Value1} |Zord Deret| ad.",
+        "pl": "Zyskaj |Lodowe Łzy|.\nZyskaj {Value1} |Srogiego Szronu|.",
+        "vi": "Nhận |Nước Mắt Băng|.\nNhận {Value1} |Sương Giá Cực Độ|."
       }
     },
     {
@@ -1008,12 +1008,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Este turno, cada vez que juegues una carta azul, gana {Value1} de |Poder temporal| y {Value2} de |Barrera|.",
-        "fr": "Pour ce tour, chaque fois que vous jouez une carte bleue, gagnez {Value1} |Puissance Temporaire| et {Value2} |Barrière|.",
+        "fr": "Pour ce tour, chaque fois que vous jouez une carte bleue, gagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}| et {Value2} |Barrière{Value2:plural one='' other='s'}|.",
         "de": "Immer wenn du in diesem Zug eine blaue Karte spielst, erhältst du {Value1} |Temporäre Feuerkraft| und {Value2} |Barriere|.",
-        "uk": "Цього ходу щоразу, коли розігруєш синю карту, отримуєш {Value1} од. |Тимчасова Сила| і {Value2} од. |Бар'єр|.",
-        "ru": "В этом ходу каждый раз при розыгрыше синей карты даёт {Value1} ед. |Временная Огневая мощь| и {Value2} ед. |Барьер|.",
-        "hu": "Ebben a fordulóban valahányszor kijátszol egy kék kártyát, {Value1} pont |Ideiglenes Tűzerő| és {Value2} pont |Gát| jár.",
-        "pl": "W tej turze za każdym razem, gdy zagrasz niebieską kartę, zyskaj {Value1} pkt. |Tymczasowa Moc| i {Value2} pkt. |Bariera|.",
+        "uk": "Цього ходу щоразу, коли розігруєш синю карту, отримуєш {Value1} |Тимчасової Сили| і {Value2} |Бар'єру|.",
+        "ru": "В этом ходу каждый раз при розыгрыше синей карты даёт {Value1} |Временной Огневой мощи| и {Value2} |Барьера|.",
+        "hu": "Ebben a fordulóban valahányszor kijátszol egy kék kártyát, {Value1} |Ideiglenes Tűzerőt| és {Value2} |Gátat| ad.",
+        "pl": "W tej turze za każdym razem, gdy zagrasz niebieską kartę, zyskaj {Value1} |Tymczasowej Mocy| i {Value2} |Bariery|.",
         "vi": "Trong lượt này, mỗi khi chơi một lá xanh lam, nhận {Value1} |Hỏa Lực Tạm Thời| và {Value2} |Hộ Giáp|."
       }
     },
@@ -1037,12 +1037,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Value1} de |Poder temporal| y {Value2} de |Barrera|.\nEste turno, cada vez que juegues una carta azul, gana {Value1} de |Poder temporal| y {Value2} de |Barrera|.",
-        "fr": "Gagnez {Value1} |Puissance Temporaire| et {Value2} |Barrière|.\nPour ce tour, chaque fois que vous jouez une carte bleue, gagnez {Value1} |Puissance Temporaire| et {Value2} |Barrière|.",
+        "fr": "Gagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}| et {Value2} |Barrière{Value2:plural one='' other='s'}|.\nPour ce tour, chaque fois que vous jouez une carte bleue, gagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}| et {Value2} |Barrière{Value2:plural one='' other='s'}|.",
         "de": "Erhalte {Value1} |Temporäre Feuerkraft| und {Value2} |Barriere|.\nImmer wenn du in diesem Zug eine blaue Karte spielst, erhältst du {Value1} |Temporäre Feuerkraft| und {Value2} |Barriere|.",
-        "uk": "Отримуєш {Value1} од. |Тимчасова Сила| і {Value2} од. |Бар'єр|.\nЦього ходу щоразу, коли розігруєш синю карту, отримуєш {Value1} од. |Тимчасова Сила| і {Value2} од. |Бар'єр|.",
-        "ru": "Даёт {Value1} ед. |Временная Огневая мощь| и {Value2} ед. |Барьер|.\nВ этом ходу каждый раз при розыгрыше синей карты даёт {Value1} ед. |Временная Огневая мощь| и {Value2} ед. |Барьер|.",
-        "hu": "{Value1} pont |Ideiglenes Tűzerő| és {Value2} pont |Gát| jár.\nEbben a fordulóban valahányszor kijátszol egy kék kártyát, {Value1} pont |Ideiglenes Tűzerő| és {Value2} pont |Gát| jár.",
-        "pl": "Zyskaj {Value1} pkt. |Tymczasowa Moc| i {Value2} pkt. |Bariera|.\nW tej turze za każdym razem, gdy zagrasz niebieską kartę, zyskaj {Value1} pkt. |Tymczasowa Moc| i {Value2} pkt. |Bariera|.",
+        "uk": "Отримуєш {Value1} |Тимчасової Сили| і {Value2} |Бар'єру|.\nЦього ходу щоразу, коли розігруєш синю карту, отримуєш {Value1} |Тимчасової Сили| і {Value2} |Бар'єру|.",
+        "ru": "Даёт {Value1} |Временной Огневой мощи| и {Value2} |Барьера|.\nВ этом ходу каждый раз при розыгрыше синей карты даёт {Value1} |Временной Огневой мощи| и {Value2} |Барьера|.",
+        "hu": "{Value1} |Ideiglenes Tűzerőt| és {Value2} |Gátat| ad.\nEbben a fordulóban valahányszor kijátszol egy kék kártyát, {Value1} |Ideiglenes Tűzerőt| és {Value2} |Gátat| ad.",
+        "pl": "Zyskaj {Value1} |Tymczasowej Mocy| i {Value2} |Bariery|.\nW tej turze za każdym razem, gdy zagrasz niebieską kartę, zyskaj {Value1} |Tymczasowej Mocy| i {Value2} |Bariery|.",
         "vi": "Nhận {Value1} |Hỏa Lực Tạm Thời| và {Value2} |Hộ Giáp|.\nTrong lượt này, mỗi khi chơi một lá xanh lam, nhận {Value1} |Hỏa Lực Tạm Thời| và {Value2} |Hộ Giáp|."
       }
     },
@@ -1095,12 +1095,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Al final del turno de {PlayerName}, gana {Value1} de |Barrera| y {Value2} de |Marcado|.",
-        "fr": "À la fin du tour de {PlayerName}, gagnez {Value1} |Barrière| et {Value2} |Verrouillé|.",
+        "fr": "À la fin du tour de {PlayerName}, gagnez {Value1} |Barrière{Value1:plural one='' other='s'}| et {Value2} |Verrouillé{Value2:plural one='' other='s'}|.",
         "de": "Am Ende des Zuges von {PlayerName}: Erhalte {Value1} |Barriere| und {Value2} |Anvisieren|.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {Value1} од. |Бар'єр| і {Value2} од. |Ціль|.",
-        "ru": "В конце хода персонажа {PlayerName} даёт {Value1} ед. |Барьер| и {Value2} ед. |Захват|.",
-        "hu": "{PlayerName} fordulója végén {Value1} pont |Gát| és {Value2} pont |Rögzítés| jár.",
-        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {Value1} pkt. |Bariera| i {Value2} pkt. |Namiar|.",
+        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {Value1} |Бар'єру| і {Value2} |Цілі|.",
+        "ru": "В конце хода персонажа {PlayerName} даёт {Value1} |Барьера| и {Value2} |Захвата|.",
+        "hu": "{PlayerName} fordulója végén {Value1} |Gátat| és {Value2} |Rögzítést| ad.",
+        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {Value1} |Bariery| i {Value2} |Namiaru|.",
         "vi": "Vào cuối lượt của {PlayerName}, nhận {Value1} |Hộ Giáp| và {Value2} |Bị Nhắm Tới|."
       }
     },
@@ -1155,10 +1155,10 @@
         "es": "|Exilia| hasta {Value1:plural one='% carta' other='% cartas'} de tu mano.\nPor cada carta exiliada de esta forma, gana {Value2} de cada uno: |Barrera|, |Bloqueo| y |Reflejo|.",
         "fr": "|Exilez| jusqu’à {Value1:plural one='% carte' other='% cartes'} de votre main.\nPour chaque carte ainsi exilée, gagnez {Value2} de chaque : |Barrière|, |Bouclier| et |Réflexion|.",
         "de": "|Exiliere| bis zu {Value1:plural one='% Karte' other='% Karten'} aus deiner Hand.\nFür jede so exilierte Karte: Erhalte je {Value2} |Barriere|, |Block| und |Reflektion|.",
-        "uk": "|Знищуєш| до {Value1:plural one='% карти' few='% карт' other='% карт'} з руки.\nЗа кожну карту, знищену в такий спосіб, отримуєш по {Value2} од. |Бар'єр|, |Блок| і |Відбиття|.",
-        "ru": "|Изгоняет| до {Value1:plural one='% карты' few='% карт' other='% карт'} из руки.\nЗа каждую изгнанную таким образом карту даёт по {Value2} ед. |Барьер|, |Защита| и |Отражение|.",
+        "uk": "|Знищуєш| до {Value1:plural one='% карти' few='% карт' other='% карт'} з руки.\nЗа кожну карту, знищену в такий спосіб, отримуєш по {Value2} |Бар'єру|, |Блоку| і |Відбиття|.",
+        "ru": "|Изгоняет| до {Value1:plural one='% карты' few='% карт' other='% карт'} из руки.\nЗа каждую изгнанную таким образом карту даёт по {Value2} |Барьера|, |Защиты| и |Отражения|.",
         "hu": "|Száműz| legfeljebb {Value1} kártyát a kezedből.\nMinden így száműzött kártyáért {Value2} pont jár mindháromból: |Gát|, |Blokkolás| és |Tükröződés|.",
-        "pl": "|Wygnaj| do {Value1:plural one='% karty' few='% kart' other='% kart'} z ręki.\nZa każdą wygnaną w ten sposób kartę zyskaj po {Value2} pkt. |Bariera|, |Blok| i |Odbicie|.",
+        "pl": "|Wygnaj| do {Value1:plural one='% karty' few='% kart' other='% kart'} z ręki.\nZa każdą wygnaną w ten sposób kartę zyskaj po {Value2} |Bariery|, |Bloku| i |Odbicia|.",
         "vi": "|Trục Xuất| tối đa {Value1} lá trên tay.\nVới mỗi lá bị trục xuất theo cách này, nhận {Value2} điểm mỗi loại: |Hộ Giáp|, |Khiên| và |Phản Kích|."
       }
     },
@@ -1530,13 +1530,13 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Aplica |Débil| y |Vulnerable| durante {Value1:plural one='% turno' other='% turnos'} al enemigo objetivo.\nAplica {Value2} de |Reducción temporal de poder| y {Value2} de |Marcado| al enemigo objetivo.",
-        "fr": "Appliquez |Faible| et |Vulnérable| pendant {Value1:plural one='% tour' other='% tours'} à l’ennemi ciblé.\nAppliquez {Value2} |Diminution Temporaire de Puissance| et {Value2} |Verrouillé| à l’ennemi ciblé.",
+        "fr": "Appliquez |Faible| et |Vulnérable| pendant {Value1:plural one='% tour' other='% tours'} à l’ennemi ciblé.\nAppliquez {Value2} |Diminution Temporaire de Puissance| et {Value2} |Verrouillé{Value2:plural one='' other='s'}| à l’ennemi ciblé.",
         "de": "Wende |Schwach| und |Verwundbar| für {Value1:plural one='% Zug' other='% Züge'} beim gewählten Feind an.\nWende {Value2} |Temporär Feuerkraft Senken| und {Value2} |Anvisieren| beim gewählten Feind an.",
-        "uk": "Накладаєш |Слабкість| і |Вразливість| на {Value1:plural one='% хід' few='% ходи' other='% ходів'} на вибраного ворога.\nНакладаєш {Value2} од. |Тимчасова Втрата Сили| і {Value2} од. |Ціль| на вибраного ворога.",
-        "ru": "Накладывает |Слабость| и |Уязвимость| на {Value1:plural one='% ход' few='% хода' other='% ходов'} на выбранного врага.\nНакладывает {Value2} ед. |Временное понижение Огневой мощи| и {Value2} ед. |Захват| на выбранного врага.",
-        "hu": "{Value1} forduló időre |Gyenge| és |Sebezhetőség| kerül a kijelölt ellenfélre.\n{Value2} pont |Ideiglenesen Csökkentett Tűzerő| és {Value2} pont |Rögzítés| kerül a kijelölt ellenfélre.",
-        "pl": "Nałóż |Bezsilność| i |Wrażliwy| na {Value1:plural one='% turę' few='% tury' many='% tur'} na wybranego wroga.\nNałóż {Value2} pkt. |Tymczasowa Utrata Mocy| i {Value2} pkt. |Namiar| na wybranego wroga.",
-        "vi": "Gây |Suy Nhược| và |Dễ Tổn Hại| trong {Value1} lượt lên kẻ địch được chọn.\nGây {Value2} |Tạm Giảm Hỏa Lực| và {Value2} |Bị Nhắm Tới| lên kẻ địch được chọn."
+        "uk": "Накладаєш |Слабкість| і |Вразливість| на {Value1:plural one='% хід' few='% ходи' other='% ходів'} на вибраного ворога.\nНакладаєш {Value2} |Тимчасової Втрати Сили| і {Value2} |Цілі| на вибраного ворога.",
+        "ru": "Накладывает |Слабость| и |Уязвимость| на {Value1:plural one='% ход' few='% хода' other='% ходов'} на выбранного врага.\nНакладывает {Value2} |Временного понижения Огневой мощи| и {Value2} |Захвата| на выбранного врага.",
+        "hu": "{Value1} forduló időre |Gyenge| és |Sebezhetőség| kerül a kijelölt ellenfélre.\n{Value2} |Ideiglenes Tűzerőcsökkentést| és {Value2} |Rögzítést| tesz a kijelölt ellenfélre.",
+        "pl": "Nałóż |Bezsilność| i |Wrażliwy| na {Value1:plural one='% turę' few='% tury' many='% tur'} na wybranego wroga.\nNałóż {Value2} |Tymczasowej Utraty Mocy| i {Value2} |Namiaru| na wybranego wroga.",
+        "vi": "Yểm |Suy Nhược| và |Dễ Tổn Hại| trong {Value1} lượt lên kẻ địch được chọn.\nYểm {Value2} |Tạm Giảm Hỏa Lực| và {Value2} |Bị Nhắm Tới| lên kẻ địch được chọn."
       }
     },
     {
@@ -1706,11 +1706,11 @@
         "es": "Inflige {Damage} de daño a cada enemigo.\nAplica |Escarcha| a todos los enemigos.\nGana |Dominio de escarcha| y 1 de |Erosión glacial|.",
         "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nAppliquez |Givre| à tous les ennemis.\nGagnez |Domaine du Givre| et 1 |Érosion du Givre|.",
         "de": "Verursache an allen Feinden {Damage} Schaden.\nWende |Frost| bei allen Feinden an.\nErhalte |Frostbereich| und 1 |Frosterosion|.",
-        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладаєш |Паморозь| на всіх ворогів.\nОтримуєш |Царина паморозі| і 1 рів. |Морозна ерозія|.",
-        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает |Иней| на всех врагов.\nДаёт |Область инея| и 1 ур. |Морозная эрозия|.",
-        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n|Dér| kerül minden ellenfélre.\n|Dértartomány| és 1 réteg |Fagyerózió| jár.",
-        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż |Szron| na wszystkich wrogów.\nZyskaj |Domena Szronu| i 1 poz. |Erozja Mrozowa|.",
-        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây |Sương Giá| lên tất cả kẻ địch.\nNhận |Lãnh Địa Sương Giá| và 1 tầng |Xói Mòn Sương Giá|."
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладаєш |Паморозь| на всіх ворогів.\nОтримуєш |Царина паморозі| і 1 |Морозної ерозії|.",
+        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает |Иней| на всех врагов.\nДаёт |Область инея| и 1 |Морозной эрозии|.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n|Dér| kerül minden ellenfélre.\n|Dértartományt| és 1 |Fagyeróziót| ad.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż |Szron| na wszystkich wrogów.\nZyskaj |Domena Szronu| i 1 |Erozji Mrozowej|.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nYểm |Sương Giá| lên tất cả kẻ địch.\nNhận |Lãnh Địa Sương Giá| và 1 |Xói Mòn Sương Giá|."
       }
     },
     {
@@ -1768,7 +1768,7 @@
         "ru": "|За каждую потраченную <sprite=\"ManaSprite\" name=\"U\">|: Даёт {Shield} |Барьера|.\n|За каждую потраченную {Mana}|: Наносит {Damage} урона всем врагам, затем накладывает |Иней| на всех врагов.",
         "hu": "|Minden elköltött <sprite=\"ManaSprite\" name=\"U\"> után|: {Shield} |Gátat| ad.\n|Minden elköltött {Mana} után|: {Damage} sebzést okoz minden ellenfélnek, majd |Dér| kerül minden ellenfélre.",
         "pl": "|Za każde wydane <sprite=\"ManaSprite\" name=\"U\">|: Zyskaj {Shield} |Bariery|.\n|Za każde wydane {Mana}|: Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom, następnie nałóż |Szron| na wszystkich wrogów.",
-        "vi": "|Với mỗi <sprite=\"ManaSprite\" name=\"U\"> tiêu hao|: Nhận {Shield} |Hộ Giáp|.\n|Với mỗi {Mana} tiêu hao|: Gây {Damage} sát thương cho từng kẻ địch, rồi gây |Sương Giá| lên tất cả kẻ địch."
+        "vi": "|Với mỗi <sprite=\"ManaSprite\" name=\"U\"> tiêu hao|: Nhận {Shield} |Hộ Giáp|.\n|Với mỗi {Mana} tiêu hao|: Gây {Damage} sát thương cho từng kẻ địch, rồi yểm |Sương Giá| lên tất cả kẻ địch."
       }
     },
     {
@@ -1820,12 +1820,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Por cada carta de ataque jugada este turno, {SelfName} cuesta {Mana} menos.\nGana {Value1} de |Evasión|.\nInflige {Damage} de daño a cada enemigo {Value2:plural one='% vez' other='% veces'}.\nCada vez que se inflige daño, gana {Value3} de |Poder temporal|.\nPor cada {Value4} instancias de daño infligidas, gana 1 de |Poder|.",
-        "fr": "Pour chaque carte d’attaque jouée ce tour-ci, {SelfName} coûte {Mana} de moins.\nGagnez {Value1} |Esquive|.\nInfligez {Damage:plural one='% dégât' other='% dégâts'} {Value2} fois à chaque ennemi.\nÀ chaque fois que des dégâts sont infligés, gagnez {Value3} |Puissance Temporaire|.\nPour chaque tranche de {Value4} occurrences de dégâts infligés, gagnez 1 |Puissance|.",
+        "fr": "Pour chaque carte d’attaque jouée ce tour-ci, {SelfName} coûte {Mana} de moins.\nGagnez {Value1} |Esquive{Value1:plural one='' other='s'}|.\nInfligez {Damage:plural one='% dégât' other='% dégâts'} {Value2} fois à chaque ennemi.\nÀ chaque fois que des dégâts sont infligés, gagnez {Value3} |Puissance{Value3:plural one=' temporaire' other='s temporaires'}|.\nPour chaque tranche de {Value4} occurrences de dégâts infligés, gagnez 1 |Puissance|.",
         "de": "Für jede in diesem Zug gespielte Angriffskarte kostet {SelfName} {Mana} weniger.\nErhalte {Value1} |Ausweichen|.\nVerursache an allen Feinden {Value2} Mal {Damage} Schaden.\nFür jede Schadensinstanz: Erhalte {Value3} |Temporäre Feuerkraft|.\nFür je {Value4} Schadensinstanzen: Erhalte 1 |Feuerkraft|.",
-        "uk": "За кожну карту атаки, розіграну цього ходу, вартість {SelfName} зменшується на {Mana}.\nОтримуєш {Value1} од. |Маневр|.\nЗавдає {Damage} шкоди кожному ворогу {Value2:plural one='% раз' few='% рази' many='% разів'}.\nЩоразу, коли завдається шкода, отримуєш {Value3} од. |Тимчасова Сила|.\nЗа кожні {Value4} випадків завдання шкоди, отримуєш 1 од. |Сила|.",
-        "ru": "За каждую карту атаки, разыгранную в этом ходу, стоимость {SelfName} уменьшается на {Mana}.\nДаёт {Value1} ед. |Уворот|.\nНаносит {Damage} урона всем врагам {Value2:plural one='% раз' few='% раза' other='% раз'}.\nПри каждом нанесении урона даёт {Value3} ед. |Временная Огневая мощь|.\nЗа каждые {Value4} случая нанесения урона даёт 1 ед. |Огневая мощь|.",
-        "hu": "{SelfName} költsége {Mana} értékkel csökken minden e fordulóban kijátszott támadáskártyáért.\n{Value1} pont |Kitérés| jár.\n{Damage} sebzést okoz minden ellenfélnek {Value2} alkalommal.\nMinden sebzésokozáskor {Value3} pont |Ideiglenes Tűzerő| jár.\nMinden {Value4}. sebzésokozás után 1 pont |Tűzerő| jár.",
-        "pl": "Za każdą kartę ataku zagraną w tej turze koszt {SelfName} zmniejsza się o {Mana}.\nZyskaj {Value1} pkt. |Unik|.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom {Value2:plural one='% raz' few='% razy' many='% razy'}.\nZa każdym razem, gdy zadasz obrażenia zyskaj {Value3} pkt. |Tymczasowa Moc|.\nZa każde {Value4} przypadki zadania obrażeń zyskaj 1 pkt. |Moc|.",
+        "uk": "За кожну карту атаки, розіграну цього ходу, вартість {SelfName} зменшується на {Mana}.\nОтримуєш {Value1} |Маневру|.\nЗавдає {Damage} шкоди кожному ворогу {Value2:plural one='% раз' few='% рази' many='% разів'}.\nЩоразу, коли завдається шкода, отримуєш {Value3} |Тимчасової Сили|.\nЗа кожні {Value4} випадків завдання шкоди, отримуєш 1 |Сили|.",
+        "ru": "За каждую карту атаки, разыгранную в этом ходу, стоимость {SelfName} уменьшается на {Mana}.\nДаёт {Value1} |Уворота|.\nНаносит {Damage} урона всем врагам {Value2:plural one='% раз' few='% раза' other='% раз'}.\nПри каждом нанесении урона даёт {Value3} |Временной Огневой мощи|.\nЗа каждые {Value4} случая нанесения урона даёт 1 |Огневой мощи|.",
+        "hu": "{SelfName} költsége {Mana} értékkel csökken minden e fordulóban kijátszott támadáskártyáért.\n{Value1} |Kitérést| ad.\n{Damage} sebzést okoz minden ellenfélnek {Value2} alkalommal.\nMinden sebzésokozáskor {Value3} |Ideiglenes Tűzerőt| ad.\nMinden {Value4}. sebzésokozás után 1 |Tűzerőt| ad.",
+        "pl": "Za każdą kartę ataku zagraną w tej turze koszt {SelfName} zmniejsza się o {Mana}.\nZyskaj {Value1} |Uniku|.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom {Value2:plural one='% raz' few='% razy' many='% razy'}.\nZa każdym razem, gdy zadasz obrażenia zyskaj {Value3} |Tymczasowej Mocy|.\nZa każde {Value4} przypadki zadania obrażeń zyskaj 1 |Mocy|.",
         "vi": "Với mỗi lá Tấn Công đã chơi trong lượt này, {SelfName} tốn ít hơn {Mana}.\nNhận {Value1} |Né Tránh|.\nGây {Damage} sát thương cho mỗi kẻ địch {Value2} lần.\nMỗi lần gây sát thương, nhận {Value3} |Hỏa Lực Tạm Thời|.\nCứ mỗi {Value4} lần gây sát thương, nhận 1 |Hỏa Lực|."
       }
     },
@@ -2199,11 +2199,11 @@
         "es": "Aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.",
         "fr": "Appliquez {Value1} |Déclin de la Nature| à tous les ennemis.",
         "de": "Wende {Value1} |Verfall der Natur| bei allen Feinden an.",
-        "uk": "Накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.",
-        "ru": "Накладывает {Value1} ур. |Упадок природы| на всех врагов.",
-        "hu": "{Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.",
-        "pl": "Nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.",
-        "vi": "Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
+        "uk": "Накладаєш {Value1} |Занепаду природи| на всіх ворогів.",
+        "ru": "Накладывает {Value1} |Упадка природы| на всех врагов.",
+        "hu": "{Value1} |A Természet Elmúlását| tesz minden ellenfélre.",
+        "pl": "Nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.",
+        "vi": "Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
       }
     },
     {
@@ -2255,12 +2255,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Block} de |Bloqueo| y {Value2} de |Reflejo|.\nSi algún enemigo tiene intención de atacar, gana {Shield} adicional de |Barrera|.",
-        "fr": "Gagnez {Block} |Bouclier| et {Value2} |Réflexion|.\nSi un ennemi a l’intention d’attaquer, gagnez {Shield} de |Barrière| supplémentaire.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}| et {Value2} |Réflexion{Value2:plural one='' other='s'}|.\nSi un ennemi a l’intention d’attaquer, gagnez {Shield} |Barrière{Shield:plural one=' supplémentaire' other='s supplémentaires'}|.",
         "de": "Erhalte {Block} |Block| und {Value2} |Reflektion|.\nWenn mindestens ein Feind angreifen will: Erhalte zusätzlich {Shield} |Barriere|.",
-        "uk": "Отримуєш {Block} од. |Блок| і {Value2} од. |Відбиття|.\nЯкщо хтось із ворогів готується атакувати, отримуєш додатково {Shield} од. |Бар'єр|.",
-        "ru": "Даёт {Block} ед. |Защита| и {Value2} ед. |Отражение|.\nЕсли хотя бы один враг намерен атаковать, получает ещё {Shield} ед. |Барьер|.",
-        "hu": "{Block} pont |Blokkolás| és {Value2} pont |Tükröződés| jár.\nHa bármelyik ellenfél támadni készül, még {Shield} pont |Gát| jár.",
-        "pl": "Zyskaj {Block} pkt. |Blok| i {Value2} pkt. |Odbicie|.\nJeśli któryś wróg zamierza zaatakować, zyskaj dodatkowo {Shield} pkt. |Bariera|.",
+        "uk": "Отримуєш {Block} |Блоку| і {Value2} |Відбиття|.\nЯкщо хтось із ворогів готується атакувати, отримуєш додатково {Shield} |Бар'єру|.",
+        "ru": "Даёт {Block} |Защиты| и {Value2} |Отражения|.\nЕсли хотя бы один враг намерен атаковать, получает ещё {Shield} |Барьера|.",
+        "hu": "{Block} |Blokkolást| és {Value2} |Tükröződést| ad.\nHa bármelyik ellenfél támadni készül, további {Shield} |Gátat| ad.",
+        "pl": "Zyskaj {Block} |Bloku| i {Value2} |Odbicia|.\nJeśli któryś wróg zamierza zaatakować, zyskaj dodatkowo {Shield} |Bariery|.",
         "vi": "Nhận {Block} |Khiên| và {Value2} |Phản Kích|.\nNếu có kẻ địch định tấn công, nhận thêm {Shield} |Hộ Giáp|."
       }
     },
@@ -2574,12 +2574,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Cada vez que juegues una carta verde, gana {Value2} de |Poder temporal|.",
-        "fr": "Chaque fois que vous jouez une carte verte, gagnez {Value2} |Puissance Temporaire|.",
+        "fr": "Chaque fois que vous jouez une carte verte, gagnez {Value2} |Puissance{Value2:plural one=' temporaire' other='s temporaires'}|.",
         "de": "Immer wenn du eine grüne Karte spielst, erhältst du {Value2} |Temporäre Feuerkraft|.",
-        "uk": "Щоразу, коли розігруєш зелену карту, отримуєш {Value2} од. |Тимчасова Сила|.",
-        "ru": "Каждый раз при розыгрыше зелёной карты даёт {Value2} ед. |Временная Огневая мощь|.",
-        "hu": "Valahányszor kijátszol egy zöld kártyát, {Value2} pont |Ideiglenes Tűzerő| jár.",
-        "pl": "Za każdym razem, gdy zagrasz zieloną kartę, zyskaj {Value2} pkt. |Tymczasowa Moc|.",
+        "uk": "Щоразу, коли розігруєш зелену карту, отримуєш {Value2} |Тимчасової Сили|.",
+        "ru": "Каждый раз при розыгрыше зелёной карты даёт {Value2} |Временной Огневой мощи|.",
+        "hu": "Valahányszor kijátszol egy zöld kártyát, {Value2} |Ideiglenes Tűzerőt| ad.",
+        "pl": "Za każdym razem, gdy zagrasz zieloną kartę, zyskaj {Value2} |Tymczasowej Mocy|.",
         "vi": "Mỗi khi chơi một lá xanh lục, nhận {Value2} |Hỏa Lực Tạm Thời|."
       }
     },
@@ -2690,13 +2690,13 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Block} de |Bloqueo| y {Value2} de |Protección de la naturaleza|.",
-        "fr": "Gagnez {Block} |Bouclier| et {Value2} |Protection de la Nature|.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}| et {Value2} |Protection de la Nature|.",
         "de": "Erhalte {Block} |Block| und {Value2} |Schutz der Natur|.",
-        "uk": "Отримуєш {Block} од. |Блок| і {Value2} рів. |Захист природи|.",
-        "ru": "Даёт {Block} ед. |Защита| и {Value2} ур. |Защита природы|.",
-        "hu": "{Block} pont |Blokkolás| és {Value2} réteg |A Természet Oltalma| jár.",
-        "pl": "Zyskaj {Block} pkt. |Blok| i {Value2} poz. |Ochrona Natury|.",
-        "vi": "Nhận {Block} |Khiên| và {Value2} tầng |Sự Bảo Hộ Của Thiên Nhiên|."
+        "uk": "Отримуєш {Block} |Блоку| і {Value2} |Захисту природи|.",
+        "ru": "Даёт {Block} |Защиты| и {Value2} |Защиты природы|.",
+        "hu": "{Block} |Blokkolást| és {Value2} |A Természet Oltalmát| ad.",
+        "pl": "Zyskaj {Block} |Bloku| i {Value2} |Ochrony Natury|.",
+        "vi": "Nhận {Block} |Khiên| và {Value2} |Sự Bảo Hộ Của Thiên Nhiên|."
       }
     },
     {
@@ -2750,11 +2750,11 @@
         "es": "Durante {Value2:plural one='% turno' other='% turnos'}, al final del turno de {PlayerName}, aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.",
         "fr": "Pendant {Value2:plural one='% tour' other='% tours'}, à la fin du tour de {PlayerName}, appliquez {Value1} |Déclin de la Nature| à tous les ennemis.",
         "de": "Am Ende des Zuges von {PlayerName} erleiden alle Feinde {Value1} |Verfall der Natur|. Der Effekt hält {Value2:plural one='% Zug' other='% Züge'} an.",
-        "uk": "Протягом {Value2:plural one='% ходу' other='% ходів'} наприкінці ходу персонажа {PlayerName} накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.",
-        "ru": "В течение {Value2:plural one='% ход' few='% хода' other='% ходов'} в конце хода персонажа {PlayerName} накладывает {Value1} ур. |Упадок природы| на всех врагов.",
-        "hu": "{Value2} fordulón át {PlayerName} fordulójának végén minden ellenfélre {Value1} réteg |A Természet Elmúlása| kerül.",
-        "pl": "Przez {Value2:plural one='% turę' few='% tury' many='% tur'}, pod koniec tury postaci {PlayerName}, nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.",
-        "vi": "Trong {Value2} lượt, vào cuối lượt của {PlayerName}, gây {Value1} tầng |Thiên Nhiên Tàn Lụi| cho tất cả kẻ địch."
+        "uk": "Протягом {Value2:plural one='% ходу' other='% ходів'} наприкінці ходу персонажа {PlayerName} накладаєш {Value1} |Занепаду природи| на всіх ворогів.",
+        "ru": "В течение {Value2:plural one='% ход' few='% хода' other='% ходов'} в конце хода персонажа {PlayerName} накладывает {Value1} |Упадка природы| на всех врагов.",
+        "hu": "{Value2} fordulón át {PlayerName} fordulójának végén {Value1} |A Természet Elmúlását| tesz minden ellenfélre.",
+        "pl": "Przez {Value2:plural one='% turę' few='% tury' many='% tur'}, pod koniec tury postaci {PlayerName}, nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.",
+        "vi": "Trong {Value2} lượt, vào cuối lượt của {PlayerName}, yểm {Value1} |Thiên Nhiên Tàn Lụi| cho tất cả kẻ địch."
       }
     },
     {
@@ -2953,11 +2953,11 @@
         "es": "Gana {Block} de |Bloqueo|.\nEste turno, cada vez que juegues una carta verde, aplica {Value2} de |Declive de la naturaleza| a un enemigo aleatorio.",
         "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nPour ce tour, chaque fois que vous jouez une carte verte, appliquez {Value2} |Déclin de la Nature| à un ennemi aléatoire.",
         "de": "Erhalte {Block} |Block|.\nImmer wenn du in diesem Zug eine grüne Karte spielst, wendest du {Value2} |Verfall der Natur| bei einem zufälligen Feind an.",
-        "uk": "Отримуєш {Block} |Блоку|.\nЦього ходу щоразу, коли розігруєш зелену карту, накладаєш {Value2} рів. |Занепад природи| на випадкового ворога.",
-        "ru": "Даёт {Block} |Защиты|.\nВ этом ходу каждый раз при розыгрыше зелёной карты накладывает {Value2} ур. |Упадок природы| на случайного врага.",
-        "hu": "{Block} |Blokkolást| ad.\nEbben a fordulóban valahányszor kijátszol egy zöld kártyát, {Value2} réteg |A Természet Elmúlása| kerül egy véletlenszerű ellenfélre.",
-        "pl": "Zyskaj {Block} |Bloku|.\nW tej turze za każdym razem, gdy zagrasz zieloną kartę, nałóż {Value2} poz. |Zanik Natury| na losowego wroga.",
-        "vi": "Nhận {Block} |Khiên|.\nTrong lượt này, mỗi khi chơi một lá xanh lục, gây {Value2} tầng |Thiên Nhiên Tàn Lụi| lên một kẻ địch ngẫu nhiên."
+        "uk": "Отримуєш {Block} |Блоку|.\nЦього ходу щоразу, коли розігруєш зелену карту, накладаєш {Value2} |Занепаду природи| на випадкового ворога.",
+        "ru": "Даёт {Block} |Защиты|.\nВ этом ходу каждый раз при розыгрыше зелёной карты накладывает {Value2} |Упадка природы| на случайного врага.",
+        "hu": "{Block} |Blokkolást| ad.\nEbben a fordulóban valahányszor kijátszol egy zöld kártyát, {Value2} |A Természet Elmúlását| tesz egy véletlenszerű ellenfélre.",
+        "pl": "Zyskaj {Block} |Bloku|.\nW tej turze za każdym razem, gdy zagrasz zieloną kartę, nałóż {Value2} |Zaniku Natury| na losowego wroga.",
+        "vi": "Nhận {Block} |Khiên|.\nTrong lượt này, mỗi khi chơi một lá xanh lục, yểm {Value2} |Thiên Nhiên Tàn Lụi| lên một kẻ địch ngẫu nhiên."
       }
     },
     {
@@ -3011,10 +3011,10 @@
         "es": "Gana {Shield} de |Barrera|.\nGana {Value2} de |Evasión|.",
         "fr": "Gagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.\nGagnez {Value2} |Esquive{Value2:plural one='' other='s'}|.",
         "de": "Erhalte {Shield} |Barriere|.\nErhalte {Value2} |Ausweichen|.",
-        "uk": "Отримуєш {Shield} |Бар'єру|.\nОтримуєш {Value2} од. |Маневр|.",
-        "ru": "Даёт {Shield} |Барьера|.\nДаёт {Value2} ед. |Уворот|.",
+        "uk": "Отримуєш {Shield} |Бар'єру|.\nОтримуєш {Value2} |Маневру|.",
+        "ru": "Даёт {Shield} |Барьера|.\nДаёт {Value2} |Уворота|.",
         "hu": "{Shield} |Gátat| ad.\n{Value2} |Kitérést| ad.",
-        "pl": "Zyskaj {Shield} |Bariery|.\nZyskaj {Value2} pkt. |Unik|.",
+        "pl": "Zyskaj {Shield} |Bariery|.\nZyskaj {Value2} |Uniku|.",
         "vi": "Nhận {Shield} |Hộ Giáp|.\nNhận {Value2} |Né Tránh|."
       }
     },
@@ -3069,11 +3069,11 @@
         "es": "Gana {Block} de |Bloqueo|.\nPor cada enemigo con |Declive de la naturaleza|, gana {Value2} de |Armadura de escarcha| adicional.",
         "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nPour chaque ennemi ayant |Déclin de la Nature|, gagnez {Value2} |Armure de Glace| supplémentaires.",
         "de": "Erhalte {Block} |Block|.\nFür jeden Feind mit |Verfall der Natur|: Erhalte zusätzlich {Value2} |Eisrüstung|.",
-        "uk": "Отримуєш {Block} |Блоку|.\nЗа кожного ворога з ефектом |Занепад природи|, отримуєш ще {Value2} рів. |Крижана Броня|.",
-        "ru": "Даёт {Block} |Защиты|.\nЗа каждого врага с эффектом |Упадок природы| получает ещё {Value2} ур. |Ледяная броня|.",
-        "hu": "{Block} |Blokkolást| ad.\nMinden |A Természet Elmúlása| alatt álló ellenfélért további {Value2} réteg |Fagypáncél| jár.",
-        "pl": "Zyskaj {Block} |Bloku|.\nZa każdego wroga z efektem |Zanik Natury| zyskaj dodatkowo {Value2} poz. |Zbroja z Lodu|.",
-        "vi": "Nhận {Block} |Khiên|.\nVới mỗi kẻ địch có |Thiên Nhiên Tàn Lụi|, nhận thêm {Value2} tầng |Giáp Băng|."
+        "uk": "Отримуєш {Block} |Блоку|.\nЗа кожного ворога з ефектом |Занепад природи|, отримуєш ще {Value2} |Крижаної Броні|.",
+        "ru": "Даёт {Block} |Защиты|.\nЗа каждого врага с эффектом |Упадок природы| получает ещё {Value2} |Ледяной брони|.",
+        "hu": "{Block} |Blokkolást| ad.\nMinden |A Természet Elmúlása| alatt álló ellenfélért további {Value2} |Fagypáncélt| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.\nZa każdego wroga z efektem |Zanik Natury| zyskaj dodatkowo {Value2} |Zbroi z Lodu|.",
+        "vi": "Nhận {Block} |Khiên|.\nVới mỗi kẻ địch có |Thiên Nhiên Tàn Lụi|, nhận thêm {Value2} |Giáp Băng|."
       }
     },
     {
@@ -3131,7 +3131,7 @@
         "ru": "Наносит {Damage} урона.\nНаносит на {Value1} урона больше, если у цели есть эффект |Обморожение|.\nЕсли у цели есть |Упадок природы|, наносит ещё {Value2} урона за каждый уровень эффекта |Упадок природы|.\nУрон увеличивается на {Value3} за каждую разыгранную карту |Летние цветы| или |Цветок феи|.\nНакладывает |Упадок природы|.",
         "hu": "{Damage} sebzést okoz.\nHa a célpont |Fagyás| alatt áll, a sebzés {Value1} ponttal nő.\nHa a célpont |A Természet Elmúlása| alatt áll, a sebzés {Value2} ponttal nő |A Természet Elmúlása| minden rétegéért.\nA sebzés {Value3} ponttal nő minden kijátszott |Nyárközepi Virágok| vagy |Tündérvirág| után.\n|A Természet Elmúlása| kerül a célpontra.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nZadaj o {Value1} obrażeń więcej, jeśli cel ma |Odmrożenie|.\nJeśli cel ma |Zanik Natury|, zadaj o {Value2} obrażeń więcej za każdy poziom |Zanik Natury|.\nObrażenia rosną o {Value3} za każdą zagraną kartę |Letnie Kwiaty| lub |Kwiat Wróżki|.\nNałóż |Zanik Natury|.",
-        "vi": "Gây {Damage} sát thương.\nGây thêm {Value1} sát thương nếu mục tiêu có |Tê Cóng|.\nNếu mục tiêu có |Thiên Nhiên Tàn Lụi|, gây thêm {Value2} sát thương cho mỗi tầng |Thiên Nhiên Tàn Lụi|.\nSát thương tăng thêm {Value3} với mỗi lá |Hoa Giữa Hạ| hoặc |Hoa Tiên| đã chơi.\nGây |Thiên Nhiên Tàn Lụi|."
+        "vi": "Gây {Damage} sát thương.\nGây thêm {Value1} sát thương nếu mục tiêu có |Tê Cóng|.\nNếu mục tiêu có |Thiên Nhiên Tàn Lụi|, gây thêm {Value2} sát thương cho mỗi tầng |Thiên Nhiên Tàn Lụi|.\nSát thương tăng thêm {Value3} với mỗi lá |Hoa Giữa Hạ| hoặc |Hoa Tiên| đã chơi.\nYểm |Thiên Nhiên Tàn Lụi|."
       }
     },
     {
@@ -3247,7 +3247,7 @@
         "ru": "Наносит {Damage} урона всем врагам.\nНакладывает |Иней| на каждого врага {Value1:plural one='% раз' few='% раза' other='% раз'}.\nДобавляет в руку {Value2} экз. карты |Цветок феи|. Их |временная цена| составляет {Mana}. Эти карты получают свойства |Изгнание|, |Эфирная| и |Точность|.",
         "hu": "{Damage} sebzést okoz minden ellenfélnek.\nMinden ellenfélre {Value1} alkalommal |Dér| hatás kerül.\nA kezedbe tesz {Value2} példány a(z) |Tündérvirág| kártyából. A lapok |ideiglenes költsége| {Mana}. Ezek a lapok |Száműz|, |Éteri| és |Pontos| tulajdonságot kapnak.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż |Szron| {Value1:plural one='% raz' few='% razy' many='% razy'} na każdego wroga.\nDodaj do ręki {Value2} egz. karty |Kwiat Wróżki|. Ich |tymczasowy koszt| wynosi {Mana}. Te karty zyskują cechy |Wygnaj|, |Eteryczna| i |Celna|.",
-        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây |Sương Giá| {Value1} lần lên từng kẻ địch.\nThêm {Value2} lá |Hoa Tiên| vào tay. |chi phí tạm thời| của chúng là {Mana}. Các lá này có |Trục Xuất|, |Hư Vô| và |Chuẩn Xác|."
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nYểm |Sương Giá| {Value1} lần lên từng kẻ địch.\nThêm {Value2} lá |Hoa Tiên| vào tay. |chi phí tạm thời| của chúng là {Mana}. Các lá này có |Trục Xuất|, |Hư Vô| và |Chuẩn Xác|."
       }
     },
     {
@@ -3417,11 +3417,11 @@
         "es": "Gana {Shield} de |Barrera|.\nAl final del turno de {PlayerName}, gana {Value2} de |Protección de la naturaleza|.",
         "fr": "Gagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.\nÀ la fin du tour de {PlayerName}, gagnez {Value2} |Protection de la Nature|.",
         "de": "Erhalte {Shield} |Barriere|.\nAm Ende des Zuges von {PlayerName}: Erhalte {Value2} |Schutz der Natur|.",
-        "uk": "Отримуєш {Shield} |Бар'єру|.\nНаприкінці ходу персонажа {PlayerName}, отримуєш {Value2} рів. |Захист природи|.",
-        "ru": "Даёт {Shield} |Барьера|.\nВ конце хода персонажа {PlayerName} даёт {Value2} ур. |Защита природы|.",
-        "hu": "{Shield} |Gátat| ad.\n{PlayerName} fordulója végén {Value2} réteg |A Természet Oltalma| jár.",
-        "pl": "Zyskaj {Shield} |Bariery|.\nPod koniec tury postaci {PlayerName} zyskaj {Value2} poz. |Ochrona Natury|.",
-        "vi": "Nhận {Shield} |Hộ Giáp|.\nVào cuối lượt của {PlayerName}, nhận {Value2} tầng |Sự Bảo Hộ Của Thiên Nhiên|."
+        "uk": "Отримуєш {Shield} |Бар'єру|.\nНаприкінці ходу персонажа {PlayerName}, отримуєш {Value2} |Захисту природи|.",
+        "ru": "Даёт {Shield} |Барьера|.\nВ конце хода персонажа {PlayerName} даёт {Value2} |Защиты природы|.",
+        "hu": "{Shield} |Gátat| ad.\n{PlayerName} fordulója végén {Value2} |A Természet Oltalmát| ad.",
+        "pl": "Zyskaj {Shield} |Bariery|.\nPod koniec tury postaci {PlayerName} zyskaj {Value2} |Ochrony Natury|.",
+        "vi": "Nhận {Shield} |Hộ Giáp|.\nVào cuối lượt của {PlayerName}, nhận {Value2} |Sự Bảo Hộ Của Thiên Nhiên|."
       }
     },
     {
@@ -3678,11 +3678,11 @@
         "es": "Inflige {Damage} de daño a cada enemigo.\nAplica {Value1} de |Declive de la naturaleza| a todos los enemigos.",
         "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nAppliquez {Value1} |Déclin de la Nature| à tous les ennemis.",
         "de": "Verursache an allen Feinden {Damage} Schaden.\nWende {Value1} |Verfall der Natur| bei allen Feinden an.",
-        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладаєш {Value1} рів. |Занепад природи| на всіх ворогів.",
-        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает {Value1} ур. |Упадок природы| на всех врагов.",
-        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n{Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.",
-        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.",
-        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладаєш {Value1} |Занепаду природи| на всіх ворогів.",
+        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает {Value1} |Упадка природы| на всех врагов.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n{Value1} |A Természet Elmúlását| tesz minden ellenfélre.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value1} |Zaniku Natury| na wszystkich wrogów.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nYểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
       }
     },
     {
@@ -3707,11 +3707,11 @@
         "es": "Inflige {Damage} de daño a cada enemigo.\nAplica {Value1} de |Declive de la naturaleza| a todos los enemigos.",
         "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nAppliquez {Value1} |Déclin de la Nature| à tous les ennemis.",
         "de": "Verursache an allen Feinden {Damage} Schaden.\nWende {Value1} |Verfall der Natur| bei allen Feinden an.",
-        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладаєш {Value1} рів. |Занепад природи| на всіх ворогів.",
-        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает {Value1} ур. |Упадок природы| на всех врагов.",
-        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n{Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.",
-        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.",
-        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
+        "uk": "Завдає {Damage} шкоди усім ворогам.\nНакладаєш {Value1} |Занепаду природи| на всіх ворогів.",
+        "ru": "Наносит {Damage} урона всем врагам.\nНакладывает {Value1} |Упадка природы| на всех врагов.",
+        "hu": "{Damage} sebzést okoz minden ellenfélnek.\n{Value1} |A Természet Elmúlását| tesz minden ellenfélre.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value1} |Zaniku Natury| na wszystkich wrogów.",
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nYểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
       }
     },
     {
@@ -3852,11 +3852,11 @@
         "es": "Aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.\nDuplica las cargas de |Declive de la naturaleza| de todos los enemigos.",
         "fr": "Appliquez {Value1} |Déclin de la Nature| à tous les ennemis.\nDoublez les charges de |Déclin de la Nature| de tous les ennemis.",
         "de": "Wende {Value1} |Verfall der Natur| bei allen Feinden an.\nVerdopple die Stapel von |Verfall der Natur| bei allen Feinden.",
-        "uk": "Накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.\nПодвоюєш кількість рівнів ефекту |Занепад природи| на всіх ворогах.",
-        "ru": "Накладывает {Value1} ур. |Упадок природы| на всех врагов.\nУдваивает уровни эффекта |Упадок природы| у всех врагов.",
-        "hu": "{Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.\nMegduplázza |A Természet Elmúlása| rétegeit minden ellenfélen.",
-        "pl": "Nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.\nPodwój liczbę poziomów |Zanik Natury| u wszystkich wrogów.",
-        "vi": "Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\nNhân đôi số tầng |Thiên Nhiên Tàn Lụi| trên tất cả kẻ địch."
+        "uk": "Накладаєш {Value1} |Занепаду природи| на всіх ворогів.\nПодвоюєш кількість рівнів ефекту |Занепад природи| на всіх ворогах.",
+        "ru": "Накладывает {Value1} |Упадка природы| на всех врагов.\nУдваивает уровни эффекта |Упадок природы| у всех врагов.",
+        "hu": "{Value1} |A Természet Elmúlását| tesz minden ellenfélre.\nMegduplázza |A Természet Elmúlása| rétegeit minden ellenfélen.",
+        "pl": "Nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.\nPodwój liczbę poziomów |Zanik Natury| u wszystkich wrogów.",
+        "vi": "Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\nNhân đôi số tầng |Thiên Nhiên Tàn Lụi| trên tất cả kẻ địch."
       }
     },
     {
@@ -4001,7 +4001,7 @@
         "ru": "Наносит {Damage} урона.\nНакладывает |Иней|.\nНаносит ещё {Value1} урона за каждый уровень эффекта |Обморожение| у цели.",
         "hu": "{Damage} sebzést okoz.\n|Dér| kerül a célpontra.\nA sebzés {Value1} ponttal nő a célponton lévő |Fagyás| minden rétegéért.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż |Szron|.\nZadaj o {Value1} obrażeń więcej za każdy poziom |Odmrożenie| na celu.",
-        "vi": "Gây {Damage} sát thương.\nGây |Sương Giá|.\nGây thêm {Value1} sát thương cho mỗi tầng |Tê Cóng| trên mục tiêu."
+        "vi": "Gây {Damage} sát thương.\nYểm |Sương Giá|.\nGây thêm {Value1} sát thương cho mỗi tầng |Tê Cóng| trên mục tiêu."
       }
     },
     {
@@ -4055,11 +4055,11 @@
         "es": "Aplica {Value1} de |Declive de la naturaleza| al enemigo objetivo.\nAplica {Value2} de |Declive de la naturaleza| a los demás enemigos.",
         "fr": "Appliquez {Value1} |Déclin de la Nature| à l’ennemi ciblé.\nAppliquez {Value2} |Déclin de la Nature| aux autres ennemis.",
         "de": "Wende {Value1} |Verfall der Natur| beim gewählten Feind an.\nWende {Value2} |Verfall der Natur| bei allen übrigen Feinden an.",
-        "uk": "Накладаєш {Value1} рів. |Занепад природи| на вибраного ворога.\nНакладаєш {Value2} рів. |Занепад природи| на решту ворогів.",
-        "ru": "Накладывает {Value1} ур. |Упадок природы| на выбранного врага.\nНакладывает {Value2} ур. |Упадок природы| на остальных врагов.",
-        "hu": "{Value1} réteg |A Természet Elmúlása| kerül a kijelölt ellenfélre.\n{Value2} réteg |A Természet Elmúlása| kerül a többi ellenfélre.",
-        "pl": "Nałóż {Value1} poz. |Zanik Natury| na wybranego wroga.\nNałóż {Value2} poz. |Zanik Natury| na pozostałych wrogów.",
-        "vi": "Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên kẻ địch được chọn.\nGây {Value2} tầng |Thiên Nhiên Tàn Lụi| lên các kẻ địch còn lại."
+        "uk": "Накладаєш {Value1} |Занепаду природи| на вибраного ворога.\nНакладаєш {Value2} |Занепаду природи| на решту ворогів.",
+        "ru": "Накладывает {Value1} |Упадка природы| на выбранного врага.\nНакладывает {Value2} |Упадка природы| на остальных врагов.",
+        "hu": "{Value1} |A Természet Elmúlását| tesz a kijelölt ellenfélre.\n{Value2} |A Természet Elmúlását| tesz a többi ellenfélre.",
+        "pl": "Nałóż {Value1} |Zaniku Natury| na wybranego wroga.\nNałóż {Value2} |Zaniku Natury| na pozostałych wrogów.",
+        "vi": "Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên kẻ địch được chọn.\nYểm {Value2} |Thiên Nhiên Tàn Lụi| lên các kẻ địch còn lại."
       }
     },
     {
@@ -4084,11 +4084,11 @@
         "es": "Aplica {Value1} de |Declive de la naturaleza| al enemigo objetivo.\nAplica {Value2} de |Declive de la naturaleza| a los demás enemigos.\nActiva |Declive de la naturaleza| una vez en cada enemigo.",
         "fr": "Appliquez {Value1} |Déclin de la Nature| à l’ennemi ciblé.\nAppliquez {Value2} |Déclin de la Nature| aux autres ennemis.\nDéclenchez |Déclin de la Nature| une fois sur chaque ennemi.",
         "de": "Wende {Value1} |Verfall der Natur| beim gewählten Feind an.\nWende {Value2} |Verfall der Natur| bei allen übrigen Feinden an.\nLöse |Verfall der Natur| bei jedem Feind einmal aus.",
-        "uk": "Накладаєш {Value1} рів. |Занепад природи| на вибраного ворога.\nНакладаєш {Value2} рів. |Занепад природи| на решту ворогів.\nАктивуєш |Занепад природи| один раз на кожному ворогу.",
-        "ru": "Накладывает {Value1} ур. |Упадок природы| на выбранного врага.\nНакладывает {Value2} ур. |Упадок природы| на остальных врагов.\nОдин раз активирует |Упадок природы| у каждого врага.",
-        "hu": "{Value1} réteg |A Természet Elmúlása| kerül a kijelölt ellenfélre.\n{Value2} réteg |A Természet Elmúlása| kerül a többi ellenfélre.\nMinden ellenfélen egyszer kiváltja |A Természet Elmúlása| hatását.",
-        "pl": "Nałóż {Value1} poz. |Zanik Natury| na wybranego wroga.\nNałóż {Value2} poz. |Zanik Natury| na pozostałych wrogów.\nWywołaj |Zanik Natury| raz u każdego wroga.",
-        "vi": "Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên kẻ địch được chọn.\nGây {Value2} tầng |Thiên Nhiên Tàn Lụi| lên các kẻ địch còn lại.\nKích hoạt |Thiên Nhiên Tàn Lụi| một lần trên mỗi kẻ địch."
+        "uk": "Накладаєш {Value1} |Занепаду природи| на вибраного ворога.\nНакладаєш {Value2} |Занепаду природи| на решту ворогів.\nАктивуєш |Занепад природи| один раз на кожному ворогу.",
+        "ru": "Накладывает {Value1} |Упадка природы| на выбранного врага.\nНакладывает {Value2} |Упадка природы| на остальных врагов.\nОдин раз активирует |Упадок природы| у каждого врага.",
+        "hu": "{Value1} |A Természet Elmúlását| tesz a kijelölt ellenfélre.\n{Value2} |A Természet Elmúlását| tesz a többi ellenfélre.\nMinden ellenfélen egyszer kiváltja |A Természet Elmúlása| hatását.",
+        "pl": "Nałóż {Value1} |Zaniku Natury| na wybranego wroga.\nNałóż {Value2} |Zaniku Natury| na pozostałych wrogów.\nWywołaj |Zanik Natury| raz u każdego wroga.",
+        "vi": "Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên kẻ địch được chọn.\nYểm {Value2} |Thiên Nhiên Tàn Lụi| lên các kẻ địch còn lại.\nKích hoạt |Thiên Nhiên Tàn Lụi| một lần trên mỗi kẻ địch."
       }
     },
     {
@@ -4142,11 +4142,11 @@
         "es": "Gana {Value1} de |Impulso del dios del viento|.",
         "fr": "Gagnez {Value1} |Élan du Dieu du Vent|.",
         "de": "Erhalte {Value1} |Schub des Windgotts|.",
-        "uk": "Отримуєш {Value1} рів. |Поштовх бога вітру|.",
-        "ru": "Даёт {Value1} ур. |Толчок бога ветра|.",
-        "hu": "{Value1} réteg |A Szélisten Lökete| jár.",
-        "pl": "Zyskaj {Value1} poz. |Impuls Boga Wiatru|.",
-        "vi": "Nhận {Value1} tầng |Sức Đẩy Phong Thần|."
+        "uk": "Отримуєш {Value1} |Поштовху бога вітру|.",
+        "ru": "Даёт {Value1} |Толчка бога ветра|.",
+        "hu": "{Value1} |A Szélisten Löketét| ad.",
+        "pl": "Zyskaj {Value1} |Impulsu Boga Wiatru|.",
+        "vi": "Nhận {Value1} |Sức Đẩy Phong Thần|."
       }
     },
     {
@@ -4200,11 +4200,11 @@
         "es": "|Por cada <sprite=\"ManaSprite\" name=\"G\"> gastado|: Aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.\n|Por cada {Mana} gastado|: Activa |Declive de la naturaleza| una vez en cada enemigo.",
         "fr": "|Pour chaque <sprite=\"ManaSprite\" name=\"G\"> dépensé| : Appliquez {Value1} |Déclin de la Nature| à tous les ennemis.\n|Pour chaque {Mana} dépensé| : Déclenchez |Déclin de la Nature| une fois sur chaque ennemi.",
         "de": "|Für jedes ausgegebene <sprite=\"ManaSprite\" name=\"G\">|: Wende {Value1} |Verfall der Natur| bei allen Feinden an.\n|Für jedes ausgegebene {Mana}|: Löse |Verfall der Natur| bei jedem Feind einmal aus.",
-        "uk": "|За кожну витрачену <sprite=\"ManaSprite\" name=\"G\">|: Накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.\n|За кожну витрачену {Mana}|: Активуєш |Занепад природи| один раз на кожному ворогу.",
-        "ru": "|За каждую потраченную <sprite=\"ManaSprite\" name=\"G\">|: Накладывает {Value1} ур. |Упадок природы| на всех врагов.\n|За каждую потраченную {Mana}|: Один раз активирует |Упадок природы| у каждого врага.",
-        "hu": "|Minden elköltött <sprite=\"ManaSprite\" name=\"G\"> után|: {Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.\n|Minden elköltött {Mana} után|: Minden ellenfélen egyszer kiváltja |A Természet Elmúlása| hatását.",
-        "pl": "|Za każde wydane <sprite=\"ManaSprite\" name=\"G\">|: Nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.\n|Za każde wydane {Mana}|: Wywołaj |Zanik Natury| raz u każdego wroga.",
-        "vi": "|Với mỗi <sprite=\"ManaSprite\" name=\"G\"> tiêu hao|: Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\n|Với mỗi {Mana} tiêu hao|: Kích hoạt |Thiên Nhiên Tàn Lụi| một lần trên mỗi kẻ địch."
+        "uk": "|За кожну витрачену <sprite=\"ManaSprite\" name=\"G\">|: Накладаєш {Value1} |Занепаду природи| на всіх ворогів.\n|За кожну витрачену {Mana}|: Активуєш |Занепад природи| один раз на кожному ворогу.",
+        "ru": "|За каждую потраченную <sprite=\"ManaSprite\" name=\"G\">|: Накладывает {Value1} |Упадка природы| на всех врагов.\n|За каждую потраченную {Mana}|: Один раз активирует |Упадок природы| у каждого врага.",
+        "hu": "|Minden elköltött <sprite=\"ManaSprite\" name=\"G\"> után|: {Value1} |A Természet Elmúlását| tesz minden ellenfélre.\n|Minden elköltött {Mana} után|: Minden ellenfélen egyszer kiváltja |A Természet Elmúlása| hatását.",
+        "pl": "|Za każde wydane <sprite=\"ManaSprite\" name=\"G\">|: Nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.\n|Za każde wydane {Mana}|: Wywołaj |Zanik Natury| raz u każdego wroga.",
+        "vi": "|Với mỗi <sprite=\"ManaSprite\" name=\"G\"> tiêu hao|: Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\n|Với mỗi {Mana} tiêu hao|: Kích hoạt |Thiên Nhiên Tàn Lụi| một lần trên mỗi kẻ địch."
       }
     },
     {
@@ -4229,11 +4229,11 @@
         "es": "Aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.\n|Por cada <sprite=\"ManaSprite\" name=\"G\"> gastado|: Aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.\n|Por cada {Mana} gastado|: Activa |Declive de la naturaleza| una vez en cada enemigo.",
         "fr": "Appliquez {Value1} |Déclin de la Nature| à tous les ennemis.\n|Pour chaque <sprite=\"ManaSprite\" name=\"G\"> dépensé| : Appliquez {Value1} |Déclin de la Nature| à tous les ennemis.\n|Pour chaque {Mana} dépensé| : Déclenchez |Déclin de la Nature| une fois sur chaque ennemi.",
         "de": "Wende {Value1} |Verfall der Natur| bei allen Feinden an.\n|Für jedes ausgegebene <sprite=\"ManaSprite\" name=\"G\">|: Wende {Value1} |Verfall der Natur| bei allen Feinden an.\n|Für jedes ausgegebene {Mana}|: Löse |Verfall der Natur| bei jedem Feind einmal aus.",
-        "uk": "Накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.\n|За кожну витрачену <sprite=\"ManaSprite\" name=\"G\">|: Накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.\n|За кожну витрачену {Mana}|: Активуєш |Занепад природи| один раз на кожному ворогу.",
-        "ru": "Накладывает {Value1} ур. |Упадок природы| на всех врагов.\n|За каждую потраченную <sprite=\"ManaSprite\" name=\"G\">|: Накладывает {Value1} ур. |Упадок природы| на всех врагов.\n|За каждую потраченную {Mana}|: Один раз активирует |Упадок природы| у каждого врага.",
-        "hu": "{Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.\n|Minden elköltött <sprite=\"ManaSprite\" name=\"G\"> után|: {Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.\n|Minden elköltött {Mana} után|: Minden ellenfélen egyszer kiváltja |A Természet Elmúlása| hatását.",
-        "pl": "Nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.\n|Za każde wydane <sprite=\"ManaSprite\" name=\"G\">|: Nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.\n|Za każde wydane {Mana}|: Wywołaj |Zanik Natury| raz u każdego wroga.",
-        "vi": "Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\n|Với mỗi <sprite=\"ManaSprite\" name=\"G\"> tiêu hao|: Gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\n|Với mỗi {Mana} tiêu hao|: Kích hoạt |Thiên Nhiên Tàn Lụi| một lần trên mỗi kẻ địch."
+        "uk": "Накладаєш {Value1} |Занепаду природи| на всіх ворогів.\n|За кожну витрачену <sprite=\"ManaSprite\" name=\"G\">|: Накладаєш {Value1} |Занепаду природи| на всіх ворогів.\n|За кожну витрачену {Mana}|: Активуєш |Занепад природи| один раз на кожному ворогу.",
+        "ru": "Накладывает {Value1} |Упадка природы| на всех врагов.\n|За каждую потраченную <sprite=\"ManaSprite\" name=\"G\">|: Накладывает {Value1} |Упадка природы| на всех врагов.\n|За каждую потраченную {Mana}|: Один раз активирует |Упадок природы| у каждого врага.",
+        "hu": "{Value1} |A Természet Elmúlását| tesz minden ellenfélre.\n|Minden elköltött <sprite=\"ManaSprite\" name=\"G\"> után|: {Value1} |A Természet Elmúlását| tesz minden ellenfélre.\n|Minden elköltött {Mana} után|: Minden ellenfélen egyszer kiváltja |A Természet Elmúlása| hatását.",
+        "pl": "Nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.\n|Za każde wydane <sprite=\"ManaSprite\" name=\"G\">|: Nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.\n|Za każde wydane {Mana}|: Wywołaj |Zanik Natury| raz u każdego wroga.",
+        "vi": "Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\n|Với mỗi <sprite=\"ManaSprite\" name=\"G\"> tiêu hao|: Yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch.\n|Với mỗi {Mana} tiêu hao|: Kích hoạt |Thiên Nhiên Tàn Lụi| một lần trên mỗi kẻ địch."
       }
     },
     {
@@ -4401,12 +4401,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Al comienzo del turno de {PlayerName}, pierde {Value1} de vida y luego gana {Value1} de |Poder|.",
-        "fr": "Au début du tour de {PlayerName}, perdez {Value1} PV, puis gagnez {Value1} |Puissance|.",
+        "fr": "Au début du tour de {PlayerName}, perdez {Value1} PV, puis gagnez {Value1} |Puissance{Value1:plural one='' other='s'}|.",
         "de": "Zu Beginn des Zuges von {PlayerName}: Verliere {Value1} Leben, danach erhalte {Value1} |Feuerkraft|.",
-        "uk": "На початку ходу персонажа {PlayerName}, втрачаєш {Value1} здоров’я, а потім отримуєш {Value1} од. |Сила|.",
-        "ru": "В начале хода персонажа {PlayerName} теряет {Value1} здоровья, затем даёт {Value1} ед. |Огневая мощь|.",
-        "hu": "{PlayerName} fordulója elején {Value1} életerőt veszít, majd {Value1} pont |Tűzerő| jár.",
-        "pl": "Na początku tury postaci {PlayerName} strać {Value1} PŻ, następnie zyskaj {Value1} pkt. |Moc|.",
+        "uk": "На початку ходу персонажа {PlayerName}, втрачаєш {Value1} здоров’я, а потім отримуєш {Value1} |Сили|.",
+        "ru": "В начале хода персонажа {PlayerName} теряет {Value1} здоровья, затем даёт {Value1} |Огневой мощи|.",
+        "hu": "{PlayerName} fordulója elején {Value1} életerőt veszít, majd {Value1} |Tűzerőt| ad.",
+        "pl": "Na początku tury postaci {PlayerName} strać {Value1} PŻ, następnie zyskaj {Value1} |Mocy|.",
         "vi": "Vào đầu lượt của {PlayerName}, mất {Value1} HP, rồi nhận {Value1} |Hỏa Lực|."
       }
     },
@@ -4430,12 +4430,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Value1} de |Poder|.\nAl comienzo del turno de {PlayerName}, pierde {Value1} de vida y luego gana {Value1} de |Poder|.",
-        "fr": "Gagnez {Value1} |Puissance|.\nAu début du tour de {PlayerName}, perdez {Value1} PV, puis gagnez {Value1} |Puissance|.",
+        "fr": "Gagnez {Value1} |Puissance{Value1:plural one='' other='s'}|.\nAu début du tour de {PlayerName}, perdez {Value1} PV, puis gagnez {Value1} |Puissance{Value1:plural one='' other='s'}|.",
         "de": "Erhalte {Value1} |Feuerkraft|.\nZu Beginn des Zuges von {PlayerName}: Verliere {Value1} Leben, danach erhalte {Value1} |Feuerkraft|.",
-        "uk": "Отримуєш {Value1} од. |Сила|.\nНа початку ходу персонажа {PlayerName}, втрачаєш {Value1} здоров’я, а потім отримуєш {Value1} од. |Сила|.",
-        "ru": "Даёт {Value1} ед. |Огневая мощь|.\nВ начале хода персонажа {PlayerName} теряет {Value1} здоровья, затем даёт {Value1} ед. |Огневая мощь|.",
-        "hu": "{Value1} pont |Tűzerő| jár.\n{PlayerName} fordulója elején {Value1} életerőt veszít, majd {Value1} pont |Tűzerő| jár.",
-        "pl": "Zyskaj {Value1} pkt. |Moc|.\nNa początku tury postaci {PlayerName} strać {Value1} PŻ, następnie zyskaj {Value1} pkt. |Moc|.",
+        "uk": "Отримуєш {Value1} |Сили|.\nНа початку ходу персонажа {PlayerName}, втрачаєш {Value1} здоров’я, а потім отримуєш {Value1} |Сили|.",
+        "ru": "Даёт {Value1} |Огневой мощи|.\nВ начале хода персонажа {PlayerName} теряет {Value1} здоровья, затем даёт {Value1} |Огневой мощи|.",
+        "hu": "{Value1} |Tűzerőt| ad.\n{PlayerName} fordulója elején {Value1} életerőt veszít, majd {Value1} |Tűzerőt| ad.",
+        "pl": "Zyskaj {Value1} |Mocy|.\nNa początku tury postaci {PlayerName} strać {Value1} PŻ, następnie zyskaj {Value1} |Mocy|.",
         "vi": "Nhận {Value1} |Hỏa Lực|.\nVào đầu lượt của {PlayerName}, mất {Value1} HP, rồi nhận {Value1} |Hỏa Lực|."
       }
     },
@@ -4490,11 +4490,11 @@
         "es": "Gana {Value1} de |Lluvia congelada| y {Value2} de |Corriente de escarcha|.",
         "fr": "Gagnez {Value1} |Pluie Gelée| et {Value2} |Flux de Givre|.",
         "de": "Erhalte {Value1} |Gefrorener Regen| und {Value2} |Froststrom|.",
-        "uk": "Отримуєш {Value1} рів. |Замерзлий дощ| і {Value2} рів. |Потік паморозі|.",
-        "ru": "Даёт {Value1} ур. |Замёрзший дождь| и {Value2} ур. |Поток инея|.",
-        "hu": "{Value1} réteg |Fagyott Eső| és {Value2} réteg |Déráramlat| jár.",
-        "pl": "Zyskaj {Value1} poz. |Zamarznięty Deszcz| i {Value2} poz. |Strumień Szronu|.",
-        "vi": "Nhận {Value1} tầng |Mưa Đông Cứng| và {Value2} tầng |Mạch Sương Giá|."
+        "uk": "Отримуєш {Value1} |Замерзлого дощу| і {Value2} |Потоку паморозі|.",
+        "ru": "Даёт {Value1} |Замёрзшего дождя| и {Value2} |Потока инея|.",
+        "hu": "{Value1} |Fagyott Esőt| és {Value2} |Déráramlatot| ad.",
+        "pl": "Zyskaj {Value1} |Zamarzniętego Deszczu| i {Value2} |Strumienia Szronu|.",
+        "vi": "Nhận {Value1} |Mưa Đông Cứng| và {Value2} |Mạch Sương Giá|."
       }
     },
     {
@@ -4552,7 +4552,7 @@
         "ru": "Наносит {Damage} урона.\nНакладывает |Иней|.\nЗа каждую синюю карту, разыгранную в этом ходу, урон {SelfName} увеличивается на {Value2}.\nНаносит ещё {Value3} урона, если у врага есть |Упадок природы|.",
         "hu": "{Damage} sebzést okoz.\n|Dér| kerül a célpontra.\nMinden e fordulóban kijátszott kék kártya {Value2} ponttal növeli {SelfName} sebzését.\nHa az ellenfélen |A Természet Elmúlása| van, {Value3} további sebzést okoz.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż |Szron|.\nZa każdą niebieską kartę zagraną w tej turze obrażenia {SelfName} rosną o {Value2}.\nZadaj o {Value3} obrażeń więcej, jeśli wróg ma |Zanik Natury|.",
-        "vi": "Gây {Damage} sát thương.\nGây |Sương Giá|.\nVới mỗi lá xanh lam đã chơi trong lượt này, sát thương của {SelfName} tăng thêm {Value2}.\nGây thêm {Value3} sát thương nếu kẻ địch có |Thiên Nhiên Tàn Lụi|."
+        "vi": "Gây {Damage} sát thương.\nYểm |Sương Giá|.\nVới mỗi lá xanh lam đã chơi trong lượt này, sát thương của {SelfName} tăng thêm {Value2}.\nGây thêm {Value3} sát thương nếu kẻ địch có |Thiên Nhiên Tàn Lụi|."
       }
     },
     {
@@ -4929,7 +4929,7 @@
         "ru": "Наносит {Damage} урона всем врагам.\nНакладывает |Магическое последствие| на всех врагов.",
         "hu": "{Damage} sebzést okoz minden ellenfélnek.\n|Mágikus Utóhatás| kerül minden ellenfélre.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż |Magiczny Skutek| na wszystkich wrogów.",
-        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nGây |Dư Chấn Ma Pháp| lên tất cả kẻ địch."
+        "vi": "Gây {Damage} sát thương cho từng kẻ địch.\nYểm |Dư Chấn Ma Pháp| lên tất cả kẻ địch."
       }
     },
     {
@@ -4987,7 +4987,7 @@
         "ru": "Наносит {Damage} урона врагу {Value1:plural one='% раз' few='% раза' other='% раз'}.\nНакладывает |Огнестрельная рана|.",
         "hu": "{Damage} sebzést okoz egy ellenfélnek {Value1} alkalommal.\n|Lőtt Seb| kerül a célpontra.",
         "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wrogowi {Value1:plural one='% raz' few='% razy' many='% razy'}.\nNałóż |Rana Postrzałowa|.",
-        "vi": "Gây {Damage} sát thương cho một kẻ địch {Value1} lần.\nGây |Vết Đạn Bắn|."
+        "vi": "Gây {Damage} sát thương cho một kẻ địch {Value1} lần.\nYểm |Vết Đạn Bắn|."
       }
     },
     {
@@ -5155,12 +5155,12 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "es": "Gana {Block} de |Bloqueo|.\nPor cada carta |Flor feérica| jugada en este combate, gana {Value2} de |Bloqueo| adicional.",
-        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nPour chaque carte |Fleur de Fée| jouée lors de ce combat, gagnez {Value2} |Bouclier| supplémentaires.",
+        "fr": "Gagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nPour chaque carte |Fleur de Fée| jouée lors de ce combat, gagnez {Value2} |Bouclier{Value2:plural one=' supplémentaire' other='s supplémentaires'}|.",
         "de": "Erhalte {Block} |Block|.\nFür jede in diesem Kampf gespielte Karte |Feenblume|: Erhalte zusätzlich {Value2} |Block|.",
-        "uk": "Отримуєш {Block} |Блоку|.\nЗа кожну карту |Квітка феї|, розіграну в цьому бою, отримуєш ще {Value2} од. |Блок|.",
-        "ru": "Даёт {Block} |Защиты|.\nЗа каждую карту |Цветок феи|, разыгранную в этом бою получает ещё {Value2} ед. |Защита|.",
-        "hu": "{Block} |Blokkolást| ad.\nMinden e csatában kijátszott |Tündérvirág| után további {Value2} pont |Blokkolás| jár.",
-        "pl": "Zyskaj {Block} |Bloku|.\nZa każdą kartę |Kwiat Wróżki| zagraną w tej walce zyskaj dodatkowo {Value2} pkt. |Blok|.",
+        "uk": "Отримуєш {Block} |Блоку|.\nЗа кожну карту |Квітка феї|, розіграну в цьому бою, отримуєш ще {Value2} |Блоку|.",
+        "ru": "Даёт {Block} |Защиты|.\nЗа каждую карту |Цветок феи|, разыгранную в этом бою получает ещё {Value2} |Защиты|.",
+        "hu": "{Block} |Blokkolást| ad.\nMinden e csatában kijátszott |Tündérvirág| után további {Value2} |Blokkolást| ad.",
+        "pl": "Zyskaj {Block} |Bloku|.\nZa każdą kartę |Kwiat Wróżki| zagraną w tej walce zyskaj dodatkowo {Value2} |Bloku|.",
         "vi": "Nhận {Block} |Khiên|.\nVới mỗi lá |Hoa Tiên| đã chơi trong trận này, nhận thêm {Value2} |Khiên|."
       }
     },
@@ -5599,7 +5599,7 @@
         "ru": "После розыгрыша синей карты накладывает |Иней| на случайного врага {Value1:plural one='% раз' few='% раза' other='% раз'}.",
         "hu": "Egy kék kártya kijátszása után {Value1} alkalommal |Deret| tesz egy véletlenszerű ellenfélre.",
         "pl": "Po zagraniu niebieskiej karty nałóż |Szron| {Value1:plural one='% raz' few='% razy' many='% razy'} na losowego wroga.",
-        "vi": "Sau khi chơi một lá xanh lam, gây |Sương Giá| {Value1} lần lên một kẻ địch ngẫu nhiên."
+        "vi": "Sau khi chơi một lá xanh lam, yểm |Sương Giá| {Value1} lần lên một kẻ địch ngẫu nhiên."
       }
     },
     {
@@ -5628,7 +5628,7 @@
         "ru": "После розыгрыша синей карты накладывает |Иней| на случайного врага {Value1:plural one='% раз' few='% раза' other='% раз'}.",
         "hu": "Egy kék kártya kijátszása után {Value1} alkalommal |Deret| tesz egy véletlenszerű ellenfélre.",
         "pl": "Po zagraniu niebieskiej karty nałóż |Szron| {Value1:plural one='% raz' few='% razy' many='% razy'} na losowego wroga.",
-        "vi": "Sau khi chơi một lá xanh lam, gây |Sương Giá| {Value1} lần lên một kẻ địch ngẫu nhiên."
+        "vi": "Sau khi chơi một lá xanh lam, yểm |Sương Giá| {Value1} lần lên một kẻ địch ngẫu nhiên."
       }
     },
     {
@@ -5682,11 +5682,11 @@
         "es": "Al comienzo de cada turno de {PlayerName}, recibe {CirnoRCharacterFrostValue} de |Condensación de escarcha|.",
         "fr": "Au début de chacun de ses tours, {PlayerName} gagne {CirnoRCharacterFrostValue} |Condensation de Givre|.",
         "de": "Zu Beginn jedes eigenen Zuges erhält {PlayerName} {CirnoRCharacterFrostValue} |Frostkondensation|.",
-        "uk": "На початку кожного свого ходу {PlayerName} отримує {CirnoRCharacterFrostValue} рів. |Конденсація паморозі|.",
-        "ru": "В начале каждого своего хода {PlayerName} получает {CirnoRCharacterFrostValue} ур. |Конденсация инея|.",
-        "hu": "{PlayerName} minden fordulója elején {CirnoRCharacterFrostValue} réteg |Dérsűrítés| jár.",
-        "pl": "Na początku każdej swojej tury {PlayerName} zyskuje {CirnoRCharacterFrostValue} poz. |Kondensacja Szronu|.",
-        "vi": "Vào đầu mỗi lượt, {PlayerName} nhận {CirnoRCharacterFrostValue} tầng |Ngưng Tụ Sương Giá|."
+        "uk": "На початку кожного свого ходу {PlayerName} отримує {CirnoRCharacterFrostValue} |Конденсації паморозі|.",
+        "ru": "В начале каждого своего хода {PlayerName} получает {CirnoRCharacterFrostValue} |Конденсации инея|.",
+        "hu": "{PlayerName} minden fordulója elején {CirnoRCharacterFrostValue} |Dérsűrítést| kap.",
+        "pl": "Na początku każdej swojej tury {PlayerName} zyskuje {CirnoRCharacterFrostValue} |Kondensacji Szronu|.",
+        "vi": "Vào đầu mỗi lượt, {PlayerName} nhận {CirnoRCharacterFrostValue} |Ngưng Tụ Sương Giá|."
       }
     },
     {
@@ -5711,11 +5711,11 @@
         "es": "Al comienzo de cada turno de {PlayerName}, recibe {CirnoRCharacterFrostValue} de |Condensación de escarcha|.",
         "fr": "Au début de chacun de ses tours, {PlayerName} gagne {CirnoRCharacterFrostValue} |Condensation de Givre|.",
         "de": "Zu Beginn jedes eigenen Zuges erhält {PlayerName} {CirnoRCharacterFrostValue} |Frostkondensation|.",
-        "uk": "На початку кожного свого ходу {PlayerName} отримує {CirnoRCharacterFrostValue} рів. |Конденсація паморозі|.",
-        "ru": "В начале каждого своего хода {PlayerName} получает {CirnoRCharacterFrostValue} ур. |Конденсация инея|.",
-        "hu": "{PlayerName} minden fordulója elején {CirnoRCharacterFrostValue} réteg |Dérsűrítés| jár.",
-        "pl": "Na początku każdej swojej tury {PlayerName} zyskuje {CirnoRCharacterFrostValue} poz. |Kondensacja Szronu|.",
-        "vi": "Vào đầu mỗi lượt, {PlayerName} nhận {CirnoRCharacterFrostValue} tầng |Ngưng Tụ Sương Giá|."
+        "uk": "На початку кожного свого ходу {PlayerName} отримує {CirnoRCharacterFrostValue} |Конденсації паморозі|.",
+        "ru": "В начале каждого своего хода {PlayerName} получает {CirnoRCharacterFrostValue} |Конденсации инея|.",
+        "hu": "{PlayerName} minden fordulója elején {CirnoRCharacterFrostValue} |Dérsűrítést| kap.",
+        "pl": "Na początku każdej swojej tury {PlayerName} zyskuje {CirnoRCharacterFrostValue} |Kondensacji Szronu|.",
+        "vi": "Vào đầu mỗi lượt, {PlayerName} nhận {CirnoRCharacterFrostValue} |Ngưng Tụ Sương Giá|."
       }
     },
     {
@@ -5773,7 +5773,7 @@
         "ru": "Каждый раз, когда враг получает урон от владельца эффекта, теряет 1 уровень и накладывает |Иней| на этого врага.",
         "hu": "Amikor sebzést okozol egy ellenfélnek, elveszít 1 réteget, és |Dér| kerül a célpontra.",
         "pl": "Za każdym razem, gdy zadasz obrażenia wrogowi, strać 1 poziom i nałóż na niego |Szron|.",
-        "vi": "Mỗi khi gây sát thương cho một kẻ địch, mất 1 tầng và gây |Sương Giá| cho kẻ đó."
+        "vi": "Mỗi khi gây sát thương cho một kẻ địch, mất 1 tầng và yểm |Sương Giá| cho kẻ đó."
       }
     },
     {
@@ -5802,7 +5802,7 @@
         "ru": "Каждый раз, когда враг получает урон от владельца эффекта, теряет 1 уровень и накладывает |Иней| на этого врага.",
         "hu": "Amikor sebzést okozol egy ellenfélnek, elveszít 1 réteget, és |Dér| kerül a célpontra.",
         "pl": "Za każdym razem, gdy zadasz obrażenia wrogowi, strać 1 poziom i nałóż na niego |Szron|.",
-        "vi": "Mỗi khi gây sát thương cho một kẻ địch, mất 1 tầng và gây |Sương Giá| cho kẻ đó."
+        "vi": "Mỗi khi gây sát thương cho một kẻ địch, mất 1 tầng và yểm |Sương Giá| cho kẻ đó."
       }
     },
     {
@@ -5858,9 +5858,9 @@
         "de": "Zu Beginn des eigenen Zuges erhält {OwnerName} {TempFirepowerNegativeValue} |Temporär Feuerkraft Senken| und verliert dann |Frost|.\nWird |Frost| erneut zugefügt, verliert das Ziel {BaseDamage} Leben und erhält |Erfrierung|.",
         "uk": "На початку свого ходу {OwnerName} отримує {TempFirepowerNegativeValue} |Тимчасової втрати сили|, після чого |Паморозь| знімається.\nПісля повторного накладання |Паморозі| втрачає {BaseDamage} здоров’я й отримує |Обмороження|.",
         "ru": "В начале своего хода {OwnerName} получает {TempFirepowerNegativeValue} |Временного понижения Огневой мощи|, после чего |Иней| снимается.\nПри повторном наложении |Инея| теряет {BaseDamage} здоровья и получает |Обморожение|.",
-        "hu": "{OwnerName} köre elején {TempFirepowerNegativeValue} |Ideiglenesen Csökkentett Tűzerőt| kap, majd a |Dér| megszűnik.\nHa újra |Deret| kap, {BaseDamage} életerőt veszít, és |Fagyást| kap.",
+        "hu": "{OwnerName} köre elején {TempFirepowerNegativeValue} |Ideiglenes Tűzerőcsökkentést| kap, majd a |Dér| megszűnik.\nHa újra |Deret| kap, {BaseDamage} életerőt veszít, és |Fagyást| kap.",
         "pl": "Na początku swojej tury {OwnerName} zyskuje {TempFirepowerNegativeValue} |Tymczasowej Utraty Mocy|, po czym |Szron| znika.\nPo ponownym nałożeniu |Szronu| traci {BaseDamage} PŻ i otrzymuje |Odmrożenie|.",
-        "vi": "Vào đầu lượt của {OwnerName}, nhận {TempFirepowerNegativeValue} |Tạm Giảm Hỏa Lực|, rồi xóa |Sương Giá|.\nKhi bị gây |Sương Giá| lần nữa, mất {BaseDamage} HP và nhận |Tê Cóng|."
+        "vi": "Vào đầu lượt của {OwnerName}, nhận {TempFirepowerNegativeValue} |Tạm Giảm Hỏa Lực|, rồi xóa |Sương Giá|.\nKhi bị yểm |Sương Giá| lần nữa, mất {BaseDamage} HP và nhận |Tê Cóng|."
       }
     },
     {
@@ -5887,9 +5887,9 @@
         "de": "Zu Beginn des eigenen Zuges erhält {OwnerName} |Temporär Feuerkraft Senken| und verliert dann |Frost|.\nWird |Frost| erneut zugefügt, verliert das Ziel Leben und erhält |Erfrierung|.",
         "uk": "На початку свого ходу {OwnerName} отримує |Тимчасової втрати сили|, після чого |Паморозь| знімається.\nПісля повторного накладання |Паморозі| втрачає здоров’я й отримує |Обмороження|.",
         "ru": "В начале своего хода {OwnerName} получает |Временного понижения Огневой мощи|, после чего |Иней| снимается.\nПри повторном наложении |Инея| теряет здоровье и получает |Обморожение|.",
-        "hu": "{OwnerName} köre elején |Ideiglenesen Csökkentett Tűzerőt| kap, majd a |Dér| megszűnik.\nHa újra |Deret| kap, életerőt veszít, és |Fagyást| kap.",
+        "hu": "{OwnerName} köre elején |Ideiglenes Tűzerőcsökkentést| kap, majd a |Dér| megszűnik.\nHa újra |Deret| kap, életerőt veszít, és |Fagyást| kap.",
         "pl": "Na początku swojej tury {OwnerName} zyskuje |Tymczasowej Utraty Mocy|, po czym |Szron| znika.\nPo ponownym nałożeniu |Szronu| traci PŻ i otrzymuje |Odmrożenie|.",
-        "vi": "Vào đầu lượt của {OwnerName}, nhận |Tạm Giảm Hỏa Lực|, rồi xóa |Sương Giá|.\nKhi bị gây |Sương Giá| lần nữa, mất HP và nhận |Tê Cóng|."
+        "vi": "Vào đầu lượt của {OwnerName}, nhận |Tạm Giảm Hỏa Lực|, rồi xóa |Sương Giá|.\nKhi bị yểm |Sương Giá| lần nữa, mất HP và nhận |Tê Cóng|."
       }
     },
     {
@@ -5941,12 +5941,12 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Cada vez que se juega una carta azul, {PlayerName} gana {TempFirepowerValue} de |Poder temporal| y {ShieldValue} de |Barrera|. Al final de cada turno, pierde 1 carga.",
-        "fr": "Chaque fois qu’une carte bleue est jouée, {PlayerName} gagne {TempFirepowerValue} |Puissance Temporaire| et {ShieldValue} |Barrière|. À la fin de chaque tour, perdez 1 charge.",
+        "fr": "Chaque fois qu’une carte bleue est jouée, {PlayerName} gagne {TempFirepowerValue} |Puissance{TempFirepowerValue:plural one=' temporaire' other='s temporaires'}| et {ShieldValue} |Barrière{ShieldValue:plural one='' other='s'}|. À la fin de chaque tour, perdez 1 charge.",
         "de": "Immer wenn eine blaue Karte gespielt wird, erhält {PlayerName} {TempFirepowerValue} |Temporäre Feuerkraft| und {ShieldValue} |Barriere|. Am Ende jedes eigenen Zuges geht 1 Stapel verloren.",
-        "uk": "Щоразу, коли розігрується синя карта, {PlayerName} отримує {TempFirepowerValue} од. |Тимчасова Сила| і {ShieldValue} од. |Бар'єр|. Наприкінці кожного ходу втрачаєш 1 рівень.",
-        "ru": "При розыгрыше синей карты {PlayerName} получает {TempFirepowerValue} ед. |Временная Огневая мощь| и {ShieldValue} ед. |Барьер|. В конце каждого хода теряет 1 уровень.",
-        "hu": "Kék kártya kijátszásakor {PlayerName} számára {TempFirepowerValue} pont |Ideiglenes Tűzerő| és {ShieldValue} pont |Gát| jár. Minden forduló végén elveszít 1 réteget.",
-        "pl": "Za każdym razem, gdy zagrywana jest niebieska karta, {PlayerName} zyskuje {TempFirepowerValue} pkt. |Tymczasowa Moc| i {ShieldValue} pkt. |Bariera|. Pod koniec każdej tury strać 1 poziom.",
+        "uk": "Щоразу, коли розігрується синя карта, {PlayerName} отримує {TempFirepowerValue} |Тимчасової Сили| і {ShieldValue} |Бар'єру|. Наприкінці кожного ходу втрачаєш 1 рівень.",
+        "ru": "При розыгрыше синей карты {PlayerName} получает {TempFirepowerValue} |Временной Огневой мощи| и {ShieldValue} |Барьера|. В конце каждого хода теряет 1 уровень.",
+        "hu": "Kék kártya kijátszásakor {PlayerName} {TempFirepowerValue} |Ideiglenes Tűzerőt| és {ShieldValue} |Gátat| kap. Minden forduló végén elveszít 1 réteget.",
+        "pl": "Za każdym razem, gdy zagrywana jest niebieska karta, {PlayerName} zyskuje {TempFirepowerValue} |Tymczasowej Mocy| i {ShieldValue} |Bariery|. Pod koniec każdej tury strać 1 poziom.",
         "vi": "Mỗi khi chơi một lá xanh lam, {PlayerName} nhận {TempFirepowerValue} |Hỏa Lực Tạm Thời| và {ShieldValue} |Hộ Giáp|. Vào cuối mỗi lượt, mất 1 tầng."
       }
     },
@@ -6028,12 +6028,12 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Al final de su turno, {PlayerName} gana {ShieldValue} de |Barrera| y {LockedOnValue} de |Marcado|.",
-        "fr": "À la fin de son tour, {PlayerName} gagne {ShieldValue} |Barrière| et {LockedOnValue} |Verrouillé|.",
+        "fr": "À la fin de son tour, {PlayerName} gagne {ShieldValue} |Barrière{ShieldValue:plural one='' other='s'}| et {LockedOnValue} |Verrouillé{LockedOnValue:plural one='' other='s'}|.",
         "de": "Am Ende des eigenen Zuges erhält {PlayerName} {ShieldValue} |Barriere| und {LockedOnValue} |Anvisieren|.",
-        "uk": "Наприкінці свого ходу {PlayerName} отримує {ShieldValue} од. |Бар'єр| і {LockedOnValue} од. |Ціль|.",
-        "ru": "В конце своего хода {PlayerName} получает {ShieldValue} ед. |Барьер| и {LockedOnValue} ед. |Захват|.",
-        "hu": "{PlayerName} fordulója végén {ShieldValue} pont |Gát| és {LockedOnValue} pont |Rögzítés| jár.",
-        "pl": "Na końcu swojej tury {PlayerName} zyskuje {ShieldValue} pkt. |Bariera| i {LockedOnValue} pkt. |Namiar|.",
+        "uk": "Наприкінці свого ходу {PlayerName} отримує {ShieldValue} |Бар'єру| і {LockedOnValue} |Цілі|.",
+        "ru": "В конце своего хода {PlayerName} получает {ShieldValue} |Барьера| и {LockedOnValue} |Захвата|.",
+        "hu": "{PlayerName} fordulója végén {ShieldValue} |Gátat| és {LockedOnValue} |Rögzítést| kap.",
+        "pl": "Na końcu swojej tury {PlayerName} zyskuje {ShieldValue} |Bariery| i {LockedOnValue} |Namiaru|.",
         "vi": "Vào cuối lượt của mình, {PlayerName} nhận {ShieldValue} |Hộ Giáp| và {LockedOnValue} |Bị Nhắm Tới|."
       }
     },
@@ -6289,7 +6289,7 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Cada vez que {PlayerName} juegue una carta verde, gana {TempFirepowerValue} de |Poder temporal|.",
-        "fr": "Chaque fois que {PlayerName} joue une carte verte, gagnez {TempFirepowerValue} |Puissance Temporaire|.",
+        "fr": "Chaque fois que {PlayerName} joue une carte verte, gagnez {TempFirepowerValue} |Puissance{TempFirepowerValue:plural one=' temporaire' other='s temporaires'}|.",
         "de": "Immer wenn {PlayerName} eine grüne Karte spielt, erhältst du {TempFirepowerValue} |Temporäre Feuerkraft|.",
         "uk": "Щоразу, коли {PlayerName} розігрує зелену карту, отримуєш {TempFirepowerValue} |Тимчасової сили|.",
         "ru": "Когда {PlayerName} разыгрывает зелёную карту, даёт {TempFirepowerValue} |Временной огневой мощи|.",
@@ -6318,7 +6318,7 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Cada vez que {PlayerName} juegue una carta verde, gana {TempFirepowerValue} de |Poder temporal|.",
-        "fr": "Chaque fois que {PlayerName} joue une carte verte, gagnez {TempFirepowerValue} |Puissance Temporaire|.",
+        "fr": "Chaque fois que {PlayerName} joue une carte verte, gagnez {TempFirepowerValue} |Puissance{TempFirepowerValue:plural one=' temporaire' other='s temporaires'}|.",
         "de": "Immer wenn {PlayerName} eine grüne Karte spielt, erhältst du {TempFirepowerValue} |Temporäre Feuerkraft|.",
         "uk": "Щоразу, коли {PlayerName} розігрує зелену карту, отримуєш {TempFirepowerValue} |Тимчасової сили|.",
         "ru": "Когда {PlayerName} разыгрывает зелёную карту, даёт {TempFirepowerValue} |Временной огневой мощи|.",
@@ -6378,11 +6378,11 @@
         "es": "Al final del turno de {PlayerName}, gana {TempCirnoRCharacterGuardianOfNatureSeValue} de |Protección de la naturaleza|.",
         "fr": "À la fin du tour de {PlayerName}, gagnez {TempCirnoRCharacterGuardianOfNatureSeValue} |Protection de la Nature|.",
         "de": "Am Ende des Zuges von {PlayerName}: Erhalte {TempCirnoRCharacterGuardianOfNatureSeValue} |Schutz der Natur|.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {TempCirnoRCharacterGuardianOfNatureSeValue} рів. |Захист природи|.",
-        "ru": "В конце хода персонажа {PlayerName} даёт {TempCirnoRCharacterGuardianOfNatureSeValue} ур. |Защита природы|.",
-        "hu": "{PlayerName} fordulója végén {TempCirnoRCharacterGuardianOfNatureSeValue} réteg |A Természet Oltalma| jár.",
-        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {TempCirnoRCharacterGuardianOfNatureSeValue} poz. |Ochrona Natury|.",
-        "vi": "Vào cuối lượt của {PlayerName}, nhận {TempCirnoRCharacterGuardianOfNatureSeValue} tầng |Sự Bảo Hộ Của Thiên Nhiên|."
+        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {TempCirnoRCharacterGuardianOfNatureSeValue} |Захисту природи|.",
+        "ru": "В конце хода персонажа {PlayerName} даёт {TempCirnoRCharacterGuardianOfNatureSeValue} |Защиты природы|.",
+        "hu": "{PlayerName} fordulója végén {TempCirnoRCharacterGuardianOfNatureSeValue} |A Természet Oltalmát| ad.",
+        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {TempCirnoRCharacterGuardianOfNatureSeValue} |Ochrony Natury|.",
+        "vi": "Vào cuối lượt của {PlayerName}, nhận {TempCirnoRCharacterGuardianOfNatureSeValue} |Sự Bảo Hộ Của Thiên Nhiên|."
       }
     },
     {
@@ -6407,11 +6407,11 @@
         "es": "Al final del turno de {PlayerName}, gana {TempCirnoRCharacterGuardianOfNatureSeValue} de |Protección de la naturaleza|.",
         "fr": "À la fin du tour de {PlayerName}, gagnez {TempCirnoRCharacterGuardianOfNatureSeValue} |Protection de la Nature|.",
         "de": "Am Ende des Zuges von {PlayerName}: Erhalte {TempCirnoRCharacterGuardianOfNatureSeValue} |Schutz der Natur|.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {TempCirnoRCharacterGuardianOfNatureSeValue} рів. |Захист природи|.",
-        "ru": "В конце хода персонажа {PlayerName} даёт {TempCirnoRCharacterGuardianOfNatureSeValue} ур. |Защита природы|.",
-        "hu": "{PlayerName} fordulója végén {TempCirnoRCharacterGuardianOfNatureSeValue} réteg |A Természet Oltalma| jár.",
-        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {TempCirnoRCharacterGuardianOfNatureSeValue} poz. |Ochrona Natury|.",
-        "vi": "Vào cuối lượt của {PlayerName}, nhận {TempCirnoRCharacterGuardianOfNatureSeValue} tầng |Sự Bảo Hộ Của Thiên Nhiên|."
+        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {TempCirnoRCharacterGuardianOfNatureSeValue} |Захисту природи|.",
+        "ru": "В конце хода персонажа {PlayerName} даёт {TempCirnoRCharacterGuardianOfNatureSeValue} |Защиты природы|.",
+        "hu": "{PlayerName} fordulója végén {TempCirnoRCharacterGuardianOfNatureSeValue} |A Természet Oltalmát| ad.",
+        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {TempCirnoRCharacterGuardianOfNatureSeValue} |Ochrony Natury|.",
+        "vi": "Vào cuối lượt của {PlayerName}, nhận {TempCirnoRCharacterGuardianOfNatureSeValue} |Sự Bảo Hộ Của Thiên Nhiên|."
       }
     },
     {
@@ -6465,11 +6465,11 @@
         "es": "Cada vez que un enemigo te inflija daño, pierde 1 carga y aplícale {Value1} de |Declive de la naturaleza|.",
         "fr": "Chaque fois qu’un ennemi vous inflige des dégâts, perdez 1 charge et appliquez-lui {Value1} |Déclin de la Nature|.",
         "de": "Immer wenn du Schaden von einem Feind erleidest, verlierst du 1 Stapel und wendest {Value1} |Verfall der Natur| bei ihm an.",
-        "uk": "Щоразу, коли ворог завдає тобі шкоди, втрачаєш 1 рівень і накладаєш на нього {Value1} рів. |Занепад природи|.",
-        "ru": "При получении урона от врага теряет 1 уровень и накладывает на него {Value1} ур. |Упадок природы|.",
-        "hu": "Ha egy ellenfél megsebez, elveszít 1 réteget, és {Value1} réteg |A Természet Elmúlása| kerül arra az ellenfélre.",
-        "pl": "Za każdym razem, gdy wróg zada ci obrażenia, strać 1 poziom i nałóż na niego {Value1} poz. |Zanik Natury|.",
-        "vi": "Mỗi khi nhận sát thương từ một kẻ địch, mất 1 tầng và gây {Value1} tầng |Thiên Nhiên Tàn Lụi| cho kẻ đó."
+        "uk": "Щоразу, коли ворог завдає тобі шкоди, втрачаєш 1 рівень і накладаєш на нього {Value1} |Занепаду природи|.",
+        "ru": "При получении урона от врага теряет 1 уровень и накладывает на него {Value1} |Упадка природы|.",
+        "hu": "Ha egy ellenfél megsebez, elveszít 1 réteget, és {Value1} |A Természet Elmúlását| tesz arra az ellenfélre.",
+        "pl": "Za każdym razem, gdy wróg zada ci obrażenia, strać 1 poziom i nałóż na niego {Value1} |Zaniku Natury|.",
+        "vi": "Mỗi khi nhận sát thương từ một kẻ địch, mất 1 tầng và yểm {Value1} |Thiên Nhiên Tàn Lụi| cho kẻ đó."
       }
     },
     {
@@ -6494,11 +6494,11 @@
         "es": "Cada vez que un enemigo te inflija daño, pierde 1 carga y aplícale {Value1} de |Declive de la naturaleza|.",
         "fr": "Chaque fois qu’un ennemi vous inflige des dégâts, perdez 1 charge et appliquez-lui {Value1} |Déclin de la Nature|.",
         "de": "Immer wenn du Schaden von einem Feind erleidest, verlierst du 1 Stapel und wendest {Value1} |Verfall der Natur| bei ihm an.",
-        "uk": "Щоразу, коли ворог завдає тобі шкоди, втрачаєш 1 рівень і накладаєш на нього {Value1} рів. |Занепад природи|.",
-        "ru": "При получении урона от врага теряет 1 уровень и накладывает на него {Value1} ур. |Упадок природы|.",
-        "hu": "Ha egy ellenfél megsebez, elveszít 1 réteget, és {Value1} réteg |A Természet Elmúlása| kerül arra az ellenfélre.",
-        "pl": "Za każdym razem, gdy wróg zada ci obrażenia, strać 1 poziom i nałóż na niego {Value1} poz. |Zanik Natury|.",
-        "vi": "Mỗi khi nhận sát thương từ một kẻ địch, mất 1 tầng và gây {Value1} tầng |Thiên Nhiên Tàn Lụi| cho kẻ đó."
+        "uk": "Щоразу, коли ворог завдає тобі шкоди, втрачаєш 1 рівень і накладаєш на нього {Value1} |Занепаду природи|.",
+        "ru": "При получении урона от врага теряет 1 уровень и накладывает на него {Value1} |Упадка природы|.",
+        "hu": "Ha egy ellenfél megsebez, elveszít 1 réteget, és {Value1} |A Természet Elmúlását| tesz arra az ellenfélre.",
+        "pl": "Za każdym razem, gdy wróg zada ci obrażenia, strać 1 poziom i nałóż na niego {Value1} |Zaniku Natury|.",
+        "vi": "Mỗi khi nhận sát thương từ một kẻ địch, mất 1 tầng và yểm {Value1} |Thiên Nhiên Tàn Lụi| cho kẻ đó."
       }
     },
     {
@@ -6726,11 +6726,11 @@
         "es": "Al final del turno de {PlayerName}, pierde 1 carga y luego aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.",
         "fr": "À la fin du tour de {PlayerName}, perdez 1 charge, puis appliquez {Value1} |Déclin de la Nature| à tous les ennemis.",
         "de": "Am Ende des Zuges von {PlayerName}: Verliere 1 Stapel, danach wende {Value1} |Verfall der Natur| bei allen Feinden an.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, втрачаєш 1 рівень, а потім накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.",
-        "ru": "В конце хода персонажа {PlayerName} теряет 1 уровень, затем накладывает {Value1} ур. |Упадок природы| на всех врагов.",
-        "hu": "{PlayerName} fordulója végén elveszít 1 réteget, majd {Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.",
-        "pl": "Pod koniec tury postaci {PlayerName} strać 1 poziom, następnie nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.",
-        "vi": "Vào cuối lượt của {PlayerName}, mất 1 tầng, rồi gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
+        "uk": "Наприкінці ходу персонажа {PlayerName}, втрачаєш 1 рівень, а потім накладаєш {Value1} |Занепаду природи| на всіх ворогів.",
+        "ru": "В конце хода персонажа {PlayerName} теряет 1 уровень, затем накладывает {Value1} |Упадка природы| на всех врагов.",
+        "hu": "{PlayerName} fordulója végén elveszít 1 réteget, majd {Value1} |A Természet Elmúlását| tesz minden ellenfélre.",
+        "pl": "Pod koniec tury postaci {PlayerName} strać 1 poziom, następnie nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.",
+        "vi": "Vào cuối lượt của {PlayerName}, mất 1 tầng, rồi yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
       }
     },
     {
@@ -6755,11 +6755,11 @@
         "es": "Al final del turno de {PlayerName}, pierde 1 carga y luego aplica {Value1} de |Declive de la naturaleza| a todos los enemigos.",
         "fr": "À la fin du tour de {PlayerName}, perdez 1 charge, puis appliquez {Value1} |Déclin de la Nature| à tous les ennemis.",
         "de": "Am Ende des Zuges von {PlayerName}: Verliere 1 Stapel, danach wende {Value1} |Verfall der Natur| bei allen Feinden an.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, втрачаєш 1 рівень, а потім накладаєш {Value1} рів. |Занепад природи| на всіх ворогів.",
-        "ru": "В конце хода персонажа {PlayerName} теряет 1 уровень, затем накладывает {Value1} ур. |Упадок природы| на всех врагов.",
-        "hu": "{PlayerName} fordulója végén elveszít 1 réteget, majd {Value1} réteg |A Természet Elmúlása| kerül minden ellenfélre.",
-        "pl": "Pod koniec tury postaci {PlayerName} strać 1 poziom, następnie nałóż {Value1} poz. |Zanik Natury| na wszystkich wrogów.",
-        "vi": "Vào cuối lượt của {PlayerName}, mất 1 tầng, rồi gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
+        "uk": "Наприкінці ходу персонажа {PlayerName}, втрачаєш 1 рівень, а потім накладаєш {Value1} |Занепаду природи| на всіх ворогів.",
+        "ru": "В конце хода персонажа {PlayerName} теряет 1 уровень, затем накладывает {Value1} |Упадка природы| на всех врагов.",
+        "hu": "{PlayerName} fordulója végén elveszít 1 réteget, majd {Value1} |A Természet Elmúlását| tesz minden ellenfélre.",
+        "pl": "Pod koniec tury postaci {PlayerName} strać 1 poziom, następnie nałóż {Value1} |Zaniku Natury| na wszystkich wrogów.",
+        "vi": "Vào cuối lượt của {PlayerName}, mất 1 tầng, rồi yểm {Value1} |Thiên Nhiên Tàn Lụi| lên tất cả kẻ địch."
       }
     },
     {
@@ -6813,11 +6813,11 @@
         "es": "Cada vez que {PlayerName} juega una carta verde, aplica {Value1} de |Declive de la naturaleza| a un enemigo aleatorio.",
         "fr": "Chaque fois que {PlayerName} joue une carte verte, appliquez {Value1} |Déclin de la Nature| à un ennemi aléatoire.",
         "de": "Immer wenn {PlayerName} eine grüne Karte spielt: Wende {Value1} |Verfall der Natur| bei einem zufälligen Feind an.",
-        "uk": "Щоразу, коли {PlayerName} розігрує зелену карту, накладаєш {Value1} рів. |Занепад природи| на випадкового ворога.",
-        "ru": "Всякий раз, когда {PlayerName} разыгрывает зелёную карту, накладывает {Value1} ур. |Упадок природы| на случайного врага.",
-        "hu": "Valahányszor {PlayerName} kijátszik egy zöld kártyát, {Value1} réteg |A Természet Elmúlása| kerül egy véletlenszerű ellenfélre.",
-        "pl": "Za każdym razem, gdy {PlayerName} zagrywa zieloną kartę, nałóż {Value1} poz. |Zanik Natury| na losowego wroga.",
-        "vi": "Mỗi khi {PlayerName} chơi một lá xanh lục, gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên một kẻ địch ngẫu nhiên."
+        "uk": "Щоразу, коли {PlayerName} розігрує зелену карту, накладаєш {Value1} |Занепаду природи| на випадкового ворога.",
+        "ru": "Всякий раз, когда {PlayerName} разыгрывает зелёную карту, накладывает {Value1} |Упадка природы| на случайного врага.",
+        "hu": "Valahányszor {PlayerName} kijátszik egy zöld kártyát, {Value1} |A Természet Elmúlását| tesz egy véletlenszerű ellenfélre.",
+        "pl": "Za każdym razem, gdy {PlayerName} zagrywa zieloną kartę, nałóż {Value1} |Zaniku Natury| na losowego wroga.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá xanh lục, yểm {Value1} |Thiên Nhiên Tàn Lụi| lên một kẻ địch ngẫu nhiên."
       }
     },
     {
@@ -6842,11 +6842,11 @@
         "es": "Cada vez que {PlayerName} juega una carta verde, aplica {Value1} de |Declive de la naturaleza| a un enemigo aleatorio.",
         "fr": "Chaque fois que {PlayerName} joue une carte verte, appliquez {Value1} |Déclin de la Nature| à un ennemi aléatoire.",
         "de": "Immer wenn {PlayerName} eine grüne Karte spielt: Wende {Value1} |Verfall der Natur| bei einem zufälligen Feind an.",
-        "uk": "Щоразу, коли {PlayerName} розігрує зелену карту, накладаєш {Value1} рів. |Занепад природи| на випадкового ворога.",
-        "ru": "Всякий раз, когда {PlayerName} разыгрывает зелёную карту, накладывает {Value1} ур. |Упадок природы| на случайного врага.",
-        "hu": "Valahányszor {PlayerName} kijátszik egy zöld kártyát, {Value1} réteg |A Természet Elmúlása| kerül egy véletlenszerű ellenfélre.",
-        "pl": "Za każdym razem, gdy {PlayerName} zagrywa zieloną kartę, nałóż {Value1} poz. |Zanik Natury| na losowego wroga.",
-        "vi": "Mỗi khi {PlayerName} chơi một lá xanh lục, gây {Value1} tầng |Thiên Nhiên Tàn Lụi| lên một kẻ địch ngẫu nhiên."
+        "uk": "Щоразу, коли {PlayerName} розігрує зелену карту, накладаєш {Value1} |Занепаду природи| на випадкового ворога.",
+        "ru": "Всякий раз, когда {PlayerName} разыгрывает зелёную карту, накладывает {Value1} |Упадка природы| на случайного врага.",
+        "hu": "Valahányszor {PlayerName} kijátszik egy zöld kártyát, {Value1} |A Természet Elmúlását| tesz egy véletlenszerű ellenfélre.",
+        "pl": "Za każdym razem, gdy {PlayerName} zagrywa zieloną kartę, nałóż {Value1} |Zaniku Natury| na losowego wroga.",
+        "vi": "Mỗi khi {PlayerName} chơi một lá xanh lục, yểm {Value1} |Thiên Nhiên Tàn Lụi| lên một kẻ địch ngẫu nhiên."
       }
     },
     {
@@ -7072,12 +7072,12 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Al final del turno de {PlayerName}, gana {GrazeLevel} de |Evasión| y luego pierde 1 carga.",
-        "fr": "À la fin du tour de {PlayerName}, gagnez {GrazeLevel} |Esquive|, puis perdez 1 charge.",
+        "fr": "À la fin du tour de {PlayerName}, gagnez {GrazeLevel} |Esquive{GrazeLevel:plural one='' other='s'}|, puis perdez 1 charge.",
         "de": "Am Ende des Zuges von {PlayerName}: Erhalte {GrazeLevel} |Ausweichen|, danach verliere 1 Stapel.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {GrazeLevel} од. |Маневр|, а потім втрачаєш 1 рівень.",
-        "ru": "В конце хода персонажа {PlayerName} даёт {GrazeLevel} ед. |Уворот|, затем теряет 1 уровень.",
-        "hu": "{PlayerName} fordulója végén {GrazeLevel} pont |Kitérés| jár, majd elveszít 1 réteget.",
-        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {GrazeLevel} pkt. |Unik|, następnie strać 1 poziom.",
+        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {GrazeLevel} |Маневру|, а потім втрачаєш 1 рівень.",
+        "ru": "В конце хода персонажа {PlayerName} даёт {GrazeLevel} |Уворота|, затем теряет 1 уровень.",
+        "hu": "{PlayerName} fordulója végén {GrazeLevel} |Kitérést| ad, majd elveszít 1 réteget.",
+        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {GrazeLevel} |Uniku|, następnie strać 1 poziom.",
         "vi": "Vào cuối lượt của {PlayerName}, nhận {GrazeLevel} |Né Tránh|, rồi mất 1 tầng."
       }
     },
@@ -7101,12 +7101,12 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Al final del turno de {PlayerName}, gana {GrazeLevel} de |Evasión| y luego pierde 1 carga.",
-        "fr": "À la fin du tour de {PlayerName}, gagnez {GrazeLevel} |Esquive|, puis perdez 1 charge.",
+        "fr": "À la fin du tour de {PlayerName}, gagnez {GrazeLevel} |Esquive{GrazeLevel:plural one='' other='s'}|, puis perdez 1 charge.",
         "de": "Am Ende des Zuges von {PlayerName}: Erhalte {GrazeLevel} |Ausweichen|, danach verliere 1 Stapel.",
-        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {GrazeLevel} од. |Маневр|, а потім втрачаєш 1 рівень.",
-        "ru": "В конце хода персонажа {PlayerName} даёт {GrazeLevel} ед. |Уворот|, затем теряет 1 уровень.",
-        "hu": "{PlayerName} fordulója végén {GrazeLevel} pont |Kitérés| jár, majd elveszít 1 réteget.",
-        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {GrazeLevel} pkt. |Unik|, następnie strać 1 poziom.",
+        "uk": "Наприкінці ходу персонажа {PlayerName}, отримуєш {GrazeLevel} |Маневру|, а потім втрачаєш 1 рівень.",
+        "ru": "В конце хода персонажа {PlayerName} даёт {GrazeLevel} |Уворота|, затем теряет 1 уровень.",
+        "hu": "{PlayerName} fordulója végén {GrazeLevel} |Kitérést| ad, majd elveszít 1 réteget.",
+        "pl": "Pod koniec tury postaci {PlayerName} zyskaj {GrazeLevel} |Uniku|, następnie strać 1 poziom.",
         "vi": "Vào cuối lượt của {PlayerName}, nhận {GrazeLevel} |Né Tránh|, rồi mất 1 tầng."
       }
     },
@@ -7511,9 +7511,9 @@
         "de": "Zu Beginn des eigenen Zuges verliert {OwnerName} {StackDamage} Leben.\nNach jeweils {damageCount} Auslösungen von |Erfrierung| zu Zugbeginn erhält {OwnerName} 1 Stapel |Eingefroren| und setzt den Zähler zurück.",
         "uk": "На початку свого ходу {OwnerName} втрачає {StackDamage} здоров’я.\nПісля кожних {damageCount} спрацювань |Обмороження| на початку ходу {OwnerName} отримує 1 рівень |Замороження|, а лічильник скидається.",
         "ru": "В начале своего хода {OwnerName} теряет {StackDamage} здоровья.\nПосле каждых {damageCount} срабатываний |Обморожения| в начале хода {OwnerName} получает 1 уровень |Заморозки|, а счётчик сбрасывается.",
-        "hu": "{OwnerName} köre elején {StackDamage} életerőt veszít.\nA kör elején elszenvedett minden {damageCount}. |Fagyás| után {OwnerName} 1 réteg |Megfagyott| állapotot kap, a számláló pedig lenullázódik.",
+        "hu": "{OwnerName} köre elején {StackDamage} életerőt veszít.\nA kör elején elszenvedett minden {damageCount}. |Fagyás| után {OwnerName} 1 |Megfagyott| állapotot kap, a számláló pedig lenullázódik.",
         "pl": "Na początku swojej tury {OwnerName} traci {StackDamage} PŻ.\nPo każdych {damageCount} aktywacjach |Odmrożenia| na początku tury {OwnerName} zyskuje 1 poziom |Zamrożenia|, a licznik się zeruje.",
-        "vi": "Vào đầu lượt của {OwnerName}, mất {StackDamage} HP.\nSau mỗi {damageCount} lần |Tê Cóng| kích hoạt vào đầu lượt, {OwnerName} nhận 1 tầng |Đóng Băng| và đặt lại bộ đếm."
+        "vi": "Vào đầu lượt của {OwnerName}, mất {StackDamage} HP.\nSau mỗi {damageCount} lần |Tê Cóng| kích hoạt vào đầu lượt, {OwnerName} nhận 1 |Đóng Băng| và đặt lại bộ đếm."
       }
     },
     {
@@ -7774,7 +7774,7 @@
         "ru": "Каждое наложение |Инея| также вызывает срабатывание |Обморожения|.",
         "hu": "A |Dér| alkalmazásakor a |Fagyás| is aktiválódik.",
         "pl": "Każde nałożenie |Szronu| aktywuje też |Odmrożenie|.",
-        "vi": "Mỗi khi gây |Sương Giá|, cũng kích hoạt |Tê Cóng|."
+        "vi": "Mỗi khi yểm |Sương Giá|, cũng kích hoạt |Tê Cóng|."
       }
     },
     {
@@ -7803,7 +7803,7 @@
         "ru": "Каждое наложение |Инея| также вызывает срабатывание |Обморожения|.",
         "hu": "A |Dér| alkalmazásakor a |Fagyás| is aktiválódik.",
         "pl": "Każde nałożenie |Szronu| aktywuje też |Odmrożenie|.",
-        "vi": "Mỗi khi gây |Sương Giá|, cũng kích hoạt |Tê Cóng|."
+        "vi": "Mỗi khi yểm |Sương Giá|, cũng kích hoạt |Tê Cóng|."
       }
     },
     {
@@ -7855,12 +7855,12 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Al comienzo de tu turno, pierde {loseHpValue} de vida y luego gana {firepowerValue} de |Poder|.",
-        "fr": "Au début de votre tour, perdez {loseHpValue} PV, puis gagnez {firepowerValue} |Puissance|.",
+        "fr": "Au début de votre tour, perdez {loseHpValue} PV, puis gagnez {firepowerValue} |Puissance{firepowerValue:plural one='' other='s'}|.",
         "de": "Zu Beginn deines Zuges: Verliere {loseHpValue} Leben, danach erhalte {firepowerValue} |Feuerkraft|.",
-        "uk": "На початку свого ходу, втрачаєш {loseHpValue} здоров’я, а потім отримуєш {firepowerValue} од. |Сила|.",
-        "ru": "В начале своего хода теряет {loseHpValue} здоровья, затем даёт {firepowerValue} ед. |Огневая мощь|.",
-        "hu": "Saját fordulód elején {loseHpValue} életerőt veszít, majd {firepowerValue} pont |Tűzerő| jár.",
-        "pl": "Na początku swojej tury strać {loseHpValue} PŻ, następnie zyskaj {firepowerValue} pkt. |Moc|.",
+        "uk": "На початку свого ходу, втрачаєш {loseHpValue} здоров’я, а потім отримуєш {firepowerValue} |Сили|.",
+        "ru": "В начале своего хода теряет {loseHpValue} здоровья, затем даёт {firepowerValue} |Огневой мощи|.",
+        "hu": "Saját fordulód elején {loseHpValue} életerőt veszít, majd {firepowerValue} |Tűzerőt| ad.",
+        "pl": "Na początku swojej tury strać {loseHpValue} PŻ, następnie zyskaj {firepowerValue} |Mocy|.",
         "vi": "Vào đầu lượt của bạn, mất {loseHpValue} HP, rồi nhận {firepowerValue} |Hỏa Lực|."
       }
     },
@@ -7884,12 +7884,12 @@
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
         "es": "Al comienzo de tu turno, pierde {loseHpValue} de vida y luego gana {firepowerValue} de |Poder|.",
-        "fr": "Au début de votre tour, perdez {loseHpValue} PV, puis gagnez {firepowerValue} |Puissance|.",
+        "fr": "Au début de votre tour, perdez {loseHpValue} PV, puis gagnez {firepowerValue} |Puissance{firepowerValue:plural one='' other='s'}|.",
         "de": "Zu Beginn deines Zuges: Verliere {loseHpValue} Leben, danach erhalte {firepowerValue} |Feuerkraft|.",
-        "uk": "На початку свого ходу, втрачаєш {loseHpValue} здоров’я, а потім отримуєш {firepowerValue} од. |Сила|.",
-        "ru": "В начале своего хода теряет {loseHpValue} здоровья, затем даёт {firepowerValue} ед. |Огневая мощь|.",
-        "hu": "Saját fordulód elején {loseHpValue} életerőt veszít, majd {firepowerValue} pont |Tűzerő| jár.",
-        "pl": "Na początku swojej tury strać {loseHpValue} PŻ, następnie zyskaj {firepowerValue} pkt. |Moc|.",
+        "uk": "На початку свого ходу, втрачаєш {loseHpValue} здоров’я, а потім отримуєш {firepowerValue} |Сили|.",
+        "ru": "В начале своего хода теряет {loseHpValue} здоровья, затем даёт {firepowerValue} |Огневой мощи|.",
+        "hu": "Saját fordulód elején {loseHpValue} életerőt veszít, majd {firepowerValue} |Tűzerőt| ad.",
+        "pl": "Na początku swojej tury strać {loseHpValue} PŻ, następnie zyskaj {firepowerValue} |Mocy|.",
         "vi": "Vào đầu lượt của bạn, mất {loseHpValue} HP, rồi nhận {firepowerValue} |Hỏa Lực|."
       }
     },
@@ -8035,7 +8035,7 @@
         "ru": "Когда {PlayerName} теряет здоровье из-за врага, накладывает на этого врага |Иней| и активирует у него |Обморожение|.",
         "hu": "Valahányszor {PlayerName} életerőt veszít egy ellenfél miatt, |Dér| kerül arra az ellenfélre, és aktiválódik nála a(z) |Fagyás|.",
         "pl": "Za każdym razem, gdy {PlayerName} traci PŻ z powodu wroga, nałóż |Szron| na tego wroga i wywołaj u niego |Odmrożenie|.",
-        "vi": "Mỗi khi {PlayerName} mất HP do một kẻ địch gây ra, gây |Sương Giá| cho kẻ địch đó và kích hoạt |Tê Cóng| trên nó."
+        "vi": "Mỗi khi {PlayerName} mất HP do một kẻ địch gây ra, yểm |Sương Giá| cho kẻ địch đó và kích hoạt |Tê Cóng| trên nó."
       }
     },
     {
@@ -8064,7 +8064,7 @@
         "ru": "Когда {PlayerName} теряет здоровье из-за врага, накладывает на этого врага |Иней| и активирует у него |Обморожение|.",
         "hu": "Valahányszor {PlayerName} életerőt veszít egy ellenfél miatt, |Dér| kerül arra az ellenfélre, és aktiválódik nála a(z) |Fagyás|.",
         "pl": "Za każdym razem, gdy {PlayerName} traci PŻ z powodu wroga, nałóż |Szron| na tego wroga i wywołaj u niego |Odmrożenie|.",
-        "vi": "Mỗi khi {PlayerName} mất HP do một kẻ địch gây ra, gây |Sương Giá| cho kẻ địch đó và kích hoạt |Tê Cóng| trên nó."
+        "vi": "Mỗi khi {PlayerName} mất HP do một kẻ địch gây ra, yểm |Sương Giá| cho kẻ địch đó và kích hoạt |Tê Cóng| trên nó."
       }
     },
     {
@@ -8499,7 +8499,7 @@
         "ru": "Накладывает |Иней| на всех врагов.\nХод персонажа {PlayerName} завершается и начинается новый ход. |Ограничение времени| {Value1}.",
         "hu": "Minden ellenfélre |Deret| tesz.\nVéget vet {PlayerName} körének, majd új kört kezd. |Időkorlát| {Value1}.",
         "pl": "Nałóż |Szron| na wszystkich wrogów.\nZakończ turę postaci {PlayerName} i rozpocznij nową. |Limit Czasowy| {Value1}.",
-        "vi": "Gây |Sương Giá| cho tất cả kẻ địch.\nKết thúc lượt của {PlayerName} và bắt đầu lượt mới. |Giới Hạn Thời Gian| {Value1}."
+        "vi": "Yểm |Sương Giá| cho tất cả kẻ địch.\nKết thúc lượt của {PlayerName} và bắt đầu lượt mới. |Giới Hạn Thời Gian| {Value1}."
       }
     },
     {

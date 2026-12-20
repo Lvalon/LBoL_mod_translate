@@ -211,52 +211,6 @@
     },
     {
       "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearRemiliaSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "After you play |n:7| cards each turn, your turn is forcibly ended.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {},
-      "replace": {
-        "zh-Hans": "每回合打出 |n:7| 张牌后，你的回合会被强制结束。"
-      },
-      "authorText": {
-        "zh-Hans": "每回合打出 |n:7| 张牌后，|蕾米莉亚|结束你的回合。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearMarisaSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the end of your turn, shuffle a |Refracted Sunlight| into your discard pile. It loses |Ethereal|.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {},
-      "replace": {
-        "zh-Hans": "你的回合结束时，将一张|折射日光|洗入弃牌堆，它会失去|虚无|。"
-      },
-      "authorText": {
-        "zh-Hans": "你的回合结束时，将一张|折射日光|洗入弃牌堆，|折射日光|失去|虚无|。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "Card",
       "assembly": "SampleCharacterMod_windows",
       "resources": [
@@ -299,29 +253,6 @@
       },
       "authorText": {
         "zh-Hans": "提供基础法力 {Mana}。|古明地恋？|的专属卡牌会加入牌池。\n战斗开始时，获得 {Value1} 层|无意识|。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearSakuyaSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Every |n:10| cards you play, you take {Level} damage (unaffected by damage modifiers).",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {},
-      "replace": {
-        "zh-Hans": "每打出 |n:10| 张牌，你受到 {Level} 点伤害（不受伤害修正影响）。"
-      },
-      "authorText": {
-        "zh-Hans": "每打出 |n:10| 张牌，|十六夜咲夜|对你造成 {Level} 点伤害。"
       }
     },
     {

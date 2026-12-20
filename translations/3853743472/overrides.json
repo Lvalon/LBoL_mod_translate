@@ -301,6 +301,1601 @@
         "pl": "Gdy włączone, tylko prawdziwe zakończenie liczy się jako zwycięstwo. Zwykłe zakończenie, także porażka z Seiją, przerywa serię perfekcyjnych rozwiązań.",
         "vi": "Khi bật, chỉ Kết thúc thật mới được tính là thắng. Kết thúc thường, kể cả thua trước Seija, sẽ chấm dứt chuỗi giải quyết triệt để."
       }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "TryGetRoster",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "TryGetRoster",
+        "58"
+      ],
+      "sourceLocale": "en",
+      "source": "The character roster contains the duplicate ID '{0}'.",
+      "values": {
+        "zh-Hans": "角色名单中有重复的 ID「{0}」。",
+        "zh-Hant": "角色名單中有重複的 ID「{0}」。",
+        "ja": "キャラクター順にID「{0}」が重複しています。",
+        "ko": "캐릭터 목록에 중복된 ID '{0}'이(가) 있습니다.",
+        "es": "La lista de personajes contiene el ID duplicado '{0}'.",
+        "fr": "La liste de personnages contient l'identifiant en double '{0}'.",
+        "de": "Die Charakterliste enthält die doppelte ID '{0}'.",
+        "uk": "Список персонажів містить повторюваний ID '{0}'.",
+        "ru": "Список персонажей содержит повторяющийся ID '{0}'.",
+        "hu": "A karakterlista kétszer tartalmazza ezt az azonosítót: '{0}'.",
+        "pl": "Lista postaci zawiera zduplikowany identyfikator '{0}'.",
+        "vi": "Danh sách nhân vật có ID bị trùng '{0}'."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "TryGetRoster",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "TryGetRoster",
+        "114"
+      ],
+      "sourceLocale": "en",
+      "source": "The custom character roster is empty. Add character IDs in the mod configuration.",
+      "values": {
+        "zh-Hans": "自定义角色名单为空。请在模组配置中添加角色 ID。",
+        "zh-Hant": "自訂角色名單為空。請在模組設定中加入角色 ID。",
+        "ja": "カスタムキャラクター順が空です。MOD設定でキャラクターIDを追加してください。",
+        "ko": "사용자 지정 캐릭터 목록이 비어 있습니다. 모드 설정에서 캐릭터 ID를 추가하세요.",
+        "es": "La lista de personajes personalizada está vacía. Añade ID de personaje en la configuración del mod.",
+        "fr": "La liste de personnages personnalisée est vide. Ajoutez des identifiants de personnage dans la configuration du mod.",
+        "de": "Die eigene Charakterliste ist leer. Füge in der Mod-Konfiguration Charakter-IDs hinzu.",
+        "uk": "Власний список персонажів порожній. Додайте ID персонажів у налаштуваннях мода.",
+        "ru": "Свой список персонажей пуст. Добавьте ID персонажей в настройках мода.",
+        "hu": "Az egyéni karakterlista üres. Adj meg karakterazonosítókat a mod beállításaiban.",
+        "pl": "Własna lista postaci jest pusta. Dodaj identyfikatory postaci w konfiguracji moda.",
+        "vi": "Danh sách nhân vật tùy chỉnh đang trống. Hãy thêm ID nhân vật trong cấu hình mod."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetLoadoutName",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetLoadoutName",
+        "21"
+      ],
+      "sourceLocale": "en",
+      "source": "Type A",
+      "values": {
+        "zh-Hans": "A 机",
+        "zh-Hant": "A 機",
+        "ja": "A機",
+        "ko": "A기",
+        "es": "Tipo A",
+        "fr": "Type A",
+        "de": "Typ A",
+        "uk": "Тип A",
+        "ru": "Тип A",
+        "hu": "A típus",
+        "pl": "Typ A",
+        "vi": "Loại A"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetLoadoutName",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetLoadoutName",
+        "29"
+      ],
+      "sourceLocale": "en",
+      "source": "Type B",
+      "values": {
+        "zh-Hans": "B 机",
+        "zh-Hant": "B 機",
+        "ja": "B機",
+        "ko": "B기",
+        "es": "Tipo B",
+        "fr": "Type B",
+        "de": "Typ B",
+        "uk": "Тип B",
+        "ru": "Тип B",
+        "hu": "B típus",
+        "pl": "Typ B",
+        "vi": "Loại B"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetLoadoutName",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetLoadoutName",
+        "37"
+      ],
+      "sourceLocale": "en",
+      "source": "unknown loadout",
+      "values": {
+        "zh-Hans": "未知机体",
+        "zh-Hant": "未知機體",
+        "ja": "不明な機体",
+        "ko": "알 수 없는 기체",
+        "es": "tipo desconocido",
+        "fr": "type inconnu",
+        "de": "unbekannter Typ",
+        "uk": "невідомий тип",
+        "ru": "неизвестный тип",
+        "hu": "ismeretlen típus",
+        "pl": "nieznany typ",
+        "vi": "loại không xác định"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "157"
+      ],
+      "sourceLocale": "en",
+      "source": "None",
+      "values": {
+        "zh-Hans": "无",
+        "zh-Hant": "無",
+        "ja": "なし",
+        "ko": "없음",
+        "es": "Ninguna",
+        "fr": "Aucune",
+        "de": "Keine",
+        "uk": "Немає",
+        "ru": "Нет",
+        "hu": "Nincs",
+        "pl": "Brak",
+        "vi": "Không có"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "180"
+      ],
+      "sourceLocale": "en",
+      "source": "None",
+      "values": {
+        "zh-Hans": "无",
+        "zh-Hant": "無",
+        "ja": "なし",
+        "ko": "없음",
+        "es": "Ninguna",
+        "fr": "Aucune",
+        "de": "Keine",
+        "uk": "Немає",
+        "ru": "Нет",
+        "hu": "Nincs",
+        "pl": "Brak",
+        "vi": "Không có"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "195"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: ",
+      "values": {
+        "zh-Hans": "命运：",
+        "zh-Hant": "命運：",
+        "ja": "運命：",
+        "ko": "운명: ",
+        "es": "Destino: ",
+        "fr": "Destin : ",
+        "de": "Schicksal: ",
+        "uk": "Доля: ",
+        "ru": "Судьба: ",
+        "hu": "Sors: ",
+        "pl": "Przeznaczenie: ",
+        "vi": "Vận Mệnh: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "215"
+      ],
+      "sourceLocale": "en",
+      "source": "Difficulty: {0}\n",
+      "values": {
+        "zh-Hans": "难度：{0}\n",
+        "zh-Hant": "難度：{0}\n",
+        "ja": "難易度：{0}\n",
+        "ko": "난이도: {0}\n",
+        "es": "Dificultad: {0}\n",
+        "fr": "Difficulté : {0}\n",
+        "de": "Schwierigkeitsstufe: {0}\n",
+        "uk": "Рівень складності: {0}\n",
+        "ru": "Сложность: {0}\n",
+        "hu": "Nehézség: {0}\n",
+        "pl": "Poziom trudności: {0}\n",
+        "vi": "Độ Khó: {0}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "234"
+      ],
+      "sourceLocale": "en",
+      "source": "Game mode: {0}\n\n",
+      "values": {
+        "zh-Hans": "游戏模式：{0}\n\n",
+        "zh-Hant": "遊戲模式：{0}\n\n",
+        "ja": "ゲームモード：{0}\n\n",
+        "ko": "게임 모드: {0}\n\n",
+        "es": "Modo de juego: {0}\n\n",
+        "fr": "Mode de jeu : {0}\n\n",
+        "de": "Spielmodus: {0}\n\n",
+        "uk": "Режим гри: {0}\n\n",
+        "ru": "Режим игры: {0}\n\n",
+        "hu": "Játékmód: {0}\n\n",
+        "pl": "Tryb gry: {0}\n\n",
+        "vi": "Chế độ chơi: {0}\n\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "253"
+      ],
+      "sourceLocale": "en",
+      "source": "Requests:\n\t",
+      "values": {
+        "zh-Hans": "难题：\n\t",
+        "zh-Hant": "難題：\n\t",
+        "ja": "難題：\n\t",
+        "ko": "난제:\n\t",
+        "es": "Peticiones:\n\t",
+        "fr": "Exigences :\n\t",
+        "de": "Anfragen:\n\t",
+        "uk": "Квестії:\n\t",
+        "ru": "Задания:\n\t",
+        "hu": "Kérések:\n\t",
+        "pl": "Prośby:\n\t",
+        "vi": "Nan Đề:\n\t"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatRulesetSummary",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatRulesetSummary",
+        "265"
+      ],
+      "sourceLocale": "en",
+      "source": "\n\nJade boxes:\n\t",
+      "values": {
+        "zh-Hans": "\n\n玉匣：\n\t",
+        "zh-Hant": "\n\n玉匣：\n\t",
+        "ja": "\n\n玉匣：\n\t",
+        "ko": "\n\n보물상자:\n\t",
+        "es": "\n\nCajas de jade:\n\t",
+        "fr": "\n\nBoîtes de Jade :\n\t",
+        "de": "\n\nJadeboxen:\n\t",
+        "uk": "\n\nНефритові Скриньки:\n\t",
+        "ru": "\n\nНефритовые шкатулки:\n\t",
+        "hu": "\n\nJádedobozok:\n\t",
+        "pl": "\n\nCudowne Szkatułki:\n\t",
+        "vi": "\n\nTráp Ngọc:\n\t"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "40"
+      ],
+      "sourceLocale": "en",
+      "source": "Not configured",
+      "values": {
+        "zh-Hans": "未配置",
+        "zh-Hant": "未設定",
+        "ja": "未設定",
+        "ko": "설정되지 않음",
+        "es": "Sin configurar",
+        "fr": "Non configuré",
+        "de": "Nicht konfiguriert",
+        "uk": "Не налаштовано",
+        "ru": "Не настроено",
+        "hu": "Nincs beállítva",
+        "pl": "Nie skonfigurowano",
+        "vi": "Chưa cấu hình"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "175"
+      ],
+      "sourceLocale": "en",
+      "source": "<b>Rotating Win Streak</b>\n",
+      "values": {
+        "zh-Hans": "<b>轮换连胜</b>\n",
+        "zh-Hant": "<b>輪換連勝</b>\n",
+        "ja": "<b>ローテーション連勝</b>\n",
+        "ko": "<b>순환 연승</b>\n",
+        "es": "<b>Racha de victorias rotativa</b>\n",
+        "fr": "<b>Série de victoires tournante</b>\n",
+        "de": "<b>Rotierende Siegesserie</b>\n",
+        "uk": "<b>Ротаційна серія перемог</b>\n",
+        "ru": "<b>Ротационная серия побед</b>\n",
+        "hu": "<b>Forgó győzelmi sorozat</b>\n",
+        "pl": "<b>Rotacyjna seria zwycięstw</b>\n",
+        "vi": "<b>Chuỗi Thắng Luân Phiên</b>\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "183"
+      ],
+      "sourceLocale": "en",
+      "source": "No-restart streak: {0}\n",
+      "values": {
+        "zh-Hans": "不回到过去连胜：{0}\n",
+        "zh-Hant": "不回到過去連勝：{0}\n",
+        "ja": "時戻しなし連勝：{0}\n",
+        "ko": "리셋 없는 연승: {0}\n",
+        "es": "Racha sin reinicios: {0}\n",
+        "fr": "Série sans retour dans le temps : {0}\n",
+        "de": "Serie ohne Neustart: {0}\n",
+        "uk": "Серія без перезапусків: {0}\n",
+        "ru": "Серия без рестартов: {0}\n",
+        "hu": "Sorozat újrakezdés nélkül: {0}\n",
+        "pl": "Seria bez powtórzeń: {0}\n",
+        "vi": "Chuỗi không bắt đầu lại: {0}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "211"
+      ],
+      "sourceLocale": "en",
+      "source": "Restart-tolerant streak: {0}\n",
+      "values": {
+        "zh-Hans": "可回到过去连胜：{0}\n",
+        "zh-Hant": "可回到過去連勝：{0}\n",
+        "ja": "時戻しあり連勝：{0}\n",
+        "ko": "리셋 허용 연승: {0}\n",
+        "es": "Racha con reinicios: {0}\n",
+        "fr": "Série avec retours dans le temps : {0}\n",
+        "de": "Serie mit Neustarts: {0}\n",
+        "uk": "Серія з перезапусками: {0}\n",
+        "ru": "Серия с рестартами: {0}\n",
+        "hu": "Sorozat újrakezdésekkel: {0}\n",
+        "pl": "Seria z powtórzeniami: {0}\n",
+        "vi": "Chuỗi cho phép bắt đầu lại: {0}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "239"
+      ],
+      "sourceLocale": "en",
+      "source": "Characters cleared: {0}/{1}\n",
+      "values": {
+        "zh-Hans": "已通关角色：{0}/{1}\n",
+        "zh-Hant": "已通關角色：{0}/{1}\n",
+        "ja": "クリア済みキャラクター：{0}/{1}\n",
+        "ko": "클리어한 캐릭터: {0}/{1}\n",
+        "es": "Personajes completados: {0}/{1}\n",
+        "fr": "Personnages terminés : {0}/{1}\n",
+        "de": "Abgeschlossene Charaktere: {0}/{1}\n",
+        "uk": "Пройдено персонажів: {0}/{1}\n",
+        "ru": "Пройдено персонажей: {0}/{1}\n",
+        "hu": "Teljesített karakterek: {0}/{1}\n",
+        "pl": "Ukończone postacie: {0}/{1}\n",
+        "vi": "Nhân vật đã hoàn thành: {0}/{1}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "274"
+      ],
+      "sourceLocale": "en",
+      "source": "Loadouts cleared: {0}/{1}\n",
+      "values": {
+        "zh-Hans": "已通关机体：{0}/{1}\n",
+        "zh-Hant": "已通關機體：{0}/{1}\n",
+        "ja": "クリア済み機体：{0}/{1}\n",
+        "ko": "클리어한 기체: {0}/{1}\n",
+        "es": "Tipos completados: {0}/{1}\n",
+        "fr": "Types terminés : {0}/{1}\n",
+        "de": "Abgeschlossene Typen: {0}/{1}\n",
+        "uk": "Пройдено типів: {0}/{1}\n",
+        "ru": "Пройдено типов: {0}/{1}\n",
+        "hu": "Teljesített típusok: {0}/{1}\n",
+        "pl": "Ukończone typy: {0}/{1}\n",
+        "vi": "Loại đã hoàn thành: {0}/{1}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "311"
+      ],
+      "sourceLocale": "en",
+      "source": "Fate: ",
+      "values": {
+        "zh-Hans": "命运：",
+        "zh-Hant": "命運：",
+        "ja": "運命：",
+        "ko": "운명: ",
+        "es": "Destino: ",
+        "fr": "Destin : ",
+        "de": "Schicksal: ",
+        "uk": "Доля: ",
+        "ru": "Судьба: ",
+        "hu": "Sors: ",
+        "pl": "Przeznaczenie: ",
+        "vi": "Vận Mệnh: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "332"
+      ],
+      "sourceLocale": "en",
+      "source": "\nPlaying: ",
+      "values": {
+        "zh-Hans": "\n当前角色：",
+        "zh-Hant": "\n目前角色：",
+        "ja": "\nプレイ中：",
+        "ko": "\n플레이 중: ",
+        "es": "\nJugando: ",
+        "fr": "\nEn cours : ",
+        "de": "\nAktuell: ",
+        "uk": "\nЗараз грає: ",
+        "ru": "\nСейчас играет: ",
+        "hu": "\nJelenleg: ",
+        "pl": "\nObecnie: ",
+        "vi": "\nĐang chơi: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetHudText",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetHudText",
+        "345"
+      ],
+      "sourceLocale": "en",
+      "source": "\nNext on win: ",
+      "values": {
+        "zh-Hans": "\n胜利后下一位：",
+        "zh-Hant": "\n勝利後下一位：",
+        "ja": "\n勝利後の次：",
+        "ko": "\n승리 시 다음: ",
+        "es": "\nSiguiente si ganas: ",
+        "fr": "\nSuivant en cas de victoire : ",
+        "de": "\nNächster bei Sieg: ",
+        "uk": "\nНаступний після перемоги: ",
+        "ru": "\nСледующий после победы: ",
+        "hu": "\nGyőzelem után következik: ",
+        "pl": "\nNastępna po zwycięstwie: ",
+        "vi": "\nTiếp theo khi thắng: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatLoadoutChoices",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatLoadoutChoices",
+        "28"
+      ],
+      "sourceLocale": "en",
+      "source": "both loadouts already cleared",
+      "values": {
+        "zh-Hans": "两种机体均已通关",
+        "zh-Hant": "兩種機體均已通關",
+        "ja": "両機体ともクリア済み",
+        "ko": "두 기체 모두 클리어함",
+        "es": "ambos tipos ya completados",
+        "fr": "les deux types déjà terminés",
+        "de": "beide Typen bereits abgeschlossen",
+        "uk": "обидва типи вже пройдено",
+        "ru": "оба типа уже пройдены",
+        "hu": "mindkét típus teljesítve",
+        "pl": "oba typy już ukończone",
+        "vi": "cả hai loại đã hoàn thành"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "FormatLoadoutChoices",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "FormatLoadoutChoices",
+        "51"
+      ],
+      "sourceLocale": "en",
+      "source": "Type A or Type B",
+      "values": {
+        "zh-Hans": "A 机或 B 机",
+        "zh-Hant": "A 機或 B 機",
+        "ja": "A機またはB機",
+        "ko": "A기 또는 B기",
+        "es": "Tipo A o Tipo B",
+        "fr": "Type A ou Type B",
+        "de": "Typ A oder Typ B",
+        "uk": "Тип A або Тип B",
+        "ru": "Тип A или Тип B",
+        "hu": "A típus vagy B típus",
+        "pl": "Typ A lub Typ B",
+        "vi": "Loại A hoặc Loại B"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "ShowEndStreakConfirmation",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "ShowEndStreakConfirmation",
+        "1"
+      ],
+      "sourceLocale": "en",
+      "source": "End the rotating win streak now? This clears both streak counters and all completed loadouts for this profile.",
+      "values": {
+        "zh-Hans": "现在结束轮换连胜吗？这会清空此存档的两项连胜计数和所有已通关的机体。",
+        "zh-Hant": "現在結束輪換連勝嗎？這會清除此存檔的兩項連勝計數和所有已通關的機體。",
+        "ja": "ローテーション連勝を今すぐ終了しますか？このセーブデータの両方の連勝記録と、クリア済みの機体がすべてリセットされます。",
+        "ko": "지금 순환 연승을 끝내시겠습니까? 이 프로필의 두 연승 기록과 클리어한 모든 기체가 초기화됩니다.",
+        "es": "¿Terminar ahora la racha de victorias rotativa? Esto borra ambos contadores de racha y todos los tipos completados de este perfil.",
+        "fr": "Mettre fin à la série de victoires tournante maintenant ? Cela efface les deux compteurs de série et tous les types terminés de ce profil.",
+        "de": "Die rotierende Siegesserie jetzt beenden? Dadurch werden beide Serienzähler und alle abgeschlossenen Typen dieses Profils gelöscht.",
+        "uk": "Завершити ротаційну серію перемог зараз? Це скине обидва лічильники серії та всі пройдені типи для цього профілю.",
+        "ru": "Завершить ротационную серию побед сейчас? Это сбросит оба счётчика серии и все пройденные типы для этого профиля.",
+        "hu": "Befejezed most a forgó győzelmi sorozatot? Ez törli mindkét sorozatszámlálót és a profil összes teljesített típusát.",
+        "pl": "Zakończyć teraz rotacyjną serię zwycięstw? To wyczyści oba liczniki serii i wszystkie ukończone typy dla tego profilu.",
+        "vi": "Kết thúc Chuỗi Thắng Luân Phiên ngay bây giờ? Thao tác này xóa cả hai bộ đếm chuỗi và mọi loại đã hoàn thành của file này."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "ShowCompletedStreak",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "ShowCompletedStreak",
+        "1"
+      ],
+      "sourceLocale": "en",
+      "source": "Every configured character loadout has been cleared. The rotating win streak is complete.\n\nConfirm: End and clear this streak. Cancel: Keep the completed results.",
+      "values": {
+        "zh-Hans": "所有已配置角色的机体均已通关，轮换连胜完成。\n\n确认：结束并清空此连胜。取消：保留已完成的结果。",
+        "zh-Hant": "所有已設定角色的機體均已通關，輪換連勝完成。\n\n確認：結束並清除此連勝。取消：保留已完成的結果。",
+        "ja": "設定されたすべてのキャラクターの機体をクリアしました。ローテーション連勝達成です。\n\n決定：この連勝を終了してリセットします。取り消す：達成した結果を残します。",
+        "ko": "설정된 모든 캐릭터의 기체를 클리어했습니다. 순환 연승을 완료했습니다.\n\n확인: 이 연승을 끝내고 초기화합니다. 취소: 완료한 결과를 유지합니다.",
+        "es": "Se han completado todos los tipos de los personajes configurados. La racha de victorias rotativa está completa.\n\nConfirmar: terminar y borrar esta racha. Cancelar: conservar los resultados completados.",
+        "fr": "Tous les types des personnages configurés ont été terminés. La série de victoires tournante est complète.\n\nConfirmer : terminer et effacer cette série. Annuler : conserver les résultats obtenus.",
+        "de": "Alle Typen der eingestellten Charaktere wurden abgeschlossen. Die rotierende Siegesserie ist vollständig.\n\nBestätigen: Diese Serie beenden und löschen. Abbrechen: Die erreichten Ergebnisse behalten.",
+        "uk": "Усі типи налаштованих персонажів пройдено. Ротаційну серію перемог завершено.\n\nПідтвердити: завершити й скинути цю серію. Скасувати: зберегти досягнуті результати.",
+        "ru": "Все типы настроенных персонажей пройдены. Ротационная серия побед завершена.\n\nПринять: завершить и сбросить эту серию. Отменить: сохранить достигнутые результаты.",
+        "hu": "A beállított karakterek minden típusa teljesítve. A forgó győzelmi sorozat befejeződött.\n\nMegerősít: a sorozat lezárása és törlése. Elutasít: az elért eredmények megtartása.",
+        "pl": "Ukończono wszystkie typy skonfigurowanych postaci. Rotacyjna seria zwycięstw jest zakończona.\n\nPotwierdź: zakończ i wyczyść tę serię. Anuluj: zachowaj osiągnięte wyniki.",
+        "vi": "Đã hoàn thành mọi loại của các nhân vật đã cấu hình. Chuỗi Thắng Luân Phiên đã hoàn tất.\n\nXác Nhận: kết thúc và xóa chuỗi này. Huỷ Bỏ: giữ lại kết quả đã hoàn thành."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "ShowRunModeConfirmation",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "ShowRunModeConfirmation",
+        "1"
+      ],
+      "sourceLocale": "en",
+      "source": "A rotating win streak is active for this profile. Use rotating win streak mode for this run?\n\nConfirm: Count this run toward the rotation. Cancel: Start a normal run and keep the streak unchanged. A different Fate, difficulty, puzzle set, or Jade Box selection resets the existing streak.",
+      "values": {
+        "zh-Hans": "此存档有进行中的轮换连胜。本局游戏要使用轮换连胜模式吗？\n\n确认：本局计入轮换。取消：开始普通游戏，连胜保持不变。若命运、难度、难题或玉匣的选择不同，现有连胜将被重置。",
+        "zh-Hant": "此存檔有進行中的輪換連勝。本局遊戲要使用輪換連勝模式嗎？\n\n確認：本局計入輪換。取消：開始普通遊戲，連勝保持不變。若命運、難度、難題或玉匣的選擇不同，現有連勝將被重置。",
+        "ja": "このセーブデータではローテーション連勝が進行中です。今回の攻略をローテーション連勝モードで行いますか？\n\n決定：今回の攻略をローテーションに数えます。取り消す：通常の攻略を開始し、連勝記録は変更しません。運命、難易度、難題、玉匣の選択が異なる場合、現在の連勝記録はリセットされます。",
+        "ko": "이 프로필에서 순환 연승이 진행 중입니다. 이번 게임을 순환 연승 모드로 진행하시겠습니까?\n\n확인: 이번 게임을 순환에 포함합니다. 취소: 일반 게임을 시작하고 연승은 그대로 유지합니다. 운명, 난이도, 난제 또는 보물상자 선택이 다르면 기존 연승이 초기화됩니다.",
+        "es": "Hay una racha de victorias rotativa activa en este perfil. ¿Usar el modo de racha de victorias rotativa en esta partida?\n\nConfirmar: contar esta partida para la rotación. Cancelar: empezar una partida normal sin cambiar la racha. Elegir otro destino, dificultad, conjunto de peticiones o caja de jade reinicia la racha actual.",
+        "fr": "Une série de victoires tournante est en cours sur ce profil. Utiliser le mode série de victoires tournante pour cette partie ?\n\nConfirmer : compter cette partie dans la rotation. Annuler : lancer une partie normale sans modifier la série. Un autre destin, une autre difficulté, d'autres exigences ou une autre sélection de Boîtes de Jade réinitialisent la série en cours.",
+        "de": "Für dieses Profil läuft eine rotierende Siegesserie. Den Modus „Rotierende Siegesserie“ für diesen Durchlauf verwenden?\n\nBestätigen: Diesen Durchlauf für die Rotation zählen. Abbrechen: Einen normalen Durchlauf starten, die Serie bleibt unverändert. Ein anderes Schicksal, eine andere Schwierigkeitsstufe, andere Anfragen oder eine andere Jadebox-Auswahl setzen die bestehende Serie zurück.",
+        "uk": "Для цього профілю триває ротаційна серія перемог. Використати режим ротаційної серії перемог для цього проходження?\n\nПідтвердити: зарахувати це проходження до ротації. Скасувати: почати звичайне проходження, серія не зміниться. Інша доля, рівень складності, набір квестій або вибір Нефритової Скриньки скидає поточну серію.",
+        "ru": "В этом профиле идёт ротационная серия побед. Использовать режим ротационной серии побед в этом походе?\n\nПринять: засчитать этот поход в ротацию. Отменить: начать обычный поход, серия не изменится. Другая судьба, сложность, набор заданий или выбор Нефритовой шкатулки сбрасывает текущую серию.",
+        "hu": "Ezen a profilon forgó győzelmi sorozat van folyamatban. Forgó győzelmi sorozat módban játszod ezt a futamot?\n\nMegerősít: ez a futam beleszámít a forgatásba. Elutasít: normál futam indul, a sorozat nem változik. Más sors, nehézség, kéréskészlet vagy jádedoboz-választás nullázza a meglévő sorozatot.",
+        "pl": "Na tym profilu trwa rotacyjna seria zwycięstw. Użyć trybu rotacyjnej serii zwycięstw w tej rozgrywce?\n\nPotwierdź: zalicz tę rozgrywkę do rotacji. Anuluj: rozpocznij zwykłą rozgrywkę bez zmiany serii. Inne przeznaczenie, poziom trudności, zestaw próśb lub wybór Cudownej Szkatułki resetuje obecną serię.",
+        "vi": "File này đang có Chuỗi Thắng Luân Phiên. Dùng chế độ Chuỗi Thắng Luân Phiên cho lượt chạy này?\n\nXác Nhận: tính lượt chạy này vào vòng luân phiên. Huỷ Bỏ: bắt đầu lượt chạy thường và giữ nguyên chuỗi. Chọn Vận Mệnh, Độ Khó, Nan Đề hoặc Tráp Ngọc khác sẽ đặt lại chuỗi hiện tại."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "RecordResult",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "RecordResult",
+        "157"
+      ],
+      "sourceLocale": "en",
+      "source": "The run ended with {0}, which does not meet the Perfect-resolution requirement.",
+      "values": {
+        "zh-Hans": "本局游戏以 {0} 结束，未达到「完美解决」的要求。",
+        "zh-Hant": "本局遊戲以 {0} 結束，未達到「完美解決」的要求。",
+        "ja": "攻略は {0} で終了しました。完全クリアの条件を満たしていません。",
+        "ko": "이번 게임은 {0}(으)로 끝나 완벽한 해결 조건을 충족하지 못했습니다.",
+        "es": "La partida terminó con {0}, que no cumple el requisito de resolución perfecta.",
+        "fr": "La partie s'est terminée par {0}, ce qui ne remplit pas la condition de résolution parfaite.",
+        "de": "Der Durchlauf endete mit {0} und erfüllt damit nicht die Bedingung der perfekten Lösung.",
+        "uk": "Проходження завершилося результатом {0}, що не відповідає вимозі ідеального вирішення.",
+        "ru": "Поход завершился с результатом {0}, что не соответствует требованию идеального разрешения.",
+        "hu": "A futam ezzel ért véget: {0}, ami nem felel meg a tökéletes megoldás követelményének.",
+        "pl": "Rozgrywka zakończyła się wynikiem {0}, który nie spełnia wymogu perfekcyjnego rozwiązania.",
+        "vi": "Lượt chạy kết thúc với {0}, không đạt yêu cầu giải quyết triệt để."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "GetCharacterDisplayName",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "GetCharacterDisplayName",
+        "9"
+      ],
+      "sourceLocale": "en",
+      "source": "the previous character",
+      "values": {
+        "zh-Hans": "上一位角色",
+        "zh-Hant": "上一位角色",
+        "ja": "前のキャラクター",
+        "ko": "이전 캐릭터",
+        "es": "el personaje anterior",
+        "fr": "le personnage précédent",
+        "de": "vorheriger Charakter",
+        "uk": "попередній персонаж",
+        "ru": "предыдущий персонаж",
+        "hu": "előző karakter",
+        "pl": "poprzednia postać",
+        "vi": "nhân vật trước"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "BeginChallengeSelection",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "BeginChallengeSelection",
+        "53"
+      ],
+      "sourceLocale": "en",
+      "source": "The character '{0}' is not currently selectable. Check the roster ID and ensure its mod is enabled.",
+      "values": {
+        "zh-Hans": "角色「{0}」当前无法选择。请检查名单中的 ID，并确认对应模组已启用。",
+        "zh-Hant": "角色「{0}」目前無法選擇。請檢查名單中的 ID，並確認對應模組已啟用。",
+        "ja": "キャラクター「{0}」は現在選択できません。キャラクター順のIDを確認し、そのMODが有効になっていることを確認してください。",
+        "ko": "캐릭터 '{0}'은(는) 현재 선택할 수 없습니다. 목록의 ID를 확인하고 해당 모드가 활성화되어 있는지 확인하세요.",
+        "es": "El personaje '{0}' no se puede seleccionar ahora. Revisa el ID de la lista y asegúrate de que su mod esté activado.",
+        "fr": "Le personnage '{0}' n'est pas sélectionnable actuellement. Vérifiez l'identifiant dans la liste et assurez-vous que son mod est activé.",
+        "de": "Der Charakter '{0}' ist derzeit nicht auswählbar. Prüfe die ID in der Liste und stelle sicher, dass sein Mod aktiviert ist.",
+        "uk": "Персонаж '{0}' зараз недоступний для вибору. Перевірте ID у списку й переконайтеся, що його мод увімкнено.",
+        "ru": "Персонаж '{0}' сейчас нельзя выбрать. Проверьте ID в списке и убедитесь, что его мод включён.",
+        "hu": "A(z) '{0}' karakter jelenleg nem választható. Ellenőrizd az azonosítót a listában, és hogy a modja be van-e kapcsolva.",
+        "pl": "Postaci '{0}' nie można obecnie wybrać. Sprawdź identyfikator na liście i upewnij się, że jej mod jest włączony.",
+        "vi": "Hiện không thể chọn nhân vật '{0}'. Hãy kiểm tra ID trong danh sách và bảo đảm mod của nhân vật đó đang bật."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+      "method": "BeginChallengeSelection",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState",
+        "BeginChallengeSelection",
+        "88"
+      ],
+      "sourceLocale": "en",
+      "source": "The saved Type selection for '{0}' is invalid.",
+      "values": {
+        "zh-Hans": "「{0}」保存的机体选择无效。",
+        "zh-Hant": "「{0}」儲存的機體選擇無效。",
+        "ja": "「{0}」の保存された機体選択が無効です。",
+        "ko": "'{0}'에 저장된 기체 선택이 올바르지 않습니다.",
+        "es": "La selección de tipo guardada para '{0}' no es válida.",
+        "fr": "La sélection de type enregistrée pour '{0}' n'est pas valide.",
+        "de": "Die gespeicherte Typauswahl für '{0}' ist ungültig.",
+        "uk": "Збережений вибір типу для '{0}' недійсний.",
+        "ru": "Сохранённый выбор типа для '{0}' недействителен.",
+        "hu": "A(z) '{0}' mentett típusválasztása érvénytelen.",
+        "pl": "Zapisany wybór typu dla '{0}' jest nieprawidłowy.",
+        "vi": "Lựa chọn loại đã lưu cho '{0}' không hợp lệ."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "Postfix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "Postfix",
+        "138"
+      ],
+      "sourceLocale": "en",
+      "source": "Rotating\nWin Streak",
+      "values": {
+        "zh-Hans": "轮换\n连胜",
+        "zh-Hant": "輪換\n連勝",
+        "ja": "ローテーション\n連勝",
+        "ko": "순환\n연승",
+        "es": "Racha de victorias\nrotativa",
+        "fr": "Série de victoires\ntournante",
+        "de": "Rotierende\nSiegesserie",
+        "uk": "Ротаційна\nсерія перемог",
+        "ru": "Ротационная\nсерия побед",
+        "hu": "Forgó győzelmi\nsorozat",
+        "pl": "Rotacyjna seria\nzwycięstw",
+        "vi": "Chuỗi Thắng\nLuân Phiên"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "241"
+      ],
+      "sourceLocale": "en",
+      "source": "To start a new rotating win streak, select a character included in the configured roster first.",
+      "values": {
+        "zh-Hans": "要开始新的轮换连胜，请先选择已配置名单中的角色。",
+        "zh-Hant": "要開始新的輪換連勝，請先選擇已設定名單中的角色。",
+        "ja": "新しいローテーション連勝を始めるには、まず設定したキャラクター順に含まれるキャラクターを選択してください。",
+        "ko": "새 순환 연승을 시작하려면 먼저 설정한 목록에 포함된 캐릭터를 선택하세요.",
+        "es": "Para empezar una nueva racha de victorias rotativa, primero selecciona un personaje incluido en la lista configurada.",
+        "fr": "Pour commencer une nouvelle série de victoires tournante, sélectionnez d'abord un personnage présent dans la liste configurée.",
+        "de": "Um eine neue rotierende Siegesserie zu beginnen, wähle zuerst einen Charakter aus der eingestellten Liste.",
+        "uk": "Щоб почати нову ротаційну серію перемог, спершу виберіть персонажа з налаштованого списку.",
+        "ru": "Чтобы начать новую ротационную серию побед, сначала выберите персонажа из настроенного списка.",
+        "hu": "Új forgó győzelmi sorozat indításához előbb válassz egy karaktert a beállított listából.",
+        "pl": "Aby rozpocząć nową rotacyjną serię zwycięstw, najpierw wybierz postać z ustawionej listy.",
+        "vi": "Để bắt đầu Chuỗi Thắng Luân Phiên mới, trước tiên hãy chọn một nhân vật có trong danh sách đã cấu hình."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "359"
+      ],
+      "sourceLocale": "en",
+      "source": "Rotating Win Streak\n\n",
+      "values": {
+        "zh-Hans": "轮换连胜\n\n",
+        "zh-Hant": "輪換連勝\n\n",
+        "ja": "ローテーション連勝\n\n",
+        "ko": "순환 연승\n\n",
+        "es": "Racha de victorias rotativa\n\n",
+        "fr": "Série de victoires tournante\n\n",
+        "de": "Rotierende Siegesserie\n\n",
+        "uk": "Ротаційна серія перемог\n\n",
+        "ru": "Ротационная серия побед\n\n",
+        "hu": "Forgó győzelmi sorozat\n\n",
+        "pl": "Rotacyjna seria zwycięstw\n\n",
+        "vi": "Chuỗi Thắng Luân Phiên\n\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "367"
+      ],
+      "sourceLocale": "en",
+      "source": "No-restart streak: {0}\n",
+      "values": {
+        "zh-Hans": "不回到过去连胜：{0}\n",
+        "zh-Hant": "不回到過去連勝：{0}\n",
+        "ja": "時戻しなし連勝：{0}\n",
+        "ko": "리셋 없는 연승: {0}\n",
+        "es": "Racha sin reinicios: {0}\n",
+        "fr": "Série sans retour dans le temps : {0}\n",
+        "de": "Serie ohne Neustart: {0}\n",
+        "uk": "Серія без перезапусків: {0}\n",
+        "ru": "Серия без рестартов: {0}\n",
+        "hu": "Sorozat újrakezdés nélkül: {0}\n",
+        "pl": "Seria bez powtórzeń: {0}\n",
+        "vi": "Chuỗi không bắt đầu lại: {0}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "395"
+      ],
+      "sourceLocale": "en",
+      "source": "Restart-tolerant streak: {0}\n",
+      "values": {
+        "zh-Hans": "可回到过去连胜：{0}\n",
+        "zh-Hant": "可回到過去連勝：{0}\n",
+        "ja": "時戻しあり連勝：{0}\n",
+        "ko": "리셋 허용 연승: {0}\n",
+        "es": "Racha con reinicios: {0}\n",
+        "fr": "Série avec retours dans le temps : {0}\n",
+        "de": "Serie mit Neustarts: {0}\n",
+        "uk": "Серія з перезапусками: {0}\n",
+        "ru": "Серия с рестартами: {0}\n",
+        "hu": "Sorozat újrakezdésekkel: {0}\n",
+        "pl": "Seria z powtórzeniami: {0}\n",
+        "vi": "Chuỗi cho phép bắt đầu lại: {0}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "423"
+      ],
+      "sourceLocale": "en",
+      "source": "Characters cleared: {0}/{1}\n",
+      "values": {
+        "zh-Hans": "已通关角色：{0}/{1}\n",
+        "zh-Hant": "已通關角色：{0}/{1}\n",
+        "ja": "クリア済みキャラクター：{0}/{1}\n",
+        "ko": "클리어한 캐릭터: {0}/{1}\n",
+        "es": "Personajes completados: {0}/{1}\n",
+        "fr": "Personnages terminés : {0}/{1}\n",
+        "de": "Abgeschlossene Charaktere: {0}/{1}\n",
+        "uk": "Пройдено персонажів: {0}/{1}\n",
+        "ru": "Пройдено персонажей: {0}/{1}\n",
+        "hu": "Teljesített karakterek: {0}/{1}\n",
+        "pl": "Ukończone postacie: {0}/{1}\n",
+        "vi": "Nhân vật đã hoàn thành: {0}/{1}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "458"
+      ],
+      "sourceLocale": "en",
+      "source": "Loadouts cleared: {0}/{1}\n",
+      "values": {
+        "zh-Hans": "已通关机体：{0}/{1}\n",
+        "zh-Hant": "已通關機體：{0}/{1}\n",
+        "ja": "クリア済み機体：{0}/{1}\n",
+        "ko": "클리어한 기체: {0}/{1}\n",
+        "es": "Tipos completados: {0}/{1}\n",
+        "fr": "Types terminés : {0}/{1}\n",
+        "de": "Abgeschlossene Typen: {0}/{1}\n",
+        "uk": "Пройдено типів: {0}/{1}\n",
+        "ru": "Пройдено типов: {0}/{1}\n",
+        "hu": "Teljesített típusok: {0}/{1}\n",
+        "pl": "Ukończone typy: {0}/{1}\n",
+        "vi": "Loại đã hoàn thành: {0}/{1}\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "495"
+      ],
+      "sourceLocale": "en",
+      "source": "Next character: ",
+      "values": {
+        "zh-Hans": "下一位角色：",
+        "zh-Hant": "下一位角色：",
+        "ja": "次のキャラクター：",
+        "ko": "다음 캐릭터: ",
+        "es": "Siguiente personaje: ",
+        "fr": "Personnage suivant : ",
+        "de": "Nächster Charakter: ",
+        "uk": "Наступний персонаж: ",
+        "ru": "Следующий персонаж: ",
+        "hu": "Következő karakter: ",
+        "pl": "Następna postać: ",
+        "vi": "Nhân vật tiếp theo: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "512"
+      ],
+      "sourceLocale": "en",
+      "source": "\nLoadout to clear: ",
+      "values": {
+        "zh-Hans": "\n待通关机体：",
+        "zh-Hant": "\n待通關機體：",
+        "ja": "\nクリアする機体：",
+        "ko": "\n클리어할 기체: ",
+        "es": "\nTipo por completar: ",
+        "fr": "\nType à terminer : ",
+        "de": "\nAbzuschließender Typ: ",
+        "uk": "\nТип для проходження: ",
+        "ru": "\nТип для прохождения: ",
+        "hu": "\nTeljesítendő típus: ",
+        "pl": "\nTyp do ukończenia: ",
+        "vi": "\nLoại cần hoàn thành: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "563"
+      ],
+      "sourceLocale": "en",
+      "source": "Set by the first run",
+      "values": {
+        "zh-Hans": "由第一局游戏决定",
+        "zh-Hant": "由第一局遊戲決定",
+        "ja": "最初の攻略で決まります",
+        "ko": "첫 게임에서 정해집니다",
+        "es": "Se fijan en la primera partida",
+        "fr": "Fixées par la première partie",
+        "de": "Werden im ersten Durchlauf festgelegt",
+        "uk": "Визначаються першим проходженням",
+        "ru": "Определяются первым походом",
+        "hu": "Az első futam határozza meg",
+        "pl": "Ustalane w pierwszej rozgrywce",
+        "vi": "Được đặt ở lượt chạy đầu tiên"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "570"
+      ],
+      "sourceLocale": "en",
+      "source": "Current rules:\n\n",
+      "values": {
+        "zh-Hans": "当前规则：\n\n",
+        "zh-Hant": "目前規則：\n\n",
+        "ja": "現在のルール：\n\n",
+        "ko": "현재 규칙:\n\n",
+        "es": "Reglas actuales:\n\n",
+        "fr": "Règles actuelles :\n\n",
+        "de": "Aktuelle Regeln:\n\n",
+        "uk": "Поточні правила:\n\n",
+        "ru": "Текущие правила:\n\n",
+        "hu": "Jelenlegi szabályok:\n\n",
+        "pl": "Obecne zasady:\n\n",
+        "vi": "Luật hiện tại:\n\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "577"
+      ],
+      "sourceLocale": "en",
+      "source": "\n\nWarning: Different Fate, Difficulty, Game Mode, Requests, or Jade Boxes reset both streaks and rotation progress.\n\n",
+      "values": {
+        "zh-Hans": "\n\n警告：更改命运、难度、游戏模式、难题或玉匣会重置两项连胜和轮换进度。\n\n",
+        "zh-Hant": "\n\n警告：變更命運、難度、遊戲模式、難題或玉匣會重置兩項連勝和輪換進度。\n\n",
+        "ja": "\n\n警告：運命、難易度、ゲームモード、難題、玉匣が異なると、両方の連勝記録とローテーションの進行がリセットされます。\n\n",
+        "ko": "\n\n경고: 운명, 난이도, 게임 모드, 난제 또는 보물상자가 다르면 두 연승과 순환 진행도가 초기화됩니다.\n\n",
+        "es": "\n\nAviso: cambiar el destino, la dificultad, el modo de juego, las peticiones o las cajas de jade reinicia ambas rachas y el progreso de la rotación.\n\n",
+        "fr": "\n\nAttention : un destin, une difficulté, un mode de jeu, des exigences ou des Boîtes de Jade différents réinitialisent les deux séries et la progression de la rotation.\n\n",
+        "de": "\n\nWarnung: Ein anderes Schicksal, eine andere Schwierigkeitsstufe, ein anderer Spielmodus, andere Anfragen oder andere Jadeboxen setzen beide Serien und den Rotationsfortschritt zurück.\n\n",
+        "uk": "\n\nУвага: інша доля, рівень складності, режим гри, квестії чи Нефритові Скриньки скидають обидві серії та прогрес ротації.\n\n",
+        "ru": "\n\nВнимание: другая судьба, сложность, режим игры, задания или Нефритовые шкатулки сбрасывают обе серии и прогресс ротации.\n\n",
+        "hu": "\n\nFigyelem: más sors, nehézség, játékmód, kérések vagy jádedobozok nullázzák mindkét sorozatot és a forgatás előrehaladását.\n\n",
+        "pl": "\n\nUwaga: inne przeznaczenie, poziom trudności, tryb gry, prośby lub Cudowne Szkatułki resetują obie serie i postęp rotacji.\n\n",
+        "vi": "\n\nCảnh báo: Đổi Vận Mệnh, Độ Khó, chế độ chơi, Nan Đề hoặc Tráp Ngọc sẽ đặt lại cả hai chuỗi và tiến độ luân phiên.\n\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "585"
+      ],
+      "sourceLocale": "en",
+      "source": "Confirm to continue to the normal character and difficulty setup. Cancel to leave the rotation unchanged.",
+      "values": {
+        "zh-Hans": "点击确认，进入常规的角色与难度设置；点击取消，轮换保持不变。",
+        "zh-Hant": "點擊確認，進入一般的角色與難度設定；點擊取消，輪換保持不變。",
+        "ja": "決定で通常のキャラクターと難易度の設定に進みます。取り消すとローテーションは変更されません。",
+        "ko": "확인을 누르면 일반 캐릭터 및 난이도 설정으로 넘어갑니다. 취소를 누르면 순환이 변경되지 않습니다.",
+        "es": "Confirmar para pasar a la selección normal de personaje y dificultad. Cancelar para dejar la rotación sin cambios.",
+        "fr": "Confirmer pour passer au choix habituel du personnage et de la difficulté. Annuler pour laisser la rotation inchangée.",
+        "de": "Bestätigen, um zur normalen Charakter- und Schwierigkeitsauswahl zu gelangen. Abbrechen, um die Rotation unverändert zu lassen.",
+        "uk": "Підтвердити — перейти до звичайного вибору персонажа й рівня складності. Скасувати — залишити ротацію без змін.",
+        "ru": "Принять — перейти к обычному выбору персонажа и сложности. Отменить — оставить ротацию без изменений.",
+        "hu": "Megerősít: tovább a szokásos karakter- és nehézségválasztáshoz. Elutasít: a forgatás nem változik.",
+        "pl": "Potwierdź, aby przejść do zwykłego wyboru postaci i poziomu trudności. Anuluj, aby pozostawić rotację bez zmian.",
+        "vi": "Xác Nhận để chuyển sang phần chọn nhân vật và độ khó thông thường. Huỷ Bỏ để giữ nguyên vòng luân phiên."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+      "method": "OnRotatingButtonClicked",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelAwakePatch",
+        "OnRotatingButtonClicked",
+        "592"
+      ],
+      "sourceLocale": "en",
+      "source": "Confirm to continue or Cancel to end the streak (you will be asked to confirm).",
+      "values": {
+        "zh-Hans": "点击确认继续，或点击取消结束连胜（之后会再次确认）。",
+        "zh-Hant": "點擊確認繼續，或點擊取消結束連勝（之後會再次確認）。",
+        "ja": "決定で続行、取り消すで連勝を終了します（終了前に確認があります）。",
+        "ko": "확인을 누르면 계속하고, 취소를 누르면 연승을 끝냅니다(다시 확인을 요청합니다).",
+        "es": "Confirmar para continuar o Cancelar para terminar la racha (se te pedirá confirmación).",
+        "fr": "Confirmer pour continuer ou Annuler pour mettre fin à la série (une confirmation sera demandée).",
+        "de": "Bestätigen, um fortzufahren, oder Abbrechen, um die Serie zu beenden (du wirst um Bestätigung gebeten).",
+        "uk": "Підтвердити — продовжити, Скасувати — завершити серію (буде запитано підтвердження).",
+        "ru": "Принять — продолжить, Отменить — завершить серию (будет запрошено подтверждение).",
+        "hu": "Megerősít: folytatás; Elutasít: a sorozat befejezése (ezt még meg kell erősíteni).",
+        "pl": "Potwierdź, aby kontynuować, lub Anuluj, aby zakończyć serię (pojawi się prośba o potwierdzenie).",
+        "vi": "Xác Nhận để tiếp tục hoặc Huỷ Bỏ để kết thúc chuỗi (sẽ có bước xác nhận)."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelShowingPatch",
+      "method": "Postfix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+StartGamePanelShowingPatch",
+        "Postfix",
+        "112"
+      ],
+      "sourceLocale": "en",
+      "source": "Rotating Win Streak",
+      "values": {
+        "zh-Hans": "轮换连胜",
+        "zh-Hant": "輪換連勝",
+        "ja": "ローテーション連勝",
+        "ko": "순환 연승",
+        "es": "Racha de victorias rotativa",
+        "fr": "Série de victoires tournante",
+        "de": "Rotierende Siegesserie",
+        "uk": "Ротаційна серія перемог",
+        "ru": "Ротационная серия побед",
+        "hu": "Forgó győzelmi sorozat",
+        "pl": "Rotacyjna seria zwycięstw",
+        "vi": "Chuỗi Thắng Luân Phiên"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameResultPanelContinueButtonPatch",
+      "method": "Postfix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameResultPanelContinueButtonPatch",
+        "Postfix",
+        "221"
+      ],
+      "sourceLocale": "en",
+      "source": "Continue Rotation",
+      "values": {
+        "zh-Hans": "继续轮换",
+        "zh-Hant": "繼續輪換",
+        "ja": "ローテーション続行",
+        "ko": "순환 계속",
+        "es": "Continuar rotación",
+        "fr": "Continuer la rotation",
+        "de": "Rotation fortsetzen",
+        "uk": "Продовжити ротацію",
+        "ru": "Продолжить ротацию",
+        "hu": "Forgatás folytatása",
+        "pl": "Kontynuuj rotację",
+        "vi": "Tiếp Tục Luân Phiên"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "Prefix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "Prefix",
+        "231"
+      ],
+      "sourceLocale": "en",
+      "source": "The selected character did not match the rotating target. The run was not started.",
+      "values": {
+        "zh-Hans": "所选角色与轮换目标不符。游戏未开始。",
+        "zh-Hant": "所選角色與輪換目標不符。遊戲未開始。",
+        "ja": "選択したキャラクターがローテーションの対象と一致しません。攻略は開始されませんでした。",
+        "ko": "선택한 캐릭터가 순환 대상과 일치하지 않습니다. 게임이 시작되지 않았습니다.",
+        "es": "El personaje seleccionado no coincide con el objetivo de la rotación. No se ha iniciado la partida.",
+        "fr": "Le personnage sélectionné ne correspond pas à la cible de la rotation. La partie n'a pas été lancée.",
+        "de": "Der gewählte Charakter entspricht nicht dem Rotationsziel. Der Durchlauf wurde nicht gestartet.",
+        "uk": "Вибраний персонаж не відповідає цілі ротації. Проходження не розпочато.",
+        "ru": "Выбранный персонаж не совпадает с целью ротации. Поход не начат.",
+        "hu": "A kiválasztott karakter nem egyezik a forgatás céljával. A futam nem indult el.",
+        "pl": "Wybrana postać nie odpowiada celowi rotacji. Rozgrywka nie została rozpoczęta.",
+        "vi": "Nhân vật đã chọn không khớp với mục tiêu luân phiên. Lượt chạy chưa được bắt đầu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "Prefix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "Prefix",
+        "371"
+      ],
+      "sourceLocale": "en",
+      "source": "Could not read the run settings. The rotating run was not started.",
+      "values": {
+        "zh-Hans": "无法读取本局游戏设置。轮换游戏未开始。",
+        "zh-Hant": "無法讀取本局遊戲設定。輪換遊戲未開始。",
+        "ja": "攻略の設定を読み取れませんでした。ローテーションの攻略は開始されませんでした。",
+        "ko": "게임 설정을 읽을 수 없습니다. 순환 게임이 시작되지 않았습니다.",
+        "es": "No se pudo leer la configuración de la partida. No se ha iniciado la partida rotativa.",
+        "fr": "Impossible de lire les paramètres de la partie. La partie de rotation n'a pas été lancée.",
+        "de": "Die Einstellungen des Durchlaufs konnten nicht gelesen werden. Der Rotationsdurchlauf wurde nicht gestartet.",
+        "uk": "Не вдалося прочитати налаштування проходження. Ротаційне проходження не розпочато.",
+        "ru": "Не удалось прочитать настройки похода. Ротационный поход не начат.",
+        "hu": "Nem sikerült beolvasni a futam beállításait. A forgó futam nem indult el.",
+        "pl": "Nie udało się odczytać ustawień rozgrywki. Rozgrywka rotacyjna nie została rozpoczęta.",
+        "vi": "Không đọc được thiết lập lượt chạy. Lượt chạy luân phiên chưa được bắt đầu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "Prefix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "Prefix",
+        "434"
+      ],
+      "sourceLocale": "en",
+      "source": "Could not read the game mode. The rotating run was not started.",
+      "values": {
+        "zh-Hans": "无法读取游戏模式。轮换游戏未开始。",
+        "zh-Hant": "無法讀取遊戲模式。輪換遊戲未開始。",
+        "ja": "ゲームモードを読み取れませんでした。ローテーションの攻略は開始されませんでした。",
+        "ko": "게임 모드를 읽을 수 없습니다. 순환 게임이 시작되지 않았습니다.",
+        "es": "No se pudo leer el modo de juego. No se ha iniciado la partida rotativa.",
+        "fr": "Impossible de lire le mode de jeu. La partie de rotation n'a pas été lancée.",
+        "de": "Der Spielmodus konnte nicht gelesen werden. Der Rotationsdurchlauf wurde nicht gestartet.",
+        "uk": "Не вдалося прочитати режим гри. Ротаційне проходження не розпочато.",
+        "ru": "Не удалось прочитать режим игры. Ротационный поход не начат.",
+        "hu": "Nem sikerült beolvasni a játékmódot. A forgó futam nem indult el.",
+        "pl": "Nie udało się odczytać trybu gry. Rozgrywka rotacyjna nie została rozpoczęta.",
+        "vi": "Không đọc được chế độ chơi. Lượt chạy luân phiên chưa được bắt đầu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "Prefix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "Prefix",
+        "532"
+      ],
+      "sourceLocale": "en",
+      "source": " is already cleared. Select ",
+      "values": {
+        "zh-Hans": "已通关。请改选 ",
+        "zh-Hant": "已通關。請改選 ",
+        "ja": "はクリア済みです。代わりに",
+        "ko": "는 이미 클리어했습니다. 대신 ",
+        "es": " ya está completado. Selecciona ",
+        "fr": " est déjà terminé. Sélectionnez ",
+        "de": " ist bereits abgeschlossen. Wähle stattdessen ",
+        "uk": " уже пройдено. Натомість виберіть ",
+        "ru": " уже пройден. Вместо него выберите ",
+        "hu": " már teljesítve. Válaszd helyette: ",
+        "pl": " jest już ukończony. Zamiast tego wybierz: ",
+        "vi": " đã hoàn thành. Hãy chọn "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "Prefix",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "Prefix",
+        "545"
+      ],
+      "sourceLocale": "en",
+      "source": " instead.",
+      "values": {
+        "zh-Hans": "。",
+        "zh-Hant": "。",
+        "ja": "を選択してください。",
+        "ko": "를 선택하세요.",
+        "es": " en su lugar.",
+        "fr": " à la place.",
+        "de": ".",
+        "uk": ".",
+        "ru": ".",
+        "hu": ".",
+        "pl": ".",
+        "vi": " thay thế."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "InvokeSeededStart",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "InvokeSeededStart",
+        "173"
+      ],
+      "sourceLocale": "en",
+      "source": "Could not start the selected run. See the mod log for details.",
+      "values": {
+        "zh-Hans": "无法开始所选的游戏。详情请查看模组日志。",
+        "zh-Hant": "無法開始所選的遊戲。詳情請查看模組日誌。",
+        "ja": "選択した攻略を開始できませんでした。詳しくはMODのログを確認してください。",
+        "ko": "선택한 게임을 시작할 수 없습니다. 자세한 내용은 모드 로그를 확인하세요.",
+        "es": "No se pudo iniciar la partida seleccionada. Consulta el registro del mod para más detalles.",
+        "fr": "Impossible de lancer la partie sélectionnée. Consultez le journal du mod pour plus de détails.",
+        "de": "Der gewählte Durchlauf konnte nicht gestartet werden. Details stehen im Mod-Log.",
+        "uk": "Не вдалося розпочати вибране проходження. Подробиці дивіться в журналі мода.",
+        "ru": "Не удалось начать выбранный поход. Подробности смотрите в журнале мода.",
+        "hu": "Nem sikerült elindítani a kiválasztott futamot. A részleteket a mod naplójában találod.",
+        "pl": "Nie udało się rozpocząć wybranej rozgrywki. Szczegóły znajdziesz w dzienniku moda.",
+        "vi": "Không thể bắt đầu lượt chạy đã chọn. Xem nhật ký của mod để biết chi tiết."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+      "method": "InvokeSeededStart",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+GameMasterStartGamePatch",
+        "InvokeSeededStart",
+        "215"
+      ],
+      "sourceLocale": "en",
+      "source": "Could not start the selected run. See the mod log for details.",
+      "values": {
+        "zh-Hans": "无法开始所选的游戏。详情请查看模组日志。",
+        "zh-Hant": "無法開始所選的遊戲。詳情請查看模組日誌。",
+        "ja": "選択した攻略を開始できませんでした。詳しくはMODのログを確認してください。",
+        "ko": "선택한 게임을 시작할 수 없습니다. 자세한 내용은 모드 로그를 확인하세요.",
+        "es": "No se pudo iniciar la partida seleccionada. Consulta el registro del mod para más detalles.",
+        "fr": "Impossible de lancer la partie sélectionnée. Consultez le journal du mod pour plus de détails.",
+        "de": "Der gewählte Durchlauf konnte nicht gestartet werden. Details stehen im Mod-Log.",
+        "uk": "Не вдалося розпочати вибране проходження. Подробиці дивіться в журналі мода.",
+        "ru": "Не удалось начать выбранный поход. Подробности смотрите в журнале мода.",
+        "hu": "Nem sikerült elindítani a kiválasztott futamot. A részleteket a mod naplójában találod.",
+        "pl": "Nie udało się rozpocząć wybranej rozgrywki. Szczegóły znajdziesz w dzienniku moda.",
+        "vi": "Không thể bắt đầu lượt chạy đã chọn. Xem nhật ký của mod để biết chi tiết."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState+<ShowLossNoticeNextFrame>d__67",
+      "method": "MoveNext",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState+<ShowLossNoticeNextFrame>d__67",
+        "MoveNext",
+        "140"
+      ],
+      "sourceLocale": "en",
+      "source": "Your rotating win streak ended with {0}. Both streaks and all cleared loadouts have been reset.",
+      "values": {
+        "zh-Hans": "轮换连胜止步于{0}。两项连胜和所有已通关的机体均已重置。",
+        "zh-Hant": "輪換連勝止步於{0}。兩項連勝和所有已通關的機體均已重置。",
+        "ja": "ローテーション連勝は{0}で途切れました。両方の連勝記録とクリア済みの機体はすべてリセットされました。",
+        "ko": "{0}(으)로 이어 온 순환 연승이 끝났습니다. 두 연승 기록과 클리어한 모든 기체가 초기화되었습니다.",
+        "es": "Tu racha de victorias rotativa terminó con {0}. Se han reiniciado ambas rachas y todos los tipos completados.",
+        "fr": "Votre série de victoires tournante s'est terminée avec {0}. Les deux séries et tous les types terminés ont été réinitialisés.",
+        "de": "Deine rotierende Siegesserie ist beendet ({0}). Beide Serien und alle abgeschlossenen Typen wurden zurückgesetzt.",
+        "uk": "Ротаційну серію перемог перервано ({0}). Обидві серії та всі пройдені типи скинуто.",
+        "ru": "Ротационная серия побед прервана ({0}). Обе серии и все пройденные типы сброшены.",
+        "hu": "A forgó győzelmi sorozatod véget ért ({0}). Mindkét sorozat és az összes teljesített típus nullázva.",
+        "pl": "Rotacyjna seria zwycięstw została przerwana ({0}). Obie serie i wszystkie ukończone typy zostały zresetowane.",
+        "vi": "Chuỗi Thắng Luân Phiên của bạn đã kết thúc với {0}. Cả hai chuỗi và mọi loại đã hoàn thành đã được đặt lại."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "RotatingWinStreak",
+      "category": "RotatingWinStreakDisplay",
+      "type": "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState+<ShowLossNoticeNextFrame>d__67",
+      "method": "MoveNext",
+      "path": [
+        "literal",
+        "RotatingWinStreak.Sources.RotatingWinStreakHooks+RotatingWinStreakState+<ShowLossNoticeNextFrame>d__67",
+        "MoveNext",
+        "164"
+      ],
+      "sourceLocale": "en",
+      "source": "\n\nChoose any character using the normal character selection screen, then select Rotating Win Streak to begin a new streak.",
+      "values": {
+        "zh-Hans": "\n\n请在常规的角色选择界面选择任意角色，然后点击「轮换连胜」开始新的连胜。",
+        "zh-Hant": "\n\n請在一般的角色選擇畫面選擇任意角色，然後點擊「輪換連勝」開始新的連勝。",
+        "ja": "\n\n通常のキャラクター選択画面で好きなキャラクターを選び、「ローテーション連勝」を選択すると新しい連勝を始められます。",
+        "ko": "\n\n일반 캐릭터 선택 화면에서 아무 캐릭터나 고른 뒤 '순환 연승'을 선택하면 새 연승을 시작합니다.",
+        "es": "\n\nElige cualquier personaje en la pantalla normal de selección y luego selecciona Racha de victorias rotativa para empezar una nueva racha.",
+        "fr": "\n\nChoisissez n'importe quel personnage sur l'écran de sélection habituel, puis sélectionnez Série de victoires tournante pour commencer une nouvelle série.",
+        "de": "\n\nWähle auf dem normalen Charakterauswahlbildschirm einen beliebigen Charakter und dann Rotierende Siegesserie, um eine neue Serie zu beginnen.",
+        "uk": "\n\nВиберіть будь-якого персонажа на звичайному екрані вибору персонажа, а потім натисніть «Ротаційна серія перемог», щоб почати нову серію.",
+        "ru": "\n\nВыберите любого персонажа на обычном экране выбора персонажа, затем нажмите «Ротационная серия побед», чтобы начать новую серию.",
+        "hu": "\n\nVálassz bármelyik karaktert a szokásos karakterválasztó képernyőn, majd válaszd a Forgó győzelmi sorozat gombot egy új sorozat indításához.",
+        "pl": "\n\nWybierz dowolną postać na zwykłym ekranie wyboru postaci, a potem wybierz Rotacyjną serię zwycięstw, aby rozpocząć nową serię.",
+        "vi": "\n\nHãy chọn bất kỳ nhân vật nào ở màn hình chọn nhân vật thông thường, rồi chọn Chuỗi Thắng Luân Phiên để bắt đầu chuỗi mới."
+      }
     }
   ]
 }

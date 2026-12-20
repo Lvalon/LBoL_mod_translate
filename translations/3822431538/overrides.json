@@ -6323,7 +6323,7 @@
         "de": "Karten des bei |Eine verwandelnde Begegnung| gewählten Charakters können in Kartenbelohnungen und Läden auftauchen.\nDieses Ausstellungsstück kann nicht entfernt werden.",
         "uk": "Карти персонажа, вибраного в події |Зустріч, що змінює подобу|, можуть з’являтися серед карт-нагород і в крамницях.\nЦей експонат неможливо втратити.",
         "ru": "Карты персонажа, выбранного в событии |Встреча, меняющая облик|, могут появляться в наградах и магазинах.\nЭтот экспонат невозможно потерять.",
-        "hu": "Az |Alakváltó találkozás| során választott karakter kártyái megjelenhetnek a kártyajutalmak között és a boltokban.\nEz a futam végéig tart.",
+        "hu": "Az |Alakváltó találkozás| során választott karakter kártyái megjelenhetnek a kártyajutalmak között és a boltokban.\nEzt a Kiállítási tárgyat nem lehet elvenni.",
         "pl": "Karty postaci wybranej w wydarzeniu |Przemieniające spotkanie| mogą pojawiać się w nagrodach kart i sklepach.\nTen eksponat nie może zostać utracony.",
         "vi": "Bài của nhân vật đã chọn trong |Cuộc Gặp Đổi Dạng| có thể xuất hiện trong bài thưởng và cửa hàng.\nKhông thể mất Chứng Vật này."
       }
@@ -6381,7 +6381,7 @@
         "de": "Verliere ab |Natürlichem Zug| {Value1} zu Beginn jedes natürlichen Zugs {Value2} Leben. Erhöhe diesen Verlust anschließend für den restlichen Kampf jeweils um {Value2}. In jedem weiteren Akt setzt dies {Value3} |Natürliche Züge| früher ein.\nDieses Ausstellungsstück kann nicht entfernt werden.",
         "uk": "Починаючи з |Природного Ходу| {Value1}, на початку природного ходу втрачай {Value2} життя, а потім збільшуй цю втрату на {Value2} до кінця бою. У кожному наступному акті ефект починається на {Value3} |Природних Ходів| раніше.\nЦей експонат неможливо втратити.",
         "ru": "Начиная с |Обычного хода| {Value1}, в начале обычного хода теряешь {Value2} здоровья, после чего величина потери растёт на {Value2} до конца боя. В каждом следующем акте это начинается на {Value3} |Обычных ходов| раньше.\nЭтот экспонат невозможно потерять.",
-        "hu": "A(z) {Value1}. |Természetes Fordulótól| kezdve minden természetes forduló elején veszíts {Value2} életet, majd a harc hátralevő részére növeld ezt a veszteséget {Value2} értékkel. Minden következő felvonásban {Value3} |Természetes Fordulóval| korábban kezdődik.\nEz a futam végéig tart.",
+        "hu": "A(z) {Value1}. |Természetes Fordulótól| kezdve minden természetes forduló elején veszíts {Value2} életet, majd a harc hátralevő részére növeld ezt a veszteséget {Value2} értékkel. Minden következő felvonásban {Value3} |Természetes Fordulóval| korábban kezdődik.\nEzt a Kiállítási tárgyat nem lehet elvenni.",
         "pl": "Od {Value1}. |Naturalnej Tury| trać {Value2} życia na początku naturalnej tury, po czym zwiększ tę stratę o {Value2} do końca walki. W każdym kolejnym akcie efekt zaczyna się o {Value3} |Naturalnych Tur| wcześniej.\nTen eksponat nie może zostać utracony.",
         "vi": "Kể từ |Lượt Thường| thứ {Value1}, mất {Value2} sinh lực vào đầu lượt thường, rồi tăng lượng mất này thêm {Value2} trong phần còn lại của trận. Mỗi Màn tiếp theo bắt đầu hiệu ứng sớm hơn {Value3} |Lượt Thường|.\nKhông thể mất Chứng Vật này."
       }
@@ -6729,7 +6729,7 @@
         "de": "Erhalte zu Kampfbeginn |Siebentägige Ausleihe|.\nDieses Ausstellungsstück kann nicht entfernt werden.",
         "uk": "На початку бою отримай |Семиденний Абонемент|.\nЦей експонат неможливо втратити.",
         "ru": "В начале боя даёт |Семидневный абонемент|.\nЭтот экспонат невозможно потерять.",
-        "hu": "A harc kezdetén szerezz |Hétnapos Kölcsönzést|.\nEz a futam végéig tart.",
+        "hu": "A harc kezdetén szerezz |Hétnapos Kölcsönzést|.\nEzt a Kiállítási tárgyat nem lehet elvenni.",
         "pl": "Na początku walki zyskaj |Siedmiodniowe Wypożyczenie|.\nTen eksponat nie może zostać utracony.",
         "vi": "Khi bắt đầu trận, nhận |Mượn Sách Bảy Ngày|.\nKhông thể mất Chứng Vật này."
       }
@@ -7011,15 +7011,15 @@
       "source": "Mythic exhibits stolen by the culprit:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nThis Exhibit cannot be lost.",
       "sourceResource": "ExhibitsEn.yaml",
       "values": {
-        "zh-Hans": "被犯人偷走的神话展品：\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\n不会丢失。",
-        "zh-Hant": "被犯人偷走的神話展品：\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\n不會丟失。",
+        "zh-Hans": "被犯人偷走的秘宝：\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\n不会丢失。",
+        "zh-Hant": "被犯人偷走的秘寶：\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\n不會丟失。",
         "ko": "범인이 훔친 신화 등급 전시품:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\n이 전시품은 잃어버리지 않습니다.",
-        "es": "Exhibiciones míticas robadas por la culpable:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nEsta exhibición no se puede perder.",
-        "fr": "Merveilles mythiques volées par la coupable :\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nCette merveille ne peut pas être perdue.",
+        "es": "Exhibiciones de categoría Mítico raro robadas por la culpable:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nEsta exhibición no se puede perder.",
+        "fr": "Merveilles de rareté Rare Mythique volées par la coupable :\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nCette merveille ne peut pas être perdue.",
         "de": "Vom Täter gestohlene mythische Ausstellungsstücke:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nDieses Ausstellungsstück kann nicht entfernt werden.",
         "uk": "Міфічні експонати, викрадені злочинницею:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nЦей експонат неможливо втратити.",
         "ru": "Мифические экспонаты, украденные виновницей:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nЭтот экспонат невозможно потерять.",
-        "hu": "A tettes által ellopott mitikus kiállítási tárgyak:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nEz a futam végéig tart.",
+        "hu": "A tettes által ellopott Mítikusan ritka kiállítási tárgyak:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nEzt a Kiállítási tárgyat nem lehet elvenni.",
         "pl": "Mityczne eksponaty skradzione przez sprawczynię:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nTen eksponat nie może zostać utracony.",
         "vi": "Chứng Vật Cực Hiếm bị thủ phạm đánh cắp:\n|{StolenExhibit1}|\n|{StolenExhibit2}|\n|{StolenExhibit3}|\n|{StolenExhibit4}|\n|{StolenExhibit5}|\n|{StolenExhibit6}|\nKhông thể mất Chứng Vật này."
       }
@@ -12800,15 +12800,15 @@
       "source": "[Blue Pill] Gain {0} maximum life. Reveal all the Mythical exhibits stolen by the culprit.",
       "sourceResource": "events/DebutEn.yaml",
       "values": {
-        "zh-Hans": "【蓝色药丸】获得 {0} 点最大生命，揭示犯人盗走的所有神话展品。",
-        "zh-Hant": "【藍色藥丸】獲得 {0} 點最大生命，揭示犯人盜走的所有神話展品。",
+        "zh-Hans": "【蓝色药丸】获得 {0} 点最大生命，揭示犯人盗走的所有秘宝。",
+        "zh-Hant": "【藍色藥丸】獲得 {0} 點最大生命，揭示犯人盜走的所有秘寶。",
         "ko": "[파란 알약] 최대 체력을 {0} 얻습니다. 범인이 훔친 신화 등급 전시품을 모두 공개합니다.",
-        "es": "[Píldora azul] Gana {0} de vida máxima. Revela todas las exhibiciones míticas robadas por la culpable.",
-        "fr": "[Pilule bleue] Gagnez {0} points de vie maximale. Révélez toutes les merveilles mythiques volées par la coupable.",
+        "es": "[Píldora azul] Gana {0} de vida máxima. Revela todas las exhibiciones de categoría Mítico raro robadas por la culpable.",
+        "fr": "[Pilule bleue] Gagnez {0} points de vie maximale. Révélez toutes les merveilles de rareté Rare Mythique volées par la coupable.",
         "de": "[Blaue Pille] Erhalte {0} maximales Leben. Enthülle alle gestohlenen mythischen Ausstellungsstücke.",
         "uk": "[Синя пігулка] Отримай {0} максимуму життя. Дізнайся про всі міфічні експонати, які викрала злочинниця.",
         "ru": "[Синяя таблетка] Получи {0} максимального здоровья. Узнай, какие мифические экспонаты украла виновница.",
-        "hu": "[Kék pirula] Szerezz {0} maximális életet. Fedd fel a tettes által ellopott összes mitikus kiállítási tárgyat.",
+        "hu": "[Kék pirula] Szerezz {0} maximális életet. Fedd fel a tettes által ellopott összes Mítikusan ritka kiállítási tárgyat.",
         "pl": "[Niebieska pigułka] Zyskaj {0} maksymalnego życia. Odkryj wszystkie mityczne eksponaty skradzione przez sprawczynię.",
         "vi": "[Viên Thuốc Xanh] Nhận {0} sinh lực tối đa. Hé lộ mọi Chứng Vật Cực Hiếm bị thủ phạm đánh cắp."
       }
@@ -12828,8 +12828,8 @@
       "source": "You feel refreshed, which lets you recall all the stolen exhibits that possessed a mythical-level power: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
       "sourceResource": "events/DebutEn.yaml",
       "values": {
-        "zh-Hans": "你神清气爽，想起了失窃的所有拥有神话力量的展品：|{0}|、|{1}|、|{2}|、|{3}|、|{4}|、|{5}|。",
-        "zh-Hant": "你神清氣爽，想起了失竊的所有擁有神話力量的展品：|{0}|、|{1}|、|{2}|、|{3}|、|{4}|、|{5}|。",
+        "zh-Hans": "你神清气爽，想起了失窃的所有拥有秘宝级力量的展品：|{0}|、|{1}|、|{2}|、|{3}|、|{4}|、|{5}|。",
+        "zh-Hant": "你神清氣爽，想起了失竊的所有擁有秘寶級力量的展品：|{0}|、|{1}|、|{2}|、|{3}|、|{4}|、|{5}|。",
         "ko": "정신이 맑아지면서 도난당한 신화급 힘의 전시품이 모두 떠오릅니다: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
         "es": "Te sientes renovada y recuerdas todas las exhibiciones robadas que poseían un poder mítico: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
         "fr": "Vous vous sentez revigorée, ce qui vous permet de vous rappeler toutes les merveilles volées qui possédaient un pouvoir mythique : |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
@@ -12838,7 +12838,7 @@
         "ru": "Ты чувствуешь прилив сил и вспоминаешь все украденные экспонаты мифической силы: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
         "hu": "Felfrissülsz, és eszedbe jut az összes ellopott, mitikus erejű kiállítási tárgy: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
         "pl": "Czujesz się odświeżona i przypominasz sobie wszystkie skradzione eksponaty o mitycznej mocy: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|.",
-        "vi": "Bạn thấy tỉnh táo hẳn và nhớ ra mọi Chứng Vật bị đánh cắp mang sức mạnh Thần Thoại: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|."
+        "vi": "Bạn thấy tỉnh táo hẳn và nhớ ra mọi Chứng Vật bị đánh cắp mang sức mạnh cấp Cực Hiếm: |{0}|, |{1}|, |{2}|, |{3}|, |{4}|, |{5}|."
       }
     },
     {

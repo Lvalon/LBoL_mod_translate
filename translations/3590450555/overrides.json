@@ -394,18 +394,18 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "対象に {Damage} ダメージを与え、他の全ての敵に {Value1} ダメージを与える。",
+      "source": "対象に {Damage} ダメージを与え、他の全ての敵に {HalfDamage} ダメージを与える。",
       "sourceResource": "CardsJa.yaml",
       "values": {
-        "zh-Hant": "造成 {Damage} 傷害，並對其他敵人造成 {Value1} 傷害（一半傷害）",
-        "es": "Inflige {Damage} de daño al objetivo y {Value1} de daño a cada uno de los demás enemigos.",
-        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à la cible et {Value1} dégât{Value1:plural one='' other='s'} à chaque autre ennemi.",
-        "de": "Füge dem Ziel {Damage} Schaden und allen übrigen Feinden {Value1} Schaden zu.",
-        "uk": "Завдає цілі {Damage} шкоди, а всім іншим ворогам — {Value1} шкоди.",
-        "ru": "Наносит цели {Damage} урона, а всем остальным врагам — {Value1} урона.",
-        "hu": "{Damage} sebzést okoz a célpontnak és {Value1} sebzést az összes többi ellenfélnek.",
-        "pl": "Zadaj celowi {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}, a wszystkim pozostałym wrogom {Value1:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
-        "vi": "Gây {Damage} sát thương cho mục tiêu và {Value1} sát thương cho mỗi kẻ địch còn lại."
+        "zh-Hant": "造成 {Damage} 傷害，並對其他敵人造成 {HalfDamage} 傷害（一半傷害）",
+        "es": "Inflige {Damage} de daño al objetivo y {HalfDamage} de daño a cada uno de los demás enemigos.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'} à la cible et {HalfDamage} dégât{HalfDamage:plural one='' other='s'} à chaque autre ennemi.",
+        "de": "Füge dem Ziel {Damage} Schaden und allen übrigen Feinden {HalfDamage} Schaden zu.",
+        "uk": "Завдає цілі {Damage} шкоди, а всім іншим ворогам — {HalfDamage} шкоди.",
+        "ru": "Наносит цели {Damage} урона, а всем остальным врагам — {HalfDamage} урона.",
+        "hu": "{Damage} sebzést okoz a célpontnak és {HalfDamage} sebzést az összes többi ellenfélnek.",
+        "pl": "Zadaj celowi {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}, a wszystkim pozostałym wrogom {HalfDamage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.",
+        "vi": "Gây {Damage} sát thương cho mục tiêu và {HalfDamage} sát thương cho mỗi kẻ địch còn lại."
       }
     },
     {
@@ -740,6 +740,35 @@
       "path": [
         "SampleCharacterUnplayable",
         "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">（{PowerGain}）を得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "|在手中時|: {PlayerName} 的回合結束時，獲得相當於 {Value2} 分之一的已損失生命值的<sprite=\"Point\" name=\"Power\">（{PowerGain}）",
+        "es": "|En la mano|: Al final del turno de {PlayerName}, gana <sprite=\"Point\" name=\"Power\"> equivalente a 1/{Value2} de la vida que le falte ({PowerGain}).",
+        "fr": "|En main| : à la fin du tour de {PlayerName}, gagnez un montant de <sprite=\"Point\" name=\"Power\"> égal à 1/{Value2} de ses points de vie manquants ({PowerGain}).",
+        "de": "|Auf der Hand|: Erhalte am Ende von {PlayerName}s Zug <sprite=\"Point\" name=\"Power\"> in Höhe von 1/{Value2} ihres fehlenden Lebens ({PowerGain}).",
+        "uk": "|Поки в руці|: наприкінці ходу персонажа {PlayerName} отримуєш <sprite=\"Point\" name=\"Power\"> у розмірі 1/{Value2} від її відсутнього здоров’я ({PowerGain}).",
+        "ru": "|Пока в руке|: в конце хода персонажа {PlayerName} получите <sprite=\"Point\" name=\"Power\"> в размере 1/{Value2} её недостающего здоровья ({PowerGain}).",
+        "hu": "|A kézben|: {PlayerName} köre végén a hiányzó életereje 1/{Value2}-ének megfelelő <sprite=\"Point\" name=\"Power\"> pontot kap ({PowerGain}).",
+        "pl": "|W ręce|: na koniec tury postaci {PlayerName} zyskaj <sprite=\"Point\" name=\"Power\"> w ilości równej 1/{Value2} jej brakującego życia ({PowerGain}).",
+        "vi": "|Khi ở trên tay|: Cuối lượt của {PlayerName}, nhận <sprite=\"Point\" name=\"Power\"> bằng 1/{Value2} lượng HP còn thiếu của cô ấy ({PowerGain})."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterUnplayable",
+        "NonbattleDescription"
       ],
       "sourceLocale": "ja",
       "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">を得る。",
@@ -1989,18 +2018,18 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "敵に {Damage} ダメージを与える。\n|退治|時：他の全ての敵に3倍のダメージを与える。",
+      "source": "敵に {Damage} ダメージを与える。\n|退治|時：他の全ての敵に3倍のダメージ（{TribleDamage}）を与える。",
       "sourceResource": "CardsJa.yaml",
       "values": {
-        "zh-Hant": "對敵人造成 {Damage} 傷害\n|退治|時：對其他敵人造成3倍傷害.",
-        "es": "Inflige {Damage} de daño.\n|Exterminar|: Inflige el triple de daño a cada uno de los demás enemigos.",
-        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n|Extermination| : infligez trois fois ces dégâts à chaque autre ennemi.",
-        "de": "Verursache {Damage} Schaden.\n|Auslöschung|: Füge allen übrigen Feinden dreimal so viel Schaden zu.",
-        "uk": "Завдає {Damage} шкоди.\n|Страта|: завдає потрійної шкоди всім іншим ворогам.",
-        "ru": "Наносит {Damage} урона.\n|Избавление|: нанесите втрое больше урона всем остальным врагам.",
-        "hu": "{Damage} sebzést okoz.\n|Kiutasít|: Háromszor ekkora sebzést okoz az összes többi ellenfélnek.",
-        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Łowca|: Zadaj trzykrotnie większe obrażenia wszystkim pozostałym wrogom.",
-        "vi": "Gây {Damage} sát thương.\n|Diệt Trừ|: Gây sát thương gấp 3 lần cho mỗi kẻ địch còn lại."
+        "zh-Hant": "對敵人造成 {Damage} 傷害\n|退治|時：對其他敵人造成3倍（{TribleDamage}）傷害.",
+        "es": "Inflige {Damage} de daño.\n|Exterminar|: Inflige el triple de daño ({TribleDamage}) a cada uno de los demás enemigos.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\n|Extermination| : infligez trois fois ces dégâts ({TribleDamage}) à chaque autre ennemi.",
+        "de": "Verursache {Damage} Schaden.\n|Auslöschung|: Füge allen übrigen Feinden dreimal so viel Schaden ({TribleDamage}) zu.",
+        "uk": "Завдає {Damage} шкоди.\n|Страта|: завдає потрійної шкоди ({TribleDamage}) всім іншим ворогам.",
+        "ru": "Наносит {Damage} урона.\n|Избавление|: нанесите втрое больше урона ({TribleDamage}) всем остальным врагам.",
+        "hu": "{Damage} sebzést okoz.\n|Kiutasít|: Háromszor ekkora sebzést ({TribleDamage}) okoz az összes többi ellenfélnek.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\n|Łowca|: Zadaj trzykrotnie większe obrażenia ({TribleDamage}) wszystkim pozostałym wrogom.",
+        "vi": "Gây {Damage} sát thương.\n|Diệt Trừ|: Gây sát thương gấp 3 lần ({TribleDamage}) cho mỗi kẻ địch còn lại."
       }
     },
     {
@@ -2685,6 +2714,35 @@
         "Description"
       ],
       "sourceLocale": "ja",
+      "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|（{LostHp}）を与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "本回合結束時，對所有敵人造成相當於已損失生命值的|鎖定|（{LostHp}）",
+        "es": "Al final de este turno, aplica a todos los enemigos una cantidad de |Marcado| igual a la vida perdida ({LostHp}).",
+        "fr": "À la fin du tour, appliquez à chaque ennemi autant de |Verrouillé| que de vie perdue ({LostHp}).",
+        "de": "Belege am Ende dieses Zuges alle Feinde mit so viel |Anvisieren|, wie du Leben verloren hast ({LostHp}).",
+        "uk": "Наприкінці цього ходу накладає на всіх ворогів стільки ефекту |Ціль|, скільки здоров’я втрачено ({LostHp}).",
+        "ru": "В конце этого хода наложите на всех врагов столько |Захвата|, сколько здоровья потеряно ({LostHp}).",
+        "hu": "A kör végén az elvesztett életerővel ({LostHp}) egyenlő |Rögzítést| tesz minden ellenfélre.",
+        "pl": "Na koniec tej tury nałóż na wszystkich wrogów tyle |Namiaru|, ile utracono życia ({LostHp}).",
+        "vi": "Cuối lượt này, áp dụng |Bị Nhắm Tới| lên mọi kẻ địch bằng lượng HP đã mất ({LostHp})."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC16",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "ja",
       "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|を与える。",
       "sourceResource": "CardsJa.yaml",
       "values": {
@@ -2743,6 +2801,35 @@
         "Description"
       ],
       "sourceLocale": "ja",
+      "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|（{ExileCount}）を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|（{ExileCount}）を失い、同額のダメージを受ける。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "每個回合開始時，獲得相當於|放逐區|卡牌數量的|火力|及|靈力|（{ExileCount}）。\n每個回合結束時，失去相當於|放逐區|卡牌數量的|火力|（{ExileCount}），並受到等量傷害。",
+        "es": "Al inicio de cada turno, gana tanto |Poder| y |Espíritu| como cartas haya en la zona de |Exilio| ({ExileCount}).\nAl final de cada turno, pierde tanto |Poder| como cartas haya en la zona de |Exilio| ({ExileCount}) y recibe la misma cantidad de daño.",
+        "fr": "Au début de chaque tour, gagnez autant de |Puissance| et d’|Esprit| qu’il y a de cartes dans la |Zone d'Exil| ({ExileCount}).\nÀ la fin de chaque tour, perdez autant de |Puissance| qu’il y a de cartes dans la |Zone d'Exil| ({ExileCount}) et subissez autant de dégâts.",
+        "de": "Erhalte zu Beginn jedes Zuges so viel |Feuerkraft| und |Geist|, wie Karten im |Exil| liegen ({ExileCount}).\nVerliere am Ende jedes Zuges so viel |Feuerkraft|, wie Karten im |Exil| liegen ({ExileCount}), und erleide ebenso viel Schaden.",
+        "uk": "На початку кожного ходу отримуєш |Сили| та |Духу| за кількістю карт у зоні «|Вилучені Карти|» ({ExileCount}).\nНаприкінці кожного ходу втрачаєш |Силу| за кількістю карт у зоні «|Вилучені Карти|» ({ExileCount}) й отримуєш стільки ж шкоди.",
+        "ru": "В начале каждого хода получите |Огневой мощи| и |Духовности| по числу карт в зоне «|Изгнание|» ({ExileCount}).\nВ конце каждого хода потеряйте |Огневую мощь| по числу карт в зоне «|Изгнание|» ({ExileCount}) и получите столько же урона.",
+        "hu": "Minden kör elején a |Száműz| területén lévő kártyák számával ({ExileCount}) egyenlő |Tűzerőt| és |Lelket| kap.\nMinden kör végén a |Száműz| területén a kártyák számával ({ExileCount}) egyenlő |Tűzerőt| veszít, és ugyanennyi sebzést szenved.",
+        "pl": "Na początku każdej tury zyskaj tyle |Mocy| i |Uduchowienia|, ile kart znajduje się w strefie „|Wygnanie|” ({ExileCount}).\nNa koniec każdej tury strać tyle |Mocy|, ile kart znajduje się w strefie „|Wygnanie|” ({ExileCount}), i otrzymaj tyle samo obrażeń.",
+        "vi": "Đầu mỗi lượt, nhận |Hỏa Lực| và |Linh Lực| bằng số lá trong |Khu Trục Xuất| ({ExileCount}).\nCuối mỗi lượt, mất |Hỏa Lực| bằng số lá trong |Khu Trục Xuất| ({ExileCount}) và chịu lượng sát thương tương đương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC17",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "ja",
       "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|を失い、同額のダメージを受ける。",
       "sourceResource": "CardsJa.yaml",
       "values": {
@@ -2799,6 +2886,35 @@
       "path": [
         "SampleCharacterC18",
         "Description"
+      ],
+      "sourceLocale": "ja",
+      "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージ（{MaxHpDamage}）を全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {
+        "zh-Hant": "|抽到時|：將{PlayerName}的生命設為{Value1}，獲得50%吸血直到回合結束。對所有敵人造成{Damage}點傷害，並對所有敵人額外造成相當於{PlayerName}最大生命的傷害（{MaxHpDamage}）。\n無視|光學迷彩|的效果。\n|退治|：回復全部生命。",
+        "es": "|Al robarla|: Fija la vida de {PlayerName} en {Value1} y gana un 50% de robo de vida hasta el final del turno. Inflige {Damage} de daño a cada enemigo y daño adicional igual a la vida máxima de {PlayerName} ({MaxHpDamage}) a cada enemigo.\nIgnora los efectos de |Camuflaje óptico|.\n|Exterminar|: Recupera toda la vida.",
+        "fr": "|À la pioche| : fixez la vie de {PlayerName} à {Value1} et gagnez 50% de vol de vie jusqu’à la fin du tour. Infligez {Damage} dégâts à chaque ennemi, puis des dégâts supplémentaires égaux à la vie maximale de {PlayerName} ({MaxHpDamage}) à chacun.\nIgnore les effets de |Camouflage Optique|.\n|Extermination| : restaurez toute la vie.",
+        "de": "|Beim Ziehen|: Setze {PlayerName}s Leben auf {Value1} und erhalte bis zum Ende des Zuges 50% Lebensraub. Füge allen Feinden {Damage} Schaden und zusätzlichen Schaden in Höhe von {PlayerName}s maximalem Leben ({MaxHpDamage}) zu.\nIgnoriert die Effekte von |Optische Tarnung|.\n|Auslöschung|: Stelle dein Leben vollständig wieder her.",
+        "uk": "|Під час добору|: встановлює здоров’я персонажа {PlayerName} на {Value1} і дає 50% вампіризму до кінця ходу. Завдає кожному ворогу {Damage} шкоди та додаткової шкоди в розмірі максимального здоров’я персонажа {PlayerName} ({MaxHpDamage}).\nІгнорує дію |Оптичного Камуфляжу|.\n|Страта|: повністю відновлює здоров’я.",
+        "ru": "|При взятии|: установите здоровье персонажа {PlayerName} на {Value1} и получите 50% вампиризма до конца хода. Нанесите каждому врагу {Damage} урона и дополнительный урон, равный максимальному здоровью персонажа {PlayerName} ({MaxHpDamage}).\nИгнорирует эффекты |Оптического камуфляжа|.\n|Избавление|: полностью восстановите здоровье.",
+        "hu": "|Húzáskor|: {PlayerName} életerejét {Value1} pontra állítja, és a kör végéig 50% életlopást ad. Minden ellenfélnek {Damage} sebzést okoz, valamint {PlayerName} maximális életerejével egyenlő további sebzést ({MaxHpDamage}).\nFigyelmen kívül hagyja az |Optikai Álca| hatásait.\n|Kiutasít|: Teljesen helyreállítja az életerőt.",
+        "pl": "|Przy dobraniu|: ustaw życie postaci {PlayerName} na {Value1} i zyskaj 50% kradzieży życia do końca tury. Zadaj każdemu wrogowi {Damage} obrażeń oraz dodatkowe obrażenia równe maksymalnemu życiu postaci {PlayerName} ({MaxHpDamage}).\nIgnoruje efekty |Kamuflażu Optycznego|.\n|Łowca|: Odzyskaj pełnię życia.",
+        "vi": "|Khi bốc|: Đặt HP của {PlayerName} thành {Value1}, nhận 50% hút máu đến hết lượt. Gây {Damage} sát thương và thêm sát thương bằng HP tối đa của {PlayerName} ({MaxHpDamage}) cho mỗi kẻ địch.\nBỏ qua hiệu ứng của |Ngụy Trang Quang Học|.\n|Diệt Trừ|: Hồi đầy HP."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC18",
+        "NonbattleDescription"
       ],
       "sourceLocale": "ja",
       "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージを全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
@@ -3178,76 +3294,18 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "Whenever {PlayerName} takes damage, gain 3 life. ",
+      "source": "Whenever {PlayerName} takes damage, gain {Level} life. ",
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
-        "zh-Hant": "每當{PlayerName}受到傷害時，回復3點生命。",
-        "es": "Cada vez que {PlayerName} reciba daño, recupera 3 de vida.",
-        "fr": "Chaque fois que {PlayerName} subit des dégâts, elle regagne 3 points de vie.",
-        "de": "Jedes Mal, wenn {PlayerName} Schaden erleidet, stellt sie 3 Leben wieder her.",
-        "uk": "Щоразу, коли {PlayerName} отримує шкоду, вона відновлює 3 здоров’я.",
-        "ru": "Каждый раз, когда {PlayerName} получает урон, она восстанавливает 3 здоровья.",
-        "hu": "Valahányszor {PlayerName} sebzést szenved, 3 életerőt gyógyul.",
-        "pl": "Gdy postać {PlayerName} otrzyma obrażenia, odzyskuje 3 punkty życia.",
-        "vi": "Mỗi khi {PlayerName} chịu sát thương, cô ấy hồi 3 HP."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "StatusEffectsEn.yaml",
-        "StatusEffectsJa.yaml",
-        "StatusEffectsKo.yaml",
-        "StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacter355",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Celestial Peach+",
-      "sourceResource": "StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "仙桃+",
-        "es": "Melocotón celestial+",
-        "fr": "Pêche Céleste+",
-        "de": "Himmlischer Pfirsich+",
-        "uk": "Небесний Персик+",
-        "ru": "Небесный персик+",
-        "hu": "Mennyei Barack+",
-        "pl": "Rajska Brzoskwinia+",
-        "vi": "Đào Tiên+"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "StatusEffectsEn.yaml",
-        "StatusEffectsJa.yaml",
-        "StatusEffectsKo.yaml",
-        "StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacter355",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Whenever {PlayerName} takes damage, gain 5 life. ",
-      "sourceResource": "StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "每當{PlayerName}受到傷害時，回復5點生命。",
-        "es": "Cada vez que {PlayerName} reciba daño, recupera 5 de vida.",
-        "fr": "Chaque fois que {PlayerName} subit des dégâts, elle regagne 5 points de vie.",
-        "de": "Jedes Mal, wenn {PlayerName} Schaden erleidet, stellt sie 5 Leben wieder her.",
-        "uk": "Щоразу, коли {PlayerName} отримує шкоду, вона відновлює 5 здоров’я.",
-        "ru": "Каждый раз, когда {PlayerName} получает урон, она восстанавливает 5 здоровья.",
-        "hu": "Valahányszor {PlayerName} sebzést szenved, 5 életerőt gyógyul.",
-        "pl": "Gdy postać {PlayerName} otrzyma obrażenia, odzyskuje 5 punktów życia.",
-        "vi": "Mỗi khi {PlayerName} chịu sát thương, cô ấy hồi 5 HP."
+        "zh-Hant": "每當{PlayerName}受到傷害時，回復{Level}點生命。",
+        "es": "Cada vez que {PlayerName} reciba daño, recupera {Level} de vida.",
+        "fr": "Chaque fois que {PlayerName} subit des dégâts, elle regagne {Level} point{Level:plural one='' other='s'} de vie.",
+        "de": "Jedes Mal, wenn {PlayerName} Schaden erleidet, stellt sie {Level} Leben wieder her.",
+        "uk": "Щоразу, коли {PlayerName} отримує шкоду, вона відновлює {Level} здоров’я.",
+        "ru": "Каждый раз, когда {PlayerName} получает урон, она восстанавливает {Level} здоровья.",
+        "hu": "Valahányszor {PlayerName} sebzést szenved, {Level} életerőt gyógyul.",
+        "pl": "Gdy postać {PlayerName} otrzyma obrażenia, odzyskuje {Level:plural one='% punkt życia' few='% punkty życia' many='% punktów życia'}.",
+        "vi": "Mỗi khi {PlayerName} chịu sát thương, cô ấy hồi {Level} HP."
       }
     },
     {
@@ -3364,64 +3422,6 @@
         "hu": "{PlayerName} köre elején válassz 1 lapot 3 véletlen ritka kártya közül, és vedd a kezedbe.",
         "pl": "Na początku tury postaci {PlayerName} wybierz 1 spośród 3 losowych rzadkich kart i dodaj ją do ręki.",
         "vi": "Đầu lượt của {PlayerName}, chọn 1 lá trong số 3 lá hiếm ngẫu nhiên để thêm lên tay."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "StatusEffectsEn.yaml",
-        "StatusEffectsJa.yaml",
-        "StatusEffectsKo.yaml",
-        "StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterEX2",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Exceptional Luck+",
-      "sourceResource": "StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "鴻運+",
-        "es": "Suerte excepcional+",
-        "fr": "Chance exceptionnelle+",
-        "de": "Außergewöhnliches Glück+",
-        "uk": "Виняткова удача+",
-        "ru": "Исключительная удача+",
-        "hu": "Kivételes szerencse+",
-        "pl": "Wyjątkowe szczęście+",
-        "vi": "Hồng Vận+"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "StatusEffectsEn.yaml",
-        "StatusEffectsJa.yaml",
-        "StatusEffectsKo.yaml",
-        "StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterEX2",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of {PlayerName}'s turn, choose 1 of 5 random Rare cards to add to the hand.",
-      "sourceResource": "StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "{PlayerName}的回合開始時，從5張隨機的稀有牌中選擇1張加入手中。",
-        "es": "Al inicio del turno de {PlayerName}, elige 1 de entre 5 cartas raras al azar y añádela a la mano.",
-        "fr": "Au début du tour de {PlayerName}, choisissez 1 carte parmi 5 cartes rares aléatoires et ajoutez-la à votre main.",
-        "de": "Wähle zu Beginn von {PlayerName}s Zug 1 von 5 zufälligen seltenen Karten und nimm sie auf die Hand.",
-        "uk": "На початку ходу персонажа {PlayerName} вибираєш 1 карту з 5 випадкових рідкісних карт і додаєш її в руку.",
-        "ru": "В начале хода персонажа {PlayerName} выберите 1 из 5 случайных редких карт и добавьте её в руку.",
-        "hu": "{PlayerName} köre elején válassz 1 lapot 5 véletlen ritka kártya közül, és vedd a kezedbe.",
-        "pl": "Na początku tury postaci {PlayerName} wybierz 1 spośród 5 losowych rzadkich kart i dodaj ją do ręki.",
-        "vi": "Đầu lượt của {PlayerName}, chọn 1 lá trong số 5 lá hiếm ngẫu nhiên để thêm lên tay."
       }
     },
     {
@@ -3700,76 +3700,18 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "At the start of {PlayerName}'s next turn, add 1 |Wake Up!| to the hand. ",
+      "source": "At the start of the turn, add {Level} |Wake Up!| to the hand. ",
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
-        "zh-Hant": "{PlayerName}的下個回合開始時，將1張|起床！|加入手中。",
-        "es": "Al inicio del próximo turno de {PlayerName}, añade 1 copia de |¡Despierta!| a la mano.",
-        "fr": "Au début du prochain tour de {PlayerName}, ajoutez 1 carte |Réveille-toi !| à votre main.",
-        "de": "Füge zu Beginn von {PlayerName}s nächstem Zug 1 × |Wach auf!| deiner Hand hinzu.",
-        "uk": "На початку наступного ходу персонажа {PlayerName} додаєш 1 карту «|Прокидайся!|» у руку.",
-        "ru": "В начале следующего хода персонажа {PlayerName} добавьте 1 карту «|Просыпайся!|» в руку.",
-        "hu": "{PlayerName} a következő köre elején 1 |Ébredj!| kártyát vesz a kezébe.",
-        "pl": "Na początku kolejnej tury postaci {PlayerName} dodaj do ręki 1 kartę |Pobudka!|.",
-        "vi": "Đầu lượt sau của {PlayerName}, thêm 1 lá |Dậy Đi!| lên tay."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "StatusEffectsEn.yaml",
-        "StatusEffectsJa.yaml",
-        "StatusEffectsKo.yaml",
-        "StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterC132",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Awakening of the Earth Spirits+",
-      "sourceResource": "StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "地精的起床+",
-        "es": "El despertar de los espíritus de la tierra+",
-        "fr": "Réveil des esprits de la terre+",
-        "de": "Erwachen der Erdgeister+",
-        "uk": "Пробудження духів землі+",
-        "ru": "Пробуждение духов земли+",
-        "hu": "A földszellemek ébredése+",
-        "pl": "Przebudzenie duchów ziemi+",
-        "vi": "Địa Linh Thức Giấc+"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "StatusEffectsEn.yaml",
-        "StatusEffectsJa.yaml",
-        "StatusEffectsKo.yaml",
-        "StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterC132",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of {PlayerName}'s next turn, add 2 |Wake Up!| to the hand. ",
-      "sourceResource": "StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "{PlayerName}的下個回合開始時，將2張|起床！|加入手中。",
-        "es": "Al inicio del próximo turno de {PlayerName}, añade 2 copias de |¡Despierta!| a la mano.",
-        "fr": "Au début du prochain tour de {PlayerName}, ajoutez 2 cartes |Réveille-toi !| à votre main.",
-        "de": "Füge zu Beginn von {PlayerName}s nächstem Zug 2 × |Wach auf!| deiner Hand hinzu.",
-        "uk": "На початку наступного ходу персонажа {PlayerName} додаєш 2 карти «|Прокидайся!|» у руку.",
-        "ru": "В начале следующего хода персонажа {PlayerName} добавьте 2 карты «|Просыпайся!|» в руку.",
-        "hu": "{PlayerName} a következő köre elején 2 |Ébredj!| kártyát vesz a kezébe.",
-        "pl": "Na początku kolejnej tury postaci {PlayerName} dodaj do ręki 2 karty |Pobudka!|.",
-        "vi": "Đầu lượt sau của {PlayerName}, thêm 2 lá |Dậy Đi!| lên tay."
+        "zh-Hant": "回合開始時，將{Level}張|起床！|加入手中",
+        "es": "Al inicio del turno, añade {Level} |¡Despierta!| a la mano.",
+        "fr": "Au début du tour, ajoutez à votre main {Level} carte{Level:plural one='' other='s'} |Réveille-toi !|.",
+        "de": "Füge zu Beginn des Zuges {Level} × |Wach auf!| deiner Hand hinzu.",
+        "uk": "На початку ходу додаєш у руку {Level:plural one='% карту' few='% карти' many='% карт'} «|Прокидайся!|».",
+        "ru": "В начале хода добавьте в руку {Level:plural one='% карту' few='% карты' many='% карт'} «|Просыпайся!|».",
+        "hu": "A kör elején {Level} |Ébredj!| kártyát vesz a kezébe.",
+        "pl": "Na początku tury dodaj do ręki {Level:plural one='% kartę' few='% karty' many='% kart'} |Pobudka!|.",
+        "vi": "Đầu lượt, thêm {Level} lá |Dậy Đi!| lên tay."
       }
     },
     {
@@ -3874,18 +3816,18 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "At the end of this turn, apply |Lock On| equal to the amount of lost life to each enemy. ",
+      "source": "At the end of this turn, apply |Lock On| equal to the amount of lost life ({LostHp}) to each enemy. ",
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
-        "zh-Hant": "本回合結束時，對所有敵人施加相當於已損失生命的|鎖定|。",
-        "es": "Al final de este turno, aplica a todos los enemigos una cantidad de |Marcado| igual a la vida perdida.",
-        "fr": "À la fin du tour, appliquez à chaque ennemi autant de |Verrouillé| que de vie perdue.",
-        "de": "Belege am Ende dieses Zuges alle Feinde mit so viel |Anvisieren|, wie du Leben verloren hast.",
-        "uk": "Наприкінці цього ходу накладає на всіх ворогів стільки ефекту |Ціль|, скільки здоров’я втрачено.",
-        "ru": "В конце этого хода наложите на всех врагов столько |Захвата|, сколько здоровья потеряно.",
-        "hu": "A kör végén az elvesztett életerővel egyenlő |Rögzítést| tesz minden ellenfélre.",
-        "pl": "Na koniec tej tury nałóż na wszystkich wrogów tyle |Namiaru|, ile utracono życia.",
-        "vi": "Cuối lượt này, áp dụng |Bị Nhắm Tới| lên mọi kẻ địch bằng lượng HP đã mất."
+        "zh-Hant": "本回合結束時，對所有敵人施加相當於已損失生命（{LostHp}）的|鎖定|。",
+        "es": "Al final de este turno, aplica a todos los enemigos una cantidad de |Marcado| igual a la vida perdida ({LostHp}).",
+        "fr": "À la fin du tour, appliquez à chaque ennemi autant de |Verrouillé| que de vie perdue ({LostHp}).",
+        "de": "Belege am Ende dieses Zuges alle Feinde mit so viel |Anvisieren|, wie du Leben verloren hast ({LostHp}).",
+        "uk": "Наприкінці цього ходу накладає на всіх ворогів стільки ефекту |Ціль|, скільки здоров’я втрачено ({LostHp}).",
+        "ru": "В конце этого хода наложите на всех врагов столько |Захвата|, сколько здоровья потеряно ({LostHp}).",
+        "hu": "A kör végén az elvesztett életerővel ({LostHp}) egyenlő |Rögzítést| tesz minden ellenfélre.",
+        "pl": "Na koniec tej tury nałóż na wszystkich wrogów tyle |Namiaru|, ile utracono życia ({LostHp}).",
+        "vi": "Cuối lượt này, áp dụng |Bị Nhắm Tới| lên mọi kẻ địch bằng lượng HP đã mất ({LostHp})."
       }
     },
     {
@@ -3932,18 +3874,18 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area. \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area and take that much damage as well. ",
+      "source": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area ({ExileCount}). \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area ({ExileCount}) and take that much damage as well. ",
       "sourceResource": "StatusEffectsEn.yaml",
       "values": {
-        "zh-Hant": "每個回合開始時，獲得相當於放逐區牌數的|火力|和|靈力|。\n每個回合結束時，失去相當於放逐區牌數的|火力|，並受到等量傷害。",
-        "es": "Al inicio de cada turno, gana tanto |Poder| y |Espíritu| como cartas haya en la zona de Exilio.\nAl final de cada turno, pierde tanto |Poder| como cartas haya en esa zona y recibe la misma cantidad de daño.",
-        "fr": "Au début de chaque tour, gagnez autant de |Puissance| et d’|Esprit| qu’il y a de cartes dans la Zone d'Exil.\nÀ la fin de chaque tour, perdez autant de |Puissance| qu’il y a de cartes dans cette zone et subissez autant de dégâts.",
-        "de": "Erhalte zu Beginn jedes Zuges so viel |Feuerkraft| und |Geist|, wie Karten im Exil liegen.\nVerliere am Ende jedes Zuges so viel |Feuerkraft|, wie Karten im Exil liegen, und erleide ebenso viel Schaden.",
-        "uk": "На початку кожного ходу отримуєш |Сили| та |Духу| за кількістю карт у зоні «Вилучені Карти».\nНаприкінці кожного ходу втрачаєш |Силу| за кількістю карт у цій зоні й отримуєш стільки ж шкоди.",
-        "ru": "В начале каждого хода получите |Огневой мощи| и |Духовности| по числу карт в зоне «Изгнание».\nВ конце каждого хода потеряйте |Огневую мощь| по числу карт в этой зоне и получите столько же урона.",
-        "hu": "Minden kör elején a Száműz területén lévő kártyák számával egyenlő |Tűzerőt| és |Lelket| kap.\nMinden kör végén ugyanitt a kártyák számával egyenlő |Tűzerőt| veszít, és ugyanennyi sebzést szenved.",
-        "pl": "Na początku każdej tury zyskaj tyle |Mocy| i |Uduchowienia|, ile kart znajduje się w strefie „Wygnanie”.\nNa koniec każdej tury strać tyle |Mocy|, ile kart znajduje się w tej strefie, i otrzymaj tyle samo obrażeń.",
-        "vi": "Đầu mỗi lượt, nhận |Hỏa Lực| và |Linh Lực| bằng số lá trong Khu Trục Xuất.\nCuối mỗi lượt, mất |Hỏa Lực| bằng số lá trong khu đó và chịu lượng sát thương tương đương."
+        "zh-Hant": "每個回合開始時，獲得相當於放逐區牌數（{ExileCount}）的|火力|和|靈力|。\n每個回合結束時，失去相當於放逐區牌數（{ExileCount}）的|火力|，並受到等量傷害。",
+        "es": "Al inicio de cada turno, gana tanto |Poder| y |Espíritu| como cartas haya en la zona de Exilio ({ExileCount}).\nAl final de cada turno, pierde tanto |Poder| como cartas haya en esa zona ({ExileCount}) y recibe la misma cantidad de daño.",
+        "fr": "Au début de chaque tour, gagnez autant de |Puissance| et d’|Esprit| qu’il y a de cartes dans la Zone d'Exil ({ExileCount}).\nÀ la fin de chaque tour, perdez autant de |Puissance| qu’il y a de cartes dans cette zone ({ExileCount}) et subissez autant de dégâts.",
+        "de": "Erhalte zu Beginn jedes Zuges so viel |Feuerkraft| und |Geist|, wie Karten im Exil liegen ({ExileCount}).\nVerliere am Ende jedes Zuges so viel |Feuerkraft|, wie Karten im Exil liegen ({ExileCount}), und erleide ebenso viel Schaden.",
+        "uk": "На початку кожного ходу отримуєш |Сили| та |Духу| за кількістю карт у зоні «Вилучені Карти» ({ExileCount}).\nНаприкінці кожного ходу втрачаєш |Силу| за кількістю карт у цій зоні ({ExileCount}) й отримуєш стільки ж шкоди.",
+        "ru": "В начале каждого хода получите |Огневой мощи| и |Духовности| по числу карт в зоне «Изгнание» ({ExileCount}).\nВ конце каждого хода потеряйте |Огневую мощь| по числу карт в этой зоне ({ExileCount}) и получите столько же урона.",
+        "hu": "Minden kör elején a Száműz területén lévő kártyák számával ({ExileCount}) egyenlő |Tűzerőt| és |Lelket| kap.\nMinden kör végén ugyanitt a kártyák számával ({ExileCount}) egyenlő |Tűzerőt| veszít, és ugyanennyi sebzést szenved.",
+        "pl": "Na początku każdej tury zyskaj tyle |Mocy| i |Uduchowienia|, ile kart znajduje się w strefie „Wygnanie” ({ExileCount}).\nNa koniec każdej tury strać tyle |Mocy|, ile kart znajduje się w tej strefie ({ExileCount}), i otrzymaj tyle samo obrażeń.",
+        "vi": "Đầu mỗi lượt, nhận |Hỏa Lực| và |Linh Lực| bằng số lá trong Khu Trục Xuất ({ExileCount}).\nCuối mỗi lượt, mất |Hỏa Lực| bằng số lá trong khu đó ({ExileCount}) và chịu lượng sát thương tương đương."
       }
     },
     {

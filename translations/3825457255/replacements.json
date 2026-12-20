@@ -46,32 +46,6 @@
         "Localization/CardsZhHant.yaml"
       ],
       "path": [
-        "KgT02",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
         "KgU09",
         "UpgradedDescription"
       ],
@@ -252,34 +226,6 @@
       },
       "authorText": {
         "ko": "|늑대털|을 1장 |소멸|시킬 때마다 방어를 {Level} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgC10",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Lose {TextValue1} life.\nGain {Block} |Block|.\nDraw 1 card.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "ライフを{TextValue1}失う。\n{Block}|ブロック|を得る。\nカードを1枚引く。",
-        "ko": "체력을 {TextValue1} 잃습니다.\n|방어|를 {Block} 얻습니다.\n카드를 1장 뽑습니다."
-      },
-      "authorText": {
-        "ja": "ライフを{TextValue1}失う。\n|ブロック|{Block}を得る。\nカードを1枚引く。",
-        "ko": "체력을 {TextValue1} 잃습니다.\n방어를 {Block} 얻습니다.\n카드를 1장 뽑습니다."
       }
     },
     {
@@ -894,32 +840,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgT03",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "KagerouPrototype",
       "resources": [
@@ -1032,58 +952,6 @@
       "authorText": {
         "ja": "|ブロック|{Block}を得る。",
         "ko": "방어를 {Block} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgT04",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgT04",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
       }
     },
     {
@@ -1316,38 +1184,6 @@
     },
     {
       "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/StatusEffectsEn.yaml",
-        "Localization/StatusEffectsJa.yaml",
-        "Localization/StatusEffectsKo.yaml",
-        "Localization/StatusEffectsZhHans.yaml",
-        "Localization/StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "KgFriendRule",
-        "Brief"
-      ],
-      "sourceLocale": "en",
-      "source": "Summoned teammates retained in hand trigger their passive at the end of your turn and gain the Unity shown on their button. Active and ultimate skills pay the displayed Unity; ultimates remove the teammate from combat. Sekibanki selects the lowest-life enemy again before each hit.",
-      "sourceResource": "Localization/StatusEffectsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "召喚済みで手札にあるパートナーは、自分のターン終了時に自動能力を発動し、ボタンに表示された支援度を得る。起動能力と奥義は表示された支援度を消費し、奥義使用後は戦闘から除外する。赤蛮奇の追撃は攻撃ごとに現在のライフが最も低い敵を選び直す。",
-        "ko": "손에 보존된 소환 동료는 내 턴 종료 시 패시브를 발동하고 버튼에 표시된 지원력을 얻습니다. 액티브와 궁극기는 표시된 지원력을 지불하며, 궁극기는 동료를 전투에서 제거합니다. 세키반키는 매 타격 전에 체력이 가장 낮은 적을 다시 선택합니다.",
-        "zh-Hans": "召唤后留在手牌中的同伴，自己的回合结束时结算被动并增加按钮显示的支援度。主动与终结消耗按钮显示的支援度，终结后移出战斗。赤蛮奇每段追击前重新选择当前生命最低的敌人。",
-        "zh-Hant": "召喚後留在手牌中的同伴，自己的回合結束時結算被動並增加按鈕顯示的支援度。主動與終結消耗按鈕顯示的支援度，終結後移出戰鬥。赤蠻奇每段追擊前重新選擇當前生命最低的敵人。"
-      },
-      "authorText": {
-        "ja": "召喚済みで手札にあるパートナーは、自分のターン終了時に自動能力を発動し、ボタンに表示された|支援度|を得る。起動能力と奥義は表示された支援度を消費し、奥義使用後は戦闘から除外する。赤蛮奇の追撃は攻撃ごとに現在のライフが最も低い敵を選び直す。",
-        "ko": "손패에 보존된 소환 동료는 내 턴 종료 시 패시브를 발동하고 버튼에 표시된 지원력을 얻습니다. 액티브와 궁극기는 표시된 지원력을 지불하며, 궁극기는 동료를 전투에서 제거합니다. 세키반키는 매 타격 전에 체력이 가장 낮은 적을 다시 선택합니다.",
-        "zh-Hans": "召唤后留在手牌中的同伴，自己的回合结束时结算被动并增加按钮显示的|支援度|。主动与终结消耗按钮显示的|支援度|，终结后移出战斗。赤蛮奇每段追击前重新选择当前生命最低的敌人。",
-        "zh-Hant": "召喚後留在手牌中的同伴，自己的回合結束時結算被動並增加按鈕顯示的|支援度|。主動與終結消耗按鈕顯示的|支援度|，終結後移出戰鬥。赤蠻奇每段追擊前重新選擇當前生命最低的敵人。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "Card",
       "assembly": "KagerouPrototype",
       "resources": [
@@ -1522,32 +1358,6 @@
         "Localization/CardsZhHant.yaml"
       ],
       "path": [
-        "KgU28",
-        "UpgradedExtraDescription1"
-      ],
-      "sourceLocale": "en",
-      "source": "{FriendA}Gain {TextValue3} |Block| and {TextValue4} |Graze|.{SupportPreview}",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "{FriendA}|방어|를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}"
-      },
-      "authorText": {
-        "ko": "{FriendA}방어를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
         "KgR19",
         "UpgradedDescription"
       ],
@@ -1566,38 +1376,6 @@
         "ko": "뽑을 카드 더미, 버린 카드 더미와 손패의 모든 |늑대털|을 |소멸|시킵니다.\n강화된 |늑대털 옷|을 손패에 넣습니다.\n실제로 |소멸|시킨 수에 따라 희귀도가 정해집니다. 일반: {TextValue1}장, 고급: {TextValue2}장, 희귀: {TextValue3}장.\n|늑대털|이 없으면 사용할 수 없습니다.\n{FurAvailability}",
         "zh-Hans": "|放逐|抽牌堆、弃牌堆和手牌中的所有|狼毛|。\n获得一张已升级的|狼毛|衣，按成功|放逐|的|狼毛|数量决定品质： {TextValue1} 张普通， {TextValue2} 张罕见， {TextValue3} 张稀有。\n没有|狼毛|时不能打出。\n{FurAvailability}",
         "zh-Hant": "|放逐|抽牌堆、棄牌堆和手牌中的所有|狼毛|。\n獲得一張已升級的|狼毛|衣，按成功|放逐|的|狼毛|數量決定品質： {TextValue1} 張普通， {TextValue2} 張罕見， {TextValue3} 張稀有。\n沒有|狼毛|時不能打出。\n{FurAvailability}"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgR18",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "{FriendS}Permanently remove all |Wolf Fur| from this combat, including exile, and from your deck.\n|Exile| all Status and Misfortune cards from your hand, draw pile and discard pile.\nIf at least {FurRewardThreshold} |Wolf Fur| were removed from combat, gain {FurRewardMana} and add |{FlowerMemoryName}| to your hand. It gains |Ethereal| and temporarily costs {FreeMana}.\nAfter being summoned, move this card to the discard pile.\n{FriendP}At the end of your turn: Gain {OneGreenMana} and draw {PassiveDraw} card(s). |Exile| {PassiveExileCount} Status card(s) from your hand.{FumoTurnPreview}",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。\n手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。\nこの戦闘から|狼の毛|を{FurRewardThreshold}枚以上取り除いた場合、{FurRewardMana}を得て、|虚無|を持ち臨時コストが{FreeMana}の|{FlowerMemoryName}|1枚を手札に加える。\n召喚後、このカードを捨て札に移す。\n{FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}",
-        "ko": "{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대털|을 영구적으로 제거합니다.\n손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.\n이번 전투에서 |늑대털|을 {FurRewardThreshold}장 이상 제거했다면 {FurRewardMana}를 얻고 |휘발성|을 부여하고 일시 코스트를 {FreeMana}으로 바꾼 |{FlowerMemoryName}| 1장을 손에 넣습니다.\n소환 후 이 카드를 버린 카드 더미로 옮깁니다.\n{FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}",
-        "zh-Hans": "{FriendS}永久移除本场和牌组中的所有|狼毛|（含放逐区）。\n|放逐|手牌、抽牌堆和弃牌堆中的所有状态牌和厄运牌。\n若本场移除了至少 {FurRewardThreshold} 张|狼毛|，获得{FurRewardMana}，并将一张|{FlowerMemoryName}|加入手中，赋予|虚无|，暂塑为{FreeMana}。\n召唤后移入弃牌堆。\n{FriendP}回合结束时，获得{OneGreenMana}，抽{PassiveDraw}张牌。|放逐|手牌中的 {PassiveExileCount} 张状态牌。{FumoTurnPreview}",
-        "zh-Hant": "{FriendS}永久移除本場和牌組中的所有|狼毛|（含放逐區）。\n|放逐|手牌、抽牌堆和棄牌堆中的所有狀態牌和厄運牌。\n若本場移除了至少 {FurRewardThreshold} 張|狼毛|，獲得{FurRewardMana}，並將一張|{FlowerMemoryName}|加入手中，賦予|虛無|，暫塑為{FreeMana}。\n召喚後移入棄牌堆。\n{FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。{FumoTurnPreview}"
-      },
-      "authorText": {
-        "ja": "{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。\n手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。\nこの戦闘から|狼の毛|を{FurRewardThreshold}枚以上取り除いた場合、{FurRewardMana}を得て、|虚無|を持ち|臨時コスト|が{FreeMana}の|{FlowerMemoryName}|1枚を手札に加える。\n召喚後、このカードを捨て札に移す。\n{FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}",
-        "ko": "{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대 털|을 영구적으로 제거합니다.\n손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.\n이번 전투에서 |늑대 털|을 {FurRewardThreshold}장 이상 제거했다면 {FurRewardMana}를 얻고 |휘발성|을 부여하고 일시 코스트를 {FreeMana}으로 바꾼 |{FlowerMemoryName}| 1장을 손패에 넣습니다.\n소환 후 이 카드를 버린 카드 더미로 옮깁니다.\n{FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}",
-        "zh-Hans": "{FriendS}永久移除本场和牌组中的所有|狼毛|（含放逐区）。\n|放逐|手牌、抽牌堆和弃牌堆中的所有状态牌和厄运牌。\n若本场移除了至少 {FurRewardThreshold} 张|狼毛|，获得{FurRewardMana}，并将一张|{FlowerMemoryName}|加入手中，赋予|虚无|，|暂塑|为{FreeMana}。\n召唤后移入弃牌堆。\n{FriendP}回合结束时，获得{OneGreenMana}，抽{PassiveDraw}张牌。|放逐|手牌中的 {PassiveExileCount} 张状态牌。{FumoTurnPreview}",
-        "zh-Hant": "{FriendS}永久移除本場和牌組中的所有|狼毛|（含放逐區）。\n|放逐|手牌、抽牌堆和棄牌堆中的所有狀態牌和厄運牌。\n若本場移除了至少 {FurRewardThreshold} 張|狼毛|，獲得{FurRewardMana}，並將一張|{FlowerMemoryName}|加入手中，賦予|虛無|，|暫塑|為{FreeMana}。\n召喚後移入棄牌堆。\n{FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。{FumoTurnPreview}"
       }
     },
     {
@@ -1826,32 +1604,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgI03",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Deal {Damage} damage {TextValue1} times.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "피해를 {Damage}씩 {TextValue1}번 줍니다."
-      },
-      "authorText": {
-        "ko": "피해를 {Damage}씩 {TextValue1}회 줍니다."
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "KagerouPrototype",
       "resources": [
@@ -1874,38 +1626,6 @@
       },
       "authorText": {
         "ko": "내 턴 시작 시 각 능력은 같은 확률로 영력 또는 화력을 2 줍니다.\n턴 종료 시 보존한 동료를 최대 3종류까지 세어 각각 보호막을 얻습니다. 영력의 영향을 받으며 강화 시에는 화력도 적용됩니다. 능력의 기본 보호막은 합산하며, 같은 이름의 동료는 한 번만 셉니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgR18",
-        "UpgradedExtraDescription1"
-      ],
-      "sourceLocale": "en",
-      "source": "{FriendA}Add |Magicannon+| to your hand.\nIt temporarily costs {FreeMana}.{SupportPreview}",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{FriendA}|魔砲+|1枚を手札に加える。\n臨時コストは{FreeMana}。{SupportPreview}",
-        "ko": "{FriendA}|마포+|를 손에 넣습니다.\n그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}",
-        "zh-Hans": "{FriendA}将一张|魔炮+|加入手中。\n它暂塑为{FreeMana}。{SupportPreview}",
-        "zh-Hant": "{FriendA}將一張|魔炮+|加入手中。\n它暫塑為{FreeMana}。{SupportPreview}"
-      },
-      "authorText": {
-        "ja": "{FriendA}|魔砲+|1枚を手札に加える。\n|臨時コスト|は{FreeMana}。{SupportPreview}",
-        "ko": "{FriendA}|마포+|를 손패에 넣습니다.\n그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}",
-        "zh-Hans": "{FriendA}将一张|魔炮+|加入手中，它|暂塑|为{FreeMana}。{SupportPreview}",
-        "zh-Hant": "{FriendA}將一張|魔炮+|加入手中，它|暫塑|為{FreeMana}。{SupportPreview}"
       }
     },
     {
@@ -2472,32 +2192,6 @@
       },
       "authorText": {
         "ko": "매 턴 |늑대화|할 때마다 |영력|을 1 얻습니다.\n자신의 턴 시작 드로우 후 손패의 상태 카드 최대 1장을 |소멸|시킵니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgT02",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
       }
     },
     {
@@ -3464,36 +3158,6 @@
     },
     {
       "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/StatusEffectsEn.yaml",
-        "Localization/StatusEffectsJa.yaml",
-        "Localization/StatusEffectsKo.yaml",
-        "Localization/StatusEffectsZhHans.yaml",
-        "Localization/StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "KgFriendRule",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Unity and skill timing.",
-      "sourceResource": "Localization/StatusEffectsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "支援度と能力の発動タイミング。",
-        "zh-Hans": "支援度与技能时点。",
-        "zh-Hant": "支援度與技能時點。"
-      },
-      "authorText": {
-        "ja": "|支援度|と能力の発動タイミング。",
-        "zh-Hans": "|支援度|与技能时点。",
-        "zh-Hant": "|支援度|與技能時點。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "Card",
       "assembly": "KagerouPrototype",
       "resources": [
@@ -3764,36 +3428,6 @@
         "Localization/CardsZhHant.yaml"
       ],
       "path": [
-        "KgR06",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.\n|Lunar Cycle| {TextValue2}.\n|Moonshift| {TextValue3}.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다.\n|월륜| {TextValue2}.\n|월상 전환| {TextValue3}.",
-        "zh-Hans": "获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。\n|轮转| {TextValue2}。\n|转月| {TextValue3}。",
-        "zh-Hant": "獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。\n|輪轉| {TextValue2}。\n|轉月| {TextValue3}。"
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.\n|월륜| {TextValue2}.\n|월상 전환| {TextValue3}.",
-        "zh-Hans": "获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。\n|轮转| {TextValue2} 。\n|转月| {TextValue3} 。",
-        "zh-Hant": "獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。\n|輪轉| {TextValue2} 。\n|轉月| {TextValue3} 。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
         "KgI06",
         "UpgradedDescription"
       ],
@@ -3976,38 +3610,6 @@
         "ja": "|臨時火力|{TextValue1}を得る。\n山札、捨て札、手札の|狼の毛|を最大{TextValue2}枚|廃棄|する。\n廃棄したなら、|グレイズ|{TextValue3}を得てカードを1枚引く。",
         "zh-Hans": "获得 {TextValue1} 点|暂得火力|。\n|放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue2} 张|狼毛|。\n若放逐了牌，获得 {TextValue3} 层|闪避|并抽1张牌。",
         "zh-Hant": "獲得 {TextValue1} 點|暫得火力|。\n|放逐|抽牌堆、棄牌堆和手牌中至多 {TextValue2} 張|狼毛|。\n若放逐了牌，獲得 {TextValue3} 層|閃避|並抽1張牌。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgR18",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "{FriendS}Permanently remove all |Wolf Fur| from this combat, including exile, and from your deck.\n|Exile| all Status and Misfortune cards from your hand, draw pile and discard pile.\nIf at least {FurRewardThreshold} |Wolf Fur| were removed from combat, gain {FurRewardMana} and add |{FlowerMemoryName}| to your hand. It gains |Ethereal| and temporarily costs {FreeMana}.\nAfter being summoned, move this card to the discard pile.\n{FriendP}At the end of your turn: Gain {OneGreenMana} and draw {PassiveDraw} card(s). |Exile| {PassiveExileCount} Status card(s) from your hand.{FumoTurnPreview}",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。\n手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。\nこの戦闘から|狼の毛|を{FurRewardThreshold}枚以上取り除いた場合、{FurRewardMana}を得て、|虚無|を持ち臨時コストが{FreeMana}の|{FlowerMemoryName}|1枚を手札に加える。\n召喚後、このカードを捨て札に移す。\n{FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}",
-        "ko": "{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대털|을 영구적으로 제거합니다.\n손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.\n이번 전투에서 |늑대털|을 {FurRewardThreshold}장 이상 제거했다면 {FurRewardMana}를 얻고 |휘발성|을 부여하고 일시 코스트를 {FreeMana}으로 바꾼 |{FlowerMemoryName}| 1장을 손에 넣습니다.\n소환 후 이 카드를 버린 카드 더미로 옮깁니다.\n{FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}",
-        "zh-Hans": "{FriendS}永久移除本场和牌组中的所有|狼毛|（含放逐区）。\n|放逐|手牌、抽牌堆和弃牌堆中的所有状态牌和厄运牌。\n若本场移除了至少 {FurRewardThreshold} 张|狼毛|，获得{FurRewardMana}，并将一张|{FlowerMemoryName}|加入手中，赋予|虚无|，暂塑为{FreeMana}。\n召唤后移入弃牌堆。\n{FriendP}回合结束时，获得{OneGreenMana}，抽{PassiveDraw}张牌。|放逐|手牌中的 {PassiveExileCount} 张状态牌。{FumoTurnPreview}",
-        "zh-Hant": "{FriendS}永久移除本場和牌組中的所有|狼毛|（含放逐區）。\n|放逐|手牌、抽牌堆和棄牌堆中的所有狀態牌和厄運牌。\n若本場移除了至少 {FurRewardThreshold} 張|狼毛|，獲得{FurRewardMana}，並將一張|{FlowerMemoryName}|加入手中，賦予|虛無|，暫塑為{FreeMana}。\n召喚後移入棄牌堆。\n{FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。{FumoTurnPreview}"
-      },
-      "authorText": {
-        "ja": "{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。\n手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。\nこの戦闘から|狼の毛|を{FurRewardThreshold}枚以上取り除いた場合、{FurRewardMana}を得て、|虚無|を持ち|臨時コスト|が{FreeMana}の|{FlowerMemoryName}|1枚を手札に加える。\n召喚後、このカードを捨て札に移す。\n{FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}",
-        "ko": "{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대 털|을 영구적으로 제거합니다.\n손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.\n이번 전투에서 |늑대 털|을 {FurRewardThreshold}장 이상 제거했다면 {FurRewardMana}를 얻고 |휘발성|을 부여하고 일시 코스트를 {FreeMana}으로 바꾼 |{FlowerMemoryName}| 1장을 손패에 넣습니다.\n소환 후 이 카드를 버린 카드 더미로 옮깁니다.\n{FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}",
-        "zh-Hans": "{FriendS}永久移除本场和牌组中的所有|狼毛|（含放逐区）。\n|放逐|手牌、抽牌堆和弃牌堆中的所有状态牌和厄运牌。\n若本场移除了至少 {FurRewardThreshold} 张|狼毛|，获得{FurRewardMana}，并将一张|{FlowerMemoryName}|加入手中，赋予|虚无|，|暂塑|为{FreeMana}。\n召唤后移入弃牌堆。\n{FriendP}回合结束时，获得{OneGreenMana}，抽{PassiveDraw}张牌。|放逐|手牌中的 {PassiveExileCount} 张状态牌。{FumoTurnPreview}",
-        "zh-Hant": "{FriendS}永久移除本場和牌組中的所有|狼毛|（含放逐區）。\n|放逐|手牌、抽牌堆和棄牌堆中的所有狀態牌和厄運牌。\n若本場移除了至少 {FurRewardThreshold} 張|狼毛|，獲得{FurRewardMana}，並將一張|{FlowerMemoryName}|加入手中，賦予|虛無|，|暫塑|為{FreeMana}。\n召喚後移入棄牌堆。\n{FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。{FumoTurnPreview}"
       }
     },
     {
@@ -4216,36 +3818,6 @@
         "Localization/CardsZhHant.yaml"
       ],
       "path": [
-        "KgC02",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Deal {Damage} damage to each enemy.\nIf there were at least 2 living enemies when played, draw 1 card.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "敵全体に{Damage}ダメージを与える。\n使用時に生存している敵が2体以上いたなら、カードを1枚引く。",
-        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n打出时若至少有2名存活的敌人，抽1张牌。",
-        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n打出時若至少有2名存活的敵人，抽1張牌。"
-      },
-      "authorText": {
-        "ja": "敵全体に{Damage}ダメージを与える。\n使用時に敵が2体以上いるなら、カードを1枚引く。",
-        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n打出时若有至少2名敌人，抽1张牌。",
-        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n打出時若有至少2名敵人，抽1張牌。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
         "KgI02",
         "Description"
       ],
@@ -4348,62 +3920,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgC10",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Lose {TextValue1} life.\nGain {Block} |Block|.\nDraw 1 card.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "ライフを{TextValue1}失う。\n{Block}|ブロック|を得る。\nカードを1枚引く。",
-        "ko": "체력을 {TextValue1} 잃습니다.\n|방어|를 {Block} 얻습니다.\n카드를 1장 뽑습니다."
-      },
-      "authorText": {
-        "ja": "ライフを{TextValue1}失う。\n|ブロック|{Block}を得る。\nカードを1枚引く。",
-        "ko": "체력을 {TextValue1} 잃습니다.\n방어를 {Block} 얻습니다.\n카드를 1장 뽑습니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgU10",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{Block}|ブロック|と{TextValue1}|バリア|を得る。",
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ja": "|ブロック|{Block}と|バリア|{TextValue1}を得る。",
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "KagerouPrototype",
       "resources": [
@@ -4430,38 +3946,6 @@
         "ja": "|グレイズ|に成功すると、次のターンの|臨時霊力|を蓄える。",
         "zh-Hans": "成功|闪避|时，为下回合积累|暂得灵力|。",
         "zh-Hant": "成功|閃避|時，爲下回合積累|暫得靈力|。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgR18",
-        "ExtraDescription1"
-      ],
-      "sourceLocale": "en",
-      "source": "{FriendA}Add |Magicannon| to your hand.\nIt temporarily costs {FreeMana}.{SupportPreview}",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{FriendA}|魔砲|1枚を手札に加える。\n臨時コストは{FreeMana}。{SupportPreview}",
-        "ko": "{FriendA}|마포|를 손에 넣습니다.\n그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}",
-        "zh-Hans": "{FriendA}将一张|魔炮|加入手中。\n它暂塑为{FreeMana}。{SupportPreview}",
-        "zh-Hant": "{FriendA}將一張|魔炮|加入手中。\n它暫塑為{FreeMana}。{SupportPreview}"
-      },
-      "authorText": {
-        "ja": "{FriendA}|魔砲|1枚を手札に加える。\n|臨時コスト|は{FreeMana}。{SupportPreview}",
-        "ko": "{FriendA}|마포|를 손패에 넣습니다.\n그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}",
-        "zh-Hans": "{FriendA}将一张|魔炮|加入手中，它|暂塑|为{FreeMana}。{SupportPreview}",
-        "zh-Hant": "{FriendA}將一張|魔炮|加入手中，它|暫塑|為{FreeMana}。{SupportPreview}"
       }
     },
     {
@@ -4546,62 +4030,6 @@
       },
       "authorText": {
         "ko": "늑대화하면 임시 화력과 보급을 얻고 체력을 회복하며 늑대 털을 생성합니다.\n임시 화력: 3.\n{WolfHealingRule}\n{WolfFurAmount}\n이번 턴에 늑대화한 횟수만큼 |{RestCardName}|을 손에 추가합니다.\n<sprite=\"ManaSprite\" name=\"R\"><sprite=\"ManaSprite\" name=\"U\">를 얻고 카드를 1장 뽑습니다.\n{WolfDetail}"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgC02",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Deal {Damage} damage to each enemy.\nIf there were at least 2 living enemies when played, draw 1 card.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "敵全体に{Damage}ダメージを与える。\n使用時に生存している敵が2体以上いたなら、カードを1枚引く。",
-        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n打出时若至少有2名存活的敌人，抽1张牌。",
-        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n打出時若至少有2名存活的敵人，抽1張牌。"
-      },
-      "authorText": {
-        "ja": "敵全体に{Damage}ダメージを与える。\n使用時に敵が2体以上いるなら、カードを1枚引く。",
-        "zh-Hans": "对所有敌人造成 {Damage} 点伤害。\n打出时若有至少2名敌人，抽1张牌。",
-        "zh-Hant": "對所有敵人造成 {Damage} 點傷害。\n打出時若有至少2名敵人，抽1張牌。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgU28",
-        "ExtraDescription1"
-      ],
-      "sourceLocale": "en",
-      "source": "{FriendA}Gain {TextValue3} |Block| and {TextValue4} |Graze|.{SupportPreview}",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "{FriendA}|방어|를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}"
-      },
-      "authorText": {
-        "ko": "{FriendA}방어를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}"
       }
     },
     {
@@ -4720,36 +4148,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgR06",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.\n|Lunar Cycle| {TextValue2}.\n|Moonshift| {TextValue3}.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다.\n|월륜| {TextValue2}.\n|월상 전환| {TextValue3}.",
-        "zh-Hans": "获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。\n|轮转| {TextValue2}。\n|转月| {TextValue3}。",
-        "zh-Hant": "獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。\n|輪轉| {TextValue2}。\n|轉月| {TextValue3}。"
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.\n|월륜| {TextValue2}.\n|월상 전환| {TextValue3}.",
-        "zh-Hans": "获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。\n|轮转| {TextValue2} 。\n|转月| {TextValue3} 。",
-        "zh-Hant": "獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。\n|輪轉| {TextValue2} 。\n|轉月| {TextValue3} 。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "KagerouPrototype",
       "resources": [
@@ -4832,32 +4230,6 @@
         "ja": "毎ラウンド、敵の攻撃を最初の{TextValue1}回|グレイズ|したとき、次の自分のターンに|臨時霊力|{TextValue2}を得る。",
         "zh-Hans": "每轮前 {TextValue1} 次成功|闪避|敌人的攻击时，下个自己的回合获得 {TextValue2} 点|暂得灵力|。",
         "zh-Hant": "每輪前 {TextValue1} 次成功|閃避|敵人的攻擊時，下個自己的回合獲得 {TextValue2} 點|暫得靈力|。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgI03",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Deal {Damage} damage {TextValue1} times.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "피해를 {Damage}씩 {TextValue1}번 줍니다."
-      },
-      "authorText": {
-        "ko": "피해를 {Damage}씩 {TextValue1}회 줍니다."
       }
     },
     {
@@ -5412,32 +4784,6 @@
         "Localization/CardsZhHant.yaml"
       ],
       "path": [
-        "KgT03",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
         "KgR10",
         "UpgradedDescription"
       ],
@@ -5614,34 +4960,6 @@
         "ko": "방어를 {Block} 얻습니다.\n뽑을 카드 더미, 버린 카드 더미, 손패의 소환되지 않은 동료 카드를 모두 사용합니다.\n해당 영역에서 이미 소환된 동료의 지원도를 {CompanionSupportGain} 올리고 손패로 옮깁니다.\n내 턴 시작 시 무작위로 |영력| 또는 |화력|을 {TextValue1} 얻습니다.\n내 턴 종료 시 |보존|한 동료의 종류마다 |보호막|을 {TextValue2} 얻습니다. 최대 {TextValue3}종류까지 적용되며, 각각 |영력|과 |화력|의 영향을 받습니다.",
         "zh-Hans": "获得{Block}点|格挡|。\n打出抽牌堆、弃牌堆和手牌中所有未召唤的同伴牌。\n这些牌区中原已召唤的同伴牌支援度＋{CompanionSupportGain}，移入手中。\n每个自己的回合开始时，随机获得{TextValue1}点|灵力|或{TextValue1}点|火力|。\n回合结束时，每|保留|一种同伴，获得{TextValue2}点|护盾|，受|灵力|和|火力|加成。\n最多{TextValue3}种。",
         "zh-Hant": "獲得{Block}點|格擋|。\n打出抽牌堆、棄牌堆和手牌中所有未召喚的同伴牌。\n這些牌區中原已召喚的同伴牌支援度＋{CompanionSupportGain}，移入手中。\n每個自己的回合開始時，隨機獲得{TextValue1}點|靈力|或{TextValue1}點|火力|。\n回合結束時，每|保留|一種同伴，獲得{TextValue2}點|護盾|，受|靈力|和|火力|加成。\n最多{TextValue3}種。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "KagerouPrototype",
-      "resources": [
-        "Localization/CardsEn.yaml",
-        "Localization/CardsJa.yaml",
-        "Localization/CardsKo.yaml",
-        "Localization/CardsZhHans.yaml",
-        "Localization/CardsZhHant.yaml"
-      ],
-      "path": [
-        "KgU10",
-        "UpgradedDescription"
-      ],
-      "sourceLocale": "en",
-      "source": "Gain {Block} |Block| and {TextValue1} |Barrier|.",
-      "sourceResource": "Localization/CardsEn.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{Block}|ブロック|と{TextValue1}|バリア|を得る。",
-        "ko": "|방어|를 {Block}, |보호막|을 {TextValue1} 얻습니다."
-      },
-      "authorText": {
-        "ja": "|ブロック|{Block}と|バリア|{TextValue1}を得る。",
-        "ko": "방어를 {Block}, |보호막|을 {TextValue1} 얻습니다."
       }
     },
     {

@@ -1,0 +1,1195 @@
+{
+  "schema": 1,
+  "workshopId": "3851624358",
+  "entries": [
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorUI",
+      "method": "Attach",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorUI",
+        "Attach",
+        "239"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "编辑卡组",
+      "values": {
+        "en": "Edit Library",
+        "zh-Hant": "編輯牌庫",
+        "ja": "デッキ編集",
+        "ko": "덱 편집",
+        "es": "Editar biblioteca",
+        "fr": "Modifier la bibliothèque",
+        "de": "Bibliothek bearbeiten",
+        "uk": "Редагувати бібліотеку",
+        "ru": "Изменить колоду",
+        "hu": "Könyvtár szerkesztése",
+        "pl": "Edytuj bibliotekę",
+        "vi": "Chỉnh Sửa Thư Viện"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorUI",
+      "method": "Attach",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorUI",
+        "Attach",
+        "345"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "添加卡牌",
+      "values": {
+        "en": "Add Cards",
+        "zh-Hant": "添加卡牌",
+        "ja": "カード追加",
+        "ko": "카드 추가",
+        "es": "Agregar cartas",
+        "fr": "Ajouter des cartes",
+        "de": "Karten hinzufügen",
+        "uk": "Додати карти",
+        "ru": "Добавить карты",
+        "hu": "Kártyák hozzáadása",
+        "pl": "Dodaj karty",
+        "vi": "Thêm Thẻ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "Build",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "Build",
+        "539"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "添加卡牌 — 选择要加入牌组的卡牌",
+      "values": {
+        "en": "Add Cards — choose cards to add to the library",
+        "zh-Hant": "添加卡牌 — 選擇要加入牌庫的卡牌",
+        "ja": "カード追加 — デッキに加えるカードを選んでください",
+        "ko": "카드 추가 — 덱에 추가할 카드를 선택하세요",
+        "es": "Agregar cartas — elige las cartas que quieres agregar a la biblioteca",
+        "fr": "Ajouter des cartes — choisissez les cartes à ajouter à votre bibliothèque",
+        "de": "Karten hinzufügen — Wähle Karten aus, die der Bibliothek hinzugefügt werden",
+        "uk": "Додати карти — виберіть карти, які треба додати до бібліотеки",
+        "ru": "Добавить карты — выберите карты, которые нужно добавить в колоду",
+        "hu": "Kártyák hozzáadása — válaszd ki a könyvtárhoz adandó kártyákat",
+        "pl": "Dodaj karty — wybierz karty do dodania do biblioteki",
+        "vi": "Thêm Thẻ — chọn thẻ để thêm vào thư viện"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "Build",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "Build",
+        "546"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "编辑卡组 — 选择要删除的卡牌",
+      "values": {
+        "en": "Edit Library — choose cards to remove",
+        "zh-Hant": "編輯牌庫 — 選擇要移除的卡牌",
+        "ja": "デッキ編集 — 除去するカードを選んでください",
+        "ko": "덱 편집 — 제거할 카드를 선택하세요",
+        "es": "Editar biblioteca — elige las cartas que quieres remover",
+        "fr": "Modifier la bibliothèque — choisissez les cartes à retirer",
+        "de": "Bibliothek bearbeiten — Wähle Karten zum Entfernen aus",
+        "uk": "Редагувати бібліотеку — виберіть карти для видалення",
+        "ru": "Изменить колоду — выберите карты для удаления",
+        "hu": "Könyvtár szerkesztése — válaszd ki az eltávolítandó kártyákat",
+        "pl": "Edytuj bibliotekę — wybierz karty do usunięcia",
+        "vi": "Chỉnh Sửa Thư Viện — chọn thẻ để xóa bỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "Build",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "Build",
+        "758"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "关闭",
+      "values": {
+        "en": "Close",
+        "zh-Hant": "關閉",
+        "ja": "閉じる",
+        "ko": "닫기",
+        "es": "Cerrar",
+        "fr": "Fermer",
+        "de": "Schließen",
+        "uk": "Закрити",
+        "ru": "Закрыть",
+        "hu": "Bezár",
+        "pl": "Zamknij",
+        "vi": "Đóng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "BuildPreviewZone",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "BuildPreviewZone",
+        "186"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "卡面预览",
+      "values": {
+        "en": "Card Preview",
+        "zh-Hant": "卡面預覽",
+        "ja": "カードプレビュー",
+        "ko": "카드 미리보기",
+        "es": "Vista previa de la carta",
+        "fr": "Aperçu de la carte",
+        "de": "Kartenvorschau",
+        "uk": "Перегляд карти",
+        "ru": "Предпросмотр карты",
+        "hu": "Kártya előnézete",
+        "pl": "Podgląd karty",
+        "vi": "Xem Trước Thẻ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "BuildSearchBox",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "BuildSearchBox",
+        "330"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "搜索：名称 / 效果关键词…",
+      "values": {
+        "en": "Search: name / effect keyword…",
+        "zh-Hant": "檢索：名稱 / 效果關鍵詞…",
+        "ja": "検索：名前 / 効果のキーワード…",
+        "ko": "검색: 이름 / 효과 키워드…",
+        "es": "Buscar: nombre / palabra clave del efecto…",
+        "fr": "Recherche : nom / mot-clé d'effet…",
+        "de": "Suche: Name / Effekt-Schlüsselwort…",
+        "uk": "Пошук: назва / ключове слово ефекту…",
+        "ru": "Поиск: название / ключевое слово эффекта…",
+        "hu": "Keresés: név / hatás kulcsszava…",
+        "pl": "Szukaj: nazwa / słowo kluczowe efektu…",
+        "vi": "Tìm kiếm: tên / từ khóa hiệu ứng…"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "BuildSearchBox",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "BuildSearchBox",
+        "617"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "清空",
+      "values": {
+        "en": "Clear",
+        "zh-Hant": "清空",
+        "ja": "クリア",
+        "ko": "지우기",
+        "es": "Borrar",
+        "fr": "Effacer",
+        "de": "Leeren",
+        "uk": "Очистити",
+        "ru": "Очистить",
+        "hu": "Törlés",
+        "pl": "Wyczyść",
+        "vi": "Đặt Lại"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "157"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "牌组中暂无卡牌。",
+      "values": {
+        "en": "The library has no cards.",
+        "zh-Hant": "牌庫中暫無卡牌。",
+        "ja": "デッキにカードがありません。",
+        "ko": "덱에 카드가 없습니다.",
+        "es": "No hay cartas en la biblioteca.",
+        "fr": "La bibliothèque ne contient aucune carte.",
+        "de": "Keine Karten in der Bibliothek.",
+        "uk": "У бібліотеці немає карт.",
+        "ru": "В колоде нет карт.",
+        "hu": "A könyvtárban nincs kártya.",
+        "pl": "Brak kart w bibliotece.",
+        "vi": "Thư viện không có thẻ nào."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "186"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "共 {0} 张牌。可按名称/效果关键词搜索；中键拖动或滚轮滚动列表。",
+      "values": {
+        "en": "Cards in library: {0}. Search by name or effect keyword; drag with the middle mouse button or use the mouse wheel to scroll the list.",
+        "zh-Hant": "共 {0} 張牌。可按名稱/效果關鍵詞檢索；按住中鍵拖動或滾動滾輪捲動列表。",
+        "ja": "デッキのカード：{0}枚。名前や効果のキーワードで検索できます。中ボタンのドラッグかホイールでリストをスクロールします。",
+        "ko": "덱의 카드: {0}장. 이름이나 효과 키워드로 검색할 수 있습니다. 마우스 가운데 버튼 드래그나 휠로 목록을 스크롤하세요.",
+        "es": "Cartas en la biblioteca: {0}. Busca por nombre o palabra clave del efecto; arrastra con el botón central del ratón o usa la rueda para desplazar la lista.",
+        "fr": "Cartes dans la bibliothèque : {0}. Recherchez par nom ou mot-clé d'effet ; faites glisser avec le bouton central de la souris ou utilisez la molette pour faire défiler la liste.",
+        "de": "Karten in der Bibliothek: {0}. Suche nach Name oder Effekt-Schlüsselwort; ziehe mit gedrückter mittlerer Maustaste oder scrolle die Liste mit dem Mausrad.",
+        "uk": "Карт у бібліотеці: {0}. Шукайте за назвою або ключовим словом ефекту; перетягуйте список середньою кнопкою миші або прокручуйте коліщатком.",
+        "ru": "Карт в колоде: {0}. Ищите по названию или ключевому слову эффекта; перетаскивайте список средней кнопкой мыши или прокручивайте колёсиком.",
+        "hu": "Kártyák a könyvtárban: {0}. Keress név vagy hatás kulcsszava alapján; a listát a középső egérgombbal húzva vagy az egérgörgővel görgetheted.",
+        "pl": "Karty w bibliotece: {0}. Szukaj według nazwy lub słowa kluczowego efektu; przeciągaj listę środkowym przyciskiem myszy lub przewijaj ją kółkiem.",
+        "vi": "Số thẻ trong thư viện: {0}. Có thể tìm theo tên hoặc từ khóa hiệu ứng; kéo bằng chuột giữa hoặc lăn con lăn để cuộn danh sách."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "376"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "没有匹配的卡牌，试试其他关键词，或点「清空」。",
+      "values": {
+        "en": "No matching cards. Try other keywords, or click \"Clear\".",
+        "zh-Hant": "沒有符合的卡牌，試試其他關鍵詞，或點「清空」。",
+        "ja": "一致するカードがありません。別のキーワードを試すか、「クリア」を押してください。",
+        "ko": "일치하는 카드가 없습니다. 다른 키워드를 입력하거나 '지우기'를 누르세요.",
+        "es": "No hay cartas que coincidan. Prueba otras palabras clave o haz clic en «Borrar».",
+        "fr": "Aucune carte correspondante. Essayez d'autres mots-clés ou cliquez sur « Effacer ».",
+        "de": "Keine passenden Karten. Versuche andere Schlüsselwörter oder klicke auf „Leeren“.",
+        "uk": "Немає відповідних карт. Спробуйте інші ключові слова або натисніть «Очистити».",
+        "ru": "Нет подходящих карт. Попробуйте другие ключевые слова или нажмите «Очистить».",
+        "hu": "Nincs egyező kártya. Próbálj más kulcsszót, vagy kattints a „Törlés” gombra.",
+        "pl": "Brak pasujących kart. Spróbuj innych słów kluczowych lub kliknij „Wyczyść”.",
+        "vi": "Không có thẻ phù hợp. Hãy thử từ khóa khác hoặc bấm \"Đặt Lại\"."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "464"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "删除",
+      "values": {
+        "en": "Remove",
+        "zh-Hant": "移除",
+        "ja": "除去",
+        "ko": "제거",
+        "es": "Remover",
+        "fr": "Retirer",
+        "de": "Entfernen",
+        "uk": "Видалити",
+        "ru": "Удалить",
+        "hu": "Eltávolítás",
+        "pl": "Usuń",
+        "vi": "Xóa Bỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "775"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "没有匹配的卡牌，试试其他关键词，或点「清空」。",
+      "values": {
+        "en": "No matching cards. Try other keywords, or click \"Clear\".",
+        "zh-Hant": "沒有符合的卡牌，試試其他關鍵詞，或點「清空」。",
+        "ja": "一致するカードがありません。別のキーワードを試すか、「クリア」を押してください。",
+        "ko": "일치하는 카드가 없습니다. 다른 키워드를 입력하거나 '지우기'를 누르세요.",
+        "es": "No hay cartas que coincidan. Prueba otras palabras clave o haz clic en «Borrar».",
+        "fr": "Aucune carte correspondante. Essayez d'autres mots-clés ou cliquez sur « Effacer ».",
+        "de": "Keine passenden Karten. Versuche andere Schlüsselwörter oder klicke auf „Leeren“.",
+        "uk": "Немає відповідних карт. Спробуйте інші ключові слова або натисніть «Очистити».",
+        "ru": "Нет подходящих карт. Попробуйте другие ключевые слова или нажмите «Очистить».",
+        "hu": "Nincs egyező kártya. Próbálj más kulcsszót, vagy kattints a „Törlés” gombra.",
+        "pl": "Brak pasujących kart. Spróbuj innych słów kluczowych lub kliknij „Wyczyść”.",
+        "vi": "Không có thẻ phù hợp. Hãy thử từ khóa khác hoặc bấm \"Đặt Lại\"."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "803"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "可添加 ",
+      "values": {
+        "en": "Available: ",
+        "zh-Hant": "可添加 ",
+        "ja": "追加可能 ",
+        "ko": "추가 가능 ",
+        "es": "Disponibles: ",
+        "fr": "Disponibles : ",
+        "de": "Verfügbar: ",
+        "uk": "Доступно: ",
+        "ru": "Доступно: ",
+        "hu": "Elérhető: ",
+        "pl": "Dostępne: ",
+        "vi": "Có thể thêm: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "857"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": " 张",
+      "values": {
+        "en": " cards",
+        "zh-Hant": " 張",
+        "ja": " 枚",
+        "ko": "장",
+        "es": " cartas",
+        "fr": " cartes",
+        "de": " Karten",
+        "uk": " шт.",
+        "ru": " шт.",
+        "hu": " kártya",
+        "pl": " szt.",
+        "vi": " thẻ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "884"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "（类型：",
+      "values": {
+        "en": " (Type: ",
+        "zh-Hant": "（類型：",
+        "ja": "（タイプ：",
+        "ko": " (유형: ",
+        "es": " (Tipo: ",
+        "fr": " (Type : ",
+        "de": " (Typ: ",
+        "uk": " (тип: ",
+        "ru": " (тип: ",
+        "hu": " (Típus: ",
+        "pl": " (typ: ",
+        "vi": " (Loại: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "904"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "）",
+      "values": {
+        "en": ")",
+        "zh-Hant": "）",
+        "ja": "）",
+        "ko": ")",
+        "es": ")",
+        "fr": ")",
+        "de": ")",
+        "uk": ")",
+        "ru": ")",
+        "hu": ")",
+        "pl": ")",
+        "vi": ")"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "924"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "（范围：本角色+中立）",
+      "values": {
+        "en": " (Scope: this character + Neutral)",
+        "zh-Hant": "（範圍：本角色+中立）",
+        "ja": "（範囲：このキャラクター＋共通）",
+        "ko": " (범위: 이 캐릭터 + 중립)",
+        "es": " (Alcance: este personaje + neutrales)",
+        "fr": " (Portée : ce personnage + neutres)",
+        "de": " (Bereich: dieser Charakter + neutral)",
+        "uk": " (діапазон: цей персонаж + нейтральні)",
+        "ru": " (охват: этот персонаж + нейтральные)",
+        "hu": " (Kör: ez a karakter + semleges)",
+        "pl": " (zakres: ta postać + neutralne)",
+        "vi": " (Phạm vi: nhân vật này + trung lập)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "931"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "（范围：全部角色）",
+      "values": {
+        "en": " (Scope: all characters)",
+        "zh-Hant": "（範圍：全部角色）",
+        "ja": "（範囲：全キャラクター）",
+        "ko": " (범위: 모든 캐릭터)",
+        "es": " (Alcance: todos los personajes)",
+        "fr": " (Portée : tous les personnages)",
+        "de": " (Bereich: alle Charaktere)",
+        "uk": " (діапазон: усі персонажі)",
+        "ru": " (охват: все персонажи)",
+        "hu": " (Kör: minden karakter)",
+        "pl": " (zakres: wszystkie postacie)",
+        "vi": " (Phạm vi: tất cả nhân vật)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "939"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "。可按名称/效果关键词搜索。",
+      "values": {
+        "en": ". Search by name or effect keyword.",
+        "zh-Hant": "。可按名稱/效果關鍵詞檢索。",
+        "ja": "。名前や効果のキーワードで検索できます。",
+        "ko": ". 이름이나 효과 키워드로 검색할 수 있습니다.",
+        "es": ". Busca por nombre o palabra clave del efecto.",
+        "fr": ". Recherchez par nom ou mot-clé d'effet.",
+        "de": ". Suche nach Name oder Effekt-Schlüsselwort.",
+        "uk": ". Шукайте за назвою або ключовим словом ефекту.",
+        "ru": ". Ищите по названию или ключевому слову эффекта.",
+        "hu": ". Keress név vagy hatás kulcsszava alapján.",
+        "pl": ". Szukaj według nazwy lub słowa kluczowego efektu.",
+        "vi": ". Có thể tìm theo tên hoặc từ khóa hiệu ứng."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RefreshList",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RefreshList",
+        "1022"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "添加",
+      "values": {
+        "en": "Add",
+        "zh-Hant": "添加",
+        "ja": "追加",
+        "ko": "추가",
+        "es": "Agregar",
+        "fr": "Ajouter",
+        "de": "Hinzufügen",
+        "uk": "Додати",
+        "ru": "Добавить",
+        "hu": "Hozzáadás",
+        "pl": "Dodaj",
+        "vi": "Thêm"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "BuildTypeFilters",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "BuildTypeFilters",
+        "36"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "全部",
+      "values": {
+        "en": "All",
+        "zh-Hant": "全部",
+        "ja": "全て",
+        "ko": "전체",
+        "es": "Todo",
+        "fr": "Tous",
+        "de": "Alle",
+        "uk": "Усі",
+        "ru": "Все",
+        "hu": "Minden",
+        "pl": "Wszystkie",
+        "vi": "Tất Cả"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "BuildTypeFilters",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "BuildTypeFilters",
+        "133"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "本角色",
+      "values": {
+        "en": "This Character",
+        "zh-Hant": "本角色",
+        "ja": "このキャラクター",
+        "ko": "이 캐릭터",
+        "es": "Este personaje",
+        "fr": "Ce personnage",
+        "de": "Dieser Charakter",
+        "uk": "Цей персонаж",
+        "ru": "Этот персонаж",
+        "hu": "Ez a karakter",
+        "pl": "Ta postać",
+        "vi": "Nhân Vật Này"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "BuildTypeFilters",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "BuildTypeFilters",
+        "140"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "全部角色",
+      "values": {
+        "en": "All Characters",
+        "zh-Hant": "全部角色",
+        "ja": "全キャラクター",
+        "ko": "모든 캐릭터",
+        "es": "Todos los personajes",
+        "fr": "Tous les personnages",
+        "de": "Alle Charaktere",
+        "uk": "Усі персонажі",
+        "ru": "Все персонажи",
+        "hu": "Minden karakter",
+        "pl": "Wszystkie postacie",
+        "vi": "Tất Cả Nhân Vật"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "MakeRow",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "MakeRow",
+        "120"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "普通",
+      "values": {
+        "en": "Common",
+        "zh-Hant": "普通",
+        "ja": "コモン",
+        "ko": "일반 등급",
+        "es": "Común",
+        "fr": "Commun",
+        "de": "Gewöhnlich",
+        "uk": "Звичайні",
+        "ru": "Обычное",
+        "hu": "Közönséges",
+        "pl": "Pospolite",
+        "vi": "Thường"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "54"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "攻击",
+      "values": {
+        "en": "Attack",
+        "zh-Hant": "攻擊",
+        "ja": "攻撃",
+        "ko": "공격",
+        "es": "Ataque",
+        "fr": "Attaque",
+        "de": "Angriff",
+        "uk": "Атака",
+        "ru": "Атака",
+        "hu": "Támadás",
+        "pl": "Atak",
+        "vi": "Tấn Công"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "60"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "防御",
+      "values": {
+        "en": "Defense",
+        "zh-Hant": "防禦",
+        "ja": "防御",
+        "ko": "방어",
+        "es": "Defensa",
+        "fr": "Défense",
+        "de": "Abwehr",
+        "uk": "Захист",
+        "ru": "Оборона",
+        "hu": "Védekezés",
+        "pl": "Obrona",
+        "vi": "Phòng Thủ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "66"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "技能",
+      "values": {
+        "en": "Skill",
+        "zh-Hant": "技能",
+        "ja": "スキル",
+        "ko": "스킬",
+        "es": "Técnica",
+        "fr": "Talent",
+        "de": "Fähigkeit",
+        "uk": "Уміння",
+        "ru": "Умение",
+        "hu": "Készség",
+        "pl": "Biegłość",
+        "vi": "Kỹ Năng"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "72"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "能力",
+      "values": {
+        "en": "Ability",
+        "zh-Hant": "能力",
+        "ja": "能力",
+        "ko": "능력",
+        "es": "Habilidad",
+        "fr": "Pouvoir",
+        "de": "Talent",
+        "uk": "Талант",
+        "ru": "Навык",
+        "hu": "Képesség",
+        "pl": "Zdolność",
+        "vi": "Năng Lực"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "78"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "伙伴",
+      "values": {
+        "en": "Teammate",
+        "zh-Hant": "同伴",
+        "ja": "パートナー",
+        "ko": "동료",
+        "es": "Aliada",
+        "fr": "Alliée",
+        "de": "Partner",
+        "uk": "Напарник",
+        "ru": "Товарищ",
+        "hu": "Csapattárs",
+        "pl": "Wspólnik",
+        "vi": "Đồng Đội"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "84"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "道具",
+      "values": {
+        "en": "Tool",
+        "zh-Hant": "道具",
+        "ja": "道具",
+        "ko": "도구",
+        "es": "Herramienta",
+        "fr": "Outil",
+        "de": "Werkzeug",
+        "uk": "Знаряддя",
+        "ru": "Предмет",
+        "hu": "Eszköz",
+        "pl": "Narzędzie",
+        "vi": "Công Cụ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "90"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "状态",
+      "values": {
+        "en": "Status",
+        "zh-Hant": "狀態",
+        "ja": "状態異常",
+        "ko": "상태",
+        "es": "Estado",
+        "fr": "Statut",
+        "de": "Status",
+        "uk": "Статус",
+        "ru": "Статус",
+        "hu": "Státusz",
+        "pl": "Status",
+        "vi": "Trạng Thái"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "96"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "诅咒",
+      "values": {
+        "en": "Misfortune",
+        "zh-Hant": "厄運",
+        "ja": "厄災",
+        "ko": "액운",
+        "es": "Desgracia",
+        "fr": "Malheur",
+        "de": "Unglück",
+        "uk": "Лихо",
+        "ru": "Несчастье",
+        "hu": "Szerencsétlenség",
+        "pl": "Nieszczęście",
+        "vi": "Vận Rủi"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "TypeName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "TypeName",
+        "102"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "未知",
+      "values": {
+        "en": "Unknown",
+        "zh-Hant": "未知",
+        "ja": "不明",
+        "ko": "알 수 없음",
+        "es": "Desconocido",
+        "fr": "Inconnu",
+        "de": "Unbekannt",
+        "uk": "Невідомо",
+        "ru": "Неизвестно",
+        "hu": "Ismeretlen",
+        "pl": "Nieznany",
+        "vi": "Không Rõ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RarityName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RarityName",
+        "40"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "普通",
+      "values": {
+        "en": "Common",
+        "zh-Hant": "普通",
+        "ja": "コモン",
+        "ko": "일반 등급",
+        "es": "Común",
+        "fr": "Commun",
+        "de": "Gewöhnlich",
+        "uk": "Звичайні",
+        "ru": "Обычное",
+        "hu": "Közönséges",
+        "pl": "Pospolite",
+        "vi": "Thường"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RarityName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RarityName",
+        "46"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "罕见",
+      "values": {
+        "en": "Uncommon",
+        "zh-Hant": "罕見",
+        "ja": "アンコモン",
+        "ko": "고급 등급",
+        "es": "Poco común",
+        "fr": "Inhabituel",
+        "de": "Ungewöhnlich",
+        "uk": "Незвичайні",
+        "ru": "Необычное",
+        "hu": "Különleges",
+        "pl": "Niepospolite",
+        "vi": "Ít Gặp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RarityName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RarityName",
+        "52"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "稀有",
+      "values": {
+        "en": "Rare",
+        "zh-Hant": "稀有",
+        "ja": "レア",
+        "ko": "희귀 등급",
+        "es": "Raro",
+        "fr": "Rare",
+        "de": "Selten",
+        "uk": "Рідкісні",
+        "ru": "Редкое",
+        "hu": "Ritka",
+        "pl": "Rzadkie",
+        "vi": "Hiếm"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RarityName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RarityName",
+        "58"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "闪耀",
+      "values": {
+        "en": "Shining",
+        "zh-Hant": "光耀",
+        "ja": "光耀",
+        "ko": "환상 등급",
+        "es": "Brillante",
+        "fr": "Brillant",
+        "de": "Schimmernd",
+        "uk": "Блискучі",
+        "ru": "Сияющее",
+        "hu": "Ragyogó",
+        "pl": "Lśniące",
+        "vi": "Hoàn Mỹ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "RarityName",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "RarityName",
+        "64"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "神话",
+      "values": {
+        "en": "Mythic Rare",
+        "zh-Hant": "秘寶",
+        "ja": "秘宝",
+        "ko": "신화 등급",
+        "es": "Mítico raro",
+        "fr": "Rare Mythique",
+        "de": "Mythisch",
+        "uk": "Скарби",
+        "ru": "Мифическое",
+        "hu": "Mítikusan ritka",
+        "pl": "Mityczne",
+        "vi": "Cực Hiếm"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "CostText",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "CostText",
+        "21"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "费用 0",
+      "values": {
+        "en": "Cost 0",
+        "zh-Hant": "費用 0",
+        "ja": "コスト 0",
+        "ko": "코스트 0",
+        "es": "Coste 0",
+        "fr": "Coût 0",
+        "de": "Kosten 0",
+        "uk": "Вартість 0",
+        "ru": "Цена 0",
+        "hu": "Költség 0",
+        "pl": "Koszt 0",
+        "vi": "Chi Phí 0"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "LBoLDeckEditor_v114",
+      "category": "DeckEditorDisplay",
+      "type": "LBoLDeckEditor.DeckEditorWindow",
+      "method": "CostText",
+      "path": [
+        "literal",
+        "LBoLDeckEditor.DeckEditorWindow",
+        "CostText",
+        "27"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "费用 ",
+      "values": {
+        "en": "Cost ",
+        "zh-Hant": "費用 ",
+        "ja": "コスト ",
+        "ko": "코스트 ",
+        "es": "Coste ",
+        "fr": "Coût ",
+        "de": "Kosten ",
+        "uk": "Вартість ",
+        "ru": "Цена ",
+        "hu": "Költség ",
+        "pl": "Koszt ",
+        "vi": "Chi Phí "
+      }
+    }
+  ]
+}

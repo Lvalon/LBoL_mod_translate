@@ -798,20 +798,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "Deal {Damage} Damage. \\nApply {Value1} |Burns|.",
+      "source": "Deal {Damage} Damage. \\nApply |Burns| equals to damage dealt to the target.",
       "sourceResource": "CardEn.yaml",
       "values": {
-        "zh-Hant": "造成 {Damage} 點傷害。\\n施加 {Value1} 點|灼傷|。",
-        "ja": "{Damage}ダメージを与える。\\n|火傷|{Value1}を与える。",
-        "ko": "피해를 {Damage} 줍니다.\\n|화상|을 {Value1} 줍니다.",
-        "es": "Inflige {Damage} de daño.\\nAplica {Value1} de |Quemadura|.",
-        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\\nAppliquez {Value1} |Brûlure{Value1:plural one='' other='s'}|.",
-        "de": "Verursache {Damage} Schaden.\\nFüge {Value1} |Verbrennung| zu.",
-        "uk": "Завдає {Damage} шкоди.\\nЗавдає {Value1} |Опіку|.",
-        "ru": "Наносит {Damage} урона.\\nНакладывает {Value1} |Ожога|.",
-        "hu": "{Damage} sebzést okoz.\\n{Value1} |Égést| tesz a célpontra.",
-        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\\nNałóż {Value1} |Oparzenia|.",
-        "vi": "Gây {Damage} sát thương.\\nYểm {Value1} |Bỏng|."
+        "zh-Hant": "造成 {Damage} 點傷害。\\n施加等同於造成傷害量的|灼傷|。",
+        "ja": "{Damage}ダメージを与える。\\n対象に与えたダメージと同じ量の|火傷|を与える。",
+        "ko": "피해를 {Damage} 줍니다.\\n대상에게 준 피해량과 같은 양의 |화상|을 줍니다.",
+        "es": "Inflige {Damage} de daño.\\nAplica |Quemadura| igual al daño infligido al objetivo.",
+        "fr": "Infligez {Damage} dégât{Damage:plural one='' other='s'}.\\nAppliquez |Brûlure| à la cible à hauteur des dégâts infligés.",
+        "de": "Verursache {Damage} Schaden.\\nFüge dem Ziel |Verbrennung| in Höhe des verursachten Schadens zu.",
+        "uk": "Завдає {Damage} шкоди.\\nНакладає на ціль |Опік| у розмірі завданої шкоди.",
+        "ru": "Наносит {Damage} урона.\\nНакладывает на цель |Ожог| в размере нанесённого урона.",
+        "hu": "{Damage} sebzést okoz.\\nAnnyi |Égést| tesz a célpontra, amennyi sebzést okozott.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\\nNałóż na cel |Oparzenia| równe zadanym obrażeniom.",
+        "vi": "Gây {Damage} sát thương.\\nYểm |Bỏng| lên mục tiêu bằng lượng sát thương đã gây."
       }
     },
     {
@@ -1055,7 +1055,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "WheelWind",
+        "WhirlWind",
         "Name"
       ],
       "sourceLocale": "en",
@@ -1084,7 +1084,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "WheelWind",
+        "WhirlWind",
         "Description"
       ],
       "sourceLocale": "en",
@@ -1178,7 +1178,7 @@
       "source": "Grand Chariot",
       "sourceResource": "CardEn.yaml",
       "values": {
-        "zh-Hant": "巨大戰車",
+        "zh-Hant": "北斗七星",
         "ja": "グランシャリオ",
         "ko": "그랑 샤리오",
         "es": "Gran Carruaje",
@@ -1755,20 +1755,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {PlayerName} played an |Alchemical| card, Gain {Value1} |Lightning Swift| and |Wind Speed|. ",
+      "source": "After {PlayerName} played an |Alchemical| card, Gain {Value1} |Lightning Swift| or |Wind Speed| (Switch after each played). ",
       "sourceResource": "CardEn.yaml",
       "values": {
-        "zh-Hant": "{PlayerName}打出一張|調和品|牌後，獲得 {Value1} 層|迅雷|和|疾速|。",
-        "ja": "{PlayerName}が|調合品|カードを使用した後、|迅雷|{Value1}と|疾風|{Value1}を得る。",
-        "ko": "{PlayerName}이(가) |조합품| 카드를 사용한 후, |신속 뇌전|과 |질풍|을 {Value1} 얻습니다.",
-        "es": "Después de que {PlayerName} juegue un |Producto alquímico|, gana {Value1} de |Rayo veloz| y |Velocidad del viento|.",
-        "fr": "Après que {PlayerName} a joué un |Produit alchimique|, gagnez {Value1} |Foudre rapide| et |Vitesse du vent|.",
-        "de": "Erhalte {Value1} |Schneller Blitz| und |Windgeschwindigkeit|, nachdem {PlayerName} ein |Alchemieprodukt| gespielt hat.",
-        "uk": "Після того як {PlayerName} зіграє |Алхімічний продукт|, отримуєш {Value1} |Швидкої блискавки| та |Швидкості вітру|.",
-        "ru": "Когда {PlayerName} разыгрывает |Алхимический продукт|, даёт {Value1} |Стремительной молнии| и |Скорости ветра|.",
-        "hu": "Miután {PlayerName} kijátszik egy |Alkímiai termék| lapot, {Value1} |Gyors villámot| és |Szélsebességet| ad.",
-        "pl": "Gdy {PlayerName} zagra |Wytwór alchemiczny|, zyskaj {Value1} |Szybkiej błyskawicy| i |Prędkości wiatru|.",
-        "vi": "Sau khi {PlayerName} chơi một lá |Chế Phẩm|, nhận {Value1} |Lôi Tốc| và |Tốc Phong|."
+        "zh-Hant": "{PlayerName}打出一張|調和品|牌後，獲得 {Value1} 層|迅雷|或|疾速|（每打出一張切換）。",
+        "ja": "{PlayerName}が|調合品|カードを使用した後、|迅雷|か|疾風|を{Value1}得る（使用するたびに切り替わる）。 ",
+        "ko": "{PlayerName}이(가) |조합품| 카드를 사용한 후, |신속 뇌전| 또는 |질풍|을 {Value1} 얻습니다(사용할 때마다 전환됩니다). ",
+        "es": "Después de que {PlayerName} juegue una carta de |Producto alquímico|, gana {Value1} de |Rayo veloz| o |Velocidad del viento| (alterna con cada carta jugada). ",
+        "fr": "Après que {PlayerName} a joué une carte |Produit alchimique|, gagnez {Value1} |Foudre rapide| ou |Vitesse du vent| (alterne à chaque carte jouée). ",
+        "de": "Erhalte {Value1} |Schneller Blitz| oder |Windgeschwindigkeit|, nachdem {PlayerName} eine Karte vom Typ |Alchemieprodukt| gespielt hat (wechselt nach jeder gespielten Karte). ",
+        "uk": "Після того як {PlayerName} зіграє карту |Алхімічний продукт|, отримуєш {Value1} |Швидкої блискавки| або |Швидкості вітру| (перемикається після кожної зіграної). ",
+        "ru": "Когда {PlayerName} разыграет карту |Алхимический продукт|, даёт {Value1} |Стремительной молнии| или |Скорости ветра| (переключается после каждой разыгранной). ",
+        "hu": "Miután {PlayerName} kijátszott egy |Alkímiai termék| kártyát, {Value1} |Gyors villámot| vagy |Szélsebességet| ad (minden kijátszás után vált). ",
+        "pl": "Gdy {PlayerName} zagra kartę |Wytwór alchemiczny|, zyskaj {Value1} |Szybkiej błyskawicy| lub |Prędkości wiatru| (zmienia się po każdej zagranej). ",
+        "vi": "Sau khi {PlayerName} chơi một lá |Chế Phẩm|, nhận {Value1} |Lôi Tốc| hoặc |Tốc Phong| (đổi luân phiên sau mỗi lần chơi). "
       }
     },
     {
@@ -2041,24 +2041,24 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "KeyChanger",
+        "KeyCharger",
         "Name"
       ],
       "sourceLocale": "en",
-      "source": "Key Changer",
+      "source": "Key Charger",
       "sourceResource": "CardEn.yaml",
       "values": {
         "zh-Hant": "鑰匙使者",
-        "ja": "キーチェンジャー",
-        "ko": "키 체인저",
-        "es": "Cambiallaves",
-        "fr": "Changeur de Clés",
-        "de": "Schlüsselwandler",
-        "uk": "Змінювач Ключів",
-        "ru": "Смена ключей",
-        "hu": "Kulcscserélő",
-        "pl": "Zmieniacz Kluczy",
-        "vi": "Kẻ Đổi Chìa"
+        "ja": "キーチャージャー",
+        "ko": "키 차저",
+        "es": "Cargador de llaves",
+        "fr": "Chargeur de clés",
+        "de": "Schlüssellader",
+        "uk": "Заряджач ключів",
+        "ru": "Зарядник ключей",
+        "hu": "Kulcstöltő",
+        "pl": "Ładowacz kluczy",
+        "vi": "Người Nạp Chìa Khóa"
       }
     },
     {
@@ -2070,7 +2070,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "KeyChanger",
+        "KeyCharger",
         "Description"
       ],
       "sourceLocale": "en",
@@ -2099,7 +2099,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "KeyChanger",
+        "KeyCharger",
         "UpgradedDescription"
       ],
       "sourceLocale": "en",
@@ -2476,7 +2476,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "LentoAbility",
+        "LentAbility",
         "Name"
       ],
       "sourceLocale": "en",
@@ -2505,7 +2505,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "LentoAbility",
+        "LentAbility",
         "Description"
       ],
       "sourceLocale": "en",
@@ -2534,7 +2534,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "ClaudiaAbility",
+        "KlaudiaAbility",
         "Name"
       ],
       "sourceLocale": "en",
@@ -2563,24 +2563,24 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "ClaudiaAbility",
+        "KlaudiaAbility",
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {PlayerName} deals attack damage, gain {Value1} |Ice Hard|. \\nAfter {PlayerName} deals attack damage {Value3} times, gain {Value2} |Wind Speed|.",
+      "source": "After {PlayerName} deals attack damage {Value3} times, gain {Value1} |Ice Hard| and {Value2} |Wind Speed|.",
       "sourceResource": "CardEn.yaml",
       "values": {
-        "zh-Hant": "每當{PlayerName}造成攻擊傷害，獲得 {Value1} 點|堅冰|。\\n每當{PlayerName}造成 {Value3} 次攻擊傷害，獲得 {Value2} 層|疾速|。",
-        "ja": "{PlayerName}が攻撃ダメージを与えるたび、|硬氷|{Value1}を得る。\\n{PlayerName}が攻撃ダメージを{Value3}回与えるたび、|疾風|{Value2}を得る。",
-        "ko": "{PlayerName}의 공격이 피해를 줄 때마다 |단단한 얼음|을 {Value1} 얻습니다.\\n{PlayerName}의 공격이 피해를 {Value3}번 줄 때마다 |질풍|을 {Value2} 얻습니다.",
-        "es": "Después de que {PlayerName} inflija daño de ataque, gana {Value1} de |Hielo duro|.\\nDespués de que {PlayerName} inflija daño de ataque {Value3} veces, gana {Value2} de |Velocidad del viento|.",
-        "fr": "Après que {PlayerName} a infligé des dégâts d'attaque, gagnez {Value1} |Glace dure|.\\nAprès que {PlayerName} a infligé des dégâts d'attaque {Value3} fois, gagnez {Value2} |Vitesse du vent|.",
-        "de": "Nachdem {PlayerName} Angriffsschaden verursacht hat, erhalte {Value1} |Harteis|.\\nNachdem {PlayerName} {Value3} Mal Angriffsschaden verursacht hat, erhalte {Value2} |Windgeschwindigkeit|.",
-        "uk": "Щоразу як {PlayerName} завдає шкоди атакою, отримуєш {Value1} |Твердого льоду|.\\nЩоразу як {PlayerName} завдає шкоди атакою {Value3:plural one='% раз' few='% рази' many='% разів'}, отримуєш {Value2} |Швидкості вітру|.",
-        "ru": "Когда {PlayerName} наносит урон атакой, даёт {Value1} |Твёрдого льда|.\\nКогда {PlayerName} наносит урон атакой {Value3:plural one='% раз' few='% раза' many='% раз'}, даёт {Value2} |Скорости ветра|.",
-        "hu": "Valahányszor {PlayerName} támadósebzést okoz, {Value1} |Kemény jeget| ad.\\nValahányszor {PlayerName} {Value3} alkalommal támadósebzést okoz, {Value2} |Szélsebességet| ad.",
-        "pl": "Gdy {PlayerName} zada obrażenia ataku, zyskaj {Value1} |Twardego lodu|.\\nGdy {PlayerName} zada obrażenia ataku {Value3:plural one='% raz' other='% razy'}, zyskaj {Value2} |Prędkości wiatru|.",
-        "vi": "Mỗi khi {PlayerName} gây sát thương tấn công, nhận {Value1} |Băng Cứng|.\\nMỗi khi {PlayerName} gây sát thương tấn công {Value3} lần, nhận {Value2} |Tốc Phong|."
+        "zh-Hant": "每當{PlayerName}造成 {Value3} 次攻擊傷害，獲得 {Value1} 點|堅冰|和 {Value2} 層|疾速|。",
+        "ja": "{PlayerName}が攻撃ダメージを{Value3}回与えた後、|硬氷|を{Value1}、|疾風|を{Value2}得る。",
+        "ko": "{PlayerName}이(가) 공격 피해를 {Value3}번 준 후, |단단한 얼음|을 {Value1}, |질풍|을 {Value2} 얻습니다.",
+        "es": "Después de que {PlayerName} inflija daño de ataque {Value3} veces, gana {Value1} de |Hielo duro| y {Value2} de |Velocidad del viento|.",
+        "fr": "Après que {PlayerName} a infligé des dégâts d'attaque {Value3} fois, gagnez {Value1} |Glace dure| et {Value2} |Vitesse du vent|.",
+        "de": "Erhalte {Value1} |Harteis| und {Value2} |Windgeschwindigkeit|, nachdem {PlayerName} {Value3} Mal Angriffsschaden verursacht hat.",
+        "uk": "Після того як {PlayerName} {Value3:plural one='% раз' few='% рази' many='% разів'} завдасть шкоди атакою, отримуєш {Value1} |Твердого льоду| та {Value2} |Швидкості вітру|.",
+        "ru": "Когда {PlayerName} {Value3:plural one='% раз' few='% раза' many='% раз'} нанесёт урон атакой, даёт {Value1} |Твёрдого льда| и {Value2} |Скорости ветра|.",
+        "hu": "Miután {PlayerName} {Value3} alkalommal támadási sebzést okozott, {Value1} |Kemény jeget| és {Value2} |Szélsebességet| ad.",
+        "pl": "Gdy {PlayerName} {Value3:plural one='% raz' other='% razy'} zada obrażenia atakiem, zyskaj {Value1} |Twardego lodu| i {Value2} |Prędkości wiatru|.",
+        "vi": "Sau khi {PlayerName} gây sát thương tấn công {Value3} lần, nhận {Value1} |Băng Cứng| và {Value2} |Tốc Phong|."
       }
     },
     {
@@ -2592,7 +2592,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "AmpelAbility",
+        "EmpelAbility",
         "Name"
       ],
       "sourceLocale": "en",
@@ -2621,7 +2621,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "AmpelAbility",
+        "EmpelAbility",
         "Description"
       ],
       "sourceLocale": "en",
@@ -2683,20 +2683,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {PlayerName} gain a buff, gain {Value1} |Block| and {Value2} |Shield|. ",
+      "source": "After {PlayerName} gain each {Value3} buffs, gain {Value1} |Block| and {Value2} |Shield|. ",
       "sourceResource": "CardEn.yaml",
       "values": {
-        "zh-Hant": "每當{PlayerName}獲得正面效果，獲得 {Value1} 點|格擋|和 {Value2} 點|護盾|。",
-        "ja": "{PlayerName}がバフを得るたび、{Value1}|ブロック|と{Value2}|バリア|を得る。",
-        "ko": "{PlayerName}이(가) 긍정적 효과를 얻을 때마다 |방어|를 {Value1} 얻고 |보호막|을 {Value2} 얻습니다.",
-        "es": "Después de que {PlayerName} gane un efecto positivo, gana {Value1} de |Bloqueo| y {Value2} de |Barrera|.",
-        "fr": "Après que {PlayerName} a gagné un bonus, gagnez {Value1} |Bouclier{Value1:plural one='' other='s'}| et {Value2} |Barrière{Value2:plural one='' other='s'}|.",
-        "de": "Nachdem {PlayerName} einen positiven Effekt erhalten hat, erhalte {Value1} |Block| und {Value2} |Barriere|.",
-        "uk": "Щоразу як {PlayerName} отримує позитивний ефект, отримуєш {Value1} |Блоку| та {Value2} |Бар'єру|.",
-        "ru": "Когда {PlayerName} получает усиление, даёт {Value1} |Защиты| и {Value2} |Барьера|.",
-        "hu": "Valahányszor {PlayerName} erősítést kap, {Value1} |Blokkolást| és {Value2} |Gátat| ad.",
-        "pl": "Gdy {PlayerName} zyska wzmocnienie, zyskaj {Value1} |Bloku| i {Value2} |Bariery|.",
-        "vi": "Mỗi khi {PlayerName} nhận một hiệu ứng có lợi, nhận {Value1} |Khiên| và {Value2} |Hộ Giáp|."
+        "zh-Hant": "每當{PlayerName}獲得 {Value3} 次正面效果，獲得 {Value1} 點|格擋|和 {Value2} 點|護盾|。",
+        "ja": "{PlayerName}がバフを{Value3}個得るたびに、{Value1}|ブロック|と{Value2}|バリア|を得る。 ",
+        "ko": "{PlayerName}이(가) 긍정적 효과를 {Value3}번 얻을 때마다 |방어|를 {Value1}, |보호막|을 {Value2} 얻습니다. ",
+        "es": "Cada vez que {PlayerName} gane {Value3} efectos positivos, gana {Value1} de |Bloqueo| y {Value2} de |Barrera|. ",
+        "fr": "Chaque fois que {PlayerName} gagne {Value3} bonus, gagnez {Value1} |Bouclier| et {Value2} |Barrière|. ",
+        "de": "Jedes Mal, wenn {PlayerName} {Value3} positive Effekte erhalten hat, erhalte {Value1} |Block| und {Value2} |Barriere|. ",
+        "uk": "Кожного разу, коли {PlayerName} отримує {Value3:plural one='% позитивний ефект' few='% позитивні ефекти' many='% позитивних ефектів'}, отримуєш {Value1} |Блоку| та {Value2} |Бар'єру|. ",
+        "ru": "Каждый раз, когда {PlayerName} получает {Value3:plural one='% положительный эффект' few='% положительных эффекта' many='% положительных эффектов'}, даёт {Value1} |Защиты| и {Value2} |Барьера|. ",
+        "hu": "Valahányszor {PlayerName} {Value3} erősítést szerez, {Value1} |Blokkolást| és {Value2} |Gátat| ad. ",
+        "pl": "Za każdym razem, gdy {PlayerName} zyska {Value3:plural one='% wzmocnienie' few='% wzmocnienia' many='% wzmocnień'}, zyskaj {Value1} |Bloku| i {Value2} |Bariery|. ",
+        "vi": "Mỗi khi {PlayerName} nhận {Value3} hiệu ứng có lợi, nhận {Value1} |Khiên| và {Value2} |Hộ Giáp|. "
       }
     },
     {
@@ -2766,7 +2766,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "BoseAbility",
+        "BosAbility",
         "Name"
       ],
       "sourceLocale": "en",
@@ -2795,7 +2795,7 @@
         "CardZhHans.yaml"
       ],
       "path": [
-        "BoseAbility",
+        "BosAbility",
         "Description"
       ],
       "sourceLocale": "en",
@@ -2857,20 +2857,107 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {PlayerName} gains |Lightning Swift| or |Wind Speed|, alsp gains same amount of |Fire Heat| or |Ice Hard|. ",
+      "source": "After {PlayerName} draws or generates {Value1} card{Value1:plural one='' other='s'} outside of the draw step, gain same amount of |Fire Heat| and |Ice Hard|. ",
       "sourceResource": "CardEn.yaml",
       "values": {
-        "zh-Hant": "{PlayerName}獲得|迅雷|或|疾速|時，也會獲得等量的|火熱|或|堅冰|。",
-        "ja": "{PlayerName}が|迅雷|または|疾風|を得た後、同じ量の|火勢|または|硬氷|も得る。",
-        "ko": "{PlayerName}이(가) |신속 뇌전| 또는 |질풍|을 얻은 후, 같은 양의 |화기| 또는 |단단한 얼음|도 얻습니다.",
-        "es": "Después de que {PlayerName} gane |Rayo veloz| o |Velocidad del viento|, también gana la misma cantidad de |Ardor| o |Hielo duro|.",
-        "fr": "Après que {PlayerName} a gagné |Foudre rapide| ou |Vitesse du vent|, gagnez aussi la même quantité d'|Ardeur| ou de |Glace dure|.",
-        "de": "Nachdem {PlayerName} |Schneller Blitz| oder |Windgeschwindigkeit| erhalten hat, erhalte auch dieselbe Menge |Hitze| bzw. |Harteis|.",
-        "uk": "Після того як {PlayerName} отримує |Швидку блискавку| або |Швидкість вітру|, отримуєш також таку саму кількість |Жару| або |Твердого льоду|.",
-        "ru": "Когда {PlayerName} получает |Стремительную молнию| или |Скорость ветра|, даёт также столько же |Жара| или |Твёрдого льда|.",
-        "hu": "Miután {PlayerName} |Gyors villám| vagy |Szélsebesség| hatást kap, ugyanannyi |Hevület| vagy |Kemény jég| hatást is kap.",
-        "pl": "Gdy {PlayerName} zyska |Szybką błyskawicę| lub |Prędkość wiatru|, zyskaj także tyle samo |Żaru| lub |Twardego lodu|.",
-        "vi": "Sau khi {PlayerName} nhận |Lôi Tốc| hoặc |Tốc Phong|, cũng nhận cùng lượng |Hỏa Nhiệt| hoặc |Băng Cứng|."
+        "zh-Hant": "{PlayerName}在抽牌階段外抽 {Value1} 張牌或生成 {Value1} 張牌後，獲得等同於抽牌數量的|火熱|和|堅冰|。",
+        "ja": "{PlayerName}がドローフェーズ外でカードを{Value1}枚引くか生成した後、同じ量の|火勢|と|硬氷|を得る。 ",
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 {Value1}장 뽑거나 생성한 후, 같은 양의 |화기|와 |단단한 얼음|을 얻습니다. ",
+        "es": "Después de que {PlayerName} robe o genere {Value1:plural one='% carta' other='% cartas'} fuera de la fase de robo, gana la misma cantidad de |Ardor| y |Hielo duro|. ",
+        "fr": "Après que {PlayerName} a pioché ou généré {Value1:plural one='% carte' other='% cartes'} en dehors de la phase de pioche, gagnez autant d'|Ardeur| et de |Glace dure|. ",
+        "de": "Erhalte die gleiche Menge |Hitze| und |Harteis|, nachdem {PlayerName} außerhalb der Ziehphase {Value1:plural one='% Karte' other='% Karten'} gezogen oder erzeugt hat. ",
+        "uk": "Після того як {PlayerName} добере або створить {Value1:plural one='% карту' few='% карти' many='% карт'} поза фазою добору, отримуєш таку ж кількість |Жару| та |Твердого льоду|. ",
+        "ru": "После того как {PlayerName} добирает или создаёт {Value1:plural one='% карту' few='% карты' many='% карт'} вне фазы добора, даёт столько же |Жара| и |Твёрдого льда|. ",
+        "hu": "Miután {PlayerName} a húzási fázison kívül húzott vagy létrehozott {Value1} lapot, ugyanannyi |Hevületet| és |Kemény jeget| ad. ",
+        "pl": "Gdy {PlayerName} dobierze lub wygeneruje {Value1:plural one='% kartę' few='% karty' many='% kart'} poza fazą dobierania, zyskaj tyle samo |Żaru| i |Twardego lodu|. ",
+        "vi": "Sau khi {PlayerName} bốc hoặc tạo ra {Value1} lá bài ngoài giai đoạn bốc bài, nhận lượng |Hỏa Nhiệt| và |Băng Cứng| tương ứng. "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "FedericaAbility",
+        "UpgradedDescription"
+      ],
+      "sourceLocale": "en",
+      "source": "After {PlayerName} draws or generates {Value1} card{Value1:plural one='' other='s'} outside of the draw step, gain same amount of |Fire Heat| and |Ice Hard|. \nDraw {Value2} cards. ",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "{PlayerName}在抽牌階段外抽 {Value1} 張牌或生成 {Value1} 張牌後，獲得等同於抽牌數量的|火熱|和|堅冰|。\n抽 {Value2} 張牌。 ",
+        "ja": "{PlayerName}がドローフェーズ外でカードを{Value1}枚引くか生成した後、同じ量の|火勢|と|硬氷|を得る。\nカードを{Value2}枚引く。 ",
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 {Value1}장 뽑거나 생성한 후, 같은 양의 |화기|와 |단단한 얼음|을 얻습니다.\n카드를 {Value2}장 뽑습니다. ",
+        "es": "Después de que {PlayerName} robe o genere {Value1:plural one='% carta' other='% cartas'} fuera de la fase de robo, gana la misma cantidad de |Ardor| y |Hielo duro|.\nRoba {Value2:plural one='% carta' other='% cartas'}. ",
+        "fr": "Après que {PlayerName} a pioché ou généré {Value1:plural one='% carte' other='% cartes'} en dehors de la phase de pioche, gagnez autant d'|Ardeur| et de |Glace dure|.\nPiochez {Value2:plural one='% carte' other='% cartes'}. ",
+        "de": "Erhalte die gleiche Menge |Hitze| und |Harteis|, nachdem {PlayerName} außerhalb der Ziehphase {Value1:plural one='% Karte' other='% Karten'} gezogen oder erzeugt hat.\nZiehe {Value2:plural one='% Karte' other='% Karten'}. ",
+        "uk": "Після того як {PlayerName} добере або створить {Value1:plural one='% карту' few='% карти' many='% карт'} поза фазою добору, отримуєш таку ж кількість |Жару| та |Твердого льоду|.\nДобираєш {Value2:plural one='% карту' few='% карти' many='% карт'}. ",
+        "ru": "После того как {PlayerName} добирает или создаёт {Value1:plural one='% карту' few='% карты' many='% карт'} вне фазы добора, даёт столько же |Жара| и |Твёрдого льда|.\nДобирает {Value2:plural one='% карту' few='% карты' many='% карт'}. ",
+        "hu": "Miután {PlayerName} a húzási fázison kívül húzott vagy létrehozott {Value1} lapot, ugyanannyi |Hevületet| és |Kemény jeget| ad.\nHúzz {Value2} lapot. ",
+        "pl": "Gdy {PlayerName} dobierze lub wygeneruje {Value1:plural one='% kartę' few='% karty' many='% kart'} poza fazą dobierania, zyskaj tyle samo |Żaru| i |Twardego lodu|.\nDobierz {Value2:plural one='% kartę' few='% karty' many='% kart'}. ",
+        "vi": "Sau khi {PlayerName} bốc hoặc tạo ra {Value1} lá bài ngoài giai đoạn bốc bài, nhận lượng |Hỏa Nhiệt| và |Băng Cứng| tương ứng.\nBốc {Value2} lá. "
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DianAbility",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dian's Perseverance",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "迪安的堅忍",
+        "ja": "ディアンの不屈",
+        "ko": "디안의 인내",
+        "es": "Perseverancia de Dian",
+        "fr": "Persévérance de Dian",
+        "de": "Dians Ausdauer",
+        "uk": "Стійкість Діана",
+        "ru": "Стойкость Диана",
+        "hu": "Dian kitartása",
+        "pl": "Wytrwałość Diana",
+        "vi": "Sự Kiên Trì Của Dian"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "DianAbility",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain {Value1} |Optical Camouflage|. \\nAfter {PlayerName} played each {Value2} |Alchemical| cards, gain another {Value1} |Optical Camouflage|. ",
+      "sourceResource": "CardEn.yaml",
+      "values": {
+        "zh-Hant": "獲得 {Value1} 回合|光學迷彩|。\\n{PlayerName}每打出 {Value2} 張|調和品|牌，再獲得 {Value1} 回合|光學迷彩|。",
+        "ja": "|光学迷彩|を{Value1}得る。\\n{PlayerName}が|調合品|カードを{Value2}枚使用するたびに、さらに|光学迷彩|を{Value1}得る。 ",
+        "ko": "|광학미채|를 {Value1} 얻습니다.\\n{PlayerName}이(가) |조합품| 카드를 {Value2}장 사용할 때마다 |광학미채|를 {Value1} 추가로 얻습니다. ",
+        "es": "Gana {Value1} de |Camuflaje óptico|.\\nCada vez que {PlayerName} juegue {Value2:plural one='% carta' other='% cartas'} de |Producto alquímico|, gana otros {Value1} de |Camuflaje óptico|. ",
+        "fr": "Gagnez {Value1} |Camouflage Optique|.\\nChaque fois que {PlayerName} a joué {Value2:plural one='% carte' other='% cartes'} |Produit alchimique|, gagnez à nouveau {Value1} |Camouflage Optique|. ",
+        "de": "Erhalte {Value1} |Optische Tarnung|.\\nJedes Mal, wenn {PlayerName} {Value2:plural one='% Karte' other='% Karten'} vom Typ |Alchemieprodukt| gespielt hat, erhalte weitere {Value1} |Optische Tarnung|. ",
+        "uk": "Отримуєш {Value1} |Оптичного Камуфляжу|.\\nКожного разу, коли {PlayerName} зіграє {Value2:plural one='% карту' few='% карти' many='% карт'} |Алхімічний продукт|, отримуєш ще {Value1} |Оптичного Камуфляжу|. ",
+        "ru": "Даёт {Value1} |Оптического камуфляжа|.\\nКаждый раз, когда {PlayerName} разыгрывает {Value2:plural one='% карту' few='% карты' many='% карт'} |Алхимический продукт|, даёт ещё {Value1} |Оптического камуфляжа|. ",
+        "hu": "{Value1} |Optikai Álcát| ad.\\nValahányszor {PlayerName} kijátszott {Value2} |Alkímiai termék| kártyát, további {Value1} |Optikai Álcát| ad. ",
+        "pl": "Zyskaj {Value1} |Kamuflażu Optycznego|.\\nZa każdym razem, gdy {PlayerName} zagra {Value2:plural one='% kartę' few='% karty' many='% kart'} |Wytwór alchemiczny|, zyskaj kolejne {Value1} |Kamuflażu Optycznego|. ",
+        "vi": "Nhận {Value1} |Ngụy Trang Quang Học|.\\nMỗi khi {PlayerName} chơi {Value2} lá |Chế Phẩm|, nhận thêm {Value1} |Ngụy Trang Quang Học|. "
       }
     },
     {
@@ -3455,6 +3542,36 @@
     },
     {
       "kind": "yaml",
+      "category": "Card",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "CardEn.yaml",
+        "CardZhHans.yaml"
+      ],
+      "path": [
+        "GrandChariot",
+        "UpgradedName"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "北斗九星",
+      "sourceResource": "CardZhHans.yaml",
+      "values": {
+        "en": "Nine Stars of the Grand Chariot",
+        "zh-Hant": "北斗九星",
+        "ja": "北斗九星",
+        "ko": "북두구성",
+        "es": "Nueve Estrellas del Gran Carruaje",
+        "fr": "Neuf Étoiles du Grand Chariot",
+        "de": "Neun Sterne des Großen Streitwagens",
+        "uk": "Дев'ять зір Великої колісниці",
+        "ru": "Девять звёзд Великой колесницы",
+        "hu": "A Nagy Harci Szekér kilenc csillaga",
+        "pl": "Dziewięć Gwiazd Wielkiego Rydwanu",
+        "vi": "Chín Sao Của Chiến Xa Vĩ Đại"
+      }
+    },
+    {
+      "kind": "yaml",
       "category": "Common",
       "assembly": "RyzaCharacter",
       "resources": [
@@ -3553,20 +3670,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "Increase the Quality of a Alchemical card in the deck by {Value1}.\\nThe Quality is limited, and the limit is lifted by act.",
+      "source": "Increase the Quality of a Alchemical card in the deck by {Value1}, max limited (lifted by act).",
       "sourceResource": "CommonEn.yaml",
       "values": {
-        "zh-Hant": "使牌庫中的一張調和品牌的品質增加 {Value1} 點。\\n調和品的品質上限會受到當前幕數的限制。",
-        "ja": "デッキの調合品カード1枚の品質を{Value1}上昇させる。\\n品質には上限があり、その上限は章が進むごとに引き上げられる。",
-        "ko": "덱에 있는 조합품 카드 한 장의 품질을 {Value1} 증가시킵니다.\\n품질에는 상한이 있으며, 상한은 장이 진행될 때마다 올라갑니다.",
-        "es": "Aumenta en {Value1} la Calidad de una carta de Producto alquímico de la biblioteca.\\nLa Calidad tiene un límite, que se eleva con cada acto.",
-        "fr": "Augmentez de {Value1} la Qualité d'une carte Produit alchimique de la bibliothèque.\\nLa Qualité est limitée, et cette limite est relevée à chaque acte.",
-        "de": "Erhöhe die Qualität einer Alchemieprodukt-Karte in der Bibliothek um {Value1}.\\nDie Qualität ist begrenzt, und die Grenze wird mit jedem Akt angehoben.",
-        "uk": "Збільшує Якість однієї карти Алхімічний продукт у бібліотеці на {Value1}.\\nЯкість має межу, яка піднімається з кожним актом.",
-        "ru": "Увеличивает Качество одной карты Алхимический продукт в колоде на {Value1}.\\nКачество ограничено, и этот предел повышается с каждым актом.",
-        "hu": "Növeld egy Alkímiai termék kártya Minőség értékét a könyvtárban {Value1} ponttal.\\nA Minőség korlátos, és a határ minden felvonással emelkedik.",
-        "pl": "Zwiększ Jakość jednej karty Wytwór alchemiczny w bibliotece o {Value1}.\\nJakość jest ograniczona, a limit rośnie z każdym aktem.",
-        "vi": "Tăng Chất Lượng của một lá Chế Phẩm trong thư viện thêm {Value1}.\\nChất Lượng có giới hạn, và giới hạn này được nâng lên theo từng màn."
+        "zh-Hant": "使牌庫中的一張調和品牌的品質增加 {Value1} 點。調和品的品質上限會受到當前幕數的限制。",
+        "ja": "デッキの調合品カード1枚の品質を{Value1}上昇させる。品質には上限があり、その上限は章が進むごとに引き上げられる。",
+        "ko": "덱에 있는 조합품 카드 한 장의 품질을 {Value1} 증가시킵니다. 품질에는 상한이 있으며, 상한은 장이 진행될 때마다 올라갑니다.",
+        "es": "Aumenta en {Value1} la Calidad de una carta de Producto alquímico de la biblioteca. La Calidad tiene un límite, que se eleva con cada acto.",
+        "fr": "Augmentez de {Value1} la Qualité d'une carte Produit alchimique de la bibliothèque. La Qualité est limitée, et cette limite est relevée à chaque acte.",
+        "de": "Erhöhe die Qualität einer Alchemieprodukt-Karte in der Bibliothek um {Value1}. Die Qualität ist begrenzt, und die Grenze wird mit jedem Akt angehoben.",
+        "uk": "Збільшує Якість однієї карти Алхімічний продукт у бібліотеці на {Value1}. Якість має межу, яка піднімається з кожним актом.",
+        "ru": "Увеличивает Качество одной карты Алхимический продукт в колоде на {Value1}. Качество ограничено, и этот предел повышается с каждым актом.",
+        "hu": "Növeld egy Alkímiai termék kártya Minőség értékét a könyvtárban {Value1} ponttal. A Minőség korlátos, és a határ minden felvonással emelkedik.",
+        "pl": "Zwiększ Jakość jednej karty Wytwór alchemiczny w bibliotece o {Value1}. Jakość jest ograniczona, a limit rośnie z każdym aktem.",
+        "vi": "Tăng Chất Lượng của một lá Chế Phẩm trong thư viện thêm {Value1}. Chất Lượng có giới hạn, và giới hạn này được nâng lên theo từng màn."
       }
     },
     {
@@ -4124,6 +4241,606 @@
         "hu": "{BaseMana} manát tesz a manabázisba. |Ryza| egyedi kártyái bekerülnek a pakliba.\nAz |Alapanyag| kártyák |Korlátozott| értéke {Value1} ponttal nő.\nEgy |Alapanyag| kártya kijátszása után a |Minőség| értéke {Value2} ponttal nő.",
         "pl": "Dodaje {BaseMana} do bazy many. Karty unikalne dla |Ryzy| są dodane do puli kart.\n|Limit| kart |Materiał| zwiększa się o {Value1}.\nPo zagraniu karty |Materiał| zwiększ jej |Jakość| o {Value2}.",
         "vi": "Thêm {BaseMana} vào kho mana. Các lá bài độc quyền của |Ryza| được thêm vào nguồn thẻ.\n|Hạn Mức| của các lá |Nguyên Liệu| tăng thêm {Value1}.\nSau khi chơi một lá |Nguyên Liệu|, tăng |Chất Lượng| của nó thêm {Value2}."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialQualityLimit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Material Quality Limit",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材品質上限",
+        "ja": "素材の品質上限",
+        "ko": "소재 품질 상한",
+        "es": "Límite de Calidad de los Materiales",
+        "fr": "Limite de Qualité des Matériaux",
+        "de": "Qualitätsgrenze der Materialien",
+        "uk": "Межа Якості Матеріалів",
+        "ru": "Предел Качества Материалов",
+        "hu": "Alapanyagok Minőségi Határa",
+        "pl": "Limit Jakości Materiałów",
+        "vi": "Giới Hạn Chất Lượng Nguyên Liệu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialQualityLimit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Limit of Materials' Quality. Please do not set minus value(will be reset to default 99).",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材的品質上限。請不要輸入負數（會重置為默認值99）。",
+        "ja": "素材の品質の上限。負の値は設定しないでください（初期値の99にリセットされます）。",
+        "ko": "소재 품질의 상한입니다. 음수는 설정하지 마세요(기본값 99로 초기화됩니다).",
+        "es": "Límite de la Calidad de los Materiales. No uses valores negativos (se restablecerá al valor por defecto, 99).",
+        "fr": "Limite de la Qualité des Matériaux. Ne saisissez pas de valeur négative (elle sera réinitialisée à la valeur par défaut, 99).",
+        "de": "Obergrenze der Qualität von Materialien. Bitte keinen negativen Wert einstellen (wird auf den Standardwert 99 zurückgesetzt).",
+        "uk": "Межа Якості Матеріалів. Не встановлюйте від'ємне значення (воно буде скинуте до типового, 99).",
+        "ru": "Предел Качества Материалов. Не задавайте отрицательное значение (оно будет сброшено до значения по умолчанию, 99).",
+        "hu": "Az Alapanyagok Minőségének felső határa. Ne adj meg negatív értéket (az alapértelmezett 99-re áll vissza).",
+        "pl": "Limit Jakości Materiałów. Nie ustawiaj wartości ujemnej (zostanie przywrócona wartość domyślna, 99).",
+        "vi": "Giới hạn Chất Lượng của Nguyên Liệu. Vui lòng không đặt giá trị âm (sẽ được đặt lại về mặc định 99)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialCountLimit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Material Count limit",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材數量上限",
+        "ja": "素材の数の上限",
+        "ko": "소재 개수 상한",
+        "es": "Límite de cantidad de Materiales",
+        "fr": "Limite du nombre de Matériaux",
+        "de": "Materialanzahl-Grenze",
+        "uk": "Межа кількості Матеріалів",
+        "ru": "Предел количества Материалов",
+        "hu": "Alapanyagok Számának Határa",
+        "pl": "Limit liczby Materiałów",
+        "vi": "Giới Hạn Số Lượng Nguyên Liệu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialCountLimit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Limit of count of Materials that composite the Alchemical in battle. Not be less than 4.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "參與戰鬥中調和的素材數量上限。不會低於4。無法突破素材種類的限制。",
+        "ja": "戦闘中に調合品の合成に使える素材の数の上限。4未満にはできません。",
+        "ko": "전투 중 조합품을 합성하는 데 쓸 수 있는 소재 개수의 상한입니다. 4보다 작을 수 없습니다.",
+        "es": "Límite de Materiales que se pueden combinar para crear un Producto alquímico en combate. No puede ser menor que 4.",
+        "fr": "Limite du nombre de Matériaux pouvant être combinés pour créer un Produit alchimique en combat. Ne peut pas être inférieure à 4.",
+        "de": "Obergrenze der Materialien, die im Kampf zu einem Alchemieprodukt kombiniert werden können. Darf nicht kleiner als 4 sein.",
+        "uk": "Межа кількості Матеріалів, з яких у битві складається Алхімічний продукт. Не може бути меншою за 4.",
+        "ru": "Предел количества Материалов, из которых в бою составляется Алхимический продукт. Не может быть меньше 4.",
+        "hu": "A csatában egy Alkímiai termék létrehozásához felhasználható Alapanyagok számának felső határa. Nem lehet kevesebb 4-nél.",
+        "pl": "Limit liczby Materiałów, z których w walce składany jest Wytwór alchemiczny. Nie może być mniejszy niż 4.",
+        "vi": "Giới hạn số Nguyên Liệu dùng để điều chế Chế Phẩm trong trận. Không được nhỏ hơn 4."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "GlobalQualityLimit",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Global Quality Limit",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "調和品品質上限",
+        "ja": "全体の品質上限",
+        "ko": "전체 품질 상한",
+        "es": "Límite global de Calidad",
+        "fr": "Limite globale de Qualité",
+        "de": "Globale Qualitätsgrenze",
+        "uk": "Загальна межа Якості",
+        "ru": "Общий предел Качества",
+        "hu": "Általános Minőségi Határ",
+        "pl": "Globalny limit Jakości",
+        "vi": "Giới Hạn Chất Lượng Toàn Cục"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "GlobalQualityLimit",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Limit of Alchemicals' Quality. Please do not set minus value(will be reset to default 399).",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "調和品的品質上限。請不要輸入負數（會重置為默認值399）。",
+        "ja": "調合品の品質の上限。負の値は設定しないでください（初期値の399にリセットされます）。",
+        "ko": "조합품 품질의 상한입니다. 음수는 설정하지 마세요(기본값 399로 초기화됩니다).",
+        "es": "Límite de la Calidad de los Productos alquímicos. No uses valores negativos (se restablecerá al valor por defecto, 399).",
+        "fr": "Limite de la Qualité des Produits alchimiques. Ne saisissez pas de valeur négative (elle sera réinitialisée à la valeur par défaut, 399).",
+        "de": "Obergrenze der Qualität von Alchemieprodukten. Bitte keinen negativen Wert einstellen (wird auf den Standardwert 399 zurückgesetzt).",
+        "uk": "Межа Якості Алхімічних продуктів. Не встановлюйте від'ємне значення (воно буде скинуте до типового, 399).",
+        "ru": "Предел Качества Алхимических продуктов. Не задавайте отрицательное значение (оно будет сброшено до значения по умолчанию, 399).",
+        "hu": "Az Alkímiai termékek Minőségének felső határa. Ne adj meg negatív értéket (az alapértelmezett 399-re áll vissza).",
+        "pl": "Limit Jakości Wytworów alchemicznych. Nie ustawiaj wartości ujemnej (zostanie przywrócona wartość domyślna, 399).",
+        "vi": "Giới hạn Chất Lượng của Chế Phẩm. Vui lòng không đặt giá trị âm (sẽ được đặt lại về mặc định 399)."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "RebuildQualityLimit1",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rebuild Quality Limit 1",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "道具重組品質上限1",
+        "ja": "再構築の品質上限1",
+        "ko": "재구성 품질 상한 1",
+        "es": "Límite de Calidad de Reconstrucción 1",
+        "fr": "Limite de Qualité de Reconstruction 1",
+        "de": "Qualitätsgrenze Umbau 1",
+        "uk": "Межа Якості Перебудови 1",
+        "ru": "Предел Качества Перестройки 1",
+        "hu": "Átalakítás Minőségi Határa 1",
+        "pl": "Limit Jakości Przebudowy 1",
+        "vi": "Giới Hạn Chất Lượng Tái Cấu Trúc 1"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "RebuildQualityLimit1",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gap Option 【Rebuild】 Quality limit in Act 1.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "隙間選項【道具重組】第一幕的品質上限。",
+        "ja": "隙間の選択肢【再構築】の第1幕での品質上限。",
+        "ko": "틈새 선택지 【재구성】의 1막 품질 상한입니다.",
+        "es": "Límite de Calidad de la opción de la grieta 【Reconstrucción】 en el Acto 1.",
+        "fr": "Limite de Qualité de l'option de brèche 【Reconstruction】 à l'acte 1.",
+        "de": "Qualitätsgrenze der Spaltoption 【Umbau】 in Akt 1.",
+        "uk": "Межа Якості варіанта розриву 【Перебудова】 в акті 1.",
+        "ru": "Предел Качества варианта разрыва 【Перестройка】 в акте 1.",
+        "hu": "A 【Átalakítás】 résopció Minőségi határa a(z) 1. felvonásban.",
+        "pl": "Limit Jakości opcji szczeliny 【Przebudowa】 w akcie 1.",
+        "vi": "Giới hạn Chất Lượng của lựa chọn khe nứt 【Tái Cấu Trúc】 ở màn 1."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "RebuildQualityLimit2",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rebuild Quality Limit2",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "道具重組品質上限2",
+        "ja": "再構築の品質上限2",
+        "ko": "재구성 품질 상한 2",
+        "es": "Límite de Calidad de Reconstrucción 2",
+        "fr": "Limite de Qualité de Reconstruction 2",
+        "de": "Qualitätsgrenze Umbau 2",
+        "uk": "Межа Якості Перебудови 2",
+        "ru": "Предел Качества Перестройки 2",
+        "hu": "Átalakítás Minőségi Határa 2",
+        "pl": "Limit Jakości Przebudowy 2",
+        "vi": "Giới Hạn Chất Lượng Tái Cấu Trúc 2"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "RebuildQualityLimit2",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gap Option 【Rebuild】 Quality limit in Act 2.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "隙間選項【道具重組】第二幕的品質上限。",
+        "ja": "隙間の選択肢【再構築】の第2幕での品質上限。",
+        "ko": "틈새 선택지 【재구성】의 2막 품질 상한입니다.",
+        "es": "Límite de Calidad de la opción de la grieta 【Reconstrucción】 en el Acto 2.",
+        "fr": "Limite de Qualité de l'option de brèche 【Reconstruction】 à l'acte 2.",
+        "de": "Qualitätsgrenze der Spaltoption 【Umbau】 in Akt 2.",
+        "uk": "Межа Якості варіанта розриву 【Перебудова】 в акті 2.",
+        "ru": "Предел Качества варианта разрыва 【Перестройка】 в акте 2.",
+        "hu": "A 【Átalakítás】 résopció Minőségi határa a(z) 2. felvonásban.",
+        "pl": "Limit Jakości opcji szczeliny 【Przebudowa】 w akcie 2.",
+        "vi": "Giới hạn Chất Lượng của lựa chọn khe nứt 【Tái Cấu Trúc】 ở màn 2."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "RebuildQualityLimit3",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Rebuild Quality Limit3",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "道具重組品質上限3",
+        "ja": "再構築の品質上限3",
+        "ko": "재구성 품질 상한 3",
+        "es": "Límite de Calidad de Reconstrucción 3",
+        "fr": "Limite de Qualité de Reconstruction 3",
+        "de": "Qualitätsgrenze Umbau 3",
+        "uk": "Межа Якості Перебудови 3",
+        "ru": "Предел Качества Перестройки 3",
+        "hu": "Átalakítás Minőségi Határa 3",
+        "pl": "Limit Jakości Przebudowy 3",
+        "vi": "Giới Hạn Chất Lượng Tái Cấu Trúc 3"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "RebuildQualityLimit3",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Gap Option 【Rebuild】 Quality limit in Act 3.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "隙間選項【道具重組】第三幕的品質上限。",
+        "ja": "隙間の選択肢【再構築】の第3幕での品質上限。",
+        "ko": "틈새 선택지 【재구성】의 3막 품질 상한입니다.",
+        "es": "Límite de Calidad de la opción de la grieta 【Reconstrucción】 en el Acto 3.",
+        "fr": "Limite de Qualité de l'option de brèche 【Reconstruction】 à l'acte 3.",
+        "de": "Qualitätsgrenze der Spaltoption 【Umbau】 in Akt 3.",
+        "uk": "Межа Якості варіанта розриву 【Перебудова】 в акті 3.",
+        "ru": "Предел Качества варианта разрыва 【Перестройка】 в акте 3.",
+        "hu": "A 【Átalakítás】 résopció Minőségi határa a(z) 3. felvonásban.",
+        "pl": "Limit Jakości opcji szczeliny 【Przebudowa】 w akcie 3.",
+        "vi": "Giới hạn Chất Lượng của lựa chọn khe nứt 【Tái Cấu Trúc】 ở màn 3."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialInfinityUpgradable",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Material Infinity Upgradable",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材無限升級",
+        "ja": "素材の無限アップグレード",
+        "ko": "소재 무한 강화",
+        "es": "Materiales con mejoras ilimitadas",
+        "fr": "Matériaux améliorables à l'infini",
+        "de": "Materialien unbegrenzt verbesserbar",
+        "uk": "Необмежене покращення Матеріалів",
+        "ru": "Неограниченное улучшение Материалов",
+        "hu": "Alapanyagok Korlátlan Fejleszthetősége",
+        "pl": "Nieograniczone ulepszanie Materiałów",
+        "vi": "Nguyên Liệu Nâng Cấp Vô Hạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialInfinityUpgradable",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Materials  can be Upgraded for any times.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材牌是否可以被升級任意次數。",
+        "ja": "素材を何度でもアップグレードできる。",
+        "ko": "소재를 횟수 제한 없이 강화할 수 있습니다.",
+        "es": "Los Materiales se pueden mejorar cualquier número de veces.",
+        "fr": "Les Matériaux peuvent être améliorés un nombre illimité de fois.",
+        "de": "Materialien können beliebig oft verbessert werden.",
+        "uk": "Матеріали можна покращувати необмежену кількість разів.",
+        "ru": "Материалы можно улучшать неограниченное число раз.",
+        "hu": "Az Alapanyagok bármennyiszer fejleszthetők.",
+        "pl": "Materiały można ulepszać dowolną liczbę razy.",
+        "vi": "Nguyên Liệu có thể được nâng cấp vô số lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialUpgradeQualityIncrease",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Material Upgrad Quality Increase",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材升級品質增加",
+        "ja": "素材アップグレード時の品質上昇",
+        "ko": "소재 강화 시 품질 증가",
+        "es": "Aumento de Calidad al mejorar Materiales",
+        "fr": "Hausse de Qualité à l'amélioration des Matériaux",
+        "de": "Qualitätszuwachs bei Materialverbesserung",
+        "uk": "Приріст Якості при покращенні Матеріалів",
+        "ru": "Прирост Качества при улучшении Материалов",
+        "hu": "Alapanyag-fejlesztés Minőségnövekedése",
+        "pl": "Wzrost Jakości przy ulepszaniu Materiałów",
+        "vi": "Tăng Chất Lượng Khi Nâng Cấp Nguyên Liệu"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "MaterialUpgradeQualityIncrease",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Quality increased for each Upgrade to a Material Tool card.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "素材牌每次被升級增加品質的量。",
+        "ja": "素材の道具カードをアップグレードするたびに品質が上昇する。",
+        "ko": "소재 도구 카드를 강화할 때마다 품질이 증가합니다.",
+        "es": "La Calidad aumenta con cada mejora de una carta de herramienta de Material.",
+        "fr": "La Qualité augmente à chaque amélioration d'une carte Outil de Matériau.",
+        "de": "Die Qualität steigt bei jeder Verbesserung einer Material-Werkzeugkarte.",
+        "uk": "Якість зростає з кожним покращенням карти-інструмента Матеріалу.",
+        "ru": "Качество растёт при каждом улучшении карты-инструмента Материала.",
+        "hu": "A Minőség nő az Alapanyag eszközkártyák minden fejlesztésekor.",
+        "pl": "Jakość rośnie przy każdym ulepszeniu karty narzędzia Materiału.",
+        "vi": "Chất Lượng tăng sau mỗi lần nâng cấp lá công cụ Nguyên Liệu."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "AlchemicalInfinityUpgradable",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Alchemical Infinity Upgradable",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "調和品無限升級",
+        "ja": "調合品の無限アップグレード",
+        "ko": "조합품 무한 강화",
+        "es": "Productos alquímicos con mejoras ilimitadas",
+        "fr": "Produits alchimiques améliorables à l'infini",
+        "de": "Alchemieprodukte unbegrenzt verbesserbar",
+        "uk": "Необмежене покращення Алхімічних продуктів",
+        "ru": "Неограниченное улучшение Алхимических продуктов",
+        "hu": "Alkímiai termékek Korlátlan Fejleszthetősége",
+        "pl": "Nieograniczone ulepszanie Wytworów alchemicznych",
+        "vi": "Chế Phẩm Nâng Cấp Vô Hạn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "AlchemicalInfinityUpgradable",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Alchemicals can be Upgraded for any times.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "調和品牌是否可以被升級任意次數。",
+        "ja": "調合品を何度でもアップグレードできる。",
+        "ko": "조합품을 횟수 제한 없이 강화할 수 있습니다.",
+        "es": "Los Productos alquímicos se pueden mejorar cualquier número de veces.",
+        "fr": "Les Produits alchimiques peuvent être améliorés un nombre illimité de fois.",
+        "de": "Alchemieprodukte können beliebig oft verbessert werden.",
+        "uk": "Алхімічні продукти можна покращувати необмежену кількість разів.",
+        "ru": "Алхимические продукты можно улучшать неограниченное число раз.",
+        "hu": "Az Alkímiai termékek bármennyiszer fejleszthetők.",
+        "pl": "Wytwory alchemiczne można ulepszać dowolną liczbę razy.",
+        "vi": "Chế Phẩm có thể được nâng cấp vô số lần."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "AlchemicalUpgradeQualityIncrease",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Alchemical Upgrad Quality Increase",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "調和品升級品質增加",
+        "ja": "調合品アップグレード時の品質上昇",
+        "ko": "조합품 강화 시 품질 증가",
+        "es": "Aumento de Calidad al mejorar Productos alquímicos",
+        "fr": "Hausse de Qualité à l'amélioration des Produits alchimiques",
+        "de": "Qualitätszuwachs bei Alchemieprodukt-Verbesserung",
+        "uk": "Приріст Якості при покращенні Алхімічних продуктів",
+        "ru": "Прирост Качества при улучшении Алхимических продуктов",
+        "hu": "Alkímiai termék-fejlesztés Minőségnövekedése",
+        "pl": "Wzrost Jakości przy ulepszaniu Wytworów alchemicznych",
+        "vi": "Tăng Chất Lượng Khi Nâng Cấp Chế Phẩm"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "ModConfigs",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "ModConfigsEn.yaml",
+        "ModConfigsZhHans.yaml"
+      ],
+      "path": [
+        "Tweaks",
+        "AlchemicalUpgradeQualityIncrease",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Quality increased for each Upgrade to an Alchemical card.",
+      "sourceResource": "ModConfigsEn.yaml",
+      "values": {
+        "zh-Hant": "調和品牌每次被升級增加品質的量。",
+        "ja": "調合品カードをアップグレードするたびに品質が上昇する。",
+        "ko": "조합품 카드를 강화할 때마다 품질이 증가합니다.",
+        "es": "La Calidad aumenta con cada mejora de una carta de Producto alquímico.",
+        "fr": "La Qualité augmente à chaque amélioration d'une carte Produit alchimique.",
+        "de": "Die Qualität steigt bei jeder Verbesserung einer Alchemieprodukt-Karte.",
+        "uk": "Якість зростає з кожним покращенням карти Алхімічний продукт.",
+        "ru": "Качество растёт при каждом улучшении карты Алхимический продукт.",
+        "hu": "A Minőség nő az Alkímiai termék kártyák minden fejlesztésekor.",
+        "pl": "Jakość rośnie przy każdym ulepszeniu karty Wytwór alchemiczny.",
+        "vi": "Chất Lượng tăng sau mỗi lần nâng cấp lá Chế Phẩm."
       }
     },
     {
@@ -5295,24 +6012,24 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "KeyChangerSE",
+        "KeyChargerSE",
         "Name"
       ],
       "sourceLocale": "en",
-      "source": "Key Changer",
+      "source": "Key Charger",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
         "zh-Hant": "鑰匙使者",
-        "ja": "キーチェンジャー",
-        "ko": "키 체인저",
-        "es": "Cambiallaves",
-        "fr": "Changeur de Clés",
-        "de": "Schlüsselwandler",
-        "uk": "Змінювач Ключів",
-        "ru": "Смена ключей",
-        "hu": "Kulcscserélő",
-        "pl": "Zmieniacz Kluczy",
-        "vi": "Kẻ Đổi Chìa"
+        "ja": "キーチャージャー",
+        "ko": "키 차저",
+        "es": "Cargador de llaves",
+        "fr": "Chargeur de clés",
+        "de": "Schlüssellader",
+        "uk": "Заряджач ключів",
+        "ru": "Зарядник ключей",
+        "hu": "Kulcstöltő",
+        "pl": "Ładowacz kluczy",
+        "vi": "Người Nạp Chìa Khóa"
       }
     },
     {
@@ -5324,7 +6041,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "KeyChangerSE",
+        "KeyChargerSE",
         "Description"
       ],
       "sourceLocale": "en",
@@ -5353,7 +6070,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "KeyChangerSE",
+        "KeyChargerSE",
         "Brief"
       ],
       "sourceLocale": "en",
@@ -5730,7 +6447,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "LentoSE",
+        "LentSE",
         "Name"
       ],
       "sourceLocale": "en",
@@ -5759,7 +6476,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "LentoSE",
+        "LentSE",
         "Description"
       ],
       "sourceLocale": "en",
@@ -5788,7 +6505,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "LentoSE",
+        "LentSE",
         "Brief"
       ],
       "sourceLocale": "en",
@@ -5817,7 +6534,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "ClaudiaSE",
+        "KlaudiaSE",
         "Name"
       ],
       "sourceLocale": "en",
@@ -5846,24 +6563,24 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "ClaudiaSE",
+        "KlaudiaSE",
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} deals attack damage, gain {Level} |Ice Hard|.\nAfter {OwnerName} deals attack damages for {Value1} times, gain {Count} |Wind Speed|. Already {Value2} time{Level:plural one='' other='s'} dealt. ",
+      "source": "After {OwnerName} deals attack damages for {Limit} times, gain {Level} |Ice Hard| and {Count} |Wind Speed|. Already {Value2} time{Level:plural one='' other='s'} dealt. ",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "每當{OwnerName}造成攻擊傷害，獲得 {Level} 點|堅冰|.\n每當{OwnerName}造成 {Value1} 次攻擊傷害，獲得 {Count} 層|疾速|。已造成 {Value2} 次。",
-        "ja": "{OwnerName}が攻撃ダメージを与えるたび、|硬氷|{Level}を得る。\n{OwnerName}が攻撃ダメージを{Value1}回与えるたび、|疾風|{Count}を得る。すでに{Value2}回与えた。",
-        "ko": "{OwnerName}의 공격이 피해를 줄 때마다 |단단한 얼음|을 {Level} 얻습니다.\n{OwnerName}의 공격이 피해를 {Value1}번 줄 때마다 |질풍|을 {Count} 얻습니다. 이미 {Value2}번 줬습니다.",
-        "es": "Después de que {OwnerName} inflija daño de ataque, gana {Level} de |Hielo duro|.\nDespués de que {OwnerName} inflija daño de ataque {Value1} veces, gana {Count} de |Velocidad del viento|. Ya van {Value2:plural one='% vez' other='% veces'}.",
-        "fr": "Après que {OwnerName} a infligé des dégâts d'attaque, gagnez {Level} |Glace dure|.\nAprès que {OwnerName} a infligé des dégâts d'attaque {Value1} fois, gagnez {Count} |Vitesse du vent|. Déjà {Value2} fois.",
-        "de": "Nachdem {OwnerName} Angriffsschaden verursacht hat, erhalte {Level} |Harteis|.\nNachdem {OwnerName} {Value1} Mal Angriffsschaden verursacht hat, erhalte {Count} |Windgeschwindigkeit|. Bereits {Value2} Mal verursacht.",
-        "uk": "Щоразу як {OwnerName} завдає шкоди атакою, отримуєш {Level} |Твердого льоду|.\nЩоразу як {OwnerName} завдає шкоди атакою {Value1:plural one='% раз' few='% рази' many='% разів'}, отримуєш {Count} |Швидкості вітру|. Уже завдано: {Value2}.",
-        "ru": "Когда {OwnerName} наносит урон атакой, даёт {Level} |Твёрдого льда|.\nКогда {OwnerName} наносит урон атакой {Value1:plural one='% раз' few='% раза' many='% раз'}, даёт {Count} |Скорости ветра|. Уже нанесено: {Value2}.",
-        "hu": "Valahányszor {OwnerName} támadósebzést okoz, {Level} |Kemény jeget| ad.\nValahányszor {OwnerName} {Value1} alkalommal támadósebzést okoz, {Count} |Szélsebességet| ad. Eddig {Value2} alkalommal okozott.",
-        "pl": "Gdy {OwnerName} zada obrażenia ataku, zyskaj {Level} |Twardego lodu|.\nGdy {OwnerName} zada obrażenia ataku {Value1:plural one='% raz' other='% razy'}, zyskaj {Count} |Prędkości wiatru|. Dotychczas: {Value2}.",
-        "vi": "Mỗi khi {OwnerName} gây sát thương tấn công, nhận {Level} |Băng Cứng|.\nMỗi khi {OwnerName} gây sát thương tấn công {Value1} lần, nhận {Count} |Tốc Phong|. Đã gây {Value2} lần."
+        "zh-Hant": "每當{OwnerName}造成 {Limit} 次攻擊傷害，獲得 {Level} 點|堅冰|和 {Count} 層|疾風|。已造成 {Value2} 次。",
+        "ja": "{OwnerName}が攻撃ダメージを{Limit}回与えるたびに、|硬氷|を{Level}、|疾風|を{Count}得る。現在{Value2}回。",
+        "ko": "{OwnerName}이(가) 공격 피해를 {Limit}번 줄 때마다 |단단한 얼음|을 {Level}, |질풍|을 {Count} 얻습니다. 현재 {Value2}번.",
+        "es": "Cada vez que {OwnerName} inflija daño de ataque {Limit} veces, gana {Level} de |Hielo duro| y {Count} de |Velocidad del viento|. Llevas {Value2}.",
+        "fr": "Chaque fois que {OwnerName} a infligé des dégâts d'attaque {Limit} fois, gagnez {Level} |Glace dure| et {Count} |Vitesse du vent|. Déjà infligés : {Value2} fois.",
+        "de": "Jedes Mal, wenn {OwnerName} {Limit} Mal Angriffsschaden verursacht hat, erhalte {Level} |Harteis| und {Count} |Windgeschwindigkeit|. Bisher {Value2} Mal.",
+        "uk": "Щоразу, коли {OwnerName} завдає шкоди атакою {Limit:plural one='% раз' few='% рази' many='% разів'}, отримуєш {Level} |Твердого льоду| та {Count} |Швидкості вітру|. Уже завдано разів: {Value2}.",
+        "ru": "Каждый раз, когда {OwnerName} наносит урон атакой {Limit:plural one='% раз' few='% раза' many='% раз'}, даёт {Level} |Твёрдого льда| и {Count} |Скорости ветра|. Уже нанесено раз: {Value2}.",
+        "hu": "Valahányszor {OwnerName} {Limit} alkalommal támadási sebzést okoz, {Level} |Kemény jeget| és {Count} |Szélsebességet| ad. Eddig: {Value2} alkalom.",
+        "pl": "Za każdym razem, gdy {OwnerName} zada obrażenia atakiem {Limit:plural one='% raz' other='% razy'}, zyskaj {Level} |Twardego lodu| i {Count} |Prędkości wiatru|. Dotychczas razy: {Value2}.",
+        "vi": "Mỗi khi {OwnerName} gây sát thương tấn công {Limit} lần, nhận {Level} |Băng Cứng| và {Count} |Tốc Phong|. Đã gây: {Value2} lần."
       }
     },
     {
@@ -5875,24 +6592,24 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "ClaudiaSE",
+        "KlaudiaSE",
         "Brief"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} deals attack damage, gain |Ice Hard| and |Wind Speed|.",
+      "source": "After {OwnerName} deals attack damage 3 times, gain |Ice Hard| and |Wind Speed|.",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "每當{OwnerName}造成攻擊傷害，獲得|堅冰|和|疾速|。",
-        "ja": "{OwnerName}が攻撃ダメージを与えるたび、|硬氷|と|疾風|を得る。",
-        "ko": "{OwnerName}의 공격이 피해를 줄 때마다 |단단한 얼음|과 |질풍|을 얻습니다.",
-        "es": "Después de que {OwnerName} inflija daño de ataque, gana |Hielo duro| y |Velocidad del viento|.",
-        "fr": "Après que {OwnerName} a infligé des dégâts d'attaque, gagnez |Glace dure| et |Vitesse du vent|.",
-        "de": "Nachdem {OwnerName} Angriffsschaden verursacht hat, erhalte |Harteis| und |Windgeschwindigkeit|.",
-        "uk": "Щоразу як {OwnerName} завдає шкоди атакою, отримуєш |Твердий лід| та |Швидкість вітру|.",
-        "ru": "Когда {OwnerName} наносит урон атакой, даёт |Твёрдый лёд| и |Скорость ветра|.",
-        "hu": "Valahányszor {OwnerName} támadósebzést okoz, |Kemény jég| és |Szélsebesség| hatást ad.",
-        "pl": "Gdy {OwnerName} zada obrażenia ataku, zyskaj |Twardy lód| i |Prędkość wiatru|.",
-        "vi": "Mỗi khi {OwnerName} gây sát thương tấn công, nhận |Băng Cứng| và |Tốc Phong|."
+        "zh-Hant": "每當{OwnerName}造成 3 次攻擊傷害，獲得|堅冰|和|疾風|。",
+        "ja": "{OwnerName}が攻撃ダメージを3回与えるたびに、|硬氷|と|疾風|を得る。",
+        "ko": "{OwnerName}이(가) 공격 피해를 3번 줄 때마다 |단단한 얼음|과 |질풍|을 얻습니다.",
+        "es": "Cada vez que {OwnerName} inflija daño de ataque 3 veces, gana |Hielo duro| y |Velocidad del viento|.",
+        "fr": "Chaque fois que {OwnerName} a infligé des dégâts d'attaque 3 fois, gagnez |Glace dure| et |Vitesse du vent|.",
+        "de": "Jedes Mal, wenn {OwnerName} 3 Mal Angriffsschaden verursacht hat, erhalte |Harteis| und |Windgeschwindigkeit|.",
+        "uk": "Щоразу, коли {OwnerName} завдає шкоди атакою 3 рази, отримуєш |Твердий лід| та |Швидкість вітру|.",
+        "ru": "Каждый раз, когда {OwnerName} наносит урон атакой 3 раза, даёт |Твёрдый лёд| и |Скорость ветра|.",
+        "hu": "Valahányszor {OwnerName} 3 alkalommal támadási sebzést okoz, |Kemény jeget| és |Szélsebességet| ad.",
+        "pl": "Za każdym razem, gdy {OwnerName} zada obrażenia atakiem 3 razy, zyskaj |Twardy lód| i |Prędkość wiatru|.",
+        "vi": "Mỗi khi {OwnerName} gây sát thương tấn công 3 lần, nhận |Băng Cứng| và |Tốc Phong|."
       }
     },
     {
@@ -5904,7 +6621,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "AmpelSE",
+        "EmpelSE",
         "Name"
       ],
       "sourceLocale": "en",
@@ -5933,7 +6650,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "AmpelSE",
+        "EmpelSE",
         "Description"
       ],
       "sourceLocale": "en",
@@ -5962,7 +6679,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "AmpelSE",
+        "EmpelSE",
         "Brief"
       ],
       "sourceLocale": "en",
@@ -5970,16 +6687,16 @@
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
         "zh-Hant": "所有|素材|牌具有|自動放逐|和|虛無|。\n{OwnerName}的回合結束時，|放逐|區的所有|素材|牌的|品質|增加。",
-        "ja": "すべての|素材|カードが|自動廃棄|と|虚無|を得る。\n{OwnerName}のターン終了時、|廃棄場|にあるすべての|素材|カードの|品質|が上昇する。",
-        "ko": "모든 |소재| 카드가 |자동 소멸|과 |휘발성|을 얻습니다.\n{OwnerName}의 턴 종료 시 |소멸| 구역에 있는 모든 |소재| 카드의 |품질|이 증가합니다.",
-        "es": "Todas las cartas de |Material| ganan |Auto-Exilio| y |Etéreo|.\nAl final del turno de {OwnerName}, aumenta la |Calidad| de todas las cartas de |Material| en |Exilio|.",
-        "fr": "Toutes les cartes |Matériau| gagnent |Auto-exil| et |Éthéré|.\nÀ la fin du tour de {OwnerName}, la |Qualité| de toutes les cartes |Matériau| en |Exil| augmente.",
-        "de": "Alle |Materialien| erhalten |Automatisches Exil| und |Ätherisch|.\nAm Ende des Zuges von {OwnerName} steigt die |Qualität| aller |Materialien| im |Exil|.",
-        "uk": "Усі |Матеріали| отримують |Самознищення| та |Ефемерна|.\nНаприкінці ходу {OwnerName} |Якість| усіх |Матеріалів| у |Знищених Картах| збільшується.",
-        "ru": "Все |Материалы| получают |Самоизгнание| и |Эфирная|.\nВ конце хода {OwnerName} |Качество| всех |Материалов| в |Изгнании| увеличивается.",
-        "hu": "Minden |Alapanyag| kártya |Önműködő Száműz| és |Éteri| tulajdonságot kap.\n{OwnerName} fordulója végén a |Száműz| területen lévő összes |Alapanyag| kártya |Minőség| értéke nő.",
-        "pl": "Wszystkie |Materiały| zyskują |Samowygnanie| i |Eteryczna|.\nNa końcu tury {OwnerName} |Jakość| wszystkich |Materiałów| w |Wygnaniu| zwiększa się.",
-        "vi": "Mọi |Nguyên Liệu| nhận thuộc tính |Tự Động Trục Xuất| và |Hư Vô|.\nVào cuối lượt của {OwnerName}, |Chất Lượng| của mọi |Nguyên Liệu| trong khu |Trục Xuất| tăng lên."
+        "ja": "すべての|素材|カードが|自動廃棄|と|虚無|を持つ。\n{OwnerName}のターン終了時、|廃棄場|にあるすべての|素材|カードの|品質|が上昇する。",
+        "ko": "모든 |소재| 카드가 |자동 소멸|과 |휘발성|을 얻습니다.\n{OwnerName}의 턴 종료 시, |소멸된 카드 더미|에 있는 모든 |소재| 카드의 |품질|이 증가합니다.",
+        "es": "Todas las cartas de |Material| ganan |Auto-Exilio| y |Etéreo|.\nAl final del turno de {OwnerName}, la |Calidad| de todas las cartas de |Material| en |Exilio| aumenta.",
+        "fr": "Toutes les cartes |Matériau| gagnent |Auto-exil| et |Éthéré|.\nÀ la fin du tour de {OwnerName}, la |Qualité| de toutes les cartes |Matériau| dans la |Zone d'Exil| augmente.",
+        "de": "Alle |Material|-Karten erhalten |Automatisches Exil| und |Ätherisch|.\nAm Ende des Zuges von {OwnerName} steigt die |Qualität| aller |Material|-Karten im |Exil|.",
+        "uk": "Усі карти |Матеріал| отримують |Самознищення| та |Ефемерна|.\nНа кінці ходу {OwnerName} |Якість| усіх карт |Матеріал| у |Вилучених Картах| збільшується.",
+        "ru": "Все карты |Материал| получают |Самоизгнание| и |Эфирная|.\nВ конце хода {OwnerName} |Качество| всех карт |Материал| в |Изгнании| увеличивается.",
+        "hu": "Minden |Alapanyag| kártya |Önműködő Száműz| és |Éteri| tulajdonságot kap.\n{OwnerName} köre végén a |Száműz| zónában lévő összes |Alapanyag| kártya |Minőség| értéke nő.",
+        "pl": "Wszystkie karty |Materiał| zyskują |Samowygnanie| i |Eteryczna|.\nNa koniec tury {OwnerName} |Jakość| wszystkich kart |Materiał| w strefie |Wygnanie| rośnie.",
+        "vi": "Mọi lá |Nguyên Liệu| nhận |Tự Động Trục Xuất| và |Hư Vô|.\nCuối lượt của {OwnerName}, |Chất Lượng| của mọi lá |Nguyên Liệu| trong |Khu Trục Xuất| tăng."
       }
     },
     {
@@ -6024,20 +6741,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} gain a buff, gain {Level} |Block| and {Count} |Shield|.",
+      "source": "After {OwnerName} gain each {Limit} buffs, gain {Level} |Block| and {Count} |Shield|. Already {Times} gained.",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "每當{OwnerName}獲得正面效果，獲得 {Level} 點|格擋|和 {Count} 點|護盾|。",
-        "ja": "{OwnerName}がバフを得るたび、{Level}|ブロック|と{Count}|バリア|を得る。",
-        "ko": "{OwnerName}이(가) 긍정적 효과를 얻을 때마다 |방어|를 {Level} 얻고 |보호막|을 {Count} 얻습니다.",
-        "es": "Después de que {OwnerName} gane un efecto positivo, gana {Level} de |Bloqueo| y {Count} de |Barrera|.",
-        "fr": "Après que {OwnerName} a gagné un bonus, gagnez {Level} |Bouclier{Level:plural one='' other='s'}| et {Count} |Barrière{Count:plural one='' other='s'}|.",
-        "de": "Nachdem {OwnerName} einen positiven Effekt erhalten hat, erhalte {Level} |Block| und {Count} |Barriere|.",
-        "uk": "Щоразу як {OwnerName} отримує позитивний ефект, отримуєш {Level} |Блоку| та {Count} |Бар'єру|.",
-        "ru": "Когда {OwnerName} получает усиление, даёт {Level} |Защиты| и {Count} |Барьера|.",
-        "hu": "Valahányszor {OwnerName} erősítést kap, {Level} |Blokkolást| és {Count} |Gátat| ad.",
-        "pl": "Gdy {OwnerName} zyska wzmocnienie, zyskaj {Level} |Bloku| i {Count} |Bariery|.",
-        "vi": "Mỗi khi {OwnerName} nhận một hiệu ứng có lợi, nhận {Level} |Khiên| và {Count} |Hộ Giáp|."
+        "zh-Hant": "每當{OwnerName}獲得 {Limit} 次正面效果，獲得 {Level} 點|格擋|和 {Count} 點|護盾|。已獲得 {Times} 次。",
+        "ja": "{OwnerName}がバフを{Limit}個得るたびに、{Level}|ブロック|と{Count}|バリア|を得る。現在{Times}回。",
+        "ko": "{OwnerName}이(가) 긍정적 효과를 {Limit}번 얻을 때마다 |방어|를 {Level}, |보호막|을 {Count} 얻습니다. 현재 {Times}번.",
+        "es": "Cada vez que {OwnerName} gane {Limit} efectos positivos, gana {Level} de |Bloqueo| y {Count} de |Barrera|. Obtenidos: {Times}.",
+        "fr": "Chaque fois que {OwnerName} gagne {Limit} bonus, gagnez {Level} |Bouclier| et {Count} |Barrière|. Déjà gagnés : {Times} fois.",
+        "de": "Jedes Mal, wenn {OwnerName} {Limit} positive Effekte erhalten hat, erhalte {Level} |Block| und {Count} |Barriere|. Bisher {Times} Mal.",
+        "uk": "Кожного разу, коли {OwnerName} отримує {Limit:plural one='% позитивний ефект' few='% позитивні ефекти' many='% позитивних ефектів'}, отримуєш {Level} |Блоку| та {Count} |Бар'єру|. Отримано разів: {Times}.",
+        "ru": "Каждый раз, когда {OwnerName} получает {Limit:plural one='% положительный эффект' few='% положительных эффекта' many='% положительных эффектов'}, даёт {Level} |Защиты| и {Count} |Барьера|. Получено раз: {Times}.",
+        "hu": "Valahányszor {OwnerName} {Limit} erősítést szerez, {Level} |Blokkolást| és {Count} |Gátat| ad. Eddig: {Times} alkalom.",
+        "pl": "Za każdym razem, gdy {OwnerName} zyska {Limit:plural one='% wzmocnienie' few='% wzmocnienia' many='% wzmocnień'}, zyskaj {Level} |Bloku| i {Count} |Bariery|. Dotychczas razy: {Times}.",
+        "vi": "Mỗi khi {OwnerName} nhận {Limit} hiệu ứng có lợi, nhận {Level} |Khiên| và {Count} |Hộ Giáp|. Đã nhận: {Times} lần."
       }
     },
     {
@@ -6053,20 +6770,20 @@
         "Brief"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} gain a buff, gain |Block| and |Shield|.",
+      "source": "After {OwnerName} gain each 4 buffs, gain |Block| and |Shield|.",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "每當{OwnerName}獲得正面效果，獲得|格擋|和|護盾|。",
-        "ja": "{OwnerName}がバフを得るたび、|ブロック|と|バリア|を得る。",
-        "ko": "{OwnerName}이(가) 긍정적 효과를 얻을 때마다 |방어|와 |보호막|을 얻습니다.",
-        "es": "Después de que {OwnerName} gane un efecto positivo, gana |Bloqueo| y |Barrera|.",
-        "fr": "Après que {OwnerName} a gagné un bonus, gagnez |Bouclier| et |Barrière|.",
-        "de": "Nachdem {OwnerName} einen positiven Effekt erhalten hat, erhalte |Block| und |Barriere|.",
-        "uk": "Щоразу як {OwnerName} отримує позитивний ефект, отримуєш |Блок| та |Бар'єр|.",
-        "ru": "Когда {OwnerName} получает усиление, даёт |Защиту| и |Барьер|.",
-        "hu": "Valahányszor {OwnerName} erősítést kap, |Blokkolást| és |Gátat| ad.",
-        "pl": "Gdy {OwnerName} zyska wzmocnienie, zyskaj |Blok| i |Barierę|.",
-        "vi": "Mỗi khi {OwnerName} nhận một hiệu ứng có lợi, nhận |Khiên| và |Hộ Giáp|."
+        "zh-Hant": "每當{OwnerName}獲得 4 次正面效果，獲得|格擋|和|護盾|。",
+        "ja": "{OwnerName}がバフを4個得るたびに、|ブロック|と|バリア|を得る。",
+        "ko": "{OwnerName}이(가) 긍정적 효과를 4번 얻을 때마다 |방어|와 |보호막|을 얻습니다.",
+        "es": "Cada vez que {OwnerName} gane 4 efectos positivos, gana |Bloqueo| y |Barrera|.",
+        "fr": "Chaque fois que {OwnerName} gagne 4 bonus, gagnez |Bouclier| et |Barrière|.",
+        "de": "Jedes Mal, wenn {OwnerName} 4 positive Effekte erhalten hat, erhalte |Block| und |Barriere|.",
+        "uk": "Кожного разу, коли {OwnerName} отримує 4 позитивних ефекти, отримуєш |Блок| та |Бар'єр|.",
+        "ru": "Каждый раз, когда {OwnerName} получает 4 положительных эффекта, даёт |Защиту| и |Барьер|.",
+        "hu": "Valahányszor {OwnerName} 4 erősítést szerez, |Blokkolást| és |Gátat| ad.",
+        "pl": "Za każdym razem, gdy {OwnerName} zyska 4 wzmocnienia, zyskaj |Blok| i |Barierę|.",
+        "vi": "Mỗi khi {OwnerName} nhận 4 hiệu ứng có lợi, nhận |Khiên| và |Hộ Giáp|."
       }
     },
     {
@@ -6165,7 +6882,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "BoseSE",
+        "BosSE",
         "Name"
       ],
       "sourceLocale": "en",
@@ -6194,7 +6911,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "BoseSE",
+        "BosSE",
         "Description"
       ],
       "sourceLocale": "en",
@@ -6223,7 +6940,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "BoseSE",
+        "BosSE",
         "Brief"
       ],
       "sourceLocale": "en",
@@ -6285,20 +7002,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} gains |Lightning Swift|, also gains {Level} |Fire Heat|.\nAfter {OwnerName} gains |Wind Speed|, also gains {Level} |Ice Hard|.",
+      "source": "After {PlayerName} draws or generates {Value1} card{Value1:plural one='' other='s'} outside of the draw step, gain {Level} times amount of |Fire Heat| and |Ice Hard|. \"",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "{OwnerName}獲得|迅雷|或|疾速|時，也會獲得 {Level} 倍數量的|火熱|或|堅冰|。",
-        "ja": "{OwnerName}が|迅雷|を得た後、|火勢|{Level}も得る。\n{OwnerName}が|疾風|を得た後、|硬氷|{Level}も得る。",
-        "ko": "{OwnerName}이(가) |신속 뇌전|을 얻은 후, |화기|를 {Level} 함께 얻습니다.\n{OwnerName}이(가) |질풍|을 얻은 후, |단단한 얼음|을 {Level} 함께 얻습니다.",
-        "es": "Después de que {OwnerName} gane |Rayo veloz|, también gana {Level} de |Ardor|.\nDespués de que {OwnerName} gane |Velocidad del viento|, también gana {Level} de |Hielo duro|.",
-        "fr": "Après que {OwnerName} a gagné |Foudre rapide|, gagnez aussi {Level} |Ardeur{Level:plural one='' other='s'}|.\nAprès que {OwnerName} a gagné |Vitesse du vent|, gagnez aussi {Level} |Glace dure|.",
-        "de": "Nachdem {OwnerName} |Schneller Blitz| erhalten hat, erhalte auch {Level} |Hitze|.\nNachdem {OwnerName} |Windgeschwindigkeit| erhalten hat, erhalte auch {Level} |Harteis|.",
-        "uk": "Після того як {OwnerName} отримує |Швидку блискавку|, отримуєш також {Level} |Жару|.\nПісля того як {OwnerName} отримує |Швидкість вітру|, отримуєш також {Level} |Твердого льоду|.",
-        "ru": "Когда {OwnerName} получает |Стремительную молнию|, даёт также {Level} |Жара|.\nКогда {OwnerName} получает |Скорость ветра|, даёт также {Level} |Твёрдого льда|.",
-        "hu": "Miután {OwnerName} |Gyors villám| hatást kap, {Level} |Hevületet| is kap.\nMiután {OwnerName} |Szélsebesség| hatást kap, {Level} |Kemény jeget| is kap.",
-        "pl": "Gdy {OwnerName} zyska |Szybką błyskawicę|, zyskaj także {Level} |Żaru|.\nGdy {OwnerName} zyska |Prędkość wiatru|, zyskaj także {Level} |Twardego lodu|.",
-        "vi": "Sau khi {OwnerName} nhận |Lôi Tốc|, cũng nhận {Level} |Hỏa Nhiệt|.\nSau khi {OwnerName} nhận |Tốc Phong|, cũng nhận {Level} |Băng Cứng|."
+        "zh-Hant": "{PlayerName}在抽牌階段外抽 {Count} 張牌或生成 {Count} 張牌後，獲得 {Level} 倍數量的|火熱|和|堅冰|。",
+        "ja": "{PlayerName}がドローフェーズ外でカードを{Count}枚引くか{Count}枚生成した後、その数の{Level}倍の|火勢|と|硬氷|を得る。",
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 {Count}장 뽑거나 {Count}장 생성한 후, 그 수의 {Level}배만큼 |화기|와 |단단한 얼음|을 얻습니다.",
+        "es": "Después de que {PlayerName} robe {Count:plural one='% carta' other='% cartas'} o genere {Count:plural one='% carta' other='% cartas'} fuera de la fase de robo, gana {Level} veces esa cantidad de |Ardor| y |Hielo duro|.",
+        "fr": "Après que {PlayerName} a pioché {Count:plural one='% carte' other='% cartes'} ou généré {Count:plural one='% carte' other='% cartes'} en dehors de la phase de pioche, gagnez {Level} fois ce nombre d'|Ardeur| et de |Glace dure|.",
+        "de": "Erhalte das {Level}-Fache dieser Menge an |Hitze| und |Harteis|, nachdem {PlayerName} außerhalb der Ziehphase {Count:plural one='% Karte' other='% Karten'} gezogen oder {Count:plural one='% Karte' other='% Karten'} erzeugt hat.",
+        "uk": "Після того як {PlayerName} добере {Count:plural one='% карту' few='% карти' many='% карт'} або створить {Count:plural one='% карту' few='% карти' many='% карт'} поза фазою добору, отримуєш |Жару| та |Твердого льоду| у {Level}-кратній кількості.",
+        "ru": "После того как {PlayerName} добирает {Count:plural one='% карту' few='% карты' many='% карт'} или создаёт {Count:plural one='% карту' few='% карты' many='% карт'} вне фазы добора, даёт |Жара| и |Твёрдого льда| в {Level}-кратном количестве.",
+        "hu": "Miután {PlayerName} a húzási fázison kívül {Count} lapot húzott vagy {Count} lapot létrehozott, ennek a mennyiségnek a {Level}-szorosát kapod |Hevületből| és |Kemény jégből|.",
+        "pl": "Gdy {PlayerName} dobierze {Count:plural one='% kartę' few='% karty' many='% kart'} lub wygeneruje {Count:plural one='% kartę' few='% karty' many='% kart'} poza fazą dobierania, zyskaj |Żaru| i |Twardego lodu| w {Level}-krotnej ilości.",
+        "vi": "Sau khi {PlayerName} bốc {Count} lá hoặc tạo ra {Count} lá bài ngoài giai đoạn bốc bài, nhận lượng |Hỏa Nhiệt| và |Băng Cứng| gấp {Level} lần số đó."
       }
     },
     {
@@ -6314,20 +7031,107 @@
         "Brief"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} gains |Lightning Swift| or |Wind Speed|, also gains |Fire Heat| or |Ice Hard|. ",
+      "source": "After {PlayerName} draws or generates {Value1} card{Value1:plural one='' other='s'} outside of the draw step, gains |Fire Heat| and |Ice Hard|. ",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "{OwnerName}獲得|迅雷|或|疾速|時，也會獲得等量的|火熱|或|堅冰|。",
-        "ja": "{OwnerName}が|迅雷|または|疾風|を得た後、同じ量の|火勢|または|硬氷|も得る。",
-        "ko": "{OwnerName}이(가) |신속 뇌전| 또는 |질풍|을 얻은 후, 같은 양의 |화기| 또는 |단단한 얼음|도 얻습니다.",
-        "es": "Después de que {OwnerName} gane |Rayo veloz| o |Velocidad del viento|, también gana |Ardor| o |Hielo duro|.",
-        "fr": "Après que {OwnerName} a gagné |Foudre rapide| ou |Vitesse du vent|, gagnez aussi |Ardeur| ou |Glace dure|.",
-        "de": "Nachdem {OwnerName} |Schneller Blitz| oder |Windgeschwindigkeit| erhalten hat, erhalte auch |Hitze| bzw. |Harteis|.",
-        "uk": "Після того як {OwnerName} отримує |Швидку блискавку| або |Швидкість вітру|, отримуєш також |Жар| або |Твердий лід|.",
-        "ru": "Когда {OwnerName} получает |Стремительную молнию| или |Скорость ветра|, даёт также |Жар| или |Твёрдый лёд|.",
-        "hu": "Miután {OwnerName} |Gyors villám| vagy |Szélsebesség| hatást kap, |Hevület| vagy |Kemény jég| hatást is kap.",
-        "pl": "Gdy {OwnerName} zyska |Szybką błyskawicę| lub |Prędkość wiatru|, zyskaj także |Żar| lub |Twardy lód|.",
-        "vi": "Sau khi {OwnerName} nhận |Lôi Tốc| hoặc |Tốc Phong|, cũng nhận |Hỏa Nhiệt| hoặc |Băng Cứng|."
+        "zh-Hant": "{PlayerName}在抽牌階段外抽 {Count} 張牌或生成 {Count} 張牌後，獲得等量的|火熱|和|堅冰|。",
+        "ja": "{PlayerName}がドローフェーズ外でカードを{Count}枚引くか{Count}枚生成した後、同じ量の|火勢|と|硬氷|を得る。",
+        "ko": "{PlayerName}이(가) 드로우 단계 외에 카드를 {Count}장 뽑거나 {Count}장 생성한 후, 같은 양의 |화기|와 |단단한 얼음|을 얻습니다.",
+        "es": "Después de que {PlayerName} robe {Count:plural one='% carta' other='% cartas'} o genere {Count:plural one='% carta' other='% cartas'} fuera de la fase de robo, gana la misma cantidad de |Ardor| y |Hielo duro|.",
+        "fr": "Après que {PlayerName} a pioché {Count:plural one='% carte' other='% cartes'} ou généré {Count:plural one='% carte' other='% cartes'} en dehors de la phase de pioche, gagnez autant d'|Ardeur| et de |Glace dure|.",
+        "de": "Erhalte die gleiche Menge |Hitze| und |Harteis|, nachdem {PlayerName} außerhalb der Ziehphase {Count:plural one='% Karte' other='% Karten'} gezogen oder {Count:plural one='% Karte' other='% Karten'} erzeugt hat.",
+        "uk": "Після того як {PlayerName} добере {Count:plural one='% карту' few='% карти' many='% карт'} або створить {Count:plural one='% карту' few='% карти' many='% карт'} поза фазою добору, отримуєш таку ж кількість |Жару| та |Твердого льоду|.",
+        "ru": "После того как {PlayerName} добирает {Count:plural one='% карту' few='% карты' many='% карт'} или создаёт {Count:plural one='% карту' few='% карты' many='% карт'} вне фазы добора, даёт столько же |Жара| и |Твёрдого льда|.",
+        "hu": "Miután {PlayerName} a húzási fázison kívül {Count} lapot húzott vagy {Count} lapot létrehozott, ugyanannyi |Hevületet| és |Kemény jeget| ad.",
+        "pl": "Gdy {PlayerName} dobierze {Count:plural one='% kartę' few='% karty' many='% kart'} lub wygeneruje {Count:plural one='% kartę' few='% karty' many='% kart'} poza fazą dobierania, zyskaj tyle samo |Żaru| i |Twardego lodu|.",
+        "vi": "Sau khi {PlayerName} bốc {Count} lá hoặc tạo ra {Count} lá bài ngoài giai đoạn bốc bài, nhận lượng |Hỏa Nhiệt| và |Băng Cứng| tương ứng."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "DianSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Dian's Perseverance",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "迪安的堅忍",
+        "ja": "ディアンの不屈",
+        "ko": "디안의 인내",
+        "es": "Perseverancia de Dian",
+        "fr": "Persévérance de Dian",
+        "de": "Dians Ausdauer",
+        "uk": "Стійкість Діана",
+        "ru": "Стойкость Диана",
+        "hu": "Dian kitartása",
+        "pl": "Wytrwałość Diana",
+        "vi": "Sự Kiên Trì Của Dian"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "DianSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "After {OwnerName} played each {Limit} |Alchemical| cards�Cgain {Level} |Optical Camouflage|�B",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}每打出 {Limit} 張|調和品|牌，獲得 {Level} 回合|光學迷彩|。",
+        "ja": "{OwnerName}が|調合品|カードを{Limit}枚使用するたびに、|光学迷彩|を{Level}ターン得る。",
+        "ko": "{OwnerName}이(가) |조합품| 카드를 {Limit}장 사용할 때마다 |광학미채|를 {Level}턴 얻습니다.",
+        "es": "Por cada {Limit} cartas de |Producto alquímico| que juegue {OwnerName}, gana |Camuflaje óptico| durante {Level:plural one='% turno' other='% turnos'}.",
+        "fr": "Pour chaque série de {Limit} cartes |Produit alchimique| jouées par {OwnerName}, gagnez |Camouflage Optique| pendant {Level:plural one='% tour' other='% tours'}.",
+        "de": "Für je {Limit} gespielte Karten vom Typ |Alchemieprodukt| erhält {OwnerName} {Level:plural one='% Runde' other='% Runden'} |Optische Tarnung|.",
+        "uk": "Щоразу, коли {OwnerName} зіграє {Limit:plural one='% карту' few='% карти' many='% карт'} |Алхімічний продукт|, отримуєш |Оптичний Камуфляж| на {Level:plural one='% хід' few='% ходи' many='% ходів'}.",
+        "ru": "Каждый раз, когда {OwnerName} разыграет {Limit:plural one='% карту' few='% карты' many='% карт'} |Алхимический продукт|, даёт |Оптический камуфляж| на {Level:plural one='% ход' few='% хода' many='% ходов'}.",
+        "hu": "Minden {Limit} kijátszott |Alkímiai termék| kártya után {OwnerName} {Level} körre |Optikai Álcát| kap.",
+        "pl": "Za każdym razem, gdy {OwnerName} zagra {Limit:plural one='% kartę' few='% karty' many='% kart'} |Wytwór alchemiczny|, zyskaj |Kamuflaż Optyczny| na {Level:plural one='% turę' few='% tury' many='% tur'}.",
+        "vi": "Mỗi khi {OwnerName} chơi {Limit} lá |Chế Phẩm|, nhận |Ngụy Trang Quang Học| trong {Level} lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "DianSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "After {OwnerName} played each 3 |Alchemical| cards, gain 1 |Optical Camouflage|. ",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}每打出 3 張|調和品|牌，獲得 1 回合|光學迷彩|。",
+        "ja": "{OwnerName}が|調合品|カードを3枚使用するたびに、|光学迷彩|を1ターン得る。",
+        "ko": "{OwnerName}이(가) |조합품| 카드를 3장 사용할 때마다 |광학미채|를 1턴 얻습니다.",
+        "es": "Por cada 3 cartas de |Producto alquímico| que juegue {OwnerName}, gana |Camuflaje óptico| durante 1 turno.",
+        "fr": "Pour chaque série de 3 cartes |Produit alchimique| jouées par {OwnerName}, gagnez |Camouflage Optique| pendant 1 tour.",
+        "de": "Für je 3 gespielte Karten vom Typ |Alchemieprodukt| erhält {OwnerName} 1 Runde |Optische Tarnung|.",
+        "uk": "Щоразу, коли {OwnerName} зіграє 3 карти |Алхімічний продукт|, отримуєш |Оптичний Камуфляж| на 1 хід.",
+        "ru": "Каждый раз, когда {OwnerName} разыграет 3 карты |Алхимический продукт|, даёт |Оптический камуфляж| на 1 ход.",
+        "hu": "Minden 3 kijátszott |Alkímiai termék| kártya után {OwnerName} 1 körre |Optikai Álcát| kap.",
+        "pl": "Za każdym razem, gdy {OwnerName} zagra 3 karty |Wytwór alchemiczny|, zyskaj |Kamuflaż Optyczny| na 1 turę.",
+        "vi": "Mỗi khi {OwnerName} chơi 3 lá |Chế Phẩm|, nhận |Ngụy Trang Quang Học| trong 1 lượt."
       }
     },
     {
@@ -6546,20 +7350,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} played an |Alchemical| card, gain {Level} |Lightning Swift| and |Wind Speed|. ",
+      "source": "After {OwnerName} played an |Alchemical| card, gain {Level} {Now_L?|Lightning Swift|:|Wind Speed|} and switch to {Now_L?|Wind Speed|:|Lightning Swift|}. ",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "{OwnerName}打出一張|調和品|牌後，獲得 {Level} 層|迅雷|和|疾速|。",
-        "ja": "{OwnerName}が|調合品|カードを使用した後、|迅雷|{Level}と|疾風|{Level}を得る。",
-        "ko": "{OwnerName}이(가) |조합품| 카드를 사용한 후, |신속 뇌전|과 |질풍|을 {Level} 얻습니다.",
-        "es": "Después de que {OwnerName} juegue un |Producto alquímico|, gana {Level} de |Rayo veloz| y |Velocidad del viento|.",
-        "fr": "Après que {OwnerName} a joué un |Produit alchimique|, gagnez {Level} |Foudre rapide| et |Vitesse du vent|.",
-        "de": "Nachdem {OwnerName} ein |Alchemieprodukt| gespielt hat, erhalte {Level} |Schneller Blitz| und |Windgeschwindigkeit|.",
-        "uk": "Після того як {OwnerName} зіграє |Алхімічний продукт|, отримуєш {Level} |Швидкої блискавки| та |Швидкості вітру|.",
-        "ru": "Когда {OwnerName} разыгрывает |Алхимический продукт|, даёт {Level} |Стремительной молнии| и |Скорости ветра|.",
-        "hu": "Miután {OwnerName} kijátszik egy |Alkímiai termék| lapot, {Level} |Gyors villámot| és |Szélsebességet| ad.",
-        "pl": "Gdy {OwnerName} zagra |Wytwór alchemiczny|, zyskaj {Level} |Szybkiej błyskawicy| i |Prędkości wiatru|.",
-        "vi": "Sau khi {OwnerName} chơi một lá |Chế Phẩm|, nhận {Level} |Lôi Tốc| và |Tốc Phong|."
+        "zh-Hant": "{OwnerName}打出一張|調和品|牌後，獲得 {Level} 層迅雷或疾速（每次打出後切換）。{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "ja": "{OwnerName}が|調合品|カードを使用した後、迅雷か疾風を{Level}得る（使用するたびに切り替わる）。{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "ko": "{OwnerName}이(가) |조합품| 카드를 사용한 후, 신속 뇌전 또는 질풍을 {Level} 얻습니다(사용할 때마다 전환됩니다).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "es": "Después de que {OwnerName} juegue una carta de |Producto alquímico|, gana {Level} de Rayo veloz o Velocidad del viento (alterna con cada carta jugada).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "fr": "Après que {OwnerName} a joué une carte |Produit alchimique|, gagnez {Level} Foudre rapide ou Vitesse du vent (alterne à chaque carte jouée).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "de": "Erhalte {Level} Schneller Blitz oder Windgeschwindigkeit, nachdem {OwnerName} eine Karte vom Typ |Alchemieprodukt| gespielt hat (wechselt nach jeder gespielten Karte).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "uk": "Після того як {OwnerName} зіграє карту |Алхімічний продукт|, отримуєш {Level} Швидкої блискавки або Швидкості вітру (перемикається після кожної зіграної).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "ru": "Когда {OwnerName} разыграет карту |Алхимический продукт|, даёт {Level} Стремительной молнии или Скорости ветра (переключается после каждой разыгранной).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "hu": "Miután {OwnerName} kijátszott egy |Alkímiai termék| kártyát, {Level} Gyors villámot vagy Szélsebességet ad (minden kijátszás után vált).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "pl": "Gdy {OwnerName} zagra kartę |Wytwór alchemiczny|, zyskaj {Level} Szybkiej błyskawicy lub Prędkości wiatru (zmienia się po każdej zagranej).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}",
+        "vi": "Sau khi {OwnerName} chơi một lá |Chế Phẩm|, nhận {Level} Lôi Tốc hoặc Tốc Phong (đổi luân phiên sau mỗi lần chơi).{Now_L?|Lightning Swift|:|Wind Speed|}{Now_L?|Wind Speed|:|Lightning Swift|}"
       }
     },
     {
@@ -6575,20 +7379,20 @@
         "Brief"
       ],
       "sourceLocale": "en",
-      "source": "After {OwnerName} played an |Alchemical| card, gain |Lightning Swift| and |Wind Speed|. ",
+      "source": "After {OwnerName} played an |Alchemical| card, gain |Lightning Swift| or |Wind Speed|. ",
       "sourceResource": "StatusEffectEn.yaml",
       "values": {
-        "zh-Hant": "{OwnerName}打出一張|調和品|牌後，獲得|迅雷|和|疾速|。",
-        "ja": "{OwnerName}が|調合品|カードを使用した後、|迅雷|と|疾風|を得る。",
-        "ko": "{OwnerName}이(가) |조합품| 카드를 사용한 후, |신속 뇌전|과 |질풍|을 얻습니다.",
-        "es": "Después de que {OwnerName} juegue un |Producto alquímico|, gana |Rayo veloz| y |Velocidad del viento|.",
-        "fr": "Après que {OwnerName} a joué un |Produit alchimique|, gagnez |Foudre rapide| et |Vitesse du vent|.",
-        "de": "Nachdem {OwnerName} ein |Alchemieprodukt| gespielt hat, erhalte |Schneller Blitz| und |Windgeschwindigkeit|.",
-        "uk": "Після того як {OwnerName} зіграє |Алхімічний продукт|, отримуєш |Швидку блискавку| та |Швидкість вітру|.",
-        "ru": "Когда {OwnerName} разыгрывает |Алхимический продукт|, даёт |Стремительную молнию| и |Скорость ветра|.",
-        "hu": "Miután {OwnerName} kijátszik egy |Alkímiai termék| lapot, |Gyors villám| és |Szélsebesség| hatást ad.",
-        "pl": "Gdy {OwnerName} zagra |Wytwór alchemiczny|, zyskaj |Szybką błyskawicę| i |Prędkość wiatru|.",
-        "vi": "Sau khi {OwnerName} chơi một lá |Chế Phẩm|, nhận |Lôi Tốc| và |Tốc Phong|."
+        "zh-Hant": "{OwnerName}打出一張|調和品|牌後，獲得|迅雷|或|疾速|。",
+        "ja": "{OwnerName}が|調合品|カードを使用した後、|迅雷|または|疾風|を得る。",
+        "ko": "{OwnerName}이(가) |조합품| 카드를 사용한 후, |신속 뇌전| 또는 |질풍|을 얻습니다.",
+        "es": "Después de que {OwnerName} juegue una carta de |Producto alquímico|, gana |Rayo veloz| o |Velocidad del viento|.",
+        "fr": "Après que {OwnerName} a joué une carte |Produit alchimique|, gagnez |Foudre rapide| ou |Vitesse du vent|.",
+        "de": "Erhalte |Schneller Blitz| oder |Windgeschwindigkeit|, nachdem {OwnerName} eine Karte vom Typ |Alchemieprodukt| gespielt hat.",
+        "uk": "Після того як {OwnerName} зіграє карту |Алхімічний продукт|, отримуєш |Швидку блискавку| або |Швидкість вітру|.",
+        "ru": "После того как {OwnerName} разыграет карту |Алхимический продукт|, даёт |Стремительную молнию| или |Скорость ветра|.",
+        "hu": "Miután {OwnerName} kijátszott egy |Alkímiai termék| kártyát, |Gyors villámot| vagy |Szélsebességet| ad.",
+        "pl": "Gdy {OwnerName} zagra kartę |Wytwór alchemiczny|, zyskaj |Szybką błyskawicę| lub |Prędkość wiatru|.",
+        "vi": "Sau khi {OwnerName} chơi một lá |Chế Phẩm|, nhận |Lôi Tốc| hoặc |Tốc Phong|."
       }
     },
     {
@@ -7035,7 +7839,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "ARFengyin",
+        "ARFengyinSE",
         "Name"
       ],
       "sourceLocale": "en",
@@ -7064,7 +7868,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "ARFengyin",
+        "ARFengyinSE",
         "Description"
       ],
       "sourceLocale": "en",
@@ -7093,7 +7897,7 @@
         "StatusEffectZhHans.yaml"
       ],
       "path": [
-        "ARFengyin",
+        "ARFengyinSE",
         "Brief"
       ],
       "sourceLocale": "en",
@@ -7111,6 +7915,93 @@
         "hu": "{OwnerName} támadásai a következő fordulóban nem okoznak sebzést.",
         "pl": "Ataki {OwnerName} nie zadają obrażeń w następnej turze.",
         "vi": "Đòn tấn công của {OwnerName} không gây sát thương trong lượt tiếp theo."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ARTurnEndDonotLoseManaSE",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Keep Mana",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "保留法力",
+        "ja": "マナ持ち越し",
+        "ko": "마나 유지",
+        "es": "Conservar maná",
+        "fr": "Mana conservé",
+        "de": "Mana behalten",
+        "uk": "Збереження мани",
+        "ru": "Сохранение маны",
+        "hu": "Mana megtartása",
+        "pl": "Zachowanie many",
+        "vi": "Giữ Mana"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ARTurnEndDonotLoseManaSE",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Keep {OwnerName}'s unspent Mana in {Duration} turns. ",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}未使用的法力不會在回合結束時流失，還剩 {Duration} 回合。",
+        "ja": "{OwnerName}の未使用のマナはターン終了時に失われない。残り{Duration}ターン。",
+        "ko": "{OwnerName}이(가) 사용하지 않은 마나는 턴 종료 시 사라지지 않습니다. {Duration}턴 남았습니다.",
+        "es": "El maná sin gastar de {OwnerName} no se pierde al final del turno. {Duration:plural one='Queda % turno' other='Quedan % turnos'}.",
+        "fr": "Le mana non dépensé de {OwnerName} n'est pas perdu à la fin du tour. {Duration:plural one='Encore % tour' other='Encore % tours'}.",
+        "de": "Das unbenutzte Mana von {OwnerName} geht am Ende des Zuges nicht verloren. Noch {Duration:plural one='% Zug' other='% Züge'}.",
+        "uk": "{OwnerName} не втрачає невитрачену ману наприкінці ходу. Залишилося: {Duration:plural one='% хід' few='% ходи' many='% ходів'}.",
+        "ru": "{OwnerName} не теряет неиспользованную ману в конце хода. Осталось: {Duration:plural one='% ход' few='% хода' many='% ходов'}.",
+        "hu": "{OwnerName} fel nem használt manája nem vész el a forduló végén. Még {Duration} forduló van hátra.",
+        "pl": "{OwnerName} nie traci niewydanej many na koniec tury. Pozostało: {Duration:plural one='% tura' few='% tury' many='% tur'}.",
+        "vi": "Mana chưa dùng của {OwnerName} không bị mất khi kết thúc lượt. Còn {Duration} lượt."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "StatusEffectEn.yaml",
+        "StatusEffectZhHans.yaml"
+      ],
+      "path": [
+        "ARTurnEndDonotLoseManaSE",
+        "Brief"
+      ],
+      "sourceLocale": "en",
+      "source": "Keep {OwnerName}'s unspent Mana this turn. ",
+      "sourceResource": "StatusEffectEn.yaml",
+      "values": {
+        "zh-Hant": "{OwnerName}未使用的法力不會在笨回合結束時流失。",
+        "ja": "{OwnerName}の未使用のマナはターン終了時に失われない。",
+        "ko": "{OwnerName}이(가) 사용하지 않은 마나는 턴 종료 시 사라지지 않습니다.",
+        "es": "El maná sin gastar de {OwnerName} no se pierde al final del turno.",
+        "fr": "Le mana non dépensé de {OwnerName} n'est pas perdu à la fin du tour.",
+        "de": "Das unbenutzte Mana von {OwnerName} geht am Ende des Zuges nicht verloren.",
+        "uk": "{OwnerName} не втрачає невитрачену ману наприкінці ходу.",
+        "ru": "{OwnerName} не теряет неиспользованную ману в конце хода.",
+        "hu": "{OwnerName} fel nem használt manája nem vész el a forduló végén.",
+        "pl": "{OwnerName} nie traci niewydanej many na koniec tury.",
+        "vi": "Mana chưa dùng của {OwnerName} không bị mất khi kết thúc lượt."
       }
     },
     {
@@ -10055,7 +10946,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nChoose up to {Value1} card from Hand, Drawzone or Discard to |Exile|. \nRemove all debuffs on {PlayerName}. \nGain {Value2} |Ward| and |Amulet|. '",
+      "source": "|Quality|: {Quality}. \nChoose up to {Value1} card from Hand, Drawzone or Discard to |Exile|. \nRemove all debuffs on {PlayerName}. \nGain {Value2} |Ward| and |Amulet|. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n選擇手牌，抽牌堆或棄牌堆中的至多 {Value1} 張牌|放逐|。\n移除 {PlayerName} 的所有負面效果。\n獲得 {Value2} 層|庇護|和|護身符|。",
@@ -10113,20 +11004,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nLose {Value1} |Firepower|. \n失去 {Value1} |Spirit|. \nGain {Value2} |Fire Heat|. \nGain {Value2} |Ice Hard|. '",
+      "source": "|Quality|: {Quality}. \nGain {Value1} |Fire Heat|. \nGain {Value1} |Ice Hard|. \nAdd {Value2} |Shadow|{Value2:plural one='' other='s'} into the hand.",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。\n失去 {Value1} 點|火力|。\n失去 {Value1} 點|靈力|。\n獲得 {Value2} 點|火熱|。\n獲得 {Value2} 點|堅冰|。",
-        "ja": "|品質|：{Quality} \n|火力|{Value1}を失う。 \n|霊力|{Value1}を失う。 \n|火勢|{Value2}を得る。 \n|硬氷|{Value2}を得る。",
-        "ko": "|품질|: {Quality}. \n|화력|을 {Value1} 잃습니다. \n|영력|을 {Value1} 잃습니다. \n|화기|를 {Value2} 얻습니다. \n|단단한 얼음|을 {Value2} 얻습니다.",
-        "es": "|Calidad|: {Quality}. \nPierde {Value1} de |Poder|. \nPierde {Value1} de |Espíritu|. \nGana {Value2} de |Ardor|. \nGana {Value2} de |Hielo duro|.",
-        "fr": "|Qualité|: {Quality}. \nPerdez {Value1} |Puissance{Value1:plural one='' other='s'}|. \nPerdez {Value1} |Esprit{Value1:plural one='' other='s'}|. \nGagnez {Value2} |Ardeur{Value2:plural one='' other='s'}|. \nGagnez {Value2} |Glace{Value2:plural one=' dure' other='s dures'}|.",
-        "de": "|Qualität|: {Quality}. \nVerliere {Value1} |Feuerkraft|. \nVerliere {Value1} |Geist|. \nErhalte {Value2} |Hitze|. \nErhalte {Value2} |Harteis|.",
-        "uk": "|Якість|: {Quality}. \nВтрачаєш {Value1} |Сили|. \nВтрачаєш {Value1} |Духу|. \nОтримуєш {Value2} |Жару|. \nОтримуєш {Value2} |Твердого льоду|.",
-        "ru": "|Качество|: {Quality}. \nТеряет {Value1} |Огневой мощи|. \nТеряет {Value1} |Духовности|. \nДаёт {Value2} |Жара|. \nДаёт {Value2} |Твёрдого льда|.",
-        "hu": "|Minőség|: {Quality}. \n{Value1} |Tűzerőt| elveszt. \n{Value1} |Lelket| elveszt. \n{Value2} |Hevületet| ad. \n{Value2} |Kemény jeget| ad.",
-        "pl": "|Jakość|: {Quality}. \nStrać {Value1} |Mocy|. \nStrać {Value1} |Uduchowienia|. \nZyskaj {Value2} |Żaru|. \nZyskaj {Value2} |Twardego lodu|.",
-        "vi": "|Chất Lượng|: {Quality}. \nMất {Value1} |Hỏa Lực|. \nMất {Value1} |Linh Lực|. \nNhận {Value2} |Hỏa Nhiệt|. \nNhận {Value2} |Băng Cứng|."
+        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 點|火熱|。\n獲得 {Value1} 點|堅冰|。\n將 {Value2} 張|暗影|加入手中。",
+        "ja": "|品質|：{Quality}\n|火勢|{Value1}を得る。\n|硬氷|{Value1}を得る。\n|暗闇|を{Value2}枚手札に加える。",
+        "ko": "|품질|: {Quality}.\n|화기|를 {Value1} 얻습니다.\n|단단한 얼음|을 {Value1} 얻습니다.\n|그림자|를 {Value2}장 얻습니다.",
+        "es": "|Calidad|: {Quality}.\nGana {Value1} de |Ardor|.\nGana {Value1} de |Hielo duro|.\nAgrega {Value2} |Sombra{Value2:plural one='' other='s'}| a la mano.",
+        "fr": "|Qualité|: {Quality}.\nGagnez {Value1} |Ardeur|.\nGagnez {Value1} |Glace dure|.\nAjoutez {Value2} |Ombre{Value2:plural one='' other='s'}| à la main.",
+        "de": "|Qualität|: {Quality}.\nErhalte {Value1} |Hitze|.\nErhalte {Value1} |Harteis|.\nFüge {Value2} |Schatten| deiner Hand hinzu.",
+        "uk": "|Якість|: {Quality}.\nОтримуєш {Value1} |Жару|.\nОтримуєш {Value1} |Твердого льоду|.\nДодає {Value2} |Тін{Value2:plural one='ь' few='і' many='ей'}| в руку.",
+        "ru": "|Качество|: {Quality}.\nДаёт {Value1} |Жара|.\nДаёт {Value1} |Твёрдого льда|.\nДобавляет {Value2} |Тен{Value2:plural one='ь' few='и' many='ей'}| в руку.",
+        "hu": "|Minőség|: {Quality}.\n{Value1} |Hevületet| ad.\n{Value1} |Kemény jeget| ad.\nKézbe tesz {Value2} |Árnyékot|.",
+        "pl": "|Jakość|: {Quality}.\nZyskaj {Value1} |Żaru|.\nZyskaj {Value1} |Twardego lodu|.\nDodaj {Value2} |Cie{Value2:plural one='ń' few='nie' many='ni'}| do ręki.",
+        "vi": "|Chất Lượng|: {Quality}.\nNhận {Value1} |Hỏa Nhiệt|.\nNhận {Value1} |Băng Cứng|.\nThêm {Value2} lá |Ám Ảnh| lên tay."
       }
     },
     {
@@ -10171,7 +11062,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nGain {Value1} |Flawless|. '",
+      "source": "|Quality|: {Quality}. \nGain {Value1} |Flawless|. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 層|天衣無縫|。",
@@ -10693,7 +11584,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nDeal {Damage} damage {Value1} 次. \n|Gather| {GatherAmount} random |Material|. \nIf {SelfName} is in |Deck|, when {PlayerName} |Synthesises| an |Alchemical|, increase the |Quality| of {SelfName} by {Value3} for this run. '",
+      "source": "|Quality|: {Quality}. \nDeal {Damage} damage {Value1} 次. \n|Gather| {GatherAmount} random |Material|. \nIf {SelfName} is in |Deck|, when {PlayerName} |Synthesises| an |Alchemical|, increase the |Quality| of {SelfName} by {Value3} for this run. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n造成 {Damage} 點傷害 {Value1} 次。\n|採掘| {GatherAmount} 個隨機|素材|。\n{SelfName}在|牌庫|中時，在{PlayerName}於戰鬥中成功|調和|出一個|調和品|後，{SelfName}的|品質|永久增加 {Value3} 點。",
@@ -11244,7 +12135,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nGain {Block} |Block|. \nGain {Value1} |Temporay Spirit|. '",
+      "source": "|Quality|: {Quality}. \nGain {Block} |Block|. \nGain {Value1} |Temporay Spirit|. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n獲得 {Block} 點|格擋|。\n獲得 {Value1} 點|暫得靈力|。",
@@ -11302,7 +12193,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nRemove {PlayerName}'s |Frail|. \nGain {Block} |Block|. '",
+      "source": "|Quality|: {Quality}. \nRemove {PlayerName}'s |Frail|. \nGain {Block} |Block|. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n移除{PlayerName}的|脆弱|。\n獲得 {Block} 點|格擋|。",
@@ -11360,7 +12251,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nGain {Block} |Block|. \nGain {Value1} |Graze|. '",
+      "source": "|Quality|: {Quality}. \nGain {Block} |Block|. \nGain {Value1} |Graze|. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n獲得 {Block} 點|格擋|。\n獲得 {Value1} 層|閃避|。",
@@ -11418,7 +12309,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nDraw {Value1} card{Value1:plural one='' other='s'}. \nGain {Value2} |Lightning Swift|. '",
+      "source": "|Quality|: {Quality}. \nDraw {Value1} card{Value1:plural one='' other='s'}. \nGain {Value2} |Lightning Swift|. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n抽 {Value1} 張牌。\n獲得 {Value2} 層|迅雷|。",
@@ -11476,7 +12367,7 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality}. \nDraw {Value1} card{Value1:plural one='' other='s'}. \n|Upgrade| all the hand. '",
+      "source": "|Quality|: {Quality}. \nDraw {Value1} card{Value1:plural one='' other='s'}. \n|Upgrade| all the hand. ",
       "sourceResource": "AlchemicalEn.yaml",
       "values": {
         "zh-Hant": "|品質|： {Quality} 。\n抽 {Value1} 張牌。\n|升級|所有的手牌。",
@@ -14836,6 +15727,64 @@
         "MaterialZhHans.yaml"
       ],
       "path": [
+        "MaterialToughLog",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Tough Log",
+      "sourceResource": "MaterialEn.yaml",
+      "values": {
+        "zh-Hant": "結實的圓木",
+        "ja": "頑丈な丸太",
+        "ko": "튼튼한 통나무",
+        "es": "Tronco resistente",
+        "fr": "Rondin solide",
+        "de": "Robuster Stamm",
+        "uk": "Міцна колода",
+        "ru": "Прочное бревно",
+        "hu": "Szilárd farönk",
+        "pl": "Wytrzymały pień",
+        "vi": "Khúc Gỗ Chắc Chắn"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "material",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "MaterialEn.yaml",
+        "MaterialZhHans.yaml"
+      ],
+      "path": [
+        "MaterialToughLog",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Quality|: {Quality} . \nDeal {Damage} damage {Value1} times. \n|Wood| |Limited【{DeckCounter}】|",
+      "sourceResource": "MaterialEn.yaml",
+      "values": {
+        "zh-Hant": "|品質|：{Quality}\n造成 {Damage} 點傷害 {Value1} 次。\n|木材| |消耗品【{DeckCounter}】|",
+        "ja": "|品質|：{Quality}\n{Damage}ダメージを{Value1}回与える。\n|木材| |消耗品【{DeckCounter}】|",
+        "ko": "|품질|: {Quality}.\n피해를 {Damage}씩 {Value1}번 줍니다.\n|목재| |사용 제한 [{DeckCounter}]|",
+        "es": "|Calidad|: {Quality}.\nInflige {Damage} de daño {Value1} veces.\n|Madera| |Limitado【{DeckCounter}】|",
+        "fr": "|Qualité|: {Quality}.\nInfligez {Damage} dégât{Damage:plural one='' other='s'} {Value1} fois.\n|Bois| |Limité【{DeckCounter}】|",
+        "de": "|Qualität|: {Quality}.\nVerursache {Value1} Mal {Damage} Schaden.\n|Holz| |Limitiert【{DeckCounter}】|",
+        "uk": "|Якість|: {Quality}.\nЗавдає {Damage} шкоди {Value1:plural one='% раз' few='% рази' many='% разів'}.\n|Деревина| |Обмеження【{DeckCounter}】|",
+        "ru": "|Качество|: {Quality}.\nНаносит {Damage} урона {Value1:plural one='% раз' few='% раза' many='% раз'}.\n|Древесина| |Кол-во использований [{DeckCounter}]|",
+        "hu": "|Minőség|: {Quality}.\n{Damage} sebzést okoz {Value1} alkalommal.\n|Fa| |Korlátozott【{DeckCounter}】|",
+        "pl": "|Jakość|: {Quality}.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} {Value1:plural one='% raz' other='% razy'}.\n|Drewno| |Limit【{DeckCounter}】|",
+        "vi": "|Chất Lượng|: {Quality}.\nGây {Damage} sát thương {Value1} lần.\n|Gỗ| |Hạn Mức【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "material",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "MaterialEn.yaml",
+        "MaterialZhHans.yaml"
+      ],
+      "path": [
         "MaterialSaintBranch",
         "Name"
       ],
@@ -16551,20 +17500,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality} . \nGain{GainMana}. \nDo not lose Mana when this turn ends. \n|Fuel| |Mystery| |Limited【{DeckCounter}】|",
+      "source": "|Quality|: {Quality} . \nGain{GainMana}. \nKeep the unspent Mana when this turn ends. \n|Fuel| |Mystery| |Limited【{DeckCounter}】|",
       "sourceResource": "MaterialEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。 \n獲得{GainMana}。 \n本回合結束時不會失去法力。 \n|燃料| |神秘之力| |消耗品【{DeckCounter}】|",
-        "ja": "|品質|：{Quality} \n{GainMana}を得る。 \nこのターン終了時にマナを失わない。 \n|燃料| |神秘の力| |消耗品【{DeckCounter}】|",
-        "ko": "|품질|: {Quality}. \n{GainMana}를 얻습니다. \n이번 턴이 끝날 때 마나를 잃지 않습니다. \n|연료| |신비의 힘| |사용 제한 [{DeckCounter}]|",
-        "es": "|Calidad|: {Quality}. \nGana {GainMana}. \nNo pierdes maná al final de este turno. \n|Combustible| |Poder místico| |Limitado【{DeckCounter}】|",
-        "fr": "|Qualité|: {Quality}. \nGagnez {GainMana}. \nVous ne perdez pas de mana à la fin de ce tour. \n|Carburant| |Pouvoir mystique| |Limité【{DeckCounter}】|",
-        "de": "|Qualität|: {Quality}. \nErhalte {GainMana}. \nDu verlierst am Ende dieses Zuges kein Mana. \n|Brennstoff| |Mystische Kraft| |Limitiert【{DeckCounter}】|",
-        "uk": "|Якість|: {Quality}. \nОтримуєш {GainMana}. \nМана не втрачається наприкінці цього ходу. \n|Паливо| |Містична сила| |Обмеження【{DeckCounter}】|",
-        "ru": "|Качество|: {Quality}. \nДаёт {GainMana}. \nМана не теряется в конце этого хода. \n|Топливо| |Мистическая сила| |Кол-во использований [{DeckCounter}]|",
-        "hu": "|Minőség|: {Quality}. \n{GainMana} manát ad. \nA forduló végén nem veszítesz manát. \n|Üzemanyag| |Misztikus erő| |Korlátozott【{DeckCounter}】|",
-        "pl": "|Jakość|: {Quality}. \nZyskaj {GainMana}. \nNie tracisz many na koniec tej tury. \n|Paliwo| |Mistyczna moc| |Limit【{DeckCounter}】|",
-        "vi": "|Chất Lượng|: {Quality}. \nNhận {GainMana}. \nKhông mất mana khi lượt này kết thúc. \n|Nhiên Liệu| |Sức Mạnh Thần Bí| |Hạn Mức【{DeckCounter}】|"
+        "zh-Hant": "|品質|：{Quality}\n獲得{GainMana}。\n本回合結束時，未使用的法力不會流失。\n|燃料| |神秘之力| |消耗品【{DeckCounter}】|",
+        "ja": "|品質|：{Quality}\n{GainMana}を得る。\nこのターン終了時、未使用のマナを失わない。\n|燃料| |神秘の力| |消耗品【{DeckCounter}】|",
+        "ko": "|품질|: {Quality}.\n{GainMana}를 얻습니다.\n이번 턴이 끝날 때 사용하지 않은 마나를 잃지 않습니다.\n|연료| |신비의 힘| |사용 제한 [{DeckCounter}]|",
+        "es": "|Calidad|: {Quality}.\nGana {GainMana}.\nConserva el maná sin gastar al final de este turno.\n|Combustible| |Poder místico| |Limitado【{DeckCounter}】|",
+        "fr": "|Qualité|: {Quality}.\nGagnez {GainMana}.\nConservez le mana non dépensé à la fin de ce tour.\n|Carburant| |Pouvoir mystique| |Limité【{DeckCounter}】|",
+        "de": "|Qualität|: {Quality}.\nErhalte {GainMana}.\nBehalte am Ende dieses Zuges das unbenutzte Mana.\n|Brennstoff| |Mystische Kraft| |Limitiert【{DeckCounter}】|",
+        "uk": "|Якість|: {Quality}.\nОтримуєш {GainMana}.\nНевитрачена мана не втрачається наприкінці цього ходу.\n|Паливо| |Містична сила| |Обмеження【{DeckCounter}】|",
+        "ru": "|Качество|: {Quality}.\nДаёт {GainMana}.\nНеиспользованная мана не теряется в конце этого хода.\n|Топливо| |Мистическая сила| |Кол-во использований [{DeckCounter}]|",
+        "hu": "|Minőség|: {Quality}.\n{GainMana} manát ad.\nA forduló végén megtartod az el nem költött manát.\n|Üzemanyag| |Misztikus erő| |Korlátozott【{DeckCounter}】|",
+        "pl": "|Jakość|: {Quality}.\nZyskaj {GainMana}.\nNiewydana mana nie przepada na koniec tej tury.\n|Paliwo| |Mistyczna moc| |Limit【{DeckCounter}】|",
+        "vi": "|Chất Lượng|: {Quality}.\nNhận {GainMana}.\nGiữ lại mana chưa dùng khi lượt này kết thúc.\n|Nhiên Liệu| |Sức Mạnh Thần Bí| |Hạn Mức【{DeckCounter}】|"
       }
     },
     {
@@ -16739,6 +17688,122 @@
         "hu": "|Minőség|: {Quality}. \nVálassz egy kártyát a |Csatatérről|, és játszd ki. \n|Misztikus erő| |Korlátozott【{DeckCounter}】|",
         "pl": "|Jakość|: {Quality}. \nWybierz kartę z |Pola Bitwy| i zagraj ją. \n|Mistyczna moc| |Limit【{DeckCounter}】|",
         "vi": "|Chất Lượng|: {Quality}. \nChọn một lá từ |Chiến Trường| và đánh nó. \n|Sức Mạnh Thần Bí| |Hạn Mức【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "material",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "MaterialEn.yaml",
+        "MaterialZhHans.yaml"
+      ],
+      "path": [
+        "MaterialGlitterSand",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Glitter Sand",
+      "sourceResource": "MaterialEn.yaml",
+      "values": {
+        "zh-Hant": "閃耀砂粒",
+        "ja": "きらめく砂",
+        "ko": "반짝이는 모래",
+        "es": "Arena brillante",
+        "fr": "Sable scintillant",
+        "de": "Glitzersand",
+        "uk": "Блискучий пісок",
+        "ru": "Сверкающий песок",
+        "hu": "Csillogó homok",
+        "pl": "Błyszczący piasek",
+        "vi": "Cát Lấp Lánh"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "material",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "MaterialEn.yaml",
+        "MaterialZhHans.yaml"
+      ],
+      "path": [
+        "MaterialGlitterSand",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Quality|: {Quality} . \n|Gather| {Value1} |Material|{Value1:plural one='' other='s'} with an additional fraction of {SelfName}'s |Quality|. \n|Mystery| |Limited【{DeckCounter}】|",
+      "sourceResource": "MaterialEn.yaml",
+      "values": {
+        "zh-Hant": "|品質|：{Quality}\n|採掘| {Value1} 個|素材|，它們具有{SelfName}的一部分|品質|加成。\n|神秘之力| |消耗品【{DeckCounter}】|",
+        "ja": "|品質|：{Quality}\n|素材|を{Value1}個|採取|する。{SelfName}の|品質|の一部が追加で反映される。\n|神秘の力| |消耗品【{DeckCounter}】|",
+        "ko": "|품질|: {Quality}.\n|소재|를 {Value1}개 |채집|합니다. {SelfName}의 |품질| 일부가 추가로 반영됩니다.\n|신비의 힘| |사용 제한 [{DeckCounter}]|",
+        "es": "|Calidad|: {Quality}.\n|Recolecta| {Value1} |Material{Value1:plural one='' other='es'}| con una fracción adicional de la |Calidad| de {SelfName}.\n|Poder místico| |Limitado【{DeckCounter}】|",
+        "fr": "|Qualité|: {Quality}.\n|Récoltez| {Value1} |Matériau{Value1:plural one='' other='x'}| avec une fraction supplémentaire de la |Qualité| de {SelfName}.\n|Pouvoir mystique| |Limité【{DeckCounter}】|",
+        "de": "|Qualität|: {Quality}.\n|Sammle| {Value1} |Material{Value1:plural one='' other='ien'}| mit einem zusätzlichen Anteil der |Qualität| von {SelfName}.\n|Mystische Kraft| |Limitiert【{DeckCounter}】|",
+        "uk": "|Якість|: {Quality}.\n|Збирання| {Value1} |Матеріал{Value1:plural one='' few='и' many='ів'}| із додатковою часткою |Якості| {SelfName}.\n|Містична сила| |Обмеження【{DeckCounter}】|",
+        "ru": "|Качество|: {Quality}.\n|Сбор| {Value1} |Материал{Value1:plural one='' few='а' many='ов'}| с дополнительной долей |Качества| {SelfName}.\n|Мистическая сила| |Кол-во использований [{DeckCounter}]|",
+        "hu": "|Minőség|: {Quality}.\n|Gyűjtés|: {Value1} |Alapanyag|, {SelfName} |Minőség| értékének további töredékével.\n|Misztikus erő| |Korlátozott【{DeckCounter}】|",
+        "pl": "|Jakość|: {Quality}.\n|Zbieranie| {Value1} |Materiał{Value1:plural one='' few='y' many='ów'}| z dodatkową częścią |Jakości| {SelfName}.\n|Mistyczna moc| |Limit【{DeckCounter}】|",
+        "vi": "|Chất Lượng|: {Quality}.\n|Thu Thập| {Value1} |Nguyên Liệu| với một phần |Chất Lượng| của {SelfName} được cộng thêm.\n|Sức Mạnh Thần Bí| |Hạn Mức【{DeckCounter}】|"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "material",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "MaterialEn.yaml",
+        "MaterialZhHans.yaml"
+      ],
+      "path": [
+        "MaterialFairyCatalyst",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Fairy Catalyst",
+      "sourceResource": "MaterialEn.yaml",
+      "values": {
+        "zh-Hant": "精靈觸媒",
+        "ja": "妖精の触媒",
+        "ko": "요정의 촉매",
+        "es": "Catalizador de hada",
+        "fr": "Catalyseur de fée",
+        "de": "Feenkatalysator",
+        "uk": "Каталізатор фей",
+        "ru": "Катализатор фей",
+        "hu": "Tündérkatalizátor",
+        "pl": "Katalizator wróżek",
+        "vi": "Chất Xúc Tác Tiên Nữ"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "material",
+      "assembly": "RyzaCharacter",
+      "resources": [
+        "MaterialEn.yaml",
+        "MaterialZhHans.yaml"
+      ],
+      "path": [
+        "MaterialFairyCatalyst",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "|Quality|: {Quality} . \nGain {Block} |Block|. \nGain {Shield} |Shield|. \nDeal {Damage} damage to each enemies.\nGain {Value1} |Fire Heat|. \nGain {Value1} |Ice Hard|. \n|Ingot|",
+      "sourceResource": "MaterialEn.yaml",
+      "values": {
+        "zh-Hant": "|品質|：{Quality}\n獲得 {Block} 點|格擋|。\n獲得 {Shield} 點|護盾|。\n對所有敵人造成 {Damage} 點傷害。\n獲得 {Value1} 點|火熱|。\n獲得 {Value1} 點|堅冰|。\n|金屬|",
+        "ja": "|品質|：{Quality}\n{Block}|ブロック|を得る。\n{Shield}|バリア|を得る。\n敵全体に{Damage}ダメージを与える。\n|火勢|{Value1}を得る。\n|硬氷|{Value1}を得る。\n|インゴット|",
+        "ko": "|품질|: {Quality}.\n|방어|를 {Block} 얻습니다.\n|보호막|을 {Shield} 얻습니다.\n모든 적에게 피해를 {Damage} 줍니다.\n|화기|를 {Value1} 얻습니다.\n|단단한 얼음|을 {Value1} 얻습니다.\n|주괴|",
+        "es": "|Calidad|: {Quality}.\nGana {Block} de |Bloqueo|.\nGana {Shield} de |Barrera|.\nInflige {Damage} de daño a cada enemigo.\nGana {Value1} de |Ardor|.\nGana {Value1} de |Hielo duro|.\n|Lingote|",
+        "fr": "|Qualité|: {Quality}.\nGagnez {Block} |Bouclier{Block:plural one='' other='s'}|.\nGagnez {Shield} |Barrière{Shield:plural one='' other='s'}|.\nInfligez {Damage} dégât{Damage:plural one='' other='s'} à chaque ennemi.\nGagnez {Value1} |Ardeur|.\nGagnez {Value1} |Glace dure|.\n|Lingot|",
+        "de": "|Qualität|: {Quality}.\nErhalte {Block} |Block|.\nErhalte {Shield} |Barriere|.\nVerursache an allen Feinden {Damage} Schaden.\nErhalte {Value1} |Hitze|.\nErhalte {Value1} |Harteis|.\n|Barren|",
+        "uk": "|Якість|: {Quality}.\nОтримуєш {Block} |Блоку|.\nОтримуєш {Shield} |Бар'єру|.\nЗавдає {Damage} шкоди усім ворогам.\nОтримуєш {Value1} |Жару|.\nОтримуєш {Value1} |Твердого льоду|.\n|Злиток|",
+        "ru": "|Качество|: {Quality}.\nДаёт {Block} |Защиты|.\nДаёт {Shield} |Барьера|.\nНаносит {Damage} урона всем врагам.\nДаёт {Value1} |Жара|.\nДаёт {Value1} |Твёрдого льда|.\n|Слиток|",
+        "hu": "|Minőség|: {Quality}.\n{Block} |Blokkolást| ad.\n{Shield} |Gátat| ad.\n{Damage} sebzést okoz minden ellenfélnek.\n{Value1} |Hevületet| ad.\n{Value1} |Kemény jeget| ad.\n|Rúd|",
+        "pl": "|Jakość|: {Quality}.\nZyskaj {Block} |Bloku|.\nZyskaj {Shield} |Bariery|.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nZyskaj {Value1} |Żaru|.\nZyskaj {Value1} |Twardego lodu|.\n|Sztabka|",
+        "vi": "|Chất Lượng|: {Quality}.\nNhận {Block} |Khiên|.\nNhận {Shield} |Hộ Giáp|.\nGây {Damage} sát thương cho mỗi kẻ địch.\nNhận {Value1} |Hỏa Nhiệt|.\nNhận {Value1} |Băng Cứng|.\n|Thỏi Kim Loại|"
       }
     },
     {
@@ -17044,20 +18109,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality} . \nGain {Value1} |Fire Heat|. \nApply {Value2} |Burns|. \n|Neutralizer|",
+      "source": "|Quality|: {Quality} . \nGain {Value1} |Fire Heat|. \nApply {Value2} |Burns|. \n|Neutralizer| |Fuel|",
       "sourceResource": "MaterialEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。 \n獲得 {Value1} 點|火熱|。 \n施加 {Value2} 層|灼傷|。 \n|中和劑|",
-        "ja": "|品質|：{Quality} \n|火勢|{Value1}を得る。 \n|火傷|{Value2}を与える。 \n|中和剤|",
-        "ko": "|품질|: {Quality}. \n|화기|를 {Value1} 얻습니다. \n|화상|을 {Value2} 줍니다. \n|중화제|",
-        "es": "|Calidad|: {Quality}. \nGana {Value1} de |Ardor|. \nAplica {Value2} de |Quemadura|. \n|Neutralizador|",
-        "fr": "|Qualité|: {Quality}. \nGagnez {Value1} |Ardeur{Value1:plural one='' other='s'}|. \nAppliquez {Value2} |Brûlure{Value2:plural one='' other='s'}|. \n|Neutralisant|",
-        "de": "|Qualität|: {Quality}. \nErhalte {Value1} |Hitze|. \nFüge {Value2} |Verbrennung| zu. \n|Neutralisator|",
-        "uk": "|Якість|: {Quality}. \nОтримуєш {Value1} |Жару|. \nЗавдає {Value2} |Опіку|. \n|Нейтралізатор|",
-        "ru": "|Качество|: {Quality}. \nДаёт {Value1} |Жара|. \nНакладывает {Value2} |Ожога|. \n|Нейтрализатор|",
-        "hu": "|Minőség|: {Quality}. \n{Value1} |Hevületet| ad. \n{Value2} |Égést| tesz az ellenfélre. \n|Semlegesítő|",
-        "pl": "|Jakość|: {Quality}. \nZyskaj {Value1} |Żaru|. \nNałóż {Value2} |Oparzenia|. \n|Neutralizator|",
-        "vi": "|Chất Lượng|: {Quality}. \nNhận {Value1} |Hỏa Nhiệt|. \nYểm {Value2} |Bỏng|. \n|Chất Trung Hòa|"
+        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 點|火熱|。\n施加 {Value2} 層|灼傷|。\n|中和劑| |燃料|",
+        "ja": "|品質|：{Quality} \n|火勢|{Value1}を得る。 \n|火傷|{Value2}を与える。 \n|中和剤| |燃料|",
+        "ko": "|품질|: {Quality}. \n|화기|를 {Value1} 얻습니다. \n|화상|을 {Value2} 줍니다. \n|중화제| |연료|",
+        "es": "|Calidad|: {Quality}. \nGana {Value1} de |Ardor|. \nAplica {Value2} de |Quemadura|. \n|Neutralizador| |Combustible|",
+        "fr": "|Qualité|: {Quality}. \nGagnez {Value1} |Ardeur{Value1:plural one='' other='s'}|. \nAppliquez {Value2} |Brûlure{Value2:plural one='' other='s'}|. \n|Neutralisant| |Carburant|",
+        "de": "|Qualität|: {Quality}. \nErhalte {Value1} |Hitze|. \nFüge {Value2} |Verbrennung| zu. \n|Neutralisator| |Brennstoff|",
+        "uk": "|Якість|: {Quality}. \nОтримуєш {Value1} |Жару|. \nЗавдає {Value2} |Опіку|. \n|Нейтралізатор| |Паливо|",
+        "ru": "|Качество|: {Quality}. \nДаёт {Value1} |Жара|. \nНакладывает {Value2} |Ожога|. \n|Нейтрализатор| |Топливо|",
+        "hu": "|Minőség|: {Quality}. \n{Value1} |Hevületet| ad. \n{Value2} |Égést| tesz az ellenfélre. \n|Semlegesítő| |Üzemanyag|",
+        "pl": "|Jakość|: {Quality}. \nZyskaj {Value1} |Żaru|. \nNałóż {Value2} |Oparzenia|. \n|Neutralizator| |Paliwo|",
+        "vi": "|Chất Lượng|: {Quality}. \nNhận {Value1} |Hỏa Nhiệt|. \nYểm {Value2} |Bỏng|. \n|Chất Trung Hòa| |Nhiên Liệu|"
       }
     },
     {
@@ -17102,20 +18167,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality} . \nGain {Value1} |Ice Hard|. \nApply {Value2} |Frostbite|. \n|Neutralizer|",
+      "source": "|Quality|: {Quality} . \nGain {Value1} |Ice Hard|. \nApply {Value2} |Frostbite|. \n|Neutralizer| |Plant|",
       "sourceResource": "MaterialEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。 \n獲得 {Value1} 點|堅冰|。 \n施加 {Value2} 層|冷卻|。 \n|中和劑|",
-        "ja": "|品質|：{Quality} \n|硬氷|{Value1}を得る。 \n|凍傷|{Value2}を与える。 \n|中和剤|",
-        "ko": "|품질|: {Quality}. \n|단단한 얼음|을 {Value1} 얻습니다. \n|동상|을 {Value2} 줍니다. \n|중화제|",
-        "es": "|Calidad|: {Quality}. \nGana {Value1} de |Hielo duro|. \nAplica {Value2} de |Congelación|. \n|Neutralizador|",
-        "fr": "|Qualité|: {Quality}. \nGagnez {Value1} |Glace{Value1:plural one=' dure' other='s dures'}|. \nAppliquez {Value2} |Gelure{Value2:plural one='' other='s'}|. \n|Neutralisant|",
-        "de": "|Qualität|: {Quality}. \nErhalte {Value1} |Harteis|. \nFüge {Value2} |Erfrierung| zu. \n|Neutralisator|",
-        "uk": "|Якість|: {Quality}. \nОтримуєш {Value1} |Твердого льоду|. \nЗавдає {Value2} |Обмороження|. \n|Нейтралізатор|",
-        "ru": "|Качество|: {Quality}. \nДаёт {Value1} |Твёрдого льда|. \nНакладывает {Value2} |Обморожения|. \n|Нейтрализатор|",
-        "hu": "|Minőség|: {Quality}. \n{Value1} |Kemény jeget| ad. \n{Value2} |Fagyást| tesz az ellenfélre. \n|Semlegesítő|",
-        "pl": "|Jakość|: {Quality}. \nZyskaj {Value1} |Twardego lodu|. \nNałóż {Value2} |Odmrożenia|. \n|Neutralizator|",
-        "vi": "|Chất Lượng|: {Quality}. \nNhận {Value1} |Băng Cứng|. \nYểm {Value2} |Tê Cóng|. \n|Chất Trung Hòa|"
+        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 點|堅冰|。\n施加 {Value2} 層|冷卻|。\n|中和劑| |植物|",
+        "ja": "|品質|：{Quality} \n|硬氷|{Value1}を得る。 \n|凍傷|{Value2}を与える。 \n|中和剤| |植物|",
+        "ko": "|품질|: {Quality}. \n|단단한 얼음|을 {Value1} 얻습니다. \n|동상|을 {Value2} 줍니다. \n|중화제| |식물|",
+        "es": "|Calidad|: {Quality}. \nGana {Value1} de |Hielo duro|. \nAplica {Value2} de |Congelación|. \n|Neutralizador| |Planta|",
+        "fr": "|Qualité|: {Quality}. \nGagnez {Value1} |Glace{Value1:plural one=' dure' other='s dures'}|. \nAppliquez {Value2} |Gelure{Value2:plural one='' other='s'}|. \n|Neutralisant| |Plante|",
+        "de": "|Qualität|: {Quality}. \nErhalte {Value1} |Harteis|. \nFüge {Value2} |Erfrierung| zu. \n|Neutralisator| |Pflanze|",
+        "uk": "|Якість|: {Quality}. \nОтримуєш {Value1} |Твердого льоду|. \nЗавдає {Value2} |Обмороження|. \n|Нейтралізатор| |Рослина|",
+        "ru": "|Качество|: {Quality}. \nДаёт {Value1} |Твёрдого льда|. \nНакладывает {Value2} |Обморожения|. \n|Нейтрализатор| |Растение|",
+        "hu": "|Minőség|: {Quality}. \n{Value1} |Kemény jeget| ad. \n{Value2} |Fagyást| tesz az ellenfélre. \n|Semlegesítő| |Növény|",
+        "pl": "|Jakość|: {Quality}. \nZyskaj {Value1} |Twardego lodu|. \nNałóż {Value2} |Odmrożenia|. \n|Neutralizator| |Roślina|",
+        "vi": "|Chất Lượng|: {Quality}. \nNhận {Value1} |Băng Cứng|. \nYểm {Value2} |Tê Cóng|. \n|Chất Trung Hòa| |Thực Vật|"
       }
     },
     {
@@ -17160,20 +18225,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality} . \nGain {Value1} |Lightning Swift|. \nApply {Value2} |Paralysis|. \n|Neutralizer|",
+      "source": "|Quality|: {Quality} . \nGain {Value1} |Lightning Swift|. \nApply {Value2} |Paralysis|. \n|Neutralizer| |Ore|",
       "sourceResource": "MaterialEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。 \n獲得 {Value1} 層|迅雷|。 \n施加 {Value2} 層|麻痺|。 \n|中和劑|",
-        "ja": "|品質|：{Quality} \n|迅雷|{Value1}を得る。 \n|麻痺|{Value2}を与える。 \n|中和剤|",
-        "ko": "|품질|: {Quality}. \n|신속 뇌전|을 {Value1} 얻습니다. \n|마비|를 {Value2} 줍니다. \n|중화제|",
-        "es": "|Calidad|: {Quality}. \nGana {Value1} de |Rayo veloz|. \nAplica {Value2} de |Parálisis|. \n|Neutralizador|",
-        "fr": "|Qualité|: {Quality}. \nGagnez {Value1} |Foudre{Value1:plural one=' rapide' other='s rapides'}|. \nAppliquez {Value2} |Paralysie{Value2:plural one='' other='s'}|. \n|Neutralisant|",
-        "de": "|Qualität|: {Quality}. \nErhalte {Value1} |Schneller Blitz|. \nFüge {Value2} |Lähmung| zu. \n|Neutralisator|",
-        "uk": "|Якість|: {Quality}. \nОтримуєш {Value1} |Швидкої блискавки|. \nЗавдає {Value2} |Паралічу|. \n|Нейтралізатор|",
-        "ru": "|Качество|: {Quality}. \nДаёт {Value1} |Стремительной молнии|. \nНакладывает {Value2} |Паралича|. \n|Нейтрализатор|",
-        "hu": "|Minőség|: {Quality}. \n{Value1} |Gyors villámot| ad. \n{Value2} |Bénulást| tesz az ellenfélre. \n|Semlegesítő|",
-        "pl": "|Jakość|: {Quality}. \nZyskaj {Value1} |Szybkiej błyskawicy|. \nNałóż {Value2} |Paraliżu|. \n|Neutralizator|",
-        "vi": "|Chất Lượng|: {Quality}. \nNhận {Value1} |Lôi Tốc|. \nYểm {Value2} |Tê Liệt|. \n|Chất Trung Hòa|"
+        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 層|迅雷|。\n施加 {Value2} 層|麻痺|。\n|中和劑| |礦石|",
+        "ja": "|品質|：{Quality} \n|迅雷|{Value1}を得る。 \n|麻痺|{Value2}を与える。 \n|中和剤| |鉱石|",
+        "ko": "|품질|: {Quality}. \n|신속 뇌전|을 {Value1} 얻습니다. \n|마비|를 {Value2} 줍니다. \n|중화제| |광석|",
+        "es": "|Calidad|: {Quality}. \nGana {Value1} de |Rayo veloz|. \nAplica {Value2} de |Parálisis|. \n|Neutralizador| |Mineral|",
+        "fr": "|Qualité|: {Quality}. \nGagnez {Value1} |Foudre{Value1:plural one=' rapide' other='s rapides'}|. \nAppliquez {Value2} |Paralysie{Value2:plural one='' other='s'}|. \n|Neutralisant| |Minerai|",
+        "de": "|Qualität|: {Quality}. \nErhalte {Value1} |Schneller Blitz|. \nFüge {Value2} |Lähmung| zu. \n|Neutralisator| |Erz|",
+        "uk": "|Якість|: {Quality}. \nОтримуєш {Value1} |Швидкої блискавки|. \nЗавдає {Value2} |Паралічу|. \n|Нейтралізатор| |Руда|",
+        "ru": "|Качество|: {Quality}. \nДаёт {Value1} |Стремительной молнии|. \nНакладывает {Value2} |Паралича|. \n|Нейтрализатор| |Руда|",
+        "hu": "|Minőség|: {Quality}. \n{Value1} |Gyors villámot| ad. \n{Value2} |Bénulást| tesz az ellenfélre. \n|Semlegesítő| |Érc|",
+        "pl": "|Jakość|: {Quality}. \nZyskaj {Value1} |Szybkiej błyskawicy|. \nNałóż {Value2} |Paraliżu|. \n|Neutralizator| |Ruda|",
+        "vi": "|Chất Lượng|: {Quality}. \nNhận {Value1} |Lôi Tốc|. \nYểm {Value2} |Tê Liệt|. \n|Chất Trung Hòa| |Quặng|"
       }
     },
     {
@@ -17218,20 +18283,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality} . \nGain {Value1} |Wind Speed|. \nApply {Value2} |Restraint|. \n|Neutralizer|",
+      "source": "|Quality|: {Quality} . \nGain {Value1} |Wind Speed|. \nApply {Value2} |Restraint|. \n|Neutralizer| |Wood| |Rock|",
       "sourceResource": "MaterialEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 層|疾速|。\n施加 {Value2} 層|逆風|。\n|中和劑|",
-        "ja": "|品質|：{Quality}\n|疾風|{Value1}を得る。\n|逆風|{Value2}を与える。\n|中和剤|",
-        "ko": "|품질|: {Quality}.\n|질풍|을 {Value1} 얻습니다.\n|역풍|을 {Value2} 줍니다.\n|중화제|",
-        "es": "|Calidad|: {Quality}.\nGana {Value1} de |Velocidad del viento|.\nAplica {Value2} de |Restricción|.\n|Neutralizador|",
-        "fr": "|Qualité|: {Quality}.\nGagnez {Value1} |Vitesse du vent|.\nAppliquez {Value2} |Entrave|.\n|Neutralisant|",
-        "de": "|Qualität|: {Quality}.\nErhalte {Value1} |Windgeschwindigkeit|.\nFüge {Value2} |Fessel| zu.\n|Neutralisator|",
-        "uk": "|Якість|: {Quality}.\nОтримуєш {Value1} |Швидкості вітру|.\nЗавдає {Value2} |Скутості|.\n|Нейтралізатор|",
-        "ru": "|Качество|: {Quality}.\nДаёт {Value1} |Скорости ветра|.\nНакладывает {Value2} |Сковывания|.\n|Нейтрализатор|",
-        "hu": "|Minőség|: {Quality}.\n{Value1} |Szélsebességet| ad.\n{Value2} |Visszatartást| tesz az ellenfélre.\n|Semlegesítő|",
-        "pl": "|Jakość|: {Quality}.\nZyskaj {Value1} |Prędkości wiatru|.\nNałóż {Value2} |Skrępowania|.\n|Neutralizator|",
-        "vi": "|Chất Lượng|: {Quality}.\nNhận {Value1} |Tốc Phong|.\nYểm {Value2} |Kìm Hãm|.\n|Chất Trung Hòa|"
+        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 層|疾速|。\n施加 {Value2} 層|逆風|。\n|中和劑| |木材| |石材|",
+        "ja": "|品質|：{Quality}\n|疾風|{Value1}を得る。\n|逆風|{Value2}を与える。\n|中和剤| |木材| |石材|",
+        "ko": "|품질|: {Quality}.\n|질풍|을 {Value1} 얻습니다.\n|역풍|을 {Value2} 줍니다.\n|중화제| |목재| |석재|",
+        "es": "|Calidad|: {Quality}.\nGana {Value1} de |Velocidad del viento|.\nAplica {Value2} de |Restricción|.\n|Neutralizador| |Madera| |Piedra|",
+        "fr": "|Qualité|: {Quality}.\nGagnez {Value1} |Vitesse du vent|.\nAppliquez {Value2} |Entrave|.\n|Neutralisant| |Bois| |Pierre|",
+        "de": "|Qualität|: {Quality}.\nErhalte {Value1} |Windgeschwindigkeit|.\nFüge {Value2} |Fessel| zu.\n|Neutralisator| |Holz| |Stein|",
+        "uk": "|Якість|: {Quality}.\nОтримуєш {Value1} |Швидкості вітру|.\nЗавдає {Value2} |Скутості|.\n|Нейтралізатор| |Деревина| |Камінь|",
+        "ru": "|Качество|: {Quality}.\nДаёт {Value1} |Скорости ветра|.\nНакладывает {Value2} |Сковывания|.\n|Нейтрализатор| |Древесина| |Камень|",
+        "hu": "|Minőség|: {Quality}.\n{Value1} |Szélsebességet| ad.\n{Value2} |Visszatartást| tesz az ellenfélre.\n|Semlegesítő| |Fa| |Kő|",
+        "pl": "|Jakość|: {Quality}.\nZyskaj {Value1} |Prędkości wiatru|.\nNałóż {Value2} |Skrępowania|.\n|Neutralizator| |Drewno| |Kamień|",
+        "vi": "|Chất Lượng|: {Quality}.\nNhận {Value1} |Tốc Phong|.\nYểm {Value2} |Kìm Hãm|.\n|Chất Trung Hòa| |Gỗ| |Đá|"
       }
     },
     {
@@ -17276,20 +18341,20 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "|Quality|: {Quality} . \nGain {Value1} |Temporary Firepower|. \nGain {Value1} |Temporary Spirit|. \nApply {Value2} |Weak|. \nApply {Value2} |Vulnerable|. \n|Neutralizer|",
+      "source": "|Quality|: {Quality} . \nGain {Value1} |Temporary Firepower|. \nGain {Value1} |Temporary Spirit|. \nApply {Value2} |Weak|. \nApply {Value2} |Vulnerable|. \n|Neutralizer| |Mystery|",
       "sourceResource": "MaterialEn.yaml",
       "values": {
-        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 點|暫得火力|。\n獲得 {Value1} 點|暫得靈力|。\n施加 {Value2} 層|虛弱|。\n施加 {Value2} 層|易傷|。\n|中和劑|",
-        "ja": "|品質|：{Quality}\n|臨時火力|{Value1}を得る。\n|臨時霊力|{Value1}を得る。\n|脱力|{Value2}を与える。\n|弱体|{Value2}を与える。\n|中和剤|",
-        "ko": "|품질|: {Quality}.\n|일시 화력|을 {Value1} 얻습니다.\n|일시 영력|을 {Value1} 얻습니다.\n|허약|을 {Value2} 줍니다.\n|취약|을 {Value2} 줍니다.\n|중화제|",
-        "es": "|Calidad|: {Quality}.\nGana {Value1} de |Poder temporal|.\nGana {Value1} de |Espíritu temporal|.\nAplica {Value2} de |Débil|.\nAplica {Value2} de |Vulnerable|.\n|Neutralizador|",
-        "fr": "|Qualité|: {Quality}.\nGagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}|.\nGagnez {Value1} |Esprit{Value1:plural one=' temporaire' other='s temporaires'}|.\nAppliquez {Value2} |Faible{Value2:plural one='' other='s'}|.\nAppliquez {Value2} |Vulnérable{Value2:plural one='' other='s'}|.\n|Neutralisant|",
-        "de": "|Qualität|: {Quality}.\nErhalte {Value1} |temporäre Feuerkraft|.\nErhalte {Value1} |temporären Geist|.\nFüge {Value2} |Schwach| zu.\nFüge {Value2} |Verwundbar| zu.\n|Neutralisator|",
-        "uk": "|Якість|: {Quality}.\nОтримуєш {Value1} |Тимчасової Сили|.\nОтримуєш {Value1} |Тимчасового Духу|.\nЗавдає {Value2} |Слабкості|.\nЗавдає {Value2} |Вразливості|.\n|Нейтралізатор|",
-        "ru": "|Качество|: {Quality}.\nДаёт {Value1} |Временной Огневой мощи|.\nДаёт {Value1} |Временной Духовности|.\nНакладывает {Value2} |Слабости|.\nНакладывает {Value2} |Уязвимости|.\n|Нейтрализатор|",
-        "hu": "|Minőség|: {Quality}.\n{Value1} |Ideiglenes Tűzerőt| ad.\n{Value1} |Ideiglenes Lelket| ad.\n{Value2} |Gyengeséget| tesz a célpontra.\n{Value2} |Sebezhetőséget| tesz a célpontra.\n|Semlegesítő|",
-        "pl": "|Jakość|: {Quality}.\nZyskaj {Value1} |Tymczasowej Mocy|.\nZyskaj {Value1} |Tymczasowego Uduchowienia|.\nNałóż {Value2} |Bezsilności|.\nNałóż {Value2} |Wrażliwości|.\n|Neutralizator|",
-        "vi": "|Chất Lượng|: {Quality}.\nNhận {Value1} |Hỏa Lực Tạm Thời|.\nNhận {Value1} |Linh Lực Tạm Thời|.\nYểm {Value2} |Suy Nhược|.\nYểm {Value2} |Dễ Tổn Hại|.\n|Chất Trung Hòa|"
+        "zh-Hant": "|品質|： {Quality} 。\n獲得 {Value1} 點|暫得火力|。\n獲得 {Value1} 點|暫得靈力|。\n施加 {Value2} 層|虛弱|。\n施加 {Value2} 層|易傷|。\n|中和劑| |神秘之力|",
+        "ja": "|品質|：{Quality}\n|臨時火力|{Value1}を得る。\n|臨時霊力|{Value1}を得る。\n|脱力|{Value2}を与える。\n|弱体|{Value2}を与える。\n|中和剤| |神秘の力|",
+        "ko": "|품질|: {Quality}.\n|일시 화력|을 {Value1} 얻습니다.\n|일시 영력|을 {Value1} 얻습니다.\n|허약|을 {Value2} 줍니다.\n|취약|을 {Value2} 줍니다.\n|중화제| |신비의 힘|",
+        "es": "|Calidad|: {Quality}.\nGana {Value1} de |Poder temporal|.\nGana {Value1} de |Espíritu temporal|.\nAplica {Value2} de |Débil|.\nAplica {Value2} de |Vulnerable|.\n|Neutralizador| |Poder místico|",
+        "fr": "|Qualité|: {Quality}.\nGagnez {Value1} |Puissance{Value1:plural one=' temporaire' other='s temporaires'}|.\nGagnez {Value1} |Esprit{Value1:plural one=' temporaire' other='s temporaires'}|.\nAppliquez {Value2} |Faible{Value2:plural one='' other='s'}|.\nAppliquez {Value2} |Vulnérable{Value2:plural one='' other='s'}|.\n|Neutralisant| |Pouvoir mystique|",
+        "de": "|Qualität|: {Quality}.\nErhalte {Value1} |temporäre Feuerkraft|.\nErhalte {Value1} |temporären Geist|.\nFüge {Value2} |Schwach| zu.\nFüge {Value2} |Verwundbar| zu.\n|Neutralisator| |Mystische Kraft|",
+        "uk": "|Якість|: {Quality}.\nОтримуєш {Value1} |Тимчасової Сили|.\nОтримуєш {Value1} |Тимчасового Духу|.\nЗавдає {Value2} |Слабкості|.\nЗавдає {Value2} |Вразливості|.\n|Нейтралізатор| |Містична сила|",
+        "ru": "|Качество|: {Quality}.\nДаёт {Value1} |Временной Огневой мощи|.\nДаёт {Value1} |Временной Духовности|.\nНакладывает {Value2} |Слабости|.\nНакладывает {Value2} |Уязвимости|.\n|Нейтрализатор| |Мистическая сила|",
+        "hu": "|Minőség|: {Quality}.\n{Value1} |Ideiglenes Tűzerőt| ad.\n{Value1} |Ideiglenes Lelket| ad.\n{Value2} |Gyengeséget| tesz a célpontra.\n{Value2} |Sebezhetőséget| tesz a célpontra.\n|Semlegesítő| |Misztikus erő|",
+        "pl": "|Jakość|: {Quality}.\nZyskaj {Value1} |Tymczasowej Mocy|.\nZyskaj {Value1} |Tymczasowego Uduchowienia|.\nNałóż {Value2} |Bezsilności|.\nNałóż {Value2} |Wrażliwości|.\n|Neutralizator| |Mistyczna moc|",
+        "vi": "|Chất Lượng|: {Quality}.\nNhận {Value1} |Hỏa Lực Tạm Thời|.\nNhận {Value1} |Linh Lực Tạm Thời|.\nYểm {Value2} |Suy Nhược|.\nYểm {Value2} |Dễ Tổn Hại|.\n|Chất Trung Hòa| |Sức Mạnh Thần Bí|"
       }
     },
     {
@@ -22731,17 +23796,17 @@
       "source": "北斗七星",
       "sourceResource": "UltEn.yaml",
       "values": {
-        "zh-Hant": "北斗七星",
-        "ja": "北斗七星",
-        "ko": "북두칠성",
-        "es": "La Osa Mayor",
-        "fr": "La Grande Ourse",
-        "de": "Der Große Wagen",
-        "uk": "Великий Віз",
-        "ru": "Большая Медведица",
-        "hu": "Göncölszekér",
-        "pl": "Wielki Wóz",
-        "vi": "Bắc Đẩu Thất Tinh"
+        "zh-Hant": "光子類星體",
+        "ja": "グランシャリオ",
+        "ko": "그랑 샤리오",
+        "es": "Gran Carruaje",
+        "fr": "Grand Chariot",
+        "de": "Großer Streitwagen",
+        "uk": "Велика колісниця",
+        "ru": "Великая колесница",
+        "hu": "Nagy Harci Szekér",
+        "pl": "Wielki Rydwan",
+        "vi": "Chiến Xa Vĩ Đại"
       }
     },
     {
@@ -22789,7 +23854,7 @@
       "source": "Fatal Drive",
       "sourceResource": "UltEn.yaml",
       "values": {
-        "zh-Hant": "致命驅動",
+        "zh-Hant": "指令驅動",
         "ja": "フェイタルドライブ",
         "ko": "페이탈 드라이브",
         "es": "Fatal Drive",
@@ -22818,7 +23883,7 @@
       "source": "Photon Quasar",
       "sourceResource": "UltEn.yaml",
       "values": {
-        "zh-Hant": "光子類星體",
+        "zh-Hant": "奇異點",
         "ja": "フォトンクエーサー",
         "ko": "포톤 퀘이사",
         "es": "Cuásar fotónico",

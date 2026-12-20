@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "workshopId": "3851035929",
+  "entries": [
+    {
+      "kind": "table",
+      "assembly": "CharacterCardsOnly",
+      "category": "CharacterCardsOnlyDisplay",
+      "type": "CharacterCardsOnly.MissingCardName",
+      "method": "Prefix",
+      "path": [
+        "Text",
+        "CharacterCardsOnly.MissingCardName",
+        "Prefix",
+        "27"
+      ],
+      "sourceLocale": "en",
+      "source": "No eligible card",
+      "values": {
+        "zh-Hans": "无符合条件的卡牌",
+        "zh-Hant": "無符合條件的卡牌",
+        "ko": "조건에 맞는 카드 없음",
+        "es": "Ninguna carta elegible",
+        "fr": "Aucune carte éligible",
+        "de": "Keine passende Karte",
+        "uk": "Немає доступної карти",
+        "ru": "Нет подходящей карты",
+        "hu": "Nincs megfelelő kártya",
+        "pl": "Brak pasującej karty",
+        "vi": "Không có lá bài hợp lệ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "CharacterCardsOnly",
+      "category": "CharacterCardsOnlyDisplay",
+      "type": "CharacterCardsOnly.LeaveOptionText",
+      "method": "Prefix",
+      "path": [
+        "Text",
+        "CharacterCardsOnly.LeaveOptionText",
+        "Prefix",
+        "38"
+      ],
+      "sourceLocale": "en",
+      "source": "[Leave] Nothing happens",
+      "values": {
+        "zh-Hans": "【离开】无事发生",
+        "zh-Hant": "【離開】無事發生",
+        "ko": "[떠나기] 아무 일도 일어나지 않습니다.",
+        "es": "[Irse] No sucede nada.",
+        "fr": "[Partir] Rien ne se passe",
+        "de": "[Verlassen] Nichts passiert.",
+        "uk": "[Піти] Нічого не трапиться.",
+        "ru": "[Уйти] Ничего не произойдёт.",
+        "hu": "[Elmegy] Semmi se történik.",
+        "pl": "[Odejdź] Nic się nie dzieje.",
+        "vi": "[Rời Đi] Không có chuyện gì xảy ra"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "CharacterCardsOnly",
+      "category": "CharacterCardsOnlyDisplay",
+      "type": "CharacterCardsOnly.LeaveOptionText",
+      "method": "Prefix",
+      "path": [
+        "Text",
+        "CharacterCardsOnly.LeaveOptionText",
+        "Prefix",
+        "85"
+      ],
+      "sourceLocale": "en",
+      "source": "[Unavailable] No eligible card",
+      "values": {
+        "zh-Hans": "【无效】没有符合条件的卡牌",
+        "zh-Hant": "【無效】沒有符合條件的卡牌",
+        "ko": "[불가능] 조건에 맞는 카드가 없습니다.",
+        "es": "[Inválido] No hay ninguna carta elegible.",
+        "fr": "[Invalide] Aucune carte éligible",
+        "de": "[Ungültig] Keine passende Karte vorhanden.",
+        "uk": "[Недоступно] Немає доступних карт.",
+        "ru": "[Недоступно] Нет подходящих карт.",
+        "hu": "[Érvénytelen] Nincs megfelelő kártya.",
+        "pl": "[Niedostępne] Brak pasującej karty.",
+        "vi": "[Không Hợp Lệ] Không có lá bài hợp lệ"
+      }
+    }
+  ]
+}

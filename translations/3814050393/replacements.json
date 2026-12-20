@@ -173,30 +173,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
-        "TianziHeavenThrone",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{PlayerName}のターン開始時、|ブロック|と同量の|絶壁|を得る。この効果は上限を無視する。\n{PlayerName}のターン開始時、{Mana}を得る。"
-      },
-      "authorText": {
-        "ja": "{PlayerName}的回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "tianziyorigamisisters",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -851,30 +827,6 @@
         "StatusEffectsZhHant.yaml"
       ],
       "path": [
-        "TianziStableSe",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的|绝壁|等于上限，剩余 {Duration} 回合。\n轮次结束时失去 1 层。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{PlayerName}の|絶壁|が上限と同じ値になる。残り{Duration}ターン。\nラウンド終了時、値が1減少する。"
-      },
-      "authorText": {
-        "ja": "{OwnerName}の|絶壁|が|絶壁|の上限と同じ値に固定される。残り{Duration}ターン。\n{OwnerName}のターン終了時、|堅固|の値を 1 減らす。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
         "TianziWeatherHail",
         "Brief"
       ],
@@ -959,30 +911,6 @@
       },
       "authorText": {
         "ja": "{OwnerName}が各ターンで最初の{Level}回（残り{Count}回）、攻撃ダメージを与えた時、与えたダメージ分の|ブロック|を得る。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "TianziStableSe",
-        "Brief"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的|绝壁|等于上限，持续一定回合。\n轮次结束时失去 1 层。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{PlayerName}の|絶壁|が上限と同じ値になる。持続は一定ターン。\nラウンド終了時、値が1減少する。"
-      },
-      "authorText": {
-        "ja": "{OwnerName}の|絶壁|が|絶壁|の上限と同じ値に固定される。\n{OwnerName}のターン終了時、|堅固|の値を 1 減らす。"
       }
     },
     {
@@ -1479,30 +1407,6 @@
         "StatusEffectsZhHant.yaml"
       ],
       "path": [
-        "TianziPeachEternitySe",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的|绝壁|上限提高 {Level} 点。\n{PlayerName}的回合开始时获得 {Count} 点|绝壁|。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{PlayerName}の|絶壁|の上限が{Level}増加する。\n{PlayerName}のターン開始時、|絶壁|{Count}を得る。"
-      },
-      "authorText": {
-        "ja": "{OwnerName}の|絶壁|の上限が{Level}増加する。\n{OwnerName}のターン開始時、|絶壁|{Count}を得る。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
         "TianziOrientalGateSe",
         "Description"
       ],
@@ -1803,30 +1707,6 @@
       },
       "authorText": {
         "ja": "{OwnerName}のターン終了時、敵全体はライフを失い、{PlayerName}はパワーを得る。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "TianziHeavenlyTempoSe",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的回合结束时，如果是奇数回合，获得 {Count} 点|火力|；\n|d:否则获得相当于 {Level} 倍火力值的格挡（至多二十五点）。|",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{PlayerName}のターン終了時、奇数ターンなら|火力|{Count}を得る。\n|d:偶数ターンなら、火力の{Level}倍のブロックを得る。（最大25まで）|"
-      },
-      "authorText": {
-        "ja": "{OwnerName}のターン終了時、奇数ターンなら|火力|{Count}を得る。\n|d:{OwnerName}のターン終了時、偶数ターンなら得ている火力の{Level}倍分のブロックを得る。（最大25まで）|\n{SelfName}の|ブロック|を得る効果は重複しない。"
       }
     },
     {
@@ -2143,6 +2023,30 @@
     },
     {
       "kind": "yaml",
+      "category": "StatusEffect",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "StatusEffectsJa.yaml",
+        "StatusEffectsZhHans.yaml",
+        "StatusEffectsZhHant.yaml"
+      ],
+      "path": [
+        "TianziYaoshiGarrisonSe",
+        "Brief"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "本场战斗中，所有临时增加的|要石出击|将会|升级|。",
+      "sourceResource": "StatusEffectsZhHans.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "本場戰鬥中，所有臨時增加的|要石出擊|將會|升級|。"
+      },
+      "authorText": {
+        "zh-Hant": "本场战斗中，所有临时增加的|要石出击|将会|升级|。"
+      }
+    },
+    {
+      "kind": "yaml",
       "category": "Card",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -2187,30 +2091,6 @@
       },
       "authorText": {
         "ja": "手札、山札、捨て札から最大{Value1}枚のカードを|廃棄|する。\nこの効果で|廃棄|したカード|e:1|枚につき{Shield}|バリア|を得る。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "TianziScarletChargeSe",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "下一张牌伤害提高 {Level} 点。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "次のカードのダメージが{Level}増加する。"
-      },
-      "authorText": {
-        "ja": "次に与える攻撃ダメージが{Level}増加する。"
       }
     },
     {
@@ -2331,30 +2211,6 @@
       },
       "authorText": {
         "ja": "|水沫|を|e:1|枚手札に加える。\n|奇偶数[奇数]|：カードを|e:1|枚引く。\n|d:奇偶数[偶数]：手札を1枚廃棄する。|"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "TianziPeachEternitySe",
-        "Brief"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的|绝壁|上限提高若干点。\n{PlayerName}的回合开始时获得若干点|绝壁|。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{PlayerName}の|絶壁|の上限が一定量増加する。\n{PlayerName}のターン開始時、|絶壁|を一定量得る。"
-      },
-      "authorText": {
-        "ja": "|絶壁|の上限が増加し、ターン開始時に|絶壁|を得る。"
       }
     },
     {
@@ -2834,32 +2690,6 @@
       },
       "authorText": {
         "ja": "{Damage}ダメージを与える。\n対象がデバフを受けている場合、{SelfName}の元々のダメージが|e:2|倍になる。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "EnemyUnit",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "EnemiesUnitJa.yaml",
-        "EnemiesUnitZhHans.yaml",
-        "EnemiesUnitZhHant.yaml"
-      ],
-      "path": [
-        "TianziChapterBoss",
-        "Title"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "御驾亲征的有顶天大小姐",
-      "sourceResource": "EnemiesUnitZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "親征する有頂天の御令嬢",
-        "zh-Hant": "御駕親征的有頂天大小姐"
-      },
-      "authorText": {
-        "ja": "比那名居天子",
-        "zh-Hant": "比那名居天子"
       }
     },
     {
@@ -3678,30 +3508,6 @@
     },
     {
       "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
-        "TianziMushin",
-        "DetailText"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "同时有多项|凝聚|满足要求时，会变为|抉择|。\n抽牌堆没有牌时选择打出，会自动进行一次洗牌，如果抽牌堆仍然没有牌则放弃|凝聚|触发。\n打出带有|禁止|的牌将会|放逐|它。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "複数の|凝集|が同時に条件を満たした場合、|チョイス|になる。\n山札が空の状態で使用を選んだ場合、自動的に1回シャッフルを行う。それでも山札にカードがなければ|凝集|の発動は取り消される。\n|禁止|を持つカードを使用した場合、そのカードは|廃棄|される。"
-      },
-      "authorText": {
-        "ja": "複数の|凝集|効果が同時に条件を満たした場合、|チョイス|が発動し、条件を満たす中から1つだけ効果を選ぶ。\n「山札のカードを1枚選んで使用する。」を選んだ場合に山札の枚数が0枚の場合、捨て札を山札に加えてシャッフルを1回行う。そのシャッフル後も山札が0枚の場合は|凝集|の発動が取り消され、|絶壁|は消費されずに効果処理を終了する。\n{SelfName}の効果で|禁止|を持つカードを使用した場合、そのカードは|廃棄|される。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -4084,31 +3890,6 @@
     },
     {
       "kind": "yaml",
-      "category": "EnemyUnit",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "EnemiesUnitJa.yaml",
-        "EnemiesUnitZhHans.yaml",
-        "EnemiesUnitZhHant.yaml"
-      ],
-      "path": [
-        "TianziChapterBoss",
-        "Move",
-        1
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "天穹斩",
-      "sourceResource": "EnemiesUnitZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "天穹斬"
-      },
-      "authorText": {
-        "ja": "天穹斬り"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -4205,31 +3986,6 @@
     },
     {
       "kind": "yaml",
-      "category": "EnemyUnit",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "EnemiesUnitJa.yaml",
-        "EnemiesUnitZhHans.yaml",
-        "EnemiesUnitZhHant.yaml"
-      ],
-      "path": [
-        "TianziChapterBoss",
-        "Move",
-        0
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "要石浮游炮",
-      "sourceResource": "EnemiesUnitZhHans.yaml",
-      "values": {},
-      "replace": {
-        "zh-Hant": "要石浮游砲"
-      },
-      "authorText": {
-        "zh-Hant": "要石浮遊炮"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "StatusEffect",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -4322,30 +4078,6 @@
       },
       "authorText": {
         "ja": "{Damage}ダメージを{Count}回与える。\n敵がデバフを{Value3}回受けるたび、攻撃回数が1回増加する。\n山札からランダムな攻撃カードを1枚|廃棄|し、|火力|{Value1}を得る。\n|初見|：戦闘終了までこのカードのコストを{Mana}増やす。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
-        "TianziPureDawn",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "造成 {Damage} 点伤害。\n获得相当于伤害一半的|自愈|。\n移除{PlayerName}身上的所有负面效果。\n|凝聚 {GatherValue} |：获得相当于伤害一半的|绝壁|和上限。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "{Damage}ダメージを与える。\nダメージの半分の|自己回復|を得る。\n{PlayerName}のデバフをすべて解除する。\n|凝集{GatherValue}|：ダメージの半分の|絶壁|を得て、その上限も同じだけ増加する。"
-      },
-      "authorText": {
-        "ja": "{Damage}ダメージを与える。\n{PlayerName}のすべてのデバフを解除する。\n与えたダメージの半分の|自己回復|を得る。\n|凝集{GatherValue}|：与えたダメージの半分の|絶壁|を得て、|絶壁|の上限が同じ値だけ増加する。"
       }
     },
     {
@@ -4744,18 +4476,18 @@
         "StatusEffectsZhHant.yaml"
       ],
       "path": [
-        "TianziHeavenlyTempoSe",
-        "Brief"
+        "TianziYaoshiGarrisonSe",
+        "Description"
       ],
       "sourceLocale": "zh-Hans",
-      "source": "{PlayerName}的回合结束时，如果是奇数回合，获得若干点|火力|；\n否则获得相当于若干倍|火力|值的|格挡|（至多二十五点）。",
+      "source": "本场战斗中，所有临时增加的|要石出击|将会|升级|。",
       "sourceResource": "StatusEffectsZhHans.yaml",
       "values": {},
       "replace": {
-        "ja": "{PlayerName}のターン終了時、奇数ターンなら|火力|を得る。\n偶数ターンなら、|火力|の数倍の|ブロック|を得る（最大25）。"
+        "zh-Hant": "本場戰鬥中，所有臨時增加的|要石出擊|將會|升級|。"
       },
       "authorText": {
-        "ja": "ターン終了時、奇数ターンなら|火力|を得て、偶数ターンなら|ブロック|を得る。|ブロック|を得る効果は重複しない。"
+        "zh-Hant": "本场战斗中，所有临时增加的|要石出击|将会|升级|。"
       }
     },
     {
@@ -4804,6 +4536,30 @@
       },
       "authorText": {
         "ja": "美しき緋の衣、永江衣玖"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "CardsJa.yaml",
+        "CardsZhHans.yaml",
+        "CardsZhHant.yaml"
+      ],
+      "path": [
+        "TianziPeachEternity",
+        "DetailText"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "{SelfName}无法被|重塑|影响。",
+      "sourceResource": "CardsZhHans.yaml",
+      "values": {},
+      "replace": {
+        "ja": "{SelfName}は|再設定|の影響を受けない。"
+      },
+      "authorText": {
+        "ja": "{SelfName}无法被|重塑|影响。"
       }
     },
     {
@@ -5174,30 +4930,6 @@
         "CardsZhHant.yaml"
       ],
       "path": [
-        "TianziHeavenDoor",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "获得 {Value1} 点|绝壁|。\n选择一张手牌|升级|并指定|因果|效果。\n|·攻击|：将它|暂塑|为<sprite=\"ManaSprite\" name=\"0\">的一张复制加入手中，复制具有|放逐|、|虚无|。\n|·防御|：获得 {Block} 点|格挡|。\n|·技能|：抽 {Value2} 张牌。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "|絶壁|{Value1}を得る。\n手札を1枚選んで|アップグレード|し、|因果|効果を指定する。\n|因果[攻撃]|：そのカードのコピーを1枚手札に加え、|臨時コスト|を<sprite=\"ManaSprite\" name=\"0\">にする。コピーは|廃棄|と|虚無|を持つ。\n|因果[防御]|：{Block}|ブロック|を得る。\n|因果[スキル]|：カードを{Value2}枚引く。"
-      },
-      "authorText": {
-        "ja": "|絶壁|{Value1}を得る。手札のカード1枚をこの戦闘中|アップグレード|する。|アップグレード|したカードの種類に応じた|因果|効果を発動する。\n|因果[攻撃]|：そのカードの|臨時コスト|<sprite=\"ManaSprite\" name=\"0\">かつ|廃棄|と|虚無|を持つコピーを|e:1|枚手札に加える。\n|因果[防御]|：{Block}|ブロック|を得る。\n|因果[スキル]|：カードを{Value2}枚引く。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
         "TianziOrientalGate",
         "Description"
       ],
@@ -5449,6 +5181,30 @@
       },
       "authorText": {
         "ja": "次の{OwnerName}のターン開始時、|自己回復|{Level}を得る。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Bgm",
+      "assembly": "TianziMod_windows",
+      "resources": [
+        "BgmJa.yaml",
+        "BgmZhHans.yaml",
+        "BgmZhHant.yaml"
+      ],
+      "path": [
+        "TianziChapterBoss",
+        "Comment"
+      ],
+      "sourceLocale": "zh-Hans",
+      "source": "这是比那名居天子的角色专属Boss曲。\n有顶天的绝壁——非想天之女带着她的造物们莅临‌于此，准备强势介入调查！如果是那样的她话，大概会喊着「我下场！」之类的话语吧。",
+      "sourceResource": "BgmZhHans.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hant": "這是比那名居天子的角色專屬Boss曲。\n有頂天的絕壁——非想天之女帶著她的造物們蒞臨於此，準備強勢介入調查！如果是那樣的她話，大概會喊著「我下場！」之類的話語吧。"
+      },
+      "authorText": {
+        "zh-Hant": "这是比那名居天子的角色专属Boss曲。\n有顶天的绝壁——非想天之女带着她的造物们莅临‌于此，准备强势介入调查！如果是那样的她话，大概会喊着「我下场！」之类的话语吧。"
       }
     },
     {
@@ -5909,30 +5665,6 @@
     },
     {
       "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "TianziGraceSe",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "ターン開始時、|ブロック|と同量の|絶壁|を得る。この効果は上限を無視する。\n{PlayerName}のターン開始時、{Mana}を得る。"
-      },
-      "authorText": {
-        "ja": "回合开始时，获得相当于|格挡|值的|绝壁|，且被上限无视。\n{PlayerName}的回合开始时，获得{Mana}。"
-      }
-    },
-    {
-      "kind": "yaml",
       "category": "Card",
       "assembly": "TianziMod_windows",
       "resources": [
@@ -6217,30 +5949,6 @@
       },
       "authorText": {
         "ja": "カードを{Level}枚プレイするたび、{Mana}を得てカードを|e:1|枚引く。\nあと{Count}枚で発動。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Card",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "CardsJa.yaml",
-        "CardsZhHans.yaml",
-        "CardsZhHant.yaml"
-      ],
-      "path": [
-        "TianziPeachEternity",
-        "Description"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "获得 {Value1} 点|绝壁|和上限。\n{PlayerName}的回合开始时获得 {Value2} 点|绝壁|。",
-      "sourceResource": "CardsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "|絶壁|{Value1}を得て、その上限も同じだけ増加する。\n{PlayerName}のターン開始時、|絶壁|{Value2}を得る。"
-      },
-      "authorText": {
-        "ja": "|絶壁|{Value1}を得て、|絶壁|の上限が{Value1}増加する。\n{PlayerName}のターン開始時、|絶壁|{Value2}を得る。"
       }
     },
     {
@@ -6577,30 +6285,6 @@
       },
       "authorText": {
         "ja": "|<sprite=\"ManaSprite\" name=\"1\">につき|：手札を|e:1|枚捨てる。\n{SelfName}の効果で捨てたカードの種類に応じて以下の効果を得る。その後、捨てた枚数分のカードを引く。支払ったマナの合計が捨てたカードの枚数を上回っていた場合、その余剰分の{Mana2}を得る。\n|攻撃|：|火力|{Value1}を得る。\n|防御|：|霊力|{Value1}を得る。\n|スキル|：{Mana}を得る。\n|能力・状態異常・厄災|：そのカードを|廃棄|し、山札か捨て札にある|状態異常|か厄災をランダムに{Value1}枚|廃棄|する。"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "TianziMod_windows",
-      "resources": [
-        "StatusEffectsJa.yaml",
-        "StatusEffectsZhHans.yaml",
-        "StatusEffectsZhHant.yaml"
-      ],
-      "path": [
-        "TianziTempHpSe",
-        "Brief"
-      ],
-      "sourceLocale": "zh-Hans",
-      "source": "独立于生命值上限的额外战斗内生命值，基础上限 |n:15| 点。\n因任何原因导致超出上限的|绝壁|不会自动扣除。\n可连携触发任何与生命值相关的效果。\n受到伤害时优先于|格挡|和|护盾|被扣减。",
-      "sourceResource": "StatusEffectsZhHans.yaml",
-      "values": {},
-      "replace": {
-        "ja": "最大ライフとは別に存在する、戦闘中のみ有効な追加ライフ。基本の上限は|n:15|。\nどのような理由であれ、上限を超えた|絶壁|が自動的に失われることはない。\nライフに関するあらゆる効果を誘発する。\nダメージを受けた時、|ブロック|や|バリア|より先に減少する。"
-      },
-      "authorText": {
-        "ja": "最大ライフとは別に存在する、戦闘中のみ有効な追加ライフ。\n基本的な上限は|e:15|。\nライフに関する効果を誘発する。\nダメージを受けた時、|ブロック|や|バリア|より優先的に減少する。\nターン開始時にリセットされない。"
       }
     }
   ]

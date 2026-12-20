@@ -1,0 +1,3272 @@
+{
+  "schema": 1,
+  "workshopId": "3855582678",
+  "entries": [
+    {
+      "kind": "yaml",
+      "category": "pandorasagume",
+      "assembly": "DreadModeLoader",
+      "resources": [
+        "Pandora/PandoraSagumeEn.yaml",
+        "Pandora/PandoraSagumeJa.yaml",
+        "Pandora/PandoraSagumeZh.yaml"
+      ],
+      "path": [
+        "line:pd0001"
+      ],
+      "sourceLocale": "en",
+      "source": "A new chapter begins. Down the silent road, a one-winged goddess is watching you.",
+      "sourceResource": "Pandora/PandoraSagumeEn.yaml",
+      "copiedSourceFallback": {
+        "locale": "zh-Hant",
+        "resource": "Pandora/PandoraSagumeZh.yaml"
+      },
+      "values": {
+        "zh-Hant": "新的一幕開始了。在寂靜的道路盡頭，一位單翼的女神正注視著你。",
+        "ko": "새로운 장이 시작된다. 고요한 길 끝에서, 한쪽 날개뿐인 여신이 당신을 바라보고 있다.",
+        "es": "Comienza un nuevo acto. Al final del camino silencioso, una diosa de una sola ala te observa.",
+        "fr": "Un nouvel acte commence. Au bout de la route silencieuse, une déesse à une seule aile vous observe.",
+        "de": "Ein neuer Akt beginnt. Am Ende des stillen Weges beobachtet dich eine einflügelige Göttin.",
+        "uk": "Починається новий Акт. Наприкінці тихої дороги на тебе дивиться однокрила богиня.",
+        "ru": "Начинается новый Акт. В конце безмолвной дороги на тебя смотрит однокрылая богиня.",
+        "hu": "Új Szín kezdődik. A néma út végén egy egyszárnyú istennő figyel téged.",
+        "pl": "Zaczyna się nowy akt. Na końcu cichej drogi obserwuje cię jednoskrzydła bogini.",
+        "vi": "Một chương mới bắt đầu. Ở cuối con đường tĩnh lặng, một vị nữ thần một cánh đang dõi theo bạn."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "pandorasagume",
+      "assembly": "DreadModeLoader",
+      "resources": [
+        "Pandora/PandoraSagumeEn.yaml",
+        "Pandora/PandoraSagumeJa.yaml",
+        "Pandora/PandoraSagumeZh.yaml"
+      ],
+      "path": [
+        "line:pd0002"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume Kishin rarely speaks. Whatever she says comes true in reverse.",
+      "sourceResource": "Pandora/PandoraSagumeEn.yaml",
+      "copiedSourceFallback": {
+        "locale": "zh-Hant",
+        "resource": "Pandora/PandoraSagumeZh.yaml"
+      },
+      "values": {
+        "zh-Hant": "稀神探女很少開口。因為她說出口的話，都會迎來顛倒的結局。",
+        "ko": "키신 사구메는 좀처럼 입을 열지 않는다. 그녀가 입에 담은 말은 무엇이든 거꾸로 이루어지기 때문이다.",
+        "es": "Sagume Kishin rara vez habla. Todo lo que dice se cumple al revés.",
+        "fr": "Kishin Sagume parle rarement. Tout ce qu’elle dit se réalise à l’envers.",
+        "de": "Sagume Kishin spricht selten. Alles, was sie sagt, trifft in umgekehrter Form ein.",
+        "uk": "Саґуме Кішін майже не розмовляє. Усе, що вона каже, збувається навпаки.",
+        "ru": "Сагумэ Кисин почти не говорит. Всё, что она произносит, сбывается наоборот.",
+        "hu": "Kishin Sagume ritkán szól. Bármit mond, az fordítva válik valóra.",
+        "pl": "Sagume Kishin rzadko się odzywa. Cokolwiek powie, spełnia się na odwrót.",
+        "vi": "Kishin Sagume hiếm khi lên tiếng. Bất cứ điều gì cô nói ra đều thành sự thật theo chiều ngược lại."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "pandorasagume",
+      "assembly": "DreadModeLoader",
+      "resources": [
+        "Pandora/PandoraSagumeEn.yaml",
+        "Pandora/PandoraSagumeJa.yaml",
+        "Pandora/PandoraSagumeZh.yaml"
+      ],
+      "path": [
+        "line:pd0003"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume: \"...How will you face adversity?\"",
+      "sourceResource": "Pandora/PandoraSagumeEn.yaml",
+      "copiedSourceFallback": {
+        "locale": "zh-Hant",
+        "resource": "Pandora/PandoraSagumeZh.yaml"
+      },
+      "values": {
+        "zh-Hant": "稀神探女「……你要如何面對逆境？」",
+        "ko": "사구메: \"...당신은 역경에 어떻게 맞설 거야?\"",
+        "es": "Sagume: \"...¿Cómo afrontarás la adversidad?\"",
+        "fr": "Sagume : \"... Comment affronterez-vous l’adversité ?\"",
+        "de": "Sagume: \"...Wie willst du dem Unglück begegnen?\"",
+        "uk": "Саґуме: \"...Як ти зустрінеш скруту?\"",
+        "ru": "Сагумэ: \"...Как ты встретишь невзгоды?\"",
+        "hu": "Sagume: \"...Hogyan nézel szembe a nehézségekkel?\"",
+        "pl": "Sagume: \"...Jak zmierzysz się z przeciwnościami?\"",
+        "vi": "Sagume: \"...Bạn sẽ đối mặt với nghịch cảnh thế nào?\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "pandorasagume",
+      "assembly": "DreadModeLoader",
+      "resources": [
+        "Pandora/PandoraSagumeEn.yaml",
+        "Pandora/PandoraSagumeJa.yaml",
+        "Pandora/PandoraSagumeZh.yaml"
+      ],
+      "path": [
+        "line:pd0014"
+      ],
+      "sourceLocale": "en",
+      "source": "[Do nothing] Take 20 damage",
+      "sourceResource": "Pandora/PandoraSagumeEn.yaml",
+      "copiedSourceFallback": {
+        "locale": "zh-Hant",
+        "resource": "Pandora/PandoraSagumeZh.yaml"
+      },
+      "values": {
+        "zh-Hant": "【什麼都不做】受到20點傷害",
+        "ko": "[아무것도 하지 않는다] 피해를 20 받습니다.",
+        "es": "[No hacer nada] Recibe 20 de daño.",
+        "fr": "[Ne rien faire] Subissez 20 dégâts.",
+        "de": "[Nichts tun] Erleide 20 Schaden.",
+        "uk": "[Нічого не робити] Отримуєш 20 шкоди.",
+        "ru": "[Ничего не делать] Получить 20 урона.",
+        "hu": "[Nem teszel semmit] 20 sebzést szenvedsz.",
+        "pl": "[Nic nie rób] Otrzymaj 20 obrażeń.",
+        "vi": "[Không làm gì] Chịu 20 sát thương."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "pandorasagume",
+      "assembly": "DreadModeLoader",
+      "resources": [
+        "Pandora/PandoraSagumeEn.yaml",
+        "Pandora/PandoraSagumeJa.yaml",
+        "Pandora/PandoraSagumeZh.yaml"
+      ],
+      "path": [
+        "line:pd0004"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume: \"{0}\"",
+      "sourceResource": "Pandora/PandoraSagumeEn.yaml",
+      "copiedSourceFallback": {
+        "locale": "zh-Hant",
+        "resource": "Pandora/PandoraSagumeZh.yaml"
+      },
+      "values": {
+        "zh-Hant": "稀神探女「{0}」",
+        "ko": "사구메: \"{0}\"",
+        "es": "Sagume: \"{0}\"",
+        "fr": "Sagume : \"{0}\"",
+        "de": "Sagume: \"{0}\"",
+        "uk": "Саґуме: \"{0}\"",
+        "ru": "Сагумэ: \"{0}\"",
+        "hu": "Sagume: \"{0}\"",
+        "pl": "Sagume: \"{0}\"",
+        "vi": "Sagume: \"{0}\""
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "pandorasagume",
+      "assembly": "DreadModeLoader",
+      "resources": [
+        "Pandora/PandoraSagumeEn.yaml",
+        "Pandora/PandoraSagumeJa.yaml",
+        "Pandora/PandoraSagumeZh.yaml"
+      ],
+      "path": [
+        "line:pd0005"
+      ],
+      "sourceLocale": "en",
+      "source": "Her words roll over backwards, and fate tilts ever so slightly.",
+      "sourceResource": "Pandora/PandoraSagumeEn.yaml",
+      "copiedSourceFallback": {
+        "locale": "zh-Hant",
+        "resource": "Pandora/PandoraSagumeZh.yaml"
+      },
+      "values": {
+        "zh-Hant": "話語顛倒著滾落，命運微微傾斜了。",
+        "ko": "그녀의 말은 거꾸로 굴러떨어지고, 운명이 아주 조금 기울었다.",
+        "es": "Sus palabras ruedan del revés y el destino se inclina apenas un poco.",
+        "fr": "Ses mots roulent à l’envers, et le destin vacille à peine.",
+        "de": "Ihre Worte purzeln rückwärts, und das Schicksal neigt sich ein klein wenig.",
+        "uk": "Її слова котяться навиворіт, і доля ледь-ледь хитнулася.",
+        "ru": "Её слова скатываются задом наперёд, и судьба едва заметно кренится.",
+        "hu": "A szavai hátrafelé gördülnek, és a sors egy leheletnyit megbillen.",
+        "pl": "Jej słowa toczą się do tyłu, a los ledwie dostrzegalnie się przechyla.",
+        "vi": "Lời cô lăn ngược, và vận mệnh khẽ nghiêng đi một chút."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "\n(未実装)"
+      ],
+      "sourceLocale": "en",
+      "source": "\n(not implemented yet)",
+      "values": {
+        "zh-Hant": "\n(尚未實現)",
+        "ko": "\n(미구현)",
+        "es": "\n(aún no implementado)",
+        "fr": "\n(pas encore implémenté)",
+        "de": "\n(noch nicht implementiert)",
+        "uk": "\n(ще не реалізовано)",
+        "ru": "\n(ещё не реализовано)",
+        "hu": "\n(még nincs megvalósítva)",
+        "pl": "\n(jeszcze niezaimplementowane)",
+        "vi": "\n(chưa được triển khai)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "<color=#EFC851FF>このデバフは展示品の効果では無効化されない</color>"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#EFC851FF>Exhibits do not block this debuff</color>",
+      "values": {
+        "zh-Hant": "<color=#EFC851FF>此負面效果無法被展品的效果抵消</color>",
+        "ko": "<color=#EFC851FF>전시품으로 이 부정적 효과를 막을 수 없습니다</color>",
+        "es": "<color=#EFC851FF>Las exhibiciones no bloquean este debuff</color>",
+        "fr": "<color=#EFC851FF>Les merveilles ne bloquent pas ce malus</color>",
+        "de": "<color=#EFC851FF>Ausstellungsstücke blockieren diesen negativen Effekt nicht</color>",
+        "uk": "<color=#EFC851FF>Експонати не захищають від цього послаблення</color>",
+        "ru": "<color=#EFC851FF>Экспонаты не защищают от этого негативного эффекта</color>",
+        "hu": "<color=#EFC851FF>A Kiállítási Tárgyak nem védik ki ezt a gyengítést</color>",
+        "pl": "<color=#EFC851FF>Eksponaty nie chronią przed tym osłabieniem</color>",
+        "vi": "<color=#EFC851FF>Chứng Vật không thể ngăn chặn hiệu ứng bất lợi này</color>"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "……何も起こらないわ"
+      ],
+      "sourceLocale": "en",
+      "source": "...Nothing will happen.",
+      "values": {
+        "zh-Hant": "……什麼都不會發生",
+        "ko": "...아무 일도 일어나지 않을 거야.",
+        "es": "...No pasará nada.",
+        "fr": "... Il ne se passera rien.",
+        "de": "...Es wird nichts geschehen.",
+        "uk": "...Нічого не станеться.",
+        "ru": "...Ничего не случится.",
+        "hu": "...Semmi sem fog történni.",
+        "pl": "...Nic się nie stanie.",
+        "vi": "...Sẽ chẳng có chuyện gì xảy ra đâu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "あなたの体は、もうこれ以上もたないでしょうね"
+      ],
+      "sourceLocale": "en",
+      "source": "Your body will not hold out any longer.",
+      "values": {
+        "zh-Hant": "你的身體，已經撐不了多久了吧",
+        "ko": "당신의 몸은 더는 버티지 못할 거야.",
+        "es": "Tu cuerpo no aguantará más.",
+        "fr": "Votre corps ne tiendra pas plus longtemps.",
+        "de": "Dein Körper wird nicht länger durchhalten.",
+        "uk": "Твоє тіло більше не витримає.",
+        "ru": "Твоё тело больше не выдержит.",
+        "hu": "A tested nem bírja tovább.",
+        "pl": "Twoje ciało dłużej nie wytrzyma.",
+        "vi": "Cơ thể bạn sẽ không trụ nổi thêm nữa đâu."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "あなたの懐が潤うことはないわ"
+      ],
+      "sourceLocale": "en",
+      "source": "Your purse will never be full.",
+      "values": {
+        "zh-Hant": "你的錢包是不會鼓起來的",
+        "ko": "당신의 주머니가 두둑해질 일은 없을 거야.",
+        "es": "Tu bolsa nunca estará llena.",
+        "fr": "Votre bourse ne sera jamais pleine.",
+        "de": "Dein Geldbeutel wird niemals voll sein.",
+        "uk": "Твій гаманець ніколи не буде повним.",
+        "ru": "Твой кошелёк никогда не наполнится.",
+        "hu": "Az erszényed sosem telik meg.",
+        "pl": "Twoja sakiewka nigdy nie będzie pełna.",
+        "vi": "Túi tiền của bạn sẽ chẳng bao giờ đầy."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "この章の不利条件はまだ用意されていません。"
+      ],
+      "sourceLocale": "en",
+      "source": "This chapter has no handicap yet.",
+      "values": {
+        "zh-Hant": "本幕還沒有不利條件。",
+        "ko": "이 장에는 아직 핸디캡이 없습니다.",
+        "es": "Este acto aún no tiene desventaja.",
+        "fr": "Cet acte n'a pas encore de handicap.",
+        "de": "Dieser Akt hat noch kein Handicap.",
+        "uk": "Для цього Акту обтяження ще немає.",
+        "ru": "Для этого Акта отягощения пока нет.",
+        "hu": "Ebben a Színben még nincs Hátrány.",
+        "pl": "Ten akt nie ma jeszcze utrudnienia.",
+        "vi": "Chương này chưa có Điều Kiện Bất Lợi."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "カードを8枚プレイするたびに5ダメージ"
+      ],
+      "sourceLocale": "en",
+      "source": "Every 8 cards you play, take 5 damage",
+      "values": {
+        "zh-Hant": "每打出8張牌，受到5點傷害",
+        "ko": "카드를 8장 사용할 때마다 피해를 5 받습니다",
+        "es": "Por cada 8 cartas que juegues, recibes 5 de daño",
+        "fr": "Toutes les 8 cartes jouées, subissez 5 dégâts",
+        "de": "Für je 8 gespielte Karten erleidest du 5 Schaden",
+        "uk": "За кожні 8 зіграних карт отримуєш 5 шкоди",
+        "ru": "За каждые 8 разыгранных карт вы получаете 5 урона",
+        "hu": "Minden 8. kijátszott kártya után 5 sebzést szenvedsz",
+        "pl": "Za każde 8 zagranych kart otrzymaj 5 obrażeń",
+        "vi": "Mỗi khi chơi 8 lá bài, chịu 5 sát thương"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "キャラクターの火力はプレイヤーの火力+3を下回らない。(パンドラで強化)"
+      ],
+      "sourceLocale": "en",
+      "source": "This unit's Firepower is never below the player's Firepower + 3. (Pandora)",
+      "values": {
+        "zh-Hant": "角色的火力不低於玩家的火力+3。(潘多拉強化)",
+        "ko": "이 유닛의 화력은 플레이어의 화력 + 3 아래로 내려가지 않습니다. (판도라)",
+        "es": "El Poder de esta unidad nunca es inferior al Poder del jugador + 3. (Pandora)",
+        "fr": "La Puissance de cette unité n'est jamais inférieure à la Puissance du joueur + 3. (Pandora)",
+        "de": "Die Feuerkraft dieser Einheit ist nie geringer als die Feuerkraft des Spielers + 3. (Pandora)",
+        "uk": "Сила цього персонажа ніколи не буває нижчою за Силу гравця + 3. (Пандора)",
+        "ru": "Огневая мощь этого персонажа никогда не бывает ниже Огневой мощи игрока + 3. (Пандора)",
+        "hu": "Ennek az egységnek a Tűzereje sosem kevesebb, mint a játékos Tűzereje + 3. (Pandora)",
+        "pl": "Moc tej postaci nigdy nie jest niższa niż Moc gracza + 3. (Pandora)",
+        "vi": "Hỏa Lực của đơn vị này không bao giờ thấp hơn Hỏa Lực của người chơi + 3. (Pandora)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "チルノ"
+      ],
+      "sourceLocale": "en",
+      "source": "Cirno",
+      "values": {
+        "zh-Hant": "琪露諾",
+        "ko": "치르노",
+        "es": "Cirno",
+        "fr": "Cirno",
+        "de": "Cirno",
+        "uk": "Чірно",
+        "ru": "Чирно",
+        "hu": "Cirno",
+        "pl": "Cirno",
+        "vi": "Cirno"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "デッキから1枚削除する"
+      ],
+      "sourceLocale": "en",
+      "source": "Remove a card from your deck",
+      "values": {
+        "zh-Hant": "從牌庫中移除1張牌",
+        "ko": "덱에서 카드 한 장을 제거합니다",
+        "es": "Remueve una carta de la biblioteca",
+        "fr": "Supprimez une carte de la bibliothèque",
+        "de": "Entferne eine Karte aus der Bibliothek",
+        "uk": "Вилучи карту з бібліотеки",
+        "ru": "Удалите карту из колоды",
+        "hu": "Törölj egy kártyát a könyvtárból",
+        "pl": "Usuń kartę z biblioteki",
+        "vi": "Xóa 1 lá bài ra khỏi thư viện"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "デッキに加えるカードを1枚選ぶ"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose a card to add to your deck",
+      "values": {
+        "zh-Hant": "選擇1張牌加入牌庫",
+        "ko": "덱에 추가할 카드를 한 장 고릅니다",
+        "es": "Elige una carta para agregarla a la biblioteca",
+        "fr": "Choisissez une carte à ajouter à la bibliothèque",
+        "de": "Wähle eine Karte aus, die der Bibliothek hinzugefügt wird",
+        "uk": "Вибери карту, яку додати до бібліотеки",
+        "ru": "Выберите карту, которую добавить в колоду",
+        "hu": "Válassz egy kártyát, amelyet a könyvtáradhoz adsz",
+        "pl": "Wybierz kartę do dodania do biblioteki",
+        "vi": "Chọn 1 lá bài để thêm vào thư viện"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "パンドラ: "
+      ],
+      "sourceLocale": "en",
+      "source": "Pandora: ",
+      "values": {
+        "zh-Hant": "潘多拉：",
+        "ko": "판도라: ",
+        "es": "Pandora: ",
+        "fr": "Pandora : ",
+        "de": "Pandora: ",
+        "uk": "Пандора: ",
+        "ru": "Пандора: ",
+        "hu": "Pandora: ",
+        "pl": "Pandora: ",
+        "vi": "Pandora: "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "パンドラ: 付与される効果"
+      ],
+      "sourceLocale": "en",
+      "source": "Pandora: effects given",
+      "values": {
+        "zh-Hant": "潘多拉：施加的效果",
+        "ko": "판도라: 부여되는 효과",
+        "es": "Pandora: efectos otorgados",
+        "fr": "Pandora : effets conférés",
+        "de": "Pandora: verliehene Effekte",
+        "uk": "Пандора: накладені ефекти",
+        "ru": "Пандора: накладываемые эффекты",
+        "hu": "Pandora: Kapott hatások",
+        "pl": "Pandora: nakładane efekty",
+        "vi": "Pandora: Hiệu ứng nhận được"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "パンドラ: 稀神サグメの選択"
+      ],
+      "sourceLocale": "en",
+      "source": "Pandora: Sagume's choice",
+      "values": {
+        "zh-Hant": "潘多拉：稀神探女的選擇",
+        "ko": "판도라: 사구메의 선택",
+        "es": "Pandora: la elección de Sagume",
+        "fr": "Pandora : le choix de Sagume",
+        "de": "Pandora: Sagumes Wahl",
+        "uk": "Пандора: вибір Саґуме",
+        "ru": "Пандора: выбор Сагумэ",
+        "hu": "Pandora: Sagume választása",
+        "pl": "Pandora: wybór Sagume",
+        "vi": "Pandora: Lựa chọn của Sagume"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "プレイヤーのターン開始時、プレイヤーとボスのHP割合を比べ、低い側が臨時火力+2、ブロック+10を得る\nプレイヤーはボス1体ごとに判定する(陰陽玉などの召喚された敵は対象外)"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of your turn, your HP ratio is compared with each boss's: the lower side gains 2 {se:TempFirepower} and 10 Block\nYou are checked against each boss (summoned enemies such as yin-yang orbs do not count)",
+      "values": {
+        "zh-Hant": "玩家回合開始時，比較玩家與Boss的生命值比例，較低的一方獲得2層{se:TempFirepower}和10點格擋\n玩家對每個Boss分別判定(陰陽玉等被召喚的敵人不計)",
+        "ko": "내 턴 시작 시 플레이어와 각 보스의 체력 비율을 비교해, 더 낮은 쪽이 {se:TempFirepower}을 2, 방어를 10 얻습니다\n보스마다 따로 판정합니다(음양옥 등 소환된 적은 제외)",
+        "es": "Al comienzo de tu turno, tu porcentaje de vida se compara con el de cada jefe: el lado más bajo gana 2 de {se:TempFirepower} y 10 de Bloqueo\nSe te compara con cada jefe por separado (los enemigos invocados, como los orbes yin-yang, no cuentan)",
+        "fr": "Au début de votre tour, votre pourcentage de vie est comparé à celui de chaque boss : le plus bas gagne 2 {se:TempFirepower} et 10 de Bouclier\nVous êtes comparé à chaque boss séparément (les ennemis invoqués, comme les Orbes Yin-Yang, ne comptent pas)",
+        "de": "Zu Beginn deines Zuges wird dein Lebensanteil mit dem jedes Bosses verglichen: Die niedrigere Seite erhält 2 {se:TempFirepower} und 10 Block\nDu wirst mit jedem Boss einzeln verglichen (beschworene Feinde wie Yin-Yang-Kugeln zählen nicht)",
+        "uk": "На початку твого ходу частка твого здоров'я порівнюється з часткою кожного боса: сторона з меншою часткою отримує {se:TempFirepower} 2 і 10 Блоку\nПорівняння проводиться окремо з кожним босом (викликані вороги, як-от Сфери Їнь-Ян, не враховуються)",
+        "ru": "В начале вашего хода доля вашего здоровья сравнивается с долей здоровья каждого босса: сторона с меньшей долей получает {se:TempFirepower} 2 и 10 Защиты\nСравнение проводится отдельно с каждым боссом (призванные враги, например сферы Инь-Ян, не учитываются)",
+        "hu": "A fordulód elején az életerőarányodat összeveti minden főellenségével: az alacsonyabb fél 2 {se:TempFirepower}t és 10 Blokkolást kap\nMinden főellenséggel külön összevet (az idézett ellenfelek, pl. a Yin-Yang Gömbök, nem számítanak)",
+        "pl": "Na początku twojej tury twój procent życia jest porównywany z procentem życia każdego bossa: strona z niższym zyskuje {se:TempFirepower} 2 i 10 Bloku\nPorównanie odbywa się osobno z każdym bossem (przywołani wrogowie, np. Kule Yin-Yang, się nie liczą)",
+        "vi": "Vào đầu lượt của bạn, so sánh tỉ lệ HP của bạn với từng Trùm: bên thấp hơn nhận 2 {se:TempFirepower} và 10 Khiên\nBạn được so sánh với từng Trùm (kẻ địch được triệu hồi như Âm Dương Ngọc không tính)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "ボス以外の戦闘：\n"
+      ],
+      "sourceLocale": "en",
+      "source": "Battles other than the boss:\n",
+      "values": {
+        "zh-Hant": "非Boss戰鬥：\n",
+        "ko": "보스 외 전투:\n",
+        "es": "Combates que no son contra el jefe:\n",
+        "fr": "Combats autres que le boss :\n",
+        "de": "Kämpfe außer gegen den Boss:\n",
+        "uk": "Усі бої, крім боса:\n",
+        "ru": "Все битвы, кроме босса:\n",
+        "hu": "A főellenségen kívüli csaták:\n",
+        "pl": "Wszystkie walki poza bossem:\n",
+        "vi": "Các trận ngoài Trùm:\n"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "レミリア・スカーレット"
+      ],
+      "sourceLocale": "en",
+      "source": "Remilia Scarlet",
+      "values": {
+        "zh-Hant": "蕾米莉亞·斯卡蕾特",
+        "ko": "레밀리아 스칼렛",
+        "es": "Remilia Scarlet",
+        "fr": "Remilia Scarlet",
+        "de": "Remilia Scarlet",
+        "uk": "Ремілія Скарлет",
+        "ru": "Ремилия Скарлет",
+        "hu": "Remilia Scarlet",
+        "pl": "Remilia Scarlet",
+        "vi": "Remilia Scarlet"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "三月精の悪戯"
+      ],
+      "sourceLocale": "en",
+      "source": "Prank of the Three Fairies",
+      "values": {
+        "zh-Hant": "三月精的惡作劇",
+        "ko": "삼월정의 장난",
+        "es": "Travesura de las tres hadas",
+        "fr": "Espièglerie des Trois Fées",
+        "de": "Unfug der drei Feen",
+        "uk": "Капості Трьох Фей",
+        "ru": "Шалость трёх фей",
+        "hu": "A Három Tündér Csínye",
+        "pl": "Psikus Trzech Wróżek",
+        "vi": "Trò Đùa Của Ba Tiên Nữ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "三月精の悪戯(毎ターン順番に):\n1. ルナ: チルノのターン開始時、3ブロック。スペル時、捨て札に月の静寂1枚\n2. スター: チルノのターン終了時、プレイヤーにロックオン2。スペル時、捨て札に星の煌めき2枚\n3. サニー: チルノのターン終了時、プレイヤーに2ダメージ。スペル時、捨て札に日の照射1枚"
+      ],
+      "sourceLocale": "en",
+      "source": "Prank of the Three Fairies (in turn, every turn):\n1. Luna: start of Cirno turn: 3 Block. Spell: 1 Moon Silence into your discard pile\n2. Star: end of Cirno turn: Lock On 2 on you. Spell: 2 Starlight into your discard pile\n3. Sunny: end of Cirno turn: 2 damage to you. Spell: 1 Sunlight into your discard pile",
+      "values": {
+        "zh-Hant": "三月精的惡作劇(每回合輪流)：\n1. 露娜：琪露諾回合開始時，獲得3點格擋。符卡時，將1張寂靜月光放入棄牌堆\n2. 斯塔：琪露諾回合結束時，給予玩家2層鎖定。符卡時，將2張璀璨星光放入棄牌堆\n3. 桑尼：琪露諾回合結束時，對玩家造成2點傷害。符卡時，將1張折射日光放入棄牌堆",
+        "ko": "삼월정의 장난(매 턴 차례대로):\n1. 루나: 치르노의 턴 시작 시 방어 3. 스펠 카드 사용 시: 버린 카드 더미에 고요한 달빛 1장\n2. 스타: 치르노의 턴 종료 시 플레이어에게 록온 2. 스펠 카드 사용 시: 버린 카드 더미에 찬란한 별빛 2장\n3. 서니: 치르노의 턴 종료 시 플레이어에게 피해 2. 스펠 카드 사용 시: 버린 카드 더미에 굴절된 햇빛 1장",
+        "es": "Travesura de las tres hadas (por turnos, cada turno):\n1. Luna: inicio del turno de Cirno: 3 de Bloqueo. Carta mágica: 1 Luz lunar serena a tu pila de descarte\n2. Star: final del turno de Cirno: 2 de Marcado sobre ti. Carta mágica: 2 Luz estelar glamorosa a tu pila de descarte\n3. Sunny: final del turno de Cirno: 2 de daño a ti. Carta mágica: 1 Luz solar refractada a tu pila de descarte",
+        "fr": "Espièglerie des Trois Fées (à tour de rôle, chaque tour) :\n1. Luna : début du tour de Cirno : 3 de Bouclier. Carte de sort : 1 Clair de Lune Calme dans votre pile de défausse\n2. Star : fin du tour de Cirno : Verrouillé 2 sur vous. Carte de sort : 2 Lumière des Étoiles Glamour dans votre pile de défausse\n3. Sunny : fin du tour de Cirno : 2 dégâts sur vous. Carte de sort : 1 Lumière Solaire Réfractée dans votre pile de défausse",
+        "de": "Unfug der drei Feen (abwechselnd, jeden Zug):\n1. Luna: Beginn von Cirnos Zug: 3 Block. Zauberkarte: 1 Stilles Mondlicht in deinen Ablagestapel\n2. Star: Ende von Cirnos Zug: 2 Anvisieren auf dich. Zauberkarte: 2 Glamouröses Sternenlicht in deinen Ablagestapel\n3. Sunny: Ende von Cirnos Zug: 2 Schaden an dir. Zauberkarte: 1 Gebrochenes Sonnenlicht in deinen Ablagestapel",
+        "uk": "Капості Трьох Фей (по черзі, щоходу):\n1. Луна: на початку ходу Чірно — 3 Блоку. Карта Вмінь: 1 «Тихе Місячне Сяйво» у твій стос скиду\n2. Стар: наприкінці ходу Чірно — Ціль 2 на тебе. Карта Вмінь: 2 «Сліпуче Зоряне Сяйво» у твій стос скиду\n3. Санні: наприкінці ходу Чірно — 2 шкоди тобі. Карта Вмінь: 1 «Заломлене Сонячне Сяйво» у твій стос скиду",
+        "ru": "Шалость трёх фей (по очереди, каждый ход):\n1. Луна: в начале хода Чирно — 3 Защиты. Спелл-карта: 1 «Приглушённый лунный свет» в вашу стопку сброса\n2. Стар: в конце хода Чирно — Захват 2 на вас. Спелл-карта: 2 «Манящий звёздный свет» в вашу стопку сброса\n3. Санни: в конце хода Чирно — 2 урона вам. Спелл-карта: 1 «Преломлённый солнечный свет» в вашу стопку сброса",
+        "hu": "A Három Tündér Csínye (sorban, minden fordulóban):\n1. Luna: Cirno fordulójának elején 3 Blokkolás. Varázskártya: 1 Csendes Holdfény a dobó halomba\n2. Star: Cirno fordulójának végén 2 Rögzítés rád. Varázskártya: 2 Ragyogó Csillagfény a dobó halomba\n3. Sunny: Cirno fordulójának végén 2 sebzés rád. Varázskártya: 1 Visszavert Napfény a dobó halomba",
+        "pl": "Psikus Trzech Wróżek (po kolei, co turę):\n1. Luna: na początku tury Cirno — 3 Bloku. Karta Zaklęć: 1 Cicha Noc do twojego stosu odrzuconych\n2. Star: na końcu tury Cirno — Namiar 2 na ciebie. Karta Zaklęć: 2 Olśniewające Gwiazdy do twojego stosu odrzuconych\n3. Sunny: na końcu tury Cirno — 2 obrażenia dla ciebie. Karta Zaklęć: 1 Załamane Światło do twojego stosu odrzuconych",
+        "vi": "Trò Đùa Của Ba Tiên Nữ (lần lượt, mỗi lượt):\n1. Luna Child: đầu lượt của Cirno: 3 Khiên. Bài Phép: thêm 1 Ánh Trăng Im Lặng vào Chồng Bài Bỏ\n2. Star Sapphire: cuối lượt của Cirno: yểm 2 Bị Nhắm Tới lên bạn. Bài Phép: thêm 2 Ánh Sao Chói Lóa vào Chồng Bài Bỏ\n3. Sunny Milk: cuối lượt của Cirno: gây 2 sát thương lên bạn. Bài Phép: thêm 1 Ánh Nắng Khúc Xạ vào Chồng Bài Bỏ"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "不利条件"
+      ],
+      "sourceLocale": "en",
+      "source": "Handicap",
+      "values": {
+        "zh-Hant": "不利條件",
+        "ko": "핸디캡",
+        "es": "Desventaja",
+        "fr": "Handicap",
+        "de": "Handicap",
+        "uk": "Обтяження",
+        "ru": "Отягощение",
+        "hu": "Hátrány",
+        "pl": "Utrudnienie",
+        "vi": "Điều Kiện Bất Lợi"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "不利条件(雑魚戦とエリート戦): "
+      ],
+      "sourceLocale": "en",
+      "source": "Handicap (normal and elite battles): ",
+      "values": {
+        "zh-Hant": "不利條件(普通戰鬥和精英戰鬥)：",
+        "ko": "핸디캡(일반 및 정예 전투): ",
+        "es": "Desventaja (combates normales y de élite): ",
+        "fr": "Handicap (combats normaux et d'élite) : ",
+        "de": "Handicap (normale und Elitekämpfe): ",
+        "uk": "Обтяження (звичайні та елітні бої): ",
+        "ru": "Отягощение (обычные и элитные битвы): ",
+        "hu": "Hátrány (normál és elit csaták): ",
+        "pl": "Utrudnienie (zwykłe i elitarne walki): ",
+        "vi": "Điều Kiện Bất Lợi (trận thường và trận Tinh Anh): "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "不可思議"
+      ],
+      "sourceLocale": "en",
+      "source": "Unknown",
+      "values": {
+        "zh-Hant": "不可思議",
+        "ko": "예측불허",
+        "es": "Impredecible",
+        "fr": "Imprévisible",
+        "de": "Unberechenbar",
+        "uk": "Непередбачуване",
+        "ru": "Непредсказуемость",
+        "hu": "Kifürkészhetetlen",
+        "pl": "Nieprzewidywalna",
+        "vi": "Khó Đoán"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "乾神「御柱」"
+      ],
+      "sourceLocale": "en",
+      "source": "Kanako: Onbashira",
+      "values": {
+        "zh-Hant": "乾神「御柱」",
+        "ko": "카나코: 온바시라",
+        "es": "Kanako: Onbashira",
+        "fr": "Kanako : Onbashira",
+        "de": "Kanako: Onbashira",
+        "uk": "Канако: Онбашіра",
+        "ru": "Канако: Онбасира",
+        "hu": "Kanako: Onbashira",
+        "pl": "Kanako: Onbashira",
+        "vi": "Kanako: Onbashira"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "出遅れるのが、あなたにはお似合いね"
+      ],
+      "sourceLocale": "en",
+      "source": "Falling behind suits you.",
+      "values": {
+        "zh-Hant": "落後於人，才最適合你呢",
+        "ko": "뒤처지는 게 당신한테 딱 어울려.",
+        "es": "Quedarte atrás te sienta bien.",
+        "fr": "Être à la traîne vous va bien.",
+        "de": "Zurückzufallen steht dir gut.",
+        "uk": "Пасти задніх — якраз для тебе.",
+        "ru": "Плестись позади — как раз для тебя.",
+        "hu": "Lemaradni illik hozzád.",
+        "pl": "Zostawanie w tyle bardzo ci pasuje.",
+        "vi": "Tụt lại phía sau mới hợp với bạn."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "十六夜咲夜"
+      ],
+      "sourceLocale": "en",
+      "source": "Sakuya Izayoi",
+      "values": {
+        "zh-Hant": "十六夜咲夜",
+        "ko": "이자요이 사쿠야",
+        "es": "Sakuya Izayoi",
+        "fr": "Izayoi Sakuya",
+        "de": "Sakuya Izayoi",
+        "uk": "Сакуя Ідзайой",
+        "ru": "Сакуя Идзаёй",
+        "hu": "Izayoi Sakuya",
+        "pl": "Sakuya Izayoi",
+        "vi": "Izayoi Sakuya"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "博麗霊夢"
+      ],
+      "sourceLocale": "en",
+      "source": "Reimu Hakurei",
+      "values": {
+        "zh-Hant": "博麗靈夢",
+        "ko": "하쿠레이 레이무",
+        "es": "Reimu Hakurei",
+        "fr": "Hakurei Reimu",
+        "de": "Reimu Hakurei",
+        "uk": "Рейму Хакурей",
+        "ru": "Рэйму Хакурэй",
+        "hu": "Hakurei Reimu",
+        "pl": "Reimu Hakurei",
+        "vi": "Hakurei Reimu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "古明地こいし"
+      ],
+      "sourceLocale": "en",
+      "source": "Koishi Komeiji",
+      "values": {
+        "zh-Hant": "古明地戀",
+        "ko": "코메이지 코이시",
+        "es": "Koishi Komeiji",
+        "fr": "Komeiji Koishi",
+        "de": "Koishi Komeiji",
+        "uk": "Койші Комейджі",
+        "ru": "Койси Комейдзи",
+        "hu": "Komeiji Koishi",
+        "pl": "Koishi Komeiji",
+        "vi": "Komeiji Koishi"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "呪いのデコイ人形"
+      ],
+      "sourceLocale": "en",
+      "source": "Cursed Decoy Doll",
+      "values": {
+        "zh-Hant": "詛咒的誘餌人偶",
+        "ko": "저주받은 미끼 인형",
+        "es": "Muñeca señuelo maldita",
+        "fr": "Poupée Leurre Maudite",
+        "de": "Verfluchte Lockpuppe",
+        "uk": "Проклята Лялька-Приманка",
+        "ru": "Проклятая кукла-приманка",
+        "hu": "Átkozott Csalibáb",
+        "pl": "Przeklęta Lalka-Wabik",
+        "vi": "Búp Bê Mồi Nhử Bị Nguyền"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "坤神「恵み」"
+      ],
+      "sourceLocale": "en",
+      "source": "Suwako: Blessing",
+      "values": {
+        "zh-Hant": "坤神「恩惠」",
+        "ko": "스와코: 축복",
+        "es": "Suwako: Bendición",
+        "fr": "Suwako : Bénédiction",
+        "de": "Suwako: Segen",
+        "uk": "Сувако: Благословення",
+        "ru": "Сувако: Благословение",
+        "hu": "Suwako: Áldás",
+        "pl": "Suwako: Błogosławieństwo",
+        "vi": "Suwako: Ban Phước"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "坤神「祟り」"
+      ],
+      "sourceLocale": "en",
+      "source": "Suwako: Hex",
+      "values": {
+        "zh-Hant": "坤神「祟」",
+        "ko": "스와코: 방해",
+        "es": "Suwako: Maldecir",
+        "fr": "Suwako : Maléfice",
+        "de": "Suwako: Hex",
+        "uk": "Сувако: Наврочення",
+        "ru": "Сувако: Сглаз",
+        "hu": "Suwako: Ómen",
+        "pl": "Suwako: Zapeszenie",
+        "vi": "Suwako: Quấy Nhiễu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "基本なんて、何の役にも立たない"
+      ],
+      "sourceLocale": "en",
+      "source": "The basics are of no use at all.",
+      "values": {
+        "zh-Hant": "基礎什麼的，根本毫無用處",
+        "ko": "기본 따위, 아무 쓸모도 없어.",
+        "es": "Lo básico no sirve para nada.",
+        "fr": "Les bases ne servent absolument à rien.",
+        "de": "Die Grundlagen nützen überhaupt nichts.",
+        "uk": "Від основ немає жодної користі.",
+        "ru": "От основ нет никакого толку.",
+        "hu": "Az alapok semmit sem érnek.",
+        "pl": "Podstawy są zupełnie bezużyteczne.",
+        "vi": "Những thứ cơ bản chẳng có ích gì cả."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "奇抜な手なんて、思いつかないでしょう"
+      ],
+      "sourceLocale": "en",
+      "source": "You could never think of a clever trick.",
+      "values": {
+        "zh-Hant": "出奇制勝的手段，你是想不出來的吧",
+        "ko": "기발한 수 같은 건 떠올리지 못할 거야.",
+        "es": "Jamás se te ocurriría un truco ingenioso.",
+        "fr": "Vous ne trouveriez jamais d'astuce ingénieuse.",
+        "de": "Dir würde niemals ein cleverer Trick einfallen.",
+        "uk": "Тобі ніколи не спаде на думку хитрий хід.",
+        "ru": "Тебе ни за что не придумать хитрого хода.",
+        "hu": "Sosem jutna eszedbe egy ügyes trükk.",
+        "pl": "Nigdy nie wymyślisz żadnej sprytnej sztuczki.",
+        "vi": "Bạn sẽ chẳng bao giờ nghĩ ra được mánh khéo nào."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "弾幕なんて、張れるはずがないわ"
+      ],
+      "sourceLocale": "en",
+      "source": "You could never fill the sky with bullets.",
+      "values": {
+        "zh-Hant": "彈幕什麼的，你不可能張得開",
+        "ko": "탄막 같은 건 펼칠 수 있을 리가 없어.",
+        "es": "Jamás podrías llenar el cielo de balas.",
+        "fr": "Vous ne pourriez jamais remplir le ciel de projectiles.",
+        "de": "Du könntest den Himmel niemals mit Geschossen füllen.",
+        "uk": "Тобі ніколи не заповнити небо кулями.",
+        "ru": "Тебе никогда не заполнить небо пулями.",
+        "hu": "Sosem tudnád lövedékekkel megtölteni az eget.",
+        "pl": "Nigdy nie wypełnisz nieba pociskami.",
+        "vi": "Bạn sẽ chẳng bao giờ giăng nổi màn đạn."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、プレイヤーに溺水3(自分のターン終了時に3ダメージ)"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, you get 3 {se:Drowning} (3 damage at the end of your turn)",
+      "values": {
+        "zh-Hant": "戰鬥開始時，玩家獲得3層{se:Drowning}(自己回合結束時受到3點傷害)",
+        "ko": "전투 시작 시 {se:Drowning}를 3 받습니다(내 턴 종료 시 피해 3)",
+        "es": "Al comienzo del combate, recibes 3 de {se:Drowning} (3 de daño al final de tu turno)",
+        "fr": "Au début du combat, vous recevez 3 {se:Drowning} (3 dégâts à la fin de votre tour)",
+        "de": "Zu Beginn des Kampfes erhältst du 3 {se:Drowning} (3 Schaden am Ende deines Zuges)",
+        "uk": "На початку битви отримуєш {se:Drowning} 3 (3 шкоди наприкінці твого ходу)",
+        "ru": "В начале битвы вы получаете {se:Drowning} 3 (3 урона в конце вашего хода)",
+        "hu": "A csata elején 3 {se:Drowning}t kapsz (a fordulód végén 3 sebzés)",
+        "pl": "Na początku walki otrzymujesz {se:Drowning} 3 (3 obrażenia na końcu twojej tury)",
+        "vi": "Khi bắt đầu trận đấu, bạn nhận 3 {se:Drowning} (chịu 3 sát thương khi kết thúc lượt của bạn)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、プレイヤーの霊力-2、敵全体に加護1"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, you lose 2 {se:Spirit} and all enemies gain 1 {se:Amulet}",
+      "values": {
+        "zh-Hant": "戰鬥開始時，玩家{se:Spirit}-2，所有敵人獲得1層{se:Amulet}",
+        "ko": "전투 시작 시 {se:Spirit}을 2 잃고, 모든 적이 {se:Amulet}을 1 얻습니다",
+        "es": "Al comienzo del combate, pierdes 2 de {se:Spirit} y todos los enemigos ganan 1 de {se:Amulet}",
+        "fr": "Au début du combat, vous perdez 2 {se:Spirit} et tous les ennemis gagnent 1 {se:Amulet}",
+        "de": "Zu Beginn des Kampfes verlierst du 2 {se:Spirit} und alle Feinde erhalten 1 {se:Amulet}",
+        "uk": "На початку битви втрачаєш {se:Spirit} 2, а всі вороги отримують {se:Amulet} 1",
+        "ru": "В начале битвы вы теряете {se:Spirit} 2, а все враги получают {se:Amulet} 1",
+        "hu": "A csata elején a {se:Spirit} szinted 2-vel csökken, és minden ellenfél 1 {se:Amulet}et kap",
+        "pl": "Na początku walki tracisz {se:Spirit} 2, a wszyscy wrogowie zyskują {se:Amulet} 1",
+        "vi": "Khi bắt đầu trận đấu, bạn mất 2 {se:Spirit} và mọi kẻ địch nhận 1 {se:Amulet}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、山札に純粋なる輝き1枚追加し、プレイヤーのターン開始時に純化1"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, add 1 {card:Chunguang} to your draw pile; at the start of your turn, 1 mana is purified",
+      "values": {
+        "zh-Hant": "戰鬥開始時，將1張{card:Chunguang}加入抽牌堆；玩家回合開始時純化1",
+        "ko": "전투 시작 시 뽑을 카드 더미에 {card:Chunguang}를 1장 추가하고, 내 턴 시작 시 순화 1",
+        "es": "Al comienzo del combate, agrega 1 {card:Chunguang} a tu pila de robo; al comienzo de tu turno, se purifica 1 maná",
+        "fr": "Au début du combat, ajoutez 1 {card:Chunguang} à votre pioche ; au début de votre tour, 1 mana est purifié",
+        "de": "Füge zu Beginn des Kampfes 1 {card:Chunguang} deinem Ziehstapel hinzu; zu Beginn deines Zuges wird 1 Mana geläutert",
+        "uk": "На початку битви додає 1 {card:Chunguang} до твого стосу добору; на початку твого ходу очищується 1 мана",
+        "ru": "В начале битвы в вашу стопку добора добавляется 1 {card:Chunguang}; в начале вашего хода очищается 1 мана",
+        "hu": "A csata elején 1 {card:Chunguang} kerül a húzó halomba; a fordulód elején Tisztogat 1 manát",
+        "pl": "Na początku walki dodaj 1 {card:Chunguang} do stosu doboru; na początku twojej tury oczyść 1 manę",
+        "vi": "Khi bắt đầu trận đấu, thêm 1 {card:Chunguang} vào Chồng Bài Bốc; vào đầu lượt của bạn, Thanh Tẩy 1 mana"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、敵全体にバリア8"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, all enemies gain 8 Barrier",
+      "values": {
+        "zh-Hant": "戰鬥開始時，所有敵人獲得8點護盾",
+        "ko": "전투 시작 시 모든 적이 보호막을 8 얻습니다",
+        "es": "Al comienzo del combate, todos los enemigos ganan 8 de Barrera",
+        "fr": "Au début du combat, tous les ennemis gagnent 8 de Barrière",
+        "de": "Zu Beginn des Kampfes erhalten alle Feinde 8 Barriere",
+        "uk": "На початку битви всі вороги отримують 8 Бар'єру",
+        "ru": "В начале битвы все враги получают 8 Барьера",
+        "hu": "A csata elején minden ellenfél 8 Gátat kap",
+        "pl": "Na początku walki wszyscy wrogowie zyskują 8 Bariery",
+        "vi": "Khi bắt đầu trận đấu, mọi kẻ địch nhận 8 Hộ Giáp"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、敵全体に仙桃2(エリート戦は3)"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, all enemies gain 2 {se:FlatPeach} (3 in elite battles)",
+      "values": {
+        "zh-Hant": "戰鬥開始時，所有敵人獲得2層{se:FlatPeach}(精英戰鬥為3層)",
+        "ko": "전투 시작 시 모든 적이 {se:FlatPeach}를 2 얻습니다(정예 전투에서는 3)",
+        "es": "Al comienzo del combate, todos los enemigos ganan 2 de {se:FlatPeach} (3 en combates de élite)",
+        "fr": "Au début du combat, tous les ennemis gagnent 2 {se:FlatPeach} (3 dans les combats d'élite)",
+        "de": "Zu Beginn des Kampfes erhalten alle Feinde 2 {se:FlatPeach} (3 in Elitekämpfen)",
+        "uk": "На початку битви всі вороги отримують {se:FlatPeach} 2 (3 в елітних боях)",
+        "ru": "В начале битвы все враги получают {se:FlatPeach} 2 (3 в элитных битвах)",
+        "hu": "A csata elején minden ellenfél 2 {se:FlatPeach}ot kap (elit csatákban 3-at)",
+        "pl": "Na początku walki wszyscy wrogowie zyskują {se:FlatPeach} 2 (3 w walkach elitarnych)",
+        "vi": "Khi bắt đầu trận đấu, mọi kẻ địch nhận 2 {se:FlatPeach} (3 ở trận Tinh Anh)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、敵全体に吸血鬼と火力2(月のウサギ2体の戦闘では吸血鬼なし)"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, all enemies gain {se:Vampire} and 2 {se:Firepower} (no {se:Vampire} against the two moon rabbits)",
+      "values": {
+        "zh-Hant": "戰鬥開始時，所有敵人獲得{se:Vampire}和2層{se:Firepower}(兩隻月兔的戰鬥中不獲得{se:Vampire})",
+        "ko": "전투 시작 시 모든 적이 {se:Vampire}와 {se:Firepower} 2를 얻습니다(달토끼 두 마리와의 전투에서는 {se:Vampire} 없음)",
+        "es": "Al comienzo del combate, todos los enemigos ganan {se:Vampire} y 2 de {se:Firepower} (sin {se:Vampire} contra las dos conejas lunares)",
+        "fr": "Au début du combat, tous les ennemis gagnent {se:Vampire} et 2 {se:Firepower} (pas de {se:Vampire} contre les deux Lapins Lunaires)",
+        "de": "Zu Beginn des Kampfes erhalten alle Feinde {se:Vampire} und 2 {se:Firepower} (kein {se:Vampire} gegen die zwei Mondhasen)",
+        "uk": "На початку битви всі вороги отримують {se:Vampire} і {se:Firepower} 2 (без {se:Vampire} у бою з двома Місячними Кроликами)",
+        "ru": "В начале битвы все враги получают {se:Vampire} и {se:Firepower} 2 (без {se:Vampire} в битве с двумя лунными кроликами)",
+        "hu": "A csata elején minden ellenfél {se:Vampire} hatást és 2 {se:Firepower}t kap (a két holdnyúl ellen nincs {se:Vampire})",
+        "pl": "Na początku walki wszyscy wrogowie zyskują {se:Vampire} i {se:Firepower} 2 (bez {se:Vampire} w walce z dwoma Królikami Księżycowymi)",
+        "vi": "Khi bắt đầu trận đấu, mọi kẻ địch nhận {se:Vampire} và 2 {se:Firepower} (không có {se:Vampire} khi đấu với hai thỏ mặt trăng)"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、敵全体に火力2"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, all enemies gain 2 {se:Firepower}",
+      "values": {
+        "zh-Hant": "戰鬥開始時，所有敵人獲得2層{se:Firepower}",
+        "ko": "전투 시작 시 모든 적이 {se:Firepower}을 2 얻습니다",
+        "es": "Al comienzo del combate, todos los enemigos ganan 2 de {se:Firepower}",
+        "fr": "Au début du combat, tous les ennemis gagnent 2 {se:Firepower}",
+        "de": "Zu Beginn des Kampfes erhalten alle Feinde 2 {se:Firepower}",
+        "uk": "На початку битви всі вороги отримують {se:Firepower} 2",
+        "ru": "В начале битвы все враги получают {se:Firepower} 2",
+        "hu": "A csata elején minden ellenfél 2 {se:Firepower}t kap",
+        "pl": "Na początku walki wszyscy wrogowie zyskują {se:Firepower} 2",
+        "vi": "Khi bắt đầu trận đấu, mọi kẻ địch nhận 2 {se:Firepower}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時、敵味方全員に生者必滅2、敵全体に春度3\n春度: その敵を倒すと、生者必滅状態でもプレイヤーのHPを春度の分回復する"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle, everyone (you and the enemies) gets 2 {se:YuyukoDeath}, and every enemy gets Spring Essence 3\nSpring Essence: defeating that enemy heals you by its amount, even with {se:YuyukoDeath}",
+      "values": {
+        "zh-Hant": "戰鬥開始時，敵我雙方全員獲得2層{se:YuyukoDeath}，所有敵人獲得3層春度\n春度：擊敗該敵人時，即使處於{se:YuyukoDeath}狀態，玩家也會恢復等同於春度層數的生命值",
+        "ko": "전투 시작 시 모두(플레이어와 적)가 {se:YuyukoDeath}을 2 얻고, 모든 적이 춘도를 3 얻습니다\n춘도: 그 적을 쓰러뜨리면 {se:YuyukoDeath} 상태여도 그 수치만큼 체력을 회복합니다",
+        "es": "Al comienzo del combate, todos (tú y los enemigos) reciben 2 de {se:YuyukoDeath}, y cada enemigo recibe 3 de Esencia primaveral\nEsencia primaveral: derrotar a ese enemigo te cura tanto como su valor, incluso con {se:YuyukoDeath}",
+        "fr": "Au début du combat, tout le monde (vous et les ennemis) reçoit 2 {se:YuyukoDeath}, et chaque ennemi reçoit 3 Essence Printanière\nEssence Printanière : vaincre cet ennemi vous soigne de sa valeur, même avec {se:YuyukoDeath}",
+        "de": "Zu Beginn des Kampfes erhalten alle (du und die Feinde) 2 {se:YuyukoDeath} und jeder Feind erhält 3 Frühlingsessenz\nFrühlingsessenz: Das Besiegen dieses Feindes heilt dich um ihren Wert, auch mit {se:YuyukoDeath}",
+        "uk": "На початку битви всі (ти й вороги) отримують {se:YuyukoDeath} 2, а кожен ворог — Весняну Сутність 3\nВесняна Сутність: перемога над цим ворогом відновлює тобі стільки ж здоров'я, навіть під дією {se:YuyukoDeath}",
+        "ru": "В начале битвы все (вы и враги) получают {se:YuyukoDeath} 2, а каждый враг — Весеннюю сущность 3\nВесенняя сущность: победа над этим врагом восстанавливает вам столько же здоровья, даже под действием {se:YuyukoDeath}",
+        "hu": "A csata elején mindenkire (rád és az ellenfelekre) 2 {se:YuyukoDeath} kerül, minden ellenfélre pedig 3 Tavaszi Esszencia\nTavaszi Esszencia: ha legyőzöd az adott ellenfelet, annyi életerőt kapsz, amennyi az értéke, még {se:YuyukoDeath} alatt is",
+        "pl": "Na początku walki wszyscy (ty i wrogowie) otrzymują {se:YuyukoDeath} 2, a każdy wróg — Wiosenną Esencję 3\nWiosenna Esencja: pokonanie tego wroga leczy cię o jej wartość, nawet pod wpływem {se:YuyukoDeath}",
+        "vi": "Khi bắt đầu trận đấu, tất cả (bạn và kẻ địch) nhận 2 {se:YuyukoDeath}, và mọi kẻ địch nhận 3 Xuân Độ\nXuân Độ: hạ gục kẻ địch đó sẽ hồi cho bạn lượng HP bằng giá trị của nó, kể cả khi có {se:YuyukoDeath}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "戦闘開始時とシャッフル時、山札へ無意識な物忘れ1枚追加"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start of battle and on each reshuffle, add 1 {card:KoishiDiscard} to your draw pile",
+      "values": {
+        "zh-Hant": "戰鬥開始時和洗牌時，將1張{card:KoishiDiscard}加入抽牌堆",
+        "ko": "전투 시작 시와 뽑을 카드 더미를 섞을 때마다 뽑을 카드 더미에 {card:KoishiDiscard}을 1장 추가합니다",
+        "es": "Al comienzo del combate y en cada barajada, agrega 1 {card:KoishiDiscard} a tu pila de robo",
+        "fr": "Au début du combat et chaque fois que la pioche est mélangée, ajoutez 1 {card:KoishiDiscard} à votre pioche",
+        "de": "Füge zu Beginn des Kampfes und bei jedem Neumischen 1 {card:KoishiDiscard} deinem Ziehstapel hinzu",
+        "uk": "На початку битви та при кожному перемішуванні додає 1 {card:KoishiDiscard} до твого стосу добору",
+        "ru": "В начале битвы и при каждом перемешивании в вашу стопку добора добавляется 1 {card:KoishiDiscard}",
+        "hu": "A csata elején és minden keveréskor 1 {card:KoishiDiscard} kerül a húzó halomba",
+        "pl": "Na początku walki i przy każdym przetasowaniu dodaj 1 {card:KoishiDiscard} do stosu doboru",
+        "vi": "Khi bắt đầu trận đấu và mỗi khi tráo bài, thêm 1 {card:KoishiDiscard} vào Chồng Bài Bốc"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "東風谷早苗"
+      ],
+      "sourceLocale": "en",
+      "source": "Sanae Kochiya",
+      "values": {
+        "zh-Hant": "東風谷早苗",
+        "ko": "코치야 사나에",
+        "es": "Sanae Kochiya",
+        "fr": "Kochiya Sanae",
+        "de": "Sanae Kochiya",
+        "uk": "Санае Кочія",
+        "ru": "Санаэ Котия",
+        "hu": "Kochiya Sanae",
+        "pl": "Sanae Kochiya",
+        "vi": "Kochiya Sanae"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "毎ターン、敵全体にグレイズ1(戦闘開始時と敵のターン終了時)\nシャッフル時、文々。新聞を山札に1枚追加"
+      ],
+      "sourceLocale": "en",
+      "source": "Every turn, all enemies gain 1 {se:Graze} (at the start of battle and at the end of the enemy turn)\nOn each reshuffle, add 1 {card:AyaNews} to your draw pile",
+      "values": {
+        "zh-Hant": "每回合，所有敵人獲得1層{se:Graze}(戰鬥開始時和敵人回合結束時)\n洗牌時，將1張{card:AyaNews}加入抽牌堆",
+        "ko": "매 턴 모든 적이 {se:Graze}를 1 얻습니다(전투 시작 시와 적 턴 종료 시)\n뽑을 카드 더미를 섞을 때마다 뽑을 카드 더미에 {card:AyaNews}을 1장 추가합니다",
+        "es": "Cada turno, todos los enemigos ganan 1 de {se:Graze} (al comienzo del combate y al final del turno enemigo)\nEn cada barajada, agrega 1 {card:AyaNews} a tu pila de robo",
+        "fr": "Chaque tour, tous les ennemis gagnent 1 {se:Graze} (au début du combat et à la fin du tour ennemi)\nChaque fois que la pioche est mélangée, ajoutez 1 {card:AyaNews} à votre pioche",
+        "de": "Jeden Zug erhalten alle Feinde 1 {se:Graze} (zu Beginn des Kampfes und am Ende des gegnerischen Zuges)\nFüge bei jedem Neumischen 1 {card:AyaNews} deinem Ziehstapel hinzu",
+        "uk": "Щоходу всі вороги отримують {se:Graze} 1 (на початку битви та наприкінці ходу ворогів)\nПри кожному перемішуванні додає 1 {card:AyaNews} до твого стосу добору",
+        "ru": "Каждый ход все враги получают {se:Graze} 1 (в начале битвы и в конце хода врагов)\nПри каждом перемешивании в вашу стопку добора добавляется 1 {card:AyaNews}",
+        "hu": "Minden fordulóban minden ellenfél 1 {se:Graze}t kap (a csata elején és az ellenfél fordulójának végén)\nMinden keveréskor 1 {card:AyaNews} kerül a húzó halomba",
+        "pl": "Co turę wszyscy wrogowie zyskują {se:Graze} 1 (na początku walki i na końcu tury wrogów)\nPrzy każdym przetasowaniu dodaj 1 {card:AyaNews} do stosu doboru",
+        "vi": "Mỗi lượt, mọi kẻ địch nhận 1 {se:Graze} (khi bắt đầu trận đấu và khi kết thúc lượt của kẻ địch)\nMỗi khi tráo bài, thêm 1 {card:AyaNews} vào Chồng Bài Bốc"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "比那名居天子"
+      ],
+      "sourceLocale": "en",
+      "source": "Tenshi Hinanawi",
+      "values": {
+        "zh-Hant": "比那名居天子",
+        "ko": "히나나위 텐시",
+        "es": "Tenshi Hinanawi",
+        "fr": "Hinanawi Tenshi",
+        "de": "Tenshi Hinanawi",
+        "uk": "Тенші Хінанаві",
+        "ru": "Тэнси Хинанави",
+        "hu": "Hinanawi Tenshi",
+        "pl": "Tenshi Hinanawi",
+        "vi": "Hinanawi Tenshi"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "無駄なものは、何一つ捨てられないでしょうね"
+      ],
+      "sourceLocale": "en",
+      "source": "You will never let go of anything useless.",
+      "values": {
+        "zh-Hant": "沒用的東西，你一樣也捨不得丟掉吧",
+        "ko": "쓸모없는 건 하나도 버리지 못할 거야.",
+        "es": "Jamás te desharás de nada inútil.",
+        "fr": "Vous ne vous débarrasserez jamais de rien d'inutile.",
+        "de": "Du wirst niemals etwas Nutzloses loswerden.",
+        "uk": "Ти ніколи не позбудешся нічого непотрібного.",
+        "ru": "Ты никогда не избавишься ни от чего ненужного.",
+        "hu": "Semmi haszontalantól nem fogsz megszabadulni.",
+        "pl": "Nigdy nie pozbędziesz się niczego zbędnego.",
+        "vi": "Bạn sẽ chẳng bao giờ buông bỏ được thứ vô dụng nào."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "神様は、あなたを見放したわ"
+      ],
+      "sourceLocale": "en",
+      "source": "The gods have abandoned you.",
+      "values": {
+        "zh-Hant": "神明已經拋棄你了",
+        "ko": "신은 당신을 버렸어.",
+        "es": "Los dioses te han abandonado.",
+        "fr": "Les dieux vous ont tourné le dos.",
+        "de": "Die Götter haben dich verlassen.",
+        "uk": "Боги відвернулися від тебе.",
+        "ru": "Боги отвернулись от тебя.",
+        "hu": "Az istenek elhagytak téged.",
+        "pl": "Bogowie cię opuścili.",
+        "vi": "Thần linh đã bỏ rơi bạn rồi."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "純狐"
+      ],
+      "sourceLocale": "en",
+      "source": "Junko",
+      "values": {
+        "zh-Hant": "純狐",
+        "ko": "순호",
+        "es": "Junko",
+        "fr": "Junko",
+        "de": "Junko",
+        "uk": "Джюнко",
+        "ru": "Дзюнко",
+        "hu": "Junko",
+        "pl": "Junko",
+        "vi": "Junko"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "西行寺幽々子"
+      ],
+      "sourceLocale": "en",
+      "source": "Yuyuko Saigyouji",
+      "values": {
+        "zh-Hant": "西行寺幽幽子",
+        "ko": "사이교우지 유유코",
+        "es": "Yuyuko Saigyouji",
+        "fr": "Saigyouji Yuyuko",
+        "de": "Yuyuko Saigyouji",
+        "uk": "Ююко Сайґьоджі",
+        "ru": "Ююко Сайгёдзи",
+        "hu": "Saigyouji Yuyuko",
+        "pl": "Yuyuko Saigyouji",
+        "vi": "Saigyouji Yuyuko"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "追加行動"
+      ],
+      "sourceLocale": "en",
+      "source": "Extra action",
+      "values": {
+        "zh-Hant": "追加行動",
+        "ko": "추가 행동",
+        "es": "Acción extra",
+        "fr": "Action supplémentaire",
+        "de": "Zusatzaktion",
+        "uk": "Додаткова дія",
+        "ru": "Дополнительное действие",
+        "hu": "Plusz Cselekvés",
+        "pl": "Dodatkowa akcja",
+        "vi": "Hành Động Thêm"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "道具なんて、何も見つからないわ"
+      ],
+      "sourceLocale": "en",
+      "source": "You will find no tools at all.",
+      "values": {
+        "zh-Hant": "道具什麼的，你一件也找不到",
+        "ko": "도구 따윈 하나도 찾지 못할 거야.",
+        "es": "No encontrarás ninguna herramienta.",
+        "fr": "Vous ne trouverez aucun outil.",
+        "de": "Du wirst keinerlei Werkzeuge finden.",
+        "uk": "Ти не знайдеш жодних інструментів.",
+        "ru": "Ты не найдёшь никаких предметов.",
+        "hu": "Egyetlen eszközt sem fogsz találni.",
+        "pl": "Nie znajdziesz żadnych narzędzi.",
+        "vi": "Bạn sẽ chẳng tìm thấy đạo cụ nào cả."
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "霧雨魔理沙"
+      ],
+      "sourceLocale": "en",
+      "source": "Marisa Kirisame",
+      "values": {
+        "zh-Hant": "霧雨魔理沙",
+        "ko": "키리사메 마리사",
+        "es": "Marisa Kirisame",
+        "fr": "Kirisame Marisa",
+        "de": "Marisa Kirisame",
+        "uk": "Маріса Кірісаме",
+        "ru": "Мариса Кирисамэ",
+        "hu": "Kirisame Marisa",
+        "pl": "Marisa Kirisame",
+        "vi": "Kirisame Marisa"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "飯綱丸龍"
+      ],
+      "sourceLocale": "en",
+      "source": "Megumu Iizunamaru",
+      "values": {
+        "zh-Hant": "飯綱丸龍",
+        "ko": "이즈나마루 메구무",
+        "es": "Megumu Iizunamaru",
+        "fr": "Iizunamaru Megumu",
+        "de": "Megumu Iizunamaru",
+        "uk": "Меґуму Іідзунамару",
+        "ru": "Мэгуму Иидзунамару",
+        "hu": "Iizunamaru Megumu",
+        "pl": "Megumu Iizunamaru",
+        "vi": "Iizunamaru Megumu"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr",
+      "path": [
+        "鬼人正邪"
+      ],
+      "sourceLocale": "en",
+      "source": "Seija Kijin",
+      "values": {
+        "zh-Hant": "鬼人正邪",
+        "ko": "키진 세이자",
+        "es": "Seija Kijin",
+        "fr": "Kijin Seija",
+        "de": "Seija Kijin",
+        "uk": "Сейджя Кіджін",
+        "ru": "Сэйдзя Кидзин",
+        "hu": "Kijin Seija",
+        "pl": "Seija Kijin",
+        "vi": "Kijin Seija"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr3",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr3",
+      "path": [
+        "\nボス強化({0}): "
+      ],
+      "sourceLocale": "en",
+      "source": "\nBoss enhancement ({0}): ",
+      "values": {
+        "zh-Hant": "\nBoss強化({0}): ",
+        "ko": "\n보스 강화({0}): ",
+        "es": "\nMejora del jefe ({0}): ",
+        "fr": "\nAmélioration du boss ({0}) : ",
+        "de": "\nBoss-Verstärkung ({0}): ",
+        "uk": "\nПосилення боса ({0}): ",
+        "ru": "\nУсиление босса ({0}): ",
+        "hu": "\nFőellenség-erősítés ({0}): ",
+        "pl": "\nWzmocnienie bossa ({0}): ",
+        "vi": "\nCường hóa Trùm ({0}): "
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraTr3",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Tr3",
+      "path": [
+        "{0}のボス強化"
+      ],
+      "sourceLocale": "en",
+      "source": "{0}'s enhancement",
+      "values": {
+        "zh-Hant": "{0}的Boss強化",
+        "ko": "{0}의 강화",
+        "es": "Mejora de {0}",
+        "fr": "Amélioration de {0}",
+        "de": "Verstärkung von {0}",
+        "uk": "Посилення: {0}",
+        "ru": "Усиление: {0}",
+        "hu": "{0} erősítése",
+        "pl": "Wzmocnienie: {0}",
+        "vi": "Cường hóa của {0}"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "20枚のコモンまたはアンコモンカードから一枚選びデッキに加える。「ショット」と「結界」を1枚ずつ得る"
+      ],
+      "sourceLocale": "en",
+      "source": "Choose 1 of 20 common or uncommon cards to add to your deck; gain 1 Shoot and 1 Boundary",
+      "values": {
+        "zh-Hant": "從20張普通或罕見牌中選擇1張加入牌庫。獲得「射擊」和「結界」各1張"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "300ゴールドを払い、デッキからカードを1枚削除する"
+      ],
+      "sourceLocale": "en",
+      "source": "Pay 300 gold; remove 1 card from your deck",
+      "values": {
+        "zh-Hant": "支付300金錢，從牌庫中移除1張牌"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "50ゴールドを得る。厄災「不幸」を1枚得る"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 50 gold; gain the misfortune Misfortune",
+      "values": {
+        "zh-Hant": "獲得50金錢。獲得厄運「不幸」1張"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "HPに20ダメージ"
+      ],
+      "sourceLocale": "en",
+      "source": "Take 20 damage",
+      "values": {
+        "zh-Hant": "受到20點傷害"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "P+50。厄災「迷幻」を1枚得る"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 50 Power; gain the misfortune Psychedelic",
+      "values": {
+        "zh-Hant": "P+50。獲得厄運「迷幻」1張"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "ダイヤモンドダスト"
+      ],
+      "sourceLocale": "en",
+      "source": "Diamond Dust",
+      "values": {
+        "zh-Hant": "鑽石星塵"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "ランダムなコモン展示品を1つ得る。この章の間、各戦闘の1ターン目に弱体2を受ける"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 random common exhibit; this chapter, take Vulnerable 2 on the first turn of each battle",
+      "values": {
+        "zh-Hant": "獲得1件隨機普通展品。本幕中，每場戰鬥第1回合受到2層易傷"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "ランダムなレアカードを1枚得る。厄災「立ち退き命令」を1枚得る"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain 1 random rare card; gain the misfortune Eviction Notice",
+      "values": {
+        "zh-Hant": "獲得1張隨機稀有牌。獲得厄運「逐客令」1張"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "体力"
+      ],
+      "sourceLocale": "en",
+      "source": "Stamina",
+      "values": {
+        "zh-Hant": "體力"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "何もしない"
+      ],
+      "sourceLocale": "en",
+      "source": "Do nothing",
+      "values": {
+        "zh-Hant": "什麼都不做"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "先手必勝"
+      ],
+      "sourceLocale": "en",
+      "source": "First Strike",
+      "values": {
+        "zh-Hant": "先發制人"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "凪"
+      ],
+      "sourceLocale": "en",
+      "source": "Calm",
+      "values": {
+        "zh-Hant": "凪"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "厄災「怨恨」を1枚得る。この章の間、各戦闘の1ターン目に加護+1、霊力-1"
+      ],
+      "sourceLocale": "en",
+      "source": "Gain the misfortune Regret; this chapter, Amulet +1 and Spirit -1 on the first turn of each battle",
+      "values": {
+        "zh-Hant": "獲得厄運「遺憾」1張。本幕中，每場戰鬥第1回合護身符+1、靈力-1"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "基本に忠実"
+      ],
+      "sourceLocale": "en",
+      "source": "Back to Basics",
+      "values": {
+        "zh-Hant": "忠於基礎"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "天気雨"
+      ],
+      "sourceLocale": "en",
+      "source": "Sunshower",
+      "values": {
+        "zh-Hant": "太陽雨"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "奇策"
+      ],
+      "sourceLocale": "en",
+      "source": "Trickery",
+      "values": {
+        "zh-Hant": "奇策"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "弾幕展開"
+      ],
+      "sourceLocale": "en",
+      "source": "Barrage",
+      "values": {
+        "zh-Hant": "展開彈幕"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "快晴"
+      ],
+      "sourceLocale": "en",
+      "source": "Clear Skies",
+      "values": {
+        "zh-Hant": "快晴"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "晴嵐"
+      ],
+      "sourceLocale": "en",
+      "source": "Mountain Haze",
+      "values": {
+        "zh-Hant": "晴嵐"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "曇天"
+      ],
+      "sourceLocale": "en",
+      "source": "Overcast",
+      "values": {
+        "zh-Hant": "曇天"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "最大HP+10、この章の間、各戦闘の1ターン目のマナ-2"
+      ],
+      "sourceLocale": "en",
+      "source": "Max HP +10; this chapter, 2 less mana on the first turn of each battle",
+      "values": {
+        "zh-Hant": "最大生命值+10。本幕中，每場戰鬥第1回合的法力-2"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "最大HP-10、この章の間、各戦闘の1ターン目に虹マナ+1"
+      ],
+      "sourceLocale": "en",
+      "source": "Max HP -10; this chapter, 1 Philosophy mana on the first turn of each battle",
+      "values": {
+        "zh-Hant": "最大生命值-10。本幕中，每場戰鬥第1回合獲得1點彩色法力"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "極光"
+      ],
+      "sourceLocale": "en",
+      "source": "Aurora",
+      "values": {
+        "zh-Hant": "極光"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "清貧"
+      ],
+      "sourceLocale": "en",
+      "source": "Honest Poverty",
+      "values": {
+        "zh-Hant": "清貧"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "濃霧"
+      ],
+      "sourceLocale": "en",
+      "source": "Dense Fog",
+      "values": {
+        "zh-Hant": "濃霧"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "烈日"
+      ],
+      "sourceLocale": "en",
+      "source": "Scorching Sun",
+      "values": {
+        "zh-Hant": "烈日"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "神頼み"
+      ],
+      "sourceLocale": "en",
+      "source": "Prayer",
+      "values": {
+        "zh-Hant": "求神"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "財力"
+      ],
+      "sourceLocale": "en",
+      "source": "Wealth",
+      "values": {
+        "zh-Hant": "財力"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "道具に頼る"
+      ],
+      "sourceLocale": "en",
+      "source": "Rely on Tools",
+      "values": {
+        "zh-Hant": "依賴道具"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "雪"
+      ],
+      "sourceLocale": "en",
+      "source": "Snow",
+      "values": {
+        "zh-Hant": "雪"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "霧雨"
+      ],
+      "sourceLocale": "en",
+      "source": "Drizzle",
+      "values": {
+        "zh-Hant": "霧雨"
+      }
+    },
+    {
+      "kind": "table",
+      "assembly": "DreadModeLoader",
+      "category": "PandoraZh",
+      "type": "DreadModeLoader.LoaderPlugin",
+      "method": "Zh",
+      "path": [
+        "風雨"
+      ],
+      "sourceLocale": "en",
+      "source": "Wind and Rain",
+      "values": {
+        "zh-Hant": "風雨"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "JadeBox",
+      "type": "DreadMode.JadeBoxUnit.DreadModeJadeBoxDef",
+      "method": "LoadLocalization",
+      "path": [
+        "DreadModeJadeBox",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Pandora",
+      "values": {
+        "zh-Hant": "潘多拉",
+        "ko": "판도라",
+        "es": "Pandora",
+        "fr": "Pandora",
+        "de": "Pandora",
+        "uk": "Пандора",
+        "ru": "Пандора",
+        "hu": "Pandora",
+        "pl": "Pandora",
+        "vi": "Pandora"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "JadeBox",
+      "type": "DreadMode.JadeBoxUnit.DreadModeJadeBoxDef",
+      "method": "LoadLocalization",
+      "path": [
+        "DreadModeJadeBox",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Hard mode. Normal and elite battles gain a handicap based on the chapter's boss (from chapter 1 once you have chosen your boss), every boss is enhanced, each chapter opens with Sagume's choice, and the final chapter adds an elite battle.",
+      "values": {
+        "zh-Hant": "高難度模式。普通戰鬥和精英戰鬥會根據本幕Boss附加不利條件(第1幕在選擇Boss之後生效)，所有Boss都會被強化。每幕開始時有稀神探女的選擇，最終幕還會追加一場精英戰鬥。",
+        "ko": "고난도 모드. 일반 전투와 정예 전투에 해당 장의 보스에 따른 핸디캡이 붙고(제 1장은 보스를 고른 후부터), 모든 보스가 강화되며, 각 장은 사구메의 선택으로 시작하고, 마지막 장에는 정예 전투가 추가됩니다.",
+        "es": "Modo difícil. Los combates normales y de élite reciben una desventaja según el jefe del acto (en el acto 1, a partir de que elijas a tu jefe), todos los jefes están mejorados, cada acto empieza con la elección de Sagume y el acto final añade un combate de élite.",
+        "fr": "Mode difficile. Les combats normaux et d'élite reçoivent un handicap selon le boss de l'acte (dès l'acte 1, une fois votre boss choisi), chaque boss est amélioré, chaque acte s'ouvre sur le choix de Sagume et l'acte final ajoute un combat d'élite.",
+        "de": "Schwerer Modus. Normale und Elitekämpfe erhalten ein Handicap je nach Boss des Akts (ab Akt 1, sobald du deinen Boss gewählt hast), jeder Boss wird verstärkt, jeder Akt beginnt mit Sagumes Wahl und der finale Akt fügt einen Elitekampf hinzu.",
+        "uk": "Складний режим. Звичайні та елітні бої отримують обтяження залежно від боса Акту (в Акті 1 — після вибору боса), кожен бос посилений, кожен Акт починається з вибору Саґуме, а в останньому Акті додається елітний бій.",
+        "ru": "Сложный режим. Обычные и элитные битвы получают отягощение в зависимости от босса Акта (в Акте 1 — после выбора босса), все боссы усилены, каждый Акт начинается с выбора Сагумэ, а в последнем Акте добавляется элитная битва.",
+        "hu": "Nehéz mód. A normál és elit csaták Hátrányt kapnak a Szín főellensége alapján (az 1. Színben a főellenség kiválasztása után), minden főellenség megerősödik, minden Szín Sagume választásával kezdődik, az utolsó Szín pedig egy további elit csatát kap.",
+        "pl": "Tryb trudny. Zwykłe i elitarne walki otrzymują utrudnienie zależne od bossa aktu (w akcie 1 — po wybraniu bossa), każdy boss jest wzmocniony, każdy akt zaczyna się wyborem Sagume, a w ostatnim akcie dochodzi walka elitarna.",
+        "vi": "Chế độ khó. Trận thường và trận Tinh Anh nhận một Điều Kiện Bất Lợi theo Trùm của chương (ở chương 1 là sau khi bạn đã chọn Trùm), mọi Trùm đều được cường hóa, mỗi chương mở đầu bằng lựa chọn của Sagume, và chương cuối có thêm một trận Tinh Anh."
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossMarisa.PandoraMarisaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraMarisaBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Love-Colored Cannon",
+      "values": {
+        "zh-Hant": "戀之魔炮",
+        "ko": "사랑의 마포",
+        "es": "Cañón mágico del amor",
+        "fr": "Canon Magique de l'Amour",
+        "de": "Magiekanone der Liebe",
+        "uk": "Магічна Гармата Кохання",
+        "ru": "Волшебная пушка любви",
+        "hu": "Szerelem Színű Ágyú",
+        "pl": "Magiczne Działo Miłości",
+        "vi": "Ma Pháo Màu Tình Yêu"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossMarisa.PandoraMarisaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraMarisaBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Stronger Danmaku is Firepower\n+1 Sunlight card\nStronger Master Spark +5\n15 Barrier on Collection Distribution",
+      "values": {
+        "zh-Hant": "火力就是正義！強化\n折射日光的追加數量+1\n極限火花強化+5\n收藏品大分配時獲得15點護盾",
+        "ko": "화력은 정의! 강화\n굴절된 햇빛 추가 장수 +1\n마스터 스파크 강화 +5\n수집품 대방출 시 보호막 15",
+        "es": "Mejora ¡El poder es justicia!\n+1 carta de Luz solar refractada\nMejora Master Spark +5\n15 de Barrera con Obsequios de mi colección",
+        "fr": "Améliore Le pouvoir fait le bien !\n+1 carte Lumière Solaire Réfractée\nAméliore Master Spark +5\n15 de Barrière lors de Collection de Cadeaux",
+        "de": "Verstärkt Macht geht vor Recht!\n+1 Karte Gebrochenes Sonnenlicht\nVerstärkt Master Spark +5\n15 Barriere bei Sammlerstücke verschenken",
+        "uk": "Посилена Правда За Найсильнішим!\n+1 карта «Заломлене Сонячне Сяйво»\nПосилений Мастер Спарк +5\n15 Бар'єру при Роздачі Колекції",
+        "ru": "Усиленный эффект «Правый тот, кто сильнее!»\n+1 карта «Преломлённый солнечный свет»\nУсиленный «Файнал Спарк» +5\n15 Барьера при «Раздаче коллекционных предметов»",
+        "hu": "Erősebb Az Erő Igazat Ad!\n+1 Visszavert Napfény kártya\nErősebb Végső Szikra +5\nGyűjtemény Osztogatás: 15 Gát",
+        "pl": "Wzmocnione Siła Jest Nieomylna!\n+1 karta Załamane Światło\nWzmocniony Master Spark +5\n15 Bariery przy Rozdaniu Kolekcji",
+        "vi": "Cường hóa Hỏa Lực Là Chính Nghĩa!\n+1 lá Ánh Nắng Khúc Xạ\nCường hóa Chớp Lửa Tối Thượng +5\nTrao Tặng Đồ Lượm Nhặt: 15 Hộ Giáp"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossReimu.PandoraReimuBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraReimuBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Shrine Maiden of Paradise",
+      "values": {
+        "zh-Hant": "樂園的美妙巫女",
+        "ko": "낙원의 멋진 무녀",
+        "es": "Sacerdotisa del paraíso",
+        "fr": "Prêtresse du Paradis",
+        "de": "Schreinmädchen des Paradieses",
+        "uk": "Жриця Раю",
+        "ru": "Жрица Рая",
+        "hu": "A Paradicsom Szentélylánya",
+        "pl": "Kapłanka Raju",
+        "vi": "Vu Nữ Của Chốn Thiên Đường"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossReimu.PandoraReimuBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraReimuBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Starts with 3 Grace and 3 Yin-Yang Orbs (first turn: Defend instead of Summon)\nDefend: 8 Barrier to all enemies\nSummons one more Yin-Yang Orb",
+      "values": {
+        "zh-Hant": "開始時獲得3層護身符，帶著3個陰陽玉(第1回合不召喚而是防禦)\n防禦時所有敵人獲得8點護盾\n陰陽玉召喚數量+1",
+        "ko": "부적 3, 음양옥 3개를 가지고 시작(1턴째에는 소환 대신 방어)\n방어 시 모든 적에게 보호막 8\n음양옥 소환 +1",
+        "es": "Empieza con 3 de Amuleto y 3 orbes yin-yang (primer turno: Defensa en lugar de Invocar)\nDefensa: 8 de Barrera a todos los enemigos\nInvoca un orbe yin-yang más",
+        "fr": "Commence avec 3 Amulette et 3 Orbes Yin-Yang (premier tour : Défense au lieu d'Invocation)\nDéfense : 8 de Barrière à tous les ennemis\nInvoque un Orbe Yin-Yang de plus",
+        "de": "Beginnt mit 3 Amulett und 3 Yin-Yang-Kugeln (erster Zug: Abwehr statt Beschwörung)\nAbwehr: 8 Barriere für alle Feinde\nBeschwört eine zusätzliche Yin-Yang-Kugel",
+        "uk": "На початку: Амулет 3 і 3 Сфери Їнь-Ян (у перший хід — Захист замість Виклику)\nЗахист: 8 Бар'єру всім ворогам\nВикликає на одну Сферу Їнь-Ян більше",
+        "ru": "В начале: Талисман 3 и 3 сферы Инь-Ян (в первый ход — Оборона вместо Призыва)\nОборона: 8 Барьера всем врагам\nПризывает на одну сферу Инь-Ян больше",
+        "hu": "3 Amulettel és 3 Yin-Yang Gömbbel kezd (első forduló: Idézés helyett Védelem)\nVédelem: minden ellenfél 8 Gátat kap\nEggyel több Yin-Yang Gömböt idéz",
+        "pl": "Na początku: Amulet 3 i 3 Kule Yin-Yang (w pierwszej turze Obrona zamiast Przyzwania)\nObrona: 8 Bariery dla wszystkich wrogów\nPrzywołuje o jedną Kulę Yin-Yang więcej",
+        "vi": "Bắt đầu với 3 Bùa Hộ Mệnh và 3 Âm Dương Ngọc (lượt đầu: Phòng Thủ thay vì Triệu Hồi)\nPhòng Thủ: mọi kẻ địch nhận 8 Hộ Giáp\nTriệu hồi thêm 1 Âm Dương Ngọc"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSakuya.PandoraSakuyaClockDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSakuyaClock",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Misdirection",
+      "values": {
+        "zh-Hant": "誤導",
+        "ko": "미스디렉션",
+        "es": "Finta",
+        "fr": "Lancer de Diversion",
+        "de": "Irreführung",
+        "uk": "Вводження в Оману",
+        "ru": "Введение в заблуждение",
+        "hu": "Félrevezetés",
+        "pl": "Zmylenie",
+        "vi": "Nghi Binh"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSakuya.PandoraSakuyaClockDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSakuyaClock",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Take 5 damage every 8 cards you play. The number is the cards left.",
+      "values": {
+        "zh-Hant": "每打出8張牌，受到5點傷害。數字為剩餘張數。",
+        "ko": "카드를 8장 사용할 때마다 피해를 5 받습니다. 숫자는 남은 장수입니다.",
+        "es": "Recibes 5 de daño por cada 8 cartas que juegues. El número indica las cartas restantes.",
+        "fr": "Subissez 5 dégâts toutes les 8 cartes jouées. Le nombre indique les cartes restantes.",
+        "de": "Erleide 5 Schaden für je 8 gespielte Karten. Die Zahl zeigt die verbleibenden Karten.",
+        "uk": "Отримуєш 5 шкоди за кожні 8 зіграних карт. Число — кількість карт, що залишилися.",
+        "ru": "Вы получаете 5 урона за каждые 8 разыгранных карт. Число — сколько карт осталось.",
+        "hu": "Minden 8. kijátszott kártya után 5 sebzést szenvedsz. A szám a hátralévő kártyák száma.",
+        "pl": "Otrzymaj 5 obrażeń za każde 8 zagranych kart. Liczba to pozostałe karty.",
+        "vi": "Chịu 5 sát thương mỗi khi chơi 8 lá bài. Con số là số lá còn lại."
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSakuya.PandoraSakuyaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSakuyaBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Perfect and Elegant Maid",
+      "values": {
+        "zh-Hant": "完美瀟灑的從者",
+        "ko": "완전소쇄한 메이드",
+        "es": "Perfecta y elegante sirvienta",
+        "fr": "La Gouvernante Parfaite et Élégante",
+        "de": "Perfektes und elegantes Dienstmädchen",
+        "uk": "Витончена й Ґраціозна Покоївка",
+        "ru": "Вездесущая горничная",
+        "hu": "Tökéletes és Elegáns Cselédlány",
+        "pl": "Perfekcyjna i Elegancka Pokojówka",
+        "vi": "Hầu Gái Thanh Lịch Và Toàn Diện"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSakuya.PandoraSakuyaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSakuyaBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Battle start: Silver Lockdown +5\nWhen she adds status cards, +1 to your discard pile too\nFragile she gives +1",
+      "values": {
+        "zh-Hant": "戰鬥開始時，銀之封鎖+5\n加入狀態牌時，棄牌堆也+1張\n施加的脆弱+1",
+        "ko": "전투 시작 시 실버 락다운 +5\n상태 카드를 추가할 때 버린 카드 더미에도 +1장\n부여하는 연약 +1",
+        "es": "Inicio del combate: Encierro plateado +5\nCuando agrega cartas de estado, +1 también a tu pila de descarte\nFrágil que aplica +1",
+        "fr": "Début du combat : Blocus d'Argent +5\nQuand elle ajoute des cartes de statut, +1 dans votre pile de défausse aussi\nFragile infligé +1",
+        "de": "Kampfbeginn: Silbersperre +5\nWenn sie Statuskarten hinzufügt, +1 auch in deinen Ablagestapel\nVon ihr verursachtes Fragil +1",
+        "uk": "Початок битви: Срібна Ізоляція +5\nКоли вона додає карти Статусу, ще +1 у твій стос скиду\nКрихкість, яку вона накладає, +1",
+        "ru": "Начало битвы: Серебряная блокировка +5\nКогда она добавляет карты Статуса, ещё +1 в вашу стопку сброса\nНакладываемая ею Хрупкость +1",
+        "hu": "Csata eleje: Ezüst Lezárás +5\nAmikor Státusz kártyákat ad hozzá, a dobó halomba is kerül +1\nAz általa adott Törékeny +1",
+        "pl": "Początek walki: Srebrne Oblężenie +5\nGdy dodaje karty statusu, +1 także do twojego stosu odrzuconych\nNakładana przez nią Kruchość +1",
+        "vi": "Đầu trận: Phong Tỏa Ánh Bạc +5\nKhi cô thêm lá Trạng Thái, Chồng Bài Bỏ cũng nhận thêm +1 lá\nVụn Vỡ cô yểm +1"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossCirno.PandoraCirnoLunaDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraCirnoLuna",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Prank of the Three Fairies",
+      "values": {
+        "zh-Hant": "三月精的惡作劇",
+        "ko": "삼월정의 장난",
+        "es": "Travesura de las tres hadas",
+        "fr": "Espièglerie des Trois Fées",
+        "de": "Unfug der drei Feen",
+        "uk": "Капості Трьох Фей",
+        "ru": "Шалость трёх фей",
+        "hu": "A Három Tündér Csínye",
+        "pl": "Psikus Trzech Wróżek",
+        "vi": "Trò Đùa Của Ba Tiên Nữ"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossCirno.PandoraCirnoLunaDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraCirnoLuna",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#EFC851FF>(This turn) Luna: start of Cirno turn: 3 Block. Spell: 1 Moon Silence into your discard pile</color>\n<color=#8C8C8C>(next) Star: end of Cirno turn: Lock On 2 on you. Spell: 2 Starlight into your discard pile</color>\n<color=#8C8C8C>(after that) Sunny: end of Cirno turn: 2 damage to you. Spell: 1 Sunlight into your discard pile</color>",
+      "values": {
+        "zh-Hant": "<color=#EFC851FF>(本回合) 露娜：琪露諾回合開始時，獲得3點格擋。符卡時，將1張寂靜月光放入棄牌堆</color>\n<color=#8C8C8C>(下回合) 斯塔：琪露諾回合結束時，給予玩家2層鎖定。符卡時，將2張璀璨星光放入棄牌堆</color>\n<color=#8C8C8C>(再下回合) 桑尼：琪露諾回合結束時，對玩家造成2點傷害。符卡時，將1張折射日光放入棄牌堆</color>",
+        "ko": "<color=#EFC851FF>(이번 턴) 루나: 치르노의 턴 시작 시 방어 3. 스펠 카드 사용 시: 버린 카드 더미에 고요한 달빛 1장</color>\n<color=#8C8C8C>(다음) 스타: 치르노의 턴 종료 시 플레이어에게 록온 2. 스펠 카드 사용 시: 버린 카드 더미에 찬란한 별빛 2장</color>\n<color=#8C8C8C>(그다음) 서니: 치르노의 턴 종료 시 플레이어에게 피해 2. 스펠 카드 사용 시: 버린 카드 더미에 굴절된 햇빛 1장</color>",
+        "es": "<color=#EFC851FF>(Este turno) Luna: inicio del turno de Cirno: 3 de Bloqueo. Carta mágica: 1 Luz lunar serena a tu pila de descarte</color>\n<color=#8C8C8C>(Siguiente) Star: final del turno de Cirno: 2 de Marcado sobre ti. Carta mágica: 2 Luz estelar glamorosa a tu pila de descarte</color>\n<color=#8C8C8C>(Después) Sunny: final del turno de Cirno: 2 de daño a ti. Carta mágica: 1 Luz solar refractada a tu pila de descarte</color>",
+        "fr": "<color=#EFC851FF>(Ce tour) Luna : début du tour de Cirno : 3 de Bouclier. Carte de sort : 1 Clair de Lune Calme dans votre pile de défausse</color>\n<color=#8C8C8C>(Ensuite) Star : fin du tour de Cirno : Verrouillé 2 sur vous. Carte de sort : 2 Lumière des Étoiles Glamour dans votre pile de défausse</color>\n<color=#8C8C8C>(Puis) Sunny : fin du tour de Cirno : 2 dégâts sur vous. Carte de sort : 1 Lumière Solaire Réfractée dans votre pile de défausse</color>",
+        "de": "<color=#EFC851FF>(Dieser Zug) Luna: Beginn von Cirnos Zug: 3 Block. Zauberkarte: 1 Stilles Mondlicht in deinen Ablagestapel</color>\n<color=#8C8C8C>(Nächster) Star: Ende von Cirnos Zug: 2 Anvisieren auf dich. Zauberkarte: 2 Glamouröses Sternenlicht in deinen Ablagestapel</color>\n<color=#8C8C8C>(Danach) Sunny: Ende von Cirnos Zug: 2 Schaden an dir. Zauberkarte: 1 Gebrochenes Sonnenlicht in deinen Ablagestapel</color>",
+        "uk": "<color=#EFC851FF>(Цей хід) Луна: на початку ходу Чірно — 3 Блоку. Карта Вмінь: 1 «Тихе Місячне Сяйво» у твій стос скиду</color>\n<color=#8C8C8C>(далі) Стар: наприкінці ходу Чірно — Ціль 2 на тебе. Карта Вмінь: 2 «Сліпуче Зоряне Сяйво» у твій стос скиду</color>\n<color=#8C8C8C>(потім) Санні: наприкінці ходу Чірно — 2 шкоди тобі. Карта Вмінь: 1 «Заломлене Сонячне Сяйво» у твій стос скиду</color>",
+        "ru": "<color=#EFC851FF>(Этот ход) Луна: в начале хода Чирно — 3 Защиты. Спелл-карта: 1 «Приглушённый лунный свет» в вашу стопку сброса</color>\n<color=#8C8C8C>(далее) Стар: в конце хода Чирно — Захват 2 на вас. Спелл-карта: 2 «Манящий звёздный свет» в вашу стопку сброса</color>\n<color=#8C8C8C>(затем) Санни: в конце хода Чирно — 2 урона вам. Спелл-карта: 1 «Преломлённый солнечный свет» в вашу стопку сброса</color>",
+        "hu": "<color=#EFC851FF>(Ebben a fordulóban) Luna: Cirno fordulójának elején 3 Blokkolás. Varázskártya: 1 Csendes Holdfény a dobó halomba</color>\n<color=#8C8C8C>(Következő) Star: Cirno fordulójának végén 2 Rögzítés rád. Varázskártya: 2 Ragyogó Csillagfény a dobó halomba</color>\n<color=#8C8C8C>(Azután) Sunny: Cirno fordulójának végén 2 sebzés rád. Varázskártya: 1 Visszavert Napfény a dobó halomba</color>",
+        "pl": "<color=#EFC851FF>(Ta tura) Luna: na początku tury Cirno — 3 Bloku. Karta Zaklęć: 1 Cicha Noc do twojego stosu odrzuconych</color>\n<color=#8C8C8C>(następnie) Star: na końcu tury Cirno — Namiar 2 na ciebie. Karta Zaklęć: 2 Olśniewające Gwiazdy do twojego stosu odrzuconych</color>\n<color=#8C8C8C>(potem) Sunny: na końcu tury Cirno — 2 obrażenia dla ciebie. Karta Zaklęć: 1 Załamane Światło do twojego stosu odrzuconych</color>",
+        "vi": "<color=#EFC851FF>(Lượt này) Luna Child: đầu lượt của Cirno: 3 Khiên. Bài Phép: thêm 1 Ánh Trăng Im Lặng vào Chồng Bài Bỏ</color>\n<color=#8C8C8C>(Tiếp theo) Star Sapphire: cuối lượt của Cirno: yểm 2 Bị Nhắm Tới lên bạn. Bài Phép: thêm 2 Ánh Sao Chói Lóa vào Chồng Bài Bỏ</color>\n<color=#8C8C8C>(Sau đó) Sunny Milk: cuối lượt của Cirno: gây 2 sát thương lên bạn. Bài Phép: thêm 1 Ánh Nắng Khúc Xạ vào Chồng Bài Bỏ</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossCirno.PandoraCirnoStarDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraCirnoStar",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Prank of the Three Fairies",
+      "values": {
+        "zh-Hant": "三月精的惡作劇",
+        "ko": "삼월정의 장난",
+        "es": "Travesura de las tres hadas",
+        "fr": "Espièglerie des Trois Fées",
+        "de": "Unfug der drei Feen",
+        "uk": "Капості Трьох Фей",
+        "ru": "Шалость трёх фей",
+        "hu": "A Három Tündér Csínye",
+        "pl": "Psikus Trzech Wróżek",
+        "vi": "Trò Đùa Của Ba Tiên Nữ"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossCirno.PandoraCirnoStarDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraCirnoStar",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#EFC851FF>(This turn) Star: end of Cirno turn: Lock On 2 on you. Spell: 2 Starlight into your discard pile</color>\n<color=#8C8C8C>(next) Sunny: end of Cirno turn: 2 damage to you. Spell: 1 Sunlight into your discard pile</color>\n<color=#8C8C8C>(after that) Luna: start of Cirno turn: 3 Block. Spell: 1 Moon Silence into your discard pile</color>",
+      "values": {
+        "zh-Hant": "<color=#EFC851FF>(本回合) 斯塔：琪露諾回合結束時，給予玩家2層鎖定。符卡時，將2張璀璨星光放入棄牌堆</color>\n<color=#8C8C8C>(下回合) 桑尼：琪露諾回合結束時，對玩家造成2點傷害。符卡時，將1張折射日光放入棄牌堆</color>\n<color=#8C8C8C>(再下回合) 露娜：琪露諾回合開始時，獲得3點格擋。符卡時，將1張寂靜月光放入棄牌堆</color>",
+        "ko": "<color=#EFC851FF>(이번 턴) 스타: 치르노의 턴 종료 시 플레이어에게 록온 2. 스펠 카드 사용 시: 버린 카드 더미에 찬란한 별빛 2장</color>\n<color=#8C8C8C>(다음) 서니: 치르노의 턴 종료 시 플레이어에게 피해 2. 스펠 카드 사용 시: 버린 카드 더미에 굴절된 햇빛 1장</color>\n<color=#8C8C8C>(그다음) 루나: 치르노의 턴 시작 시 방어 3. 스펠 카드 사용 시: 버린 카드 더미에 고요한 달빛 1장</color>",
+        "es": "<color=#EFC851FF>(Este turno) Star: final del turno de Cirno: 2 de Marcado sobre ti. Carta mágica: 2 Luz estelar glamorosa a tu pila de descarte</color>\n<color=#8C8C8C>(Siguiente) Sunny: final del turno de Cirno: 2 de daño a ti. Carta mágica: 1 Luz solar refractada a tu pila de descarte</color>\n<color=#8C8C8C>(Después) Luna: inicio del turno de Cirno: 3 de Bloqueo. Carta mágica: 1 Luz lunar serena a tu pila de descarte</color>",
+        "fr": "<color=#EFC851FF>(Ce tour) Star : fin du tour de Cirno : Verrouillé 2 sur vous. Carte de sort : 2 Lumière des Étoiles Glamour dans votre pile de défausse</color>\n<color=#8C8C8C>(Ensuite) Sunny : fin du tour de Cirno : 2 dégâts sur vous. Carte de sort : 1 Lumière Solaire Réfractée dans votre pile de défausse</color>\n<color=#8C8C8C>(Puis) Luna : début du tour de Cirno : 3 de Bouclier. Carte de sort : 1 Clair de Lune Calme dans votre pile de défausse</color>",
+        "de": "<color=#EFC851FF>(Dieser Zug) Star: Ende von Cirnos Zug: 2 Anvisieren auf dich. Zauberkarte: 2 Glamouröses Sternenlicht in deinen Ablagestapel</color>\n<color=#8C8C8C>(Nächster) Sunny: Ende von Cirnos Zug: 2 Schaden an dir. Zauberkarte: 1 Gebrochenes Sonnenlicht in deinen Ablagestapel</color>\n<color=#8C8C8C>(Danach) Luna: Beginn von Cirnos Zug: 3 Block. Zauberkarte: 1 Stilles Mondlicht in deinen Ablagestapel</color>",
+        "uk": "<color=#EFC851FF>(Цей хід) Стар: наприкінці ходу Чірно — Ціль 2 на тебе. Карта Вмінь: 2 «Сліпуче Зоряне Сяйво» у твій стос скиду</color>\n<color=#8C8C8C>(далі) Санні: наприкінці ходу Чірно — 2 шкоди тобі. Карта Вмінь: 1 «Заломлене Сонячне Сяйво» у твій стос скиду</color>\n<color=#8C8C8C>(потім) Луна: на початку ходу Чірно — 3 Блоку. Карта Вмінь: 1 «Тихе Місячне Сяйво» у твій стос скиду</color>",
+        "ru": "<color=#EFC851FF>(Этот ход) Стар: в конце хода Чирно — Захват 2 на вас. Спелл-карта: 2 «Манящий звёздный свет» в вашу стопку сброса</color>\n<color=#8C8C8C>(далее) Санни: в конце хода Чирно — 2 урона вам. Спелл-карта: 1 «Преломлённый солнечный свет» в вашу стопку сброса</color>\n<color=#8C8C8C>(затем) Луна: в начале хода Чирно — 3 Защиты. Спелл-карта: 1 «Приглушённый лунный свет» в вашу стопку сброса</color>",
+        "hu": "<color=#EFC851FF>(Ebben a fordulóban) Star: Cirno fordulójának végén 2 Rögzítés rád. Varázskártya: 2 Ragyogó Csillagfény a dobó halomba</color>\n<color=#8C8C8C>(Következő) Sunny: Cirno fordulójának végén 2 sebzés rád. Varázskártya: 1 Visszavert Napfény a dobó halomba</color>\n<color=#8C8C8C>(Azután) Luna: Cirno fordulójának elején 3 Blokkolás. Varázskártya: 1 Csendes Holdfény a dobó halomba</color>",
+        "pl": "<color=#EFC851FF>(Ta tura) Star: na końcu tury Cirno — Namiar 2 na ciebie. Karta Zaklęć: 2 Olśniewające Gwiazdy do twojego stosu odrzuconych</color>\n<color=#8C8C8C>(następnie) Sunny: na końcu tury Cirno — 2 obrażenia dla ciebie. Karta Zaklęć: 1 Załamane Światło do twojego stosu odrzuconych</color>\n<color=#8C8C8C>(potem) Luna: na początku tury Cirno — 3 Bloku. Karta Zaklęć: 1 Cicha Noc do twojego stosu odrzuconych</color>",
+        "vi": "<color=#EFC851FF>(Lượt này) Star Sapphire: cuối lượt của Cirno: yểm 2 Bị Nhắm Tới lên bạn. Bài Phép: thêm 2 Ánh Sao Chói Lóa vào Chồng Bài Bỏ</color>\n<color=#8C8C8C>(Tiếp theo) Sunny Milk: cuối lượt của Cirno: gây 2 sát thương lên bạn. Bài Phép: thêm 1 Ánh Nắng Khúc Xạ vào Chồng Bài Bỏ</color>\n<color=#8C8C8C>(Sau đó) Luna Child: đầu lượt của Cirno: 3 Khiên. Bài Phép: thêm 1 Ánh Trăng Im Lặng vào Chồng Bài Bỏ</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossCirno.PandoraCirnoSunnyDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraCirnoSunny",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Prank of the Three Fairies",
+      "values": {
+        "zh-Hant": "三月精的惡作劇",
+        "ko": "삼월정의 장난",
+        "es": "Travesura de las tres hadas",
+        "fr": "Espièglerie des Trois Fées",
+        "de": "Unfug der drei Feen",
+        "uk": "Капості Трьох Фей",
+        "ru": "Шалость трёх фей",
+        "hu": "A Három Tündér Csínye",
+        "pl": "Psikus Trzech Wróżek",
+        "vi": "Trò Đùa Của Ba Tiên Nữ"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossCirno.PandoraCirnoSunnyDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraCirnoSunny",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "<color=#EFC851FF>(This turn) Sunny: end of Cirno turn: 2 damage to you. Spell: 1 Sunlight into your discard pile</color>\n<color=#8C8C8C>(next) Luna: start of Cirno turn: 3 Block. Spell: 1 Moon Silence into your discard pile</color>\n<color=#8C8C8C>(after that) Star: end of Cirno turn: Lock On 2 on you. Spell: 2 Starlight into your discard pile</color>",
+      "values": {
+        "zh-Hant": "<color=#EFC851FF>(本回合) 桑尼：琪露諾回合結束時，對玩家造成2點傷害。符卡時，將1張折射日光放入棄牌堆</color>\n<color=#8C8C8C>(下回合) 露娜：琪露諾回合開始時，獲得3點格擋。符卡時，將1張寂靜月光放入棄牌堆</color>\n<color=#8C8C8C>(再下回合) 斯塔：琪露諾回合結束時，給予玩家2層鎖定。符卡時，將2張璀璨星光放入棄牌堆</color>",
+        "ko": "<color=#EFC851FF>(이번 턴) 서니: 치르노의 턴 종료 시 플레이어에게 피해 2. 스펠 카드 사용 시: 버린 카드 더미에 굴절된 햇빛 1장</color>\n<color=#8C8C8C>(다음) 루나: 치르노의 턴 시작 시 방어 3. 스펠 카드 사용 시: 버린 카드 더미에 고요한 달빛 1장</color>\n<color=#8C8C8C>(그다음) 스타: 치르노의 턴 종료 시 플레이어에게 록온 2. 스펠 카드 사용 시: 버린 카드 더미에 찬란한 별빛 2장</color>",
+        "es": "<color=#EFC851FF>(Este turno) Sunny: final del turno de Cirno: 2 de daño a ti. Carta mágica: 1 Luz solar refractada a tu pila de descarte</color>\n<color=#8C8C8C>(Siguiente) Luna: inicio del turno de Cirno: 3 de Bloqueo. Carta mágica: 1 Luz lunar serena a tu pila de descarte</color>\n<color=#8C8C8C>(Después) Star: final del turno de Cirno: 2 de Marcado sobre ti. Carta mágica: 2 Luz estelar glamorosa a tu pila de descarte</color>",
+        "fr": "<color=#EFC851FF>(Ce tour) Sunny : fin du tour de Cirno : 2 dégâts sur vous. Carte de sort : 1 Lumière Solaire Réfractée dans votre pile de défausse</color>\n<color=#8C8C8C>(Ensuite) Luna : début du tour de Cirno : 3 de Bouclier. Carte de sort : 1 Clair de Lune Calme dans votre pile de défausse</color>\n<color=#8C8C8C>(Puis) Star : fin du tour de Cirno : Verrouillé 2 sur vous. Carte de sort : 2 Lumière des Étoiles Glamour dans votre pile de défausse</color>",
+        "de": "<color=#EFC851FF>(Dieser Zug) Sunny: Ende von Cirnos Zug: 2 Schaden an dir. Zauberkarte: 1 Gebrochenes Sonnenlicht in deinen Ablagestapel</color>\n<color=#8C8C8C>(Nächster) Luna: Beginn von Cirnos Zug: 3 Block. Zauberkarte: 1 Stilles Mondlicht in deinen Ablagestapel</color>\n<color=#8C8C8C>(Danach) Star: Ende von Cirnos Zug: 2 Anvisieren auf dich. Zauberkarte: 2 Glamouröses Sternenlicht in deinen Ablagestapel</color>",
+        "uk": "<color=#EFC851FF>(Цей хід) Санні: наприкінці ходу Чірно — 2 шкоди тобі. Карта Вмінь: 1 «Заломлене Сонячне Сяйво» у твій стос скиду</color>\n<color=#8C8C8C>(далі) Луна: на початку ходу Чірно — 3 Блоку. Карта Вмінь: 1 «Тихе Місячне Сяйво» у твій стос скиду</color>\n<color=#8C8C8C>(потім) Стар: наприкінці ходу Чірно — Ціль 2 на тебе. Карта Вмінь: 2 «Сліпуче Зоряне Сяйво» у твій стос скиду</color>",
+        "ru": "<color=#EFC851FF>(Этот ход) Санни: в конце хода Чирно — 2 урона вам. Спелл-карта: 1 «Преломлённый солнечный свет» в вашу стопку сброса</color>\n<color=#8C8C8C>(далее) Луна: в начале хода Чирно — 3 Защиты. Спелл-карта: 1 «Приглушённый лунный свет» в вашу стопку сброса</color>\n<color=#8C8C8C>(затем) Стар: в конце хода Чирно — Захват 2 на вас. Спелл-карта: 2 «Манящий звёздный свет» в вашу стопку сброса</color>",
+        "hu": "<color=#EFC851FF>(Ebben a fordulóban) Sunny: Cirno fordulójának végén 2 sebzés rád. Varázskártya: 1 Visszavert Napfény a dobó halomba</color>\n<color=#8C8C8C>(Következő) Luna: Cirno fordulójának elején 3 Blokkolás. Varázskártya: 1 Csendes Holdfény a dobó halomba</color>\n<color=#8C8C8C>(Azután) Star: Cirno fordulójának végén 2 Rögzítés rád. Varázskártya: 2 Ragyogó Csillagfény a dobó halomba</color>",
+        "pl": "<color=#EFC851FF>(Ta tura) Sunny: na końcu tury Cirno — 2 obrażenia dla ciebie. Karta Zaklęć: 1 Załamane Światło do twojego stosu odrzuconych</color>\n<color=#8C8C8C>(następnie) Luna: na początku tury Cirno — 3 Bloku. Karta Zaklęć: 1 Cicha Noc do twojego stosu odrzuconych</color>\n<color=#8C8C8C>(potem) Star: na końcu tury Cirno — Namiar 2 na ciebie. Karta Zaklęć: 2 Olśniewające Gwiazdy do twojego stosu odrzuconych</color>",
+        "vi": "<color=#EFC851FF>(Lượt này) Sunny Milk: cuối lượt của Cirno: gây 2 sát thương lên bạn. Bài Phép: thêm 1 Ánh Nắng Khúc Xạ vào Chồng Bài Bỏ</color>\n<color=#8C8C8C>(Tiếp theo) Luna Child: đầu lượt của Cirno: 3 Khiên. Bài Phép: thêm 1 Ánh Trăng Im Lặng vào Chồng Bài Bỏ</color>\n<color=#8C8C8C>(Sau đó) Star Sapphire: cuối lượt của Cirno: yểm 2 Bị Nhắm Tới lên bạn. Bài Phép: thêm 2 Ánh Sao Chói Lóa vào Chồng Bài Bỏ</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossKoishi.PandoraKoishiBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraKoishiBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Closed Eyes of Love",
+      "values": {
+        "zh-Hant": "緊閉的戀之瞳",
+        "ko": "닫힌 사랑의 눈동자",
+        "es": "Ojos cerrados del amor",
+        "fr": "Yeux Fermés de l'Amour",
+        "de": "Geschlossene Augen der Liebe",
+        "uk": "Заплющені Очі Кохання",
+        "ru": "Закрытые глаза любви",
+        "hu": "A Szerelem Lehunyt Szemei",
+        "pl": "Zamknięte Oczy Miłości",
+        "vi": "Đôi Mắt Tình Yêu Khép Kín"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossKoishi.PandoraKoishiBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraKoishiBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Unknown 3\nSpell turns: accurate damage equal to Unknown and an extra action\n1 status card into the draw pile on each reshuffle",
+      "values": {
+        "zh-Hant": "難以捉摸3\n符卡回合造成等同於難以捉摸層數的傷害(無法閃避)並追加行動\n洗牌時將1張狀態牌加入抽牌堆",
+        "ko": "예측불허 3\n스펠 카드 턴: 예측불허 수치만큼 명중 피해와 추가 행동\n뽑을 카드 더미를 섞을 때마다 뽑을 카드 더미에 상태 카드 1장",
+        "es": "Impredecible 3\nTurnos de carta mágica: daño certero igual a Impredecible y una acción extra\n1 carta de estado a la pila de robo en cada barajada",
+        "fr": "Imprévisible 3\nTours de carte de sort : dégâts précis égaux à Imprévisible et une action supplémentaire\n1 carte de statut dans la pioche chaque fois qu'elle est mélangée",
+        "de": "Unberechenbar 3\nZauberkarten-Züge: präziser Schaden in Höhe von Unberechenbar und eine Zusatzaktion\n1 Statuskarte in den Ziehstapel bei jedem Neumischen",
+        "uk": "Непередбачуване 3\nУ ходи Карти Вмінь: точна шкода, що дорівнює Непередбачуваному, і додаткова дія\nПри кожному перемішуванні 1 карта Статусу до стосу добору",
+        "ru": "Непредсказуемость 3\nВ ходы спелл-карты: точный урон, равный Непредсказуемости, и дополнительное действие\nПри каждом перемешивании 1 карта Статуса в стопку добора",
+        "hu": "Kifürkészhetetlen 3\nVarázskártyás fordulók: a Kifürkészhetetlen értékével egyenlő Pontos sebzés és egy plusz cselekvés\nMinden keveréskor 1 Státusz kártya kerül a húzó halomba",
+        "pl": "Nieprzewidywalna 3\nW turach Karty Zaklęć: celne obrażenia równe Nieprzewidywalnej i dodatkowa akcja\nPrzy każdym przetasowaniu 1 karta statusu do stosu doboru",
+        "vi": "Khó Đoán 3\nLượt Bài Phép: gây sát thương Chuẩn Xác bằng Khó Đoán và thêm một hành động\nMỗi khi tráo bài, thêm 1 lá Trạng Thái vào Chồng Bài Bốc"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossLong.PandoraLongBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraLongBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Glare of the Great Tengu",
+      "values": {
+        "zh-Hant": "大天狗的瞪視",
+        "ko": "대텐구의 노려봄",
+        "es": "Mirada fulminante del gran tengu",
+        "fr": "Regard Perçant du Grand Tengu",
+        "de": "Strenger Blick des Groß-Tengu",
+        "uk": "Пильний Погляд Великої Тенґу",
+        "ru": "Взгляд дайтэнгу",
+        "hu": "A Nagy Tengu Pillantása",
+        "pl": "Spojrzenie Wielkiej Tengu",
+        "vi": "Ánh Mắt Của Đại Thiên Cẩu"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossLong.PandoraLongBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraLongBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Max HP +150\nBattle start: Wind Goddess Girl 2 and Luminous Tripod 3\nOn reshuffle: 2 Kakashi Spirit News into your draw pile\nBribery costs 150 Gold",
+      "values": {
+        "zh-Hant": "最大生命值+150\n戰鬥開始時，獲得2層風神少女和3層閃光三腳架\n洗牌時，將2張《花果子念報》加入抽牌堆\n賄賂需要支付150金錢",
+        "ko": "최대 체력 +150\n전투 시작 시 풍신소녀 2, 빛나는 삼각대 3\n뽑을 카드 더미를 섞을 때 뽑을 카드 더미에 화과자념보 2장\n뇌물 비용 150골드",
+        "es": "Vida máxima +150\nInicio del combate: Joven diosa del viento 2 y Trípode brillante 3\nEn cada barajada: 2 Noticias del Kakashi spirit a tu pila de robo\nSoborno cuesta 150 de dinero",
+        "fr": "Vie maximum +150\nDébut du combat : Bénédiction du Dieu du Vent 2 et Trépied Brillant 3\nQuand la pioche est mélangée : 2 News de Kakashi l'Esprit dans votre pioche\nCorruption coûte 150 d'Argent",
+        "de": "Maximales Leben +150\nKampfbeginn: Gabe der Windgöttin 2 und Leuchtendes Stativ 3\nBeim Neumischen: 2 Kakashi-Geisternachrichten in deinen Ziehstapel\nBestechung kostet 150 Gold",
+        "uk": "Максимальне здоров'я +150\nПочаток битви: Дівка Вітру Божого 2 і Блискучий Штатив 3\nПри перемішуванні: 2 «Новини Дух Какаші» у твій стос добору\nХабарництво коштує 150 золота",
+        "ru": "Максимальное здоровье +150\nНачало битвы: Богиня ветров 2 и Сияющий трипод 3\nПри перемешивании: 2 «Спиритические новости Какаси» в вашу стопку добора\nВзятка стоит 150 золота",
+        "hu": "Maximális életerő +150\nCsata eleje: Szélisten Lány 2 és Ragyogó Kameraállvány 3\nKeveréskor: 2 Kakashi Lélekhírek kerül a húzó halomba\nA Megvesztegetés 150 aranyba kerül",
+        "pl": "Maksymalne życie +150\nPoczątek walki: Bogini Wiatru 2 i Lśniący Statyw 3\nPrzy przetasowaniu: 2 Wiadomości Kakashi Spirit do twojego stosu doboru\nPrzekupstwo kosztuje 150 złota",
+        "vi": "HP tối đa +150\nĐầu trận: Phong Thần Thiếu Nữ 2 và Giá Ba Chân Lấp Lánh 3\nKhi tráo bài: thêm 2 Báo Tâm Linh Kakashi vào Chồng Bài Bốc\nHối Lộ tốn 150 vàng"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossTianzi.PandoraTianziBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraTianziBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Daughter of Heaven",
+      "values": {
+        "zh-Hant": "非想非非想天之女",
+        "ko": "비상비비상천의 아가씨",
+        "es": "Joven dama del Bhavaagra",
+        "fr": "Jeune Maîtresse de Bhavaagra",
+        "de": "Junge Herrin aus Bhavaagra",
+        "uk": "Молода Панянка Бхавааґри",
+        "ru": "Молодая госпожа Бхавагры",
+        "hu": "Bhavaagra Fiatal Szeretője",
+        "pl": "Młoda Panienka Bhavaagry",
+        "vi": "Thiếu Nữ Của Cõi Phi Tưởng Phi Phi Tưởng"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossTianzi.PandoraTianziBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraTianziBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Vulnerable and Fragile she gives are 3\nInvincible +1\nSpell card at 80 Energy (uses 80)\nHer spell card damage grows by 8 (was 6) each time she uses it",
+      "values": {
+        "zh-Hant": "施加的易傷和脆弱變為3\n天衣無縫+1\n能量達到80即可使用符卡(消耗也為80)\n每次使用符卡時，符卡傷害的增加量變為8",
+        "ko": "부여하는 취약과 연약이 3\n천의무봉 +1\n에너지 80에서 스펠 카드 사용(80 소모)\n스펠 카드를 사용할 때마다 스펠 카드 피해가 8 증가(원래 6)",
+        "es": "Vulnerable y Frágil que aplica pasan a ser 3\nPerfección +1\nCarta mágica con 80 de Energía (consume 80)\nEl daño de su carta mágica aumenta en 8 (antes 6) cada vez que la usa",
+        "fr": "Vulnérable et Fragile qu'elle inflige passent à 3\nPerfection +1\nCarte de sort à 80 Énergie (en consomme 80)\nLes dégâts de sa carte de sort augmentent de 8 (au lieu de 6) à chaque utilisation",
+        "de": "Von ihr verursachtes Verwundbar und Fragil wird 3\nMakellos +1\nZauberkarte bei 80 Energie (verbraucht 80)\nDer Schaden ihrer Zauberkarte steigt bei jeder Verwendung um 8 (vorher 6)",
+        "uk": "Вразливість і Крихкість, які вона накладає, — 3\nБездоганність +1\nКарта Вмінь при 80 Енергії (витрачає 80)\nШкода її Карти Вмінь зростає на 8 (було 6) з кожним використанням",
+        "ru": "Накладываемые ею Уязвимость и Хрупкость — 3\nБезупречность +1\nСпелл-карта при 80 Энергии (тратит 80)\nУрон её спелл-карты растёт на 8 (было 6) при каждом использовании",
+        "hu": "Az általa adott Sebezhetőség és Törékeny 3\nHibátlan +1\nVarázskártya 80 Energiánál (80-at használ el)\nVarázskártyája sebzése minden használatkor 8-cal nő (korábban 6)",
+        "pl": "Nakładane przez nią Wrażliwy i Kruchość wynoszą 3\nNieskazitelny Jedwab +1\nKarta Zaklęć przy 80 Energii (zużywa 80)\nObrażenia jej Karty Zaklęć rosną o 8 (wcześniej 6) przy każdym użyciu",
+        "vi": "Dễ Tổn Hại và Vụn Vỡ cô yểm thành 3\nKhông Tì Vết +1\nDùng Bài Phép khi đạt 80 Năng Lượng (tiêu hao 80)\nSát thương Bài Phép của cô tăng 8 (vốn là 6) mỗi lần sử dụng"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossYuyuko.PandoraSpringDegreeDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSpringDegree",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Spring Essence",
+      "values": {
+        "zh-Hant": "春度",
+        "ko": "춘도",
+        "es": "Esencia primaveral",
+        "fr": "Essence Printanière",
+        "de": "Frühlingsessenz",
+        "uk": "Весняна Сутність",
+        "ru": "Весенняя сущность",
+        "hu": "Tavaszi Esszencia",
+        "pl": "Wiosenna Esencja",
+        "vi": "Xuân Độ"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossYuyuko.PandoraSpringDegreeDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSpringDegree",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "When this enemy is defeated, you heal {Level} HP (even with Mortality)",
+      "values": {
+        "zh-Hant": "被擊敗時，玩家恢復{Level}點生命值(即使處於生者必滅狀態也會恢復)",
+        "ko": "이 적이 쓰러지면 체력을 {Level} 회복합니다(생자필멸 상태여도 회복)",
+        "es": "Cuando este enemigo es derrotado, te curas {Level} de vida (incluso con Ley de la mortalidad)",
+        "fr": "Quand cet ennemi est vaincu, vous récupérez {Level} points de vie (même avec Loi de la Mortalité)",
+        "de": "Wenn dieser Feind besiegt wird, heilst du {Level} Leben (auch mit Gesetz der Sterblichkeit)",
+        "uk": "Коли цього ворога переможено, відновлюєш {Level} здоров'я (навіть під дією Закону Смертності)",
+        "ru": "Когда этот враг побеждён, вы восстанавливаете {Level} здоровья (даже под действием Закона смертности)",
+        "hu": "Amikor ez az ellenfél vereséget szenved, {Level} életerőt kapsz (Halandóság Törvénye alatt is)",
+        "pl": "Gdy ten wróg zostanie pokonany, leczysz się o {Level} pkt życia (nawet pod wpływem Prawa Śmiertelności)",
+        "vi": "Khi kẻ địch này bị hạ gục, bạn hồi {Level} HP (kể cả khi có Sinh Giả Tất Diệt)"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossYuyuko.PandoraYuyukoBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraYuyukoBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Ghost Girl of the Netherworld",
+      "values": {
+        "zh-Hant": "幽冥樓閣的亡靈少女",
+        "ko": "유명루각의 망령 소녀",
+        "es": "Joven fantasma del Inframundo",
+        "fr": "Jeune Fantôme du Monde des Morts",
+        "de": "Geistermädchen der Unterwelt",
+        "uk": "Дівчина-Привид Потойбіччя",
+        "ru": "Девушка-призрак загробного мира",
+        "hu": "A Túlvilág Szellemlánya",
+        "pl": "Upiorna Dziewczyna z Zaświatów",
+        "vi": "Thiếu Nữ Vong Linh Cõi U Minh"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossYuyuko.PandoraYuyukoBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraYuyukoBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Mortality 3 on the player on her first turn\nDefend: Block +10\nDeath butterflies: Max HP +80; Mortality they give +1; Spring Essence 8",
+      "values": {
+        "zh-Hant": "第1回合給予玩家3層生者必滅\n防禦時的格擋+10\n死蝶：最大生命值+80，施加的生者必滅+1，獲得8層春度",
+        "ko": "1턴째에 플레이어에게 생자필멸 3\n방어 시 방어 +10\n사접령: 최대 체력 +80, 부여하는 생자필멸 +1, 춘도 8",
+        "es": "Ley de la mortalidad 3 al jugador en su primer turno\nDefensa: Bloqueo +10\nMariposas de la Muerte: vida máxima +80; Ley de la mortalidad que aplican +1; Esencia primaveral 8",
+        "fr": "Loi de la Mortalité 3 sur le joueur à son premier tour\nDéfense : Bouclier +10\nPapillons de la Mort : vie maximum +80 ; Loi de la Mortalité infligée +1 ; Essence Printanière 8",
+        "de": "Gesetz der Sterblichkeit 3 auf den Spieler in ihrem ersten Zug\nAbwehr: Block +10\nTodesschmetterlinge: maximales Leben +80; von ihnen verursachtes Gesetz der Sterblichkeit +1; Frühlingsessenz 8",
+        "uk": "У свій перший хід накладає на гравця Закон Смертності 3\nЗахист: Блок +10\nМетелики Смерті: максимальне здоров'я +80; Закон Смертності, який вони накладають, +1; Весняна Сутність 8",
+        "ru": "В свой первый ход накладывает на игрока Закон смертности 3\nОборона: Защита +10\nБабочки смерти: максимальное здоровье +80; накладываемый ими Закон смертности +1; Весенняя сущность 8",
+        "hu": "Első fordulójában 3 Halandóság Törvénye a játékosra\nVédelem: Blokkolás +10\nHalál Pillék: maximális életerő +80; az általuk adott Halandóság Törvénye +1; Tavaszi Esszencia 8",
+        "pl": "W swojej pierwszej turze nakłada na gracza Prawo Śmiertelności 3\nObrona: Blok +10\nMotyle Śmierci: maksymalne życie +80; nakładane przez nie Prawo Śmiertelności +1; Wiosenna Esencja 8",
+        "vi": "Lượt đầu: yểm 3 Sinh Giả Tất Diệt lên người chơi\nPhòng Thủ: Khiên +10\nTử Điệp Linh: HP tối đa +80; Sinh Giả Tất Diệt chúng yểm +1; Xuân Độ 8"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSanae.PandoraSanaeKanakoDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSanaeKanako",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Kanako's Descent",
+      "values": {
+        "zh-Hant": "乾神招來",
+        "ko": "건신초래",
+        "es": "Descenso de Kanako",
+        "fr": "Descente de Kanako",
+        "de": "Kanakos Herabkunft",
+        "uk": "Сходження Канако",
+        "ru": "Нисхождение Канако",
+        "hu": "Kanako Leszállása",
+        "pl": "Zstąpienie Kanako",
+        "vi": "Càn Thần Giáng Lâm"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSanae.PandoraSanaeKanakoDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSanaeKanako",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each Attack card you play: count +1. At 8 or more, Kanako Yasaka appears and strikes for 15 damage on the next enemy turn (Sanae's Firepower applies; one more hit per 8; striking takes 8 off the count)\nUsing your bomb: count -3 (not below 0); below 8 she vanishes\nThe number is the current count",
+      "values": {
+        "zh-Hant": "每使用1張攻擊牌計數+1。達到8以上時八坂神奈子現身，在下個敵人回合進行15點傷害的攻擊(受早苗的火力加成。每8點攻擊次數+1。攻擊後計數-8)\n使用符卡時計數-3(不會低於0)。低於8時神奈子消失\n數字為當前計數",
+        "ko": "공격 카드를 사용할 때마다 카운트 +1. 8 이상이 되면 야사카 카나코가 나타나 다음 적 턴에 피해 15의 공격을 합니다(사나에의 화력 적용, 8마다 공격 횟수 +1, 공격하면 카운트 -8)\n스펠 카드를 사용하면 카운트 -3(0 미만으로 내려가지 않음). 8 미만이 되면 카나코가 사라집니다\n숫자는 현재 카운트입니다",
+        "es": "Cada carta de ataque que juegues: contador +1. Con 8 o más, Kanako Yasaka aparece y ataca por 15 de daño en el siguiente turno enemigo (se aplica el Poder de Sanae; un golpe más por cada 8; atacar resta 8 al contador)\nUsar tu carta mágica: contador -3 (no baja de 0); por debajo de 8 desaparece\nEl número es el contador actual",
+        "fr": "Chaque carte d'attaque jouée : compteur +1. À 8 ou plus, Yasaka Kanako apparaît et frappe pour 15 dégâts au prochain tour ennemi (la Puissance de Sanae s'applique ; un coup de plus par tranche de 8 ; frapper retire 8 au compteur)\nUtiliser votre carte de sort : compteur -3 (minimum 0) ; sous 8, elle disparaît\nLe nombre est le compteur actuel",
+        "de": "Jede gespielte Angriffskarte: Zähler +1. Ab 8 erscheint Kanako Yasaka und greift im nächsten gegnerischen Zug mit 15 Schaden an (Sanaes Feuerkraft zählt; ein Treffer mehr je 8; Angreifen zieht 8 vom Zähler ab)\nDeine Zauberkarte einsetzen: Zähler -3 (nicht unter 0); unter 8 verschwindet sie\nDie Zahl ist der aktuelle Zählerstand",
+        "uk": "Кожна зіграна карта Атаки: лічильник +1. При 8 і більше з'являється Канако Ясака й у наступний хід ворогів б'є на 15 шкоди (діє Сила Санае; ще один удар за кожні 8; удар знімає з лічильника 8)\nВикористання твоєї Карти Вмінь: лічильник -3 (не нижче 0); нижче 8 вона зникає\nЧисло — поточне значення лічильника",
+        "ru": "Каждая разыгранная карта атаки: счётчик +1. При 8 и более появляется Канако Ясака и в следующий ход врагов наносит удар на 15 урона (учитывается Огневая мощь Санаэ; ещё один удар за каждые 8; удар снимает со счётчика 8)\nИспользование вашей спелл-карты: счётчик -3 (не ниже 0); ниже 8 она исчезает\nЧисло — текущее значение счётчика",
+        "hu": "Minden kijátszott Támadás kártya: számláló +1. 8 vagy több esetén megjelenik Yasaka Kanako, és az ellenfél következő fordulójában 15 sebzéssel támad (Sanae Tűzereje érvényes; minden 8 után eggyel több találat; a támadás 8-at levon a számlálóból)\nVarázskártyád használata: számláló -3 (0 alá nem megy); 8 alatt Kanako eltűnik\nA szám a jelenlegi számláló",
+        "pl": "Każda zagrana karta Ataku: licznik +1. Przy 8 lub więcej pojawia się Kanako Yasaka i w następnej turze wrogów uderza za 15 obrażeń (działa Moc Sanae; jedno uderzenie więcej za każde 8; uderzenie zdejmuje z licznika 8)\nUżycie twojej Karty Zaklęć: licznik -3 (nie poniżej 0); poniżej 8 znika\nLiczba to obecny stan licznika",
+        "vi": "Mỗi lá Tấn Công bạn chơi: bộ đếm +1. Khi đạt từ 8 trở lên, Yasaka Kanako xuất hiện và tấn công gây 15 sát thương ở lượt kế tiếp của kẻ địch (tính Hỏa Lực của Sanae; thêm 1 đòn với mỗi 8; mỗi lần tấn công trừ 8 khỏi bộ đếm)\nDùng Bài Phép: bộ đếm -3 (không dưới 0); dưới 8 thì Kanako biến mất\nCon số là giá trị bộ đếm hiện tại"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSanae.PandoraSanaeSuwakoDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSanaeSuwako",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Suwako's Descent",
+      "values": {
+        "zh-Hant": "坤神招來",
+        "ko": "곤신초래",
+        "es": "Descenso de Suwako",
+        "fr": "Descente de Suwako",
+        "de": "Suwakos Herabkunft",
+        "uk": "Сходження Сувако",
+        "ru": "Нисхождение Сувако",
+        "hu": "Suwako Leszállása",
+        "pl": "Zstąpienie Suwako",
+        "vi": "Khôn Thần Giáng Lâm"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSanae.PandoraSanaeSuwakoDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSanaeSuwako",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Each Defense card you play: count +1. At 8 or more, Suwako Moriya appears, puts Hex 1 on you and heals Sanae 50 on the next enemy turn (Hex +1 and heal +50 per 8; acting takes 8 off the count)\nUsing your bomb: count -3 (not below 0); below 8 she vanishes\nThe number is the current count",
+      "values": {
+        "zh-Hant": "每使用1張防禦牌計數+1。達到8以上時洩矢諏訪子現身，在下個敵人回合給予玩家1層作祟，並為早苗恢復50點生命值(每8點作祟+1、恢復+50。行動後計數-8)\n使用符卡時計數-3(不會低於0)。低於8時諏訪子消失\n數字為當前計數",
+        "ko": "방어 카드를 사용할 때마다 카운트 +1. 8 이상이 되면 모리야 스와코가 나타나 다음 적 턴에 플레이어에게 방해를 1 부여하고 사나에의 체력을 50 회복합니다(8마다 방해 +1, 회복 +50, 행동하면 카운트 -8)\n스펠 카드를 사용하면 카운트 -3(0 미만으로 내려가지 않음). 8 미만이 되면 스와코가 사라집니다\n숫자는 현재 카운트입니다",
+        "es": "Cada carta de defensa que juegues: contador +1. Con 8 o más, Suwako Moriya aparece, te aplica 1 de Maldecir y cura 50 a Sanae en el siguiente turno enemigo (Maldecir +1 y curación +50 por cada 8; actuar resta 8 al contador)\nUsar tu carta mágica: contador -3 (no baja de 0); por debajo de 8 desaparece\nEl número es el contador actual",
+        "fr": "Chaque carte de défense jouée : compteur +1. À 8 ou plus, Moriya Suwako apparaît, vous inflige Maléfice 1 et soigne Sanae de 50 au prochain tour ennemi (Maléfice +1 et soin +50 par tranche de 8 ; agir retire 8 au compteur)\nUtiliser votre carte de sort : compteur -3 (minimum 0) ; sous 8, elle disparaît\nLe nombre est le compteur actuel",
+        "de": "Jede gespielte Abwehrkarte: Zähler +1. Ab 8 erscheint Suwako Moriya, belegt dich im nächsten gegnerischen Zug mit 1 Hex und heilt Sanae um 50 (Hex +1 und Heilung +50 je 8; Handeln zieht 8 vom Zähler ab)\nDeine Zauberkarte einsetzen: Zähler -3 (nicht unter 0); unter 8 verschwindet sie\nDie Zahl ist der aktuelle Zählerstand",
+        "uk": "Кожна зіграна карта Захисту: лічильник +1. При 8 і більше з'являється Сувако Морія й у наступний хід ворогів накладає на тебе Наврочення 1 та відновлює Санае 50 здоров'я (Наврочення +1 і зцілення +50 за кожні 8; дія знімає з лічильника 8)\nВикористання твоєї Карти Вмінь: лічильник -3 (не нижче 0); нижче 8 вона зникає\nЧисло — поточне значення лічильника",
+        "ru": "Каждая разыгранная карта обороны: счётчик +1. При 8 и более появляется Сувако Мория и в следующий ход врагов накладывает на вас Сглаз 1 и восстанавливает Санаэ 50 здоровья (Сглаз +1 и исцеление +50 за каждые 8; действие снимает со счётчика 8)\nИспользование вашей спелл-карты: счётчик -3 (не ниже 0); ниже 8 она исчезает\nЧисло — текущее значение счётчика",
+        "hu": "Minden kijátszott Védekezés kártya: számláló +1. 8 vagy több esetén megjelenik Moriya Suwako, és az ellenfél következő fordulójában 1 Ómen kerül rád, Sanae pedig 50 életerőt kap (minden 8 után Ómen +1 és gyógyítás +50; a cselekvés 8-at levon a számlálóból)\nVarázskártyád használata: számláló -3 (0 alá nem megy); 8 alatt Suwako eltűnik\nA szám a jelenlegi számláló",
+        "pl": "Każda zagrana karta Obrony: licznik +1. Przy 8 lub więcej pojawia się Suwako Moriya i w następnej turze wrogów nakłada na ciebie Zapeszenie 1 oraz leczy Sanae o 50 (Zapeszenie +1 i leczenie +50 za każde 8; działanie zdejmuje z licznika 8)\nUżycie twojej Karty Zaklęć: licznik -3 (nie poniżej 0); poniżej 8 znika\nLiczba to obecny stan licznika",
+        "vi": "Mỗi lá Phòng Thủ bạn chơi: bộ đếm +1. Khi đạt từ 8 trở lên, Moriya Suwako xuất hiện, ở lượt kế tiếp của kẻ địch yểm 1 Quấy Nhiễu lên bạn và hồi 50 HP cho Sanae (mỗi 8: Quấy Nhiễu +1 và hồi thêm 50; mỗi lần hành động trừ 8 khỏi bộ đếm)\nDùng Bài Phép: bộ đếm -3 (không dưới 0); dưới 8 thì Suwako biến mất\nCon số là giá trị bộ đếm hiện tại"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSanae.PandoraSanaeBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSanaeBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Wind Priestess",
+      "values": {
+        "zh-Hant": "被祭祀的風之人",
+        "ko": "바람의 무녀",
+        "es": "Sacerdotisa del viento",
+        "fr": "Prêtresse du Vent",
+        "de": "Windpriesterin",
+        "uk": "Жриця Вітру",
+        "ru": "Жрица ветра",
+        "hu": "A Szél Papnője",
+        "pl": "Kapłanka Wiatru",
+        "vi": "Nữ Tư Tế Của Gió"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSanae.PandoraSanaeBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSanaeBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Fights with the power of the two gods of the Moriya Shrine\nCuriosity 3\n+1 Moon Silence card\nHeal +50",
+      "values": {
+        "zh-Hant": "藉助守矢神社二柱神明之力戰鬥\n我很好奇！變為3\n寂靜月光的追加數量+1\n恢復量+50",
+        "ko": "모리야 신사의 두 신의 힘을 빌려 싸웁니다\n저, 신경쓰여요! 3\n고요한 달빛 추가 장수 +1\n회복량 +50",
+        "es": "Lucha con el poder de los dos dioses del santuario Moriya\n¡Soy muy curiosa! 3\n+1 carta de Luz lunar serena\nCuración +50",
+        "fr": "Combat avec le pouvoir des deux dieux du sanctuaire Moriya\nJe Suis Vraiment Curieuse ! 3\n+1 carte Clair de Lune Calme\nSoin +50",
+        "de": "Kämpft mit der Macht der zwei Götter des Moriya-Schreins\nIch bin neugierig! 3\n+1 Karte Stilles Mondlicht\nHeilung +50",
+        "uk": "Б'ється силою двох богів Храму Морії\nМені Дуже Цікаво! 3\n+1 карта «Тихе Місячне Сяйво»\nЗцілення +50",
+        "ru": "Сражается силой двух богов храма Мория\nМне очень любопытно! 3\n+1 карта «Приглушённый лунный свет»\nИсцеление +50",
+        "hu": "A Moriya Szentély két istenének erejével harcol\nIgazán Érdekel! 3\n+1 Csendes Holdfény kártya\nGyógyítás +50",
+        "pl": "Walczy mocą dwóch bogów Świątyni Moriyi\nJestem Naprawdę Ciekawa! 3\n+1 karta Cicha Noc\nLeczenie +50",
+        "vi": "Chiến đấu bằng sức mạnh của hai vị thần Thủ Thỉ Thần Xã\nMình Rất Tò Mò! 3\n+1 lá Ánh Trăng Im Lặng\nHồi phục +50"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossRemilia.PandoraRemiliaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraRemiliaBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Eternal Scarlet Moon",
+      "values": {
+        "zh-Hant": "永遠鮮紅的幼月",
+        "ko": "영원히 붉은 어린 달",
+        "es": "La eternamente joven luna escarlata",
+        "fr": "Lune Écarlate Éternellement Jeune",
+        "de": "Der ewig junge, scharlachrote Mond",
+        "uk": "Вічномолодий Багряний Місяць",
+        "ru": "Вечно молодая Алая Луна",
+        "hu": "Az Örökké Fiatal Bíborhold",
+        "pl": "Wiecznie Młody Szkarłatny Księżyc",
+        "vi": "Mặt Trăng Máu Vĩnh Hằng Trẻ Tuổi"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossRemilia.PandoraRemiliaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraRemiliaBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Scarlet Destiny allows 1 more card\nScarlet Destiny ends your turn: she gains 3 Firepower and you lose 5 HP\nFirepower +1 and Vampire at the start\nHeals 10 HP every turn\nScarlet Devil: she calls 2 Bat Lords\nWhen you use your bomb, Scarlet Destiny allows 3 more cards",
+      "values": {
+        "zh-Hant": "緋色命運的張數+1\n因緋色命運結束回合時，獲得3層火力，玩家失去5點生命\n開始時獲得1層火力和吸血鬼\n每回合恢復10點生命值\n緋紅惡魔時召喚2只蝙蝠之王\n玩家使用符卡時，緋色命運的剩餘張數+3",
+        "ko": "비색의 운명 장수 +1\n비색의 운명으로 턴이 끝나면 화력 +3, 플레이어는 체력을 5 잃습니다\n시작 시 화력 +1과 흡혈귀\n매 턴 체력 10 회복\n스칼렛 데빌: 대장 박쥐 2마리 소환\n플레이어가 스펠 카드를 사용하면 비색의 운명 장수 +3",
+        "es": "Destino escarlata permite 1 carta más\nCuando Destino escarlata termina tu turno: gana 3 de Poder y pierdes 5 de vida\nPoder +1 y Vampiro al inicio\nSe cura 10 de vida cada turno\nScarlet Devil: invoca 2 Lores de los Murciélagos\nCuando usas tu carta mágica, Destino escarlata permite 3 cartas más",
+        "fr": "Destin Écarlate autorise 1 carte de plus\nQuand Destin Écarlate termine votre tour : elle gagne 3 Puissance et vous perdez 5 points de vie\nPuissance +1 et Vampire au début\nRécupère 10 points de vie à chaque tour\nDémon Écarlate : elle invoque 2 Seigneurs Chauve-souris\nQuand vous utilisez votre carte de sort, Destin Écarlate autorise 3 cartes de plus",
+        "de": "Scharlachrotes Schicksal erlaubt 1 Karte mehr\nWenn Scharlachrotes Schicksal deinen Zug beendet: Sie erhält 3 Feuerkraft und du verlierst 5 Leben\nFeuerkraft +1 und Vampir zu Beginn\nHeilt jeden Zug 10 Leben\nScarlet Devil: Sie ruft 2 Herren der Fledermäuse\nWenn du deine Zauberkarte einsetzt, erlaubt Scharlachrotes Schicksal 3 Karten mehr",
+        "uk": "Багряна Доля дозволяє на 1 карту більше\nКоли Багряна Доля завершує твій хід: вона отримує 3 Сили, а ти втрачаєш 5 здоров'я\nНа початку: Сила +1 і Вампір\nЩоходу відновлює 10 здоров'я\nБагряний Демон: викликає двох Лордів Лиликів\nКоли ти використовуєш Карту Вмінь, Багряна Доля дозволяє на 3 карти більше",
+        "ru": "Алая судьба позволяет на 1 карту больше\nКогда Алая судьба заканчивает ваш ход: она получает 3 Огневой мощи, а вы теряете 5 здоровья\nВ начале: Огневая мощь +1 и Вампиризм\nКаждый ход восстанавливает 10 здоровья\nАлый дьявол: призывает двух Повелителей летучих мышей\nКогда вы используете спелл-карту, Алая судьба позволяет на 3 карты больше",
+        "hu": "A Bíbor Sors 1-gyel több kártyát enged\nHa a Bíbor Sors véget vet a fordulódnak: 3 Tűzerőt kap, te pedig 5 életerőt veszítesz\nKezdéskor Tűzerő +1 és Vámpír\nMinden fordulóban 10 életerőt gyógyul\nScarlet Devil: 2 Denev-urat hív\nHa használod a Varázskártyádat, a Bíbor Sors 3-mal több kártyát enged",
+        "pl": "Szkarłatne Przeznaczenie pozwala na 1 kartę więcej\nGdy Szkarłatne Przeznaczenie kończy twoją turę: zyskuje ona 3 Mocy, a ty tracisz 5 punktów życia\nNa początku: Moc +1 i Vampir\nCo turę leczy 10 punktów życia\nSzkarłatny Diabeł: przywołuje 2 Lordów Nietoperzy\nGdy użyjesz Karty Zaklęć, Szkarłatne Przeznaczenie pozwala na 3 karty więcej",
+        "vi": "Vận Mệnh Đỏ Thẫm cho phép thêm 1 lá\nKhi Vận Mệnh Đỏ Thẫm kết thúc lượt của bạn: cô nhận 3 Hỏa Lực và bạn mất 5 HP\nBắt đầu với Hỏa Lực +1 và Hấp Huyết\nHồi 10 HP mỗi lượt\nScarlet Devil: cô gọi 2 Lãnh Chúa Dơi\nKhi bạn dùng Bài Phép, Vận Mệnh Đỏ Thẫm cho phép thêm 3 lá"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "Adventure",
+      "type": "DreadMode.SagumeEvent.PandoraSagumeDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSagume",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume Kishin",
+      "values": {
+        "zh-Hant": "稀神探女",
+        "ko": "키신 사구메",
+        "es": "Sagume Kishin",
+        "fr": "Kishin Sagume",
+        "de": "Sagume Kishin",
+        "uk": "Саґуме Кішін",
+        "ru": "Сагумэ Кисин",
+        "hu": "Kishin Sagume",
+        "pl": "Sagume Kishin",
+        "vi": "Kishin Sagume"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "Adventure",
+      "type": "DreadMode.SagumeEvent.PandoraSagumeDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSagume",
+        "Title"
+      ],
+      "sourceLocale": "en",
+      "source": "Words in Reverse",
+      "values": {
+        "zh-Hant": "顛倒的話語",
+        "ko": "거꾸로 된 말",
+        "es": "Palabras al revés",
+        "fr": "Paroles à l'Envers",
+        "de": "Umgekehrte Worte",
+        "uk": "Слова Навиворіт",
+        "ru": "Слова наоборот",
+        "hu": "Fordított Szavak",
+        "pl": "Słowa na Odwrót",
+        "vi": "Lời Nói Đảo Ngược"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "Adventure",
+      "type": "DreadMode.SagumeEvent.PandoraSagumeDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSagume",
+        "HostName"
+      ],
+      "sourceLocale": "en",
+      "source": "Sagume Kishin",
+      "values": {
+        "zh-Hant": "稀神探女",
+        "ko": "키신 사구메",
+        "es": "Sagume Kishin",
+        "fr": "Kishin Sagume",
+        "de": "Sagume Kishin",
+        "uk": "Саґуме Кішін",
+        "ru": "Сагумэ Кисин",
+        "hu": "Kishin Sagume",
+        "pl": "Sagume Kishin",
+        "vi": "Kishin Sagume"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossJunko.PandoraJunkoBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraJunkoBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Purifying Divine Spirit",
+      "values": {
+        "zh-Hant": "純化的神靈",
+        "ko": "순화하는 신령",
+        "es": "Espíritu divino purificador",
+        "fr": "Esprit Divin Purificateur",
+        "de": "Läuternder göttlicher Geist",
+        "uk": "Очищувальний Божественний Дух",
+        "ru": "Очищающий божественный дух",
+        "hu": "Tisztító Isteni Lélek",
+        "pl": "Oczyszczający Boski Duch",
+        "vi": "Thần Linh Thanh Tẩy"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossJunko.PandoraJunkoBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraJunkoBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Purification and status cards also purify Philosophy mana (this does not trigger Murderous Lily)\nMurderous Lily +1 at the start\nMurderous Lily spell: Overflowing Impurity count +10\nWhen you use your bomb, you gain 5 colorless mana",
+      "values": {
+        "zh-Hant": "純化光耀和狀態牌也會純化彩色法力(此純化不會觸發殺意的百合)\n開始時殺意的百合+1\n殺意的百合的符卡時，溢出的瑕穢的彩色法力計數+10\n玩家使用符卡時，獲得5點無色法力",
+        "ko": "순화되는 빛과 상태 카드가 무지갯빛 마나도 순화합니다(이 순화로는 살의의 백합이 발동하지 않음)\n시작 시 살의의 백합 +1\n살의의 백합 스펠 카드 사용 시 넘쳐나는 허물과 더러움 카운트 +10\n플레이어가 스펠 카드를 사용하면 무색 마나를 5 얻습니다",
+        "es": "Luz purificadora y las cartas de estado también purifican el Maná Filosofal (esto no activa Lirios de intenciones asesinas)\nLirios de intenciones asesinas +1 al inicio\nCarta mágica Lirios de intenciones asesinas: contador de Inmundicias desbordantes +10\nCuando usas tu carta mágica, ganas 5 de maná incoloro",
+        "fr": "Lumière Purifiante et les cartes de statut purifient aussi le Mana du Philosophe (cela ne déclenche pas Lys d'Intention Meurtrière)\nLys d'Intention Meurtrière +1 au début\nCarte de sort Lys d'Intention Meurtrière : compteur d'Impureté Débordante +10\nQuand vous utilisez votre carte de sort, vous gagnez 5 mana incolore",
+        "de": "Läuterndes Licht und Statuskarten läutern auch Philosophen-Mana (dies löst Mörderische Lilien nicht aus)\nMörderische Lilien +1 zu Beginn\nZauberkarte Mörderische Lilien: Zähler von Voller Unreinheiten +10\nWenn du deine Zauberkarte einsetzt, erhältst du 5 farbloses Mana",
+        "uk": "Світло Очищення і карти Статусу також очищують Філософську Ману (це не активує Вбивчі Лілії)\nНа початку: Вбивчі Лілії +1\nКарта Вмінь «Вбивчі Лілії»: лічильник Надлишкового Бруду +10\nКоли ти використовуєш Карту Вмінь, отримуєш 5 безбарвної мани",
+        "ru": "Свет очищения и карты Статуса также очищают мерцающую ману (это не активирует Смертоносную лилию)\nВ начале: Смертоносная лилия +1\nСпелл-карта «Смертоносная лилия»: счётчик Растущих пятен +10\nКогда вы используете спелл-карту, вы получаете 5 бесцветной маны",
+        "hu": "A Tisztító Fény és a Státusz kártyák a Filozófus Manáját is megtisztítják (ez a tisztítás nem aktiválja a Gyilkos Szándék Liliomjait)\nKezdéskor Gyilkos Szándék Liliomjai +1\nGyilkos Szándék Liliomjai varázskártya: Túlcsorduló Vétkek számláló +10\nHa használod a Varázskártyádat, 5 színtelen manát kapsz",
+        "pl": "Oczyszczające Światło i karty statusu oczyszczają też Manę Filozoficzną (nie aktywuje to Lilii Morderczej Intencji)\nNa początku: Lilie Morderczej Intencji +1\nKarta Zaklęć Lilie Morderczego Zamiaru: licznik Wylewającej się Nieczystości +10\nGdy użyjesz Karty Zaklęć, zyskujesz 5 bezkolorowej many",
+        "vi": "Thanh Lọc Thần Quang và lá Trạng Thái cũng Thanh Tẩy Mana Đa Sắc (lần Thanh Tẩy này không kích hoạt Sát Ý Bách Hợp)\nBắt đầu với Sát Ý Bách Hợp +1\nBài Phép Sát Ý Bách Hợp: bộ đếm Nhơ Vết Đầy Tràn +10\nKhi bạn dùng Bài Phép, bạn nhận 5 mana Vô Sắc"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaBuff",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Signal Fire of Cheating",
+      "values": {
+        "zh-Hant": "犯規的狼煙",
+        "ko": "반칙의 봉화",
+        "es": "Señal de humo de las trampas",
+        "fr": "Signal de Fumée de la Triche",
+        "de": "Rauchsignal des Schummelns",
+        "uk": "Сигнальний Вогонь Шахрайства",
+        "ru": "Сигнальный огонь жульничества",
+        "hu": "A Csalás Jelzőtüze",
+        "pl": "Ognisty Sygnał Oszustwa",
+        "vi": "Khói Hiệu Gian Lận"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaBuffDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaBuff",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "Reverse Ideology: at the start of your turn, if her HP ratio is below yours, Temporary Firepower 2 and 15 Block\nGiant Scissors: +1 at the start and every second Reverse Offense\nTool Liberator: limit 200 (+100 on a turn you use your bomb, including the extra turns of a time stop)",
+      "values": {
+        "zh-Hant": "逆轉思想：玩家回合開始時，若生命值比例低於玩家，獲得2層暫得火力和15點格擋\n巨大的單片剪刀：戰鬥開始時+1，每2次逆轉攻勢+1\n道具的解放者：上限200(玩家使用符卡的回合+100，時停的額外回合也持續)",
+        "ko": "리버스 이데올로기: 내 턴 시작 시 세이자의 체력 비율이 플레이어보다 낮으면 일시 화력 2, 방어 15\n반쪽도검가위: 시작 시 +1, 리버스 오펜시브 2회마다 +1\n도구의 해방자: 한도 200(플레이어가 스펠 카드를 사용한 턴에는 +100, 시간 정지의 추가 턴에도 이어짐)",
+        "es": "Ideología inversa: al comienzo de tu turno, si su porcentaje de vida es menor que el tuyo, Poder temporal 2 y 15 de Bloqueo\nEspada de tijera gigante: +1 al inicio y cada dos Ofensiva inversa\nLiberadora de artefactos: límite 200 (+100 en un turno en que uses tu carta mágica, incluidos los turnos extra de una parada del tiempo)",
+        "fr": "Idéologie Inversée : au début de votre tour, si son pourcentage de vie est inférieur au vôtre, Puissance Temporaire 2 et 15 de Bouclier\nLame de Ciseaux Géante : +1 au début et toutes les deux Offensive Inversée\nLibérateur d'Accessoires : limite 200 (+100 lors d'un tour où vous utilisez votre carte de sort, y compris les tours supplémentaires d'un arrêt du temps)",
+        "de": "Umgekehrte Ideologie: Zu Beginn deines Zuges, wenn ihr Lebensanteil unter deinem liegt, Temporäre Feuerkraft 2 und 15 Block\nRiesige Scherenklinge: +1 zu Beginn und bei jeder zweiten Gegenoffensive\nBefreier der Gegenstände: Limit 200 (+100 in einem Zug, in dem du deine Zauberkarte einsetzt, einschließlich der Extrazüge eines Zeitstopps)",
+        "uk": "Перевернута Ідеологія: на початку твого ходу, якщо частка її здоров'я нижча за твою, — Тимчасова Сила 2 і 15 Блоку\nВелетенське Лезо Ножиць: +1 на початку та за кожен другий Контрнаступ\nВизволитель Предметів: ліміт 200 (+100 у хід, коли ти використовуєш Карту Вмінь, включно з додатковими ходами зупинки часу)",
+        "ru": "Перевёрнутая идеология: в начале вашего хода, если её доля здоровья ниже вашей, — Временная Огневая мощь 2 и 15 Защиты\nЛезвие гигантских ножниц: +1 в начале и за каждое второе Перевёрнутое нападение\nОсвободитель всех предметов: лимит 200 (+100 в ход, когда вы используете спелл-карту, включая дополнительные ходы остановки времени)",
+        "hu": "Fordított Ideológia: a fordulód elején, ha Seija életerőaránya alacsonyabb a tiédnél, 2 Ideiglenes Tűzerő és 15 Blokkolás\nÓriási Ollóél: +1 kezdéskor és minden második Fordított Offenzívánál\nTárgyak Felszabadítója: korlát 200 (+100 abban a fordulóban, amikor használod a Varázskártyádat, beleértve az időmegállítás extra fordulóit is)",
+        "pl": "Odwrócona Ideologia: na początku twojej tury, jeśli jej procent życia jest niższy niż twój — Tymczasowa Moc 2 i 15 Bloku\nGigantyczne Ostrze Nożycy: +1 na początku i co drugą Odwrotną Ofensywę\nOswobodzicielka Przedmiotów: limit 200 (+100 w turze, w której użyjesz Karty Zaklęć, wliczając dodatkowe tury zatrzymania czasu)",
+        "vi": "Đảo Ngược Hệ Tư Tưởng: vào đầu lượt của bạn, nếu tỉ lệ HP của cô thấp hơn bạn, cô nhận 2 Hỏa Lực Tạm Thời và 15 Khiên\nMột Nửa Lưỡi Kéo Khổng Lồ: +1 khi bắt đầu và sau mỗi 2 lần Đảo Ngược Thế Công\nĐạo Cụ Giải Phóng Giả: giới hạn 200 (+100 ở lượt bạn dùng Bài Phép, kể cả các lượt phụ khi ngưng đọng thời gian)"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaCheatDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaCheat",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cheat Items",
+      "values": {
+        "zh-Hant": "犯規道具",
+        "ko": "반칙 아이템",
+        "es": "Objetos tramposos",
+        "fr": "Objets de Triche",
+        "de": "Schummelgegenstände",
+        "uk": "Шахрайські Предмети",
+        "ru": "Нечестные предметы",
+        "hu": "Csaló Tárgyak",
+        "pl": "Oszukańcze Przedmioty",
+        "vi": "Vật Phẩm Gian Lận"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaCheatDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaCheat",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start and every 3 turns after, she gets a random item (never the same twice in a row)\n<color=#8C8C8C>Jizo Substitute: negates damage twice (only one hit of a multi-hit attack). The number is the uses left</color>\n<color=#8C8C8C>Cursed Decoy Doll: calls a doll with 50 HP; each turn it gives you Temporary Firepower Down 2</color>\n<color=#8C8C8C>4-Shaku Magic Bomb: 20 damage to you at the end of her turn after 3 turns (Block works; no Graze, Vulnerable or Lock On). The number is the turns left</color>",
+      "values": {
+        "zh-Hant": "戰鬥開始時及之後每3回合，隨機獲得1件道具(不會連續獲得同一件)\n<color=#8C8C8C>替身地藏：抵消2次傷害(多段攻擊只抵消其中1段)。數字為剩餘次數</color>\n<color=#8C8C8C>詛咒的誘餌人偶：召喚一個生命值50的人偶。人偶每回合給予玩家2層暫失火力</color>\n<color=#8C8C8C>四尺魔法炸彈：3回合後正邪的回合結束時，對玩家造成20點傷害(可格擋、無法閃避、不受易傷和鎖定影響)。數字為剩餘回合</color>",
+        "ko": "시작 시와 이후 3턴마다 무작위 아이템을 1개 얻습니다(같은 아이템은 연속으로 나오지 않음)\n<color=#8C8C8C>대역 지장: 피해를 2회 무효화합니다(다단 공격은 1회분만 무효). 숫자는 남은 횟수입니다</color>\n<color=#8C8C8C>저주받은 미끼 인형: 체력 50의 인형을 불러냅니다. 인형은 매 턴 플레이어에게 일시 화력 저하를 2 부여합니다</color>\n<color=#8C8C8C>4척 매직 봄: 3턴 후 세이자의 턴 종료 시 플레이어에게 피해 20(방어 가능, 그레이즈·취약·록온 무효). 숫자는 남은 턴입니다</color>",
+        "es": "Al inicio y cada 3 turnos después, obtiene un objeto aleatorio (nunca el mismo dos veces seguidas)\n<color=#8C8C8C>Jizo sustituto: anula el daño dos veces (solo un golpe de un ataque múltiple). El número indica los usos restantes</color>\n<color=#8C8C8C>Muñeca señuelo maldita: invoca una muñeca con 50 de vida; cada turno te aplica Reducción temporal de poder 2</color>\n<color=#8C8C8C>Bomba mágica de 4 shaku: 20 de daño a ti al final de su turno tras 3 turnos (el Bloqueo funciona; sin Evasión, Vulnerable ni Marcado). El número indica los turnos restantes</color>",
+        "fr": "Au début puis tous les 3 tours, elle obtient un objet aléatoire (jamais le même deux fois de suite)\n<color=#8C8C8C>Jizo de Substitution : annule les dégâts deux fois (un seul coup d'une attaque multiple). Le nombre indique les utilisations restantes</color>\n<color=#8C8C8C>Poupée Leurre Maudite : invoque une poupée avec 50 points de vie ; à chaque tour, elle vous inflige Diminution Temporaire de Puissance 2</color>\n<color=#8C8C8C>Bombe Magique de 4 Shaku : 20 dégâts sur vous à la fin de son tour après 3 tours (le Bouclier fonctionne ; ni Esquive, ni Vulnérable, ni Verrouillé). Le nombre indique les tours restants</color>",
+        "de": "Zu Beginn und danach alle 3 Züge erhält sie einen zufälligen Gegenstand (nie zweimal hintereinander derselbe)\n<color=#8C8C8C>Ersatz-Jizo: negiert zweimal Schaden (nur einen Treffer eines Mehrfachangriffs). Die Zahl zeigt die verbleibenden Einsätze</color>\n<color=#8C8C8C>Verfluchte Lockpuppe: ruft eine Puppe mit 50 Leben; jeden Zug belegt sie dich mit Temporär Feuerkraft Senken 2</color>\n<color=#8C8C8C>4-Shaku-Magiebombe: 20 Schaden an dir am Ende ihres Zuges nach 3 Zügen (Block wirkt; kein Ausweichen, Verwundbar oder Anvisieren). Die Zahl zeigt die verbleibenden Züge</color>",
+        "uk": "На початку та кожні 3 ходи після цього вона отримує випадковий предмет (той самий — не двічі поспіль)\n<color=#8C8C8C>Джідзо-Замінник: двічі анулює шкоду (від багатоударної атаки — лише один удар). Число — залишок використань</color>\n<color=#8C8C8C>Проклята Лялька-Приманка: викликає ляльку з 50 здоров'я; щоходу вона накладає на тебе Тимчасову Втрату Сили 2</color>\n<color=#8C8C8C>Магічна Бомба на 4 Сяку: через 3 ходи наприкінці її ходу завдає тобі 20 шкоди (Блок діє; Маневр, Вразливість і Ціль — ні). Число — залишок ходів</color>",
+        "ru": "В начале и каждые 3 хода после этого она получает случайный предмет (один и тот же — не дважды подряд)\n<color=#8C8C8C>Дзидзо-заменитель: дважды отменяет урон (у многоударной атаки — только один удар). Число — оставшиеся использования</color>\n<color=#8C8C8C>Проклятая кукла-приманка: призывает куклу с 50 здоровья; каждый ход она накладывает на вас Временное понижение Огневой мощи 2</color>\n<color=#8C8C8C>Волшебная бомба в 4 сяку: через 3 хода в конце её хода наносит вам 20 урона (Защита работает; Уворот, Уязвимость и Захват — нет). Число — оставшиеся ходы</color>",
+        "hu": "Kezdéskor és utána minden 3. fordulóban kap egy véletlen tárgyat (kétszer egymás után sosem ugyanazt)\n<color=#8C8C8C>Helyettesítő Jizo: kétszer semlegesíti a sebzést (többtalálatos támadásnál csak egy találatot). A szám a hátralévő használatok száma</color>\n<color=#8C8C8C>Átkozott Csalibáb: egy 50 életerős bábut hív; a báb minden fordulóban 2 Ideiglenes Csökkentett Tűzerőt ad neked</color>\n<color=#8C8C8C>4 Shakus Varázsbomba: 3 forduló múlva, Seija fordulójának végén 20 sebzés rád (Blokkolás működik; nincs Kitérés, Sebezhetőség vagy Rögzítés). A szám a hátralévő fordulók száma</color>",
+        "pl": "Na początku i co 3 tury później otrzymuje losowy przedmiot (nigdy ten sam dwa razy z rzędu)\n<color=#8C8C8C>Zastępcze Jizo: dwukrotnie niweluje obrażenia (z ataku wielokrotnego tylko jedno trafienie). Liczba to pozostałe użycia</color>\n<color=#8C8C8C>Przeklęta Lalka-Wabik: przywołuje lalkę z 50 punktami życia; co turę nakłada na ciebie Tymczasową Utratę Mocy 2</color>\n<color=#8C8C8C>Magiczna Bomba 4 Shaku: po 3 turach na końcu jej tury zadaje ci 20 obrażeń (Blok działa; Unik, Wrażliwy i Namiar nie). Liczba to pozostałe tury</color>",
+        "vi": "Khi bắt đầu và cứ mỗi 3 lượt sau đó, cô nhận một vật phẩm ngẫu nhiên (không trùng hai lần liên tiếp)\n<color=#8C8C8C>Địa Tạng Thế Thân: vô hiệu sát thương 2 lần (đòn đánh nhiều lần chỉ được vô hiệu 1 lần). Con số là số lần còn lại</color>\n<color=#8C8C8C>Búp Bê Mồi Nhử Bị Nguyền: gọi ra một búp bê có 50 HP; mỗi lượt nó yểm 2 Tạm Giảm Hỏa Lực lên bạn</color>\n<color=#8C8C8C>Bom Ma Thuật 4 Thước: gây 20 sát thương lên bạn vào cuối lượt của cô sau 3 lượt (Khiên có tác dụng; không chịu ảnh hưởng của Né Tránh, Dễ Tổn Hại hay Bị Nhắm Tới). Con số là số lượt còn lại</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaJizoDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaJizo",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cheat Items",
+      "values": {
+        "zh-Hant": "犯規道具",
+        "ko": "반칙 아이템",
+        "es": "Objetos tramposos",
+        "fr": "Objets de Triche",
+        "de": "Schummelgegenstände",
+        "uk": "Шахрайські Предмети",
+        "ru": "Нечестные предметы",
+        "hu": "Csaló Tárgyak",
+        "pl": "Oszukańcze Przedmioty",
+        "vi": "Vật Phẩm Gian Lận"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaJizoDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaJizo",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start and every 3 turns after, she gets a random item (never the same twice in a row)\n<color=#EFC851FF>(held) Jizo Substitute: negates damage twice (only one hit of a multi-hit attack). The number is the uses left</color>\n<color=#8C8C8C>Cursed Decoy Doll: calls a doll with 50 HP; each turn it gives you Temporary Firepower Down 2</color>\n<color=#8C8C8C>4-Shaku Magic Bomb: 20 damage to you at the end of her turn after 3 turns (Block works; no Graze, Vulnerable or Lock On). The number is the turns left</color>",
+      "values": {
+        "zh-Hant": "戰鬥開始時及之後每3回合，隨機獲得1件道具(不會連續獲得同一件)\n<color=#EFC851FF>(持有中) 替身地藏：抵消2次傷害(多段攻擊只抵消其中1段)。數字為剩餘次數</color>\n<color=#8C8C8C>詛咒的誘餌人偶：召喚一個生命值50的人偶。人偶每回合給予玩家2層暫失火力</color>\n<color=#8C8C8C>四尺魔法炸彈：3回合後正邪的回合結束時，對玩家造成20點傷害(可格擋、無法閃避、不受易傷和鎖定影響)。數字為剩餘回合</color>",
+        "ko": "시작 시와 이후 3턴마다 무작위 아이템을 1개 얻습니다(같은 아이템은 연속으로 나오지 않음)\n<color=#EFC851FF>(보유 중) 대역 지장: 피해를 2회 무효화합니다(다단 공격은 1회분만 무효). 숫자는 남은 횟수입니다</color>\n<color=#8C8C8C>저주받은 미끼 인형: 체력 50의 인형을 불러냅니다. 인형은 매 턴 플레이어에게 일시 화력 저하를 2 부여합니다</color>\n<color=#8C8C8C>4척 매직 봄: 3턴 후 세이자의 턴 종료 시 플레이어에게 피해 20(방어 가능, 그레이즈·취약·록온 무효). 숫자는 남은 턴입니다</color>",
+        "es": "Al inicio y cada 3 turnos después, obtiene un objeto aleatorio (nunca el mismo dos veces seguidas)\n<color=#EFC851FF>(en posesión) Jizo sustituto: anula el daño dos veces (solo un golpe de un ataque múltiple). El número indica los usos restantes</color>\n<color=#8C8C8C>Muñeca señuelo maldita: invoca una muñeca con 50 de vida; cada turno te aplica Reducción temporal de poder 2</color>\n<color=#8C8C8C>Bomba mágica de 4 shaku: 20 de daño a ti al final de su turno tras 3 turnos (el Bloqueo funciona; sin Evasión, Vulnerable ni Marcado). El número indica los turnos restantes</color>",
+        "fr": "Au début puis tous les 3 tours, elle obtient un objet aléatoire (jamais le même deux fois de suite)\n<color=#EFC851FF>(détenu) Jizo de Substitution : annule les dégâts deux fois (un seul coup d'une attaque multiple). Le nombre indique les utilisations restantes</color>\n<color=#8C8C8C>Poupée Leurre Maudite : invoque une poupée avec 50 points de vie ; à chaque tour, elle vous inflige Diminution Temporaire de Puissance 2</color>\n<color=#8C8C8C>Bombe Magique de 4 Shaku : 20 dégâts sur vous à la fin de son tour après 3 tours (le Bouclier fonctionne ; ni Esquive, ni Vulnérable, ni Verrouillé). Le nombre indique les tours restants</color>",
+        "de": "Zu Beginn und danach alle 3 Züge erhält sie einen zufälligen Gegenstand (nie zweimal hintereinander derselbe)\n<color=#EFC851FF>(im Besitz) Ersatz-Jizo: negiert zweimal Schaden (nur einen Treffer eines Mehrfachangriffs). Die Zahl zeigt die verbleibenden Einsätze</color>\n<color=#8C8C8C>Verfluchte Lockpuppe: ruft eine Puppe mit 50 Leben; jeden Zug belegt sie dich mit Temporär Feuerkraft Senken 2</color>\n<color=#8C8C8C>4-Shaku-Magiebombe: 20 Schaden an dir am Ende ihres Zuges nach 3 Zügen (Block wirkt; kein Ausweichen, Verwundbar oder Anvisieren). Die Zahl zeigt die verbleibenden Züge</color>",
+        "uk": "На початку та кожні 3 ходи після цього вона отримує випадковий предмет (той самий — не двічі поспіль)\n<color=#EFC851FF>(має) Джідзо-Замінник: двічі анулює шкоду (від багатоударної атаки — лише один удар). Число — залишок використань</color>\n<color=#8C8C8C>Проклята Лялька-Приманка: викликає ляльку з 50 здоров'я; щоходу вона накладає на тебе Тимчасову Втрату Сили 2</color>\n<color=#8C8C8C>Магічна Бомба на 4 Сяку: через 3 ходи наприкінці її ходу завдає тобі 20 шкоди (Блок діє; Маневр, Вразливість і Ціль — ні). Число — залишок ходів</color>",
+        "ru": "В начале и каждые 3 хода после этого она получает случайный предмет (один и тот же — не дважды подряд)\n<color=#EFC851FF>(есть) Дзидзо-заменитель: дважды отменяет урон (у многоударной атаки — только один удар). Число — оставшиеся использования</color>\n<color=#8C8C8C>Проклятая кукла-приманка: призывает куклу с 50 здоровья; каждый ход она накладывает на вас Временное понижение Огневой мощи 2</color>\n<color=#8C8C8C>Волшебная бомба в 4 сяку: через 3 хода в конце её хода наносит вам 20 урона (Защита работает; Уворот, Уязвимость и Захват — нет). Число — оставшиеся ходы</color>",
+        "hu": "Kezdéskor és utána minden 3. fordulóban kap egy véletlen tárgyat (kétszer egymás után sosem ugyanazt)\n<color=#EFC851FF>(nála) Helyettesítő Jizo: kétszer semlegesíti a sebzést (többtalálatos támadásnál csak egy találatot). A szám a hátralévő használatok száma</color>\n<color=#8C8C8C>Átkozott Csalibáb: egy 50 életerős bábut hív; a báb minden fordulóban 2 Ideiglenes Csökkentett Tűzerőt ad neked</color>\n<color=#8C8C8C>4 Shakus Varázsbomba: 3 forduló múlva, Seija fordulójának végén 20 sebzés rád (Blokkolás működik; nincs Kitérés, Sebezhetőség vagy Rögzítés). A szám a hátralévő fordulók száma</color>",
+        "pl": "Na początku i co 3 tury później otrzymuje losowy przedmiot (nigdy ten sam dwa razy z rzędu)\n<color=#EFC851FF>(posiada) Zastępcze Jizo: dwukrotnie niweluje obrażenia (z ataku wielokrotnego tylko jedno trafienie). Liczba to pozostałe użycia</color>\n<color=#8C8C8C>Przeklęta Lalka-Wabik: przywołuje lalkę z 50 punktami życia; co turę nakłada na ciebie Tymczasową Utratę Mocy 2</color>\n<color=#8C8C8C>Magiczna Bomba 4 Shaku: po 3 turach na końcu jej tury zadaje ci 20 obrażeń (Blok działa; Unik, Wrażliwy i Namiar nie). Liczba to pozostałe tury</color>",
+        "vi": "Khi bắt đầu và cứ mỗi 3 lượt sau đó, cô nhận một vật phẩm ngẫu nhiên (không trùng hai lần liên tiếp)\n<color=#EFC851FF>(Đang giữ) Địa Tạng Thế Thân: vô hiệu sát thương 2 lần (đòn đánh nhiều lần chỉ được vô hiệu 1 lần). Con số là số lần còn lại</color>\n<color=#8C8C8C>Búp Bê Mồi Nhử Bị Nguyền: gọi ra một búp bê có 50 HP; mỗi lượt nó yểm 2 Tạm Giảm Hỏa Lực lên bạn</color>\n<color=#8C8C8C>Bom Ma Thuật 4 Thước: gây 20 sát thương lên bạn vào cuối lượt của cô sau 3 lượt (Khiên có tác dụng; không chịu ảnh hưởng của Né Tránh, Dễ Tổn Hại hay Bị Nhắm Tới). Con số là số lượt còn lại</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaDecoyDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaDecoy",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cheat Items",
+      "values": {
+        "zh-Hant": "犯規道具",
+        "ko": "반칙 아이템",
+        "es": "Objetos tramposos",
+        "fr": "Objets de Triche",
+        "de": "Schummelgegenstände",
+        "uk": "Шахрайські Предмети",
+        "ru": "Нечестные предметы",
+        "hu": "Csaló Tárgyak",
+        "pl": "Oszukańcze Przedmioty",
+        "vi": "Vật Phẩm Gian Lận"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaDecoyDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaDecoy",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start and every 3 turns after, she gets a random item (never the same twice in a row)\n<color=#8C8C8C>Jizo Substitute: negates damage twice (only one hit of a multi-hit attack). The number is the uses left</color>\n<color=#EFC851FF>(held) Cursed Decoy Doll: calls a doll with 50 HP; each turn it gives you Temporary Firepower Down 2</color>\n<color=#8C8C8C>4-Shaku Magic Bomb: 20 damage to you at the end of her turn after 3 turns (Block works; no Graze, Vulnerable or Lock On). The number is the turns left</color>",
+      "values": {
+        "zh-Hant": "戰鬥開始時及之後每3回合，隨機獲得1件道具(不會連續獲得同一件)\n<color=#8C8C8C>替身地藏：抵消2次傷害(多段攻擊只抵消其中1段)。數字為剩餘次數</color>\n<color=#EFC851FF>(持有中) 詛咒的誘餌人偶：召喚一個生命值50的人偶。人偶每回合給予玩家2層暫失火力</color>\n<color=#8C8C8C>四尺魔法炸彈：3回合後正邪的回合結束時，對玩家造成20點傷害(可格擋、無法閃避、不受易傷和鎖定影響)。數字為剩餘回合</color>",
+        "ko": "시작 시와 이후 3턴마다 무작위 아이템을 1개 얻습니다(같은 아이템은 연속으로 나오지 않음)\n<color=#8C8C8C>대역 지장: 피해를 2회 무효화합니다(다단 공격은 1회분만 무효). 숫자는 남은 횟수입니다</color>\n<color=#EFC851FF>(보유 중) 저주받은 미끼 인형: 체력 50의 인형을 불러냅니다. 인형은 매 턴 플레이어에게 일시 화력 저하를 2 부여합니다</color>\n<color=#8C8C8C>4척 매직 봄: 3턴 후 세이자의 턴 종료 시 플레이어에게 피해 20(방어 가능, 그레이즈·취약·록온 무효). 숫자는 남은 턴입니다</color>",
+        "es": "Al inicio y cada 3 turnos después, obtiene un objeto aleatorio (nunca el mismo dos veces seguidas)\n<color=#8C8C8C>Jizo sustituto: anula el daño dos veces (solo un golpe de un ataque múltiple). El número indica los usos restantes</color>\n<color=#EFC851FF>(en posesión) Muñeca señuelo maldita: invoca una muñeca con 50 de vida; cada turno te aplica Reducción temporal de poder 2</color>\n<color=#8C8C8C>Bomba mágica de 4 shaku: 20 de daño a ti al final de su turno tras 3 turnos (el Bloqueo funciona; sin Evasión, Vulnerable ni Marcado). El número indica los turnos restantes</color>",
+        "fr": "Au début puis tous les 3 tours, elle obtient un objet aléatoire (jamais le même deux fois de suite)\n<color=#8C8C8C>Jizo de Substitution : annule les dégâts deux fois (un seul coup d'une attaque multiple). Le nombre indique les utilisations restantes</color>\n<color=#EFC851FF>(détenu) Poupée Leurre Maudite : invoque une poupée avec 50 points de vie ; à chaque tour, elle vous inflige Diminution Temporaire de Puissance 2</color>\n<color=#8C8C8C>Bombe Magique de 4 Shaku : 20 dégâts sur vous à la fin de son tour après 3 tours (le Bouclier fonctionne ; ni Esquive, ni Vulnérable, ni Verrouillé). Le nombre indique les tours restants</color>",
+        "de": "Zu Beginn und danach alle 3 Züge erhält sie einen zufälligen Gegenstand (nie zweimal hintereinander derselbe)\n<color=#8C8C8C>Ersatz-Jizo: negiert zweimal Schaden (nur einen Treffer eines Mehrfachangriffs). Die Zahl zeigt die verbleibenden Einsätze</color>\n<color=#EFC851FF>(im Besitz) Verfluchte Lockpuppe: ruft eine Puppe mit 50 Leben; jeden Zug belegt sie dich mit Temporär Feuerkraft Senken 2</color>\n<color=#8C8C8C>4-Shaku-Magiebombe: 20 Schaden an dir am Ende ihres Zuges nach 3 Zügen (Block wirkt; kein Ausweichen, Verwundbar oder Anvisieren). Die Zahl zeigt die verbleibenden Züge</color>",
+        "uk": "На початку та кожні 3 ходи після цього вона отримує випадковий предмет (той самий — не двічі поспіль)\n<color=#8C8C8C>Джідзо-Замінник: двічі анулює шкоду (від багатоударної атаки — лише один удар). Число — залишок використань</color>\n<color=#EFC851FF>(має) Проклята Лялька-Приманка: викликає ляльку з 50 здоров'я; щоходу вона накладає на тебе Тимчасову Втрату Сили 2</color>\n<color=#8C8C8C>Магічна Бомба на 4 Сяку: через 3 ходи наприкінці її ходу завдає тобі 20 шкоди (Блок діє; Маневр, Вразливість і Ціль — ні). Число — залишок ходів</color>",
+        "ru": "В начале и каждые 3 хода после этого она получает случайный предмет (один и тот же — не дважды подряд)\n<color=#8C8C8C>Дзидзо-заменитель: дважды отменяет урон (у многоударной атаки — только один удар). Число — оставшиеся использования</color>\n<color=#EFC851FF>(есть) Проклятая кукла-приманка: призывает куклу с 50 здоровья; каждый ход она накладывает на вас Временное понижение Огневой мощи 2</color>\n<color=#8C8C8C>Волшебная бомба в 4 сяку: через 3 хода в конце её хода наносит вам 20 урона (Защита работает; Уворот, Уязвимость и Захват — нет). Число — оставшиеся ходы</color>",
+        "hu": "Kezdéskor és utána minden 3. fordulóban kap egy véletlen tárgyat (kétszer egymás után sosem ugyanazt)\n<color=#8C8C8C>Helyettesítő Jizo: kétszer semlegesíti a sebzést (többtalálatos támadásnál csak egy találatot). A szám a hátralévő használatok száma</color>\n<color=#EFC851FF>(nála) Átkozott Csalibáb: egy 50 életerős bábut hív; a báb minden fordulóban 2 Ideiglenes Csökkentett Tűzerőt ad neked</color>\n<color=#8C8C8C>4 Shakus Varázsbomba: 3 forduló múlva, Seija fordulójának végén 20 sebzés rád (Blokkolás működik; nincs Kitérés, Sebezhetőség vagy Rögzítés). A szám a hátralévő fordulók száma</color>",
+        "pl": "Na początku i co 3 tury później otrzymuje losowy przedmiot (nigdy ten sam dwa razy z rzędu)\n<color=#8C8C8C>Zastępcze Jizo: dwukrotnie niweluje obrażenia (z ataku wielokrotnego tylko jedno trafienie). Liczba to pozostałe użycia</color>\n<color=#EFC851FF>(posiada) Przeklęta Lalka-Wabik: przywołuje lalkę z 50 punktami życia; co turę nakłada na ciebie Tymczasową Utratę Mocy 2</color>\n<color=#8C8C8C>Magiczna Bomba 4 Shaku: po 3 turach na końcu jej tury zadaje ci 20 obrażeń (Blok działa; Unik, Wrażliwy i Namiar nie). Liczba to pozostałe tury</color>",
+        "vi": "Khi bắt đầu và cứ mỗi 3 lượt sau đó, cô nhận một vật phẩm ngẫu nhiên (không trùng hai lần liên tiếp)\n<color=#8C8C8C>Địa Tạng Thế Thân: vô hiệu sát thương 2 lần (đòn đánh nhiều lần chỉ được vô hiệu 1 lần). Con số là số lần còn lại</color>\n<color=#EFC851FF>(Đang giữ) Búp Bê Mồi Nhử Bị Nguyền: gọi ra một búp bê có 50 HP; mỗi lượt nó yểm 2 Tạm Giảm Hỏa Lực lên bạn</color>\n<color=#8C8C8C>Bom Ma Thuật 4 Thước: gây 20 sát thương lên bạn vào cuối lượt của cô sau 3 lượt (Khiên có tác dụng; không chịu ảnh hưởng của Né Tránh, Dễ Tổn Hại hay Bị Nhắm Tới). Con số là số lượt còn lại</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaBombDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaBomb",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cheat Items",
+      "values": {
+        "zh-Hant": "犯規道具",
+        "ko": "반칙 아이템",
+        "es": "Objetos tramposos",
+        "fr": "Objets de Triche",
+        "de": "Schummelgegenstände",
+        "uk": "Шахрайські Предмети",
+        "ru": "Нечестные предметы",
+        "hu": "Csaló Tárgyak",
+        "pl": "Oszukańcze Przedmioty",
+        "vi": "Vật Phẩm Gian Lận"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "StatusEffect",
+      "type": "DreadMode.BossSeija.PandoraSeijaBombDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraSeijaBomb",
+        "Description"
+      ],
+      "sourceLocale": "en",
+      "source": "At the start and every 3 turns after, she gets a random item (never the same twice in a row)\n<color=#8C8C8C>Jizo Substitute: negates damage twice (only one hit of a multi-hit attack). The number is the uses left</color>\n<color=#8C8C8C>Cursed Decoy Doll: calls a doll with 50 HP; each turn it gives you Temporary Firepower Down 2</color>\n<color=#EFC851FF>(held) 4-Shaku Magic Bomb: 20 damage to you at the end of her turn after 3 turns (Block works; no Graze, Vulnerable or Lock On). The number is the turns left</color>",
+      "values": {
+        "zh-Hant": "戰鬥開始時及之後每3回合，隨機獲得1件道具(不會連續獲得同一件)\n<color=#8C8C8C>替身地藏：抵消2次傷害(多段攻擊只抵消其中1段)。數字為剩餘次數</color>\n<color=#8C8C8C>詛咒的誘餌人偶：召喚一個生命值50的人偶。人偶每回合給予玩家2層暫失火力</color>\n<color=#EFC851FF>(持有中) 四尺魔法炸彈：3回合後正邪的回合結束時，對玩家造成20點傷害(可格擋、無法閃避、不受易傷和鎖定影響)。數字為剩餘回合</color>",
+        "ko": "시작 시와 이후 3턴마다 무작위 아이템을 1개 얻습니다(같은 아이템은 연속으로 나오지 않음)\n<color=#8C8C8C>대역 지장: 피해를 2회 무효화합니다(다단 공격은 1회분만 무효). 숫자는 남은 횟수입니다</color>\n<color=#8C8C8C>저주받은 미끼 인형: 체력 50의 인형을 불러냅니다. 인형은 매 턴 플레이어에게 일시 화력 저하를 2 부여합니다</color>\n<color=#EFC851FF>(보유 중) 4척 매직 봄: 3턴 후 세이자의 턴 종료 시 플레이어에게 피해 20(방어 가능, 그레이즈·취약·록온 무효). 숫자는 남은 턴입니다</color>",
+        "es": "Al inicio y cada 3 turnos después, obtiene un objeto aleatorio (nunca el mismo dos veces seguidas)\n<color=#8C8C8C>Jizo sustituto: anula el daño dos veces (solo un golpe de un ataque múltiple). El número indica los usos restantes</color>\n<color=#8C8C8C>Muñeca señuelo maldita: invoca una muñeca con 50 de vida; cada turno te aplica Reducción temporal de poder 2</color>\n<color=#EFC851FF>(en posesión) Bomba mágica de 4 shaku: 20 de daño a ti al final de su turno tras 3 turnos (el Bloqueo funciona; sin Evasión, Vulnerable ni Marcado). El número indica los turnos restantes</color>",
+        "fr": "Au début puis tous les 3 tours, elle obtient un objet aléatoire (jamais le même deux fois de suite)\n<color=#8C8C8C>Jizo de Substitution : annule les dégâts deux fois (un seul coup d'une attaque multiple). Le nombre indique les utilisations restantes</color>\n<color=#8C8C8C>Poupée Leurre Maudite : invoque une poupée avec 50 points de vie ; à chaque tour, elle vous inflige Diminution Temporaire de Puissance 2</color>\n<color=#EFC851FF>(détenu) Bombe Magique de 4 Shaku : 20 dégâts sur vous à la fin de son tour après 3 tours (le Bouclier fonctionne ; ni Esquive, ni Vulnérable, ni Verrouillé). Le nombre indique les tours restants</color>",
+        "de": "Zu Beginn und danach alle 3 Züge erhält sie einen zufälligen Gegenstand (nie zweimal hintereinander derselbe)\n<color=#8C8C8C>Ersatz-Jizo: negiert zweimal Schaden (nur einen Treffer eines Mehrfachangriffs). Die Zahl zeigt die verbleibenden Einsätze</color>\n<color=#8C8C8C>Verfluchte Lockpuppe: ruft eine Puppe mit 50 Leben; jeden Zug belegt sie dich mit Temporär Feuerkraft Senken 2</color>\n<color=#EFC851FF>(im Besitz) 4-Shaku-Magiebombe: 20 Schaden an dir am Ende ihres Zuges nach 3 Zügen (Block wirkt; kein Ausweichen, Verwundbar oder Anvisieren). Die Zahl zeigt die verbleibenden Züge</color>",
+        "uk": "На початку та кожні 3 ходи після цього вона отримує випадковий предмет (той самий — не двічі поспіль)\n<color=#8C8C8C>Джідзо-Замінник: двічі анулює шкоду (від багатоударної атаки — лише один удар). Число — залишок використань</color>\n<color=#8C8C8C>Проклята Лялька-Приманка: викликає ляльку з 50 здоров'я; щоходу вона накладає на тебе Тимчасову Втрату Сили 2</color>\n<color=#EFC851FF>(має) Магічна Бомба на 4 Сяку: через 3 ходи наприкінці її ходу завдає тобі 20 шкоди (Блок діє; Маневр, Вразливість і Ціль — ні). Число — залишок ходів</color>",
+        "ru": "В начале и каждые 3 хода после этого она получает случайный предмет (один и тот же — не дважды подряд)\n<color=#8C8C8C>Дзидзо-заменитель: дважды отменяет урон (у многоударной атаки — только один удар). Число — оставшиеся использования</color>\n<color=#8C8C8C>Проклятая кукла-приманка: призывает куклу с 50 здоровья; каждый ход она накладывает на вас Временное понижение Огневой мощи 2</color>\n<color=#EFC851FF>(есть) Волшебная бомба в 4 сяку: через 3 хода в конце её хода наносит вам 20 урона (Защита работает; Уворот, Уязвимость и Захват — нет). Число — оставшиеся ходы</color>",
+        "hu": "Kezdéskor és utána minden 3. fordulóban kap egy véletlen tárgyat (kétszer egymás után sosem ugyanazt)\n<color=#8C8C8C>Helyettesítő Jizo: kétszer semlegesíti a sebzést (többtalálatos támadásnál csak egy találatot). A szám a hátralévő használatok száma</color>\n<color=#8C8C8C>Átkozott Csalibáb: egy 50 életerős bábut hív; a báb minden fordulóban 2 Ideiglenes Csökkentett Tűzerőt ad neked</color>\n<color=#EFC851FF>(nála) 4 Shakus Varázsbomba: 3 forduló múlva, Seija fordulójának végén 20 sebzés rád (Blokkolás működik; nincs Kitérés, Sebezhetőség vagy Rögzítés). A szám a hátralévő fordulók száma</color>",
+        "pl": "Na początku i co 3 tury później otrzymuje losowy przedmiot (nigdy ten sam dwa razy z rzędu)\n<color=#8C8C8C>Zastępcze Jizo: dwukrotnie niweluje obrażenia (z ataku wielokrotnego tylko jedno trafienie). Liczba to pozostałe użycia</color>\n<color=#8C8C8C>Przeklęta Lalka-Wabik: przywołuje lalkę z 50 punktami życia; co turę nakłada na ciebie Tymczasową Utratę Mocy 2</color>\n<color=#EFC851FF>(posiada) Magiczna Bomba 4 Shaku: po 3 turach na końcu jej tury zadaje ci 20 obrażeń (Blok działa; Unik, Wrażliwy i Namiar nie). Liczba to pozostałe tury</color>",
+        "vi": "Khi bắt đầu và cứ mỗi 3 lượt sau đó, cô nhận một vật phẩm ngẫu nhiên (không trùng hai lần liên tiếp)\n<color=#8C8C8C>Địa Tạng Thế Thân: vô hiệu sát thương 2 lần (đòn đánh nhiều lần chỉ được vô hiệu 1 lần). Con số là số lần còn lại</color>\n<color=#8C8C8C>Búp Bê Mồi Nhử Bị Nguyền: gọi ra một búp bê có 50 HP; mỗi lượt nó yểm 2 Tạm Giảm Hỏa Lực lên bạn</color>\n<color=#EFC851FF>(Đang giữ) Bom Ma Thuật 4 Thước: gây 20 sát thương lên bạn vào cuối lượt của cô sau 3 lượt (Khiên có tác dụng; không chịu ảnh hưởng của Né Tránh, Dễ Tổn Hại hay Bị Nhắm Tới). Con số là số lượt còn lại</color>"
+      }
+    },
+    {
+      "kind": "direct",
+      "assembly": "DreadModeLoader",
+      "category": "EnemyUnit",
+      "type": "DreadMode.BossSeija.PandoraDecoyDollDef",
+      "method": "LoadLocalization",
+      "path": [
+        "PandoraDecoyDoll",
+        "Name"
+      ],
+      "sourceLocale": "en",
+      "source": "Cursed Decoy Doll",
+      "values": {
+        "zh-Hant": "詛咒的誘餌人偶",
+        "ko": "저주받은 미끼 인형",
+        "es": "Muñeca señuelo maldita",
+        "fr": "Poupée Leurre Maudite",
+        "de": "Verfluchte Lockpuppe",
+        "uk": "Проклята Лялька-Приманка",
+        "ru": "Проклятая кукла-приманка",
+        "hu": "Átkozott Csalibáb",
+        "pl": "Przeklęta Lalka-Wabik",
+        "vi": "Búp Bê Mồi Nhử Bị Nguyền"
+      }
+    }
+  ]
+}

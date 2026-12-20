@@ -662,10 +662,10 @@
         "es": "Pierde {Value1} de |Inconsciencia|.\nInflige {Damage} de daño.\nAplica |Débil| durante {Value2} turnos y |Vulnerable| durante {Value2} turnos.",
         "fr": "Perdez {Value1} en |Inconscience|.\nInfligez {Damage} dégât{Damage:plural one='' other='s'}.\nAppliquez {Value2} tours de |Faible| et {Value2} tours de |Vulnérable|.",
         "de": "Verliere {Value1} |Unbewusstheit|.\nVerursache {Damage} Schaden.\nFüge {Value2} Runden |Schwach| und {Value2} Runden |Verwundbar| zu.",
-        "uk": "Втрачаєш {Value1} |Несвідомості|.\nЗавдає {Damage} шкоди.\nНакладаєш |Слабкість| на {Value2} ход. На стільки ж ходів накладаєш |Вразливість|.",
-        "ru": "Потеряйте {Value1} |Бессознательности|.\nНаносит {Damage} урона.\nНаложите |Слабость| и |Уязвимость| на {Value2} ход(а) каждую.",
+        "uk": "Втрачаєш {Value1} |Несвідомості|.\nЗавдає {Damage} шкоди.\nНакладаєш |Слабкість| на {Value2:plural one='% хід' few='% ходи' many='% ходів' other='% ходу'}. На стільки ж ходів накладаєш |Вразливість|.",
+        "ru": "Потеряйте {Value1} |Бессознательности|.\nНаносит {Damage} урона.\nНаложите |Слабость| и |Уязвимость| на {Value2:plural one='% ход' few='% хода' many='% ходов' other='% хода'} каждую.",
         "hu": "Elveszítesz {Value1} |Tudattalanságot|.\n{Damage} sebzést okoz.\nAdj {Value2} környi |Gyenge| és {Value2} környi |Sebezhetőség| hatást.",
-        "pl": "Strać {Value1} |Nieświadomości|.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż |Bezsilność| na {Value2} tur oraz |Wrażliwość| na tyle samo tur.",
+        "pl": "Strać {Value1} |Nieświadomości|.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nNałóż |Bezsilność| na {Value2:plural one='% turę' few='% tury' many='% tur'} oraz |Wrażliwość| na tyle samo tur.",
         "vi": "Mất {Value1} |Vô Thức|.\nGây {Damage} sát thương.\nGây {Value2} lượt |Suy Nhược| và {Value2} lượt |Dễ Tổn Hại|."
       }
     },
@@ -837,9 +837,9 @@
         "fr": "Perdez {Value1} en |Inconscience|.\nInfligez {Damage} dégâts à tous les ennemis. Nombre de coups : {Value2}.\nGagnez {Value3} en |Esquive|.",
         "de": "Verliere {Value1} |Unbewusstheit|.\nVerursache allen Gegnern {Value2}-mal {Damage} Schaden.\nErhalte {Value3} |Ausweichen|.",
         "uk": "Втрачаєш {Value1} |Несвідомості|.\nКожен ворог отримує {Damage} шкоди за удар. Кількість ударів: {Value2}.\nОтримуєш {Value3} |Маневру|.",
-        "ru": "Потеряйте {Value1} |Бессознательности|.\nНаносит {Damage} урона всем врагам {Value2} раз(а).\nДаёт {Value3} |Уворота|.",
+        "ru": "Потеряйте {Value1} |Бессознательности|.\nНаносит {Damage} урона всем врагам {Value2:plural one='% раз' few='% раза' many='% раз' other='% раза'}.\nДаёт {Value3} |Уворота|.",
         "hu": "Elveszítesz {Value1} |Tudattalanságot|.\nMinden ellenfélnek {Value2} alkalommal {Damage} sebzést okoz.\n{Value3} |Kitérést| kapsz.",
-        "pl": "Strać {Value1} |Nieświadomości|.\nZadaj wszystkim wrogom {Damage} obrażeń. Liczba trafień: {Value2}.\nZyskaj {Value3} |Uniku|.",
+        "pl": "Strać {Value1} |Nieświadomości|.\nZadaj wszystkim wrogom {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. Liczba trafień: {Value2}.\nZyskaj {Value3} |Uniku|.",
         "vi": "Mất {Value1} |Vô Thức|.\nGây {Damage} sát thương lên tất cả kẻ địch {Value2} lần.\nNhận {Value3} |Né Tránh|."
       }
     },
@@ -1413,14 +1413,14 @@
         "zh-Hant": "保留目前的手牌一回合。\n下回合開始時，獲得{Mana}和 {Value1} 層|無意識|。",
         "ja": "現在の手札をこのターン中保留する。\n次のターン開始時、{Mana}と|無意識|{Value1}を得る。",
         "ko": "이번 턴에 현재 손의 카드를 보존합니다.\n다음 턴 시작 시, {Mana}와 |무의식|을 {Value1} 얻습니다.",
-        "es": "Este turno, Retén las cartas que tienes en la mano.\nAl inicio del próximo turno, gana {Mana} y {Value1} de |Inconsciencia|.",
+        "es": "Este turno, retén las cartas que tienes en la mano.\nAl inicio del próximo turno, gana {Mana} y {Value1} de |Inconsciencia|.",
         "fr": "Conservez votre main actuelle ce tour-ci.\nAu début du prochain tour, gagnez {Mana} et {Value1} en |Inconscience|.",
         "de": "Behalte deine aktuellen Handkarten in diesem Zug.\nErhalte zu Beginn des nächsten Zuges {Mana} und {Value1} |Unbewusstheit|.",
-        "uk": "Цього ходу Зберігаєш поточну руку.\nНа початку наступного ходу отримуєш {Mana} та {Value1} |Несвідомості|.",
+        "uk": "Цього ходу зберігаєш поточну руку.\nНа початку наступного ходу отримуєш {Mana} та {Value1} |Несвідомості|.",
         "ru": "Сохраните текущую руку в этом ходу.\nВ начале следующего хода получите {Mana} и {Value1} |Бессознательности|.",
-        "hu": "Ebben a körben Tartsd meg a kezedben lévő lapokat.\nA következő kör kezdetén {Mana} manát és {Value1} |Tudattalanságot| kapsz.",
-        "pl": "W tej turze Zatrzymaj karty trzymane teraz w ręce.\nNa początku następnej tury zyskaj {Mana} oraz {Value1} |Nieświadomości|.",
-        "vi": "Giữ Lại các thẻ hiện có trên tay trong lượt này.\nĐầu lượt sau, nhận {Mana} và {Value1} |Vô Thức|."
+        "hu": "Ebben a körben tartsd meg a kezedben lévő lapokat.\nA következő kör kezdetén {Mana} manát és {Value1} |Tudattalanságot| kapsz.",
+        "pl": "W tej turze zatrzymaj karty trzymane teraz w ręce.\nNa początku następnej tury zyskaj {Mana} oraz {Value1} |Nieświadomości|.",
+        "vi": "Giữ lại các thẻ hiện có trên tay trong lượt này.\nĐầu lượt sau, nhận {Mana} và {Value1} |Vô Thức|."
       }
     },
     {
@@ -1680,7 +1680,7 @@
         "uk": "Завдаєш {Damage} шкоди всім ворогам.\nНакладаєш {Value2} |Тимчасової Втрати Сили| на всіх ворогів.",
         "ru": "Наносит {Damage} урона всем врагам.\nНаложите {Value2} |Временного понижения Огневой мощи| на всех врагов.",
         "hu": "{Damage} sebzést okoz minden ellenfélnek.\nAdj minden ellenfélnek {Value2} |Ideiglenes Csökkentett Tűzerőt|.",
-        "pl": "Zadaj {Damage} obrażeń wszystkim wrogom.\nNałóż {Value2} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value2} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
         "vi": "Gây {Damage} sát thương lên toàn bộ kẻ địch.\nGây {Value2} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
       }
     },
@@ -1854,7 +1854,7 @@
         "uk": "Завдаєш {Damage} шкоди всім ворогам.\nЗаповнюєш руку картами |Тінь|.",
         "ru": "Наносит {Damage} урона всем врагам.\nЗаполните руку картами |Тень|.",
         "hu": "{Damage} sebzést okoz minden ellenfélnek.\nTöltsd meg a kezed |Árnyékokkal|.",
-        "pl": "Zadaj {Damage} obrażeń wszystkim wrogom.\nZapełnij rękę kartami |Cień|.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nZapełnij rękę kartami |Cień|.",
         "vi": "Gây {Damage} sát thương lên toàn bộ kẻ địch.\nThêm |Ám Ảnh| vào tay cho đến khi đầy."
       }
     },
@@ -2200,9 +2200,9 @@
         "fr": "Perdez {Value1} en |Inconscience|.\nInfligez {Damage} dégâts à tous les ennemis. Nombre de coups : {Value2}.",
         "de": "Verliere {Value1} |Unbewusstheit|.\nVerursache allen Gegnern {Value2}-mal {Damage} Schaden.",
         "uk": "Втрачаєш {Value1} |Несвідомості|.\nКожен ворог отримує {Damage} шкоди за удар. Кількість ударів: {Value2}.",
-        "ru": "Потеряйте {Value1} |Бессознательности|.\nНаносит {Damage} урона всем врагам {Value2} раз(а).",
+        "ru": "Потеряйте {Value1} |Бессознательности|.\nНаносит {Damage} урона всем врагам {Value2:plural one='% раз' few='% раза' many='% раз' other='% раза'}.",
         "hu": "Elveszítesz {Value1} |Tudattalanságot|.\nMinden ellenfélnek {Value2} alkalommal {Damage} sebzést okoz.",
-        "pl": "Strać {Value1} |Nieświadomości|.\nZadaj wszystkim wrogom {Damage} obrażeń. Liczba trafień: {Value2}.",
+        "pl": "Strać {Value1} |Nieświadomości|.\nZadaj wszystkim wrogom {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}. Liczba trafień: {Value2}.",
         "vi": "Mất {Value1} |Vô Thức|.\nGây {Damage} sát thương lên tất cả kẻ địch {Value2} lần."
       }
     },
@@ -2318,7 +2318,7 @@
         "uk": "Втрачаєш усю |Несвідомість|.\nЗа кожну втрачену одиницю |Несвідомості| завдаєш {Damage} шкоди випадковому ворогу.",
         "ru": "Потеряйте всю |Бессознательность|.\nЗа каждую потерянную единицу |Бессознательности| нанесите {Damage} урона случайному врагу.",
         "hu": "Elveszíted az összes |Tudattalanságot|.\nMinden elvesztett |Tudattalanság| után {Damage} sebzést okoz egy véletlen ellenfélnek.",
-        "pl": "Strać całą |Nieświadomość|.\nZa każdy utracony punkt |Nieświadomości| zadaj {Damage} obrażeń losowemu wrogowi.",
+        "pl": "Strać całą |Nieświadomość|.\nZa każdy utracony punkt |Nieświadomości| zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} losowemu wrogowi.",
         "vi": "Mất toàn bộ |Vô Thức|.\nVới mỗi điểm |Vô Thức| mất đi, gây {Damage} sát thương lên một kẻ địch ngẫu nhiên."
       }
     },
@@ -2750,10 +2750,10 @@
         "es": "Añade {Value1} cartas |p:totalmente aleatorias| a la mano. Tienen |Exilio| y son |Etéreas|, cuestan {Mana} menos y su coste se puede pagar con maná de cualquier color.",
         "fr": "Ajoutez {Value1} cartes |p:entièrement aléatoires| à votre main. Elles ont |Exil| et |Éthéré|, coûtent {Mana} de moins et peuvent être payées avec du mana de n’importe quelle couleur.",
         "de": "Füge deiner Hand {Value1} |p:völlig zufällige| Karten hinzu. Sie haben |Exil| und |Ätherisch|, kosten {Mana} weniger und lassen sich mit Mana beliebiger Farben bezahlen.",
-        "uk": "Додаєш до руки {Value1} |p:цілком випадкових| карт. Вони мають властивості |Знищується| та |Ефемерна|, коштують на {Mana} менше й оплачуються маною будь-якого кольору.",
-        "ru": "Добавьте в руку {Value1} |p:полностью случайных| карт. У них есть |Изгнание| и |Эфирность|. Они стоят на {Mana} меньше, и их можно оплатить маной любого цвета.",
+        "uk": "Додаєш до руки |p:цілком випадкові| карти ({Value1} шт.). Вони мають властивості |Знищується| та |Ефемерна|, коштують на {Mana} менше й оплачуються маною будь-якого кольору.",
+        "ru": "Добавьте в руку |p:полностью случайные| карты ({Value1} шт.). У них есть |Изгнание| и |Эфирность|. Они стоят на {Mana} меньше, и их можно оплатить маной любого цвета.",
         "hu": "Adj {Value1} |p:teljesen véletlen| lapot a kezedhez. |Száműz| és |Éteri| tulajdonságuk van, {Mana} manával kevesebbe kerülnek, és bármilyen színű manával kifizethetők.",
-        "pl": "Dodaj do ręki {Value1} |p:całkowicie losowych| kart. Mają |Wygnanie| i |Eteryczność|, kosztują o {Mana} mniej, a ich koszt można zapłacić maną dowolnego koloru.",
+        "pl": "Dodaj do ręki |p:całkowicie losowe| karty w liczbie {Value1}. Mają |Wygnanie| i |Eteryczność|, kosztują o {Mana} mniej, a ich koszt można zapłacić maną dowolnego koloru.",
         "vi": "Thêm {Value1} thẻ |p:hoàn toàn ngẫu nhiên| vào tay. Chúng có |Trục Xuất| và |Hư Vô|, giảm {Mana} chi phí và có thể thanh toán bằng mana màu bất kỳ."
       }
     },
@@ -3159,7 +3159,7 @@
         "uk": "Завдаєш {Damage} шкоди за кожну витрату {Mana}.\nЯкщо витрачено щонайменше {Value1} мани, ефект подвоюється.",
         "ru": "За каждую трату {Mana} нанесите {Damage} урона.\nЕсли потрачено не менее {Value1} маны, удвойте этот эффект.",
         "hu": "Minden elköltött {Mana} után {Damage} sebzést okoz.\nHa legalább {Value1} manát költöttél, duplázd meg ezt a hatást.",
-        "pl": "Za każde wydane {Mana} zadaj {Damage} obrażeń.\nJeśli wydano co najmniej {Value1} punktów many, podwój ten efekt.",
+        "pl": "Za każde wydane {Mana} zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'}.\nJeśli wydano co najmniej {Value1:plural one='% punkt' few='% punkty' many='% punktów'} many, podwój ten efekt.",
         "vi": "Với mỗi {Mana} đã tiêu, gây {Damage} sát thương.\nNếu đã tiêu ít nhất {Value1} mana, nhân đôi hiệu ứng này."
       }
     },
@@ -3214,10 +3214,10 @@
         "es": "Elige {Value1} cartas de la pila de robo.\n|Exílialas| y añade el mismo número de |Agujas persuasivas| a la pila de robo.",
         "fr": "Choisissez {Value1} cartes dans la pioche.\n|Exilez-les|, puis ajoutez autant d’|Aiguilles de Persuasion| à la pioche.",
         "de": "Wähle {Value1} Karten vom Nachziehstapel.\nSchicke sie ins |Exil| und füge dem Nachziehstapel ebenso viele |Überzeugungsnadeln| hinzu.",
-        "uk": "Обираєш {Value1} карт зі стосу добору.\n|Знищуєш| їх і додаєш стільки ж карт |Ритуальна Голка| до стосу добору.",
-        "ru": "Выберите {Value1} карт из колоды добора.\n|Изгоните| их и добавьте в колоду добора столько же карт |Усмиряющая игла|.",
+        "uk": "Обираєш {Value1:plural one='% карту' few='% карти' many='% карт' other='% карти'} зі стосу добору.\n|Знищуєш| їх і додаєш стільки ж карт |Ритуальна Голка| до стосу добору.",
+        "ru": "Выберите {Value1:plural one='% карту' few='% карты' many='% карт' other='% карты'} из колоды добора.\n|Изгоните| их и добавьте в колоду добора столько же карт |Усмиряющая игла|.",
         "hu": "Válassz {Value1} lapot a húzópakliból.\n|Száműzd| őket, majd adj ugyanannyi |Meggyőző Tűt| a húzópaklihoz.",
-        "pl": "Wybierz {Value1} kart ze stosu dobierania.\n|Wygnaj| je i dodaj tyle samo |Igieł Perswazji| do stosu dobierania.",
+        "pl": "Wybierz {Value1:plural one='% kartę' few='% karty' many='% kart'} ze stosu dobierania.\n|Wygnaj| je i dodaj tyle samo |Igieł Perswazji| do stosu dobierania.",
         "vi": "Chọn {Value1} thẻ từ chồng bài rút.\n|Trục Xuất| chúng, rồi thêm một số lượng |Kim Châm Thuyết Phục| tương đương vào chồng bài rút."
       }
     },
@@ -3243,10 +3243,10 @@
         "es": "Elige {Value1} cartas de la pila de robo.\n|Exílialas| y añade el mismo número de |Agujas persuasivas| a la pila de robo. Las cartas añadidas tienen |Reponer|.",
         "fr": "Choisissez {Value1} cartes dans la pioche.\n|Exilez-les|, puis ajoutez autant d’|Aiguilles de Persuasion| à la pioche. Les cartes ajoutées ont |Renfloue|.",
         "de": "Wähle {Value1} Karten vom Nachziehstapel.\nSchicke sie ins |Exil| und füge dem Nachziehstapel ebenso viele |Überzeugungsnadeln| hinzu. Die hinzugefügten Karten haben |Nachschub|.",
-        "uk": "Обираєш {Value1} карт зі стосу добору.\n|Знищуєш| їх і додаєш стільки ж карт |Ритуальна Голка| до стосу добору. Додані карти мають властивість |Поповнюється|.",
-        "ru": "Выберите {Value1} карт из колоды добора.\n|Изгоните| их и добавьте в колоду добора столько же карт |Усмиряющая игла|. Добавленные карты имеют |Добор|.",
+        "uk": "Обираєш {Value1:plural one='% карту' few='% карти' many='% карт' other='% карти'} зі стосу добору.\n|Знищуєш| їх і додаєш стільки ж карт |Ритуальна Голка| до стосу добору. Додані карти мають властивість |Поповнюється|.",
+        "ru": "Выберите {Value1:plural one='% карту' few='% карты' many='% карт' other='% карты'} из колоды добора.\n|Изгоните| их и добавьте в колоду добора столько же карт |Усмиряющая игла|. Добавленные карты имеют |Добор|.",
         "hu": "Válassz {Value1} lapot a húzópakliból.\n|Száműzd| őket, majd adj ugyanannyi |Meggyőző Tűt| a húzópaklihoz. A hozzáadott lapok |Újratölt| tulajdonságot kapnak.",
-        "pl": "Wybierz {Value1} kart ze stosu dobierania.\n|Wygnaj| je i dodaj tyle samo |Igieł Perswazji| do stosu dobierania. Dodane karty mają |Dopełnij|.",
+        "pl": "Wybierz {Value1:plural one='% kartę' few='% karty' many='% kart'} ze stosu dobierania.\n|Wygnaj| je i dodaj tyle samo |Igieł Perswazji| do stosu dobierania. Dodane karty mają |Dopełnij|.",
         "vi": "Chọn {Value1} thẻ từ chồng bài rút.\n|Trục Xuất| chúng, rồi thêm một số lượng |Kim Châm Thuyết Phục| tương đương vào chồng bài rút. Các thẻ được thêm có |Lấp Đầy|."
       }
     },
@@ -3884,7 +3884,7 @@
         "uk": "Втрачаєш {Value2} |Несвідомості|.\nЗавдаєш {Damage} шкоди всім ворогам.\nНакладаєш {Value1} |Тимчасової Втрати Сили| на всіх ворогів.",
         "ru": "Потеряйте {Value2} |Бессознательности|.\nНаносит {Damage} урона всем врагам.\nНаложите {Value1} |Временного понижения Огневой мощи| на всех врагов.",
         "hu": "Elveszítesz {Value2} |Tudattalanságot|.\n{Damage} sebzést okoz minden ellenfélnek.\nAdj minden ellenfélnek {Value1} |Ideiglenes Csökkentett Tűzerőt|.",
-        "pl": "Strać {Value2} |Nieświadomości|.\nZadaj {Damage} obrażeń wszystkim wrogom.\nNałóż {Value1} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
+        "pl": "Strać {Value2} |Nieświadomości|.\nZadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nNałóż {Value1} |Tymczasowej Utraty Mocy| na wszystkich wrogów.",
         "vi": "Mất {Value2} |Vô Thức|.\nGây {Damage} sát thương lên toàn bộ kẻ địch.\nGây {Value1} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch."
       }
     },
@@ -3942,128 +3942,8 @@
         "uk": "Завдаєш {Damage} шкоди всім ворогам.\nЗавдаєш цю шкоду ще раз за кожну отриману цього ходу одиницю |Несвідомості|.",
         "ru": "Наносит {Damage} урона всем врагам.\nНанесите этот урон ещё раз за каждую единицу |Бессознательности|, полученную в этом ходу.",
         "hu": "{Damage} sebzést okoz minden ellenfélnek.\nAz ebben a körben kapott minden |Tudattalanság| után még egyszer okoz ennyi sebzést.",
-        "pl": "Zadaj {Damage} obrażeń wszystkim wrogom.\nZa każdy punkt |Nieświadomości| zyskany w tej turze zadaj te obrażenia jeszcze raz.",
+        "pl": "Zadaj {Damage:plural one='% obrażenie' few='% obrażenia' many='% obrażeń'} wszystkim wrogom.\nZa każdy punkt |Nieświadomości| zyskany w tej turze zadaj te obrażenia jeszcze raz.",
         "vi": "Gây {Damage} sát thương lên toàn bộ kẻ địch.\nGây thêm một đợt sát thương với mỗi điểm |Vô Thức| bạn nhận trong lượt này."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/ExhibitsEn.yaml",
-        "DirResources/ExhibitsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterExhibitA",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "First exhibit",
-      "sourceResource": "DirResources/ExhibitsEn.yaml",
-      "values": {
-        "zh-Hans": "第一件展品",
-        "zh-Hant": "第一件展品",
-        "ja": "最初の展示品",
-        "ko": "첫 번째 전시품",
-        "es": "Primera exhibición",
-        "fr": "Premier objet d’exposition",
-        "de": "Erstes Ausstellungsstück",
-        "uk": "Перший експонат",
-        "ru": "Первый экспонат",
-        "hu": "Első kiállítási tárgy",
-        "pl": "Pierwszy eksponat",
-        "vi": "Vật trưng bày thứ nhất"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/ExhibitsEn.yaml",
-        "DirResources/ExhibitsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterExhibitA",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Adds {Mana} to the mana base. Cards unique to |SampleCharacter| are added to the card pool.\nAt the start of the first turn each combat, add a |Rainbow| to the hand.",
-      "sourceResource": "DirResources/ExhibitsEn.yaml",
-      "values": {
-        "zh-Hans": "提供基础法力{Mana}。|示例角色|的专属卡牌会加入牌池。\n每场战斗的首个回合开始时，将一张|幻虹|加入手中。",
-        "zh-Hant": "提供基礎法力{Mana}。|範例角色|的專屬卡牌會加入牌池。\n每場戰鬥的首個回合開始時，將一張|幻虹|加入手中。",
-        "ja": "マナ基盤に{Mana}を加え、|サンプルキャラクター|専用のカードが出現するようになる。\n各戦闘の最初のターン開始時、|幻虹|を手札に加える。",
-        "ko": "마나 풀에 {Mana}가 추가됩니다. |샘플 캐릭터|의 전용 카드가 카드 풀에 추가됩니다.\n매 전투의 첫 턴 시작 시 |채홍|을 한 장 얻습니다.",
-        "es": "Agrega {Mana} al maná base. Las cartas exclusivas del |personaje de ejemplo| se agregan al grupo de cartas.\nAl comienzo del primer turno de cada combate, agrega un |Arcoíris| a la mano.",
-        "fr": "Ajoute {Mana} à la base de mana. Les cartes du |personnage d’exemple| sont ajoutées aux cartes disponibles.\nAu début du premier tour de chaque combat, ajoutez un |Arc-en-ciel| à la main.",
-        "de": "Fügt {Mana} der Manabasis hinzu. Die exklusiven Karten des |Beispielcharakters| werden dem Kartenpool hinzugefügt.\nFüge zu Beginn des ersten Zuges jedes Kampfes einen |Regenbogen| deiner Hand hinzu.",
-        "uk": "Додає {Mana} до загальної мани. Карти, унікальні для |персонажа-зразка|, потрапляють до вибору карт.\nНа початку першого ходу кожної битви додає |Веселку| в руку.",
-        "ru": "Добавляет {Mana} к базовой мане. В пул карт добавляются эксклюзивные карты |персонажа-примера|.\nВ начале первого хода каждого боя добавляет |Радугу| в руку.",
-        "hu": "{Mana} manát tesz a manabázisba. A |mintakarakter| egyedi kártyái bekerülnek a kártyakészletbe.\nMinden csata első fordulójának elején kézbe tesz egy |Szivárványt|.",
-        "pl": "Dodaje {Mana} do bazy many. Unikalne karty |przykładowej postaci| trafiają do puli kart.\nNa początku pierwszej tury każdej walki dodaj |Tęczę| do ręki.",
-        "vi": "Thêm {Mana} vào kho mana. Các lá bài riêng của |nhân vật mẫu| được thêm vào nguồn thẻ.\nVào đầu lượt đầu tiên của mỗi trận đấu, thêm 1 lá |Cầu Vồng| lên tay."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/ExhibitsEn.yaml",
-        "DirResources/ExhibitsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterExhibitB",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Second Exhibit",
-      "sourceResource": "DirResources/ExhibitsEn.yaml",
-      "values": {
-        "zh-Hans": "第二件展品",
-        "zh-Hant": "第二件展品",
-        "ja": "2つ目の展示品",
-        "ko": "두 번째 전시품",
-        "es": "Segunda exhibición",
-        "fr": "Deuxième objet d’exposition",
-        "de": "Zweites Ausstellungsstück",
-        "uk": "Другий експонат",
-        "ru": "Второй экспонат",
-        "hu": "Második kiállítási tárgy",
-        "pl": "Drugi eksponat",
-        "vi": "Vật trưng bày thứ hai"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "Exhibit",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/ExhibitsEn.yaml",
-        "DirResources/ExhibitsZhHans.yaml"
-      ],
-      "path": [
-        "SampleCharacterExhibitB",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Adds {Mana} to the mana base. Cards unique to |SampleCharacter| are added to the card pool.\nAt the end of {PlayerName}'s turn, increase this exhibit's counter by {Value1}.\nResets at the end of combat.",
-      "sourceResource": "DirResources/ExhibitsEn.yaml",
-      "values": {
-        "zh-Hans": "提供基础法力{Mana}。|示例角色|的专属卡牌会加入牌池。\n{PlayerName}的回合结束时，此展品的计数增加 {Value1} 。\n战斗结束时重置计数。",
-        "zh-Hant": "提供基礎法力{Mana}。|範例角色|的專屬卡牌會加入牌池。\n{PlayerName}的回合結束時，此展品的計數增加 {Value1} 。\n戰鬥結束時重置計數。",
-        "ja": "マナ基盤に{Mana}を加え、|サンプルキャラクター|専用のカードが出現するようになる。\n{PlayerName}のターン終了時、この展示品のカウントを{Value1}増やす。\n戦闘終了時にカウントをリセットする。",
-        "ko": "마나 풀에 {Mana}가 추가됩니다. |샘플 캐릭터|의 전용 카드가 카드 풀에 추가됩니다.\n{PlayerName}의 턴 종료 시 이 전시품의 카운터가 {Value1} 증가합니다.\n전투가 끝나면 카운터가 초기화됩니다.",
-        "es": "Agrega {Mana} al maná base. Las cartas exclusivas del |personaje de ejemplo| se agregan al grupo de cartas.\nAl final del turno de {PlayerName}, aumenta el contador de esta exhibición en {Value1}.\nSe reinicia al final del combate.",
-        "fr": "Ajoute {Mana} à la base de mana. Les cartes du |personnage d’exemple| sont ajoutées aux cartes disponibles.\nÀ la fin du tour de {PlayerName}, augmentez le compteur de cet objet d’exposition de {Value1}.\nIl se réinitialise à la fin du combat.",
-        "de": "Fügt {Mana} der Manabasis hinzu. Die exklusiven Karten des |Beispielcharakters| werden dem Kartenpool hinzugefügt.\nErhöhe den Zähler dieses Ausstellungsstücks am Ende des Zuges von {PlayerName} um {Value1}.\nDer Zähler wird am Ende des Kampfes zurückgesetzt.",
-        "uk": "Додає {Mana} до загальної мани. Карти, унікальні для |персонажа-зразка|, потрапляють до вибору карт.\nНаприкінці свого ходу {PlayerName} збільшує лічильник цього експоната на {Value1}.\nНаприкінці битви лічильник скидається.",
-        "ru": "Добавляет {Mana} к базовой мане. В пул карт добавляются эксклюзивные карты |персонажа-примера|.\nКогда {PlayerName} заканчивает свой ход, счётчик этого экспоната увеличивается на {Value1}.\nСчётчик сбрасывается в конце боя.",
-        "hu": "{Mana} manát tesz a manabázisba. A |mintakarakter| egyedi kártyái bekerülnek a kártyakészletbe.\n{PlayerName} fordulója végén {Value1} egységgel növeli ennek a kiállítási tárgynak a számlálóját.\nA csata végén a számláló visszaáll.",
-        "pl": "Dodaje {Mana} do bazy many. Unikalne karty |przykładowej postaci| trafiają do puli kart.\nGdy {PlayerName} kończy turę, zwiększ licznik tego eksponatu o {Value1}.\nLicznik jest resetowany na końcu walki.",
-        "vi": "Thêm {Mana} vào kho mana. Các lá bài riêng của |nhân vật mẫu| được thêm vào nguồn thẻ.\nVào cuối lượt của {PlayerName}, tăng bộ đếm của vật trưng bày này thêm {Value1}.\nBộ đếm được đặt lại khi kết thúc trận đấu."
       }
     },
     {
@@ -4180,64 +4060,6 @@
         "hu": "Hozzáad {Mana} manát az alapmanához.\nA harc kezdetén {Value1} |Tudattalanságot| kapsz.",
         "pl": "Dodaje {Mana} do bazowej many.\nNa początku walki zyskaj {Value1} |Nieświadomości|.",
         "vi": "Thêm {Mana} vào mana cơ bản.\nĐầu trận, nhận {Value1} |Vô Thức|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "JadeBox",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/JadeBoxesEn.yaml",
-        "DirResources/JadeBoxesZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearMode",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Fear Mode",
-      "sourceResource": "DirResources/JadeBoxesEn.yaml",
-      "values": {
-        "zh-Hant": "恐懼模式",
-        "ja": "恐怖モード",
-        "ko": "공포 모드",
-        "es": "Modo de miedo",
-        "fr": "Mode Peur",
-        "de": "Furchtmodus",
-        "uk": "Режим страху",
-        "ru": "Режим страха",
-        "hu": "Félelem mód",
-        "pl": "Tryb strachu",
-        "vi": "Chế Độ Sợ Hãi"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "JadeBox",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/JadeBoxesEn.yaml",
-        "DirResources/JadeBoxesZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearMode",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "You are dominated by the final boss of the current act. Only takes effect in normal and elite enemy battles. Boss battles are unaffected.",
-      "sourceResource": "DirResources/JadeBoxesEn.yaml",
-      "values": {
-        "zh-Hant": "根據本幕的最終Boss，你受到對應的支配。僅在普通敵人與精英敵人的戰鬥中生效，Boss戰不會觸發。",
-        "ja": "現在の章のボスに支配される。通常の敵とエリートとの戦闘でのみ発動する。",
-        "ko": "현재 막의 최종 보스에게 지배당합니다. 일반 적 및 정예 적과의 전투에서만 발동합니다.",
-        "es": "El jefe final del acto actual te domina. Solo surte efecto en los combates normales y de élite.",
-        "fr": "Le boss final de l’acte en cours vous domine. Cet effet s’applique uniquement aux combats normaux et d’élite.",
-        "de": "Der Endboss des aktuellen Akts beherrscht dich. Der Effekt gilt nur in normalen und Elitekämpfen.",
-        "uk": "Тебе підкорює фінальний бос поточного акту. Діє лише в боях зі звичайними й елітними ворогами.",
-        "ru": "Вас подчиняет финальный босс текущего акта. Эффект действует только в боях с обычными и элитными противниками.",
-        "hu": "Az aktuális felvonás főellenségének uralma alatt állsz. Csak normál és elit ellenfelek elleni harcban érvényes.",
-        "pl": "Ostatni boss bieżącego aktu przejmuje nad tobą kontrolę. Działa tylko w walkach ze zwykłymi i elitarnymi wrogami.",
-        "vi": "Trùm cuối của màn hiện tại chi phối bạn. Chỉ có hiệu lực khi đấu với kẻ địch thường hoặc tinh anh."
       }
     },
     {
@@ -5456,673 +5278,6 @@
         "hu": "{PlayerName} körének kezdetén {Level} |Tudattalanságot| kapsz.",
         "pl": "Na początku tury {PlayerName} zyskaj {Level} |Nieświadomości|.",
         "vi": "Đầu lượt của {PlayerName}, nhận {Level} |Vô Thức|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearReimuSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Reimu",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "博麗靈夢的支配",
-        "ja": "博麗霊夢の支配",
-        "ko": "하쿠레이 레이무의 지배",
-        "es": "Dominio de Reimu Hakurei",
-        "fr": "Domination de Hakurei Reimu",
-        "de": "Herrschaft von Reimu Hakurei",
-        "uk": "Панування: Рейму Хакурей",
-        "ru": "Власть: Рэйму Хакурэй",
-        "hu": "Hakurei Reimu uralma",
-        "pl": "Dominacja: Reimu Hakurei",
-        "vi": "Sự Thống Trị của Hakurei Reimu"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearReimuSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the end of enemy's turn, they gain |n:1| |Firepower| and |n:1| |Spirit|.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "敵人回合結束時，獲得 |n:1| 點|火力|和 |n:1| 點|靈力|。",
-        "ja": "敵は自身のターン終了時に|火力|を|n:1|、|霊力|を|n:1|得る。",
-        "ko": "적은 자신의 턴 종료 시 |화력|을 |n:1|, |영력|을 |n:1| 얻습니다.",
-        "es": "Al final del turno del enemigo, gana |n:1| de |Poder| y |n:1| de |Espíritu|.",
-        "fr": "À la fin de son tour, l’ennemi gagne |n:1| en |Puissance| et |n:1| en |Esprit|.",
-        "de": "Am Ende seines Zuges erhält der Gegner |n:1| |Feuerkraft| und |n:1| |Geist|.",
-        "uk": "Наприкінці свого ходу ворог отримує |n:1| |Сили| та |n:1| |Духу|.",
-        "ru": "В конце своего хода враг получает |n:1| |Огневой мощи| и |n:1| |Духовности|.",
-        "hu": "Köre végén az ellenfél |n:1| |Tűzerőt| és |n:1| |Lelket| kap.",
-        "pl": "Na końcu swojej tury wróg zyskuje |n:1| |Mocy| i |n:1| |Uduchowienia|.",
-        "vi": "Cuối lượt của mình, kẻ địch nhận |n:1| |Hỏa Lực| và |n:1| |Linh Lực|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearMarisaSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Marisa",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "霧雨魔理沙的支配",
-        "ja": "霧雨魔理沙の支配",
-        "ko": "키리사메 마리사의 지배",
-        "es": "Dominio de Marisa Kirisame",
-        "fr": "Domination de Kirisame Marisa",
-        "de": "Herrschaft von Marisa Kirisame",
-        "uk": "Панування: Маріса Кірісаме",
-        "ru": "Власть: Мариса Кирисамэ",
-        "hu": "Kirisame Marisa uralma",
-        "pl": "Dominacja: Marisa Kirisame",
-        "vi": "Sự Thống Trị của Kirisame Marisa"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearMarisaSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the end of your turn, shuffle a |Refracted Sunlight| into your discard pile. It loses |Ethereal|.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "你的回合結束時，將一張|折射日光|洗入棄牌堆。它失去|虛無|。",
-        "ja": "自分のターン終了時、|日の照射|1枚を捨て札に混ぜる。そのカードは|虚無|を失う。",
-        "ko": "내 턴 종료 시, |굴절된 햇빛| 한 장을 버린 카드 더미에 섞어 넣습니다. 그 카드는 |휘발성|을 잃습니다.",
-        "es": "Al final de tu turno, baraja una carta |Luz solar refractada| en tu pila de descarte. Pierde |Etéreo|.",
-        "fr": "À la fin de votre tour, mélangez une carte |Lumière Solaire Réfractée| à votre défausse. Elle perd |Éthéré|.",
-        "de": "Mische am Ende deines Zuges ein |Gebrochenes Sonnenlicht| in deinen Ablagestapel. Es verliert |Ätherisch|.",
-        "uk": "Наприкінці свого ходу замішуєш карту |Заломлене Сонячне Сяйво| у скид. Вона втрачає властивість |Ефемерна|.",
-        "ru": "В конце своего хода замешайте в сброс карту |Преломлённый солнечный свет|. Она теряет свойство |Эфирная|.",
-        "hu": "A köröd végén keverj egy |Visszavert Napfény| lapot a dobópaklidba. Elveszíti az |Éteri| tulajdonságát.",
-        "pl": "Na końcu swojej tury wtasuj |Załamane Światło| do stosu kart odrzuconych. Ta karta traci |Eteryczność|.",
-        "vi": "Cuối lượt của bạn, xáo một |Ánh Nắng Khúc Xạ| vào chồng bài bỏ. Thẻ này mất |Hư Vô|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearSakuyaSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Sakuya",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "十六夜咲夜的支配",
-        "ja": "十六夜咲夜の支配",
-        "ko": "이자요이 사쿠야의 지배",
-        "es": "Dominio de Sakuya Izayoi",
-        "fr": "Domination de Izayoi Sakuya",
-        "de": "Herrschaft von Sakuya Izayoi",
-        "uk": "Панування: Сакуя Ідзайой",
-        "ru": "Власть: Сакуя Идзаёй",
-        "hu": "Izayoi Sakuya uralma",
-        "pl": "Dominacja: Sakuya Izayoi",
-        "vi": "Sự Thống Trị của Izayoi Sakuya"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearSakuyaSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Every |n:10| cards you play, you take {Level} damage (unaffected by damage modifiers).",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "每打出 |n:10| 張牌，你受到 {Level} 點傷害，此傷害不受傷害修正影響。",
-        "ja": "カードを|n:10|枚プレイするごとに、{Level}点のダメージを受ける。このダメージは増減しない。",
-        "ko": "카드를 |n:10|장 사용할 때마다 피해를 {Level} 받습니다. 이 피해량은 변경되지 않습니다.",
-        "es": "Por cada |n:10| cartas que juegues, recibes {Level} de daño. Los modificadores de daño no lo alteran.",
-        "fr": "Toutes les |n:10| cartes jouées, vous subissez {Level} dégâts. Les modificateurs de dégâts ne s’appliquent pas.",
-        "de": "Für je |n:10| gespielte Karten erleidest du {Level} Schaden. Schadensmodifikatoren haben darauf keinen Einfluss.",
-        "uk": "За кожні |n:10| зіграних карт отримуєш {Level} шкоди. Модифікатори шкоди не діють.",
-        "ru": "За каждые |n:10| разыгранных карт вы получаете {Level} урона. Модификаторы урона не применяются.",
-        "hu": "Minden |n:10| kijátszott lap után {Level} sebzést szenvedsz. A sebzésmódosítók ezt nem befolyásolják.",
-        "pl": "Po zagraniu każdych |n:10| kart otrzymujesz {Level} obrażeń. Modyfikatory obrażeń nie mają na nie wpływu.",
-        "vi": "Cứ chơi |n:10| thẻ, bạn chịu {Level} sát thương. Các hiệu ứng điều chỉnh sát thương không tác động đến lượng này."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearCirnoSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Cirno",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "琪露諾的支配",
-        "ja": "チルノの支配",
-        "ko": "치르노의 지배",
-        "es": "Dominio de Cirno",
-        "fr": "Domination de Cirno",
-        "de": "Herrschaft von Cirno",
-        "uk": "Панування: Чірно",
-        "ru": "Власть: Чирно",
-        "hu": "Cirno uralma",
-        "pl": "Dominacja: Cirno",
-        "vi": "Sự Thống Trị của Cirno"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearCirnoSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of battle, all enemies gain |n:9| |Frost Armor|.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "戰鬥開始時，所有敵人獲得 |n:9| 層|寒冰甲|。",
-        "ja": "戦闘開始時、全ての敵は|フロストアーマー|を|n:9|得る。",
-        "ko": "전투 시작 시, 모든 적이 |얼음 갑옷|을 |n:9| 얻습니다.",
-        "es": "Al inicio del combate, todos los enemigos ganan |n:9| de |Armadura de escarcha|.",
-        "fr": "Au début du combat, tous les ennemis gagnent |n:9| en |Armure de Glace|.",
-        "de": "Zu Beginn des Kampfes erhalten alle Gegner |n:9| |Eisrüstung|.",
-        "uk": "На початку бою всі вороги отримують |n:9| |Крижаної Броні|.",
-        "ru": "В начале боя все враги получают |n:9| |Ледяной брони|.",
-        "hu": "A harc kezdetén minden ellenfél |n:9| |Fagypáncélt| kap.",
-        "pl": "Na początku walki wszyscy wrogowie zyskują |n:9| |Zbroi z Lodu|.",
-        "vi": "Đầu trận, tất cả kẻ địch nhận |n:9| |Giáp Băng|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearKoishiSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Koishi",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "古明地戀的支配",
-        "ja": "古明地こいしの支配",
-        "ko": "코메이지 코이시의 지배",
-        "es": "Dominio de Koishi Komeiji",
-        "fr": "Domination de Komeiji Koishi",
-        "de": "Herrschaft von Koishi Komeiji",
-        "uk": "Панування: Койші Комейджі",
-        "ru": "Власть: Койси Комейдзи",
-        "hu": "Komeiji Koishi uralma",
-        "pl": "Dominacja: Koishi Komeiji",
-        "vi": "Sự Thống Trị của Komeiji Koishi"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearLongSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Long",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "飯綱丸龍的支配",
-        "ja": "飯綱丸龍の支配",
-        "ko": "이즈나마루 메구무의 지배",
-        "es": "Dominio de Megumu Iizunamaru",
-        "fr": "Domination de Iizunamaru Megumu",
-        "de": "Herrschaft von Megumu Iizunamaru",
-        "uk": "Панування: Меґуму Іідзунамару",
-        "ru": "Власть: Мэгуму Иидзунамару",
-        "hu": "Iizunamaru Megumu uralma",
-        "pl": "Dominacja: Megumu Iizunamaru",
-        "vi": "Sự Thống Trị của Iizunamaru Megumu"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearLongSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "Whenever this enemy takes damage, shuffle a |Starlight| into your draw pile.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "受到傷害時，將一張|璀璨星光|洗入抽牌堆。",
-        "ja": "この敵がダメージを受けるたび、|星の煌めき|1枚を山札に混ぜる。",
-        "ko": "이 적이 피해를 받을 때마다 |찬란한 별빛| 한 장을 뽑을 카드 더미에 섞어 넣습니다.",
-        "es": "Cada vez que este enemigo reciba daño, baraja una carta |Luz estelar glamorosa| en tu pila de robo.",
-        "fr": "Chaque fois que cet ennemi subit des dégâts, mélangez une carte |Lumière des Étoiles Glamour| à votre pioche.",
-        "de": "Immer wenn dieser Gegner Schaden erleidet, mische ein |Glamouröses Sternenlicht| in deinen Nachziehstapel.",
-        "uk": "Щоразу, коли цей ворог отримує шкоду, замішуєш карту |Сліпуче Зоряне Сяйво| у стос добору.",
-        "ru": "Когда этот враг получает урон, замешайте в колоду добора карту |Манящий звёздный свет|.",
-        "hu": "Ha ez az ellenfél sérül, keverj egy |Ragyogó Csillagfény| lapot a húzópaklidba.",
-        "pl": "Za każdym razem, gdy ten wróg otrzyma obrażenia, wtasuj |Olśniewające Gwiazdy| do stosu dobierania.",
-        "vi": "Mỗi khi kẻ địch này nhận sát thương, xáo một |Ánh Sao Chói Lóa| vào chồng bài rút."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearYuyukoSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Yuyuko",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "西行寺幽幽子的支配",
-        "ja": "西行寺幽々子の支配",
-        "ko": "사이교우지 유유코의 지배",
-        "es": "Dominio de Yuyuko Saigyouji",
-        "fr": "Domination de Saigyouji Yuyuko",
-        "de": "Herrschaft von Yuyuko Saigyouji",
-        "uk": "Панування: Ююко Сайґьоджі",
-        "ru": "Власть: Ююко Сайгёдзи",
-        "hu": "Saigyouji Yuyuko uralma",
-        "pl": "Dominacja: Yuyuko Saigyouji",
-        "vi": "Sự Thống Trị của Saigyouji Yuyuko"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearYuyukoSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of your turn, gain |n:1| |Mortal Fate|.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "你的回合開始時，獲得 |n:1| 層|生者必滅|。",
-        "ja": "自分のターン開始時、|生者必滅|を|n:1|得る。",
-        "ko": "내 턴 시작 시, |생자필멸|을 |n:1| 얻습니다.",
-        "es": "Al inicio de tu turno, gana |n:1| de |Ley de la mortalidad|.",
-        "fr": "Au début de votre tour, gagnez |n:1| en |Loi de la Mortalité|.",
-        "de": "Erhalte zu Beginn deines Zuges |n:1| |Gesetz der Sterblichkeit|.",
-        "uk": "На початку свого ходу отримуєш |n:1| |Закону Смертності|.",
-        "ru": "В начале своего хода получите |n:1| |Закона смертности|.",
-        "hu": "A köröd elején |n:1| |Halandóság Törvényét| kapsz.",
-        "pl": "Na początku swojej tury zyskaj |n:1| |Prawa Śmiertelności|.",
-        "vi": "Đầu lượt của bạn, nhận |n:1| |Sinh Giả Tất Diệt|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearTianziSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Tenshi",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "比那名居天子的支配",
-        "ja": "比那名居天子の支配",
-        "ko": "히나나위 텐시의 지배",
-        "es": "Dominio de Tenshi Hinanawi",
-        "fr": "Domination de Hinanawi Tenshi",
-        "de": "Herrschaft von Tenshi Hinanawi",
-        "uk": "Панування: Тенші Хінанаві",
-        "ru": "Власть: Тэнси Хинанави",
-        "hu": "Hinanawi Tenshi uralma",
-        "pl": "Dominacja: Tenshi Hinanawi",
-        "vi": "Sự Thống Trị của Hinanawi Tenshi"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearTianziSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of battle, all enemies gain |n:5| |Peach|.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "戰鬥開始時，所有敵人獲得 |n:5| 層|仙桃|。",
-        "ja": "戦闘開始時、全ての敵は|仙桃|を|n:5|得る。",
-        "ko": "전투 시작 시, 모든 적이 |선도|를 |n:5| 얻습니다.",
-        "es": "Al inicio del combate, todos los enemigos ganan |n:5| de |Melocotón celestial|.",
-        "fr": "Au début du combat, tous les ennemis gagnent |n:5| en |Pêche Céleste|.",
-        "de": "Zu Beginn des Kampfes erhalten alle Gegner |n:5| |Himmlischer Pfirsich|.",
-        "uk": "На початку бою всі вороги отримують |n:5| |Небесного Персика|.",
-        "ru": "В начале боя все враги получают |n:5| |Небесного персика|.",
-        "hu": "A harc kezdetén minden ellenfél |n:5| |Mennyei Barackot| kap.",
-        "pl": "Na początku walki wszyscy wrogowie zyskują |n:5| |Rajskiej Brzoskwini|.",
-        "vi": "Đầu trận, tất cả kẻ địch nhận |n:5| |Đào Tiên|."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearRemiliaSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Remilia",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "蕾米莉亞的支配",
-        "ja": "レミリアの支配",
-        "ko": "레밀리아의 지배",
-        "es": "Dominio de Remilia",
-        "fr": "Domination de Remilia",
-        "de": "Herrschaft von Remilia",
-        "uk": "Панування: Ремілія",
-        "ru": "Власть: Ремилия",
-        "hu": "Remilia uralma",
-        "pl": "Dominacja: Remilia",
-        "vi": "Sự Thống Trị của Remilia"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearRemiliaSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "After you play |n:7| cards each turn, your turn is forcibly ended.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "每回合打出 |n:7| 張牌後，你的回合強制結束。",
-        "ja": "毎ターン、カードを|n:7|枚プレイすると自分のターンが強制終了する。",
-        "ko": "매 턴 카드를 |n:7|장 사용하면 턴이 강제로 종료됩니다.",
-        "es": "Cada turno, tras jugar |n:7| cartas, tu turno termina de forma forzosa.",
-        "fr": "À chaque tour, votre tour prend fin de force après que vous avez joué |n:7| cartes.",
-        "de": "Nachdem du in einem Zug |n:7| Karten gespielt hast, endet dein Zug sofort.",
-        "uk": "Щоходу після розіграшу |n:7| карт твій хід примусово завершується.",
-        "ru": "Каждый ход после розыгрыша |n:7| карт ваш ход принудительно заканчивается.",
-        "hu": "Minden körben |n:7| lap kijátszása után a köröd azonnal véget ér.",
-        "pl": "W każdej turze po zagraniu |n:7| kart twoja tura zostaje przymusowo zakończona.",
-        "vi": "Mỗi lượt, sau khi chơi |n:7| thẻ, lượt của bạn buộc phải kết thúc."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearJunkoSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Junko",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "純狐的支配",
-        "ja": "純狐の支配",
-        "ko": "순호의 지배",
-        "es": "Dominio de Junko",
-        "fr": "Domination de Junko",
-        "de": "Herrschaft von Junko",
-        "uk": "Панування: Джюнко",
-        "ru": "Власть: Дзюнко",
-        "hu": "Junko uralma",
-        "pl": "Dominacja: Junko",
-        "vi": "Sự Thống Trị của Junko"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearJunkoSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of battle, shuffle a |Pure Light| into your draw pile and discard pile.\nAt the start of your turn, add a |Pure Light| to your hand.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "戰鬥開始時，分別將一張|純粹的光芒|洗入抽牌堆和棄牌堆；\n你的回合開始時，將一張|純粹的光芒|加入手中。",
-        "ja": "戦闘開始時、|純粋なる輝き|を山札と捨て札に1枚ずつ混ぜる。\n自分のターン開始時、|純粋なる輝き|1枚を手札に加える。",
-        "ko": "전투 시작 시, 뽑을 카드 더미와 버린 카드 더미에 |순수한 광휘|를 각각 한 장씩 섞어 넣습니다.\n내 턴 시작 시, |순수한 광휘| 한 장을 손에 추가합니다.",
-        "es": "Al inicio del combate, baraja una carta |Resplandor puro| en la pila de robo y otra en la pila de descarte.\nAl inicio de tu turno, añade una carta |Resplandor puro| a tu mano.",
-        "fr": "Au début du combat, mélangez un |Éclat Pur| à la pioche et un autre à la défausse.\nAu début de votre tour, ajoutez un |Éclat Pur| à votre main.",
-        "de": "Mische zu Beginn des Kampfes je eine Karte |Pure Lichtstrahlen| in deinen Nachzieh- und deinen Ablagestapel.\nFüge deiner Hand zu Beginn deines Zuges eine Karte |Pure Lichtstrahlen| hinzu.",
-        "uk": "На початку бою замішуєш по одній карті |Сяйво Очищення| у стос добору та скид.\nНа початку свого ходу додаєш одну карту |Сяйво Очищення| до руки.",
-        "ru": "В начале боя замешайте по одной карте |Чистое сияние| в колоду добора и сброс.\nВ начале своего хода добавьте в руку одну карту |Чистое сияние|.",
-        "hu": "A harc kezdetén keverj egy-egy |Tiszta Ragyogás| lapot a húzópaklidba és a dobópaklidba.\nA köröd elején adj egy |Tiszta Ragyogás| lapot a kezedhez.",
-        "pl": "Na początku walki wtasuj po jednej karcie |Czysta Światłość| do stosu dobierania i stosu kart odrzuconych.\nNa początku swojej tury dodaj jedną kartę |Czysta Światłość| do ręki.",
-        "vi": "Đầu trận, xáo một |Thuần Túy Quang Mang| vào chồng bài rút và một thẻ nữa vào chồng bài bỏ.\nĐầu lượt của bạn, thêm một |Thuần Túy Quang Mang| vào tay."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearSanaeSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Domination of Sanae",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "東風谷早苗的支配",
-        "ja": "東風谷早苗の支配",
-        "ko": "코치야 사나에의 지배",
-        "es": "Dominio de Sanae Kochiya",
-        "fr": "Domination de Kochiya Sanae",
-        "de": "Herrschaft von Sanae Kochiya",
-        "uk": "Панування: Санае Кочія",
-        "ru": "Власть: Санаэ Котия",
-        "hu": "Kochiya Sanae uralma",
-        "pl": "Dominacja: Sanae Kochiya",
-        "vi": "Sự Thống Trị của Kochiya Sanae"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearSanaeSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the end of your turn, lose |n:2| |Spirit|.\nAt the start of the enemy turn, all enemies gain |Barrier| equal to your current stacks of |Spirit Loss|, and gain the same amount of |Block| at the start of their next turn.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "你的回合結束時，失去 |n:2| 點|靈力|；\n敵人的回合開始時，所有敵人獲得等同於你當前|失去靈力|層數的|護盾|，並在他們的下回合開始時獲得等量|格擋|。",
-        "ja": "自分のターン終了時、|霊力|を|n:2|失う。\n敵のターン開始時、全ての敵はあなたの|霊力ダウン|と同じ値の|バリア|を得る。次の敵ターン開始時、同じ値の|ブロック|を得る。",
-        "ko": "내 턴 종료 시, |영력|을 |n:2| 잃습니다.\n적 턴 시작 시, 모든 적이 내 |영력 소실| 중첩과 같은 양의 |보호막|을 얻습니다. 다음 적 턴 시작 시 같은 양의 |방어|를 얻습니다.",
-        "es": "Al final de tu turno, pierde |n:2| de |Espíritu|.\nAl inicio del turno enemigo, todos los enemigos ganan tanta |Barrera| como acumulaciones de |Reducción de espíritu| tengas. Al inicio de su siguiente turno ganan la misma cantidad de |Bloqueo|.",
-        "fr": "À la fin de votre tour, perdez |n:2| en |Esprit|.\nAu début du tour ennemi, tous les ennemis gagnent autant de |Barrière| que vous avez de cumuls d’|Esprit Diminué|. Au début de leur tour suivant, ils gagnent autant de |Bouclier|.",
-        "de": "Verliere am Ende deines Zuges |n:2| |Geist|.\nZu Beginn des gegnerischen Zuges erhalten alle Gegner so viel |Barriere|, wie du Stapel von |Geist Senken| hast. Zu Beginn ihres nächsten Zuges erhalten sie ebenso viel |Block|.",
-        "uk": "Наприкінці свого ходу втрачаєш |n:2| |Духу|.\nНа початку ходу ворогів усі вороги отримують стільки |Бар’єра|, скільки в тебе рівнів |Втрати Духу|. На початку свого наступного ходу вони отримують стільки ж |Блоку|.",
-        "ru": "В конце своего хода потеряйте |n:2| |Духовности|.\nВ начале хода врагов все враги получают столько |Барьера|, сколько у вас уровней |Бездуховности|. В начале своего следующего хода они получают столько же |Защиты|.",
-        "hu": "A köröd végén elveszítesz |n:2| |Lelket|.\nAz ellenfelek körének elején minden ellenfél annyi |Gátat| kap, ahány szintnyi |Csökkentett Lélek| van rajtad. A következő körük kezdetén ugyanennyi |Blokkolást| kapnak.",
-        "pl": "Na końcu swojej tury strać |n:2| |Uduchowienia|.\nNa początku tury wrogów wszyscy wrogowie zyskują tyle |Bariery|, ile masz poziomów |Utraty Uduchowienia|. Na początku swojej następnej tury zyskują tyle samo |Bloku|.",
-        "vi": "Cuối lượt của bạn, mất |n:2| |Linh Lực|.\nĐầu lượt của kẻ địch, tất cả kẻ địch nhận |Hộ Giáp| bằng số tầng |Giảm Linh Lực| hiện tại của bạn. Đầu lượt kế tiếp của chúng, chúng nhận lượng |Khiên| tương đương."
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearNextTurnDiscardSe",
-        "Name"
-      ],
-      "sourceLocale": "en",
-      "source": "Next Turn Discard",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "下回合棄牌",
-        "ja": "次のターンに捨てる",
-        "ko": "다음 턴에 버리기",
-        "es": "Descartar en el próximo turno",
-        "fr": "Défausse au prochain tour",
-        "de": "Im nächsten Zug abwerfen",
-        "uk": "Скидання наступного ходу",
-        "ru": "Сброс на следующем ходу",
-        "hu": "Eldobás a következő körben",
-        "pl": "Odrzucenie w następnej turze",
-        "vi": "Bỏ Thẻ Lượt Sau"
-      }
-    },
-    {
-      "kind": "yaml",
-      "category": "StatusEffect",
-      "assembly": "SampleCharacterMod_windows",
-      "resources": [
-        "DirResources/StatusEffectsEn.yaml",
-        "DirResources/StatusEffectsZhHans.yaml"
-      ],
-      "path": [
-        "WUKoishiFearNextTurnDiscardSe",
-        "Description"
-      ],
-      "sourceLocale": "en",
-      "source": "At the start of your next turn, discard a random card from your hand.",
-      "sourceResource": "DirResources/StatusEffectsEn.yaml",
-      "values": {
-        "zh-Hant": "下個回合開始時，隨機棄掉一張手牌。",
-        "ja": "次の自分のターン開始時、ランダムな手札1枚を捨てる。",
-        "ko": "다음 내 턴 시작 시, 손에서 무작위 카드 한 장을 버립니다.",
-        "es": "Al inicio de tu próximo turno, descarta una carta aleatoria de tu mano.",
-        "fr": "Au début de votre prochain tour, défaussez une carte aléatoire de votre main.",
-        "de": "Wirf zu Beginn deines nächsten Zuges eine zufällige Handkarte ab.",
-        "uk": "На початку наступного ходу скидаєш випадкову карту з руки.",
-        "ru": "В начале своего следующего хода сбросьте случайную карту из руки.",
-        "hu": "A következő köröd elején dobj el egy véletlen lapot a kezedből.",
-        "pl": "Na początku swojej następnej tury odrzuć losową kartę z ręki.",
-        "vi": "Đầu lượt sau của bạn, bỏ một thẻ ngẫu nhiên trên tay."
       }
     },
     {

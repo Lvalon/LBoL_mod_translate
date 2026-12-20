@@ -3734,18 +3734,18 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "If {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is less than the enemy's current HP,\napply |Lock On| equal to half the gold difference to that enemy.",
+      "source": "If {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is less than the enemy's current HP,\napply |Lock On| equal to the gold difference to that enemy.",
       "sourceResource": "CardsEn.yaml",
       "values": {},
       "replace": {
-        "ja": "もし{PlayerName}の<sprite=\"Point\" name=\"Gold\">が敵の現在のライフより少ない場合、\n金額差の半分に相当する|ロックオン|を敵に付与する。",
-        "ko": "{PlayerName}의 <sprite=\"Point\" name=\"Gold\">이 적의 현재 체력보다 적으면,\n금액 차이의 절반에 해당하는 |록온|을 적에게 부여합니다.",
-        "zh-Hans": "如果{PlayerName}的<sprite=\"Point\" name=\"Gold\">少于敌人的当前生命，\n对敌人施加相当于金钱差额一半的|锁定|。"
+        "ja": "もし{PlayerName}の<sprite=\"Point\" name=\"Gold\">が敵の現在のライフより少ない場合、\n金額差に相当する|ロックオン|を敵に付与する。",
+        "ko": "{PlayerName}의 <sprite=\"Point\" name=\"Gold\">이 적의 현재 체력보다 적으면,\n금액 차이에 해당하는 |록온|을 적에게 부여합니다.",
+        "zh-Hans": "如果{PlayerName}的<sprite=\"Point\" name=\"Gold\">少于敌人的当前生命，\n对敌人施加相当于金钱差额的|锁定|。"
       },
       "authorText": {
-        "ja": "もし {PlayerName} の<sprite=\"Point\" name=\"Gold\">が敵の現在のライフより少ない場合、\n金額差の半分に相当する|ロックオン|を敵に付与する。",
-        "ko": "{PlayerName} 의 <sprite=\"Point\" name=\"Gold\">이 적의 현재 체력보다 적으면,\n금액 차이의 절반에 해당하는 |록온|을 적에게 부여합니다.",
-        "zh-Hans": "如果 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">少于敌人的当前生命值，\n对敌人施加相当于金钱差额一半的|锁定|。"
+        "ja": "もし {PlayerName} の<sprite=\"Point\" name=\"Gold\">が敵の現在のライフより少ない場合、\n金額差に相当する|ロックオン|を敵に付与する。",
+        "ko": "{PlayerName} 의 <sprite=\"Point\" name=\"Gold\">이 적의 현재 체력보다 적으면,\n금액 차이에 해당하는 |록온|을 적에게 부여합니다.",
+        "zh-Hans": "如果 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">少于敌人的当前生命值，\n对敌人施加相当于金钱差额的|锁定|。"
       }
     },
     {

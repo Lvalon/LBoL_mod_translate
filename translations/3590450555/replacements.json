@@ -17,16 +17,14 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|を与える。",
+      "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|（{LostHp}）を与える。",
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "At the end of this turn, apply |Lock On| equal to the amount of lost life to each enemy.",
-        "zh-Hans": "本回合结束时，对所有敌人施加等同于已损失生命值的|锁定|。"
+        "zh-Hans": "本回合结束时，对所有敌人施加等同于已损失生命值的|锁定|（{LostHp}）。"
       },
       "authorText": {
-        "en": "At the end of this turn, apply |Lock On| equal to the amount of lost life to each enemy. ",
-        "zh-Hans": "本回合结束时，对所有敌人造成相当于已损失生命值的|锁定|"
+        "zh-Hans": "本回合结束时，对所有敌人造成相当于已损失生命值的|锁定|（{LostHp}）"
       }
     },
     {
@@ -98,18 +96,18 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|を失い、同額のダメージを受ける。",
+      "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|（{ExileCount}）を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|（{ExileCount}）を失い、同額のダメージを受ける。",
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the |Exile| area.\nAt the end of each turn, lose |Firepower| equal to the total number of cards in the |Exile| area and take that much damage.",
-        "ko": "턴 시작 시, |소멸| 구역의 카드 수만큼 |화력|과 |영력|을 얻습니다.\n턴 종료 시, |소멸| 구역의 카드 수만큼 |화력|을 잃고 같은 수치의 피해를 받습니다.",
-        "zh-Hans": "每个回合开始时，获得等同于|放逐|区卡牌总数的|火力|和|灵力|。\n每个回合结束时，失去等同于|放逐|区卡牌总数的|火力|，并受到等量的伤害。"
+        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the |Exile| area ({ExileCount}).\nAt the end of each turn, lose |Firepower| equal to the total number of cards in the |Exile| area ({ExileCount}) and take that much damage.",
+        "ko": "턴 시작 시, |소멸| 구역의 카드 수만큼({ExileCount}) |화력|과 |영력|을 얻습니다.\n턴 종료 시, |소멸| 구역의 카드 수만큼({ExileCount}) |화력|을 잃고 같은 수치의 피해를 받습니다.",
+        "zh-Hans": "每个回合开始时，获得等同于|放逐|区卡牌总数的|火力|和|灵力|（{ExileCount}）。\n每个回合结束时，失去等同于|放逐|区卡牌总数的|火力|（{ExileCount}），并受到等量的伤害。"
       },
       "authorText": {
-        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area. \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area and take that much damage as well. ",
-        "ko": "턴 시작 시, 소멸된 카드 수만큼 |화력|과 |영력|을 얻습니다.  \n턴 종료 시, 소멸된 카드 수만큼 |화력|을 잃고 그만큼 피해를 받습니다.",
-        "zh-Hans": "每个回合开始时，获得相当于放逐区卡牌数量总和的|火力|和|灵力|\n每个回合结束时，失去相当于放逐区卡牌数量总和的|火力|，并受到等额的伤害"
+        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area ({ExileCount}). \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area ({ExileCount}) and take that much damage as well. ",
+        "ko": "턴 시작 시, 소멸된 카드 수만큼 ({ExileCount}) |화력|과 |영력|을 얻습니다.\n턴 종료 시, 소멸된 카드 수만큼 ({ExileCount}) |화력|을 잃고 그만큼 피해를 받습니다.",
+        "zh-Hans": "每个回合开始时，获得相当于放逐区卡牌数量总和的|火力|和|灵力|（{ExileCount}）\n每个回合结束时，失去相当于放逐区卡牌数量总和的|火力|（{ExileCount}），并受到等额的伤害"
       }
     },
     {
@@ -136,9 +134,9 @@
         "zh-Hans": "{UltimateCostIcon}失去 {Value7} 点<sprite=\"Point\" name=\"Gold\">，获得 {Value8} 点<sprite=\"Point\" name=\"Power\">以及 49 回合|天衣无缝|。"
       },
       "authorText": {
-        "en": "{UltimateCostIcon}Lose {Value7} Gold, gain {Value8} Power and 49 |Flawless|.",
+        "en": "{UltimateCostIcon}Lose {Value7} <sprite=\"Point\" name=\"Gold\">, gain {Value8} Power and 49 |Flawless|.",
         "ko": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} 를 잃고, <sprite=\"Point\" name=\"Power\"> {Value8} 을 얻으며 |천의무봉|을 49 얻습니다.",
-        "zh-Hans": "{UltimateCostIcon}失去 {Value7} 金币，获得 {Value8} 点P和 49 回合天衣无缝."
+        "zh-Hans": "{UltimateCostIcon}失去 {Value7} <sprite=\"Point\" name=\"Gold\">，获得 {Value8} 点P和 49 回合天衣无缝."
       }
     },
     {
@@ -274,14 +272,12 @@
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "{Indent}Lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName}의 턴 종료 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.",
         "zh-Hans": "{Indent}失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。\n{PassiveCostIcon}{PlayerName}的回合结束时，失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。"
       },
       "authorText": {
-        "en": "{Indent}Lose {Value2} Gold, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} Gold, gain {Shield} |Barrier|.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 종료 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.",
-        "zh-Hans": "{Indent}失去 {Value2} 金币，获得 {Shield} 护盾.\n{PassiveCostIcon}回合结束时，失去 {Value2} 金币，获得 {Shield} 护盾."
+        "zh-Hans": "{Indent}失去 {Value2} <sprite=\"Point\" name=\"Gold\">，获得 {Shield} 护盾.\n{PassiveCostIcon}回合结束时，失去 {Value2} <sprite=\"Point\" name=\"Gold\">，获得 {Shield} 护盾."
       }
     },
     {
@@ -398,6 +394,35 @@
         "en": "At the start of {PlayerName}'s turn, {PlayerName} will not draw cards. Instead, choose the same number of cards from the draw pile. \nIf the draw pile is empty, choose the remaining cards from the discard pile and the exile area. ",
         "ko": "{PlayerName} 의 턴 시작 시 카드를 뽑지 않고, 대신 뽑을 카드 더미에서 같은 수만큼 직접 고릅니다.  \n뽑을 카드 더미가 비어있다면, 버린 카드 더미와 소멸된 카드에서 남은 카드를 고릅니다.",
         "zh-Hans": "回合开始时，不再随机抽卡，而是从 |抽牌堆| 内选择相当于该次抽卡数量的卡牌\n如果 |抽牌堆| 内没有卡，则剩余卡牌从 |弃牌堆| 和 |放逐区| 选择"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC17",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "各ターン開始時、|廃棄場|のカードの総数に等しい|火力|と|霊力|を得る。\n各ターン終了時、|廃棄場|のカードの総数に等しい|火力|を失い、同額のダメージを受ける。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the |Exile| area.\nAt the end of each turn, lose |Firepower| equal to the total number of cards in the |Exile| area and take that much damage.",
+        "ko": "턴 시작 시, |소멸| 구역의 카드 수만큼 |화력|과 |영력|을 얻습니다.\n턴 종료 시, |소멸| 구역의 카드 수만큼 |화력|을 잃고 같은 수치의 피해를 받습니다.",
+        "zh-Hans": "每个回合开始时，获得等同于|放逐|区卡牌总数的|火力|和|灵力|。\n每个回合结束时，失去等同于|放逐|区卡牌总数的|火力|，并受到等量的伤害。"
+      },
+      "authorText": {
+        "en": "At the start of each turn, gain |Firepower| and |Spirit| equal to the total number of cards in the exile area. \nAt the end of each turn, lose |Firepower| equal to the total number of cards in the exile area and take that much damage as well. ",
+        "ko": "턴 시작 시, 소멸된 카드 수만큼 |화력|과 |영력|을 얻습니다.\n턴 종료 시, 소멸된 카드 수만큼 |화력|을 잃고 그만큼 피해를 받습니다.",
+        "zh-Hans": "每个回合开始时，获得相当于放逐区卡牌数量总和的|火力|和|灵力|\n每个回合结束时，失去相当于放逐区卡牌数量总和的|火力|，并受到等额的伤害"
       }
     },
     {
@@ -656,18 +681,18 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">を得る。",
+      "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">（{PowerGain}）を得る。",
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s lost life.",
-        "ko": "|손에 있을 경우|: {PlayerName}의 턴 종료 시, 잃은 체력의 1/{Value2}만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.",
-        "zh-Hans": "|手牌中|：{PlayerName}的回合结束时，获得相当于已损失生命值 1/{Value2} 的<sprite=\"Point\" name=\"Power\">。"
+        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s lost life ({PowerGain}).",
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴 종료 시, 잃은 체력의 1/{Value2}만큼({PowerGain}) <sprite=\"Point\" name=\"Power\">를 얻습니다.",
+        "zh-Hans": "|手牌中|：{PlayerName}的回合结束时，获得相当于已损失生命值 1/{Value2} 的<sprite=\"Point\" name=\"Power\">（{PowerGain}）。"
       },
       "authorText": {
-        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s missing life. ",
-        "ko": "|손패에 있는 동안|: {PlayerName} 의 턴 종료 시, 잃은 체력의 1/{Value2} 만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.",
-        "zh-Hans": "|在手中时|: {PlayerName} 的回合结束时，获得相当于 {Value2} 分之一的已损失生命值的<sprite=\"Point\" name=\"Power\">"
+        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s missing life ({PowerGain}). ",
+        "ko": "|손패에 있는 동안|: {PlayerName} 의 턴 종료 시, 잃은 체력의 1/{Value2} 만큼 ({PowerGain}) <sprite=\"Point\" name=\"Power\">를 얻습니다.",
+        "zh-Hans": "|在手中时|: {PlayerName} 的回合结束时，获得相当于 {Value2} 分之一的已损失生命值的<sprite=\"Point\" name=\"Power\">（{PowerGain}）"
       }
     },
     {
@@ -710,14 +735,14 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "対象に {Damage} ダメージを与え、他の全ての敵に {Value1} ダメージを与える。",
+      "source": "対象に {Damage} ダメージを与え、他の全ての敵に {HalfDamage} ダメージを与える。",
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "zh-Hans": "对目标造成 {Damage} 点伤害，对其他所有敌人造成 {Value1} 点伤害。"
+        "zh-Hans": "对目标造成 {Damage} 点伤害，对其他所有敌人造成 {HalfDamage} 点伤害。"
       },
       "authorText": {
-        "zh-Hans": "造成 {Damage} 伤害，并对其他敌人造成 {Value1} 伤害（一半伤害）"
+        "zh-Hans": "造成 {Damage} 伤害，并对其他敌人造成 {HalfDamage} 伤害（一半伤害）"
       }
     },
     {
@@ -870,18 +895,18 @@
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージを全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
+      "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージ（{MaxHpDamage}）を全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "|When drawn|: Set {PlayerName}'s life to {Value1} and gain 50% life steal until the end of the turn. Deal {Damage} damage to each enemy, and deal additional damage equal to {PlayerName}'s max life to each enemy.\nIgnores the effects of |Optical Camouflage|.\n|Expel|: Fully heal.",
-        "ko": "|카드를 뽑을 시|: {PlayerName}의 체력을 {Value1}(으)로 만들고, 턴 종료까지 50% 생명력 흡수를 얻습니다. 모든 적에게 피해를 {Damage} 주고, {PlayerName}의 최대 체력만큼 모든 적에게 추가 피해를 줍니다.\n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
-        "zh-Hans": "|抽取时|：将{PlayerName}的生命值设为 {Value1}，并获得50%吸血，持续到回合结束。对所有敌人造成 {Damage} 点伤害，并额外对所有敌人造成等同于{PlayerName}最大生命值的伤害。\n无视|光学迷彩|的效果。\n|退治|：回复全部生命值。"
+        "en": "|When drawn|: Set {PlayerName}'s life to {Value1} and gain 50% life steal until the end of the turn. Deal {Damage} damage to each enemy, and deal additional damage equal to {PlayerName}'s max life ({MaxHpDamage}) to each enemy.\nIgnores the effects of |Optical Camouflage|.\n|Expel|: Fully heal.",
+        "ko": "|카드를 뽑을 시|: {PlayerName}의 체력을 {Value1}(으)로 만들고, 턴 종료까지 50% 생명력 흡수를 얻습니다. 모든 적에게 피해를 {Damage} 주고, {PlayerName}의 최대 체력만큼({MaxHpDamage}) 모든 적에게 추가 피해를 줍니다.\n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
+        "zh-Hans": "|抽取时|：将{PlayerName}的生命值设为 {Value1}，并获得50%吸血，持续到回合结束。对所有敌人造成 {Damage} 点伤害，并额外对所有敌人造成等同于{PlayerName}最大生命值的伤害（{MaxHpDamage}）。\n无视|光学迷彩|的效果。\n|退治|：回复全部生命值。"
       },
       "authorText": {
-        "en": "|When drawn|: Set {PlayerName}'s life to {Value1}, gain 50% life steal until the end of the turn. Deal {Damage} to each enemy, deal extra damage equal to {PlayerName}'s max life to each enemy. \nIgnores the effects of |Optical Camouflage|. \n|Expel|: Heal all life. ",
-        "ko": "|뽑았을 때|: {PlayerName} 의 체력을 {Value1} 로 설정하고, 턴 종료까지 생명력 흡수 50%를 얻습니다.  \n모든 적에게 피해를 {Damage} 주고, {PlayerName} 의 최대 체력만큼 추가 피해를 줍니다.  \n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
-        "zh-Hans": "抽到时，生命值变为 {Value1} ，获得 50% 吸血效果，持续至本回合结束，对所有敌人造成 {Damage} 伤害，\n额外对所有敌人造成相当于主角最大生命值的伤害.\n无视 |光学迷彩| 的效果\n如果|退治|任何目标，则回复所有生命值。"
+        "en": "|When drawn|: Set {PlayerName}'s life to {Value1}, gain 50% life steal until the end of the turn. Deal {Damage} to each enemy, deal extra damage equal to {PlayerName}'s max life ({MaxHpDamage}) to each enemy. \nIgnores the effects of |Optical Camouflage|. \n|Expel|: Heal all life. ",
+        "ko": "|뽑았을 때|: {PlayerName} 의 체력을 {Value1} 로 설정하고, 턴 종료까지 생명력 흡수 50%를 얻습니다.  \n모든 적에게 피해를 {Damage} 주고, {PlayerName} 의 최대 체력만큼 ({MaxHpDamage}) 추가 피해를 줍니다.  \n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
+        "zh-Hans": "抽到时，生命值变为 {Value1} ，获得 50% 吸血效果，持续至本回合结束，对所有敌人造成 {Damage} 伤害，\n额外对所有敌人造成相当于主角最大生命值的伤害（{MaxHpDamage}）.\n无视 |光学迷彩| 的效果\n如果|退治|任何目标，则回复所有生命值。"
       }
     },
     {
@@ -957,14 +982,12 @@
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "{Indent}Gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName}의 턴 시작 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.",
         "zh-Hans": "{Indent}获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。\n{PassiveCostIcon}{PlayerName}的回合开始时，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。"
       },
       "authorText": {
-        "en": "{Indent}Gain {Value2} Gold, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} Gold, lose {Value31} life.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 시작 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.",
-        "zh-Hans": "{Indent}获得 {Value2} 金币，失去 {Value31} 点生命值.\n{PassiveCostIcon}回合开始时，获得 {Value2} 金币，失去 {Value31} 点生命值."
+        "zh-Hans": "{Indent}获得 {Value2} <sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命值.\n{PassiveCostIcon}回合开始时，获得 {Value2} <sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命值."
       }
     },
     {
@@ -1020,9 +1043,9 @@
         "zh-Hans": "{UltimateCostIcon}失去 {Value7} 点<sprite=\"Point\" name=\"Gold\">，获得 {Value8} 点<sprite=\"Point\" name=\"Power\">以及 49 回合|天衣无缝|。"
       },
       "authorText": {
-        "en": "{UltimateCostIcon}Lose {Value7} Gold, gain {Value8} Power and 49 |Flawless|.",
+        "en": "{UltimateCostIcon}Lose {Value7} <sprite=\"Point\" name=\"Gold\">, gain {Value8} Power and 49 |Flawless|.",
         "ko": "{UltimateCostIcon}<sprite=\"Point\" name=\"Gold\"> {Value7} 를 잃고, <sprite=\"Point\" name=\"Power\"> {Value8} 을 얻으며 |천의무봉|을 49 얻습니다.",
-        "zh-Hans": "{UltimateCostIcon}失去 {Value7} 金币，获得 {Value8} 点P和 49 回合天衣无缝."
+        "zh-Hans": "{UltimateCostIcon}失去 {Value7} <sprite=\"Point\" name=\"Gold\">，获得 {Value8} 点P和 49 回合天衣无缝."
       }
     },
     {
@@ -1125,14 +1148,12 @@
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "{Indent}Lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} <sprite=\"Point\" name=\"Gold\">, gain {Shield} |Barrier|.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName}의 턴 종료 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 잃고, |보호막|을 {Shield} 얻습니다.",
         "zh-Hans": "{Indent}失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。\n{PassiveCostIcon}{PlayerName}的回合结束时，失去 {Value2} 点<sprite=\"Point\" name=\"Gold\">，获得 {Shield} 点|护盾|。"
       },
       "authorText": {
-        "en": "{Indent}Lose {Value2} Gold, gain {Shield} |Barrier|.\n{PassiveCostIcon}At the end of {PlayerName}'s turn, lose {Value2} Gold, gain {Shield} |Barrier|.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 종료 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 잃고, |보호막|을 {Shield} 얻습니다.",
-        "zh-Hans": "{Indent}失去 {Value2} 金币，获得 {Shield} 护盾.\n{PassiveCostIcon}回合结束时，失去 {Value2} 金币，获得 {Shield} 护盾."
+        "zh-Hans": "{Indent}失去 {Value2} <sprite=\"Point\" name=\"Gold\">，获得 {Shield} 护盾.\n{PassiveCostIcon}回合结束时，失去 {Value2} <sprite=\"Point\" name=\"Gold\">，获得 {Shield} 护盾."
       }
     },
     {
@@ -1310,6 +1331,35 @@
         "CardsZhHans.yaml"
       ],
       "path": [
+        "SampleCharacterUnplayable",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "|手札にある間|:{PlayerName} のターン終了時、失ったライフの {Value2} 分の1に等しい<sprite=\"Point\" name=\"Power\">を得る。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s lost life.",
+        "ko": "|손에 있을 경우|: {PlayerName}의 턴 종료 시, 잃은 체력의 1/{Value2}만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.",
+        "zh-Hans": "|手牌中|：{PlayerName}的回合结束时，获得相当于已损失生命值 1/{Value2} 的<sprite=\"Point\" name=\"Power\">。"
+      },
+      "authorText": {
+        "en": "|While in hand|: At the end of {PlayerName}'s turn, gain <sprite=\"Point\" name=\"Power\"> equal to 1/{Value2} of {PlayerName}'s missing life. ",
+        "ko": "|손패에 있는 동안|: {PlayerName} 의 턴 종료 시, 잃은 체력의 1/{Value2} 만큼 <sprite=\"Point\" name=\"Power\">를 얻습니다.",
+        "zh-Hans": "|在手中时|: {PlayerName} 的回合结束时，获得相当于 {Value2} 分之一的已损失生命值的<sprite=\"Point\" name=\"Power\">"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
         "SampleCharacterC16",
         "Name"
       ],
@@ -1470,22 +1520,51 @@
         "CardsZhHans.yaml"
       ],
       "path": [
+        "SampleCharacterC18",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "|引いた時|:{PlayerName} のライフを {Value1} にし、ターン終了まで50%ライフスティールを得る。全ての敵に {Damage} ダメージを与え、 {PlayerName} の最大ライフに等しい追加ダメージを全ての敵に与える。\n|光学迷彩|の効果を無視する。\n|退治|: ライフを全回復する。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "en": "|When drawn|: Set {PlayerName}'s life to {Value1} and gain 50% life steal until the end of the turn. Deal {Damage} damage to each enemy, and deal additional damage equal to {PlayerName}'s max life to each enemy.\nIgnores the effects of |Optical Camouflage|.\n|Expel|: Fully heal.",
+        "ko": "|카드를 뽑을 시|: {PlayerName}의 체력을 {Value1}(으)로 만들고, 턴 종료까지 50% 생명력 흡수를 얻습니다. 모든 적에게 피해를 {Damage} 주고, {PlayerName}의 최대 체력만큼 모든 적에게 추가 피해를 줍니다.\n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
+        "zh-Hans": "|抽取时|：将{PlayerName}的生命值设为 {Value1}，并获得50%吸血，持续到回合结束。对所有敌人造成 {Damage} 点伤害，并额外对所有敌人造成等同于{PlayerName}最大生命值的伤害。\n无视|光学迷彩|的效果。\n|退治|：回复全部生命值。"
+      },
+      "authorText": {
+        "en": "|When drawn|: Set {PlayerName}'s life to {Value1}, gain 50% life steal until the end of the turn. Deal {Damage} to each enemy, deal extra damage equal to {PlayerName}'s max life to each enemy. \nIgnores the effects of |Optical Camouflage|. \n|Expel|: Heal all life. ",
+        "ko": "|뽑았을 때|: {PlayerName} 의 체력을 {Value1} 로 설정하고, 턴 종료까지 생명력 흡수 50%를 얻습니다.\n모든 적에게 피해를 {Damage} 주고, {PlayerName} 의 최대 체력만큼 추가 피해를 줍니다.\n|광학미채|의 효과를 무시합니다.\n|퇴치|: 체력을 전부 회복합니다.",
+        "zh-Hans": "抽到时，生命值变为 {Value1} ，获得 50% 吸血效果，持续至本回合结束，对所有敌人造成 {Damage} 伤害，\n额外对所有敌人造成相当于主角最大生命值的伤害.\n无视 |光学迷彩| 的效果\n如果|退治|任何目标，则回复所有生命值。"
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
         "SampleCharacterC5",
         "Description"
       ],
       "sourceLocale": "ja",
-      "source": "敵に {Damage} ダメージを与える。\n|退治|時：他の全ての敵に3倍のダメージを与える。",
+      "source": "敵に {Damage} ダメージを与える。\n|退治|時：他の全ての敵に3倍のダメージ（{TribleDamage}）を与える。",
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "Deal {Damage} damage to an enemy.\n|Expel|: Deal 3 times as much damage to each other enemy.",
-        "ko": "적에게 피해를 {Damage} 줍니다.\n|퇴치|: 다른 모든 적에게 피해를 3배로 줍니다.",
-        "zh-Hans": "对敌人造成 {Damage} 点伤害。\n|退治|时：对其他所有敌人造成 3 倍伤害。"
+        "en": "Deal {Damage} damage to an enemy.\n|Expel|: Deal 3 times as much damage ({TribleDamage}) to each other enemy.",
+        "ko": "적에게 피해를 {Damage} 줍니다.\n|퇴치|: 다른 모든 적에게 피해를 3배({TribleDamage})로 줍니다.",
+        "zh-Hans": "对敌人造成 {Damage} 点伤害。\n|退治|时：对其他所有敌人造成 3 倍伤害（{TribleDamage}）。"
       },
       "authorText": {
-        "en": "Deal {Damage} damage. \n|Expel|: Deal 3 times as much damage to each other enemy. ",
-        "ko": "피해를 {Damage} 줍니다.  \n|퇴치|: 다른 모든 적에게 피해를 3배 줍니다.",
-        "zh-Hans": "对敌人造成 {Damage} 伤害\n|退治|时：对其他敌人造成3倍伤害."
+        "en": "Deal {Damage} damage. \n|Expel|: Deal 3 times as much damage ({TribleDamage}) to each other enemy. ",
+        "ko": "피해를 {Damage} 줍니다.  \n|퇴치|: 다른 모든 적에게 피해를 3배 ({TribleDamage}) 줍니다.",
+        "zh-Hans": "对敌人造成 {Damage} 伤害\n|退治|时：对其他敌人造成3倍（{TribleDamage}）伤害."
       }
     },
     {
@@ -1515,6 +1594,31 @@
         "en": "Apply one of the following effects at random: \n{Value1} |Drowning|. \n{Value2} |Poison|. \n{Value3} |Lock On|. ",
         "ko": "무작위로 다음 효과 중 하나를 줍니다:  \n|침수| {Value1}.  \n|중독| {Value2}.  \n|록온| {Value3}.",
         "zh-Hans": "从以下3种状态中随机选择1种施加给敌人\n{Value1} 层 |溺水|.\n{Value2} 层 |中毒|.\n{Value3} 层 |锁定|."
+      }
+    },
+    {
+      "kind": "yaml",
+      "category": "Card",
+      "assembly": "SampleCharacterMod_windows",
+      "resources": [
+        "CardsEn.yaml",
+        "CardsJa.yaml",
+        "CardsKo.yaml",
+        "CardsZhHans.yaml"
+      ],
+      "path": [
+        "SampleCharacterC16",
+        "NonbattleDescription"
+      ],
+      "sourceLocale": "ja",
+      "source": "このターン終了時、全ての敵に失ったライフ量に等しい|ロックオン|を与える。",
+      "sourceResource": "CardsJa.yaml",
+      "values": {},
+      "replace": {
+        "zh-Hans": "本回合结束时，对所有敌人施加等同于已损失生命值的|锁定|。"
+      },
+      "authorText": {
+        "zh-Hans": "本回合结束时，对所有敌人造成相当于已损失生命值的|锁定|"
       }
     },
     {
@@ -1735,14 +1839,12 @@
       "sourceResource": "CardsJa.yaml",
       "values": {},
       "replace": {
-        "en": "{Indent}Gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} <sprite=\"Point\" name=\"Gold\">, lose {Value31} life.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName}의 턴 시작 시, <sprite=\"Point\" name=\"Gold\">를 {Value2} 얻고, 체력을 {Value31} 잃습니다.",
         "zh-Hans": "{Indent}获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。\n{PassiveCostIcon}{PlayerName}的回合开始时，获得 {Value2} 点<sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命。"
       },
       "authorText": {
-        "en": "{Indent}Gain {Value2} Gold, lose {Value31} life.\n{PassiveCostIcon}At the start of {PlayerName}'s turn, gain {Value2} Gold, lose {Value31} life.",
         "ko": "{Indent}<sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.\n{PassiveCostIcon}{PlayerName} 의 턴 시작 시, <sprite=\"Point\" name=\"Gold\"> {Value2} 를 얻고, 체력을 {Value31} 잃습니다.",
-        "zh-Hans": "{Indent}获得 {Value2} 金币，失去 {Value31} 点生命值.\n{PassiveCostIcon}回合开始时，获得 {Value2} 金币，失去 {Value31} 点生命值."
+        "zh-Hans": "{Indent}获得 {Value2} <sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命值.\n{PassiveCostIcon}回合开始时，获得 {Value2} <sprite=\"Point\" name=\"Gold\">，失去 {Value31} 点生命值."
       }
     },
     {

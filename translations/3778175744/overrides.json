@@ -1061,18 +1061,18 @@
         "Description"
       ],
       "sourceLocale": "en",
-      "source": "If {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is less than the enemy's current HP,\napply |Lock On| equal to half the gold difference to that enemy.",
+      "source": "If {PlayerName}'s <sprite=\"Point\" name=\"Gold\"> is less than the enemy's current HP,\napply |Lock On| equal to the gold difference to that enemy.",
       "sourceResource": "CardsEn.yaml",
       "values": {
-        "zh-Hant": "如果 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">少於敵人的當前生命值，\n對敵人施加相當於金錢差額一半的|鎖定|。",
-        "es": "Si el saldo de <sprite=\"Point\" name=\"Gold\"> de {PlayerName} es menor que la Vida actual del enemigo,\naplica a ese enemigo |Marcado| por un valor de la mitad de la diferencia.",
-        "fr": "Si le solde de <sprite=\"Point\" name=\"Gold\"> de {PlayerName} est inférieur à la Vie actuelle de l’ennemi,\ninfligez-lui |Verrouillé| à hauteur de la moitié de l’écart.",
-        "de": "Hat {PlayerName} weniger <sprite=\"Point\" name=\"Gold\">, als der Gegner aktuelles Leben hat,\nbelege diesen Gegner mit |Anvisieren| in Höhe der halben Differenz.",
-        "uk": "Якщо в {PlayerName} менше <sprite=\"Point\" name=\"Gold\">, ніж поточного здоров’я у ворога,\nнаклади на цього ворога |Ціль| у розмірі половини різниці.",
-        "ru": "Если у персонажа {PlayerName} меньше <sprite=\"Point\" name=\"Gold\">, чем текущего здоровья у врага,\nналожи на этого врага |Захват| в размере половины разницы.",
-        "hu": "Ha {PlayerName} <sprite=\"Point\" name=\"Gold\">-készlete kevesebb az ellenfél jelenlegi Életénél,\naz ellenfél a különbség felének megfelelő |Rögzítést| kap.",
-        "pl": "Jeśli {PlayerName} ma mniej <sprite=\"Point\" name=\"Gold\"> niż wróg aktualnego Życia,\nnałóż na tego wroga |Namiar| równy połowie różnicy.",
-        "vi": "Nếu {PlayerName} có ít <sprite=\"Point\" name=\"Gold\"> hơn HP hiện tại của địch,\náp dụng |Bị Nhắm Tới| lên kẻ đó bằng một nửa phần chênh lệch."
+        "zh-Hant": "如果 {PlayerName} 的<sprite=\"Point\" name=\"Gold\">少於敵人的當前生命值，\n對敵人施加相當於金錢差額的|鎖定|。",
+        "es": "Si el saldo de <sprite=\"Point\" name=\"Gold\"> de {PlayerName} es menor que la Vida actual del enemigo,\naplica a ese enemigo |Marcado| por un valor igual a la diferencia.",
+        "fr": "Si le solde de <sprite=\"Point\" name=\"Gold\"> de {PlayerName} est inférieur à la Vie actuelle de l’ennemi,\ninfligez-lui |Verrouillé| à hauteur de l’écart.",
+        "de": "Hat {PlayerName} weniger <sprite=\"Point\" name=\"Gold\">, als der Gegner aktuelles Leben hat,\nbelege diesen Gegner mit |Anvisieren| in Höhe der Differenz.",
+        "uk": "Якщо в {PlayerName} менше <sprite=\"Point\" name=\"Gold\">, ніж поточного здоров’я у ворога,\nнаклади на цього ворога |Ціль| у розмірі різниці.",
+        "ru": "Если у персонажа {PlayerName} меньше <sprite=\"Point\" name=\"Gold\">, чем текущего здоровья у врага,\nналожи на этого врага |Захват| в размере разницы.",
+        "hu": "Ha {PlayerName} <sprite=\"Point\" name=\"Gold\">-készlete kevesebb az ellenfél jelenlegi Életénél,\naz ellenfél a különbségnek megfelelő |Rögzítést| kap.",
+        "pl": "Jeśli {PlayerName} ma mniej <sprite=\"Point\" name=\"Gold\"> niż wróg aktualnego Życia,\nnałóż na tego wroga |Namiar| równy różnicy.",
+        "vi": "Nếu {PlayerName} có ít <sprite=\"Point\" name=\"Gold\"> hơn HP hiện tại của địch,\náp dụng |Bị Nhắm Tới| lên kẻ đó bằng phần chênh lệch."
       }
     },
     {
@@ -8530,14 +8530,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_AssistKagerou.yaml",
       "values": {
         "zh-Hant": "【不要絨毛】隨機獲得一件展品，獲得道具牌：|{0}|",
-        "es": "【Sin pelusa】Obtén una Exhibición al azar. Añade |{0}| al mazo.",
-        "fr": "【Sans touffe】Obtenez une Merveille aléatoire. Ajoutez |{0}| au deck.",
+        "es": "[Sin pelusa] Obtén una Exhibición al azar. Añade |{0}| al mazo.",
+        "fr": "[Sans touffe] Obtenez une Merveille aléatoire. Ajoutez |{0}| au deck.",
         "de": "[Flausch entfernen] Erhalte ein zufälliges Ausstellungsstück und |{0}|.",
         "uk": "[Так, Пухнастику] Отримуєш випадковий Експонат. Додає |{0}| до бібліотеки.",
-        "ru": "【Без клочка шерсти】Получи случайный Экспонат. Добавь |{0}| в колоду.",
+        "ru": "[Без клочка шерсти] Получи случайный Экспонат. Добавь |{0}| в колоду.",
         "hu": "[Nincs Boholy] Kapsz egy Véletlenszerű Kiállítási Tárgyat. |{0}| könyvtába kerül.",
         "pl": "[Obiecaj pomóc] Zyskaj losowy eksponat. Dodaj |{0}| do biblioteki.",
-        "vi": "【Không lấy lông】Nhận một Chứng Vật ngẫu nhiên. Thêm |{0}| vào bộ bài."
+        "vi": "[Không lấy lông] Nhận một Chứng Vật ngẫu nhiên. Thêm |{0}| vào bộ bài."
       },
       "reader": "event-line",
       "eventName": "Adventure/AssistKagerou"
@@ -8861,7 +8861,7 @@
       "values": {
         "zh-Hant": "【實用】 失去 {0} 點生命，獲得兩張隨機道具牌",
         "es": "[Utilidad] Pierde {0} de vida, obtén dos cartas herramientas al azar.",
-        "fr": "【Utilitaire】Perdez {0} points de Vie et obtenez deux cartes Outil aléatoires.",
+        "fr": "[Utilitaire] Perdez {0} points de Vie et obtenez deux cartes Outil aléatoires.",
         "de": "[Nützliches] Verliere {0} Leben, erhalte zwei zufällige Werkzeugkarten.",
         "uk": "[Практичність] Втрачаєш {0} здоров'я та отримуєш 2 випадкові карти Знарядь.",
         "ru": "[Практичность] Потерять {0} здоровья. Получить две случайных карты-предмета.",
@@ -8954,7 +8954,7 @@
         "fr": "[Merveille] Perdez {0} points de vie, Gagnez une merveille aléatoire.",
         "de": "[Ausstellungsstück] Verliere {0} Leben, erhalte ein zufälliges Ausstellungsstück.",
         "uk": "[Експонат] Втрачаєш {0} здоров'я та отримуєш випадковий Експонат.",
-        "ru": "【Экспонат】Потеряй {0} здоровья и получи случайный Экспонат.",
+        "ru": "[Экспонат] Потеряй {0} здоровья и получи случайный Экспонат.",
         "hu": "[Kiállítási Tárgy] Vesztesz {0} életerőt, kapsz egy véletlen Kiállítási Tárgyat.",
         "pl": "[Eksponat] Strać {0} życia i zyskaj losowy eksponat.",
         "vi": "[Chứng Vật] Mất đi {0} HP, nhận một Chứng Vật ngẫu nhiên."
@@ -9224,7 +9224,7 @@
         "fr": "[Merveille] Perdez {0} points de vie, gagnez une merveille aléatoire.",
         "de": "[Ausstellungsstück] Verliere {0} Leben, erhalte ein zufälliges Ausstellungsstück.",
         "uk": "[Експонат] Втрачаєш {0} здоров'я та отримуєш випадковий Експонат.",
-        "ru": "【Экспонат】Потеряй {0} здоровья и получи случайный Экспонат.",
+        "ru": "[Экспонат] Потеряй {0} здоровья и получи случайный Экспонат.",
         "hu": "[Kiállítási Tárgy] Vesztesz {0} életerőt, kapsz egy véletlen Kiállítási Tárgyat.",
         "pl": "[Eksponat] Strać {0} życia i zyskaj losowy eksponat.",
         "vi": "[Chứng Vật] Mất {0} HP, nhận một Chứng Vật ngẫu nhiên."
@@ -9463,7 +9463,7 @@
         "es": "[Adivinación] Paga {0} <sprite=\"Point\" name=\"Gold\">, revela el Jefe del tercer acto.",
         "fr": "[Divination] Payez {0}<sprite=\"Point\" name=\"Gold\">, révélez le boss du troisième acte",
         "de": "[Wahrsagen] Zahle {0} <sprite=\"Point\" name=\"Gold\">, erfahre den Boss des dritten Akts.",
-        "uk": "【Ворожіння】Заплати {0} <sprite=\"Point\" name=\"Gold\">. Дізнайся, хто буде босом третього акту.",
+        "uk": "[Ворожіння] Заплати {0} <sprite=\"Point\" name=\"Gold\">. Дізнайся, хто буде босом третього акту.",
         "ru": "[Предсказание судьбы] Заплатить {0} <sprite=\"Point\" name=\"Gold\">. Показать босса третьего акта.",
         "hu": "[Jövőmondás] Fizetsz {0} <sprite=\"Point\" name=\"Gold\">. Felfedi a harmadik Szín Főellenségét.",
         "pl": "[Wróżba] Zapłać {0} <sprite=\"Point\" name=\"Gold\">. Ujawnij bossa trzeciego aktu.",
@@ -9493,11 +9493,11 @@
         "es": "[Interpretación de sueños] Paga {0}<sprite=\"Point\" name=\"Gold\">, revela el primer encuentro amigable del tercer acto.",
         "fr": "[Oniromancie] Payez {0}<sprite=\"Point\" name=\"Gold\">, révélez la première rencontre du troisième acte",
         "de": "[Traumdeutung] Zahle {0} <sprite=\"Point\" name=\"Gold\">, erfahre das erste Event des dritten Akts.",
-        "uk": "【Тлумачення снів】Заплати {0} <sprite=\"Point\" name=\"Gold\">. Дізнайся, якою буде перша дружня зустріч третього акту.",
+        "uk": "[Тлумачення снів] Заплати {0} <sprite=\"Point\" name=\"Gold\">. Дізнайся, якою буде перша дружня зустріч третього акту.",
         "ru": "[Толкование снов] Заплатить {0} <sprite=\"Point\" name=\"Gold\">. Показать первое дружеское событие третьего акта.",
         "hu": "[Álomértelmezés] Fizetsz {0} <sprite=\"Point\" name=\"Gold\">. Felfedi a harmadik Szín első Baráti Eseményét.",
         "pl": "[Interpretacja snu] Zapłać {0} <sprite=\"Point\" name=\"Gold\">. Ujawnij pierwsze przyjazne wydarzenie w trzecim akcie.",
-        "vi": "【Giải mộng】Trả {0} <sprite=\"Point\" name=\"Gold\">. Hé lộ Sự Kiện Bạn Bè đầu tiên trong Chương 3."
+        "vi": "[Giải mộng] Trả {0} <sprite=\"Point\" name=\"Gold\">. Hé lộ Sự Kiện Bạn Bè đầu tiên trong Chương 3."
       },
       "reader": "event-line",
       "eventName": "Adventure/BuduSuanming"
@@ -9520,14 +9520,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_BuduSuanming.yaml",
       "values": {
         "zh-Hant": "【看相】支付 {0} 點<sprite=\"Point\" name=\"Gold\">，揭示幕後黑手的藏身之處和手段",
-        "es": "【Fisiognomía】Paga {0} <sprite=\"Point\" name=\"Gold\">. Revela el escondite y los métodos de la autora del incidente.",
-        "fr": "【Physiognomonie】Payez {0} <sprite=\"Point\" name=\"Gold\">. Découvrez la cachette et les méthodes de la responsable de l’incident.",
-        "de": "【Gesichtsdeutung】Zahle {0} <sprite=\"Point\" name=\"Gold\">. Erfahre, wo sich die Drahtzieherin versteckt und wie sie vorgeht.",
-        "uk": "【Читання обличчя】Заплати {0} <sprite=\"Point\" name=\"Gold\">. Дізнайся, де переховується винуватиця та як вона діє.",
-        "ru": "【Чтение по лицу】Заплати {0} <sprite=\"Point\" name=\"Gold\">. Узнай, где скрывается виновница и как она действует.",
-        "hu": "【Arcjóslás】Fizess {0} <sprite=\"Point\" name=\"Gold\">. Felfedi a tettes rejtekhelyét és módszereit.",
-        "pl": "【Czytanie z twarzy】Zapłać {0} <sprite=\"Point\" name=\"Gold\">. Poznaj kryjówkę i metody sprawczyni.",
-        "vi": "【Xem tướng】Trả {0} <sprite=\"Point\" name=\"Gold\">. Hé lộ nơi ẩn náu và thủ đoạn của kẻ chủ mưu."
+        "es": "[Fisiognomía] Paga {0} <sprite=\"Point\" name=\"Gold\">. Revela el escondite y los métodos de la autora del incidente.",
+        "fr": "[Physiognomonie] Payez {0} <sprite=\"Point\" name=\"Gold\">. Découvrez la cachette et les méthodes de la responsable de l’incident.",
+        "de": "[Gesichtsdeutung] Zahle {0} <sprite=\"Point\" name=\"Gold\">. Erfahre, wo sich die Drahtzieherin versteckt und wie sie vorgeht.",
+        "uk": "[Читання обличчя] Заплати {0} <sprite=\"Point\" name=\"Gold\">. Дізнайся, де переховується винуватиця та як вона діє.",
+        "ru": "[Чтение по лицу] Заплати {0} <sprite=\"Point\" name=\"Gold\">. Узнай, где скрывается виновница и как она действует.",
+        "hu": "[Arcjóslás] Fizess {0} <sprite=\"Point\" name=\"Gold\">. Felfedi a tettes rejtekhelyét és módszereit.",
+        "pl": "[Czytanie z twarzy] Zapłać {0} <sprite=\"Point\" name=\"Gold\">. Poznaj kryjówkę i metody sprawczyni.",
+        "vi": "[Xem tướng] Trả {0} <sprite=\"Point\" name=\"Gold\">. Hé lộ nơi ẩn náu và thủ đoạn của kẻ chủ mưu."
       },
       "reader": "event-line",
       "eventName": "Adventure/BuduSuanming"
@@ -11860,14 +11860,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_Debut.yaml",
       "values": {
         "zh-Hant": "【指引】將一張隨機的稀有牌加入牌庫",
-        "es": "【Guía】Añade una carta rara aleatoria a tu mazo.",
-        "fr": "【Orientation】Ajoutez une carte rare aléatoire à votre deck.",
-        "de": "【Wegweisung】Füge deinem Deck eine zufällige seltene Karte hinzu.",
-        "uk": "【Настанова】Додай випадкову рідкісну карту до колоди.",
-        "ru": "【Наставление】Добавь в колоду случайную редкую карту.",
-        "hu": "【Útmutatás】Adj egy véletlen ritka kártyát a paklidhoz.",
-        "pl": "【Wskazówka】Dodaj losową rzadką kartę do talii.",
-        "vi": "【Chỉ dẫn】Thêm một lá bài hiếm ngẫu nhiên vào bộ bài."
+        "es": "[Guía] Añade una carta rara aleatoria a tu mazo.",
+        "fr": "[Orientation] Ajoutez une carte rare aléatoire à votre deck.",
+        "de": "[Wegweisung] Füge deinem Deck eine zufällige seltene Karte hinzu.",
+        "uk": "[Настанова] Додай випадкову рідкісну карту до колоди.",
+        "ru": "[Наставление] Добавь в колоду случайную редкую карту.",
+        "hu": "[Útmutatás] Adj egy véletlen ritka kártyát a paklidhoz.",
+        "pl": "[Wskazówka] Dodaj losową rzadką kartę do talii.",
+        "vi": "[Chỉ dẫn] Thêm một lá bài hiếm ngẫu nhiên vào bộ bài."
       },
       "reader": "event-line",
       "eventName": "Adventure/Debut"
@@ -11894,7 +11894,7 @@
         "fr": "[Commerce] Perdez tout votre argent, gagnez une merveille rare aléatoire.",
         "de": "[Handeln] Verliere dein gesamtes Gold, erhalte ein zufälliges, seltenes Ausstellungsstück.",
         "uk": "[Обмін] Втрачаєш усі гроші й отримуєш випадковий Рідкісний Експонат.",
-        "ru": "【Сделка】Потеряй всё золото и получи случайный редкий Экспонат.",
+        "ru": "[Сделка] Потеряй всё золото и получи случайный редкий Экспонат.",
         "hu": "[Csere] Elveszted az összes aranyad, kapsz cserébe egy Ritka Kiállítási Tárgyat.",
         "pl": "[Wymiana] Strać wszystkie pieniądze i zyskaj losowy rzadki eksponat.",
         "vi": "[Trao Đổi] Mất hết tiền, nhận một Chứng Vật Hiếm."
@@ -12046,7 +12046,7 @@
         "uk": "[Недоступно] На Всю Силу активний у Нефритовій Скриньці, неможливо замінити стартовий Експонат.",
         "ru": "[Недоступно] В нефритовой шкатулке включена полная мощность, невозможно поменять стартовый экспонат.",
         "hu": "[Érvénytelen] Teljes Erő be van kapcsolva a Jáde Dobozban, nem lehet kezdő Kiállítási Tárgyat váltani.",
-        "pl": "【Niedostępne】Z aktywną opcją \"Pełna moc\" Cudownej Szkatułki nie można wymienić początkowego Eksponatu.",
+        "pl": "[Niedostępne] Z aktywną opcją \"Pełna moc\" Cudownej Szkatułki nie można wymienić początkowego Eksponatu.",
         "vi": "[Không hợp lệ] Sức Mạnh Tối Đa đã kích hoạt từ Tráp Ngọc, không thể đổi Chứng Vật Khởi Đầu"
       },
       "reader": "event-line",
@@ -13154,8 +13154,8 @@
         "fr": "[Chasse au Trésor de Rêve] Obtenez une merveille aléatoire et {0} <sprite=\"Point\" name=\"Gold\">, malheur : |Psychédélique|",
         "de": "[Schatzsuche] Erhalte ein zufälliges Ausstellungsstück, {0} <sprite=\"Point\" name=\"Gold\"> und Unglück: |Psychedelisch|.",
         "uk": "[Понишпорити за Скарбами] Отримуєш випадковий Експонат та {0} <sprite=\"Point\" name=\"Gold\">, а також карту Лиха: |Психоделія|.",
-        "ru": "【Поиск сокровищ】Получи случайный Экспонат и {0} <sprite=\"Point\" name=\"Gold\">. Несчастье: |Психоделик|.",
-        "hu": "【Kincskeresés】Szerezz egy véletlen Kiállított tárgyat és {0} <sprite=\"Point\" name=\"Gold\"> jutalmat. Szerencsétlenség: |Tudatmódosító|.",
+        "ru": "[Поиск сокровищ] Получи случайный Экспонат и {0} <sprite=\"Point\" name=\"Gold\">. Несчастье: |Психоделик|.",
+        "hu": "[Kincskeresés] Szerezz egy véletlen Kiállított tárgyat és {0} <sprite=\"Point\" name=\"Gold\"> jutalmat. Szerencsétlenség: |Tudatmódosító|.",
         "pl": "[Szukaj skarbów] Zyskaj losowy eksponat i {0} <sprite=\"Point\" name=\"Gold\">. Zyskaj kartę Nieszczęścia: |Halucynacje|.",
         "vi": "[Truy Tìm Kho Báu] Nhận một Chứng Vật ngẫu nhiên và {0} <sprite=\"Point\" name=\"Gold\">. Nhận lá Vận Rủi: |Ảo Giác|"
       },
@@ -13990,14 +13990,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_HatateInterview.yaml",
       "values": {
         "zh-Hant": "【飯綱丸龍】獲得|{0}|",
-        "es": "【Megumu Iizunamaru】Obtén |{0}|.",
-        "fr": "【Iizunamaru Megumu】Gagnez |{0}|.",
-        "de": "【Megumu Iizunamaru】Erhalte |{0}|.",
-        "uk": "【Меґуму Іїдзунамару】Отримай |{0}|.",
-        "ru": "【Мэгуму Иидзунамару】Получи |{0}|.",
-        "hu": "【Iizunamaru Megumu】Szerezz egy |{0}| lapot.",
-        "pl": "【Megumu Iizunamaru】Zyskaj |{0}|.",
-        "vi": "【Iizunamaru Megumu】Nhận |{0}|."
+        "es": "[Megumu Iizunamaru] Obtén |{0}|.",
+        "fr": "[Iizunamaru Megumu] Gagnez |{0}|.",
+        "de": "[Megumu Iizunamaru] Erhalte |{0}|.",
+        "uk": "[Меґуму Іїдзунамару] Отримай |{0}|.",
+        "ru": "[Мэгуму Иидзунамару] Получи |{0}|.",
+        "hu": "[Iizunamaru Megumu] Szerezz egy |{0}| lapot.",
+        "pl": "[Megumu Iizunamaru] Zyskaj |{0}|.",
+        "vi": "[Iizunamaru Megumu] Nhận |{0}|."
       },
       "reader": "event-line",
       "eventName": "Adventure/HatateInterview"
@@ -14080,14 +14080,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_HatateInterview.yaml",
       "values": {
         "zh-Hant": "【稀神探女】獲得|{0}|，獲得 {1} 點<sprite=\"Point\" name=\"Gold\">",
-        "es": "【Sagume Kishin】Obtén |{0}| y {1} <sprite=\"Point\" name=\"Gold\">.",
-        "fr": "【Kishin Sagume】Gagnez |{0}| et {1} <sprite=\"Point\" name=\"Gold\">.",
-        "de": "【Sagume Kishin】Erhalte |{0}| und {1} <sprite=\"Point\" name=\"Gold\">.",
-        "uk": "【Саґуме Кішін】Отримай |{0}| та {1} <sprite=\"Point\" name=\"Gold\">.",
-        "ru": "【Сагумэ Кисин】Получи |{0}| и {1} <sprite=\"Point\" name=\"Gold\">.",
-        "hu": "【Kishin Sagume】Szerezz egy |{0}| lapot és {1} <sprite=\"Point\" name=\"Gold\">.",
-        "pl": "【Sagume Kishin】Zyskaj |{0}| i {1} <sprite=\"Point\" name=\"Gold\">.",
-        "vi": "【Kishin Sagume】Nhận |{0}| và {1} <sprite=\"Point\" name=\"Gold\">."
+        "es": "[Sagume Kishin] Obtén |{0}| y {1} <sprite=\"Point\" name=\"Gold\">.",
+        "fr": "[Kishin Sagume] Gagnez |{0}| et {1} <sprite=\"Point\" name=\"Gold\">.",
+        "de": "[Sagume Kishin] Erhalte |{0}| und {1} <sprite=\"Point\" name=\"Gold\">.",
+        "uk": "[Саґуме Кішін] Отримай |{0}| та {1} <sprite=\"Point\" name=\"Gold\">.",
+        "ru": "[Сагумэ Кисин] Получи |{0}| и {1} <sprite=\"Point\" name=\"Gold\">.",
+        "hu": "[Kishin Sagume] Szerezz egy |{0}| lapot és {1} <sprite=\"Point\" name=\"Gold\">.",
+        "pl": "[Sagume Kishin] Zyskaj |{0}| i {1} <sprite=\"Point\" name=\"Gold\">.",
+        "vi": "[Kishin Sagume] Nhận |{0}| và {1} <sprite=\"Point\" name=\"Gold\">."
       },
       "reader": "event-line",
       "eventName": "Adventure/HatateInterview"
@@ -14170,14 +14170,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_HatateInterview.yaml",
       "values": {
         "zh-Hant": "【拒絕回答】獲得|{0}|，厄運：|{1}|",
-        "es": "【Negarse a responder】Obtén |{0}|. Desgracia: |{1}|.",
-        "fr": "【Refuser de répondre】Gagnez |{0}|. Malheur : |{1}|.",
-        "de": "【Antwort verweigern】Erhalte |{0}|. Unglück: |{1}|.",
-        "uk": "【Відмовитися відповідати】Отримай |{0}|. Лихо: |{1}|.",
-        "ru": "【Отказаться отвечать】Получи |{0}|. Несчастье: |{1}|.",
-        "hu": "【Nem válaszolok】Szerezz egy |{0}| lapot. Szerencsétlenség: |{1}|.",
-        "pl": "【Odmów odpowiedzi】Zyskaj |{0}|. Nieszczęście: |{1}|.",
-        "vi": "【Từ chối trả lời】Nhận |{0}|. Vận Rủi: |{1}|."
+        "es": "[Negarse a responder] Obtén |{0}|. Desgracia: |{1}|.",
+        "fr": "[Refuser de répondre] Gagnez |{0}|. Malheur : |{1}|.",
+        "de": "[Antwort verweigern] Erhalte |{0}|. Unglück: |{1}|.",
+        "uk": "[Відмовитися відповідати] Отримай |{0}|. Лихо: |{1}|.",
+        "ru": "[Отказаться отвечать] Получи |{0}|. Несчастье: |{1}|.",
+        "hu": "[Nem válaszolok] Szerezz egy |{0}| lapot. Szerencsétlenség: |{1}|.",
+        "pl": "[Odmów odpowiedzi] Zyskaj |{0}|. Nieszczęście: |{1}|.",
+        "vi": "[Từ chối trả lời] Nhận |{0}|. Vận Rủi: |{1}|."
       },
       "reader": "event-line",
       "eventName": "Adventure/HatateInterview"
@@ -14260,14 +14260,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_HatateInterview.yaml",
       "values": {
         "zh-Hant": "【因為我是集市之神】獲得|{0}|，恢復 {1} 點生命",
-        "es": "【Porque soy la diosa de los mercados】Obtén |{0}| y recupera {1} de Vida.",
-        "fr": "【Parce que je suis la déesse des marchés】Gagnez |{0}| et récupérez {1} points de Vie.",
-        "de": "【Weil ich die Göttin der Märkte bin】Erhalte |{0}| und heile {1} Leben.",
-        "uk": "【Бо я богиня ринків】Отримай |{0}|. Віднови {1} здоров’я.",
-        "ru": "【Потому что я богиня рынков】Получи |{0}|. Восстанови {1} здоровья.",
-        "hu": "【Mert én vagyok a piacok istennője】Szerezz egy |{0}| lapot és gyógyulj {1} Életet.",
-        "pl": "【Bo jestem boginią targów】Zyskaj |{0}| i odnów {1} Życia.",
-        "vi": "【Vì tôi là thần chợ】Nhận |{0}| và hồi {1} HP."
+        "es": "[Porque soy la diosa de los mercados] Obtén |{0}| y recupera {1} de Vida.",
+        "fr": "[Parce que je suis la déesse des marchés] Gagnez |{0}| et récupérez {1} points de Vie.",
+        "de": "[Weil ich die Göttin der Märkte bin] Erhalte |{0}| und heile {1} Leben.",
+        "uk": "[Бо я богиня ринків] Отримай |{0}|. Віднови {1} здоров’я.",
+        "ru": "[Потому что я богиня рынков] Получи |{0}|. Восстанови {1} здоровья.",
+        "hu": "[Mert én vagyok a piacok istennője] Szerezz egy |{0}| lapot és gyógyulj {1} Életet.",
+        "pl": "[Bo jestem boginią targów] Zyskaj |{0}| i odnów {1} Życia.",
+        "vi": "[Vì tôi là thần chợ] Nhận |{0}| và hồi {1} HP."
       },
       "reader": "event-line",
       "eventName": "Adventure/HatateInterview"
@@ -14350,14 +14350,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_HatateInterview.yaml",
       "values": {
         "zh-Hant": "【糊弄過去】無事發生",
-        "es": "【Dar largas】No ocurre nada.",
-        "fr": "【Éluder】Il ne se passe rien.",
-        "de": "【Abwimmeln】Es passiert nichts.",
-        "uk": "【Відмахнутися】Нічого не станеться.",
-        "ru": "【Отмахнуться】Ничего не произойдёт.",
-        "hu": "【Kitérés】Nem történik semmi.",
-        "pl": "【Zbyj pytanie】Nic się nie dzieje.",
-        "vi": "【Lảng tránh】Không có chuyện gì xảy ra."
+        "es": "[Dar largas] No ocurre nada.",
+        "fr": "[Éluder] Il ne se passe rien.",
+        "de": "[Abwimmeln] Es passiert nichts.",
+        "uk": "[Відмахнутися] Нічого не станеться.",
+        "ru": "[Отмахнуться] Ничего не произойдёт.",
+        "hu": "[Kitérés] Nem történik semmi.",
+        "pl": "[Zbyj pytanie] Nic się nie dzieje.",
+        "vi": "[Lảng tránh] Không có chuyện gì xảy ra."
       },
       "reader": "event-line",
       "eventName": "Adventure/HatateInterview"
@@ -16933,7 +16933,7 @@
         "es": "\"¿Qué te pasa, Yongyi? Me estás mirando por encima del hombro desde el principio.\"",
         "fr": "\"Qu’y a-t-il, Yongyi ? Tu me regardes de haut depuis le début.\"",
         "de": "\"Was ist los, Yongyi? Du siehst mich schon die ganze Zeit so herablassend an.\"",
-        "uk": "\"Що сталося, Юнъі? Ти з самого початку дивишся на мене зверхньо.\"",
+        "uk": "\"Що сталося, Юнї? Ти з самого початку дивишся на мене зверхньо.\"",
         "ru": "\"Что такое, Юнъи? Ты с самого начала смотришь на меня свысока.\"",
         "hu": "\"Mi a baj, Yongyi? Az elejétől fogva leereszkedően nézel rám.\"",
         "pl": "\"Co się stało, Yongyi? Od początku patrzysz na mnie z góry.\"",
@@ -18315,7 +18315,7 @@
         "de": "[Nachdenken] Verliere |{0}|. (Jedes mögliche Ausstellungsstück bereits erhalten)",
         "uk": "[Докопатися до суті] Втрачаєш |{0}|. (Усі доступні Експонати вже отримано)",
         "ru": "[Задуматься] Потерять карту: |{0}|. (Все возможные Экспонаты были собраны)",
-        "hu": "[Gondolkozz Rajta]Elvesz: |{0}|. (Minden lehetséges Kiállítási tárgy megszerezve)",
+        "hu": "[Gondolkozz Rajta] Elvesz: |{0}|. (Minden lehetséges Kiállítási tárgy megszerezve)",
         "pl": "[Zastanów się] Strać: |{0}|. (Wszystkie możliwe eksponaty zostały już zebrane)",
         "vi": "[Phân Tích Kỹ Lưỡng] Mất |{0}|. (Đã nhận tất cả Chứng Vật hợp lệ)"
       },
@@ -18347,7 +18347,7 @@
         "ru": "[Не сопротивляться] Потерять карту: |{0}|.",
         "hu": "[Add Elő Konyhanyelven] Elvesz: |{0}|.",
         "pl": "[Pośpiesz się] Strać: |{0}|.",
-        "vi": "[Ứng Phó Qua Loa]: Mất |{0}|"
+        "vi": "[Ứng Phó Qua Loa] Mất |{0}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/NarekoPuzzle"
@@ -19484,7 +19484,7 @@
         "fr": "[Faire Affaire] Remplacez les attaques de base par |Attaques du Démon|, perdez |{0}|.",
         "de": "[Tauschen] Ersetze alle offensiven Basiskarten durch |Teufelsangriffe|, verliere |{0}|.",
         "uk": "[Домовитись] Заміняє Базові карти атаки на |Демонічні Атаки| й втрачаєш |{0}|.",
-        "ru": "【Сделка】Замени стартовые карты атаки на |Атаку фамильяра| и потеряй |{0}|.",
+        "ru": "[Сделка] Замени стартовые карты атаки на |Атаку фамильяра| и потеряй |{0}|.",
         "hu": "[Elfogad] Lecseréli az Egyszerű támadás kártyákat |Ördög Támadására|, |{0}| elvész.",
         "pl": "[Wymień się] Podmień podstawowe karty Ataku na |Diabelskie Ataki|. Strać eksponat: |{0}|.",
         "vi": "[Giao Dịch] Đổi các lá Tấn Công Cơ Bản thành các lá |Sứ Ma Công Kích|, mất |{0}|."
@@ -20141,7 +20141,7 @@
       "values": {
         "zh-Hant": "【拒絕幫忙】獲得三張隨機道具牌，厄運：|{0}|",
         "es": "[Rechazar] Consigue tres cartas herramientas aleatorias y gana la desgracia: |{0}|.",
-        "fr": "【Refuser d’aider】Obtenez trois cartes Outil aléatoires. Malheur : |{0}|.",
+        "fr": "[Refuser d’aider] Obtenez trois cartes Outil aléatoires. Malheur : |{0}|.",
         "de": "[Ablehnen] Erhalte drei zufällige Werkzeugkarten und Unglück: |{0}|.",
         "uk": "[Відмовити] Отримуєш три випадкові карти Знарядь та карту Лиха: |{0}|.",
         "ru": "[Отказаться] Получить три случайные карты Предметов и Несчастье: |{0}|.",
@@ -22510,11 +22510,11 @@
       "sourceResource": "DirResources/en/TenkyuChimata_ShinmyoumaruForge.yaml",
       "values": {
         "zh-Hant": "【變大吧】選擇 {0} 張基礎牌升級",
-        "es": "【Crecer】Elige {0} cartas Básicas para mejorar.",
-        "fr": "【Croissance】Choisissez {0} cartes Basiques à Améliorer.",
+        "es": "[Crecer] Elige {0} cartas Básicas para mejorar.",
+        "fr": "[Croissance] Choisissez {0} cartes Basiques à Améliorer.",
         "de": "[Wachsen] Verbessere {0} Basiskarten.",
         "uk": "[Вирости] Вибери {0} Базових карт аби Покращити.",
-        "ru": "【Увеличиться】Выбери стартовые карты для улучшения ({0}).",
+        "ru": "[Увеличиться] Выбери стартовые карты для улучшения ({0}).",
         "hu": "[Fejlődés] Felfejleszt {0} választott Egyszerű kártyát.",
         "pl": "[Rośnięcie] Wybierz {0} podstawowych kart do ulepszenia.",
         "vi": "[Biến Lớn] Lựa chọn {0} lá Cơ Sở để Nâng Cấp"
@@ -22690,14 +22690,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_ShinmyoumaruForge.yaml",
       "values": {
         "zh-Hant": "【變小吧】從牌庫中移除一張非基礎牌",
-        "es": "【Encoger】Elimina del mazo una carta que no sea Básica.",
-        "fr": "【Rétrécir】Retirez une carte non Basique du deck.",
-        "de": "【Schrumpfen】Entferne eine Karte aus deinem Deck, die keine Basiskarte ist.",
-        "uk": "【Зменшитися】Вилучи з колоди небазову карту.",
-        "ru": "【Уменьшиться】Удали из колоды небазовую карту.",
-        "hu": "【Zsugorodás】Távolíts el egy nem Alap kártyát a pakliból.",
-        "pl": "【Zmalej】Usuń z talii kartę inną niż Podstawowa.",
-        "vi": "【Thu nhỏ】Loại bỏ một lá không phải Cơ Bản khỏi bộ bài."
+        "es": "[Encoger] Elimina del mazo una carta que no sea Básica.",
+        "fr": "[Rétrécir] Retirez une carte non Basique du deck.",
+        "de": "[Schrumpfen] Entferne eine Karte aus deinem Deck, die keine Basiskarte ist.",
+        "uk": "[Зменшитися] Вилучи з колоди небазову карту.",
+        "ru": "[Уменьшиться] Удали из колоды небазовую карту.",
+        "hu": "[Zsugorodás] Távolíts el egy nem Alap kártyát a pakliból.",
+        "pl": "[Zmalej] Usuń z talii kartę inną niż Podstawowa.",
+        "vi": "[Thu nhỏ] Loại bỏ một lá không phải Cơ Bản khỏi bộ bài."
       },
       "reader": "event-line",
       "eventName": "Adventure/ShinmyoumaruForge"
@@ -22840,11 +22840,11 @@
       "sourceResource": "DirResources/en/TenkyuChimata_ShinmyoumaruForge.yaml",
       "values": {
         "zh-Hant": "【變化吧】選擇 {0} 張基礎牌變化為普通牌，失去 {1} 點最大生命值",
-        "es": "【Transformar】Elige {0} cartas Básicas para transformarlas en cartas Comunes. Pierde {1} de Vida máxima.",
-        "fr": "【Transformer】Choisissez {0} cartes Basiques à transformer en cartes Communes. Perdez {1} points de Vie maximale.",
+        "es": "[Transformar] Elige {0} cartas Básicas para transformarlas en cartas Comunes. Pierde {1} de Vida máxima.",
+        "fr": "[Transformer] Choisissez {0} cartes Basiques à transformer en cartes Communes. Perdez {1} points de Vie maximale.",
         "de": "[Veränderung] Transformiere {0} Basiskarten in gewöhnliche Karten, reduziere dein maximales Leben um {1}.",
         "uk": "[Перетворення] Вибери {0} Базові карти аби трансформувати їх у Звичайні карти, після чого втрачаєш {1} максимального здоров'я.",
-        "ru": "【Измениться】Выбери стартовые карты для превращения в обычные ({0}). Потеряй {1} максимального здоровья.",
+        "ru": "[Измениться] Выбери стартовые карты для превращения в обычные ({0}). Потеряй {1} максимального здоровья.",
         "hu": "[Átalakít] Válassz {0} Egyszerű kártyát és alakítsd át Közönséges kártyává, elvesz {1} maximális életerőt.",
         "pl": "[Podmiana] Wybierz {0} podstawowe karty do podmiany na pospolite karty. Strać {1} maksymalnego życia.",
         "vi": "[Biến Đổi] Chọn {0} lá Cơ Sở để biến thành lá Thường, giảm {1} HP tối đa"
@@ -25360,14 +25360,14 @@
       "sourceResource": "DirResources/en/TenkyuChimata_YachieOppression.yaml",
       "values": {
         "zh-Hant": "【接單】和無人機方陣戰鬥，獲得一件隨機稀有展品",
-        "es": "【Aceptar el encargo】Lucha contra una formación de drones y obtén una Exhibición rara aleatoria.",
-        "fr": "【Accepter la mission】Combattez une formation de drones et obtenez une Merveille rare aléatoire.",
-        "de": "【Auftrag annehmen】Kämpfe gegen eine Drohnenformation und erhalte ein zufälliges seltenes Ausstellungsstück.",
-        "uk": "【Прийняти завдання】Бийся з формацією дронів та отримай випадковий рідкісний Експонат.",
-        "ru": "【Принять задание】Сразись с отрядом дронов и получи случайный редкий Экспонат.",
-        "hu": "【Küldetés elfogadása】Harcolj egy drónalakzattal, és szerezz egy véletlen ritka Kiállított tárgyat.",
-        "pl": "【Przyjmij zlecenie】Walcz z formacją dronów i zyskaj losowy rzadki Eksponat.",
-        "vi": "【Nhận nhiệm vụ】Đánh với một đội hình máy bay không người lái và nhận một Chứng Vật hiếm ngẫu nhiên."
+        "es": "[Aceptar el encargo] Lucha contra una formación de drones y obtén una Exhibición rara aleatoria.",
+        "fr": "[Accepter la mission] Combattez une formation de drones et obtenez une Merveille rare aléatoire.",
+        "de": "[Auftrag annehmen] Kämpfe gegen eine Drohnenformation und erhalte ein zufälliges seltenes Ausstellungsstück.",
+        "uk": "[Прийняти завдання] Бийся з формацією дронів та отримай випадковий рідкісний Експонат.",
+        "ru": "[Принять задание] Сразись с отрядом дронов и получи случайный редкий Экспонат.",
+        "hu": "[Küldetés elfogadása] Harcolj egy drónalakzattal, és szerezz egy véletlen ritka Kiállított tárgyat.",
+        "pl": "[Przyjmij zlecenie] Walcz z formacją dronów i zyskaj losowy rzadki Eksponat.",
+        "vi": "[Nhận nhiệm vụ] Đánh với một đội hình máy bay không người lái và nhận một Chứng Vật hiếm ngẫu nhiên."
       },
       "reader": "event-line",
       "eventName": "Adventure/YachieOppression"

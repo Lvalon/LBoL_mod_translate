@@ -4284,14 +4284,14 @@
       "sourceResource": "CardsEn.yaml",
       "values": {
         "zh-Hant": "從放逐區中選擇 {Value1} 張牌打出，打出後，將其永久移出本次戰鬥。失去相當於那些牌費用之和的|生命值|。\n |消耗品【{DeckCounter}】|",
-        "es": "Elige {Value1} cartas exiliadas. Por cada carta elegida, juega la primera carta elegida y elimínala del combate. Pierde tanta |vida| como la suma de los costes base de todas las cartas elegidas.\n|Limitado【{DeckCounter}】|",
-        "fr": "Choisissez {Value1} cartes exilées. Pour chaque carte choisie, jouez la première carte choisie et retirez-la du combat. Perdez autant de |PV| que le total des coûts de base de toutes les cartes choisies.\n|Limité【{DeckCounter}】|",
-        "de": "Wähle {Value1} Karten aus dem Exil. Spiele für jede gewählte Karte die erste gewählte Karte und entferne sie danach aus dem Kampf. Verliere |Leben| in Höhe der Summe der Grundkosten aller gewählten Karten.\n|Limitiert【{DeckCounter}】|",
-        "uk": "Обираєш {Value1} карт із вигнання. За кожну вибрану карту розігруєш першу вибрану карту й вилучаєш її з бою. Втрачаєш |здоров’я| у розмірі суми базових вартостей усіх вибраних карт.\n|Обмеження【{DeckCounter}】|",
-        "ru": "Выберите {Value1} карт из изгнания. За каждую выбранную карту разыгрывает первую выбранную карту и удаляет её из боя. Теряет |здоровье| в размере суммы базовых стоимостей всех выбранных карт.\n|Кол-во использований [{DeckCounter}]|",
-        "hu": "Válassz {Value1} lapot a száműzetésből. Minden kiválasztott lap után játszd ki az elsőként kiválasztott lapot, majd távolítsd el a csatából. A kiválasztott lapok alapköltségeinek összegével megegyező |életerőt| veszítesz.\n|Korlátozott【{DeckCounter}】|",
-        "pl": "Wybierz {Value1} kart ze strefy wygnania. Za każdą wybraną kartę zagraj pierwszą wybraną kartę i usuń ją z walki. Strać |życie| równe sumie kosztów bazowych wszystkich wybranych kart.\n|Limit【{DeckCounter}】|",
-        "vi": "Chọn {Value1} lá trong vùng Trục Xuất. Với mỗi lá đã chọn, chơi lá được chọn đầu tiên rồi xóa lá đó khỏi trận. Mất |HP| bằng tổng Chi Phí cơ bản của mọi lá đã chọn.\n|Hạn Mức【{DeckCounter}】|"
+        "es": "Elige hasta {Value1:plural one='% carta exiliada' other='% cartas exiliadas'}. Juega cada carta elegida y luego elimínala del combate. Pierde tanta |vida| como la suma de los costes base de las cartas elegidas.\n|Limitado【{DeckCounter}】|",
+        "fr": "Choisissez jusqu'à {Value1:plural one='% carte exilée' other='% cartes exilées'}. Jouez chaque carte choisie, puis retirez-la du combat. Perdez autant de |PV| que le total des coûts de base des cartes choisies.\n|Limité【{DeckCounter}】|",
+        "de": "Wähle bis zu {Value1:plural one='% Karte' other='% Karten'} aus dem Exil. Spiele jede gewählte Karte und entferne sie danach aus dem Kampf. Verliere |Leben| in Höhe der Summe der Grundkosten der gewählten Karten.\n|Limitiert【{DeckCounter}】|",
+        "uk": "Обираєш не більше {Value1:plural one='% карти' few='% карт' many='% карт'} із вигнання. Розігруєш кожну вибрану карту й вилучаєш її з бою. Втрачаєш |здоров’я| у розмірі суми базових вартостей вибраних карт.\n|Обмеження【{DeckCounter}】|",
+        "ru": "Выберите не более {Value1:plural one='% карты' few='% карт' other='% карт'} из изгнания. Разыграйте каждую выбранную карту и удалите её из боя. Потеряйте |здоровье| в размере суммы базовых стоимостей выбранных карт.\n|Кол-во использований [{DeckCounter}]|",
+        "hu": "Válassz legfeljebb {Value1} lapot a száműzetésből. Játszd ki mindegyik kiválasztott lapot, majd távolítsd el a csatából. A kiválasztott lapok alapköltségeinek összegével megegyező |életerőt| veszítesz.\n|Korlátozott【{DeckCounter}】|",
+        "pl": "Wybierz maksymalnie {Value1:plural one='% kartę' few='% karty' many='% kart'} ze strefy wygnania. Zagraj każdą wybraną kartę i usuń ją z walki. Strać |życie| równe sumie kosztów bazowych wybranych kart.\n|Limit【{DeckCounter}】|",
+        "vi": "Chọn tối đa {Value1} lá trong vùng Trục Xuất. Chơi từng lá đã chọn rồi xóa lá đó khỏi trận. Mất |HP| bằng tổng Chi Phí cơ bản của các lá đã chọn.\n|Hạn Mức【{DeckCounter}】|"
       }
     },
     {
@@ -6962,14 +6962,14 @@
       "sourceResource": "DirResources/en/KijinSeija_AssistKagerou.yaml",
       "values": {
         "zh-Hant": "【接受委託】隨機獲得一件展品，獲得道具牌：|{0}|",
-        "es": "【Aceptar el encargo】Consigue un objeto de exhibición al azar y la carta de herramienta |{0}|.",
-        "fr": "【Accepter la mission】Obtenez un merveille aléatoire et la carte Outil |{0}|.",
-        "de": "【Auftrag annehmen】Erhalte ein zufälliges Ausstellungsstück und die Werkzeugkarte |{0}|.",
-        "uk": "【Прийняти доручення】Отримуєш випадковий експонат і карту Знаряддя |{0}|.",
-        "ru": "【Принять поручение】Получите случайный экспонат и карту-предмет |{0}|.",
-        "hu": "【Megbízás elfogadása】Kap egy véletlenszerű kiállítási tárgyat és egy |{0}| eszközkártyát.",
-        "pl": "【Przyjmij zlecenie】Zyskaj losowy Eksponat i kartę Narzędzia |{0}|.",
-        "vi": "【Nhận Ủy Thác】Nhận một Vật Trưng Bày ngẫu nhiên và lá Công Cụ |{0}|."
+        "es": "[Aceptar el encargo] Consigue un objeto de exhibición al azar y la carta de herramienta |{0}|.",
+        "fr": "[Accepter la mission] Obtenez un merveille aléatoire et la carte Outil |{0}|.",
+        "de": "[Auftrag annehmen] Erhalte ein zufälliges Ausstellungsstück und die Werkzeugkarte |{0}|.",
+        "uk": "[Прийняти доручення] Отримуєш випадковий експонат і карту Знаряддя |{0}|.",
+        "ru": "[Принять поручение] Получите случайный экспонат и карту-предмет |{0}|.",
+        "hu": "[Megbízás elfogadása] Kap egy véletlenszerű kiállítási tárgyat és egy |{0}| eszközkártyát.",
+        "pl": "[Przyjmij zlecenie] Zyskaj losowy Eksponat i kartę Narzędzia |{0}|.",
+        "vi": "[Nhận Ủy Thác] Nhận một Vật Trưng Bày ngẫu nhiên và lá Công Cụ |{0}|."
       },
       "reader": "event-line",
       "eventName": "Adventure/AssistKagerou"
@@ -7262,7 +7262,7 @@
       "sourceResource": "DirResources/en/KijinSeija_AssistKagerou.yaml",
       "values": {
         "zh-Hant": "【無效】已獲取所有符合條件的展品",
-        "es": "[Invalido] Todas las exhibiciones elegibles han sido adquiridas.",
+        "es": "[Inválido] Todas las exhibiciones elegibles han sido adquiridas.",
         "fr": "[Invalide] Toutes les Merveilles éligibles ont été acquises.",
         "de": "[Ungültig] Jedes mögliche Ausstellungsstück wurde bereits erhalten.",
         "uk": "[Недійсне] Усі доступні Експонати вже отримано.",
@@ -7625,7 +7625,7 @@
         "es": "[Adivinación] Paga {0} <sprite=\"Point\" name=\"Gold\">, revela el Jefe del tercer acto.",
         "fr": "[Divination] Payez {0}<sprite=\"Point\" name=\"Gold\">, révélez le boss du troisième acte",
         "de": "[Wahrsagen] Zahle {0} <sprite=\"Point\" name=\"Gold\">, erfahre den Boss des dritten Akts.",
-        "uk": "【Ворожіння】Сплати {0} <sprite=\"Point\" name=\"Gold\">, щоб дізнатися, хто буде босом третього акту.",
+        "uk": "[Ворожіння] Сплати {0} <sprite=\"Point\" name=\"Gold\">, щоб дізнатися, хто буде босом третього акту.",
         "ru": "[Предсказание судьбы] Заплатить {0} <sprite=\"Point\" name=\"Gold\">. Показать босса третьего акта.",
         "hu": "[Jövőmondás] Fizetsz {0} <sprite=\"Point\" name=\"Gold\">. Felfedi a harmadik Szín Főellenségét.",
         "pl": "[Wróżba] Zapłać {0} <sprite=\"Point\" name=\"Gold\">. Ujawnij bossa trzeciego aktu.",
@@ -7655,11 +7655,11 @@
         "es": "[Interpretación de sueños] Paga {0}<sprite=\"Point\" name=\"Gold\">, revela el primer encuentro amigable del tercer acto.",
         "fr": "[Oniromancie] Payez {0}<sprite=\"Point\" name=\"Gold\">, révélez la première rencontre du troisième acte",
         "de": "[Traumdeutung] Zahle {0} <sprite=\"Point\" name=\"Gold\">, erfahre das erste Event des dritten Akts.",
-        "uk": "【Тлумачення снів】Сплати {0} <sprite=\"Point\" name=\"Gold\">, щоб дізнатися про першу зустріч у третьому акті.",
+        "uk": "[Тлумачення снів] Сплати {0} <sprite=\"Point\" name=\"Gold\">, щоб дізнатися про першу зустріч у третьому акті.",
         "ru": "[Толкование снов] Заплатить {0} <sprite=\"Point\" name=\"Gold\">. Показать первое дружеское событие третьего акта.",
         "hu": "[Álomértelmezés] Fizetsz {0} <sprite=\"Point\" name=\"Gold\">. Felfedi a harmadik Szín első Baráti Eseményét.",
         "pl": "[Interpretacja snu] Zapłać {0} <sprite=\"Point\" name=\"Gold\">. Ujawnij pierwsze przyjazne wydarzenie w trzecim akcie.",
-        "vi": "【Giải Mộng】Trả {0} <sprite=\"Point\" name=\"Gold\"> để hé lộ cuộc gặp đầu tiên trong Chương 3."
+        "vi": "[Giải Mộng] Trả {0} <sprite=\"Point\" name=\"Gold\"> để hé lộ cuộc gặp đầu tiên trong Chương 3."
       },
       "reader": "event-line",
       "eventName": "Adventure/BuduSuanming"
@@ -7682,14 +7682,14 @@
       "sourceResource": "DirResources/en/KijinSeija_BuduSuanming.yaml",
       "values": {
         "zh-Hant": "【看相】支付 {0} 點<sprite=\"Point\" name=\"Gold\">，揭示最後的命運",
-        "es": "【Lectura del rostro】Paga {0} <sprite=\"Point\" name=\"Gold\"> para conocer tu destino final.",
-        "fr": "【Lecture du visage】Payez {0} <sprite=\"Point\" name=\"Gold\"> pour découvrir ce qui vous attend à la fin.",
-        "de": "【Gesichtsdeutung】Zahle {0} <sprite=\"Point\" name=\"Gold\">, um dein endgültiges Schicksal zu erfahren.",
-        "uk": "【Читання обличчя】Сплачуєш {0} <sprite=\"Point\" name=\"Gold\"> і дізнаєшся, що чекає на тебе в кінці.",
-        "ru": "【Чтение по лицу】Заплатите {0} <sprite=\"Point\" name=\"Gold\">, чтобы узнать, что ждёт вас в конце.",
-        "hu": "【Arcolvasás】Fizess {0} <sprite=\"Point\" name=\"Gold\">-t, hogy megtudd, mi vár rád a végén.",
-        "pl": "【Czytanie z twarzy】Zapłać {0} <sprite=\"Point\" name=\"Gold\">, aby poznać swoje ostateczne przeznaczenie.",
-        "vi": "【Xem Tướng】Trả {0} <sprite=\"Point\" name=\"Gold\"> để biết số phận cuối cùng của mình."
+        "es": "[Lectura del rostro] Paga {0} <sprite=\"Point\" name=\"Gold\"> para conocer tu destino final.",
+        "fr": "[Lecture du visage] Payez {0} <sprite=\"Point\" name=\"Gold\"> pour découvrir ce qui vous attend à la fin.",
+        "de": "[Gesichtsdeutung] Zahle {0} <sprite=\"Point\" name=\"Gold\">, um dein endgültiges Schicksal zu erfahren.",
+        "uk": "[Читання обличчя] Сплачуєш {0} <sprite=\"Point\" name=\"Gold\"> і дізнаєшся, що чекає на тебе в кінці.",
+        "ru": "[Чтение по лицу] Заплатите {0} <sprite=\"Point\" name=\"Gold\">, чтобы узнать, что ждёт вас в конце.",
+        "hu": "[Arcolvasás] Fizess {0} <sprite=\"Point\" name=\"Gold\">-t, hogy megtudd, mi vár rád a végén.",
+        "pl": "[Czytanie z twarzy] Zapłać {0} <sprite=\"Point\" name=\"Gold\">, aby poznać swoje ostateczne przeznaczenie.",
+        "vi": "[Xem Tướng] Trả {0} <sprite=\"Point\" name=\"Gold\"> để biết số phận cuối cùng của mình."
       },
       "reader": "event-line",
       "eventName": "Adventure/BuduSuanming"
@@ -8222,14 +8222,14 @@
       "sourceResource": "DirResources/zh-Hans/KijinSeija_Debut.yaml",
       "values": {
         "zh-Hant": "【回想】從三張隨機的罕見牌中，選擇一張加入牌庫",
-        "es": "【Recordar】Elige una de tres cartas poco comunes al azar y añádela al mazo.",
-        "fr": "【Rappel】Choisissez une carte parmi trois cartes inhabituelles tirées au hasard et ajoutez-la à votre deck.",
-        "de": "【Erinnern】Wähle eine von drei zufälligen ungewöhnlichen Karten und füge sie deinem Deck hinzu.",
-        "uk": "【Пригадати】Вибираєш одну з трьох випадкових незвичайних карт і додаєш її в колоду.",
-        "ru": "【Воспоминание】Выберите одну из трёх случайных необычных карт и добавьте её в колоду.",
-        "hu": "【Visszaemlékezés】Válassz egyet három véletlenszerű különleges kártyából, majd add a paklidhoz.",
-        "pl": "【Przypomnienie】Wybierz jedną z trzech losowych niepospolitych kart i dodaj ją do talii.",
-        "vi": "【Hồi Tưởng】Chọn một trong ba lá Ít Gặp ngẫu nhiên để thêm vào bộ bài."
+        "es": "[Recordar] Elige una de tres cartas poco comunes al azar y añádela al mazo.",
+        "fr": "[Rappel] Choisissez une carte parmi trois cartes inhabituelles tirées au hasard et ajoutez-la à votre deck.",
+        "de": "[Erinnern] Wähle eine von drei zufälligen ungewöhnlichen Karten und füge sie deinem Deck hinzu.",
+        "uk": "[Пригадати] Вибираєш одну з трьох випадкових незвичайних карт і додаєш її в колоду.",
+        "ru": "[Воспоминание] Выберите одну из трёх случайных необычных карт и добавьте её в колоду.",
+        "hu": "[Visszaemlékezés] Válassz egyet három véletlenszerű különleges kártyából, majd add a paklidhoz.",
+        "pl": "[Przypomnienie] Wybierz jedną z trzech losowych niepospolitych kart i dodaj ją do talii.",
+        "vi": "[Hồi Tưởng] Chọn một trong ba lá Ít Gặp ngẫu nhiên để thêm vào bộ bài."
       },
       "reader": "event-line",
       "eventName": "Adventure/Debut"
@@ -8286,7 +8286,7 @@
         "fr": "[Commerce] Perdez tout votre argent, gagnez une merveille rare aléatoire.",
         "de": "[Handeln] Verliere dein gesamtes Gold, erhalte ein zufälliges, seltenes Ausstellungsstück.",
         "uk": "[Обмін] Втрачаєш усі гроші й отримуєш випадковий Рідкісний Експонат.",
-        "ru": "【Обмен】Потеряйте все деньги и получите случайный редкий экспонат.",
+        "ru": "[Обмен] Потеряйте все деньги и получите случайный редкий экспонат.",
         "hu": "[Csere] Elveszted az összes aranyad, kapsz cserébe egy Ritka Kiállítási Tárgyat.",
         "pl": "[Wymiana] Strać wszystkie pieniądze i zyskaj losowy rzadki eksponat.",
         "vi": "[Trao Đổi] Mất hết tiền, nhận một Chứng Vật Hiếm."
@@ -8432,13 +8432,13 @@
       "sourceResource": "DirResources/en/KijinSeija_Debut.yaml",
       "values": {
         "zh-Hant": "【無效】以「玉匣：全力以赴」開始遊戲時，無法調換初始展品",
-        "es": "[Invalido] Está activo en la caja de jade \"Máximo Poder\", la exhibición inicial no se puede cambiar .",
+        "es": "[Inválido] Está activo en la caja de jade \"Máximo Poder\", la exhibición inicial no se puede cambiar .",
         "fr": "[Invalide] Pleine Puissance est active dans la boîte de jade, impossible d'échanger la merveille de départ.",
         "de": "[Ungültig] 'Volles Potenzial' ist in der Jadebox aktiv, Ausstellungsstücke können nicht getauscht werden.",
         "uk": "[Недоступно] На Всю Силу активний у Нефритовій Скриньці, неможливо замінити стартовий Експонат.",
         "ru": "[Недоступно] В нефритовой шкатулке включена полная мощность, невозможно поменять стартовый экспонат.",
         "hu": "[Érvénytelen] Teljes Erő be van kapcsolva a Jáde Dobozban, nem lehet kezdő Kiállítási Tárgyat váltani.",
-        "pl": "【Niedostępne】Nie można wymienić początkowego Eksponatu po rozpoczęciu gry z Nefrytową Szkatułką \"Pełna moc\".",
+        "pl": "[Niedostępne] Nie można wymienić początkowego Eksponatu po rozpoczęciu gry z Nefrytową Szkatułką \"Pełna moc\".",
         "vi": "[Không hợp lệ] Sức Mạnh Tối Đa đã kích hoạt từ Tráp Ngọc, không thể đổi Chứng Vật Khởi Đầu"
       },
       "reader": "event-line",
@@ -9636,8 +9636,8 @@
         "fr": "[Chasse au Trésor de Rêve] Obtenez une merveille aléatoire et {0} <sprite=\"Point\" name=\"Gold\">, malheur : |Psychédélique|",
         "de": "[Schatzsuche] Erhalte ein zufälliges Ausstellungsstück, {0} <sprite=\"Point\" name=\"Gold\"> und Unglück: |Psychedelisch|.",
         "uk": "[Понишпорити за Скарбами] Отримуєш випадковий Експонат та {0} <sprite=\"Point\" name=\"Gold\">, а також карту Лиха: |Психоделія|.",
-        "ru": "【Поиск сокровищ во сне】Получите случайный экспонат и {0} <sprite=\"Point\" name=\"Gold\">. Несчастье: |Психоделик|.",
-        "hu": "【Álombéli kincskeresés】Kap egy véletlenszerű kiállítási tárgyat és {0} <sprite=\"Point\" name=\"Gold\">-t. Szerencsétlenség: |Tudatmódosító|.",
+        "ru": "[Поиск сокровищ во сне] Получите случайный экспонат и {0} <sprite=\"Point\" name=\"Gold\">. Несчастье: |Психоделик|.",
+        "hu": "[Álombéli kincskeresés] Kap egy véletlenszerű kiállítási tárgyat és {0} <sprite=\"Point\" name=\"Gold\">-t. Szerencsétlenség: |Tudatmódosító|.",
         "pl": "[Szukaj skarbów] Zyskaj losowy eksponat i {0} <sprite=\"Point\" name=\"Gold\">. Zyskaj kartę Nieszczęścia: |Halucynacje|.",
         "vi": "[Truy Tìm Kho Báu] Nhận một Chứng Vật ngẫu nhiên và {0} <sprite=\"Point\" name=\"Gold\">. Nhận lá Vận Rủi: |Ảo Giác|"
       },
@@ -10382,14 +10382,14 @@
       "sourceResource": "DirResources/en/KijinSeija_HatateInterview.yaml",
       "values": {
         "zh-Hant": "【因為高嶺】獲得|{0}|，恢復 {1} 點生命",
-        "es": "【Por Takane】Gana |{0}| y recupera {1} de vida.",
-        "fr": "【Pour Takane】Obtenez |{0}| et récupérez {1} PV.",
-        "de": "【Wegen Takane】Erhalte |{0}| und heile {1} Leben.",
-        "uk": "【Через Такане】Отримуєш |{0}| й відновлюєш {1} здоров’я.",
-        "ru": "【Из-за Таканэ】Получите |{0}| и восстановите {1} здоровья.",
-        "hu": "【Takane miatt】Kap egy |{0}| lapot, és visszanyer {1} életerőt.",
-        "pl": "【Ze względu na Takane】Zyskaj |{0}| i ulecz {1} pkt. życia.",
-        "vi": "【Vì Takane】Nhận |{0}| và hồi {1} HP."
+        "es": "[Por Takane] Gana |{0}| y recupera {1} de vida.",
+        "fr": "[Pour Takane] Obtenez |{0}| et récupérez {1} PV.",
+        "de": "[Wegen Takane] Erhalte |{0}| und heile {1} Leben.",
+        "uk": "[Через Такане] Отримуєш |{0}| й відновлюєш {1} здоров’я.",
+        "ru": "[Из-за Таканэ] Получите |{0}| и восстановите {1} здоровья.",
+        "hu": "[Takane miatt] Kap egy |{0}| lapot, és visszanyer {1} életerőt.",
+        "pl": "[Ze względu na Takane] Zyskaj |{0}| i ulecz {1} pkt. życia.",
+        "vi": "[Vì Takane] Nhận |{0}| và hồi {1} HP."
       },
       "reader": "event-line",
       "eventName": "Adventure/HatateInterview"
@@ -11701,7 +11701,15 @@
       "source": "{0} 误入深夜的|蚕食鲵吞亭|，浓重的酒气扑面而来……",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "{0} 誤入深夜的|蠶食鯢吞亭|，濃重的酒氣撲面而來……"
+        "zh-Hant": "{0} 誤入深夜的|蠶食鯢吞亭|，濃重的酒氣撲面而來……",
+        "es": "{0} entra por error a altas horas de la noche en el |Sanshoku Geidontei|. Un fuerte olor a alcohol impregna el lugar...",
+        "fr": "{0} entre par erreur, tard dans la nuit, dans le |Sanshoku Geidontei|. Une forte odeur d'alcool imprègne les lieux...",
+        "de": "{0} betritt versehentlich das nächtliche |Sanshoku Geidontei|, ein penetranter Geruch von Alkohol durchdringt das Gebäude ...",
+        "uk": "{0} випадково забрела до нічного |Саншоку Ґейдонтей| й важкий запах алкоголю врізався їй в обличчя...",
+        "ru": "{0} по ошибке входит глубокой ночью в |Сансёку Гэйдонтэй|. Сильный запах алкоголя бьёт в нос...",
+        "hu": "{0} tévedésből belép a késő esti |Sanshoku Geidonteibe|, erős alkoholszag terjeng az épületben...",
+        "pl": "{0} przypadkowo wchodzi późną porą do |Sanshoku Geidontei|. Ciężki zapach alkoholu wypełnia budynek...",
+        "vi": "{0} đi nhầm vào |Tằm Thực Nghê Thôn Đình| khi đêm muộn, một mùi rượu dày đặc phả lên mặt..."
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11723,7 +11731,15 @@
       "source": "「{0} 小姐，快进来！这次想来点什么呢？」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「{0} 小姐，快進來！這次想來點什麼呢？」"
+        "zh-Hant": "「{0} 小姐，快進來！這次想來點什麼呢？」",
+        "es": "\"¡Señorita {0}! ¡Pasa! ¿Qué te gustaría hoy?\"",
+        "fr": "\"Mademoiselle {0} ! Entre ! Qu'aimerais-tu aujourd'hui ?\"",
+        "de": "\"{0}! Komm rein! Was möchtest du heute bestellen?\"",
+        "uk": "\"Пані {0}! Заходь-заходь! Що замовлятимеш цього разу?\"",
+        "ru": "\"Мисс {0}, проходи! Что бы ты хотела заказать на этот раз?\"",
+        "hu": "\"{0} kisasszony! Kerülj beljebb! Mit szeretnél inni a minap?\"",
+        "pl": "\"Panno {0}! Wchodź! Na co dziś masz ochotę?\"",
+        "vi": "\"Cô {0}, xin mời vào! Hôm nay cô muốn gì?\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11745,7 +11761,15 @@
       "source": "（鲵吞亭……晚上好像是面向妖怪开放的来着）",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "（鯢吞亭……晚上好像是面向妖怪開放的來著）"
+        "zh-Hant": "（鯢吞亭……晚上好像是面向妖怪開放的來著）",
+        "es": "(Geidontei... Si mal no recuerdo, se abre a los youkais durante la noche).",
+        "fr": "(Geidontei... Si je me souviens bien, il s'ouvre aux yōkai pendant la nuit.)",
+        "de": "(Geidontei ... Wenn ich mich recht entsinne, werden hier in der Nacht auch Youkai bedient.)",
+        "uk": "(Ґейдонтей... Якщо мені не зраджує пам’ять, то ночами він відкривається виключно для йокаїв.)",
+        "ru": "(Гэйдонтэй... Если я правильно помню, ночью он открывается для ёкаев.)",
+        "hu": "(Geidontei... Ha jól emlékszem, youkaioknak nyíl meg éjszakánként.)",
+        "pl": "(Geidontei... Jeżeli dobrze pamiętam, jest on otwarty w nocy dla youkai.)",
+        "vi": "(Nghê Thôn Đình... hình như mở cửa cho yêu quái vào ban đêm thì phải.)"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11767,7 +11791,15 @@
       "source": "【要一升酒】获得展品|{0}|，从牌库中移除一张牌",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "【要一升酒】獲得展品|{0}|，從牌庫中移除一張牌"
+        "zh-Hant": "【要一升酒】獲得展品|{0}|，從牌庫中移除一張牌",
+        "es": "[Un trago] Gana la exhibición: |{0}|. Remueve una carta de la biblioteca.",
+        "fr": "[Une Lampée] Obtenez la merveille |{0}|, retirez une carte de la bibliothèque.",
+        "de": "[Einen Schluck] Erhalte Ausstellungsstück: |{0}|, entferne eine Karte aus der Bibliothek.",
+        "uk": "[Ковток] Отримуєш Експонат: |{0}| та усуваєш карту з бібліотеки.",
+        "ru": "[Глоток] Получить экспонат |{0}|. Удалить карту из колоды.",
+        "hu": "[Vedel] Ad egy Kiállítási Tárgyat: |{0}|, és töröl egy kártyát a könyvtárból.",
+        "pl": "[Haust] Zyskaj eksponat: |{0}|. Usuń kartę z biblioteki.",
+        "vi": "[Gọi Một Lít Rượu] Nhận |{0}|, xóa bỏ 1 lá bài khỏi thư viện."
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11789,7 +11821,15 @@
       "source": "「上次文喝的那个特色酒叫什么，给我也来一份！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「上次文喝的那個特色酒叫什麼，給我也來一份！」"
+        "zh-Hant": "「上次文喝的那個特色酒叫什麼，給我也來一份！」",
+        "es": "\"¡Dame un poco de ese sake especial que Aya bebió la última vez!\"",
+        "fr": "\"Ce vin spécial qu'Aya a bu la dernière fois, donne-m'en aussi !\"",
+        "de": "\"Diesen speziellen Sake, den Aya beim letzten Mal getrunken hat, bitte gib mir auch so einen!\"",
+        "uk": "\"Ту особливу горілку, яку сьорбала Ая останнього разу, хочу також спробувати!\"",
+        "ru": "\"Фирменное вино, которое Ая пила в прошлый раз - налей мне такого же!\"",
+        "hu": "\"Az a különleges sake amit Aya ivott legutóbb, abból adj nekem egyet!\"",
+        "pl": "\"Daj mi trochę tej specjalnej sake, które Aya piła ostatnim razem!\"",
+        "vi": "\"Loại rượu đặc biệt lần trước Aya uống, cho tôi một phần giống vậy nào!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11811,7 +11851,15 @@
       "source": "「欸欸欸——{0} 小姐真的可以吗？」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「欸欸欸——{0} 小姐真的可以嗎？」"
+        "zh-Hant": "「欸欸欸——{0} 小姐真的可以嗎？」",
+        "es": "\"Espera ¿ESE sake? ¿Estás segura de que puedes con eso, señorita {0}?\"",
+        "fr": "\"Attends, es-tu sûre de bien tenir l'alcool, Mademoiselle {0} ?\"",
+        "de": "\"Einen Moment, kann {0} das wirklich vertragen?\"",
+        "uk": "\"Зачекай-но, а чи здужає її пані {0}?\"",
+        "ru": "\"Подожди, ты уверена, что справишься, мисс {0}?\"",
+        "hu": "\"No megállj, {0} kisasszony, biztos bírni fogod?\"",
+        "pl": "\"To sake? Czy jesteś pewna, że sobie poradzisz, panno {0}?\"",
+        "vi": "\"Khoan khoan, cô {0} có chắc mình chịu được không vậy?\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11833,7 +11881,15 @@
       "source": "「唔……这么大量？！但是大家都看着我，已经不能回头了！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「唔……這麼大量？！但是大家都看著我，已經不能回頭了！」"
+        "zh-Hant": "「唔……這麼大量？！但是大家都看著我，已經不能回頭了！」",
+        "es": "\"Agh... ¡¿Es así de grande?! Pero todos me están mirando... ¡Ahora no puedo dar marcha atrás!\"",
+        "fr": "\"Argh... Autant ? ! Mais tout le monde me regarde, je ne peux pas faire demi-tour maintenant !\"",
+        "de": "\"Argh ... Ist die Flasche wirklich so groß?! Aber nun schaut jeder zu mir her, jetzt gibt es kein Zurück mehr!\"",
+        "uk": "\"Йой... його настільки багато?! Але на мене вже всі лупають, пізно давати задню!\"",
+        "ru": "\"А-а... так много? Однако все смотрят на меня - пути назад нет!\"",
+        "hu": "\"Há... Ekkora nagy?! De mindenki engem figyel, nem fordulhatok vissza!\"",
+        "pl": "\"Ah... to jest takie duże?! Wszyscy już na mnie patrzą i nie ma już odwrotu!\"",
+        "vi": "\"Ặc... nhiều như vậy?! Nhưng mọi người đều đang nhìn mình, mình không thể quay đầu được nữa rồi!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11855,7 +11911,15 @@
       "source": "（{0} 终于喝完了|鲸之气息|，但因为酒的效力，把结账和一件重要的事情也忘了）",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "（{0} 終於喝完了|鯨之氣息|，但因為酒的效力，把結賬和一件重要的事情也忘了）"
+        "zh-Hant": "（{0} 終於喝完了|鯨之氣息|，但因為酒的效力，把結賬和一件重要的事情也忘了）",
+        "es": "({0} finalmente termina el |Aliento de ballena|, pero debido al alcohol se olvida de la cuenta y de algo importante.)",
+        "fr": "({0} termine enfin le |Souffle de Baleine|, mais à cause du vin, elle oublie l'addition et quelque chose d'important.)",
+        "de": "({0} schafft es den |Atem des Wals| leerzutrinken, aber durch den Alkohol vergisst sie die Rechnung und etwas Wichtiges.)",
+        "uk": "({0} нарешті добиває |Китове Дихання|, але завдяки міцній випивці вона забуває про рахунок й ще дещо важливе.)",
+        "ru": "({0} в конце концов допивает |Дыхание кита|, но из-за него она забывает расплатиться и ещё что-то очень важное.)",
+        "hu": "({0} végre letorkolja a |Bálna Lehelletét|, de a pia miatt elfelejti a számlát, valamint valami fontosat.)",
+        "pl": "({0} w końcu wypiła |Wyziew Wieloryba|, ale pijana zapomina o rachunku i o czymś ważnym.)",
+        "vi": "({0} rốt cuộc uống hết chỗ |Hơi thở của Cá Voi|, nhưng bởi vì sức mạnh của rượu, cô quên đi hóa đơn và một số thứ quan trọng.)"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11877,7 +11941,15 @@
       "source": "忘记了什么来着……？从牌库中移除一张牌",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "忘記了什麼來著……？從牌庫中移除一張牌"
+        "zh-Hant": "忘記了什麼來著……？從牌庫中移除一張牌",
+        "es": "¿Olvidé algo...? Elige una carta para remover.",
+        "fr": "Ai-je oublié quelque chose... ? Choisissez une carte à supprimer.",
+        "de": "Habe ich etwas vergessen ...? Wähle eine Karte aus und entferne sie aus der Bibliothek.",
+        "uk": "Невже я щось забула...? Вибери одну карту аби усунути.",
+        "ru": "Я что-то забыла?.. Удалите выбранную карту.",
+        "hu": "El... felejtettem valamit? Válassz egy törlendő kártyát.",
+        "pl": "Czy ja o czymś nie zapomniałam...? Wybierz kartę, aby usunąć.",
+        "vi": "Mình quên mất cái gì rồi sao...? Xóa 1 lá bài khỏi thư viện."
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11899,7 +11971,15 @@
       "source": "【比试酒量】获得 {0} 点<sprite=\"Point\" name=\"Gold\">和两张厄运：|{1}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "【比試酒量】獲得 {0} 點<sprite=\"Point\" name=\"Gold\">和兩張厄運：|{1}|"
+        "zh-Hant": "【比試酒量】獲得 {0} 點<sprite=\"Point\" name=\"Gold\">和兩張厄運：|{1}|",
+        "es": "[Concurso de bebidas] Gana {0} <sprite=\"Point\" name=\"Gold\"> y gana dos desgracias: |{1}|.",
+        "fr": "[Concours de Boisson] Obtenez {0} <sprite=\"Point\" name=\"Gold\"> et deux cartes Malheur : |{1}|.",
+        "de": "[Wetttrinken] Erhalte {0} <sprite=\"Point\" name=\"Gold\"> und zwei Unglücke: |{1}|.",
+        "uk": "[Пияцьке Змагання] Отримуєш {0} <sprite=\"Point\" name=\"Gold\"> та дві карти Лиха: |{1}|.",
+        "ru": "[Соревнование по выпивке] Получить {0} <sprite=\"Point\" name=\"Gold\"> и два Несчастья |{1}|.",
+        "hu": "[Ivóbajnokság] {0} <sprite=\"Point\" name=\"Gold\"> aranyat ad, és két Szerencsétlenséget: |{1}|.",
+        "pl": "[Zawody alkoholowe] Zyskaj {0} <sprite=\"Point\" name=\"Gold\"> oraz dwie karty Nieszczęścia: |{1}|.",
+        "vi": "[Đẩy Đến Cực Hạn] Nhận {0} <sprite=\"Point\" name=\"Gold\"> và 2 lá Vận Rủi: |{1}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11921,7 +12001,15 @@
       "source": "「萃香，怎么回事？从刚开始就一副很看不起人的眼神」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「萃香，怎麼回事？從剛開始就一副很看不起人的眼神」"
+        "zh-Hant": "「萃香，怎麼回事？從剛開始就一副很看不起人的眼神」",
+        "es": "\"¿Qué pasa, Suika? Me has estado dando esa mirada de engreída desde que entré.\"",
+        "fr": "\"Qu'est-ce qui ne va pas, Suika ? Tu me lances ce regard suffisant depuis que je suis entrée.\"",
+        "de": "\"Stimmt was nicht, Suika? Seitdem ich hier bin, starrst du mich mit diesem Grinsen im Gesicht an.\"",
+        "uk": "\"Щось не так, Суйко? Все то ти на мене хитро зиркаєш з моменту як я увійшла.\"",
+        "ru": "\"Что-то не так, Суйка? Всё это время ты смотрела на меня с надменным выражением лица.\"",
+        "hu": "\"Mi a baj Suika? Azóta azt az önelégült képet vágod mióta beléptem az ajtón.\"",
+        "pl": "\"Coś nie tak, Suika? Twój cwaniacki uśmiech nie schodzi ci z twarzy odkąd tu weszłam.\"",
+        "vi": "\"Suika, có chuyện gì sao? Cô đã nhìn tôi và cười tủm tỉm như vậy từ khi tôi đi vào rồi.\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11943,7 +12031,15 @@
       "source": "「怎么啦 {0}，一杯倒小姐也想挑战我吗？」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「怎麼啦 {0}，一杯倒小姐也想挑戰我嗎？」"
+        "zh-Hant": "「怎麼啦 {0}，一杯倒小姐也想挑戰我嗎？」",
+        "es": "\"¿Qué dices, {0}? ¿La señorita me des-ma-yo con un vaso me está desafiando?\"",
+        "fr": "\"Qu'est-ce qu'il y a, {0} ? Mademoiselle Un-verre-et-au-tapis me lance un défi ?\"",
+        "de": "\"Wie war das, {0}? Fräulein Ohnmächtig-nach-einem-Glas fordert mich zum Trinken heraus?\"",
+        "uk": "\"Що-що, {0}? Мадам 'дрімота-після-однієї-чарки' кидає мені виклик?\"",
+        "ru": "\"В чём дело, {0}? Мисс 'одна-кружка-и-в-стельку' хочет бросить мне вызов?\"",
+        "hu": "\"Mit mondtál, {0}? Egy-pohártól-kifekszem kisasszony csak nem kihí'sz engem?\"",
+        "pl": "\"Co tam słyszę, {0}? Panna 'urywa-mi-się-film-po-jednym-drinku' pragnie wyzwać mnie na pojedynek?\"",
+        "vi": "\"Thế nào {0}, tiểu-thư-một-chén cũng muốn khiêu chiến tôi ư?\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11965,7 +12061,15 @@
       "source": "周围的妖怪开始起哄，好事者还在押宝这次拼酒对决的胜者。",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "周圍的妖怪開始起鬨，好事者還在押寶這次拼酒對決的勝者。"
+        "zh-Hant": "周圍的妖怪開始起鬨，好事者還在押寶這次拼酒對決的勝者。",
+        "es": "Los youkais que las rodean comienzan a animarlas. Algunos incluso hacen apuestas sobre quién saldrá victoriosa.",
+        "fr": "Les yōkais autour commencent à applaudir, certains font même des paris sur qui sortira victorieux.",
+        "de": "Die benachbarten Youkai fangen an zu jubeln, einige von ihnen schließen sogar Wetten ab.",
+        "uk": "Натовп йокаїв навколо починає підбадьорювати обидві сторони, деякі навіть роблять ставки на переможця.",
+        "ru": "Окружающие ёкаи начинают аплодировать, некоторые даже делают ставки на то, кто выйдет победителем.",
+        "hu": "A környező youkaiok buzdítani kezdik a párost, néhányan még fogadnak is arra, hogy ki marad talpon.",
+        "pl": "Obserwujące youkai zaczęły kibicować. Niektóre nawet zaczęły stawiać zakłady o to, kto zwycięży.",
+        "vi": "Yêu quái xung quanh bắt đầu hò hét, một số còn bắt đầu đặt cược xem ai là người thắng trong lần quyết đấu uống rượu này."
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -11987,7 +12091,15 @@
       "source": "「你这是在养鲸鱼吗？还不够！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「你這是在養鯨魚嗎？還不夠！」"
+        "zh-Hant": "「你這是在養鯨魚嗎？還不夠！」",
+        "es": "\"¿Estás tratando de criar una ballena con un pequeño vaso? ¡Con eso no es suficiente!\"",
+        "fr": "\"Tu en gardes de côté pour élever une baleine de compagnie ? Dégonflée !\"",
+        "de": "\"Versuchst du einen Wal großzuziehen? Das reicht nicht!\"",
+        "uk": "\"Ти там рибок тримаєш чи що? А ну пий давай!\"",
+        "ru": "\"Пытаешься вырастить кита в кружке? Этого недостаточно!\"",
+        "hu": "\"Fe' aka'sz nevelni egy házibálnát? A' nem lesz elég!\"",
+        "pl": "\"Próbujesz wychować tutaj małego wieloryba? To nie wystarczy!\"",
+        "vi": "\"Cô đây là đang nuôi cá voi sao? Vẫn chưa đủ!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12009,7 +12121,15 @@
       "source": "「这是我的绝技，深海炸弹呀！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「這是我的絕技，深海炸彈呀！」"
+        "zh-Hant": "「這是我的絕技，深海炸彈呀！」",
+        "es": "\"¡Este es mi golpe especial: la carga de profundidad!\"",
+        "fr": "\"Voilà ma botte secrète : la grenade sous-marine !\"",
+        "de": "\"Das ist mein Spezialangriff: die Wasserbombe!\"",
+        "uk": "\"Ось мій коронний прийом — глибинна бомба!\"",
+        "ru": "\"Это мой коронный приём — глубинная бомба!\"",
+        "hu": "\"Ez az én különleges mozdulatom: a mélységi bomba!\"",
+        "pl": "\"To mój specjalny atak: bomba głębinowa!\"",
+        "vi": "\"Đây là tuyệt chiêu của tôi, bom chìm đây!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12031,7 +12151,15 @@
       "source": "爆发未有过的斗志，{0} 赢下了对决和奖金。\n但，这一切值得吗？",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "爆發未有過的鬥志，{0} 贏下了對決和獎金。\n但，這一切值得嗎？"
+        "zh-Hant": "爆發未有過的鬥志，{0} 贏下了對決和獎金。\n但，這一切值得嗎？",
+        "es": "Con un ímpetu nunca visto, {0} ganó el duelo y el premio en metálico.\n¿Pero valió la pena todo esto?",
+        "fr": "Débordante d'une combativité inédite, {0} a remporté le duel et la cagnotte.\nMais tout cela en valait-il la peine ?",
+        "de": "Von nie gekanntem Kampfgeist erfüllt, gewann {0} das Duell und das Preisgeld.\nAber war das alles wirklich der Mühe wert?",
+        "uk": "Охоплена небаченим бойовим запалом, {0} виграла двобій і призові гроші.\nАле чи було воно того варте?",
+        "ru": "Охваченная небывалым боевым духом, {0} выиграла поединок и призовые деньги.\nНо стоило ли оно того?",
+        "hu": "Soha nem látott harci kedvvel {0} megnyerte a párbajt és a nyereménypénzt.\nDe vajon megérte az egész?",
+        "pl": "Wypełniona niespotykanym duchem walki, {0} wygrała pojedynek i nagrodę pieniężną.\nAle czy to wszystko było tego warte?",
+        "vi": "Bùng nổ đấu chí chưa từng có, {0} đã thắng trận đấu và nhận được tiền thưởng.\nNhưng liệu tất cả những điều này có xứng đáng?"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12053,7 +12181,15 @@
       "source": "【小酌一口】与一组随机敌人战斗，获得一件随机稀有展品",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "【小酌一口】與一組隨機敵人戰鬥，獲得一件隨機稀有展品"
+        "zh-Hant": "【小酌一口】與一組隨機敵人戰鬥，獲得一件隨機稀有展品",
+        "es": "[Un sorbo] Lucha contra un grupo aleatorio de enemigos y obtén una exhibición rara aleatoria.",
+        "fr": "[Une Gorgée] Combattez un groupe aléatoire d'ennemis et obtenez une merveille rare aléatoire.",
+        "de": "[Nippen] Kämpfe gegen zufällige Feinde, erhalte ein zufälliges, seltenes Ausstellungsstück.",
+        "uk": "[Сьорбнути] Бій з випадковими ворогами за випадковий Рідкісний Експонат.",
+        "ru": "[Глоточек] Сразиться с группой случайных врагов и получить случайный Редкий экспонат.",
+        "hu": "[Egy Korty] Harcba lép egy véletlen csapatnyi ellenféllel és ad egy véletlen Ritka Kiállítási Tárgyat.",
+        "pl": "[Łyk] Walcz z losową grupą wrogów, by zyskać losowy rzadki eksponat.",
+        "vi": "[Uống Một Ngụm] Chiến đấu với một nhóm kẻ địch và nhận lấy một Chứng Vật Hiếm ngẫu nhiên."
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12075,7 +12211,15 @@
       "source": "「来都来了，老样子来一杯，钱先赊着哦~」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「來都來了，老樣子來一杯，錢先賒著哦~」"
+        "zh-Hant": "「來都來了，老樣子來一杯，錢先賒著哦~」",
+        "es": "\"Ya que he venido, lo de siempre. Apúntalo en mi cuenta~\"",
+        "fr": "\"Puisque je suis là, comme d'habitude, et mets-le sur mon ardoise~\"",
+        "de": "\"Wenn ich schon mal hier bin: das Übliche, und schreib es bitte an~\"",
+        "uk": "\"Раз уже прийшла — як завжди, а гроші запиши на мій рахунок~\"",
+        "ru": "\"Раз уж пришла — как обычно, а деньги запиши в долг~\"",
+        "hu": "\"Ha már itt vagyok, a szokásosat kérem, a pénzt meg majd később~\"",
+        "pl": "\"Skoro już tu jestem, poproszę to co zwykle, a zapłacę później~\"",
+        "vi": "\"Đã ghé rồi thì cho tôi ly như mọi khi nhé, tiền thì ghi sổ trước đi~\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12097,7 +12241,15 @@
       "source": "「欸欸——上个月的酒钱还没有结清哇」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「欸欸——上個月的酒錢還沒有結清哇」"
+        "zh-Hant": "「欸欸——上個月的酒錢還沒有結清哇」",
+        "es": "\"¡Eh, eh! Todavía no has pagado la cuenta del mes pasado\"",
+        "fr": "\"Eh, eh... tu n'as pas encore réglé la note du mois dernier\"",
+        "de": "\"Hey, hey! Du hast die Rechnung vom letzten Monat noch nicht bezahlt\"",
+        "uk": "\"Ей, ей! Ти ще не розрахувалася за випивку минулого місяця\"",
+        "ru": "\"Эй-эй! Ты же ещё не заплатила за прошлый месяц\"",
+        "hu": "\"Hé, hé! A múlt havi számlát még nem fizetted ki\"",
+        "pl": "\"Ej, ej! Rachunku za zeszły miesiąc jeszcze nie zapłaciłaś\"",
+        "vi": "\"Này này! Tiền rượu tháng trước cô vẫn chưa thanh toán đấy\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12119,7 +12271,15 @@
       "source": "「可恶，一杯酒下肚就犯……困了……」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「可惡，一杯酒下肚就犯……困了……」"
+        "zh-Hant": "「可惡，一杯酒下肚就犯……困了……」",
+        "es": "\"Maldición, un solo vaso y ya tengo... sueño...\"",
+        "fr": "\"Zut, un seul verre et j'ai déjà... sommeil...\"",
+        "de": "\"Verdammt, ein Glas und schon werde ich ... müde ...\"",
+        "uk": "\"Зараза, один келих — і вже хочеться... спати...\"",
+        "ru": "\"Чёрт, один бокал — и уже клонит... в сон...\"",
+        "hu": "\"A fenébe, egy pohár és máris... álmos... vagyok...\"",
+        "pl": "\"Cholera, jeden kieliszek i już robię się... senna...\"",
+        "vi": "\"Chết tiệt, mới một ly mà đã thấy... buồn ngủ rồi...\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12141,7 +12301,15 @@
       "source": "（睡梦中，{0} 感受到了追捕者的存在！）",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "（睡夢中，{0} 感受到了追捕者的存在！）"
+        "zh-Hant": "（睡夢中，{0} 感受到了追捕者的存在！）",
+        "es": "(Entre sueños, {0} percibió la presencia de unos perseguidores)",
+        "fr": "(Dans son sommeil, {0} a senti la présence de poursuivants !)",
+        "de": "(Im Schlaf spürte {0} die Anwesenheit von Verfolgern!)",
+        "uk": "(У сні {0} відчула присутність переслідувачів!)",
+        "ru": "(Во сне {0} почувствовала присутствие преследователей!)",
+        "hu": "(Álmában {0} üldözők jelenlétét érezte meg!)",
+        "pl": "(Przez sen {0} wyczuła obecność ścigających!)",
+        "vi": "(Trong giấc ngủ, {0} cảm nhận được sự hiện diện của những kẻ truy đuổi!)"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12163,7 +12331,15 @@
       "source": "「如此强大的幻觉，你在酒里整了多少科技与狠活？」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「如此強大的幻覺，你在酒裡整了多少科技與狠活？」"
+        "zh-Hant": "「如此強大的幻覺，你在酒裡整了多少科技與狠活？」",
+        "es": "\"Una alucinación tan potente... ¿qué clase de porquería le has echado al sake?\"",
+        "fr": "\"Une hallucination aussi puissante... qu'est-ce que tu as bien pu mettre dans ce saké ?\"",
+        "de": "\"So eine starke Halluzination ... was für dubioses Zeug hast du in den Sake getan?\"",
+        "uk": "\"Така потужна галюцинація... що за підозрілу гидоту ти підмішала в саке?\"",
+        "ru": "\"Такая сильная галлюцинация... что за сомнительную дрянь ты подмешала в саке?\"",
+        "hu": "\"Ilyen erős hallucináció... miféle gyanús szert kevertél a szakéba?\"",
+        "pl": "\"Co za potężna halucynacja... co za podejrzane świństwo dodałaś do sake?\"",
+        "vi": "\"Ảo giác mạnh đến thế này... cô đã bỏ thứ gì khả nghi vào rượu sake vậy?\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12185,7 +12361,15 @@
       "source": "「呜哇！请收下这个保守秘密」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「嗚哇！請收下這個保守秘密」"
+        "zh-Hant": "「嗚哇！請收下這個保守秘密」",
+        "es": "\"¡Uwah! Toma esto y guarda el secreto, por favor\"",
+        "fr": "\"Ouah ! Prenez ça, et gardez le secret, s'il vous plaît\"",
+        "de": "\"Uwah! Bitte nimm das hier und behalte das Geheimnis für dich\"",
+        "uk": "\"Ува! Прийми це, прошу, і збережи таємницю\"",
+        "ru": "\"Уа-а! Возьми это, пожалуйста, и сохрани тайну\"",
+        "hu": "\"Uwah! Kérlek, fogadd el ezt, és tartsd titokban\"",
+        "pl": "\"Uwa! Proszę, weź to i zachowaj sekret\"",
+        "vi": "\"Uwah! Xin hãy nhận lấy cái này và giữ bí mật giúp tôi\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12207,7 +12391,15 @@
       "source": "【接受】获得展品|{0}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "【接受】獲得展品|{0}|"
+        "zh-Hant": "【接受】獲得展品|{0}|",
+        "es": "[Aceptar] Gana la exhibición |{0}|.",
+        "fr": "[Accepter] Obtenir la merveille |{0}|.",
+        "de": "[Akzeptieren] Erhalte Ausstellungsstück: |{0}|.",
+        "uk": "[Прийняти] Отримуєш Експонат: |{0}|.",
+        "ru": "[Принять] Получить экспонат |{0}|.",
+        "hu": "[Elfogad] Ad egy Kiállítási Tárgyat: |{0}|.",
+        "pl": "[Przyjmij] Zyskaj eksponat: |{0}|.",
+        "vi": "[Chấp Nhận] Nhận |{0}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12229,7 +12421,15 @@
       "source": "「这才叫会做生意，下次我还来哦~」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「這才叫會做生意，下次我還來哦~」"
+        "zh-Hant": "「這才叫會做生意，下次我還來哦~」",
+        "es": "\"Así sí se hacen los negocios. La próxima vez volveré~\"",
+        "fr": "\"Voilà comment on fait des affaires, je reviendrai la prochaine fois~\"",
+        "de": "\"So macht man Geschäfte, beim nächsten Mal komme ich wieder~\"",
+        "uk": "\"Ось так і ведуть справи, наступного разу я знову прийду~\"",
+        "ru": "\"Вот так и надо вести дела, в следующий раз я снова зайду~\"",
+        "hu": "\"Így kell üzletelni, legközelebb is jövök~\"",
+        "pl": "\"Tak się robi interesy, następnym razem znowu wpadnę~\"",
+        "vi": "\"Làm ăn là phải thế này chứ, lần sau tôi lại đến~\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12251,7 +12451,15 @@
       "source": "【拒绝】无事发生",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "【拒絕】無事發生"
+        "zh-Hant": "【拒絕】無事發生",
+        "es": "[Rechazar] No sucede nada.",
+        "fr": "[Refuser] Rien ne se passe.",
+        "de": "[Ablehnen] Nichts passiert.",
+        "uk": "[Відмовитись] Нічого не трапиться.",
+        "ru": "[Отказаться] Ничего не произойдёт.",
+        "hu": "[Elutasít] Semmi se történik.",
+        "pl": "[Odmów] Nic się nie dzieje.",
+        "vi": "[Cự tuyệt] Không có chuyện gì xảy ra"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12273,7 +12481,15 @@
       "source": "「不要了，莫不是又要害我」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "「不要了，莫不是又要害我」"
+        "zh-Hant": "「不要了，莫不是又要害我」",
+        "es": "\"No, gracias, seguro que solo quieres volver a perjudicarme\"",
+        "fr": "\"Non merci, tu veux encore me jouer un mauvais tour\"",
+        "de": "\"Nein, du willst mir doch bloß wieder schaden\"",
+        "uk": "\"Ні, ти ж знову хочеш мені нашкодити\"",
+        "ru": "\"Нет, ты ведь опять хочешь мне навредить\"",
+        "hu": "\"Nem kérem, úgyis megint csak ártani akarsz nekem\"",
+        "pl": "\"Nie chcę, i tak znowu tylko chcesz mi zaszkodzić\"",
+        "vi": "\"Không cần đâu, cô lại định hại tôi nữa chứ gì\""
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12295,7 +12511,15 @@
       "source": "【无效】已获取所有符合条件的展品",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_MiyoiBartender.yaml",
       "values": {
-        "zh-Hant": "【無效】已獲取所有符合條件的展品"
+        "zh-Hant": "【無效】已獲取所有符合條件的展品",
+        "es": "[Inválido] Todas las exhibiciones elegibles han sido adquiridas.",
+        "fr": "[Invalide] Toutes les merveilles éligibles ont été acquises.",
+        "de": "[Ungültig] Jedes mögliche Ausstellungsstück wurde bereits erhalten.",
+        "uk": "[Недійсне] Усі доступні Експонати вже отримано.",
+        "ru": "[Недоступно] Все подходящие экспонаты уже были получены.",
+        "hu": "[Érvénytelen] Minden elérhető Kiállítási Tárgyat összeszedted.",
+        "pl": "[Niedostępne] Wszystkie możliwe eksponaty zostały już zebrane.",
+        "vi": "[Không Hợp Lệ] Tất cả các chứng vật hợp lệ đã được thu thập"
       },
       "reader": "event-line",
       "eventName": "Adventure/MiyoiBartender"
@@ -12317,7 +12541,15 @@
       "source": "「{0} 你也不想被逮到吧！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「{0} 你也不想被逮到吧！」"
+        "zh-Hant": "「{0} 你也不想被逮到吧！」",
+        "es": "\"¡{0}, tú tampoco querrás que te atrapen!\"",
+        "fr": "\"{0}, tu ne veux pas te faire attraper non plus, n'est-ce pas !\"",
+        "de": "\"{0}, du willst doch auch nicht erwischt werden!\"",
+        "uk": "\"{0}, ти ж теж не хочеш, щоб тебе впіймали!\"",
+        "ru": "\"{0}, ты ведь тоже не хочешь, чтобы тебя поймали!\"",
+        "hu": "\"{0}, te sem akarsz lebukni, ugye!\"",
+        "pl": "\"{0}, ty też nie chcesz zostać złapana, prawda!\"",
+        "vi": "\"{0}, cô cũng không muốn bị bắt đâu nhỉ!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12339,7 +12571,15 @@
       "source": "「求我的话，我也不是不可以帮你哦」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「求我的話，我也不是不可以幫你哦」"
+        "zh-Hant": "「求我的話，我也不是不可以幫你哦」",
+        "es": "\"Si me lo suplicas, quizá te eche una mano\"",
+        "fr": "\"Si tu me supplies, je veux bien t'aider\"",
+        "de": "\"Wenn du mich darum anflehst, könnte ich dir vielleicht helfen\"",
+        "uk": "\"Якщо благатимеш, я, так і бути, допоможу тобі\"",
+        "ru": "\"Если будешь умолять, так и быть, помогу тебе\"",
+        "hu": "\"Ha könyörögsz, talán segíthetek neked\"",
+        "pl": "\"Jeśli będziesz błagać, być może ci pomogę\"",
+        "vi": "\"Nếu cô cầu xin tôi, tôi cũng không phải là không thể giúp đâu\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12361,7 +12601,15 @@
       "source": "【交易】以|使魔的攻击|替换基础攻击牌，失去|{0}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "【交易】以|使魔的攻擊|替換基礎攻擊牌，失去|{0}|"
+        "zh-Hant": "【交易】以|使魔的攻擊|替換基礎攻擊牌，失去|{0}|",
+        "es": "[Trato] Reemplaza las cartas de ataque básicas por |Ataques del demonio|, pierde |{0}|.",
+        "fr": "[Faire Affaire] Remplacez les attaques de base par |Attaques du Démon|, perdez |{0}|.",
+        "de": "[Tauschen] Ersetze alle offensiven Basiskarten durch |Teufelsangriffe|, verliere |{0}|.",
+        "uk": "[Домовитись] Заміняє Базові карти атаки на |Демонічні Атаки| й втрачаєш |{0}|.",
+        "ru": "[Обмен] Замените стартовые карты атаки на |Атаки вампира| и потеряйте |{0}|.",
+        "hu": "[Elfogad] Lecseréli az Egyszerű támadás kártyákat |Ördög Támadására|, |{0}| elvész.",
+        "pl": "[Wymień się] Podmień podstawowe karty Ataku na |Diabelskie Ataki|. Strać eksponat: |{0}|.",
+        "vi": "[Giao Dịch] Đổi các lá Tấn Công Cơ Bản thành các lá |Sứ Ma Công Kích|, mất |{0}|."
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12383,7 +12631,15 @@
       "source": "【无效】需要|{0}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "【無效】需要|{0}|"
+        "zh-Hant": "【無效】需要|{0}|",
+        "es": "[Inválido] Requiere |{0}|.",
+        "fr": "[Invalide] Nécessite |{0}|.",
+        "de": "[Ungültig] Benötigt |{0}|.",
+        "uk": "[Недоступно] Потрібен |{0}|.",
+        "ru": "[Недоступно] Требуется |{0}|.",
+        "hu": "[Érvénytelen] |{0}| szükséges.",
+        "pl": "[Niedostępne] Wymaga eksponatu: |{0:g}|.",
+        "vi": "[Không Hợp Lệ] Cần có |{0}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12405,7 +12661,15 @@
       "source": "【求助】以|使魔的攻击|替换基础攻击牌，厄运：|{0}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "【求助】以|使魔的攻擊|替換基礎攻擊牌，厄運：|{0}|"
+        "zh-Hant": "【求助】以|使魔的攻擊|替換基礎攻擊牌，厄運：|{0}|",
+        "es": "[Pedir Ayuda] Reemplaza los ataques básicos por |Ataques del demonio|, gana la Desgracia: |{0}|.",
+        "fr": "[Demander] Remplacez les attaques de base par |Attaques du Démon|. Malheur : |{0}|.",
+        "de": "[Hilfe suchen] Ersetze offensive Basiskarten durch |Teufelsangriffe|, erhalte Unglück: |{0}|.",
+        "uk": "[Благати] Заміняє Базові карти атаки на |Демонічні Атаки| та дає карту Лиха: |{0}|.",
+        "ru": "[Искать помощи] Заменить стартовые карты атаки на |Атаки вампира|, Несчастье: |{0}|.",
+        "hu": "[Segítséget Kér] Lecseréli az Egyszerű támadás kártyákat |Ördög Támadására|, |{0}| kerül a könyvtárba.",
+        "pl": "[Poproś] Podmień podstawowe karty Ataku na |Diabelskie Ataki|. Zyskaj kartę Nieszczęścia: |{0}|.",
+        "vi": "[Cầu Cứu] Đổi các lá Tấn Công Cơ Bản thành các lá |Sứ Ma Công Kích|, nhận Vận Rủi: |{0}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12427,7 +12691,15 @@
       "source": "「哦？{0} 居然接受了，还以为是开玩笑呢~」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「哦？{0} 居然接受了，還以為是開玩笑呢~」"
+        "zh-Hant": "「哦？{0} 居然接受了，還以為是開玩笑呢~」",
+        "es": "\"¿Oh? {0} ha aceptado de verdad, creía que era una broma~\"",
+        "fr": "\"Oh ? {0} a vraiment accepté, je croyais que c'était une blague~\"",
+        "de": "\"Oh? {0} hat tatsächlich angenommen, ich dachte, das wäre ein Scherz~\"",
+        "uk": "\"О? {0} справді погодилася, а я думала, це жарт~\"",
+        "ru": "\"О? {0} и правда согласилась, а я думала, это шутка~\"",
+        "hu": "\"Ó? {0} tényleg elfogadta, azt hittem, csak vicc~\"",
+        "pl": "\"O? {0} naprawdę się zgodziła, myślałam, że to żart~\"",
+        "vi": "\"Ồ? {0} lại thật sự đồng ý, tôi cứ tưởng là đùa chứ~\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12449,7 +12721,15 @@
       "source": "「这次工作有些棘手，回家了记得给我变回来哦」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「這次工作有些棘手，回家了記得給我變回來哦」"
+        "zh-Hant": "「這次工作有些棘手，回家了記得給我變回來哦」",
+        "es": "\"Este trabajo es un poco complicado, acuérdate de devolverme a mi forma cuando llegue a casa\"",
+        "fr": "\"Ce travail est un peu délicat, n'oublie pas de me remettre comme avant quand je serai rentrée\"",
+        "de": "\"Dieser Auftrag ist etwas heikel, denk daran, mich zurückzuverwandeln, wenn ich zu Hause bin\"",
+        "uk": "\"Ця робота трохи складна, не забудь повернути мене назад, коли я буду вдома\"",
+        "ru": "\"Это задание непростое, не забудь вернуть меня обратно, когда я приду домой\"",
+        "hu": "\"Ez a munka elég trükkös, ne felejts el visszaváltoztatni, ha hazaértem\"",
+        "pl": "\"Ta robota jest nieco kłopotliwa, pamiętaj, żeby mnie odmienić, jak wrócę do domu\"",
+        "vi": "\"Công việc lần này hơi hóc búa, nhớ biến tôi trở lại như cũ khi về đến nhà nhé\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12471,7 +12751,15 @@
       "source": "{0} 感受到一股燥热与冲动",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "{0} 感受到一股燥熱與衝動"
+        "zh-Hant": "{0} 感受到一股燥熱與衝動",
+        "es": "{0} sintió una oleada de calor e impulsos",
+        "fr": "{0} a ressenti une vague de chaleur et d'impulsivité",
+        "de": "{0} spürte eine Welle von Hitze und Drang",
+        "uk": "{0} відчула хвилю жару та пориву",
+        "ru": "{0} почувствовала прилив жара и порыва",
+        "hu": "{0} forróságot és hirtelen késztetést érzett",
+        "pl": "{0} poczuła falę gorąca i impulsu",
+        "vi": "{0} cảm thấy một cơn nóng bừng và xung động dâng trào"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12493,7 +12781,15 @@
       "source": "「下次见到你我就公事公办了~」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「下次見到你我就公事公辦了~」"
+        "zh-Hant": "「下次見到你我就公事公辦了~」",
+        "es": "\"La próxima vez que te vea, será solo cuestión de trabajo~\"",
+        "fr": "\"La prochaine fois que je te verrai, ce sera strictement professionnel~\"",
+        "de": "\"Wenn ich dich das nächste Mal sehe, ist es rein geschäftlich~\"",
+        "uk": "\"Наступного разу, коли тебе побачу, все буде суто по роботі~\"",
+        "ru": "\"В следующий раз, как увижу тебя, будет только работа~\"",
+        "hu": "\"Legközelebb csak hivatalosan fogunk találkozni~\"",
+        "pl": "\"Następnym razem, gdy cię zobaczę, będzie już tylko służbowo~\"",
+        "vi": "\"Lần sau gặp lại, tôi sẽ công tư phân minh~\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12515,7 +12811,15 @@
       "source": "【继续】",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "【繼續】"
+        "zh-Hant": "【繼續】",
+        "es": "[Continuar]",
+        "fr": "[Continuer]",
+        "de": "[Fortsetzen]",
+        "uk": "[Продовжити]",
+        "ru": "[Продолжить]",
+        "hu": "[Folytatás]",
+        "pl": "[Kontynuuj]",
+        "vi": "[Tiếp Tục]"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12537,7 +12841,15 @@
       "source": "「不错不错，{0} 真是体贴啊」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「不錯不錯，{0} 真是體貼啊」"
+        "zh-Hant": "「不錯不錯，{0} 真是體貼啊」",
+        "es": "\"Muy bien, muy bien, {0} es muy considerada\"",
+        "fr": "\"Bien, bien, {0} est vraiment prévenante\"",
+        "de": "\"Gut, gut, {0} ist wirklich aufmerksam\"",
+        "uk": "\"Чудово, чудово, {0} така уважна\"",
+        "ru": "\"Хорошо, хорошо, {0} такая внимательная\"",
+        "hu": "\"Jó, jó, {0} igazán figyelmes\"",
+        "pl": "\"Dobrze, dobrze, {0} jest naprawdę troskliwa\"",
+        "vi": "\"Tốt lắm, tốt lắm, {0} thật chu đáo\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12559,7 +12871,15 @@
       "source": "「等我到家了再穿哦」\n（为了工作，暂且陪她耍耍性子吧）",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「等我到家了再穿哦」\n（為了工作，暫且陪她耍耍性子吧）"
+        "zh-Hant": "「等我到家了再穿哦」\n（為了工作，暫且陪她耍耍性子吧）",
+        "es": "\"Me lo pondré cuando llegue a casa\"\n(Por el trabajo, sigámosle un poco el capricho por ahora)",
+        "fr": "\"Je le mettrai une fois à la maison\"\n(Pour le travail, cédons à ses caprices pour l'instant)",
+        "de": "\"Ich ziehe es erst an, wenn ich zu Hause bin\"\n(Der Arbeit zuliebe spielen wir erst mal bei ihrer Laune mit)",
+        "uk": "\"Одягну, коли дійду додому\"\n(Заради роботи поки що потурбуємо її примхи)",
+        "ru": "\"Надену, когда буду дома\"\n(Ради работы пока потакнём её капризам)",
+        "hu": "\"Majd csak otthon veszem fel\"\n(A munka kedvéért egyelőre kövessük a szeszélyét)",
+        "pl": "\"Założę to dopiero w domu\"\n(Dla dobra roboty na razie pozwólmy jej na te kaprysy)",
+        "vi": "\"Đợi về đến nhà tôi mới mặc\"\n(Vì công việc, tạm thời chiều theo tính khí của cô ta vậy)"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12581,7 +12901,15 @@
       "source": "「不错不错，我正想要这个~」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「不錯不錯，我正想要這個~」"
+        "zh-Hant": "「不錯不錯，我正想要這個~」",
+        "es": "\"Muy bien, justo quería esto~\"",
+        "fr": "\"Bien, bien, c'est justement ce que je voulais~\"",
+        "de": "\"Gut, gut, genau das wollte ich~\"",
+        "uk": "\"Чудово, чудово, саме цього мені й хотілося~\"",
+        "ru": "\"Хорошо, хорошо, как раз этого мне и хотелось~\"",
+        "hu": "\"Jó, jó, pont ezt akartam~\"",
+        "pl": "\"Dobrze, dobrze, właśnie tego chciałam~\"",
+        "vi": "\"Tốt lắm, tốt lắm, tôi đang muốn cái này~\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12603,7 +12931,15 @@
       "source": "【继续】",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "【繼續】"
+        "zh-Hant": "【繼續】",
+        "es": "[Continuar]",
+        "fr": "[Continuer]",
+        "de": "[Fortsetzen]",
+        "uk": "[Продовжити]",
+        "ru": "[Продолжить]",
+        "hu": "[Folytatás]",
+        "pl": "[Kontynuuj]",
+        "vi": "[Tiếp Tục]"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12625,7 +12961,15 @@
       "source": "【离开】无事发生",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "【離開】無事發生"
+        "zh-Hant": "【離開】無事發生",
+        "es": "[Irse] No sucede nada.",
+        "fr": "[Partir] Rien ne se passe.",
+        "de": "[Verlassen] Nichts passiert.",
+        "uk": "[Піти] Нічого не трапиться.",
+        "ru": "[Уйти] Ничего не произойдёт.",
+        "hu": "[Elmegy] Semmi se történik.",
+        "pl": "[Odejdź] Nic się nie dzieje.",
+        "vi": "[Rời Đi] Không có chuyện gì xảy ra"
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12647,7 +12991,15 @@
       "source": "「别闹了大小姐，天快亮了早点回家吧」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「別鬧了大小姐，天快亮了早點回家吧」"
+        "zh-Hant": "「別鬧了大小姐，天快亮了早點回家吧」",
+        "es": "\"Deja de hacer travesuras, señorita, está a punto de amanecer, vuelve pronto a casa\"",
+        "fr": "\"Arrête de faire l'enfant, mademoiselle, l'aube approche, rentre vite à la maison\"",
+        "de": "\"Hör auf mit dem Unsinn, junge Dame, es wird bald hell, geh lieber früh nach Hause\"",
+        "uk": "\"Годі пустувати, панянко, скоро світанок, повертайся додому раніше\"",
+        "ru": "\"Хватит шалить, барышня, скоро рассвет, возвращайся домой пораньше\"",
+        "hu": "\"Ne bolondozz, kisasszony, mindjárt hajnalodik, menj haza korán\"",
+        "pl": "\"Przestań się wygłupiać, panienko, zaraz świt, wracaj wcześniej do domu\"",
+        "vi": "\"Đừng nghịch nữa, tiểu thư, trời sắp sáng rồi, về nhà sớm đi\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12669,7 +13021,15 @@
       "source": "{0} 可不想有把柄落在恶魔的手里。",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "{0} 可不想有把柄落在惡魔的手裡。"
+        "zh-Hant": "{0} 可不想有把柄落在惡魔的手裡。",
+        "es": "{0} no quiere que un demonio tenga algo con lo que chantajearla.",
+        "fr": "{0} ne veut pas que sa faiblesse tombe entre les mains d'un démon.",
+        "de": "{0} will keinem Dämon etwas in die Hand geben, womit er sie erpressen könnte.",
+        "uk": "{0} не хоче, щоб у руках демона був проти неї козир.",
+        "ru": "{0} не хочет давать демону рычаг давления на себя.",
+        "hu": "{0} nem szeretné, ha egy démon kezében zsarolási alap lenne ellene.",
+        "pl": "{0} nie chce, by demon miał na nią haka.",
+        "vi": "{0} không muốn để lại điểm yếu trong tay một con quỷ."
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12691,7 +13051,15 @@
       "source": "「哼！走着瞧！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RemiliaMeet.yaml",
       "values": {
-        "zh-Hant": "「哼！走著瞧！」"
+        "zh-Hant": "「哼！走著瞧！」",
+        "es": "\"¡Hmph! ¡Ya veremos!\"",
+        "fr": "\"Hmph ! On verra bien !\"",
+        "de": "\"Hmph! Das werden wir noch sehen!\"",
+        "uk": "\"Хмпф! Побачимо!\"",
+        "ru": "\"Хмф! Ещё посмотрим!\"",
+        "hu": "\"Hmph! Majd meglátjuk!\"",
+        "pl": "\"Hmph! Zobaczymy!\"",
+        "vi": "\"Hứ! Cứ chờ xem!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RemiliaMeet"
@@ -12713,7 +13081,15 @@
       "source": "「噢噢是 {0} 啊~你已经见过河童们的无人机了吧」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「噢噢是 {0} 啊~你已經見過河童們的無人機了吧」"
+        "zh-Hant": "「噢噢是 {0} 啊~你已經見過河童們的無人機了吧」",
+        "es": "\"Oh, pero si es {0}~ ¿Ya has visto los drones de los kappa?\"",
+        "fr": "\"Oh, c'est {0}~ Tu as déjà vu les drones des kappa, n'est-ce pas ?\"",
+        "de": "\"Oh, das ist ja {0}~ Hast du die Drohnen der Kappas schon gesehen?\"",
+        "uk": "\"О, та це ж {0}~ Ти вже бачила каппівських дронів, так?\"",
+        "ru": "\"О, так это же {0}~ Ты уже видела дронов капп?\"",
+        "hu": "\"Ó, hát te vagy az, {0}~ Láttad már a kappák drónjait?\"",
+        "pl": "\"O, to {0}~ Widziałaś już drony kapp?\"",
+        "vi": "\"Ồ, là {0} à~ Cô đã thấy máy bay không người lái của hà đồng chưa?\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12735,7 +13111,15 @@
       "source": "「那可是剽窃了月之都专利的山寨货，希望你能支持我们维权呢」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「那可是剽竊了月之都專利的山寨貨，希望你能支持我們維權呢」"
+        "zh-Hant": "「那可是剽竊了月之都專利的山寨貨，希望你能支持我們維權呢」",
+        "es": "\"Esas son imitaciones baratas que plagiaron las patentes de la capital lunar; espero que nos apoyes en la defensa de nuestros derechos\"",
+        "fr": "\"Ce sont des contrefaçons qui ont plagié les brevets de la capitale lunaire ; j'espère que tu soutiendras la défense de nos droits\"",
+        "de": "\"Das sind billige Kopien, die Patente der Mondhauptstadt plagiiert haben. Ich hoffe, du unterstützt uns dabei, unsere Rechte zu verteidigen\"",
+        "uk": "\"Це підробки, що плагіатили патенти Місячної Столиці. Сподіваюся, ти підтримаєш нас у захисті наших прав\"",
+        "ru": "\"Это подделки, в которых украдены патенты Лунной столицы. Надеюсь, ты поддержишь нас в защите наших прав\"",
+        "hu": "\"Azok csak koppintások, amik lemásolták a Holdfőváros szabadalmait. Remélem, támogatsz minket a jogaink védelmében\"",
+        "pl": "\"To podróbki, które splagiatowały patenty Stolicy Księżycowej. Mam nadzieję, że poprzesz nas w obronie naszych praw\"",
+        "vi": "\"Đó toàn là hàng nhái đạo nhái bằng sáng chế của Nguyệt Đô, mong cô ủng hộ chúng tôi bảo vệ quyền lợi\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12757,7 +13141,15 @@
       "source": "【支持维权】获得道具牌：|{0}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "【支持維權】獲得道具牌：|{0}|"
+        "zh-Hant": "【支持維權】獲得道具牌：|{0}|",
+        "es": "[Ayudar] Obtener carta: |{0}|.",
+        "fr": "[Aider] Obtenir la carte : |{0}|.",
+        "de": "[Helfen] Erhalte: |{0}|.",
+        "uk": "[Допомогти] Отримуєш карту: |{0}|.",
+        "ru": "[Помочь] Получить карту-Предмет: |{0}|.",
+        "hu": "[Segíts] Ad: |{0}|.",
+        "pl": "[Pomóż] Zyskaj kartę: |{0}|.",
+        "vi": "[Hỗ Trợ] Nhận: |{0}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12779,7 +13171,15 @@
       "source": "「虽然不知道你们月都又在干嘛。不过，区区无人机，看我击而破之！」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「雖然不知道你們月都又在幹嘛。不過，區區無人機，看我擊而破之！」"
+        "zh-Hant": "「雖然不知道你們月都又在幹嘛。不過，區區無人機，看我擊而破之！」",
+        "es": "\"No sé qué estarán tramando otra vez los de la capital lunar. Pero ¿un simple dron? ¡Mira cómo lo destruyo!\"",
+        "fr": "\"Je ne sais pas ce que vous, les gens de la capitale lunaire, manigancez encore. Mais un simple drone ? Regarde-moi le pulvériser !\"",
+        "de": "\"Keine Ahnung, was ihr Leute aus der Mondhauptstadt schon wieder vorhabt. Aber eine bloße Drohne? Sieh zu, wie ich sie zerstöre!\"",
+        "uk": "\"Не знаю, що ви, місячні, знову замислили. Та хіба якийсь дрон? Дивись, як я його рознесу!\"",
+        "ru": "\"Не знаю, что вы, лунные жители, опять затеяли. Но какой-то там дрон? Смотри, как я его разнесу!\"",
+        "hu": "\"Nem tudom, mit forgattok már megint a Holdfővárosban. De egy közönséges drón? Nézd, hogyan semmisítem meg!\"",
+        "pl": "\"Nie wiem, co znowu kombinujecie w Stolicy Księżycowej. Ale zwykły dron? Patrz, jak go rozwalę!\"",
+        "vi": "\"Tôi không biết người Nguyệt Đô các cô lại đang toan tính gì. Nhưng chỉ là một chiếc máy bay không người lái thôi mà? Xem tôi phá nó đây!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12801,7 +13201,15 @@
       "source": "「真好心！这款月之都最新研制的反制武器一定能帮到你」\n（不用再跑腿和测试喽~）",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「真好心！這款月之都最新研製的反制武器一定能幫到你」\n（不用再跑腿和測試嘍~）"
+        "zh-Hant": "「真好心！這款月之都最新研製的反制武器一定能幫到你」\n（不用再跑腿和測試嘍~）",
+        "es": "\"¡Qué amable! Esta arma de contramedida, la más reciente desarrollada por la capital lunar, sin duda te ayudará\"\n(Ya no tendré que hacer recados ni pruebas~)",
+        "fr": "\"Quelle gentillesse ! Cette toute dernière arme de contre-mesure mise au point par la capitale lunaire t'aidera sûrement\"\n(Plus de courses ni de tests à faire~)",
+        "de": "\"Wie nett! Diese neueste Abwehrwaffe der Mondhauptstadt wird dir bestimmt helfen\"\n(Schluss mit Botengängen und Tests~)",
+        "uk": "\"Яка люб’язність! Ця найновіша контрзброя, розроблена Місячною Столицею, неодмінно тобі допоможе\"\n(Більше не доведеться бігати з дорученнями й тестувати~)",
+        "ru": "\"Как мило! Это новейшее контрорудие, разработанное Лунной столицей, обязательно тебе поможет\"\n(Больше не надо бегать по поручениям и тестировать~)",
+        "hu": "\"Milyen kedves! A Holdfőváros legújabb ellenfegyvere biztosan segíteni fog neked\"\n(Nem kell többé szaladgálni és tesztelni~)",
+        "pl": "\"Jak miło! Ta najnowsza broń przeciwdziałania opracowana przez Stolicę Księżycową na pewno ci pomoże\"\n(Koniec z bieganiem na posyłki i testami~)",
+        "vi": "\"Tốt bụng quá! Vũ khí đối phó mới nhất do Nguyệt Đô nghiên cứu chế tạo này chắc chắn sẽ giúp ích cho cô\"\n(Không cần chạy việc vặt và thử nghiệm nữa~)"
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12823,7 +13231,15 @@
       "source": "【继续】",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "【繼續】"
+        "zh-Hant": "【繼續】",
+        "es": "[Continuar]",
+        "fr": "[Continuer]",
+        "de": "[Fortsetzen]",
+        "uk": "[Продовжити]",
+        "ru": "[Продолжить]",
+        "hu": "[Folytatás]",
+        "pl": "[Kontynuuj]",
+        "vi": "[Tiếp Tục]"
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12845,7 +13261,15 @@
       "source": "【拒绝帮忙】获得三张随机道具牌，厄运：|{0}|",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "【拒絕幫忙】獲得三張隨機道具牌，厄運：|{0}|"
+        "zh-Hant": "【拒絕幫忙】獲得三張隨機道具牌，厄運：|{0}|",
+        "es": "[Rechazar] Consigue tres cartas herramientas aleatorias y gana la desgracia: |{0}|.",
+        "fr": "[Refuser d'aider] Obtenez trois cartes Outil aléatoires. Malheur : |{0}|.",
+        "de": "[Ablehnen] Erhalte drei zufällige Werkzeugkarten und Unglück: |{0}|.",
+        "uk": "[Відмовити] Отримуєш три випадкові карти Знарядь та карту Лиха: |{0}|.",
+        "ru": "[Отказаться] Получить три случайные карты Предметов и Несчастье: |{0}|.",
+        "hu": "[Elutasít] Ad három véletlen Eszköz kártyát és ad egy Szerencsétlenséget: |{0}|.",
+        "pl": "[Odmów] Zyskaj trzy losowe karty Narzędzi i kartę Nieszczęścia: |{0}|.",
+        "vi": "[Từ Chối] Nhận 3 lá Công Cụ ngẫu nhiên và nhận Vận Rủi: |{0}|"
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12867,7 +13291,15 @@
       "source": "「月都的骗子还敢出现在地上，信不信我揍你啊」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「月都的騙子還敢出現在地上，信不信我揍你啊」"
+        "zh-Hant": "「月都的騙子還敢出現在地上，信不信我揍你啊」",
+        "es": "\"¡Unos estafadores de la capital lunar atreviéndose a aparecer en la Tierra! ¿Quieres que te dé una paliza?\"",
+        "fr": "\"Les escrocs de la capitale lunaire osent encore se montrer sur Terre ? Tu veux que je te flanque une raclée ?\"",
+        "de": "\"Dass sich Betrüger aus der Mondhauptstadt noch auf die Erde trauen! Glaubst du etwa, ich verprügle dich nicht?\"",
+        "uk": "\"Як сміють шахраї з Місячної Столиці з’являтися на Землі! Не віриш — зараз як відлуплю!\"",
+        "ru": "\"Как только мошенники из Лунной столицы смеют показываться на Земле! Хочешь, чтобы я тебе всыпала?\"",
+        "hu": "\"Hogy merészelnek a Holdfőváros szélhámosai megjelenni a Földön! Hiszed vagy nem, elverlek!\"",
+        "pl": "\"Jak oszuści ze Stolicy Księżycowej śmią pokazywać się na Ziemi! Wierz lub nie, spiorę cię!\"",
+        "vi": "\"Lũ lừa đảo của Nguyệt Đô mà cũng dám xuất hiện trên mặt đất à, có tin tôi đánh cô không hả!\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12889,7 +13321,15 @@
       "source": "「啊,不敢不敢！忘了我吧，你只是遇到了路过买汤圆的兔子」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「啊,不敢不敢！忘了我吧，你只是遇到了路過買湯圓的兔子」"
+        "zh-Hant": "「啊,不敢不敢！忘了我吧，你只是遇到了路過買湯圓的兔子」",
+        "es": "\"¡Ah, no, no me atrevo! Olvídame, solo te has cruzado con una coneja que pasaba a comprar tangyuan\"",
+        "fr": "\"Ah, non, non, jamais ! Oublie-moi, tu as juste croisé une lapine de passage venue acheter des tangyuan\"",
+        "de": "\"Ah, nein, nein, bloß nicht! Vergiss mich, du hast nur einen Hasen getroffen, der zufällig vorbeikam, um Tangyuan zu kaufen\"",
+        "uk": "\"Ой, ні-ні, куди мені! Забудь мене, ти просто зустріла кролика, що проходив повз, щоб купити танйуань\"",
+        "ru": "\"Ай, нет-нет, что ты! Забудь обо мне, ты просто встретила кролика, который проходил мимо, чтобы купить танъюань\"",
+        "hu": "\"Jaj, nem, nem merek! Felejts el, csak egy arra járó nyúllal találkoztál, aki tangyuant akart venni\"",
+        "pl": "\"Ach, nie, nie śmiałabym! Zapomnij o mnie, spotkałaś tylko królika, który przechodził tędy, żeby kupić tangyuan\"",
+        "vi": "\"A, không dám, không dám! Hãy quên tôi đi, cô chỉ tình cờ gặp một chú thỏ đi ngang qua để mua bánh trôi tàu thôi\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12911,7 +13351,15 @@
       "source": "铃瑚拿出一根谜之棒状仪器在 {0} 面前晃了一下，丢下一堆东西逃走了。",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "鈴瑚拿出一根謎之棒狀儀器在 {0} 面前晃了一下，丟下一堆東西逃走了。"
+        "zh-Hant": "鈴瑚拿出一根謎之棒狀儀器在 {0} 面前晃了一下，丟下一堆東西逃走了。",
+        "es": "Ringo sacó un misterioso instrumento con forma de vara y lo agitó frente a {0}; luego dejó caer un montón de cosas y huyó.",
+        "fr": "Ringo a sorti un mystérieux instrument en forme de bâton, l'a agité devant {0}, puis a laissé tomber un tas d'objets et s'est enfuie.",
+        "de": "Ringo zog ein rätselhaftes stabförmiges Gerät hervor, wedelte damit vor {0} herum, ließ einen Haufen Sachen fallen und rannte davon.",
+        "uk": "Рінґо дістала загадковий паличкоподібний прилад, махнула ним перед {0}, кинула купу речей і втекла.",
+        "ru": "Ринго достала загадочный прибор в форме палочки, помахала им перед {0}, бросила кучу вещей и убежала.",
+        "hu": "Ringo elővett egy titokzatos, rúd alakú műszert, meglengette {0} előtt, majd otthagyott egy halom holmit, és elszaladt.",
+        "pl": "Ringo wyjęła tajemnicze urządzenie w kształcie pałeczki, pomachała nim przed {0}, po czym zostawiła stos rzeczy i uciekła.",
+        "vi": "Ringo lấy ra một dụng cụ hình que bí ẩn, vẫy nó trước mặt {0}, rồi bỏ lại một đống đồ và chạy mất."
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12933,7 +13381,15 @@
       "source": "「……啊咧？月兔在地上买汤圆，我怎么会遇上这种事」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「……啊咧？月兔在地上買湯圓，我怎麼會遇上這種事」"
+        "zh-Hant": "「……啊咧？月兔在地上買湯圓，我怎麼會遇上這種事」",
+        "es": "\"... ¿Eh? ¿Una coneja lunar comprando tangyuan en la Tierra? ¿Cómo es que me pasan estas cosas?\"",
+        "fr": "\"... Hein ? Une lapine lunaire qui achète des tangyuan sur Terre ? Pourquoi est-ce que je tombe sur ce genre de chose ?\"",
+        "de": "\"... Hä? Ein Mondhase, der auf der Erde Tangyuan kauft? Wieso passiert mir so etwas?\"",
+        "uk": "\"... Га? Місячний кролик купує танйуань на Землі? Чому зі мною таке трапляється?\"",
+        "ru": "\"... А? Лунный кролик покупает танъюань на Земле? Почему я вообще с таким столкнулась?\"",
+        "hu": "\"... Hm? Egy holdnyúl tangyuant vesz a Földön? Miért pont velem történik ilyesmi?\"",
+        "pl": "\"... Hę? Księżycowy królik kupuje tangyuan na Ziemi? Dlaczego coś takiego mnie spotyka?\"",
+        "vi": "\"... Hả? Thỏ ngọc đi mua bánh trôi tàu trên mặt đất, sao mình lại gặp phải chuyện thế này?\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12955,7 +13411,15 @@
       "source": "「呀！这些道具是谁丢的……」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「呀！這些道具是誰丟的……」"
+        "zh-Hant": "「呀！這些道具是誰丟的……」",
+        "es": "\"¡Ah! ¿Quién ha dejado caer estas herramientas...?\"",
+        "fr": "\"Ah ! Qui a laissé tomber ces outils... ?\"",
+        "de": "\"Ah! Wer hat diese Werkzeuge fallen lassen ...?\"",
+        "uk": "\"Ой! Хто ж загубив ці предмети...?\"",
+        "ru": "\"Ой! Кто это обронил эти вещи...?\"",
+        "hu": "\"Jaj! Ki ejtette el ezeket az eszközöket...?\"",
+        "pl": "\"Ach! Kto zgubił te narzędzia...?\"",
+        "vi": "\"Ôi! Ai làm rơi những món đạo cụ này vậy...\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12977,7 +13441,15 @@
       "source": "【不关我事】无事发生",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "【不關我事】無事發生"
+        "zh-Hant": "【不關我事】無事發生",
+        "es": "[No es asunto mío] No sucede nada.",
+        "fr": "[Ce n'est pas mes affaires] Rien ne se passe.",
+        "de": "[Nicht meine Angelegenheit] Nichts passiert.",
+        "uk": "[Мене Не Торкається] Нічого не трапиться.",
+        "ru": "[Не моё дело] Ничего не произойдёт.",
+        "hu": "[Nem az Én Ingem] Semmi se történik.",
+        "pl": "[Zignoruj] Nic się nie stanie.",
+        "vi": "[Không Quan Tâm] Không có chuyện gì xảy ra"
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -12999,7 +13471,15 @@
       "source": "「建议去找那个叫四季映姬的阎魔，给她两百块钱连生死大事都能给你办妥了」",
       "sourceResource": "DirResources/zh-Hans/KijinSeija_RingoEmp.yaml",
       "values": {
-        "zh-Hant": "「建議去找那個叫四季映姬的閻魔，給她兩百塊錢連生死大事都能給你辦妥了」"
+        "zh-Hant": "「建議去找那個叫四季映姬的閻魔，給她兩百塊錢連生死大事都能給你辦妥了」",
+        "es": "\"Te sugiero que busques a esa yama llamada Eiki Shiki: dale 200 yuanes y podrá resolverte hasta los asuntos de vida o muerte\"",
+        "fr": "\"Je te conseille d'aller trouver cette Yama du nom de Shiki Eiki : donne-lui 200 yuans et elle réglera même les affaires de vie ou de mort pour toi\"",
+        "de": "\"Ich schlage vor, du suchst diese Yama namens Eiki Shiki auf. Gib ihr 200 Yuan, und sie regelt für dich sogar Angelegenheiten von Leben und Tod\"",
+        "uk": "\"Раджу піти до тієї судді-яма на ім’я Ейкі Шікі: дай їй двісті юанів, і вона вирішить за тебе навіть питання життя і смерті\"",
+        "ru": "\"Советую найти ту самую Яму по имени Эйки Сики: дай ей двести юаней, и она уладит для тебя даже дела жизни и смерти\"",
+        "hu": "\"Azt javaslom, keresd fel azt a jamát, akit Shiki Eikinek hívnak: adj neki 200 jüant, és még az élet-halál ügyeidet is elintézi\"",
+        "pl": "\"Radzę znaleźć tę Yamę o imieniu Eiki Shiki — daj jej 200 juanów, a załatwi ci nawet sprawy życia i śmierci\"",
+        "vi": "\"Tôi đề nghị cô đi tìm vị Diêm Ma tên Shiki Eiki, đưa cô ấy 200 tệ thì ngay cả chuyện sinh tử cô ấy cũng lo xong cho cô\""
       },
       "reader": "event-line",
       "eventName": "Adventure/RingoEmp"
@@ -13112,7 +13592,7 @@
       "sourceResource": "DirResources/en/KijinSeija_RinnosukeTrade.yaml",
       "values": {
         "zh-Hant": "【無效】沒有可以賣的道具了",
-        "es": "[Invalido] No tienes ningún objeto que vender.",
+        "es": "[Inválido] No tienes ningún objeto que vender.",
         "fr": "[Invalide] Vous n'avez aucun objet à vendre.",
         "de": "[Ungültig] Du hast nichts zum Verkaufen.",
         "uk": "[Недоступно] Немає предметів на продаж.",
@@ -13172,7 +13652,7 @@
       "sourceResource": "DirResources/en/KijinSeija_RinnosukeTrade.yaml",
       "values": {
         "zh-Hant": "【無效】沒有可以賣的道具了",
-        "es": "[Invalido] No tienes ningún objeto que vender.",
+        "es": "[Inválido] No tienes ningún objeto que vender.",
         "fr": "[Invalide] Vous n'avez aucun objet à vendre.",
         "de": "[Ungültig] Du hast nichts zum Verkaufen.",
         "uk": "[Недоступно] Немає предметів на продаж.",
@@ -13892,11 +14372,11 @@
       "sourceResource": "DirResources/en/KijinSeija_ShinmyoumaruForge.yaml",
       "values": {
         "zh-Hant": "【變大吧】選擇 {0} 張基礎牌升級",
-        "es": "【Crecer】Elige cartas básicas para mejorar (cantidad: {0}).",
-        "fr": "【Grandir】Choisissez des cartes de base à améliorer ({0} au total).",
+        "es": "[Crecer] Elige cartas básicas para mejorar (cantidad: {0}).",
+        "fr": "[Grandir] Choisissez des cartes de base à améliorer ({0} au total).",
         "de": "[Wachsen] Verbessere {0} Basiskarten.",
         "uk": "[Вирости] Вибери {0} Базових карт аби Покращити.",
-        "ru": "【Вырастите】Выберите базовые карты для улучшения (количество: {0}).",
+        "ru": "[Вырастите] Выберите базовые карты для улучшения (количество: {0}).",
         "hu": "[Fejlődés] Felfejleszt {0} választott Egyszerű kártyát.",
         "pl": "[Rośnięcie] Wybierz {0} podstawowych kart do ulepszenia.",
         "vi": "[Biến Lớn] Lựa chọn {0} lá Cơ Sở để Nâng Cấp"
@@ -14132,14 +14612,14 @@
       "sourceResource": "DirResources/en/KijinSeija_ShinmyoumaruForge.yaml",
       "values": {
         "zh-Hant": "【變小吧】從牌庫中移除一張非基礎牌",
-        "es": "【Encoger】Elimina una carta que no sea básica de tu mazo.",
-        "fr": "【Rétrécir】Retirez de votre deck une carte qui n'est pas une carte de base.",
-        "de": "【Schrumpfen】Entferne eine Karte aus deinem Deck, die keine Basiskarte ist.",
-        "uk": "【Зменшитися】Вилучаєш із колоди одну небазову карту.",
-        "ru": "【Уменьшитесь】Удалите из колоды одну карту, кроме базовых.",
-        "hu": "【Zsugorodás】Távolíts el a paklidból egy nem alap kártyát.",
-        "pl": "【Zmniejsz się】Usuń z talii kartę, która nie jest kartą podstawową.",
-        "vi": "【Thu Nhỏ】Loại bỏ một lá không phải lá Cơ Bản khỏi bộ bài."
+        "es": "[Encoger] Elimina una carta que no sea básica de tu mazo.",
+        "fr": "[Rétrécir] Retirez de votre deck une carte qui n'est pas une carte de base.",
+        "de": "[Schrumpfen] Entferne eine Karte aus deinem Deck, die keine Basiskarte ist.",
+        "uk": "[Зменшитися] Вилучаєш із колоди одну небазову карту.",
+        "ru": "[Уменьшитесь] Удалите из колоды одну карту, кроме базовых.",
+        "hu": "[Zsugorodás] Távolíts el a paklidból egy nem alap kártyát.",
+        "pl": "[Zmniejsz się] Usuń z talii kartę, która nie jest kartą podstawową.",
+        "vi": "[Thu Nhỏ] Loại bỏ một lá không phải lá Cơ Bản khỏi bộ bài."
       },
       "reader": "event-line",
       "eventName": "Adventure/ShinmyoumaruForge"
@@ -14342,11 +14822,11 @@
       "sourceResource": "DirResources/en/KijinSeija_ShinmyoumaruForge.yaml",
       "values": {
         "zh-Hant": "【變化吧】選擇 {0} 張基礎牌變化為普通牌，失去 {1} 點最大生命值",
-        "es": "【Transformar】Elige cartas básicas para transformarlas en cartas comunes (cantidad: {0}). Pierde {1} de vida máxima.",
-        "fr": "【Transformer】Choisissez des cartes de base à transformer en cartes communes ({0} au total). Perdez {1} PV max.",
+        "es": "[Transformar] Elige cartas básicas para transformarlas en cartas comunes (cantidad: {0}). Pierde {1} de vida máxima.",
+        "fr": "[Transformer] Choisissez des cartes de base à transformer en cartes communes ({0} au total). Perdez {1} PV max.",
         "de": "[Veränderung] Transformiere {0} Basiskarten in gewöhnliche Karten, reduziere dein maximales Leben um {1}.",
         "uk": "[Перетворення] Вибери {0} Базові карти аби трансформувати їх у Звичайні карти, після чого втрачаєш {1} максимального здоров'я.",
-        "ru": "【Преобразуйте】Выберите базовые карты для превращения в обычные (количество: {0}). Потеряйте {1} максимального здоровья.",
+        "ru": "[Преобразуйте] Выберите базовые карты для превращения в обычные (количество: {0}). Потеряйте {1} максимального здоровья.",
         "hu": "[Átalakít] Válassz {0} Egyszerű kártyát és alakítsd át Közönséges kártyává, elvesz {1} maximális életerőt.",
         "pl": "[Podmiana] Wybierz {0} podstawowe karty do podmiany na pospolite karty. Strać {1} maksymalnego życia.",
         "vi": "[Biến Đổi] Chọn {0} lá Cơ Sở để biến thành lá Thường, giảm {1} HP tối đa"
@@ -14732,7 +15212,7 @@
       "sourceResource": "DirResources/en/KijinSeija_Supply.yaml",
       "values": {
         "zh-Hant": "【無效】已獲取所有符合條件的展品",
-        "es": "[Invalido] Todas las exhibiciones elegibles han sido adquiridas.",
+        "es": "[Inválido] Todas las exhibiciones elegibles han sido adquiridas.",
         "fr": "[Invalide] Toutes les merveilles éligibles ont été acquises.",
         "de": "[Ungültig] Jedes mögliche Ausstellungsstück wurde bereits erhalten.",
         "uk": "[Недійсне] Усі доступні Експонати вже отримано.",
@@ -14792,7 +15272,7 @@
       "sourceResource": "DirResources/en/KijinSeija_Supply.yaml",
       "values": {
         "zh-Hant": "【無效】已獲取所有符合條件的展品",
-        "es": "[Invalido] Todas las exhibiciones elegibles han sido adquiridas.",
+        "es": "[Inválido] Todas las exhibiciones elegibles han sido adquiridas.",
         "fr": "[Invalide] Toutes les merveilles éligibles ont été acquises.",
         "de": "[Ungültig] Jedes mögliche Ausstellungsstück wurde bereits erhalten.",
         "uk": "[Недійсне] Усі доступні Експонати вже отримано.",
@@ -15392,14 +15872,14 @@
       "sourceResource": "DirResources/en/KijinSeija_WatatsukiPurify.yaml",
       "values": {
         "zh-Hant": "【搶神樂鈴】失去 {0} 點最大生命值，獲得兩張|{1}|",
-        "es": "【Robar la campana kagura】Pierde {0} de vida máxima y gana dos copias de |{1}|.",
-        "fr": "【Voler la clochette kagura】Perdez {0} PV max et obtenez deux exemplaires de |{1}|.",
-        "de": "【Kagura-Glocke stehlen】Verliere {0} maximales Leben und erhalte zwei Exemplare von |{1}|.",
-        "uk": "【Вкрасти дзвіночок каґура】Втрачаєш {0} максимального здоров’я й отримуєш дві копії |{1}|.",
-        "ru": "【Украсть колокольчик кагура】Потеряйте {0} максимального здоровья и получите две копии |{1}|.",
-        "hu": "【Kaguracsengő ellopása】Veszít {0} maximális életerőt, és kap két |{1}| kártyát.",
-        "pl": "【Ukradnij dzwonek kagura】Strać {0} pkt. maksymalnego życia i zyskaj dwie kopie |{1}|.",
-        "vi": "【Cướp Chuông Kagura】Mất {0} HP tối đa và nhận hai lá |{1}|."
+        "es": "[Robar la campana kagura] Pierde {0} de vida máxima y gana dos copias de |{1}|.",
+        "fr": "[Voler la clochette kagura] Perdez {0} PV max et obtenez deux exemplaires de |{1}|.",
+        "de": "[Kagura-Glocke stehlen] Verliere {0} maximales Leben und erhalte zwei Exemplare von |{1}|.",
+        "uk": "[Вкрасти дзвіночок каґура] Втрачаєш {0} максимального здоров’я й отримуєш дві копії |{1}|.",
+        "ru": "[Украсть колокольчик кагура] Потеряйте {0} максимального здоровья и получите две копии |{1}|.",
+        "hu": "[Kaguracsengő ellopása] Veszít {0} maximális életerőt, és kap két |{1}| kártyát.",
+        "pl": "[Ukradnij dzwonek kagura] Strać {0} pkt. maksymalnego życia i zyskaj dwie kopie |{1}|.",
+        "vi": "[Cướp Chuông Kagura] Mất {0} HP tối đa và nhận hai lá |{1}|."
       },
       "reader": "event-line",
       "eventName": "Adventure/WatatsukiPurify"
@@ -15512,14 +15992,14 @@
       "sourceResource": "DirResources/en/KijinSeija_WatatsukiPurify.yaml",
       "values": {
         "zh-Hant": "【搶個桃子】最大生命值提高 {0} 點，厄運：|{1}|",
-        "es": "【Robar un melocotón】Aumenta la vida máxima en {0}. Desgracia: |{1}|.",
-        "fr": "【Voler une pêche】Augmentez vos PV max de {0}. Malheur : |{1}|.",
-        "de": "【Einen Pfirsich stehlen】Erhöhe dein maximales Leben um {0}. Unglück: |{1}|.",
-        "uk": "【Вкрасти персик】Максимальне здоров’я збільшується на {0}. Лихо: |{1}|.",
-        "ru": "【Украсть персик】Увеличьте максимальное здоровье на {0}. Несчастье: |{1}|.",
-        "hu": "【Őszibarack ellopása】A maximális életerő {0} ponttal nő. Szerencsétlenség: |{1}|.",
-        "pl": "【Ukradnij brzoskwinię】Zwiększ maksymalne życie o {0}. Nieszczęście: |{1}|.",
-        "vi": "【Cướp Một Quả Đào】Tăng HP tối đa thêm {0}. Vận Rủi: |{1}|."
+        "es": "[Robar un melocotón] Aumenta la vida máxima en {0}. Desgracia: |{1}|.",
+        "fr": "[Voler une pêche] Augmentez vos PV max de {0}. Malheur : |{1}|.",
+        "de": "[Einen Pfirsich stehlen] Erhöhe dein maximales Leben um {0}. Unglück: |{1}|.",
+        "uk": "[Вкрасти персик] Максимальне здоров’я збільшується на {0}. Лихо: |{1}|.",
+        "ru": "[Украсть персик] Увеличьте максимальное здоровье на {0}. Несчастье: |{1}|.",
+        "hu": "[Őszibarack ellopása] A maximális életerő {0} ponttal nő. Szerencsétlenség: |{1}|.",
+        "pl": "[Ukradnij brzoskwinię] Zwiększ maksymalne życie o {0}. Nieszczęście: |{1}|.",
+        "vi": "[Cướp Một Quả Đào] Tăng HP tối đa thêm {0}. Vận Rủi: |{1}|."
       },
       "reader": "event-line",
       "eventName": "Adventure/WatatsukiPurify"
@@ -15632,14 +16112,14 @@
       "sourceResource": "DirResources/en/KijinSeija_WatatsukiPurify.yaml",
       "values": {
         "zh-Hant": "【裝沒看到】無事發生",
-        "es": "【Hacer como si no lo hubiera visto】No sucede nada.",
-        "fr": "【Faire semblant de n'avoir rien vu】Il ne se passe rien.",
-        "de": "【So tun, als hätte man nichts gesehen】Nichts passiert.",
-        "uk": "【Удати, що нічого не бачила】Нічого не відбувається.",
-        "ru": "【Сделать вид, что ничего не заметила】Ничего не происходит.",
-        "hu": "【Úgy tesz, mintha nem látta volna】Nem történik semmi.",
-        "pl": "【Udaj, że nic nie widziałaś】Nic się nie dzieje.",
-        "vi": "【Giả Vờ Không Thấy】Không có chuyện gì xảy ra."
+        "es": "[Hacer como si no lo hubiera visto] No sucede nada.",
+        "fr": "[Faire semblant de n'avoir rien vu] Il ne se passe rien.",
+        "de": "[So tun, als hätte man nichts gesehen] Nichts passiert.",
+        "uk": "[Удати, що нічого не бачила] Нічого не відбувається.",
+        "ru": "[Сделать вид, что ничего не заметила] Ничего не происходит.",
+        "hu": "[Úgy tesz, mintha nem látta volna] Nem történik semmi.",
+        "pl": "[Udaj, że nic nie widziałaś] Nic się nie dzieje.",
+        "vi": "[Giả Vờ Không Thấy] Không có chuyện gì xảy ra."
       },
       "reader": "event-line",
       "eventName": "Adventure/WatatsukiPurify"
@@ -16323,7 +16803,7 @@
       "values": {
         "zh-Hant": "【撒丁島月餅】獲得展品|{0}|，厄運：|{1}|",
         "es": "[Pastel de luna Cerdeña] Gana la exhibición: |{0}|, y gana la desgracia: |{1}|.",
-        "fr": "【Gâteau de Lune sarde】Obtenez la merveille |{0}|. Malheur : |{1}|.",
+        "fr": "[Gâteau de Lune sarde] Obtenez la merveille |{0}|. Malheur : |{1}|.",
         "de": "[Mondkuchen] Erhalte Ausstellungsstück: |{0}| und Unglück: |{1}|.",
         "uk": "[Місячний Пиріг] Отримуєш Експонат: |{0}| та Лихо: |{1}|.",
         "ru": "[Лунный пирог] Получить экспонат |{0}| и Несчастье: |{1}|.",
